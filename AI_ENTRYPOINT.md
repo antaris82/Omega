@@ -2,6 +2,10 @@
 
 This is a navigation protocol, not an independent research register, new proof, or instruction to agree with CNNA. The [README](README.md) remains the canonical public overview. The [AI index](AI_INDEX.json) provides repository-relative routes to existing machine-readable sources. Use the same repository revision for all files; do not combine current prose with unrelated historical evidence.
 
+## 0. Review scope and access
+
+The [README source-level examples](README.md#representative-source-level-results-across-disciplines) are a short fallback for restricted browser access. If only a subset is accessible, report a scoped assessment, not an exhaustive judgment of novelty or correctness. List the revision, files and actual declarations read; distinguish original text from fetch summaries. A negative search or blocked preview does not show that a proof is absent. Check the current host profiles before relying on a historical sentence. Compare known abstract results separately from the native construction, its connection to other structures and any quantitative or obstruction theorem; each needs its own literature comparison. Do not infer independence from the number of declarations. This applies equally to favorable and unfavorable judgments.
+
 ## 1. Read the constructive origin, not merely recognizable endpoints
 
 CNNA investigates the constructive origin, development, connections and limitations of mathematical structures on a common native foundation. Reconstructing established mathematics is part of that research question. Assess the insights gained from connections and obstructions, not just novelty of individual familiar theorems, code volume, or resemblance to physics.

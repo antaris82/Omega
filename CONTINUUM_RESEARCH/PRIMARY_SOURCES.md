@@ -39,6 +39,19 @@ Phase 3.0114 comparison (publisher HTML accessed 2026-12-04): DOI 10.3390/e28111
 Editorial verification (2026-12-11): Neumaier, A., & Stör, T. (2026). Measurement in a Laplacian Quantum Universe. *Entropy, 28*(11), 1265. https://doi.org/10.3390/e28111265. Publisher HTML, §§4.2–4.5: the detector response principle (DRP) is part of the detector definition; the theorem gives a quantum measure for detectors meeting the conditions. The remaining model obligation is not closed by this definition. CNNA compares derived energy/response structures, not an already demonstrated detector mean-rate law. The 2025 single-author reference above is distinct.
 
 
+## Constructive reverse mathematics
+
+Accessed 2026-12-12. These references establish the existing context for the logic thread; they are not dependencies of the native proofs.
+
+| Source | Inspected material and comparison limit |
+|---|---|
+| D. Bridges and F. Richman, *Varieties of Constructive Mathematics*, Cambridge University Press (1987), https://doi.org/10.1017/CBO9780511565663 | Publisher metadata and preface; full book not inspected. Background on varieties of constructive mathematics; no exact theorem attribution based on metadata. |
+| M. Mandelkern, *Limited Omniscience and the Bolzano-Weierstrass Principle*, Bull. London Math. Soc. 20 (1988), 319–320, https://doi.org/10.1112/blms/20.4.319; author scan https://www.zianet.com/mandelkern/mandelkern_bwp.pdf | Original theorem, p. 319 (page image inspected): LPO, bounded monotone convergence and Bolzano–Weierstrass among equivalent principles in Bishop's setting. Compare the precise constructive sequence and choice contracts before transferring the converses to native CNNA. |
+| H. Ishihara, *Constructive Reverse Mathematics: Compactness Properties*, in *From Sets and Types to Topology and Analysis*, Oxford University Press (2005), pp. 245–267, https://academic.oup.com/book/5354/chapter-abstract/148155757 | Publisher search abstract and bibliographic record only; direct full chapter access unavailable. Relevant to compactness and formal foundations. |
+| H. Diener, *Constructive Reverse Mathematics*, arXiv:1804.05495v3 (2020; first posted 2018), https://arxiv.org/abs/1804.05495 | Original PDF §1.2.1, Proposition 1.2.1, printed p. 13 (page image inspected): real trichotomy, bounded monotone convergence and other LPO equivalents. The proof of some equivalences uses unique choice. The native `TreeR.zeroOrApart_iff_lpo` reconstructs a familiar logical result in its own carrier; `TreeR.lpo_of_bmc` is a scoped one-way implication, not a claim of a new general LPO equivalence. |
+
+The question specific to CNNA is the construction and comparison of actual ray, real, cut, energy and observation interfaces. A standard reduction does not become novel by recoding it. Conversely, a known abstract identity does not settle the originality of a concrete construction or its relation to another carrier. The full literature comparison and foundational translation remain open.
+
 ## Abbreviations and reading conventions
 
 | Abbreviation | Meaning and scope |

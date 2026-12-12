@@ -24,6 +24,12 @@ The [generated detailed inventory](OPEN_PREMISES.md#current-scope-and-review-cou
 
 The table is a guide to existing research records, not an assertion that each named principle is unresolved in every domain. A scoped closure may remove a premise for a particular carrier without removing the general class. The detailed class and watch reports retain this distinction; inspect the original review and actual signature.
 
+## Scoped continuum tests (open)
+
+- Constructive clock and uniform approximation: replace exact classical floor of arbitrary real time by a certified approximate step index, prove a native modulus for bounded time, and relate it to the native iteration. The existing classical angle certificate is not an executable native clock.
+- Logical-strength comparison: fix a source/target carrier, comparison and predicate family before stating preservation, reflection or an additional-principle lower bound. The finite-arity tap transfer is not a lower bound for the limit operation. A constructive limit is a positive control, not a refutation of an unspecified general programme.
+- Prior art: compare the exact native scope and choice assumptions with the [constructive reverse mathematics references](../CONTINUUM_RESEARCH/PRIMARY_SOURCES.md#constructive-reverse-mathematics). Known real trichotomy and monotone convergence reductions are background, not independent originality claims.
+
 ## Cross-thread research test (proposed)
 
 Einstein's photon box can serve as a question-driven test of the existing research network: investigate available energy and observation contracts, regional control and reconstruction, effective clock and Lorentz comparisons, and the still-required coupling of energy, gravitation and clock readings. Use the [review protocol](../AI_ENTRYPOINT.md) to identify exact declarations and missing premises before asserting a model or solution. Neither the physical photon-box experiment nor a physical measurement law is claimed to follow from the existing algebraic, dynamical or record results.

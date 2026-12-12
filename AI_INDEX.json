@@ -19,7 +19,8 @@
     "overview": "README.md",
     "provenance": "PROVENANCE_VERSION.md",
     "selected_results": "docs/MATHEMATICAL_CORE.md",
-    "validation": "VALIDATION_POLICY.md"
+    "validation": "VALIDATION_POLICY.md",
+    "source_level_examples": "README.md#representative-source-level-results-across-disciplines"
   },
   "research_network": {
     "guide": "docs/THREAD_MAP.md",
@@ -66,12 +67,14 @@
     "guide": "docs/OPEN_POINTS.md",
     "continuum": "CONTINUUM_RESEARCH/README.md",
     "logic_and_measurement": "CONTINUUM_RESEARCH/LOGIC_MEASUREMENT_THREAD.md",
-    "classical_realization": "CONTINUUM_RESEARCH/CLASSICAL_REALIZATION_THREAD.md"
+    "classical_realization": "CONTINUUM_RESEARCH/CLASSICAL_REALIZATION_THREAD.md",
+    "literature": "CONTINUUM_RESEARCH/PRIMARY_SOURCES.md"
   },
   "evidence": {
     "current_status": "CURRENT_RELEASE_EVIDENCE/STATUS.json",
     "comparison_report": "CURRENT_RELEASE_EVIDENCE/LOCAL_COMPARISON_REPORT.md",
     "host_workflow": "tools/host/README.md",
-    "toolchain": "lean-toolchain"
+    "toolchain": "lean-toolchain",
+    "endpoint_profiles": "RECOVERY_EVIDENCE/HOST_0200/ENDPOINTS.tsv"
   }
 }
