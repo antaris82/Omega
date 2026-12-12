@@ -20,7 +20,8 @@
     "provenance": "PROVENANCE_VERSION.md",
     "selected_results": "docs/MATHEMATICAL_CORE.md",
     "validation": "VALIDATION_POLICY.md",
-    "source_level_examples": "README.md#representative-source-level-results-across-disciplines"
+    "source_level_examples": "README.md",
+    "source_level_examples_anchor": "representative-source-level-results-across-disciplines"
   },
   "research_network": {
     "guide": "docs/THREAD_MAP.md",
