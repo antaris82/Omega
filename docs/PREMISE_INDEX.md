@@ -2,6 +2,8 @@
 
 The premise index answers **what is required by an elaborated theorem statement**, and the reviewed registry records **what is known about those requirements**. A checked proof of an implication is not a proof of its antecedent. The native axiom restriction is independent of this distinction.
 
+For constructive provenance reviews, combine this inventory with the [thread map](THREAD_MAP.md), [Genesis](../GENESIS_GUIDE.md) and the [reading protocol](../AI_ENTRYPOINT.md). An origin trace is a scoped analysis of actual definitions, proof dependencies and premise discharge, not the transitive union of all encountered binders.
+
 ## Data, hypotheses, and principles
 
 The [raw premise export](../CURRENT_RELEASE_EVIDENCE/premises.tsv) records module rows (`M`), theorem rows (`T`) with exact elaborated types and referenced constants, outer binder rows (`B`) and a `THEOREMS` footer. A binder is an outer parameter of the theorem type. The export distinguishes `data` (ordinary parameters, carriers and indices), `inst` (instance arguments/typeclass contracts), and `hyp` (propositional hypotheses). It includes implicit and explicit binders, internal generated theorem declarations, and dependent types. It does not recursively expand every predicate or enumerate all mathematical assumptions implicit in definitions and their domains. The [graph-oriented binder export](../CURRENT_RELEASE_EVIDENCE/binders.tsv) uses a separate `Klass.lean` schema and graph scope (`prop` rather than `hyp`, zero-based binder positions); do not join rows by position without checking the schemas.

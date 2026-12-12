@@ -2,6 +2,8 @@
 
 Start with the [interactive thread explorer](THREAD_EXPLORER.html) (English, offline-capable). The [generated reconstruction report](../CURRENT_RELEASE_EVIDENCE/THREAD_RECONSTRUCTION/README.md) contains the complete count tables for ordinary threads, branches, disciplines and main routes. Both views use the same deterministic reconstruction, not separate editorial records of mathematical claims.
 
+For a browser or AI agent, the [navigation index](../AI_INDEX.json) links the actual generated profile JSON, membership and frontier exports and reconstruction policy; the [reading protocol](../AI_ENTRYPOINT.md) explains how to combine them with exact types and premise reviews. No additional membership classification is introduced there.
+
 ## What is reconstructed
 
 The mathematical baseline is HOST_0200c. The entire registered native source inventory and the current exported graph are examined, rather than only the endpoints of three selected main routes. The historical 70 ordinary thread IDs remain stable. Their English subjects, source-topic rules and branch structure are specified in the [reconstruction policy](../tools/fadenkarte/THREAD_RECONSTRUCTION_POLICY.json). There are 15 mathematical discipline views plus a separate audit/infrastructure view. Two additional ordinary threads and eight additional branches are proposed. All associations remain editorial candidates; historical associations are retained distinctly even when a current subject rule does not reconfirm them. The original registry and its review records are not overwritten.

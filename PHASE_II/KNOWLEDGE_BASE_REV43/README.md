@@ -2,6 +2,8 @@
 
 [ORIENT-GENESIS](../../GENESIS_GUIDE.md) explains the common construction principles and existing mathematical threads. This directory is a deterministic projection of actual source and evidence, not a replacement for the Lean environment or an independent proof theory.
 
+The [review protocol](../../AI_ENTRYPOINT.md) and [navigation index](../../AI_INDEX.json) route AI and human reviewers to these existing query tools and generated evidence; they do not duplicate or change the knowledge projection.
+
 ## Source of truth
 
 Lean declarations, elaborated types and kernel axioms determine formal results. The registry records scope, premises, editorial thread membership and evidence. The current graph distinguishes actual type and proof/value dependencies from source-only references. Historical theorem snapshots and superseded records remain historical. Default search and assembly use active reviews; `INPUTS/SUPERSESSIONS.tsv` links exact review IDs, rejecting invalid, cyclic or cross-theorem substitutions. Do not infer mathematical equivalence from import or textual resemblance.

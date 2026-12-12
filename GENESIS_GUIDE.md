@@ -5,6 +5,8 @@
 **Edition:** 3.0200 provenance documentation, 2026-12-11. Historical examples retain their original scope; current formal status is in the knowledge base.  
 **Reading rule:** Links lead to actual project sources and knowledge structures. This is a reading order, not a new proof dependency. Signatures, premises, host evidence and the registry determine formal status.
 
+For research navigation, use the [AI and human review protocol](AI_ENTRYPOINT.md) and [machine-readable index](AI_INDEX.json). Trace constructive origins through the actual sources and shared thread dependencies; the overview examples are not a classification of all native mathematics.
+
 ## 1. The question
 
 Can mathematical objects, operations and structural relationships used in mathematical physics be reconstructed from a common elementary constructive framework, including their computational procedures, quantitative guarantees and constructive limitations?

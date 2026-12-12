@@ -2,6 +2,8 @@
 
 The current research programme investigates mathematically justified comparisons between exact discrete CNNA data, named completion/observation interfaces and independently constructed continuum models. It is not a separate primitive theory or a physical event model. Native carriers and constructive logic remain distinct from classical comparison results.
 
+Use the [review protocol](../AI_ENTRYPOINT.md) to identify a native source, the exact comparison target and the applicable premise and evidence scope. The oscillator and decision-transfer examples establish scoped connections, not a general transition of logic or a complete theory of dynamics.
+
 | Record | Purpose |
 |---|---|
 | [Mathematical core](../docs/MATHEMATICAL_CORE.md) | Logical decision-strength equivalences and the open general principle |
