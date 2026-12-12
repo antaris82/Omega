@@ -5,7 +5,13 @@
 
 **Jan Seeck — project initiator and editor.** AI-assisted research with OpenAI (Sol 6.0 and 6.2, Dot), Anthropic (Claude, Opus 5.5), and Harmonic (Aristotle, until the end of Lean support in the project workflow). Project-supplied labels and roles are documented in [Provenance Version](PROVENANCE_VERSION.md#project-responsibility-and-ai-assistance).
 
+> **Reading and review requirement — including AI agents.** The README and PDF entrypoint are navigation aids, not a sufficient basis for an assessment of Omega. AI agents evaluating the project must also examine the accompanying documentation as a whole: [Genesis](GENESIS_GUIDE.md), [Provenance](PROVENANCE_VERSION.md), [Mathematical Core](docs/MATHEMATICAL_CORE.md), [Validation Policy](VALIDATION_POLICY.md), [Knowledge Base and Registry](PHASE_II/KNOWLEDGE_BASE_REV43/README.md), [Thread Map](docs/THREAD_MAP.md), [Premise Index](docs/PREMISE_INDEX.md), [Open Points](docs/OPEN_POINTS.md), [Continuum Research](CONTINUUM_RESEARCH/README.md), and the [current host evidence](CURRENT_RELEASE_EVIDENCE/STATUS.json). Follow their relevant source anchors, hypotheses, dependency paths and supplementary evidence. Distinguish what was read from what was independently checked; disclose any unavailable or unexamined material. This requirement concerns completeness of context, not agreement with the project's conclusions.
+
 ## Why this project?
+
+**Research objective.** Omega does not primarily seek to invent new mathematical structures or to reprove familiar theorems for their own sake. It reconstructs and connects established mathematics on a common constructive foundation to gain insight into their relationships, formation conditions, preserved and lost information, and additional logical requirements. Known structures serve as comparison and identification targets; they are not automatically premises of their construction. Historical provenance records the investigated routes, including failures and alternatives; logical provenance records actual definitions, premises and proof dependencies. This is the purpose of the Provenance Version.
+
+**Current research focus.** The principal candidate contributions concern the measurement problem, the detector response principle (DRP), and their connection to Response-derived oscillator dynamics. The harmonic-oscillator equation is not imposed as an evolution law: the specified native Response iterates, their derived overlap and chord scale, and the transported arity limit give the classical oscillator identification. The same constructed plane supplies the energy tap whose universal exact zero/positive decision has the logical strength of the calibrated DRP record. The arity limit and elapsed-time parametrisation have stated hypotheses; neither unique time nor an event-selection law is derived. The novelty of these connections relative to the literature remains to be assessed.
 
 Can mathematical structures used in mathematical physics be reconstructed from a small, explicit set of starting data, rather than supplied as target axioms? CNNA grew out of several years of active forum discussions and earlier prototypes, followed by the present Foundation formalisation (October 2026). From type theory, finite words, lists and project-specific number carriers, the research developed local and global tree response, energy geometry, operator algebra and continuum comparisons. It studies constructions, dependencies, quantitative guarantees and obstructions, not a completed physical theory. See [Provenance Version](PROVENANCE_VERSION.md) for the documented history and verification scope.
 
@@ -113,6 +119,8 @@ LOC includes comments and blank lines; notebook counts use code cells only. Exte
 <!-- END GENERATED PROJECT STATISTICS -->
 
 ## Read and verify
+
+The [tagged checkpoint PDF](https://github.com/antaris82/Omega/blob/v3.0200d/ENTRYPOINT.pdf) preserves the original entrypoint; this README includes a subsequent editorial clarification. No mathematical source or host evidence is changed.
 
 Checkpoint readiness does not mean mathematical completion. [Declared limitations](VALIDATION_POLICY.md).
 
