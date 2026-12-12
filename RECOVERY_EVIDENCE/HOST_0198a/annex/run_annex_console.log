@@ -1,0 +1,69 @@
+CANDIDATE_INDEX.tsv: OK
+GenesisDRPPhaseMeasure.lean: OK
+GenesisDRPPhaseReadBoundary.lean: OK
+GenesisDRPRecordLogic.lean: OK
+GenesisDRPXorBoundary.lean: OK
+PHASE_MEASURE_REVIEW.md: OK
+PHASE_MEASURE_VALIDATION.log: OK
+RECORD_LOGIC_VALIDATION.log: OK
+RELEVANT_SOURCE_PATHS.tsv: OK
+RESEARCH_FINDINGS.md: OK
+THREAD_EXTENSION.json: OK
+XOR_BOUNDARY_REVIEW.md: OK
+XOR_BOUNDARY_VALIDATION.log: OK
+audit_annex.py: OK
+phase_certificates.log: OK
+phase_certificates.py: OK
+run_annex.sh: OK
+Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)
+'LocalStar.Rootless.ff_logic_record_formula' depends on axioms: [propext, Quot.sound]
+'LocalStar.Rootless.ff_logic_gain_positive' depends on axioms: [propext, Quot.sound]
+'LocalStar.Rootless.ff_logic_record_zero_iff' depends on axioms: [propext, Quot.sound]
+'LocalStar.Rootless.ff_logic_record_positive_iff' depends on axioms: [propext, Quot.sound]
+'LocalStar.Rootless.ff_logic_record_wlpo' depends on axioms: [propext, Quot.sound]
+'LocalStar.Rootless.ff_logic_record_markov' depends on axioms: [propext, Quot.sound]
+'LocalStar.Rootless.ff_logic_record_lpo' depends on axioms: [propext, Quot.sound]
+'LocalStar.Rootless.ff_logic_calibrated_two_positive' depends on axioms: [propext, Quot.sound]
+'LocalStar.Rootless.ff_logic_delayed_prefix' depends on axioms: [Quot.sound]
+'LocalStar.Rootless.ff_logic_delayed_exact' depends on axioms: [Quot.sound]
+'LocalStar.Rootless.ff_logic_record_finite_prefix_obstruction' depends on axioms: [propext, Quot.sound]
+'LocalStar.Rootless.ff_logic_record_delayed_energy' depends on axioms: [propext, Quot.sound]
+'LocalStar.Rootless.ff_logic_record_no_finite_dark_certificate' depends on axioms: [propext, Quot.sound]
+'LocalStar.Rootless.ff_xor_inflationary_translation' does not depend on any axioms
+'LocalStar.Rootless.ff_xor_swap_fixed' does not depend on any axioms
+'LocalStar.Rootless.ff_xor_left_priority_sound' does not depend on any axioms
+'LocalStar.Rootless.ff_xor_left_priority_live' does not depend on any axioms
+'LocalStar.Rootless.ff_xor_right_priority_sound' does not depend on any axioms
+'LocalStar.Rootless.ff_xor_right_priority_live' does not depend on any axioms
+'LocalStar.Rootless.ff_xor_lost_positive' does not depend on any axioms
+'LocalStar.Rootless.ff_xor_native_truth_table' depends on axioms: [propext, Quot.sound]
+'LocalStar.Rootless.ff_xor_native_both_survive_translation' depends on axioms: [propext, Quot.sound]
+'LocalStar.Rootless.ff_xor_native_context_free_obstruction' depends on axioms: [propext, Quot.sound]
+'LocalStar.Rootless.ff_xor_native_swap_obstruction' depends on axioms: [propext, Quot.sound]
+'LocalStar.Rootless.ff_xor_no_monotone_completion' does not depend on any axioms
+'LocalStar.Rootless.ff_xor_native_no_monotone_resolution' depends on axioms: [propext, Quot.sound]
+'LocalStar.Rootless.ff_xor_native_energy_bits' depends on axioms: [propext, Quot.sound]
+'LocalStar.Rootless.ff_xor_native_energy_monotone_obstruction' depends on axioms: [propext, Quot.sound]
+'LocalStar.Rootless.ff_arc_powers_agree' depends on axioms: [Quot.sound]
+'LocalStar.Rootless.ff_arc_nonresonant' depends on axioms: [propext, Quot.sound]
+'LocalStar.Rootless.ff_arc_pow_mul' depends on axioms: [propext, Quot.sound]
+'LocalStar.Rootless.ff_arc_seed_step' depends on axioms: [propext, Quot.sound]
+'LocalStar.Rootless.ff_arc_native_seed' depends on axioms: [propext, Quot.sound]
+'LocalStar.Rootless.ff_arc_harmonic_step' depends on axioms: [propext, Quot.sound]
+'LocalStar.Rootless.ff_arc_native_harmonic_prefix' depends on axioms: [propext, Quot.sound]
+'LocalStar.Rootless.ff_arc_spectator_stays_outside' depends on axioms: [propext, Quot.sound]
+'LocalStar.Rootless.ff_arc_native_spectator_read' depends on axioms: [propext, Quot.sound]
+'LocalStar.Rootless.ff_arc_affine_weight_unique' depends on axioms: [Quot.sound]
+'LocalStar.Rootless.ff_arc_native_seed_unit' depends on axioms: [propext, Quot.sound]
+'LocalStar.Rootless.ff_arc_common_frequency_dot_fixed' depends on axioms: [propext, Quot.sound]
+'LocalStar.Rootless.ff_arc_weight_bounds_cross' depends on axioms: [propext, Quot.sound]
+'LocalStar.Rootless.ff_arc_native_port_step' depends on axioms: [propext, Quot.sound]
+'LocalStar.Rootless.ff_arc_native_port_orbit' depends on axioms: [propext, Quot.sound]
+'LocalStar.Rootless.ff_arc_native_port_unit' depends on axioms: [propext, Quot.sound]
+'LocalStar.Rootless.ff_phase_cut_distance_budget' depends on axioms: [propext, Quot.sound]
+'LocalStar.Rootless.ff_phase_residual_difference' depends on axioms: [propext, Quot.sound]
+'LocalStar.Rootless.ff_phase_cut_preservation_no_residual_contrast' depends on axioms: [propext, Quot.sound]
+'LocalStar.Rootless.ff_phase_first_coordinate_not_autonomous' depends on axioms: [propext, Quot.sound]
+HOST GUARD PASS: 172 enumerated constants, 48 named targets
+HOST GUARD PASS: 172 enumerated constants, 48 named targets
+PASS targeted axiom coverage: 48

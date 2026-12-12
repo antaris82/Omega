@@ -1,0 +1,12 @@
+Phase 3.0124 local validation (Python, static source review; no local Lean executable).
+PASS 2060 host baseline hashes; 16 integrated and 43 isolated profiles from actual logs, prior profiles match.
+PASS exact graph append N=16,T=200,V=481; total N=32309,T=346318,V=733776.
+PASS actual premise export 12 records; no synthetic kernel edges.
+PASS source inventory 2152 Lean files; new candidate census 41, explicit axiom query coverage.
+PASS Dot original exact checks: 3703 track and 26815 refinement; detached profile evidence preserved.
+PASS 28275 new rational comparison checks.
+PASS incremental planner 18 regression checks and actual 5-module plan.
+PASS Rev44 deterministic projection and regression suite.
+PASS historical graph chain 115 links; archive compaction 17 paths, exact restoration of baseline.
+PASS initial full CLEAN_VERIFY: all checks completed; H-CONTINUUM 1276 anchors, 1192 productive, 22174 actual transitive relationships, 348 endpoints.
+The final manifest is refreshed after this delivery record and the compact next-host plan. Final validation is recorded separately outside the working ZIP. No new Lean kernel verification or physical-selection claim. Census NOT_READY.

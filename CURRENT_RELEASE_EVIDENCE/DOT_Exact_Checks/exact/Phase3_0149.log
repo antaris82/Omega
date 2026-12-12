@@ -1,0 +1,3 @@
+PASS: exact finite-support shift model: parent/child products, defect, skew square, reversal, four-cycle
+PASS: mixed plane: identical inner projections, opposite escaped vectors, 7/16 leak, 7/4 distance-square, 1/64 coherent control
+PASS: fixed-cell versus geometric-shift witness (coordinate model)

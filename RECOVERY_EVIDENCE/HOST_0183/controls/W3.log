@@ -1,0 +1,33 @@
+/tmp/p3gj_ctl/W3.lean:78:27: error: unsolved goals
+p : N
+g : FFLateralSite
+n : TreeN
+hg : ffCycleGram p fun n => ffBufferMode p g.node g.arity (ffBufferWord g.arity g.out n)
+hne : n ≠ s n
+h1 : ∀ (m : TreeN), B p (ffLateralOut p g m) (ffLateralOut p g m) = 𝟙
+h2 : ∀ (m m' : TreeN), m ≠ m' → B p (ffLateralOut p g m) (ffLateralOut p g m') = 𝟘
+⊢ 𝟙 + 𝟙 = 𝟙
+/tmp/p3gj_ctl/W3.lean:91:2: error: unsolved goals
+case left
+p : N
+g : FFParallelSite
+n : TreeN
+a d : TreeR QStar
+h₁ : P p (ffComplexCut g.first) (ffRouteRecord p g n (ffDRPRoutedPair p g a d)) = S p a (W p g.first n 𝟙)
+h₂ : P p (ffComplexCut g.second) (ffRouteRecord p g n (ffDRPRoutedPair p g a d)) = S p d (W p g.second n 𝟙)
+⊢ a * a * 𝟙 = a * a * (𝟙 + 𝟙)
+/tmp/p3gj_ctl/W3.lean:92:2: error: unsolved goals
+case right
+p : N
+g : FFParallelSite
+n : TreeN
+a d : TreeR QStar
+h₁ : P p (ffComplexCut g.first) (ffRouteRecord p g n (ffDRPRoutedPair p g a d)) = S p a (W p g.first n 𝟙)
+h₂ : P p (ffComplexCut g.second) (ffRouteRecord p g n (ffDRPRoutedPair p g a d)) = S p d (W p g.second n 𝟙)
+⊢ d * d * 𝟙 = d * d * (𝟙 + 𝟙)
+'LocalStar.Rootless.ff_drp_route_record_add' depends on axioms: [propext, Quot.sound]
+'LocalStar.Rootless.ff_drp_route_record_scale' depends on axioms: [propext, Quot.sound]
+'LocalStar.Rootless.ffDRPRoutedPair' depends on axioms: [propext, Quot.sound]
+'LocalStar.Rootless.ff_drp_routed_pair_cuts' depends on axioms: [propext, Quot.sound]
+'LocalStar.Rootless.ff_drp_record_packet_energy' depends on axioms: [propext, sorryAx, Quot.sound]
+'LocalStar.Rootless.ff_drp_routed_pair_energies' depends on axioms: [propext, sorryAx, Quot.sound]

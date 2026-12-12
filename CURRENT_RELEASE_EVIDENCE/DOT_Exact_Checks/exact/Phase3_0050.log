@@ -1,0 +1,13 @@
+difference elimination 108 PASS
+energy constant 480 PASS
+frozen profile 1344 PASS
+isolated pivot 1512 PASS
+lower stages omitted 1512 PASS
+probe 1536 PASS
+pure profile 1536 PASS
+root extra 1728 PASS
+shell squared coefficient 480 PASS
+shell tail bound term 480 PASS
+triangular recovery 1512 PASS
+zero stage 1536 PASS
+13764 PASS (exact finite transcription/model checks; not Lean semantics or universal proof)

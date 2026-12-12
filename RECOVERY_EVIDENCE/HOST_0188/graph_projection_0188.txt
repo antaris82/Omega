@@ -1,0 +1,7 @@
+Projected actual kernel graph (N unique by name; T, V unique by (src,dst)).
+base PHASE_II/HAUPTFADEN_HILBERT_R79/CURRENT_KERNEL/graph.tsv + CURRENT_KERNEL_OVERLAY/ACTUAL_KERNEL_DELTA.tsv
+ + 11 pending host deltas RECOVERY_EVIDENCE/HOST_01xx/{,run/}integration/graph_delta/graph.tsv (incl. HOST_0186, HOST_0187)
+pending (= ChatGPT STAGED merge):              N 36696  T 405473  V 872395
+this run integration/graph_delta (0187, 4 mod.): N    37  T    667  V   1728
+projected after 0187 integration:             N 36733  T 406140  V 874123
+All new entries disjoint from pending. Phase3_0188 is an isolated delta (no graph export by design).

@@ -1,0 +1,6 @@
+'LocalStar.Rootless.ff_drp_burst_stereo_split' depends on axioms: [Quot.sound]
+'LocalStar.Rootless.ff_drp_burst_terminal_zero' depends on axioms: [Quot.sound]
+'LocalStar.Rootless.ff_drp_burst_capture' depends on axioms: [propext, Quot.sound]
+'LocalStar.Rootless.ff_drp_burst_two_packet_fixed_energy' depends on axioms: [propext, Quot.sound]
+'LocalStar.Rootless.ff_drp_burst_capture_fixed_energy' depends on axioms: [propext, Quot.sound]
+'LocalStar.Rootless.ff_drp_burst_alignment_dark' depends on axioms: [propext, Quot.sound]

@@ -1,0 +1,11 @@
+--- /tmp/p3gm_ctl/P3.lean	2026-12-09 17:21:31.967380759 +0100
++++ /tmp/p3gm_ctl/W2.lean	2026-12-09 17:21:31.995460593 +0100
+@@ -150,7 +150,7 @@
+   rw [ff_lateral_limit_pair,ff_lateral_limit_pair,ff_drp_phase_release_gate_pair]
+ 
+ theorem ff_drp_phase_release_round_armed (p : N) (g : FFLateralSite) :
+-    ffDRPPhaseReleaseRound p g (ffDRPPhaseArmed p g) = ffDRPPhaseRecord p g (s o) := by
++    ffDRPPhaseReleaseRound p g (ffDRPPhaseArmed p g) = ffDRPPhaseReady p g := by
+   unfold ffDRPPhaseReleaseRound
+   rw [(ff_drp_phase_release_gate_exact p g).2,release_register_advance]
+ 

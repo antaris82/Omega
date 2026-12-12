@@ -1,0 +1,5 @@
+/home/claude/p3gx/controls/W1_sign_sum_without_flip.lean:17:51: error: Tactic `decide` proved that the proposition
+  polyCheck (g₀ * (g₃ * g₃) + g₁ * (g₃ * g₄) + g₂ * (g₄ * g₄) + (g₀ * (g₃ * g₃) + g₁ * (g₃ * g₄) + g₂ * (g₄ * g₄)))
+      ((g₀ + g₀) * (g₃ * g₃) + (g₂ + g₂) * (g₄ * g₄)) =
+    true
+is false

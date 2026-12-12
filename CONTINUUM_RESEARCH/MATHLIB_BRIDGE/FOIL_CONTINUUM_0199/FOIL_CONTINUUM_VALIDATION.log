@@ -1,0 +1,31 @@
+Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)
+
+Checking FoilNativeFlow
+'LocalStar.Rootless.ff_foil_adjacent_actual_iterate' depends on axioms: [propext, Quot.sound]
+'LocalStar.Rootless.ff_foil_adjacent_actual_read' depends on axioms: [propext, Quot.sound]
+'LocalStar.Rootless.ff_foil_adjacent_native_lambda' depends on axioms: [Quot.sound]
+
+Checking FoilClassicalBoundary
+'CNNA.FoilClassical.sturm_sine' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CNNA.FoilClassical.angle_variations_floor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CNNA.FoilClassical.angle_variations_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking FoilClassicalFlow
+'CNNA.FoilClassical.adjacent_continuous_flow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CNNA.FoilClassical.limitFlow_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CNNA.FoilClassical.limitFlow_comp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CNNA.FoilClassical.limitFlow_continuous' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CNNA.FoilClassical.limitFlow_orientation' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking FoilAngleBridge
+'CNNA.FoilClassical.native_winkel_equivalence' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CNNA.FoilClassical.native_winkel_equivalence_read' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking FoilFlowBridge
+'CNNA.FoilClassical.adjacent_lambda_value' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CNNA.FoilClassical.adjacent_rotation_value' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CNNA.FoilClassical.observed_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CNNA.FoilClassical.native_continuous_flow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CNNA.FoilClassical.chart_value_distance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CNNA.FoilClassical.transported_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CNNA.FoilClassical.transported_energy_limit' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,12 @@
+/home/claude/p3gq/controls/W3_forward_blind.lean:35:107: error: unsolved goals
+p : N
+a b d : F
+⊢ S p
+      ((𝟙 + -(m * ofQ (r248CEnergy o TreeN.two))) * a +
+        -(m * ofQ (r248CEnergy o TreeN.two) * ofQ (r248CEnergy o TreeN.two) * b))
+      (e p [c₀]) =
+    S p
+      ((𝟙 + -(m * ofQ (r248CEnergy o TreeN.two))) * a +
+        -(m * ofQ (r248CEnergy o TreeN.two) * ofQ (r248CEnergy o TreeN.two) * d))
+      (e p [c₀])
+'LocalStar.Rootless.w3_forward_blind' depends on axioms: [propext, sorryAx, Quot.sound]

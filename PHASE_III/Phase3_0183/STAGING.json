@@ -1,0 +1,19 @@
+{
+  "integration_phases": [
+    "Phase3_0175",
+    "Phase3_0176",
+    "Phase3_0177",
+    "Phase3_0178",
+    "Phase3_0179",
+    "Phase3_0180",
+    "Phase3_0181",
+    "Phase3_0182"
+  ],
+  "new_detached_phases": [
+    "Phase3_0183"
+  ],
+  "integration_named_targets": 333,
+  "new_detached_named_targets": 60,
+  "baseline": "RECOVERY_EVIDENCE/HOST_0175/integration/HOST_BASELINE.json",
+  "status": "Frozen canonical release 0174; host integrated through 0181 and isolated 0182. 0183 detached. Pending actual graph union through 0181; no registry promotion."
+}

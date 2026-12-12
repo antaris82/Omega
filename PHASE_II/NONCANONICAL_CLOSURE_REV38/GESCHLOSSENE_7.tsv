@@ -1,0 +1,8 @@
+kopfklasse	status	vorkommen_gesamt	konkreter_auftrag
+LE.le	KOPF_KONTEXTABHAENGIG_EINZELFALL	708	Geschlossene Vorkommen sind elementare Zahlfakten (z.B. 𝟘 < natCast 2): beweisen und Hypothese entfernen; Kopf kanonisch
+LT.lt	KOPF_KONTEXTABHAENGIG_EINZELFALL	980	Geschlossene Vorkommen sind elementare Zahlfakten (z.B. 𝟘 < natCast 2): beweisen und Hypothese entfernen; Kopf kanonisch
+Not	KOPF_KONTEXTABHAENGIG_EINZELFALL	265	Geschlossene Vorkommen ¬LPO / ¬UnrestrictedCompleteness: negative Prinzipannahmen, Vorkommen als nicht_kanonisch markieren; Kopf kanonisch
+Topology.Compact	KOPF_KONTEXTABHAENGIG_EINZELFALL	5	Geschlossene Vorkommen als nicht_kanonisch (Fan-Prinzip-Familie) markieren; Kopf selbst kanonisch
+∀→Exists	KOPF_KONTEXTABHAENGIG_EINZELFALL	119	TOField.exists_modulus_of_choice#2 ist Inline-ChoiceNN (auf TreeR.ChoiceNN umstellen, nicht_kanonisch); omegaFiniteFreeResponse_exists_of_conditional_split#0 durch omegaFiniteFreeResponse_splitStep entlasten
+∀→LocalStar.PLie.b12bUpperTenEq	KOPF_KONTEXTABHAENGIG_EINZELFALL	2	Geschlossene ∀G-Aussage über Op four: Beweis versuchen (endliche Algebra); gelingt er, Hypothese entfernen
+∀→Nonempty	KOPF_KONTEXTABHAENGIG_EINZELFALL	3	Vorkommen in omegaUniversalBoundedCutCertificate_implies_LPO ist das untersuchte Universalprinzip (No-go-Satz): Vorkommen nicht_kanonisch

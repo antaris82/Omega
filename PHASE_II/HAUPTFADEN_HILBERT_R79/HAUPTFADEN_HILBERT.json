@@ -1,0 +1,38 @@
+{
+  "id": "H-HILBERT",
+  "kind": "hauptfaden",
+  "revision": "3.0138",
+  "title": "Hilbertraum – konstruktiver benannter Haar-Energieträger",
+  "scope": "Full 3.0004 host graph plus scoped integrations through host 3.0137; no candidate edges.",
+  "current_kernel_graph": "CURRENT_KERNEL/graph.tsv",
+  "kernel_graph_provenance": "CURRENT_KERNEL/PROVENANCE.json",
+  "source_import_graph": "R218_SOURCE_CURRENT/R218_ALL_MODULE_IMPORTS.tsv",
+  "current_source_declarations": "R218_SOURCE_CURRENT/R218_CONSOLIDATED_SOURCE_DECLARATIONS.tsv",
+  "host_axiom_evidence": "R218_SOURCE_CURRENT/R218_ALL_AVAILABLE_HOST_AXIOMS.tsv",
+  "p55_target": "LocalStar.Rootless.r96E_P55",
+  "p55_status": "HOST_CHECKED_R218_P55_CLOSED_633_JOBS_41_AXIOMS",
+  "current_kernel_decl_count": 33506,
+  "current_kernel_cone_P55_decl_count": 3234,
+  "recorded_boundaries": "GRENZEN_UND_VORAUSSETZUNGEN.tsv",
+  "limits": [
+    "Kernel T/V dependency does not by itself entail mathematical semantic identification.",
+    "R218 targeted build is host-verified; full release checks not performed.",
+    "Represented Bishop completeness does not imply unrestricted quotient sequence completeness."
+  ],
+  "editorial_gate": "NOT_READY",
+  "kernel_T_edges": 361885,
+  "kernel_V_edges": 767502,
+  "p55_internal_cone": 3016,
+  "p55_external_boundary_names": 218,
+  "proof_witness_file": "CURRENT_KERNEL/P55_V_PROOF_WITNESSES.json",
+  "isolated_research_status": "3.0144: 27 isolated without patch; 3.0143: 31 promoted; 3.0145: UNCOMPILED candidates",
+  "historical_R220_kernel_graph": {
+    "scope": "CNNA R218 host verified; actual Lean T/V graph; does not claim full release",
+    "current_kernel_decl_count": 26743,
+    "current_kernel_cone_P55_decl_count": 3238,
+    "kernel_T_edges": 266397,
+    "kernel_V_edges": 556121,
+    "p55_internal_cone": 3016,
+    "p55_external_boundary_names": 222
+  }
+}

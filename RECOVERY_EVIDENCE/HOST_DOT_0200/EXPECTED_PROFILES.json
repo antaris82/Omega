@@ -1,0 +1,631 @@
+{
+  "CNNA.FoilClassical.actual_chord_calibration": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "evidence": "FOIL_CHORD_CLOCK_VALIDATION.log"
+  },
+  "CNNA.FoilClassical.actual_chord_clock_limit": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "evidence": "FOIL_CHORD_CLOCK_VALIDATION.log"
+  },
+  "CNNA.FoilClassical.adjacent_continuous_flow": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "evidence": "CNNA_0199R_0200_Energy_Readout_and_Replay.zip!evidence/port-optional.log"
+  },
+  "CNNA.FoilClassical.adjacent_gain_nonzero": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "evidence": "CNNA_0199R_0200_Energy_Readout_and_Replay.zip!evidence/port-energy-optional.log"
+  },
+  "CNNA.FoilClassical.adjacent_lambda_value": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "evidence": "CNNA_0199R_0200_Energy_Readout_and_Replay.zip!evidence/port-optional.log"
+  },
+  "CNNA.FoilClassical.adjacent_rotation_value": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "evidence": "CNNA_0199R_0200_Energy_Readout_and_Replay.zip!evidence/port-optional.log"
+  },
+  "CNNA.FoilClassical.angle_variations_floor": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "evidence": "CNNA_0199R_0200_Energy_Readout_and_Replay.zip!evidence/port-optional.log"
+  },
+  "CNNA.FoilClassical.angle_variations_iff": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "evidence": "CNNA_0199R_0200_Energy_Readout_and_Replay.zip!evidence/port-optional.log"
+  },
+  "CNNA.FoilClassical.base_read_derivative_limit": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "evidence": "FOIL_REGIONAL_VALIDATION.log"
+  },
+  "CNNA.FoilClassical.base_read_double": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "evidence": "FOIL_REGIONAL_VALIDATION.log"
+  },
+  "CNNA.FoilClassical.base_read_exact": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "evidence": "FOIL_REGIONAL_VALIDATION.log"
+  },
+  "CNNA.FoilClassical.base_read_noise_bound": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "evidence": "FOIL_REGIONAL_VALIDATION.log"
+  },
+  "CNNA.FoilClassical.base_read_pair_injective": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "evidence": "FOIL_REGIONAL_VALIDATION.log"
+  },
+  "CNNA.FoilClassical.base_read_power_sign_blind": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "evidence": "FOIL_REGIONAL_VALIDATION.log"
+  },
+  "CNNA.FoilClassical.base_read_rate": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "evidence": "FOIL_REGIONAL_VALIDATION.log"
+  },
+  "CNNA.FoilClassical.base_read_zero_step": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "evidence": "FOIL_REGIONAL_VALIDATION.log"
+  },
+  "CNNA.FoilClassical.bounded_time_angle_certificate": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "evidence": "FOIL_CHORD_CLOCK_VALIDATION.log"
+  },
+  "CNNA.FoilClassical.chart_value_distance": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "evidence": "CNNA_0199R_0200_Energy_Readout_and_Replay.zip!evidence/port-optional.log"
+  },
+  "CNNA.FoilClassical.chord_angle_ratio": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "evidence": "FOIL_CHORD_CLOCK_VALIDATION.log"
+  },
+  "CNNA.FoilClassical.chord_clock_bracket": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "evidence": "FOIL_CHORD_CLOCK_VALIDATION.log"
+  },
+  "CNNA.FoilClassical.chord_clock_error": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "evidence": "FOIL_CHORD_CLOCK_VALIDATION.log"
+  },
+  "CNNA.FoilClassical.chord_clock_flow": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "evidence": "FOIL_CHORD_CLOCK_VALIDATION.log"
+  },
+  "CNNA.FoilClassical.chord_norm": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "evidence": "FOIL_CHORD_CLOCK_VALIDATION.log"
+  },
+  "CNNA.FoilClassical.chord_scaled": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "evidence": "FOIL_CHORD_CLOCK_VALIDATION.log"
+  },
+  "CNNA.FoilClassical.complementary_quarter_tap_limit": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "evidence": "CNNA_0199R_0200_Energy_Readout_and_Replay.zip!evidence/port-energy-optional.log"
+  },
+  "CNNA.FoilClassical.delayed_phase_gain_limit": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "evidence": "FoilEnergyConditioning_VALIDATION.log"
+  },
+  "CNNA.FoilClassical.delayed_rotation_norm": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "evidence": "CNNA_0199R_0200_Energy_Readout_and_Replay.zip!evidence/port-energy-optional.log"
+  },
+  "CNNA.FoilClassical.delayed_tap": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "evidence": "CNNA_0199R_0200_Energy_Readout_and_Replay.zip!evidence/port-energy-optional.log"
+  },
+  "CNNA.FoilClassical.delays_limit": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "evidence": "FoilEnergyConditioning_VALIDATION.log"
+  },
+  "CNNA.FoilClassical.doubled_real_imag": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "evidence": "FOIL_REGIONAL_VALIDATION.log"
+  },
+  "CNNA.FoilClassical.equal_taps_equal_projective": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "evidence": "CNNA_0199R_0200_Energy_Readout_and_Replay.zip!evidence/port-energy-optional.log"
+  },
+  "CNNA.FoilClassical.finite_delays_phase_bound": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "evidence": "FoilEnergyConditioning_VALIDATION.log"
+  },
+  "CNNA.FoilClassical.first_three_taps_projective_fibre": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "evidence": "CNNA_0199R_0200_Energy_Readout_and_Replay.zip!evidence/port-energy-optional.log"
+  },
+  "CNNA.FoilClassical.full_trace_any_decoder_lower_bound": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "evidence": "FoilEnergyConditioning_VALIDATION.log"
+  },
+  "CNNA.FoilClassical.initial_tap": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "evidence": "CNNA_0199R_0200_Energy_Readout_and_Replay.zip!evidence/port-energy-optional.log"
+  },
+  "CNNA.FoilClassical.limitFlow_comp": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "evidence": "CNNA_0199R_0200_Energy_Readout_and_Replay.zip!evidence/port-optional.log"
+  },
+  "CNNA.FoilClassical.limitFlow_continuous": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "evidence": "CNNA_0199R_0200_Energy_Readout_and_Replay.zip!evidence/port-optional.log"
+  },
+  "CNNA.FoilClassical.limitFlow_orientation": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "evidence": "CNNA_0199R_0200_Energy_Readout_and_Replay.zip!evidence/port-optional.log"
+  },
+  "CNNA.FoilClassical.limitFlow_zero": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "evidence": "CNNA_0199R_0200_Energy_Readout_and_Replay.zip!evidence/port-optional.log"
+  },
+  "CNNA.FoilClassical.native_continuous_flow": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "evidence": "CNNA_0199R_0200_Energy_Readout_and_Replay.zip!evidence/port-optional.log"
+  },
+  "CNNA.FoilClassical.native_winkel_equivalence": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "evidence": "CNNA_0199R_0200_Energy_Readout_and_Replay.zip!evidence/port-optional.log"
+  },
+  "CNNA.FoilClassical.native_winkel_equivalence_read": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "evidence": "CNNA_0199R_0200_Energy_Readout_and_Replay.zip!evidence/port-optional.log"
+  },
+  "CNNA.FoilClassical.observed_exact": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "evidence": "CNNA_0199R_0200_Energy_Readout_and_Replay.zip!evidence/port-optional.log"
+  },
+  "CNNA.FoilClassical.opposite_phase_noise_overlap": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "evidence": "FOIL_REGIONAL_VALIDATION.log"
+  },
+  "CNNA.FoilClassical.paired_tap_phase_noise": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "evidence": "CNNA_0199R_0200_Energy_Readout_and_Replay.zip!evidence/port-energy-optional.log"
+  },
+  "CNNA.FoilClassical.phase_det_limit_value": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "evidence": "FoilEnergyConditioning_VALIDATION.log"
+  },
+  "CNNA.FoilClassical.phase_estimate_exact": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "evidence": "FoilEnergyConditioning_VALIDATION.log"
+  },
+  "CNNA.FoilClassical.phase_estimate_noisy": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "evidence": "FoilEnergyConditioning_VALIDATION.log"
+  },
+  "CNNA.FoilClassical.phase_gain_limit_value": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "evidence": "FoilEnergyConditioning_VALIDATION.log"
+  },
+  "CNNA.FoilClassical.projective_circle": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "evidence": "CNNA_0199R_0200_Energy_Readout_and_Replay.zip!evidence/port-energy-optional.log"
+  },
+  "CNNA.FoilClassical.projective_coordinates_fibre": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "evidence": "CNNA_0199R_0200_Energy_Readout_and_Replay.zip!evidence/port-energy-optional.log"
+  },
+  "CNNA.FoilClassical.quarter_gain_eventually": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "evidence": "CNNA_0199R_0200_Energy_Readout_and_Replay.zip!evidence/port-energy-optional.log"
+  },
+  "CNNA.FoilClassical.quarter_read_noise": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "evidence": "CNNA_0199R_0200_Energy_Readout_and_Replay.zip!evidence/port-energy-optional.log"
+  },
+  "CNNA.FoilClassical.quarter_tap_limit": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "evidence": "CNNA_0199R_0200_Energy_Readout_and_Replay.zip!evidence/port-energy-optional.log"
+  },
+  "CNNA.FoilClassical.sturm_sine": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "evidence": "CNNA_0199R_0200_Energy_Readout_and_Replay.zip!evidence/port-optional.log"
+  },
+  "CNNA.FoilClassical.tap_is_native": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "evidence": "CNNA_0199R_0200_Energy_Readout_and_Replay.zip!evidence/port-energy-optional.log"
+  },
+  "CNNA.FoilClassical.tap_limit": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "evidence": "CNNA_0199R_0200_Energy_Readout_and_Replay.zip!evidence/port-energy-optional.log"
+  },
+  "CNNA.FoilClassical.three_finite_taps": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "evidence": "CNNA_0199R_0200_Energy_Readout_and_Replay.zip!evidence/port-energy-optional.log"
+  },
+  "CNNA.FoilClassical.three_tap_any_decoder_lower_bound": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "evidence": "FoilEnergyConditioning_VALIDATION.log"
+  },
+  "CNNA.FoilClassical.three_taps_without_total": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "evidence": "CNNA_0199R_0200_Energy_Readout_and_Replay.zip!evidence/port-energy-optional.log"
+  },
+  "CNNA.FoilClassical.transported_energy_limit": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "evidence": "CNNA_0199R_0200_Energy_Readout_and_Replay.zip!evidence/port-optional.log"
+  },
+  "CNNA.FoilClassical.transported_eq": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "evidence": "CNNA_0199R_0200_Energy_Readout_and_Replay.zip!evidence/port-optional.log"
+  },
+  "CNNA.FoilClassical.two_taps_projective_fibre": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "evidence": "CNNA_0199R_0200_Energy_Readout_and_Replay.zip!evidence/port-energy-optional.log"
+  },
+  "CNNA.FoilClassical.unknown_total_two_limit_taps_fail": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "evidence": "CNNA_0199R_0200_Energy_Readout_and_Replay.zip!evidence/port-energy-optional.log"
+  },
+  "LocalStar.Rootless.ff_foil_adjacent_actual_iterate": {
+    "axioms": [
+      "Quot.sound",
+      "propext"
+    ],
+    "evidence": "CNNA_0199R_0200_Energy_Readout_and_Replay.zip!evidence/port-native.log"
+  },
+  "LocalStar.Rootless.ff_foil_adjacent_actual_read": {
+    "axioms": [
+      "Quot.sound",
+      "propext"
+    ],
+    "evidence": "CNNA_0199R_0200_Energy_Readout_and_Replay.zip!evidence/port-native.log"
+  },
+  "LocalStar.Rootless.ff_foil_adjacent_green_clock_one": {
+    "axioms": [
+      "Quot.sound",
+      "propext"
+    ],
+    "evidence": "FOIL_CHORD_CLOCK_VALIDATION.log"
+  },
+  "LocalStar.Rootless.ff_foil_adjacent_native_lambda": {
+    "axioms": [
+      "Quot.sound"
+    ],
+    "evidence": "CNNA_0199R_0200_Energy_Readout_and_Replay.zip!evidence/port-native.log"
+  },
+  "LocalStar.Rootless.ff_foil_adjacent_root_clock_one": {
+    "axioms": [
+      "propext"
+    ],
+    "evidence": "FOIL_CHORD_CLOCK_VALIDATION.log"
+  },
+  "LocalStar.Rootless.ff_foil_base_cut_iterate_read": {
+    "axioms": [
+      "Quot.sound",
+      "propext"
+    ],
+    "evidence": "FOIL_REGIONAL_VALIDATION.log"
+  },
+  "LocalStar.Rootless.ff_foil_base_cut_on_chart": {
+    "axioms": [
+      "Quot.sound",
+      "propext"
+    ],
+    "evidence": "FOIL_REGIONAL_VALIDATION.log"
+  },
+  "LocalStar.Rootless.ff_foil_base_cut_transport": {
+    "axioms": [
+      "Quot.sound",
+      "propext"
+    ],
+    "evidence": "FOIL_REGIONAL_VALIDATION.log"
+  },
+  "LocalStar.Rootless.ff_foil_cut_coherent_mirror_energy": {
+    "axioms": [
+      "Quot.sound",
+      "propext"
+    ],
+    "evidence": "FoilCutBackAction_validation.txt"
+  },
+  "LocalStar.Rootless.ff_foil_cut_coherent_recombine": {
+    "axioms": [
+      "Quot.sound",
+      "propext"
+    ],
+    "evidence": "FoilCutBackAction_validation.txt"
+  },
+  "LocalStar.Rootless.ff_foil_cut_mirror_all_labeled_even": {
+    "axioms": [
+      "Quot.sound",
+      "propext"
+    ],
+    "evidence": "FoilCutBackAction_validation.txt"
+  },
+  "LocalStar.Rootless.ff_foil_cut_mirror_labeled_energy": {
+    "axioms": [
+      "Quot.sound",
+      "propext"
+    ],
+    "evidence": "FoilCutBackAction_validation.txt"
+  },
+  "LocalStar.Rootless.ff_foil_cut_mirror_residual": {
+    "axioms": [
+      "Quot.sound",
+      "propext"
+    ],
+    "evidence": "FoilCutBackAction_validation.txt"
+  },
+  "LocalStar.Rootless.ff_foil_cut_mirror_visible": {
+    "axioms": [
+      "Quot.sound",
+      "propext"
+    ],
+    "evidence": "FoilCutBackAction_validation.txt"
+  },
+  "LocalStar.Rootless.ff_foil_cut_residual_chart": {
+    "axioms": [
+      "Quot.sound",
+      "propext"
+    ],
+    "evidence": "FoilCutBackAction_validation.txt"
+  },
+  "LocalStar.Rootless.ff_foil_energy_tap_expanded": {
+    "axioms": [
+      "Quot.sound",
+      "propext"
+    ],
+    "evidence": "CNNA_0199R_0200_Energy_Readout_and_Replay.zip!evidence/port-energy-native.log"
+  },
+  "LocalStar.Rootless.ff_foil_energy_tap_zero": {
+    "axioms": [
+      "Quot.sound",
+      "propext"
+    ],
+    "evidence": "CNNA_0199R_0200_Energy_Readout_and_Replay.zip!evidence/port-energy-native.log"
+  }
+}

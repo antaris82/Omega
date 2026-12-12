@@ -1,0 +1,8 @@
+{
+  "historical_path": "PHASE_II/CONVERGENCE_AUDIT_REV39/G768NonvacuityCandidates.lean",
+  "historical_sha256": "3489cb9fef4aff802b7f43f5bc50bf35d89685d8530f5502553ad8efea55bb0c",
+  "migrated_path": "PHASE_III/Phase3_0197/G768NonvacuityCandidates.lean",
+  "migrated_sha256": "bd1677185cdd74b26241f0cde3cab0740c3a267c7e2c4b8a6791ecb964e3f5c4",
+  "status": "isolated host guard PASS; registration prepared; historical source not active",
+  "historical_bytes": "PHASE_II/CONVERGENCE_AUDIT_REV39/G768NonvacuityCandidates.lean.historical.txt"
+}

@@ -1,0 +1,12 @@
+PHASE_III/Phase3_0154/ExteriorEndToEnd.lean:41:8: error: Tactic `rewrite` failed: Did not find an occurrence of the pattern
+  List.foldl ?m.12 ?m.14 (List.map ?m.11 ?m.13)
+in the target expression
+  p3psWord o (List.map (p3exCut o) CNNAExterior.descent) (e o []) = e o [c₀]
+
+o : N
+⊢ p3psWord o (List.map (p3exCut o) CNNAExterior.descent) (e o []) = e o [c₀]
+'LocalStar.Rootless.ff_actual_descent' depends on axioms: [propext, Quot.sound]
+'LocalStar.Rootless.ff_actual_sibling' depends on axioms: [propext, Quot.sound]
+'LocalStar.Rootless.ff_descent_cuts' depends on axioms: [propext, sorryAx, Quot.sound]
+'LocalStar.Rootless.ff_relay_exact' depends on axioms: [propext, sorryAx, Quot.sound]
+'LocalStar.Rootless.ff_relay_length' does not depend on any axioms

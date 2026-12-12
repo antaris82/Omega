@@ -1,0 +1,11 @@
+primitive_R1_is_antiautomorphism: 32 exact checks
+all_primitive_marked_actions: 32 exact checks
+one_probe_has_four_distinct_reads: 1 exact checks
+visible_commutator_is_identity: 4 exact checks
+left_commutator_is_minus_identity: 4 exact checks
+window_two_disjoint_remainders: 276 exact checks
+window_translate: 2484 exact checks
+four_track_odd_cycle_commutes_with_spin: 1152 exact checks
+truncated_center_diagonal_check: 1152 exact checks
+return_dirichlet_truncation_s2: 96 exact checks
+PASS 5233 exact finite controls; not a kernel or infinite-carrier proof.

@@ -1,0 +1,26 @@
+PASS analyzer_transient_bound: 1568
+PASS count_rate_certificate: 3136
+PASS finite_analyzer: 196
+PASS independent_count: 22504
+PASS low_intensity_count_error: 240
+PASS memoryless_threshold_counterexample: 1
+PASS overload_capacity_obstruction: 1
+PASS port_balance: 12250
+PASS priority_changes_finite_counts: 1
+PASS router_isometry: 16
+PASS router_two_records: 225
+PASS serial_balance: 22504
+PASS serial_residual: 22504
+PASS steady_output: 196
+PASS strict_low_intensity_residual: 120
+PASS summable_excess: 1568
+TOTAL 87030
+EXAMPLE 1/2 1/4 N 16 counts [4, 0] rates ['1/4', '0']
+EXAMPLE 1/2 1/4 N 64 counts [16, 3] rates ['1/4', '3/64']
+EXAMPLE 1/2 1/4 N 256 counts [64, 15] rates ['1/4', '15/256']
+EXAMPLE 3/5 4/5 N 16 counts [5, 6] rates ['5/16', '3/8']
+EXAMPLE 3/5 4/5 N 64 counts [22, 36] rates ['11/32', '9/16']
+EXAMPLE 3/5 4/5 N 256 counts [91, 159] rates ['91/256', '159/256']
+EXAMPLE 0 1/2 N 16 counts [0, 5] rates ['0', '5/16']
+EXAMPLE 0 1/2 N 64 counts [0, 17] rates ['0', '17/64']
+EXAMPLE 0 1/2 N 256 counts [0, 65] rates ['0', '65/256']

@@ -1,0 +1,6 @@
+/home/claude/p3gw/controls/W1_selected_wrong_slot.lean:11:110: error: unsolved goals
+p : N
+g : FFLateralSite
+c : Child (r248Arity g.arity)
+hc : c.idx ≠ g.out.idx
+⊢ ffLateralOut p g (s o) = ffLateralOut p g (s (s o))

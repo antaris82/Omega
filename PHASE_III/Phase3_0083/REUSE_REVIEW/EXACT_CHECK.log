@@ -1,0 +1,2 @@
+Independent bridge83 replay: PASS bridge83: 12638 (rc=0)
+PASS {'finite_root_shunt': 235, 'oriented_mode_pair': 6200, 'frontier_trace': 960} total 7395

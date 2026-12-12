@@ -1,0 +1,12 @@
+Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)
+'LocalStar.Rootless.ff_foil_adjacent_root_clock_one' depends on axioms: [propext]
+'LocalStar.Rootless.ff_foil_adjacent_green_clock_one' depends on axioms: [propext, Quot.sound]
+'CNNA.FoilClassical.chord_norm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CNNA.FoilClassical.chord_scaled' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CNNA.FoilClassical.chord_clock_bracket' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CNNA.FoilClassical.chord_angle_ratio' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CNNA.FoilClassical.chord_clock_error' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CNNA.FoilClassical.chord_clock_flow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CNNA.FoilClassical.actual_chord_calibration' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CNNA.FoilClassical.actual_chord_clock_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CNNA.FoilClassical.bounded_time_angle_certificate' depends on axioms: [propext, Classical.choice, Quot.sound]

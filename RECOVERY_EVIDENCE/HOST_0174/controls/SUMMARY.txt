@@ -1,0 +1,7 @@
+W1 ff_dtn_adjacent_wedge_pair with c and c+1 swapped on the right side: rejected (unsolved goals).
+W2 ff_paired_limits_commute with second limit false -> true: rejected (apply failed to unify).
+W3 ff_complex_no_cut_local with hJ J(J o_0) = +o_0: heartbeat timeout (resource abort; neither PASS nor rejection).
+W4 GenesisHaarExteriorReturn ffOutsideEcho 3/4 -> 1/2: rejected (kproduct type mismatch).
+C1 Classical.em probe appended to GenesisParallelCommutation: compiles, Classical.choice reported -> audit fails.
+P2 unchanged GenesisParallelCommutation: clean, 2 x [propext, Quot.sound].
+Compiled against the fresh integration with the delta oleans on LEAN_PATH. Rejection of a mutant is not a refutation.

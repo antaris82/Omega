@@ -1,0 +1,8 @@
+/tmp/p3gi_ctl/M1.lean:252:2: error: Tactic `decide` proved that the proposition
+  𝟙 * inv (𝟙 + (𝟙 + 𝟙)) ≤ ffqSevenTwelfths * ffqSevenTwelfths
+is false
+'LocalStar.Rootless.ffq_scalar' depends on axioms: [propext, Quot.sound]
+'LocalStar.Rootless.ffq_quotient_bound_core' depends on axioms: [propext, Quot.sound]
+'LocalStar.Rootless.ffq_r249_lambda_le_third' depends on axioms: [propext, Quot.sound]
+'LocalStar.Rootless.ffq_third_le_sq' depends on axioms: [sorryAx, Quot.sound]
+'LocalStar.Rootless.ff_r249_quotient_five_twelfths' depends on axioms: [propext, sorryAx, Quot.sound]

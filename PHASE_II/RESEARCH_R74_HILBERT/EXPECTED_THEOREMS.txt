@@ -1,0 +1,5 @@
+LocalStar.Rootless.r74_trace_eq_iff_stage_eq
+LocalStar.Rootless.r74_trace_eq_implies_projection_eq
+LocalStar.Rootless.r74_trace_injective_on_projection_fixed
+LocalStar.Rootless.r74_all_traces_eq_iff_all_stages_eq
+LocalStar.Rootless.r74_all_traces_eq_implies_all_projections_eq

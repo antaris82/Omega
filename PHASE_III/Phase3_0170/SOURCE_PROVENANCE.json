@@ -1,0 +1,10 @@
+{
+  "upstream": {
+    "GenesisReadyEnergy.lean": "345b2ef3f4dbcaf83bad2b094fc2e56d72c34afc2f96772a2fe678e2ee188b4d"
+  },
+  "native": {
+    "GenesisReadyEnergy.lean": "345b2ef3f4dbcaf83bad2b094fc2e56d72c34afc2f96772a2fe678e2ee188b4d",
+    "GenesisJointComposition.lean": "1066e61e59388edc2753acb2ad89faf311858b6b51a72630adf95718b5281915"
+  },
+  "status": "Dot ReadyEnergy byte-identical; six external isolated profiles. Twelve new composition candidates not elaborated."
+}

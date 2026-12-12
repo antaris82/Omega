@@ -1,0 +1,176 @@
+{
+  "scope": "Source-linked semantic research branch, not newly asserted T/V relationships",
+  "anchors": [
+    {
+      "declaration": "LocalStar.Info.Factors",
+      "module": "LocalStar.InformationFibers",
+      "path": "LocalStars/Information/LocalStar/InformationFibers.lean",
+      "line": 120,
+      "source_sha256": "d8eef94f25321ae2cd8975d18bef0c821b1538d5ab7537f9dd7989797553da7c",
+      "status": "PRODUCTIVE_GRAPH"
+    },
+    {
+      "declaration": "LocalStar.Info.factors_iff_quot",
+      "module": "LocalStar.InformationFibers",
+      "path": "LocalStars/Information/LocalStar/InformationFibers.lean",
+      "line": 134,
+      "source_sha256": "d8eef94f25321ae2cd8975d18bef0c821b1538d5ab7537f9dd7989797553da7c",
+      "status": "PRODUCTIVE_GRAPH"
+    },
+    {
+      "declaration": "LocalStar.Info.Collision",
+      "module": "LocalStar.InformationFibers",
+      "path": "LocalStars/Information/LocalStar/InformationFibers.lean",
+      "line": 174,
+      "source_sha256": "d8eef94f25321ae2cd8975d18bef0c821b1538d5ab7537f9dd7989797553da7c",
+      "status": "PRODUCTIVE_GRAPH"
+    },
+    {
+      "declaration": "LocalStar.Rootless.omegaQuadratic_stationary_zero",
+      "module": "Rootless_Global.G73MinimalOrthogonality",
+      "path": "GlobalOmega/FreeResponse/Rootless_Global/G73MinimalOrthogonality.lean",
+      "line": 9,
+      "source_sha256": "5d717741ef0340f6da73d8daafd9ba7a667d9918829b3bf5aaafbc52cc0c6df8",
+      "status": "PRODUCTIVE_GRAPH"
+    },
+    {
+      "declaration": "LocalStar.Rootless.omegaTwoContextFirst",
+      "module": "Rootless_Global.G251TwoContextProjectionAlgebra",
+      "path": "GlobalOmega/FreeResponse/Rootless_Global/G251TwoContextProjectionAlgebra.lean",
+      "line": 16,
+      "source_sha256": "d734948b2e5a2bebdd0224719e1be6214fc1ed970641d720002cef7c1339eaa3",
+      "status": "PRODUCTIVE_GRAPH"
+    },
+    {
+      "declaration": "LocalStar.Rootless.omegaTwoContextDiagonal",
+      "module": "Rootless_Global.G251TwoContextProjectionAlgebra",
+      "path": "GlobalOmega/FreeResponse/Rootless_Global/G251TwoContextProjectionAlgebra.lean",
+      "line": 20,
+      "source_sha256": "d734948b2e5a2bebdd0224719e1be6214fc1ed970641d720002cef7c1339eaa3",
+      "status": "PRODUCTIVE_GRAPH"
+    },
+    {
+      "declaration": "LocalStar.Rootless.omegaTwoContext_order_sensitive",
+      "module": "Rootless_Global.G251TwoContextProjectionAlgebra",
+      "path": "GlobalOmega/FreeResponse/Rootless_Global/G251TwoContextProjectionAlgebra.lean",
+      "line": 93,
+      "source_sha256": "d734948b2e5a2bebdd0224719e1be6214fc1ed970641d720002cef7c1339eaa3",
+      "status": "PRODUCTIVE_GRAPH"
+    },
+    {
+      "declaration": "LocalStar.Rootless.omegaTwoContext_history_order_witness",
+      "module": "Rootless_Global.G252ObservationHistoryInformationLoss",
+      "path": "GlobalOmega/FreeResponse/Rootless_Global/G252ObservationHistoryInformationLoss.lean",
+      "line": 25,
+      "source_sha256": "fbe6da94340fe73b530f8e488627bd39ed276a9440f96f861324fe94f479b1e9",
+      "status": "PRODUCTIVE_GRAPH"
+    },
+    {
+      "declaration": "LocalStar.Rootless.p3cr_adaptive_green_balance",
+      "module": "Phase3_0094.AdaptiveGreenBudget",
+      "path": "PHASE_III/Phase3_0094/AdaptiveGreenBudget.lean",
+      "line": 45,
+      "source_sha256": "4109edeb7d7ff505663412419bb6801d0ff1ea9817d711ef5edd453aca50f439",
+      "status": "PRODUCTIVE_GRAPH"
+    },
+    {
+      "declaration": "LocalStar.Rootless.p3ct_core_step_point_energy",
+      "module": "Phase3_0096.WaveCoreRead",
+      "path": "PHASE_III/Phase3_0096/WaveCoreRead.lean",
+      "line": 36,
+      "source_sha256": "fdfd8395148ab2ca5152f6188f9f0645d9ce5227b0ff014ce46437412e8f6c99",
+      "status": "PRODUCTIVE_GRAPH"
+    },
+    {
+      "declaration": "LocalStar.Rootless.r184MeanFree_norm_le_energy",
+      "module": "Rootless_Global.G704HaarPointFormBound",
+      "path": "Interfaces/LocalGlobalBridge/Rootless_Global/G704HaarPointFormBound.lean",
+      "line": 28,
+      "source_sha256": "d227b70891ca597b8abe8100214cba93e976a06ba53b7d9ecd994a2690b100e8",
+      "status": "PRODUCTIVE_GRAPH"
+    },
+    {
+      "declaration": "LocalStar.Rootless.omegaHaarWeightedForm",
+      "module": "Rootless_Global.G423WeightedHaarFiniteForm",
+      "path": "Interfaces/LocalGlobalBridge/Rootless_Global/G423WeightedHaarFiniteForm.lean",
+      "line": 83,
+      "source_sha256": "01ca2d70789b9af248a26505966b562c8c7ce006f3e896e24d619ac6ea6bb1c8",
+      "status": "PRODUCTIVE_GRAPH"
+    },
+    {
+      "declaration": "LocalStar.Rootless.omegaHaarFormNorm",
+      "module": "Rootless_Global.G455HaarFormDomain",
+      "path": "Interfaces/LocalGlobalBridge/Rootless_Global/G455HaarFormDomain.lean",
+      "line": 59,
+      "source_sha256": "cb31c4d2b76a1ac4f02d3d14fc759b44c8e612826f906c1b15ed2cd1fcf98d80",
+      "status": "PRODUCTIVE_GRAPH"
+    },
+    {
+      "declaration": "LocalStar.Rootless.omegaHaarFormDepthCutMC",
+      "module": "Rootless_Global.G471HaarFormDepthProjection",
+      "path": "Interfaces/LocalGlobalBridge/Rootless_Global/G471HaarFormDepthProjection.lean",
+      "line": 60,
+      "source_sha256": "7e8d54b9a9e69351d671cdaeed931a20980b76cb83218feb25cb9f9a5e860cc4",
+      "status": "PRODUCTIVE_GRAPH"
+    },
+    {
+      "declaration": "LocalStar.Rootless.cnnaWaveMode_symplectic",
+      "module": "Phase3_0092.WaveCore",
+      "path": "PHASE_III/Phase3_0092/WaveCore.lean",
+      "line": 107,
+      "source_sha256": "a8a9ad9b4fadf59c643268eec444a6e0e18775992bc9f92be32465e9204b591c",
+      "status": "PRODUCTIVE_GRAPH"
+    },
+    {
+      "declaration": "LocalStar.Rootless.omegaFiniteDirichletLeast_iff_orthogonal",
+      "module": "Rootless_Global.G73MinimalOrthogonality",
+      "path": "GlobalOmega/FreeResponse/Rootless_Global/G73MinimalOrthogonality.lean",
+      "line": 83,
+      "source_sha256": "5d717741ef0340f6da73d8daafd9ba7a667d9918829b3bf5aaafbc52cc0c6df8",
+      "status": "PRODUCTIVE_GRAPH"
+    }
+  ],
+  "unresolved_names": [],
+  "branch": {
+    "id": "H-CONTINUUM/VARIATION-INFORMATION",
+    "status": "ACTIVE_SOURCE_LINKED_RESEARCH_NOT_A_KERNEL_THEOREM",
+    "related_existing_threads": [
+      "T13",
+      "T15",
+      "T19",
+      "T24",
+      "T27",
+      "T29",
+      "T30",
+      "T34",
+      "T35",
+      "T43",
+      "T50",
+      "T52",
+      "T54",
+      "T57",
+      "T61",
+      "T66",
+      "T69"
+    ],
+    "findings": "PHASE_III/Phase3_0098/RESEARCH_FINDINGS.md",
+    "candidate_index": "PHASE_III/Phase3_0098/CANDIDATE_INDEX.tsv",
+    "questions": [
+      "Which variational functions reproduce the actual response dynamics?",
+      "Which information functionals follow from exact finite energy or cell-mass decomposition?",
+      "When do actual context projections cause contraction, and which invariants obstruct entropy production?"
+    ],
+    "obstructions": [
+      "Fixed depth energy shares invariant under current wave dynamics.",
+      "Scaled recursive Green gain not yet full unscaled HS identification.",
+      "Frozen root not the zero-rate free particle.",
+      "Selected projection cycles need not have monotone entropy."
+    ],
+    "remaining": [
+      "Actual weighted action telescope and root constraint",
+      "Actual context projection transfer and effective dynamics",
+      "Product MC extension and time limit",
+      "Full adaptive HS identification"
+    ]
+  }
+}

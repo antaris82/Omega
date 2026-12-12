@@ -1,0 +1,9 @@
+id	task	status
+R64-01	R196 combined kernel build, lake check, 4 release audits	OPEN_HOST
+R64-02	5 R63 public theorem axiom profiles unchanged	HOST_R63_CONFIRMED_RECHECK_R196
+R64-03	1529 module Environment/Binder/T/V export	OPEN_HOST
+R64-04	Energy limit additive closure iff pairwise cross convergence	NEW_UNTESTED_CANDIDATE
+R64-05	Haar-representable image subset, cross/sum limit and direct Cauchy--Schwarz	NEW_UNTESTED_CANDIDATE
+R64-06	Tail-tight -> energy real limit without added completion	OPEN_MATHEMATICS
+R64-07	Square root Norm and unrestricted completeness	OPEN_MATHEMATICS
+R64-08	70 threads curated frontier including 5 new R63 theorems	NOT_READY_EDITORIAL

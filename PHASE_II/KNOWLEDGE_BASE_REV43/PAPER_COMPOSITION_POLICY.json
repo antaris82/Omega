@@ -1,0 +1,25 @@
+{
+  "article_size": "arbitrary subset of threads, complexes or entire project; no default monograph",
+  "compilable_from_reviewed_data": [
+    "selected thread IDs",
+    "discipline/complex membership",
+    "formal definitions and theorem types",
+    "proof and evidence references",
+    "explicit hypotheses",
+    "known negative results",
+    "scope restrictions",
+    "future research pointers"
+  ],
+  "manually_authored": [
+    "abstract",
+    "introduction",
+    "conclusion",
+    "motivation",
+    "novelty assessment",
+    "literature comparison",
+    "exposition of why the results matter"
+  ],
+  "no_automatic_translation_required": true,
+  "schema": "cnna.paper-composition-policy.v1",
+  "source_canonical": "Lean source + environment + reviewed editorial annotations"
+}

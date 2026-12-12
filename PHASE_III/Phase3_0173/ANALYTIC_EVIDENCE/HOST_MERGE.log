@@ -1,0 +1,3 @@
+PASS 0171: archive, review, notebook, 28 exact source and axiom-log bindings
+PASS 0172: archive, review, notebook, 118 exact source and axiom-log bindings
+PASS all 0171 and 0172 duplicate integration exports byte-identical; actual 0170 export {'N': 22, 'T': 349, 'V': 766}; 23 theorem records

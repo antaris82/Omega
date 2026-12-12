@@ -1,0 +1,381 @@
+{
+  "phase": "3.0111",
+  "scope": "H-CONTINUUM extension; source dependencies are not kernel T/V edges",
+  "reuse_modules": [
+    {
+      "module": "Rootless_Global.G685HaarGeneratedResponseAlgebra",
+      "path": "Interfaces/LocalGlobalBridge/Rootless_Global/G685HaarGeneratedResponseAlgebra.lean",
+      "sha256": "cefe082377726036899c61c162fa8946e5fe2e6b46e742b66af93cc5bd84cd17"
+    },
+    {
+      "module": "Rootless_Global.G691HaarResponseAlgebraQuotient",
+      "path": "Interfaces/LocalGlobalBridge/Rootless_Global/G691HaarResponseAlgebraQuotient.lean",
+      "sha256": "c03d489f6ec65d7e2cbe51cb8f5f0a65f5994362f28f25ca8e9b182de007fd56"
+    },
+    {
+      "module": "Rootless_Global.G692HaarResponseAlgebraLinear",
+      "path": "Interfaces/LocalGlobalBridge/Rootless_Global/G692HaarResponseAlgebraLinear.lean",
+      "sha256": "6606d1bc3e64a739cf9d68aa9aa4bf3d7c4b874ccb5c32539040ffc97b676eb3"
+    },
+    {
+      "module": "Rootless_Global.G697HaarResponseCovariantAlgebra",
+      "path": "Interfaces/LocalGlobalBridge/Rootless_Global/G697HaarResponseCovariantAlgebra.lean",
+      "sha256": "85e8103387122bf48f503346eddd6a768a53efa1b6256730814104b980992cda"
+    },
+    {
+      "module": "Rootless_Global.G702HaarResponseRankOne",
+      "path": "Interfaces/LocalGlobalBridge/Rootless_Global/G702HaarResponseRankOne.lean",
+      "sha256": "d7fd332d407dbba6f1217bd0eb55ec4c8de10aae9facd35a64a051bc53560da4"
+    },
+    {
+      "module": "Rootless_Global.G703HaarSectorResidualProjection",
+      "path": "Interfaces/LocalGlobalBridge/Rootless_Global/G703HaarSectorResidualProjection.lean",
+      "sha256": "f52a80650efb6395f611cff3f714536e20c39bb61515fd37ec174cddc7cf7ca6"
+    },
+    {
+      "module": "Rootless_Global.G705HaarRegionalAlgebraNet",
+      "path": "Interfaces/LocalGlobalBridge/Rootless_Global/G705HaarRegionalAlgebraNet.lean",
+      "sha256": "432e61008f41548737859a32a0d258386e92de3750d4d4fc25028ba6039d9410"
+    },
+    {
+      "module": "Rootless_Global.G709HaarRankFamilyCommutant",
+      "path": "Interfaces/LocalGlobalBridge/Rootless_Global/G709HaarRankFamilyCommutant.lean",
+      "sha256": "278e88e97731b825eb030f52191ebbd16f7727e3bc084f4d52658e10fb523ac4"
+    },
+    {
+      "module": "Rootless_Global.G715HaarRegionalDualityObstruction",
+      "path": "Interfaces/LocalGlobalBridge/Rootless_Global/G715HaarRegionalDualityObstruction.lean",
+      "sha256": "a5dbc910008c8a96da586ee60c6d10f6e8a26826daf141ad5f7c47acaca8a7f3"
+    },
+    {
+      "module": "Rootless_Global.G716HaarResponseHistories",
+      "path": "Interfaces/LocalGlobalBridge/Rootless_Global/G716HaarResponseHistories.lean",
+      "sha256": "7b3518026c6fc8ecbc2c87b84cc3010c8104dda94c925dac7f1d37aac1671d5b"
+    },
+    {
+      "module": "Rootless_Global.G717HaarRegionalDynamics",
+      "path": "Interfaces/LocalGlobalBridge/Rootless_Global/G717HaarRegionalDynamics.lean",
+      "sha256": "4743978d5256548df3b5decdd6edfb4e9be7764666d304e10d77bc313c3fe92a"
+    },
+    {
+      "module": "Rootless_Global.G718HaarUnrestrictedFixedVectors",
+      "path": "Interfaces/LocalGlobalBridge/Rootless_Global/G718HaarUnrestrictedFixedVectors.lean",
+      "sha256": "3e5db8430d2ebbea3e53ab3311c7b46605ae724cf8bb1c37a1028d782abd4a93"
+    },
+    {
+      "module": "Phase3_0012.ResidualRank",
+      "path": "PHASE_III/Phase3_0012/ResidualRank.lean",
+      "sha256": "93a050b9f757d9ba4eeb321208a3c71234b43d1f0185e91a6c5f82ff99f5e275"
+    },
+    {
+      "module": "Phase3_0099.RankFamilyBridge",
+      "path": "PHASE_III/Phase3_0099/RankFamilyBridge.lean",
+      "sha256": "af9b968f7c2cd382e47a649d53291d1624beb338b1562132c6747517f92c0559"
+    },
+    {
+      "module": "Phase3_0100.GlobalCommutant",
+      "path": "PHASE_III/Phase3_0100/GlobalCommutant.lean",
+      "sha256": "7f62f3dc49ac5025c82056effecf46fdd71d7deaa83a121a4c6b45fa3ff2e400"
+    },
+    {
+      "module": "Phase3_0101.HistoryPersistence",
+      "path": "PHASE_III/Phase3_0101/HistoryPersistence.lean",
+      "sha256": "55d79f9330a11a23907baecd652faa14e432e1cff56e0da9fa0e2b45a1aad8f9"
+    },
+    {
+      "module": "Phase3_0102.AngleIterationReadout",
+      "path": "PHASE_III/Phase3_0102/AngleIterationReadout.lean",
+      "sha256": "72e4df46a0bd11978ca02b9589674977c19a640a77fdcf26b89c6cfd661e4445"
+    },
+    {
+      "module": "Phase3_0104.RecordReturn",
+      "path": "PHASE_III/Phase3_0104/RecordReturn.lean",
+      "sha256": "c98ff72562d3a4ef7fcdc2b9fd4815994211e4c377d26a6edb05ae69f2e4dae1"
+    },
+    {
+      "module": "Phase3_0105.Memory",
+      "path": "PHASE_III/Phase3_0105/Memory.lean",
+      "sha256": "292558172ff91eb1c26dffe357fac199d967859680fae09414e4c66fdba8dc68"
+    },
+    {
+      "module": "Phase3_0107.RegionalSign",
+      "path": "PHASE_III/Phase3_0107/RegionalSign.lean",
+      "sha256": "3b4179492e5d26023c9c8b48cbe2fb5660fa1ad5d4aadf9be0ec10074a7b1c59"
+    },
+    {
+      "module": "Phase3_0110.BlockContraction",
+      "path": "PHASE_III/Phase3_0110/BlockContraction.lean",
+      "sha256": "6e573eac0599022ac944bd3ee203f7d8be870da2654cb82af55175ded60112da"
+    },
+    {
+      "module": "Phase3_0110.PastTrace",
+      "path": "PHASE_III/Phase3_0110/PastTrace.lean",
+      "sha256": "8e869d6df7097cac6295848b206f93f7c235c082c67ebb86028b37efbc33bd76"
+    },
+    {
+      "module": "Phase3_0110.ResidualGram",
+      "path": "PHASE_III/Phase3_0110/ResidualGram.lean",
+      "sha256": "40518e1d9f219cbe6f6a77aaf28493d4242f04c1d1006e87902559ace21ad8e6"
+    }
+  ],
+  "candidate_imports": {
+    "ExteriorMinimum": [
+      "Phase3_0110.PastTrace"
+    ],
+    "DotCoherent": [
+      "Phase3_0092.WaveCore",
+      "Phase3_0093.DynamicSchur"
+    ],
+    "RankTransport": [
+      "Phase3_0100.GlobalCommutant",
+      "Phase3_0110.ResidualGram",
+      "Rootless_Global.G703HaarSectorResidualProjection"
+    ],
+    "DotLateralThree": [
+      "Phase3_0104.MixedWitness",
+      "Phase3_0104.BinaryAtoms",
+      "Rootless_Global.G705HaarRegionalAlgebraNet"
+    ],
+    "InvariantReadout": [
+      "Phase3_0100.GlobalCommutant",
+      "Rootless_Global.G653HaarMarkedTwistRanks"
+    ],
+    "AlignedResidual": [
+      "Phase3_0110.ResidualGram"
+    ],
+    "DotExterior": [
+      "Phase3_0093.DynamicSchur",
+      "Phase3_0109.NestedIncrement",
+      "Rootless_Global.G696HaarCriticalGreenResistance",
+      "Rootless_Global.G702HaarResponseRankOne"
+    ]
+  },
+  "candidates": [
+    {
+      "file": "AlignedResidual.lean",
+      "line": "19",
+      "declaration": "LocalStar.Rootless.cnna108_residual_cross",
+      "status": "kandidat",
+      "sha256": "893c6c7f903e63f0b45dd919f51b81014776c36244f07c8d62d54648e832dcfe"
+    },
+    {
+      "file": "AlignedResidual.lean",
+      "line": "27",
+      "declaration": "LocalStar.Rootless.cnna108_residual_self",
+      "status": "kandidat",
+      "sha256": "893c6c7f903e63f0b45dd919f51b81014776c36244f07c8d62d54648e832dcfe"
+    },
+    {
+      "file": "AlignedResidual.lean",
+      "line": "37",
+      "declaration": "LocalStar.Rootless.cnna108_residual_scale_pos",
+      "status": "kandidat",
+      "sha256": "893c6c7f903e63f0b45dd919f51b81014776c36244f07c8d62d54648e832dcfe"
+    },
+    {
+      "file": "AlignedResidual.lean",
+      "line": "50",
+      "declaration": "LocalStar.Rootless.cnna108_profile_rebase",
+      "status": "kandidat",
+      "sha256": "893c6c7f903e63f0b45dd919f51b81014776c36244f07c8d62d54648e832dcfe"
+    },
+    {
+      "file": "AlignedResidual.lean",
+      "line": "58",
+      "declaration": "LocalStar.Rootless.cnna108_rebased_residual_self",
+      "status": "kandidat",
+      "sha256": "893c6c7f903e63f0b45dd919f51b81014776c36244f07c8d62d54648e832dcfe"
+    },
+    {
+      "file": "AlignedResidual.lean",
+      "line": "68",
+      "declaration": "LocalStar.Rootless.cnna108_aligned_residual_gram",
+      "status": "kandidat",
+      "sha256": "893c6c7f903e63f0b45dd919f51b81014776c36244f07c8d62d54648e832dcfe"
+    },
+    {
+      "file": "DotCoherent.lean",
+      "line": "17",
+      "declaration": "LocalStar.Rootless.cnnaCoherentSchurScalar",
+      "status": "kandidat",
+      "sha256": "46de18851020f7de08e0a1d5d7eee93f8868c63e7e2046d3d672b68b8066ec0b"
+    },
+    {
+      "file": "DotCoherent.lean",
+      "line": "30",
+      "declaration": "LocalStar.Rootless.cnnaCoherentSchurPole",
+      "status": "kandidat",
+      "sha256": "46de18851020f7de08e0a1d5d7eee93f8868c63e7e2046d3d672b68b8066ec0b"
+    },
+    {
+      "file": "DotCoherent.lean",
+      "line": "40",
+      "declaration": "LocalStar.Rootless.cnnaMomentSupportFirstLeak",
+      "status": "kandidat",
+      "sha256": "46de18851020f7de08e0a1d5d7eee93f8868c63e7e2046d3d672b68b8066ec0b"
+    },
+    {
+      "file": "DotCoherent.lean",
+      "line": "61",
+      "declaration": "LocalStar.Rootless.cnnaCoherentPositionRecurrence",
+      "status": "kandidat",
+      "sha256": "46de18851020f7de08e0a1d5d7eee93f8868c63e7e2046d3d672b68b8066ec0b"
+    },
+    {
+      "file": "DotCoherent.lean",
+      "line": "47",
+      "declaration": "LocalStar.Rootless.cnnaCoherentCell",
+      "status": "kandidat",
+      "sha256": "46de18851020f7de08e0a1d5d7eee93f8868c63e7e2046d3d672b68b8066ec0b"
+    },
+    {
+      "file": "DotExterior.lean",
+      "line": "21",
+      "declaration": "LocalStar.Rootless.cnna110_cauchy_numerator",
+      "status": "kandidat",
+      "sha256": "77a3dbf2018e30a8775d157dd77db5822c5bb5b324c3f86bf563fe3de4ac7243"
+    },
+    {
+      "file": "DotExterior.lean",
+      "line": "30",
+      "declaration": "LocalStar.Rootless.cnna110_ritz_square",
+      "status": "kandidat",
+      "sha256": "77a3dbf2018e30a8775d157dd77db5822c5bb5b324c3f86bf563fe3de4ac7243"
+    },
+    {
+      "file": "DotExterior.lean",
+      "line": "44",
+      "declaration": "LocalStar.Rootless.cnna110_cross_base_shared_partner",
+      "status": "kandidat",
+      "sha256": "77a3dbf2018e30a8775d157dd77db5822c5bb5b324c3f86bf563fe3de4ac7243"
+    },
+    {
+      "file": "DotExterior.lean",
+      "line": "71",
+      "declaration": "LocalStar.Rootless.response_moment_weight_pos",
+      "status": "kandidat",
+      "sha256": "77a3dbf2018e30a8775d157dd77db5822c5bb5b324c3f86bf563fe3de4ac7243"
+    },
+    {
+      "file": "DotExterior.lean",
+      "line": "83",
+      "declaration": "LocalStar.Rootless.response_outer_read_square",
+      "status": "kandidat",
+      "sha256": "77a3dbf2018e30a8775d157dd77db5822c5bb5b324c3f86bf563fe3de4ac7243"
+    },
+    {
+      "file": "DotExterior.lean",
+      "line": "90",
+      "declaration": "LocalStar.Rootless.response_shifted_residual_reduction",
+      "status": "kandidat",
+      "sha256": "77a3dbf2018e30a8775d157dd77db5822c5bb5b324c3f86bf563fe3de4ac7243"
+    },
+    {
+      "file": "DotLateralThree.lean",
+      "line": "55",
+      "declaration": "LocalStar.Rootless.cnnaLateralThreePair",
+      "status": "kandidat",
+      "sha256": "af7b06879a210c5a790935d177f22694b86041fe6a3ba70d4a5c3068065f5f03"
+    },
+    {
+      "file": "DotLateralThree.lean",
+      "line": "112",
+      "declaration": "LocalStar.Rootless.cnnaLateralThreeAmplitude",
+      "status": "kandidat",
+      "sha256": "af7b06879a210c5a790935d177f22694b86041fe6a3ba70d4a5c3068065f5f03"
+    },
+    {
+      "file": "ExteriorMinimum.lean",
+      "line": "16",
+      "declaration": "LocalStar.Rootless.p3di_supernode_zero_defects",
+      "status": "kandidat",
+      "sha256": "7813acdf2c5972b70d31936dc2f0bfe5227d9b423cb75a8aab5ba07de9e05609"
+    },
+    {
+      "file": "ExteriorMinimum.lean",
+      "line": "41",
+      "declaration": "LocalStar.Rootless.p3di_supernode_equalise",
+      "status": "kandidat",
+      "sha256": "7813acdf2c5972b70d31936dc2f0bfe5227d9b423cb75a8aab5ba07de9e05609"
+    },
+    {
+      "file": "ExteriorMinimum.lean",
+      "line": "58",
+      "declaration": "LocalStar.Rootless.p3di_supernode_unique_on_positive",
+      "status": "kandidat",
+      "sha256": "7813acdf2c5972b70d31936dc2f0bfe5227d9b423cb75a8aab5ba07de9e05609"
+    },
+    {
+      "file": "InvariantReadout.lean",
+      "line": "16",
+      "declaration": "LocalStar.Rootless.p3di_invariant_range_commutes",
+      "status": "kandidat",
+      "sha256": "a75b9ab79cfd0611b69727cd6800ee33f9676df1a6f6dd467eecdefdd9e38f71"
+    },
+    {
+      "file": "InvariantReadout.lean",
+      "line": "31",
+      "declaration": "LocalStar.Rootless.p3di_universal_invariant_commutant",
+      "status": "kandidat",
+      "sha256": "a75b9ab79cfd0611b69727cd6800ee33f9676df1a6f6dd467eecdefdd9e38f71"
+    },
+    {
+      "file": "InvariantReadout.lean",
+      "line": "36",
+      "declaration": "LocalStar.Rootless.p3di_universal_record_identity",
+      "status": "kandidat",
+      "sha256": "a75b9ab79cfd0611b69727cd6800ee33f9676df1a6f6dd467eecdefdd9e38f71"
+    },
+    {
+      "file": "InvariantReadout.lean",
+      "line": "52",
+      "declaration": "LocalStar.Rootless.p3di_no_universal_proper_record",
+      "status": "kandidat",
+      "sha256": "a75b9ab79cfd0611b69727cd6800ee33f9676df1a6f6dd467eecdefdd9e38f71"
+    },
+    {
+      "file": "RankTransport.lean",
+      "line": "16",
+      "declaration": "LocalStar.Rootless.p3di_response_rank_transport",
+      "status": "kandidat",
+      "sha256": "64e759feb7116a4d16431d5cf42fa3a51732b49e567bce1fe2d2a77b47c2ad9e"
+    },
+    {
+      "file": "RankTransport.lean",
+      "line": "23",
+      "declaration": "LocalStar.Rootless.p3di_eval_rank_actual",
+      "status": "kandidat",
+      "sha256": "64e759feb7116a4d16431d5cf42fa3a51732b49e567bce1fe2d2a77b47c2ad9e"
+    },
+    {
+      "file": "RankTransport.lean",
+      "line": "39",
+      "declaration": "LocalStar.Rootless.p3di_profile_from_eval",
+      "status": "kandidat",
+      "sha256": "64e759feb7116a4d16431d5cf42fa3a51732b49e567bce1fe2d2a77b47c2ad9e"
+    },
+    {
+      "file": "RankTransport.lean",
+      "line": "46",
+      "declaration": "LocalStar.Rootless.p3di_profile_rank_actual",
+      "status": "kandidat",
+      "sha256": "64e759feb7116a4d16431d5cf42fa3a51732b49e567bce1fe2d2a77b47c2ad9e"
+    },
+    {
+      "file": "RankTransport.lean",
+      "line": "58",
+      "declaration": "LocalStar.Rootless.p3di_profile_residual_rank_actual",
+      "status": "kandidat",
+      "sha256": "64e759feb7116a4d16431d5cf42fa3a51732b49e567bce1fe2d2a77b47c2ad9e"
+    }
+  ],
+  "analytic_obligations": [
+    "connected countable exterior equalization",
+    "actual normalized residual rank projector and aligned anchors at unbounded separation",
+    "rank reflection vs allowed sector history",
+    "operator-valued exterior to actual wave carrier",
+    "certified coherent norm comparison",
+    "intrinsic selection and localized record stability"
+  ],
+  "evidence_status": "CANDIDATE_NOT_KERNEL_CHECKED"
+}

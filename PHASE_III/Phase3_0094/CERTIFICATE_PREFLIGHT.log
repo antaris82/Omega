@@ -1,0 +1,7 @@
+WaveClosedDifference.lean: 128 + 64 = 192 expanded monomials
+WaveClosedDifference.lean: 60 + 24 = 84 expanded monomials
+WaveClosedDifference.lean: 56 + 24 = 80 expanded monomials
+WaveClosedDifference.lean: 72 + 20 = 92 expanded monomials
+AdaptiveGreenBudget.lean: 3 + 1 = 4 expanded monomials
+PASS: supported certificate forms within heuristic threshold 512
+Original unpatched certificate sizes: 192, 7056; oversized certificate correctly exceeds review threshold.

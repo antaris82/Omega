@@ -1,0 +1,10 @@
+{
+  "target_pairs": 703,
+  "reference_bank_size": 39,
+  "unseparated_original_bank": 1,
+  "unseparated_extended_bank": 0,
+  "minimum_positive_squared_lower_bound_extended": "183/2048",
+  "maximum_squared_lower_bound_extended": "2607/2048",
+  "strictly_improved_pairs": 24,
+  "status": "Exact finite lower bounds only; no supremum attainment or exact global value claim."
+}

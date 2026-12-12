@@ -1,0 +1,12 @@
+PASS adjacent-age phase witness (unnormalized pairing 1)
+PASS flat_and_alternating_defect 200
+PASS finite_packet_cross_age_witness 492
+PASS capture_increment 2400
+PASS stationary_finite_train 100
+PASS leakage_pointwise 2700
+PASS exponential_bound 45
+PASS max_leakage_witness 255
+PASS three_squares_mod8 512
+PASS generic_outlet_iteration 2320
+Analytic optimum 2/pi = 0.6366197723675814 (evaluation, not a numerical optimization proof)
+All tests are exact rational coordinate comparisons, not a native Omega evaluator or kernel checks.

@@ -1,0 +1,7 @@
+'CNNAHorizonCheck.pivot_exact' does not depend on any axioms
+'CNNAHorizonCheck.determinant_exact' does not depend on any axioms
+'CNNAHorizonCheck.pivots_positive' does not depend on any axioms
+'CNNAHorizonCheck.diagonal_dominance' does not depend on any axioms
+'CNNAHorizonCheck.later_cut_energy' does not depend on any axioms
+'CNNAHorizonCheck.escape_sylvester_positive' depends on axioms: [propext]
+'CNNAHorizonCheck.escape_det_exact' depends on axioms: [propext]

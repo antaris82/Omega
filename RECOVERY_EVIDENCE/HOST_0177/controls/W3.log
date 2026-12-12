@@ -1,0 +1,67 @@
+/tmp/p3gc_mut/W3.lean:38:12: error: unsolved goals
+case spine
+p : N
+hk : s (omegaIncoming o p) ≠ o
+z : TreeZ
+he : omegaParent o p = OmegaNode.spine z
+⊢ OmegaNode.side z (s (omegaIncoming o p)) ⋯ [] =
+    if h : omegaIncoming o p = o then OmegaNode.spine (z + TreeZ.oneZ) else OmegaNode.side z (omegaIncoming o p) h []
+/tmp/p3gc_mut/W3.lean:39:21: error: Tactic `rfl` failed: The left-hand side
+  (let k := s (omegaIncoming o p);
+    let c := { idx := o, lt := ffBlockExteriorSite._proof_1 };
+    let d := { idx := TreeN.one, lt := ⋯ };
+    match OmegaNode.side z t ht w with
+    | OmegaNode.spine z =>
+      { z := z, height := k, side := ⋯, address := [], arity := o, out := c, inlet := d,
+        separate := ffBlockExteriorSite._proof_3 }
+    | OmegaNode.side z t ht w =>
+      { z := z, height := t, side := ht, address := k :: w, arity := o, out := c, inlet := d,
+        separate := ffBlockExteriorSite._proof_3 }).node
+is not definitionally equal to the right-hand side
+  omegaStep o (OmegaNode.side z t ht w) (omegaIncoming o p)
+
+case side
+p : N
+hk : s (omegaIncoming o p) ≠ o
+z : TreeZ
+t : TreeN
+ht : t ≠ o
+w : Word TreeN
+he : omegaParent o p = OmegaNode.side z t ht w
+⊢ (let k := s (omegaIncoming o p);
+      let c := { idx := o, lt := ffBlockExteriorSite._proof_1 };
+      let d := { idx := TreeN.one, lt := ⋯ };
+      match OmegaNode.side z t ht w with
+      | OmegaNode.spine z =>
+        { z := z, height := k, side := ⋯, address := [], arity := o, out := c, inlet := d,
+          separate := ffBlockExteriorSite._proof_3 }
+      | OmegaNode.side z t ht w =>
+        { z := z, height := t, side := ht, address := k :: w, arity := o, out := c, inlet := d,
+          separate := ffBlockExteriorSite._proof_3 }).node =
+    omegaStep o (OmegaNode.side z t ht w) (omegaIncoming o p)
+/tmp/p3gc_mut/W3.lean:38:55: warning: This simp argument is unused:
+  dite_eq_right hk
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [FFLateralSite.node, omegaStep]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/tmp/p3gc_mut/W3.lean:43:90: error: unsolved goals
+p : N
+c : Child (r248Arity (ffBlockExteriorSite p).arity)
+⊢ omegaStep o (omegaStep o (omegaParent o p) (s (omegaIncoming o p))) c.idx =
+    omegaStep o (omegaStep o (omegaParent o p) (omegaIncoming o p)) c.idx
+'LocalStar.Rootless.ff_block_exterior_root' depends on axioms: [sorryAx]
+'LocalStar.Rootless.ff_block_exterior_disjoint' depends on axioms: [propext, sorryAx]
+'LocalStar.Rootless.ff_block_slide_add' depends on axioms: [propext, Quot.sound]
+'LocalStar.Rootless.ff_block_slide_scale' depends on axioms: [propext, Quot.sound]
+'LocalStar.Rootless.ff_block_slide_pair' depends on axioms: [propext, Quot.sound]
+'LocalStar.Rootless.ff_block_slide_mouth' depends on axioms: [propext, Quot.sound]
+'LocalStar.Rootless.ff_block_slide_output' depends on axioms: [propext, Quot.sound]
+'LocalStar.Rootless.ff_block_inlet_norm' depends on axioms: [propext, Quot.sound]
+'LocalStar.Rootless.ffBlockExteriorGeometry' depends on axioms: [propext, sorryAx, Quot.sound]
+'LocalStar.Rootless.ff_block_exterior_isometric' depends on axioms: [propext, sorryAx, Quot.sound]
+'LocalStar.Rootless.ff_block_hidden_reciprocal' depends on axioms: [propext, Quot.sound]
+'LocalStar.Rootless.ffBlockExplicitGeometry' depends on axioms: [propext, sorryAx, Quot.sound]
+'LocalStar.Rootless.ff_block_explicit_pair' depends on axioms: [propext, sorryAx, Quot.sound]
+'LocalStar.Rootless.ff_block_explicit_energy_split' depends on axioms: [propext, sorryAx, Quot.sound]

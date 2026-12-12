@@ -1,0 +1,104 @@
+{
+  "schema": "cnna.r55.integration.v1",
+  "root": "CNNA_R188_R54_GROSSANGRIFF",
+  "baseline_full_zip_sha256": "8ef3994553d4555fdb8c2116d7366609bfe8895976a71efe4b9c70d5bd046ba8",
+  "host_logs_sha256": "69d433570035a4990488cc0b8ba88d89c6e7f7e4f9d88f7ac488faa5313702f2",
+  "r54c_full_kernel_source_sha256": "905f7c7cf63b7808e268a84bdcf76b2d18037a0291537d92804de339a46e9e4c",
+  "new_library": "R192_R54CoverAndChoice",
+  "modules": [
+    {
+      "module": "ConsolidatedR54.PinnedCompletionOfChoice",
+      "source": "Interfaces/LocalGlobalBridge/ConsolidatedR54/PinnedCompletionOfChoice.lean",
+      "source_sha256": "c359980268ad5c79201af73a0456edd61510300b89f89e76fb6041560c8c1756",
+      "source_reference": "/mnt/data/r55/CNNA_R188_R54_GROSSANGRIFF/PHASE_II/RESEARCH_R54/STAGED/R54PinnedCompletionOfChoice.lean",
+      "public_theorems": [
+        "r54_edgeApproxData_of_choice",
+        "r54_coherent_assembly_of_choice",
+        "r54_global_pinned_complete_of_choice"
+      ],
+      "imports": [
+        "ConsolidatedR51.PinnedCompletenessNecessary",
+        "Rootless_Global.G0j54EdgeCauchyApproximationScope",
+        "Rootless_Global.G0j56EdgeGradientFamilyClosure",
+        "Rootless_Global.G744HaarCompletionRangePrinciples",
+        "Rootless_Global.G752DecidableWitnessSelection",
+        "ConsolidatedR53.PinnedCompletionExactStrength"
+      ]
+    },
+    {
+      "module": "ConsolidatedR54.MarkedCoxeterNontrivial",
+      "source": "Interfaces/LocalGlobalBridge/ConsolidatedR54/MarkedCoxeterNontrivial.lean",
+      "source_sha256": "7ea701d4e0653d8037e3480fd83940740df988007d1096274a4d3a1c81f915e0",
+      "source_reference": "/mnt/data/r55/CNNA_R188_R54_GROSSANGRIFF/PHASE_II/RESEARCH_R54/STAGED/R54MarkedCoxeterNontrivial.lean",
+      "public_theorems": [
+        "r54_ambient_nontrivial",
+        "r54_ambient_fifth_and_nontrivial"
+      ],
+      "imports": [
+        "ConsolidatedR53.FiveEdgeOperatorLaws"
+      ]
+    },
+    {
+      "module": "ConsolidatedR54.GeneratedCoverKernel",
+      "source": "Interfaces/LocalGlobalBridge/ConsolidatedR54/GeneratedCoverKernel.lean",
+      "source_sha256": "905f7c7cf63b7808e268a84bdcf76b2d18037a0291537d92804de339a46e9e4c",
+      "source_reference": "/mnt/data/R54C_GeneratedCoverKernel.lean",
+      "public_theorems": [
+        "r54UPowerMul_on",
+        "r54UPowerMul_assoc",
+        "r54UPowerMul_one_left",
+        "r54UPowerMul_one_right",
+        "r54UPowerEval_mul",
+        "r54UPowerEval_injective",
+        "r54UPowerMul_comm",
+        "r54UPowerInv_left",
+        "r54_clifford_generated_group_nonempty",
+        "r54_nupow_eq_upow_six_multiple",
+        "r54NUPowerMul_on",
+        "r54GeneratedCover_mul",
+        "r54GeneratedCover_surjective",
+        "r54GeneratedCoverSection_right_inverse",
+        "r54GeneratedCoverSection_mul",
+        "r54GeneratedCoverSection_injective",
+        "r54_kernel_representative",
+        "r54GeneratedCover_kernel",
+        "r54GeneratedCover_kernel_two_elements"
+      ],
+      "imports": [
+        "ConsolidatedR51.CyclicCliffordActionFiber",
+        "ConsolidatedR53.CyclicOrderFive",
+        "LocalStar.UnaryUniversalProperty"
+      ]
+    }
+  ],
+  "axiom_targets": [
+    "LocalStar.Rootless.r54_edgeApproxData_of_choice",
+    "LocalStar.Rootless.r54_coherent_assembly_of_choice",
+    "LocalStar.Rootless.r54_global_pinned_complete_of_choice",
+    "LocalStar.Rootless.R53.r54_ambient_nontrivial",
+    "LocalStar.Rootless.R53.r54_ambient_fifth_and_nontrivial",
+    "LocalStar.Cliff.r54UPowerMul_on",
+    "LocalStar.Cliff.r54UPowerMul_assoc",
+    "LocalStar.Cliff.r54UPowerMul_one_left",
+    "LocalStar.Cliff.r54UPowerMul_one_right",
+    "LocalStar.Cliff.r54UPowerEval_mul",
+    "LocalStar.Cliff.r54UPowerEval_injective",
+    "LocalStar.Cliff.r54UPowerMul_comm",
+    "LocalStar.Cliff.r54UPowerInv_left",
+    "LocalStar.Cliff.r54_clifford_generated_group_nonempty",
+    "LocalStar.Cliff.r54_nupow_eq_upow_six_multiple",
+    "LocalStar.Cliff.r54NUPowerMul_on",
+    "LocalStar.Cliff.r54GeneratedCover_mul",
+    "LocalStar.Cliff.r54GeneratedCover_surjective",
+    "LocalStar.Cliff.r54GeneratedCoverSection_right_inverse",
+    "LocalStar.Cliff.r54GeneratedCoverSection_mul",
+    "LocalStar.Cliff.r54GeneratedCoverSection_injective",
+    "LocalStar.Cliff.r54_kernel_representative",
+    "LocalStar.Cliff.r54GeneratedCover_kernel",
+    "LocalStar.Cliff.r54GeneratedCover_kernel_two_elements"
+  ],
+  "axiom_target_count": 24,
+  "combined_release_state": "HOST_CONFIRMED_PASS_1519_MODULES_1638_BUILD_JOBS_LAKE_CHECK_AND_RELEASE_AUDITS",
+  "host_verified_source_scope": "3 Lean files, full kernel proof from R54C replaces older monoid standalone candidate; original 1516 mathematical sources unchanged",
+  "host_evidence": "PHASE_II/RESEARCH_R56/EVIDENCE/CLEAN_HOST_LOGS_R55_CLAUDE.zip"
+}

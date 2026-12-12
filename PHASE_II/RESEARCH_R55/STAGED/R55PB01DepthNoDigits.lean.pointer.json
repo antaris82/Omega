@@ -1,0 +1,8 @@
+{
+  "historical_path": "PHASE_II/RESEARCH_R55/STAGED/R55PB01DepthNoDigits.lean",
+  "historical_sha256": "347497160f9f152f1c95323d962910f799b271a28e3ab5eb39e9bc1ee1d9204d",
+  "migrated_path": "PHASE_III/Phase3_0197/R55PB01DepthNoDigits.lean",
+  "migrated_sha256": "347497160f9f152f1c95323d962910f799b271a28e3ab5eb39e9bc1ee1d9204d",
+  "status": "isolated host guard PASS; registration prepared; historical source not active",
+  "historical_bytes": "PHASE_III/Phase3_0197/R55PB01DepthNoDigits.lean"
+}

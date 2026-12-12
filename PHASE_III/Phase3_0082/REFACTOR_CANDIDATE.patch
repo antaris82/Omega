@@ -1,0 +1,81 @@
+--- a/PHASE_III/Phase3_0078/RadialVariational.lean
++++ b/PHASE_III/Phase3_0078/RadialVariational.lean
+@@ -1,4 +1,5 @@
+ import Phase3_0078.RadialProjection
++import Phase3_0081.BestApproximation
+ 
+ open CSR CRing TField TOField ListOps TreeR
+ namespace LocalStar.Rootless
+@@ -133,19 +134,20 @@
+   have hz : E R (D L Y) = 𝟘 := by
+     rw [omegaHaarCompletion_pair_difference_right,p3cb_radial_residual_limit,
+       p3cb_radial_residual_closed p root b Y ms hm hY,neg_zero,add_zero]
+-  have he := p3n_orthogonal_sum_energy p R (D L Y) ((omegaHaarCompletion_pair_comm p (D L Y) R).trans hz)
+-  rw [splitDifference p C L Y,omegaHaarCompletion_pair_self p R,p3ca_radial_capacity_attained] at he
++  have he := p3ce_best_energy p C L Y hz
++  rw [omegaHaarCompletion_pair_self p R,p3ca_radial_capacity_attained] at he
+   exact he
+ 
+ theorem p3cb_radial_projection_unique (Y : H) (ms : TreeN → List OmegaCoMovingMove)
+     (hm : ∀ n m, InL m (ms n) → OmegaSelectedDescendant root cs m.vertex ∧ m.children = cs)
+     (hY : OmegaHaarCompletionConverges p (fun n => p3cbMovesVector p (ms n)) Y)
+     (hE : E (D C Y) (D C Y) = TreeR.ofQ (𝟙 + -r)) : Y = L := by
+-  have he := p3cb_radial_projection_energy p root b Y ms hm hY
+-  rw [hE] at he
+-  have hz : E (D L Y) (D L Y) = 𝟘 := by
+-    exact CRing.add_left_cancel (show TreeR.ofQ (𝟙 + -r) + E (D L Y) (D L Y) = TreeR.ofQ (𝟙 + -r) + 𝟘 from by rw [add_zero]; exact he.symm)
+-  exact ((omegaHaarCompletion_difference_zero_iff p L Y).mp ((omegaHaarCompletion_pair_definite p (D L Y)).mp hz)).symm
++  have hz : E R (D L Y) = 𝟘 := by
++    rw [omegaHaarCompletion_pair_difference_right,p3cb_radial_residual_limit,
++      p3cb_radial_residual_closed p root b Y ms hm hY,neg_zero,add_zero]
++  apply p3ce_best_unique p C L Y hz
++  rw [omegaHaarCompletion_pair_self p R,p3ca_radial_capacity_attained]
++  exact hE
+ 
+ end
+ end LocalStar.Rootless
+--- a/PHASE_III/Phase3_0080/SectorBestApproximation.lean
++++ b/PHASE_III/Phase3_0080/SectorBestApproximation.lean
+@@ -1,5 +1,6 @@
+ import Phase3_0079.SectorOverlap
+ import Phase3_0008.LinearSeries
++import Phase3_0081.BestApproximation
+ 
+ open CSR CRing TField TOField ListOps TreeR
+ namespace LocalStar.Rootless
+@@ -99,23 +100,25 @@
+     rw [omegaHaarCompletion_pair_difference_right,
+       p3cd_nested_residual_orthogonal p root b M (p3cc_radial_in_sector p root (TreeN.succ b)),
+       p3cd_nested_residual_orthogonal p root b Y hY,neg_zero,add_zero]
+-  have he := p3n_orthogonal_sum_energy p (D L M) (D M Y)
+-    ((omegaHaarCompletion_pair_comm p (D M Y) (D L M)).trans ho)
+-  rw [differenceSplit,p3cd_nested_distance] at he
++  have he := p3ce_best_energy p L M Y ho
++  rw [p3cd_nested_distance] at he
+   exact he
+ 
+ theorem p3cd_nested_best (Y : H) (hY : P3ccSectorClosure p root B Y) :
+     E (D L M) (D L M) ≤ E (D L Y) (D L Y) := by
+-  rw [p3cd_nested_distance,p3cd_nested_best_energy p root b Y hY]
+-  have h := TreeR.add_le_add_left (TreeR.ofQ (r + -s)) (omegaHaarCompletion_pair_nonneg p (D M Y))
+-  rw [add_zero] at h
+-  exact h
++  have ho : E (D L M) (D M Y) = 𝟘 := by
++    rw [omegaHaarCompletion_pair_difference_right,
++      p3cd_nested_residual_orthogonal p root b M (p3cc_radial_in_sector p root (TreeN.succ b)),
++      p3cd_nested_residual_orthogonal p root b Y hY,neg_zero,add_zero]
++  exact p3ce_best_minimum p L M Y ho
+ 
+ theorem p3cd_nested_best_unique (Y : H) (hY : P3ccSectorClosure p root B Y)
+     (h : E (D L Y) (D L Y) = E (D L M) (D L M)) : Y = M := by
+-  rw [p3cd_nested_best_energy p root b Y hY,p3cd_nested_distance] at h
+-  have hz : E (D M Y) (D M Y) = 𝟘 := CRing.add_left_cancel (h.trans (add_zero _).symm)
+-  exact ((omegaHaarCompletion_difference_zero_iff p M Y).mp ((omegaHaarCompletion_pair_definite p (D M Y)).mp hz)).symm
++  have ho : E (D L M) (D M Y) = 𝟘 := by
++    rw [omegaHaarCompletion_pair_difference_right,
++      p3cd_nested_residual_orthogonal p root b M (p3cc_radial_in_sector p root (TreeN.succ b)),
++      p3cd_nested_residual_orthogonal p root b Y hY,neg_zero,add_zero]
++  exact p3ce_best_unique p L M Y ho h
+ 
+ private theorem cPositive : (𝟘 : QStar) < c :=
+   TOField.mul_pos (omegaNoteArity_positive j) (TOField.inv_pos (omegaNoteArity_positive (TreeN.succ j)))

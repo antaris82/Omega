@@ -1,0 +1,10 @@
+{
+  "PHASE_III/Phase3_0078/RadialVariational.lean": {
+    "old_sha256": "fef8827d062c63e053c63bf19f33fea46882ec84fa89b52bb0bfbd41ca032f8c",
+    "candidate_sha256": "4c90f22388d90e0241b5691c7cd384ae33a19b101940c97f6fb40ce2fad5b420"
+  },
+  "PHASE_III/Phase3_0080/SectorBestApproximation.lean": {
+    "old_sha256": "4a3691fcf2ff3c5aebf428130c965852e20e71cf65e1a0e765dc6e979720f3bc",
+    "candidate_sha256": "918cdc4992cf3fb1c5421eb3ddce96679ea91c6b6af08fe8896ff474a1fde135"
+  }
+}

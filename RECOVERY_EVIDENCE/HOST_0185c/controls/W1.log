@@ -1,0 +1,9 @@
+/tmp/p3gm_ctl/W1.lean:42:2: error: Type mismatch
+  he
+has type
+  E p (T r) ≤ E p (T r) + E p (P p a (T u))
+but is expected to have type
+  E p (T r) + E p (P p a (T u)) ≤ E p (T r)
+'LocalStar.Rootless.ff_drp_reservoir_confined_orthogonal_balance' depends on axioms: [propext, Quot.sound]
+'LocalStar.Rootless.ff_drp_reservoir_confined_no_depletion' depends on axioms: [propext, sorryAx, Quot.sound]
+'LocalStar.Rootless.ff_drp_reservoir_orthogonal_cross_balance' depends on axioms: [propext, Quot.sound]

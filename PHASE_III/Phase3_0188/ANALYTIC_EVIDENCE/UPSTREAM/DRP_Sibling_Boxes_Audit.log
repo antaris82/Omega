@@ -1,0 +1,25 @@
+Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)
+df52240352e26175ff23902cd195cefff90646a29c3a6dbcf3ce83f49d612595  drp-window/CNNA_Phase_3.0177_OutletGeometry_FullProject.zip
+2babf4b5d143f54e5b9ac26d7a36eee7e2c3cfb46e92940df71aba02e48cf550  drp-window/sibling-delivery/GenesisDRPSiblingBoxes.lean
+c76c9549155ddd0d263b1a6d306a49585b4d16fbc9e73667439adc571f65e6ae  drp-window/sibling-delivery/DRP_Sibling_Boxes_Exact.py
+a4e6915c345b286beb87d5ad4fc5d52253248ef6f5a641b992439b5facd35903  /tmp/front/src/CNNA_Phase_3.0177/PHASE_III/Phase3_0154/ExteriorCutBank.lean
+18a8a36b62d526d90263e329be986850aba5b69d0bfe606d9a3636107e7df4d5  /tmp/front/src/CNNA_Phase_3.0177/PHASE_III/Phase3_0154/ExteriorPackets.lean
+493b5bc4e28863d3122ef4152d38fa49049fc8bed44158fc90fe169f451d7795  /tmp/front/src/CNNA_Phase_3.0177/PHASE_III/Phase3_0154/ExteriorClear.lean
+Targeted detached build against CNNA 3.0177; no full lake build.
+'LocalStar.Rootless.ff_drp_sibling_word_counts' does not depend on any axioms
+'LocalStar.Rootless.ff_drp_sibling_initial_cuts' depends on axioms: [propext, Quot.sound]
+'LocalStar.Rootless.ff_drp_sibling_initial_even' depends on axioms: [propext, Quot.sound]
+'LocalStar.Rootless.ff_drp_sibling_two_cut_amplitude' depends on axioms: [propext, Quot.sound]
+'LocalStar.Rootless.ff_drp_sibling_three_home_amplitude' depends on axioms: [propext, Quot.sound]
+'LocalStar.Rootless.ff_drp_sibling_home_amplitude_closed' depends on axioms: [propext, Quot.sound]
+'LocalStar.Rootless.ff_drp_sibling_home_energy' depends on axioms: [propext, Quot.sound]
+'LocalStar.Rootless.ff_drp_sibling_balanced_dark_bright' depends on axioms: [propext, Quot.sound]
+'LocalStar.Rootless.ff_drp_sibling_word_reversible' depends on axioms: [propext, Quot.sound]
+'LocalStar.Rootless.ff_drp_sibling_reverse_home_amplitude' depends on axioms: [propext, Quot.sound]
+'LocalStar.Rootless.ff_drp_sibling_reverse_blind' depends on axioms: [propext, Quot.sound]
+'LocalStar.Rootless.ff_drp_sibling_match_nonzero' depends on axioms: [propext, Quot.sound]
+'LocalStar.Rootless.ff_drp_sibling_same_state_order_changes_result' depends on axioms: [propext, Quot.sound]
+'LocalStar.Rootless.ff_drp_sibling_no_local_outcome_factor' depends on axioms: [propext, Quot.sound]
+'LocalStar.Rootless.ff_drp_sibling_cuts_disjoint' depends on axioms: [propext]
+'LocalStar.Rootless.ff_drp_sibling_proper_prefix_blind' depends on axioms: [propext, Quot.sound]
+PASS 81 exact rational checks on the active source span; witness 0 vs 4/729; reversed order 1/729

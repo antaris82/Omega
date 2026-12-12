@@ -1,0 +1,4 @@
+120c120
+<     U p a d (U p a d x) = x := by
+---
+>     U p a d x = x := by

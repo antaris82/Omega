@@ -1,0 +1,8 @@
+/home/claude/p3gp/controls/W3_gate_swap.lean:34:71: error: unsolved goals
+p : N
+g : FFLateralSite
+h : g.arity = o
+f : TreeN
+hf : g.arity.PathLE f
+⊢ 𝟘 = ffRecordSelfAmplitude g f * ffRecordSelfAmplitude g f * (𝟙 + 𝟙)
+'LocalStar.Rootless.w3_gate_swap' depends on axioms: [propext, sorryAx, Quot.sound]

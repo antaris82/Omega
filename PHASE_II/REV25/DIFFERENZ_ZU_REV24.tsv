@@ -1,0 +1,14 @@
+status	path
+new	LocalStars/Completions/LocalStar/FinPotChoiceRetract.lean
+new	PHASE_II/REV25/FORSCHUNGSBEFUNDE.md
+new	PHASE_II/REV25/STATUS.md
+new	PHASE_II/REV25/check_host.sh
+changed	README_CLEAN.md
+changed	RESEARCH_REGISTRY.json
+changed	lakefile.toml
+changed	tools/LocalStarCoreImports.lean
+new	tools/PhaseIIRev25Audit.lean
+changed	tools/export/ExportDeps_All.lean
+changed	tools/export/PROJECT_MODULES.tsv
+changed	tools/filter_registry.py
+changed	tools/premise_index.py

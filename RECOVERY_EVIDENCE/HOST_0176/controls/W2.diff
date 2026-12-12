@@ -1,0 +1,4 @@
+79c79
+<     En p (P p a (I p T n u)) = (ffOutletPower c n * ffOutletPower c n) * En p u := by
+---
+>     En p (P p a (I p T n u)) = ffOutletPower c n * En p u := by

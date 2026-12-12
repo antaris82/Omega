@@ -1,0 +1,1288 @@
+{
+  "schema": "cnna.thread-reconstruction.policy.v1",
+  "baseline": "HOST_0200c",
+  "discipline_labels": {
+    "LOG": "Constructive logic and choice",
+    "TYP": "Type theory and formal presentations",
+    "WORD": "Combinatorics of words, lists and finite structures",
+    "NUM": "Number theory and number genesis",
+    "ANAL": "Constructive analysis and completion",
+    "BAUM": "Graphs, trees and ends",
+    "NETZ": "Network theory, Response and variational analysis",
+    "RAND": "Boundary problems, DtN, Green and capacity",
+    "ALG": "Algebra and nonassociative structures",
+    "FORM": "Bilinear/quadratic forms and signatures",
+    "LIE": "Lie algebras, symmetry and holonomy",
+    "OP": "Operators, algebras and functional analysis",
+    "SPEK": "Spectral theory and noncommutative geometry",
+    "INFO": "Processes, information and reconstruction",
+    "PHYS": "Mathematical physics interfaces (not physical identification)",
+    "META": "Audit and research infrastructure (not a mathematical discipline)"
+  },
+  "threads": [
+    {
+      "id": "T01",
+      "title": "Type theory and constructive logic",
+      "disciplines": [
+        "LOG",
+        "TYP"
+      ],
+      "patterns": "Logic|logical|omnisci|markov|wlpo|lpo|choice|decidab|foundationsclosure|apartnessstrength|proofirrelevance|quotientlogic|ArithHierarchy|Comprehension|Premise.*Witness|StrongInduction|FiniteConstructiveWitness|Logical|BitBisection",
+      "status": "historical lineage, reconstructed candidate"
+    },
+    {
+      "id": "T02",
+      "title": "Lists, order and repetition",
+      "disciplines": [
+        "WORD"
+      ],
+      "patterns": "List|Repeat|Nodup|Permutation|Fold|WordAlgebra|SequenceOps",
+      "status": "historical lineage, reconstructed candidate"
+    },
+    {
+      "id": "T03",
+      "title": "Word presentations and normal forms",
+      "disciplines": [
+        "WORD",
+        "TYP"
+      ],
+      "patterns": "NormalForm|Presentation|Presented|Syntax|Rewrite|Cancellation|WordRelation|ScalarFreePrefix",
+      "status": "historical lineage, reconstructed candidate"
+    },
+    {
+      "id": "T04",
+      "title": "Counting, child alphabets and branching",
+      "disciplines": [
+        "WORD",
+        "NUM"
+      ],
+      "patterns": "Alphabet|ChildIndex|FiniteChild|Counting|Branching|ArityEmbedding|UnaryPath|RootEdges|ExtendedLevels|Cardinality|BranchGrouping|BranchKey|ArityChain|^Arity$",
+      "status": "historical lineage, reconstructed candidate"
+    },
+    {
+      "id": "T05",
+      "title": "Number genesis and rational identity",
+      "disciplines": [
+        "NUM"
+      ],
+      "patterns": "PathNatural|PathInteger|PathOrder|Rational|Fraction|DepthQuotient|Number|Euclidean|BinaryArithmetic|SignedInteger|OrderedField",
+      "status": "historical lineage, reconstructed candidate"
+    },
+    {
+      "id": "T06",
+      "title": "Real numbers, apartness and completeness",
+      "disciplines": [
+        "ANAL",
+        "LOG"
+      ],
+      "patterns": "RealOrder|RealArithmetic|Apartness|Completeness|Cauchy|LiftingPrincip|ScalarApprox|ScalarStrength|TrackedExpression|RealField|FoundationsClosure|Sqrt|PinnedComplete|RealTail|RealTopology|ScalarSearch|RealEnergy|BitBisection",
+      "status": "historical lineage, reconstructed candidate"
+    },
+    {
+      "id": "T07",
+      "title": "Barycentric, prefix and L2 completions",
+      "disciplines": [
+        "ANAL"
+      ],
+      "patterns": "Barycentric|PrefixUniform|ModCompletion|L2|Hilbert|CompletionContract",
+      "status": "historical lineage, reconstructed candidate"
+    },
+    {
+      "id": "T08",
+      "title": "Rootless and axis-free primitive Omega orientation",
+      "disciplines": [
+        "BAUM"
+      ],
+      "patterns": "PrimitiveOmega|RootlessCore|RootlessTree|AxisFree|RootlessOrientation|OmegaTree|Automorphism|IntrinsicOrientation",
+      "status": "historical lineage, reconstructed candidate"
+    },
+    {
+      "id": "T09",
+      "title": "Global ends and prefix topology",
+      "disciplines": [
+        "BAUM",
+        "ANAL"
+      ],
+      "patterns": "EndSpace|Ends|Ray|PrefixTopology|BoundaryTopology|Cylinder|Entourage|Topological|Ultrametric|EndEncoding|PrefixChart|UnitIntervalBits|BallBits|OptimalBalls|Topology|OmegaPast",
+      "status": "historical lineage, reconstructed candidate"
+    },
+    {
+      "id": "T10",
+      "title": "Word shifts and grading",
+      "disciplines": [
+        "WORD",
+        "OP"
+      ],
+      "patterns": "WordShift|WordAction|Graded|Grading|HeightShift|DepthShift|PrefixOperator|ShiftOrder",
+      "status": "historical lineage, reconstructed candidate"
+    },
+    {
+      "id": "T11",
+      "title": "Word-to-Response bridges and chart isometries",
+      "disciplines": [
+        "BAUM",
+        "NETZ"
+      ],
+      "patterns": "WordPlacement|WordTransport|WordCone|WordResponse|ChartIso|ChartTransport|ChartCovariance|ChartChange|HaarResponseCovariance",
+      "status": "historical lineage, reconstructed candidate"
+    },
+    {
+      "id": "T12",
+      "title": "Finite dimension, longitudinal and transverse decomposition",
+      "disciplines": [
+        "FORM",
+        "ALG"
+      ],
+      "patterns": "Longitudinal|Transverse|LongTrans|Dimension|FiniteChildModule|BasisNondegenerate|FiniteBasis",
+      "status": "historical lineage, reconstructed candidate"
+    },
+    {
+      "id": "T13",
+      "title": "Local Response, R/P and Schur",
+      "disciplines": [
+        "NETZ"
+      ],
+      "patterns": "LocalResponse|ResponseP$|ResponseR$|StarResponse|StarSimplex|LocalStar$|Schur|ResponseAtlas|ResponseCoherence|Commutators$|TwoStar|FreeResp|TerminalFaces|ResponsePrerequisites|Shunt|TreeCompose|TreeLaplacian|SiblingResponse|ForwardResponse|AffineResponse|TwoTerminal",
+      "status": "historical lineage, reconstructed candidate"
+    },
+    {
+      "id": "T14",
+      "title": "Geometry, distance and local symmetry",
+      "disciplines": [
+        "BAUM",
+        "FORM"
+      ],
+      "patterns": "Geometry|Metric|Distance|PermutationClassification|Gram|Symmetry|Isometry",
+      "status": "historical lineage, reconstructed candidate"
+    },
+    {
+      "id": "T15",
+      "title": "Complex history and information loss",
+      "disciplines": [
+        "INFO",
+        "ALG"
+      ],
+      "patterns": "History|InformationLoss|ComplexObstruction|CompositionTransport|CompositionHistory|HistoryTransport|PhaseLoss",
+      "status": "historical lineage, reconstructed candidate"
+    },
+    {
+      "id": "T16",
+      "title": "Lie, birth, Clifford and quaternions",
+      "disciplines": [
+        "LIE",
+        "ALG"
+      ],
+      "patterns": "Lie|Clifford|Quaternion|Spin|Bivector|BirthBracket",
+      "status": "historical lineage, reconstructed candidate"
+    },
+    {
+      "id": "T17",
+      "title": "Lorentz forms, signature and normalization",
+      "disciplines": [
+        "FORM",
+        "LIE"
+      ],
+      "patterns": "Lorentz|B13|Boost|Signature|NormSelection|SignAmbiguity",
+      "status": "historical lineage, reconstructed candidate"
+    },
+    {
+      "id": "T18",
+      "title": "Zorn, G2 and alternative products",
+      "disciplines": [
+        "ALG",
+        "LIE"
+      ],
+      "patterns": "Zorn|Octonion|G2Structure|AlternativeProduct|Moufang|Triality",
+      "status": "historical lineage, reconstructed candidate"
+    },
+    {
+      "id": "T19",
+      "title": "Finite networks: grounded, wired and free",
+      "disciplines": [
+        "NETZ"
+      ],
+      "patterns": "Grounded|Wired|FreeTrace|FiniteNetwork|TreeDirichlet|TreeStars|FiniteTree|NetworkAssembly",
+      "status": "historical lineage, reconstructed candidate"
+    },
+    {
+      "id": "T20",
+      "title": "Primitive edges, cuts and global tree structure",
+      "disciplines": [
+        "BAUM",
+        "NETZ"
+      ],
+      "patterns": "PrimitiveEdge|PrimitiveCut|FiniteWalk|TreeReach|TreePath|Hull|FiniteCut|ConeEmbedding|Ancestor|ParentEdge|FiniteSlice|BranchAvoid|BranchGroup|ForwardCone|Primitive.*Boundary|OmegaTranslation|FullDomainTree|ParentBranch|PathRigidity|DiscretePaths",
+      "status": "historical lineage, reconstructed candidate"
+    },
+    {
+      "id": "T21",
+      "title": "Global free Response and multi-terminal existence",
+      "disciplines": [
+        "NETZ",
+        "BAUM"
+      ],
+      "patterns": "FreeResponse|MultiTerminal|FiniteResponse|ResponseExist|VoltageExtension|GlobalResponse|ArbitraryFiniteCut|ResponseVariational|GlobalFree|TwoTerminal.*(?:Exist|Response)|FiniteTerminals|IntrinsicEnergyResponse|GlobalPinResponse|RootPinResponse",
+      "status": "historical lineage, reconstructed candidate"
+    },
+    {
+      "id": "T22",
+      "title": "Schur reduction and solver agreement",
+      "disciplines": [
+        "NETZ",
+        "RAND"
+      ],
+      "patterns": "Schur|Solver|Elimination|CutFold|ComputedDtN|Kron|Reduction|DirichletTransport|Thevenin|NormalGalerkin|NestedGalerkin|Galerkin|Reminimize|JunctionMin|JunctionCompetitor|Compression",
+      "status": "historical lineage, reconstructed candidate"
+    },
+    {
+      "id": "T23",
+      "title": "Complement networks, gluing and local roles",
+      "disciplines": [
+        "NETZ",
+        "OP"
+      ],
+      "patterns": "Complement|Gluing|Glue|CompositionTransport|CutProjection|RegionalCut|CutBackAction|ResidualCoupling|ExteriorBudget",
+      "status": "historical lineage, reconstructed candidate"
+    },
+    {
+      "id": "T24",
+      "title": "Gauge quotient, Green operators and current duality",
+      "disciplines": [
+        "RAND",
+        "NETZ"
+      ],
+      "patterns": "Gauge|Green|Current|Duality|DualAlgebra|Dipole|Flux|Charge",
+      "status": "historical lineage, reconstructed candidate"
+    },
+    {
+      "id": "T25",
+      "title": "Green geometry of actual ends",
+      "disciplines": [
+        "RAND",
+        "BAUM"
+      ],
+      "patterns": "Green.*(?:Distance|Hull|Geometry|Dipole|Polarization|Invariant|Metric|Overlap)|End.*Green|ConeDistance|GreenConverge",
+      "status": "historical lineage, reconstructed candidate"
+    },
+    {
+      "id": "T26",
+      "title": "Cofinal cuts and constructive obstructions",
+      "disciplines": [
+        "LOG",
+        "ANAL"
+      ],
+      "patterns": "Cofinal|FirstHit|Supremum|LogicalBoundary|BooleanSearch|FinitePrefix|DecisionTransfer|NoFinite|Choice|ApartnessStrength|Nonvacuity|RecordLogic|XorBoundary",
+      "status": "historical lineage, reconstructed candidate"
+    },
+    {
+      "id": "T27",
+      "title": "Edge integration and primitive completion",
+      "disciplines": [
+        "ANAL",
+        "RAND"
+      ],
+      "patterns": "EdgeIntegr|PrimitiveCompletion|EnergyCompletion|TrackedEnergy|GradientCompletion|PathIntegral|Gradient|CompletionEmbedding|PathIntegrated|Edgewise|EdgeTail|EdgeCarrier|EnergyDomain|EnergyLimit|PrimitiveEnergy|TrackedLifting|EnergyTruncation|TruncationCarrier|FiniteEdgeEnergy|PinnedRealEnergy",
+      "status": "historical lineage, reconstructed candidate"
+    },
+    {
+      "id": "T28",
+      "title": "Harmonic q-sectors and cofinite stars",
+      "disciplines": [
+        "RAND",
+        "ANAL"
+      ],
+      "patterns": "Harmonic|Cofinite|ChildProfile|BalancedCurrent|SectorProfile",
+      "status": "historical lineage, reconstructed candidate"
+    },
+    {
+      "id": "T29",
+      "title": "Variational spaces and raw ray traces",
+      "disciplines": [
+        "ANAL",
+        "RAND"
+      ],
+      "patterns": "Variation|RayTrace|RawTrace|TraceSpace|EnergyMin|Minimizer|DirichletLeast|EnergyGap|FiniteMin|FiniteVariance|Variance|EnergyOrthogonality|Minimum|FiniteOrthogonality|LayerPinning|FiniteEnergy",
+      "status": "historical lineage, reconstructed candidate"
+    },
+    {
+      "id": "T30",
+      "title": "Haar decomposition and actual boundary space",
+      "disciplines": [
+        "ANAL",
+        "OP"
+      ],
+      "patterns": "Haar|Wavelet|BoundarySpace|NamedSeries|PairSpace|SquareSeries|LinearSeries|PairedSeries",
+      "status": "historical lineage, reconstructed candidate"
+    },
+    {
+      "id": "T31",
+      "title": "Trace, capacity and Dirichlet operator",
+      "disciplines": [
+        "RAND",
+        "ANAL"
+      ],
+      "patterns": "Trace|Capacity|Dirichlet|DtN|BoundaryEnergy",
+      "status": "historical lineage, reconstructed candidate"
+    },
+    {
+      "id": "T32",
+      "title": "Finite DtN limits and operator convergence",
+      "disciplines": [
+        "RAND",
+        "ANAL"
+      ],
+      "patterns": "DtN.*Limit|Limit.*DtN|OperatorLimit|OperatorConvergence|ProjectionLimit|NamedProjectionLimit|WiredLimit|GroundedLimit|LimitContracts",
+      "status": "historical lineage, reconstructed candidate"
+    },
+    {
+      "id": "T33",
+      "title": "Sector transfer, directed unions and approximation",
+      "disciplines": [
+        "ANAL",
+        "OP"
+      ],
+      "patterns": "SectorTransfer|DirectedUnion|Approximation|TailBound|TailModulus|SectorApprox|ProfileLimit|ApproxClosure|ApproximationClosure|Truncation|Galerkin|Tail$|TailPrecision|TailCounterprecision|TransferTail|FiniteDensity|NamedNormPrecision|EnergyDensity|Modulus|Precision|ApproximateKernel",
+      "status": "historical lineage, reconstructed candidate"
+    },
+    {
+      "id": "T34",
+      "title": "Global projections, pairing and noncommutation",
+      "disciplines": [
+        "OP",
+        "ALG"
+      ],
+      "patterns": "Projection|Pairing|Noncommut|Commutator|Complement|Projector|PairMasks|MaskGeometry|OrthogonalComponent|Idempotent|Orthogonality|Adjoint|SignedOperator|Projection|CompressedReturn|Deflation|SectorOverlap|SectorKernel|MatrixEnergy|ResponseWeightDiagonal|ResidualRank",
+      "status": "historical lineage, reconstructed candidate"
+    },
+    {
+      "id": "T35",
+      "title": "History, dynamical order and time",
+      "disciplines": [
+        "INFO",
+        "ANAL"
+      ],
+      "patterns": "Dynamics|Dynamic|History|Iterat|Recurrence|Time|Flow|Orbit|Evolution|ResponseStep|Rotation|Clock|Nonperiodic|DiscreteMotion|HalfStep|Period|Oscillation|ActionContinuant|Wave|ChannelStep|ResponseOrder",
+      "status": "historical lineage, reconstructed candidate"
+    },
+    {
+      "id": "T36",
+      "title": "Global algebra and commutant",
+      "disciplines": [
+        "OP",
+        "ALG"
+      ],
+      "patterns": "Commutant|GlobalAlgebra|MatrixUnit|GlobalFiniteEnd|GlobalOp|OperatorAlgebra|GeneratedAlgebra|AlgebraClosure|CoupledAlgebra|MarkedAlgebra|CompressionAlgebra|CompletedGroup|PrimitiveWordGroup|MatrixBank|ResponseExpressions",
+      "status": "historical lineage, reconstructed candidate"
+    },
+    {
+      "id": "T37",
+      "title": "Complex subcarriers, parity and covering",
+      "disciplines": [
+        "ALG",
+        "OP"
+      ],
+      "patterns": "Complex|Parity|Cover|ComplexModule|ComplexCut|PairSpace|PairedAlgebra|HalfPhase|PlaneConjugation|ExternalPhase|ProjectiveOrientation|Bargmann|CircleParameter|IntrinsicPhase|PlaneSaturation",
+      "status": "historical lineage, reconstructed candidate"
+    },
+    {
+      "id": "T38",
+      "title": "Ternary spectral correction",
+      "disciplines": [
+        "SPEK",
+        "ALG"
+      ],
+      "patterns": "Ternary.*(?:Spect|Correct|Mode)|Spect.*Ternary|TernaryCorrection",
+      "status": "historical lineage, reconstructed candidate"
+    },
+    {
+      "id": "T39",
+      "title": "Global-to-local Lie and Clifford bridges",
+      "disciplines": [
+        "LIE",
+        "OP"
+      ],
+      "patterns": "Lie.*(?:Bridge|Global|Response|Transport)|Clifford.*(?:Bridge|Global|Response|Transport)|Response.*Lie|Global.*Lie|Spin.*Bridge",
+      "status": "historical lineage, reconstructed candidate"
+    },
+    {
+      "id": "T40",
+      "title": "Shell transport and holonomy",
+      "disciplines": [
+        "LIE",
+        "OP"
+      ],
+      "patterns": "Holonomy|Shell|Angle|Transport|Frame|Atlas",
+      "status": "historical lineage, reconstructed candidate"
+    },
+    {
+      "id": "T41",
+      "title": "Ambient holonomy and Lie-group closure",
+      "disciplines": [
+        "LIE",
+        "OP"
+      ],
+      "patterns": "Ambient.*(?:Holonomy|Lie|Transport|Group)|Holonomy|LieGroup|GroupClosure|WanderBridge|SpinFaithfulness",
+      "status": "historical lineage, reconstructed candidate"
+    },
+    {
+      "id": "T42",
+      "title": "Twist, Lorentz, split and signature",
+      "disciplines": [
+        "FORM",
+        "ALG"
+      ],
+      "patterns": "Twist|Lorentz|Split|Signature|ParaComplex|B13|Boost",
+      "status": "historical lineage, reconstructed candidate"
+    },
+    {
+      "id": "T43",
+      "title": "Families of forms, radical, defect and phase",
+      "disciplines": [
+        "FORM",
+        "ALG"
+      ],
+      "patterns": "FormFamily|FormOrbit|Radical|Defect|PhaseForm|FormComparison|Quadratic|BilinearForm|PolarKernel|SignedClassification|SignAction|UnitSign|CoreSign|InvariantForm|HalfForm|TernaryForm|FormTail|SkewPivot|Wedge|SquareNull",
+      "status": "historical lineage, reconstructed candidate"
+    },
+    {
+      "id": "T44",
+      "title": "Lattices, discrete invariants and theta",
+      "disciplines": [
+        "NUM",
+        "ALG"
+      ],
+      "patterns": "Lattice|Theta|DiscreteInvariant|IntegralForm",
+      "status": "historical lineage, reconstructed candidate"
+    },
+    {
+      "id": "T45",
+      "title": "Algebra nets, regions and locality",
+      "disciplines": [
+        "OP",
+        "BAUM"
+      ],
+      "patterns": "AlgebraNet|Locality|Isotony|Region|LocalAlgebra|Regional|CutAlgebra|FlagOperator|SectorAlgebra|LocalNet",
+      "status": "historical lineage, reconstructed candidate"
+    },
+    {
+      "id": "T46",
+      "title": "Center-reduced duality and missing bridges",
+      "disciplines": [
+        "OP",
+        "RAND"
+      ],
+      "patterns": "Center.*(?:Dual|Reduc|Elimin)|ReducedDual|Dual.*Center|DualReflexivity|SignedResponseIso|GaugeDual",
+      "status": "historical lineage, reconstructed candidate"
+    },
+    {
+      "id": "T47",
+      "title": "States, cyclic representations and types",
+      "disciplines": [
+        "OP",
+        "ALG"
+      ],
+      "patterns": "Cyclic|Representation|State|VonNeumann|GNS|TypeIII|StateSeparation|Faithful",
+      "status": "historical lineage, reconstructed candidate"
+    },
+    {
+      "id": "T48",
+      "title": "Persistence, autonomy and localization",
+      "disciplines": [
+        "INFO",
+        "OP"
+      ],
+      "patterns": "Persistent|Autonomy|Autonomous|Localization|Localisation|Protected|Stationary|Record|Memory|Capture|ReturnFree|PointerRetention|Stored|ReadyEnergy|CarrierBank|EscapeBank|Outlet|Silent|DelayedVisibility|BackAction",
+      "status": "historical lineage, reconstructed candidate"
+    },
+    {
+      "id": "T49",
+      "title": "Pearson-Bellissard and regional Vladimirov operators",
+      "disciplines": [
+        "SPEK",
+        "ANAL"
+      ],
+      "patterns": "Pearson|Bellissard|Vladimirov|Ultrametric.*Operator",
+      "status": "historical lineage, reconstructed candidate"
+    },
+    {
+      "id": "T50",
+      "title": "Spectral counting, zeta and dimension",
+      "disciplines": [
+        "SPEK",
+        "NUM"
+      ],
+      "patterns": "Zeta|SpectralCount|Multiplicity|Weyl|Euler|SpectralDimension|HaarMultiplicity",
+      "status": "historical lineage, reconstructed candidate"
+    },
+    {
+      "id": "T51",
+      "title": "Green resistance and point capacity",
+      "disciplines": [
+        "RAND",
+        "NETZ"
+      ],
+      "patterns": "Resistance|PointCapacity|Green|EffectiveR|Kron|Conductance",
+      "status": "historical lineage, reconstructed candidate"
+    },
+    {
+      "id": "T52",
+      "title": "Jump gradients, Dirac and spectral triples",
+      "disciplines": [
+        "SPEK",
+        "RAND"
+      ],
+      "patterns": "JumpGradient|Dirac|SpectralTriple|SpectralGradient|SpectralDeriv",
+      "status": "historical lineage, reconstructed candidate"
+    },
+    {
+      "id": "T53",
+      "title": "Spectral state and boundary distances",
+      "disciplines": [
+        "SPEK",
+        "ANAL"
+      ],
+      "patterns": "Spectral|StateDistance|BoundaryDistance|SpectralMetric|Spectrum|Eigen",
+      "status": "historical lineage, reconstructed candidate"
+    },
+    {
+      "id": "T54",
+      "title": "Dissipative dynamics and critical diffusion",
+      "disciplines": [
+        "ANAL",
+        "INFO"
+      ],
+      "patterns": "Diffusion|Dissipat|Relaxation|Heat|Decay|Semigroup|Leakage|ReturnBudget",
+      "status": "historical lineage, reconstructed candidate"
+    },
+    {
+      "id": "T55",
+      "title": "Global measure and metric obstructions",
+      "disciplines": [
+        "ANAL",
+        "LOG"
+      ],
+      "patterns": "Measure|MetricObstruction|GlobalMetric|Noncompact|Compactness|Gasket|Fractal|DimensionObstruction|NonSquare|TightPrecision|DepthContraction|MonotoneModulus",
+      "status": "historical lineage, reconstructed candidate"
+    },
+    {
+      "id": "T56",
+      "title": "Current, Hodge and effective cycle flows",
+      "disciplines": [
+        "RAND",
+        "FORM"
+      ],
+      "patterns": "Hodge|Cycle|Circulation|Kirchhoff|Current|Flux",
+      "status": "historical lineage, reconstructed candidate"
+    },
+    {
+      "id": "T57",
+      "title": "Statistical/quantum reconstruction and measurement",
+      "disciplines": [
+        "INFO",
+        "PHYS"
+      ],
+      "patterns": "DRP|Detector|Measurement|Record|Readout|ReadBoundary|Born|Probability|Gaussian|POVM|Event|Observation|EnergyTap|FoilEnergy|FoilDecisionTransfer|PhaseMeasure|SelectionNoGo|TwoStepLabels|BoxWrite|Output|FrontPackets|PacketPassage|Monitored|Effects|PhaseDiscrimination|JointGate|DarkWords|DarkAccess|DelayedInlet|PointerRetention|Read$|ReadBoundary|Aperture",
+      "status": "historical lineage, reconstructed candidate"
+    },
+    {
+      "id": "T58",
+      "title": "Effective scales, signature and clock calibration",
+      "disciplines": [
+        "PHYS",
+        "FORM"
+      ],
+      "patterns": "Clock|ActionScale|Scale|Calibration|Time|Signature|ADM|Chord|FoilNativeFlow|FoilAdjacentTransport",
+      "status": "historical lineage, reconstructed candidate"
+    },
+    {
+      "id": "T59",
+      "title": "Source coverage, historical alternatives and audit",
+      "disciplines": [
+        "META"
+      ],
+      "patterns": "Audit|Verification|Coverage|LayerCheck|Pending|SourceIndex",
+      "status": "historical lineage, reconstructed candidate"
+    },
+    {
+      "id": "T60",
+      "title": "Independent local and global genesis",
+      "disciplines": [
+        "NETZ",
+        "BAUM"
+      ],
+      "patterns": "LocalGlobal|GlobalLocal|Independent.*(?:Genesis|Response|Transport)|GenesisBridge|PrimitiveGenesis|WordCone|FiniteOmega|ChartAgreement",
+      "status": "historical lineage, reconstructed candidate"
+    },
+    {
+      "id": "T61",
+      "title": "Information fibres and reconstruction",
+      "disciplines": [
+        "INFO",
+        "OP"
+      ],
+      "patterns": "Information|Reconstruction|Observation|Readout|ReadBoundary|Identifiability|Inversion|Fiber|Fibre|Separation|FutureQuotient|Conditioning|FoilDecisionTransfer|FoilEnergy|RecordPullback|Probe|Read$|Visibility|Observer|Contrast|Information|Hidden|Observability|DarkWindow|Resolution|Coherence|PhaseDiscrimination|Noise|MarkingFit|CrossWitness",
+      "status": "historical lineage, reconstructed candidate"
+    },
+    {
+      "id": "T62",
+      "title": "Basis, coordinate carriers and finite operators",
+      "disciplines": [
+        "ALG",
+        "OP"
+      ],
+      "patterns": "Basis|Coordinate|MatrixUnit|Frame|FiniteOperator|FiniteEnd|PairSpace|PairMasks|Rank|Matrix|FiniteCarrier|Coordinate|LayerExpansion|ConcreteModes|OrderedPair|FiniteBlocks|ConcretePairs|NormalFit|MarkingVector",
+      "status": "historical lineage, reconstructed candidate"
+    },
+    {
+      "id": "T63",
+      "title": "Birth innovation, provenance and finite signature",
+      "disciplines": [
+        "INFO",
+        "FORM"
+      ],
+      "patterns": "Birth|Innovation|Provenance|FiniteSign|SignGate|FiniteSignature",
+      "status": "historical lineage, reconstructed candidate"
+    },
+    {
+      "id": "T64",
+      "title": "Prefix operators and reconstructible tree relations",
+      "disciplines": [
+        "WORD",
+        "OP"
+      ],
+      "patterns": "PrefixOperator|PrefixAction|PrefixRelation|PrefixReconstruct|PrefixSelection|WordAction|PrefixTreeIsomorphism",
+      "status": "historical lineage, reconstructed candidate"
+    },
+    {
+      "id": "T65",
+      "title": "Nonlocal coupling and mathematical physics comparison",
+      "disciplines": [
+        "OP",
+        "PHYS"
+      ],
+      "patterns": "Nonlocal|Coupling|Interaction|Exterior|Lateral|CrossSector|Crossed|ResponseCoupling|ResidualCoupling|CrossArity|SectorOverlap|CrossingEnergy|DirectedAperture|Nonlocal|Inlet|Neighbor|Interaction|JointComposition",
+      "status": "historical lineage, reconstructed candidate"
+    },
+    {
+      "id": "T66",
+      "title": "Completion carriers: rooted versus Omega",
+      "disciplines": [
+        "ANAL",
+        "BAUM"
+      ],
+      "patterns": "Completion|NamedCarrier|NamedSeries|Hilbert|EnergySpace|TrackedEnergy|CompTransfer|CarrierComparison|PairSpace|LimitPotential|PinnedRealEnergyCarrier|RealEnergyAlgebra|RealModuleLaws|EnergyClosure|TruncationCarrier|EdgeCarrier|NamedCarrier|ProperSubspace|LimitInSpan",
+      "status": "historical lineage, reconstructed candidate"
+    },
+    {
+      "id": "T67",
+      "title": "Axis-zero specialization versus general axes",
+      "disciplines": [
+        "BAUM",
+        "FORM"
+      ],
+      "patterns": "Axis|AxisZero|GeneralAxis|ArityZero|ArityGeneral|GeneralArity",
+      "status": "historical lineage, reconstructed candidate"
+    },
+    {
+      "id": "T68",
+      "title": "Four-child observation, parent edge and Schur elimination",
+      "disciplines": [
+        "NETZ",
+        "RAND"
+      ],
+      "patterns": "FourChild|FourPoint|FourSource|ParentEdge|Schur|Tetra|Four.*Observation",
+      "status": "historical lineage, reconstructed candidate"
+    },
+    {
+      "id": "T69",
+      "title": "Longitudinal/transverse at countably infinite branching",
+      "disciplines": [
+        "FORM",
+        "ANAL"
+      ],
+      "patterns": "Longitudinal|Transverse|InfiniteBranch|Countable|Cofinite|DimensionFoundation",
+      "status": "historical lineage, reconstructed candidate"
+    },
+    {
+      "id": "T70",
+      "title": "Parallel notions with shared names and canonicity",
+      "disciplines": [
+        "TYP",
+        "LOG"
+      ],
+      "patterns": "Canonical|Canonicity|Comparison|Equivalence|Obstruction|Parallel|BridgeContract|Coincidence",
+      "status": "historical lineage, reconstructed candidate"
+    },
+    {
+      "id": "T71",
+      "title": "Exact-to-continuum dynamics and semiclassical scaling",
+      "disciplines": [
+        "ANAL",
+        "OP",
+        "PHYS"
+      ],
+      "patterns": "Foil|Continuum|ChordClock|Semiclassical|Sturm|AngleCayley|AngleComparison|ResponseOrbit|RotationOrder|ResponseNonperiodic|Foil|Sturm|RotationOrder|DiscreteMotion|HalfStep|PeriodArithmetic|SectorPeriods|QuarterResponse|TwoInvolutions",
+      "status": "new proposed thread"
+    },
+    {
+      "id": "T72",
+      "title": "Constructive control, preparation and reachable Response modes",
+      "disciplines": [
+        "INFO",
+        "OP"
+      ],
+      "patterns": "Preparation|Control|Reachab|Synthesis|ReflectionWord|WordLength|ReturnBudget|Holding|Capture|Routing|PrimitivePhaseProbe|DirectedCoupling|Loading|Release|Reservoir|Intervention|PrimitiveWord|ConverterWord|WordBudget|WordSupport|GeneratedWord|WordEval|PrimitiveSeed|StrongPrimitiveSeed|PlaneConnectivity|ThresholdReach|BranchAccess|DarkAccess|ReturnProfiles|FrontPackets|PacketPassage|DirectedCrossing|Escape|CorrectionCertificate|Feedback|GateLaws|Inlet|Outlet",
+      "status": "new proposed thread"
+    }
+  ],
+  "subthreads": [
+    {
+      "id": "U-16-CLIFF",
+      "parent": "T16",
+      "title": "Clifford core, representation and algebraic operations",
+      "patterns": "CliffordBivectorLie|CliffordCore|CliffordModel|CliffordShell|CliffordSpinCerts",
+      "historical": true
+    },
+    {
+      "id": "U-16-CLIFF-EVEN",
+      "parent": "U-16-CLIFF",
+      "title": "Even Clifford classification",
+      "patterns": "EvenCliffordClassification",
+      "historical": true
+    },
+    {
+      "id": "U-16-QUAT",
+      "parent": "T16",
+      "title": "Quaternions and Lie bracket bridges",
+      "patterns": "QuaternionLie|TransverseQuaternion",
+      "historical": true
+    },
+    {
+      "id": "U-16-LIE",
+      "parent": "T16",
+      "title": "Birth Lie structures and Lie classification",
+      "patterns": "ResponseFullLieBasis|ResponseFullLieClassification|ResponseFullLieTransport|ResponseGenesisActualLieRotations|ResponseLie|ResponsePLieBasis|ResponsePLieClassification|ResponsePLieTransport",
+      "historical": true
+    },
+    {
+      "id": "U-16-BIRTH",
+      "parent": "T16",
+      "title": "Birth increments and transverse innovation",
+      "patterns": "GenesisBirth|GenesisTransverseBirth",
+      "historical": true
+    },
+    {
+      "id": "U-17-B13",
+      "parent": "T17",
+      "title": "B13 signature, Gram forms and transverse coordinates",
+      "patterns": "LorentzB13|B13Gram",
+      "historical": true
+    },
+    {
+      "id": "U-17-NORM",
+      "parent": "T17",
+      "title": "Lorentz normalization, ambiguity and sign",
+      "patterns": "LorentzNormalization|LorentzUniqueness|SignAmbiguity",
+      "historical": true
+    },
+    {
+      "id": "U-18-ZORN",
+      "parent": "T18",
+      "title": "Zorn product and coordinate carrier",
+      "patterns": "ZornCarrier|ZornCoord|ZornHistory|ZornObstruction|ZornPerm|ZornProduct|ZornProperties|ZornTransport",
+      "historical": true
+    },
+    {
+      "id": "U-18-G2",
+      "parent": "U-18-ZORN",
+      "title": "G2 coordinates, roots and structure",
+      "patterns": "ZornG2",
+      "historical": true
+    },
+    {
+      "id": "U-18-DER",
+      "parent": "U-18-ZORN",
+      "title": "Zorn derivations and Lie derivatives",
+      "patterns": "ZornDerivation|ZornLinearDerivations",
+      "historical": true
+    },
+    {
+      "id": "U-15-HIST",
+      "parent": "T15",
+      "title": "Histories and information loss",
+      "patterns": "Hist|History",
+      "historical": true
+    },
+    {
+      "id": "U-15-INFO",
+      "parent": "T15",
+      "title": "Information fibres and relations",
+      "patterns": "Information|Fiber",
+      "historical": true
+    },
+    {
+      "id": "U-21-FREE",
+      "parent": "T21",
+      "title": "Global free Response existence for finite terminals",
+      "patterns": "GlobalFreeExistence|FiniteFreeResponse|MultiTerminal",
+      "historical": true
+    },
+    {
+      "id": "U-21-VAR",
+      "parent": "T21",
+      "title": "Variational minimum and orthogonal decomposition",
+      "patterns": "VariationalSplit|Orthogonality|Junction",
+      "historical": true
+    },
+    {
+      "id": "U-22-SCHUR",
+      "parent": "T22",
+      "title": "Schur reduction and finite solvers",
+      "patterns": "Schur|Solver|Thevenin",
+      "historical": true
+    },
+    {
+      "id": "U-23-GLUE",
+      "parent": "T23",
+      "title": "Complement networks and constructive gluing",
+      "patterns": "Glue|Gluing|Junction",
+      "historical": true
+    },
+    {
+      "id": "U-23-ROLE",
+      "parent": "T23",
+      "title": "Local role changes and exterior contracts",
+      "patterns": "AdjacentStarOverlap|ExteriorEnergyVisibility|NestedExteriorBackreaction",
+      "historical": true
+    },
+    {
+      "id": "U-24-GREEN",
+      "parent": "T24",
+      "title": "Green kernel, gauge quotient and current pairing",
+      "patterns": "Green|Gauge|Current",
+      "historical": true
+    },
+    {
+      "id": "U-25-ENDS",
+      "parent": "T25",
+      "title": "Green distances and boundary reconstruction",
+      "patterns": "Green|Distance",
+      "historical": true
+    },
+    {
+      "id": "U-27-INTEG",
+      "parent": "T27",
+      "title": "Primitive real edge integration",
+      "patterns": "EdgeIntegral|EdgeIntegration",
+      "historical": true
+    },
+    {
+      "id": "U-27-TRACK",
+      "parent": "T27",
+      "title": "Tracked energy, supremum and completion",
+      "patterns": "Tracked|SupData|Completion",
+      "historical": true
+    },
+    {
+      "id": "U-30-HAAR",
+      "parent": "T30",
+      "title": "Finite Haar decomposition and balancing",
+      "patterns": "HaarFinite|HaarBalance|HaarOrthogonal",
+      "historical": true
+    },
+    {
+      "id": "U-30-COMP",
+      "parent": "T30",
+      "title": "Named Haar energy completion",
+      "patterns": "HaarNamed|HaarCompletion",
+      "historical": true
+    },
+    {
+      "id": "U-30-TRACK",
+      "parent": "U-30-COMP",
+      "title": "Haar tracking with explicit truncations",
+      "patterns": "HaarTracked|HaarTruncation",
+      "historical": true
+    },
+    {
+      "id": "U-31-TRACE",
+      "parent": "T31",
+      "title": "Boundary trace, capacity and Dirichlet operator",
+      "patterns": "HaarTrace|Dirichlet|Capacity",
+      "historical": true
+    },
+    {
+      "id": "U-34-PROJ",
+      "parent": "T34",
+      "title": "Reminimization projections, pairing and noncommutation",
+      "patterns": "Projector|Projection|reminimize",
+      "historical": true
+    },
+    {
+      "id": "U-35-HISTORY",
+      "parent": "T35",
+      "title": "Response histories and path dependence",
+      "patterns": "History|Histories|Predecessor",
+      "historical": true
+    },
+    {
+      "id": "U-40-TRANSP",
+      "parent": "T40",
+      "title": "Marked shell transports",
+      "patterns": "HaarAdjacentPlaneTransport|HaarPolarFrameTransport|HaarMarking",
+      "historical": true
+    },
+    {
+      "id": "U-40-HOL",
+      "parent": "T40",
+      "title": "Holonomy and parallel transport",
+      "patterns": "Holonomy|HaarThreeShellPolar",
+      "historical": true
+    },
+    {
+      "id": "U-41-LIE",
+      "parent": "T41",
+      "title": "Bivector, quaternion and Lie operator bridges",
+      "patterns": "BivectorLie|QuaternionLieBridge|LieClassification",
+      "historical": true
+    },
+    {
+      "id": "U-41-AMBIENT",
+      "parent": "T41",
+      "title": "Ambient rotations and commutators",
+      "patterns": "AmbientRotation|AmbientNoncommutativity",
+      "historical": true
+    },
+    {
+      "id": "U-42-TWIST",
+      "parent": "T42",
+      "title": "Twist and signed operators (not network splits)",
+      "patterns": "Twist",
+      "historical": true
+    },
+    {
+      "id": "U-42-SIGN",
+      "parent": "T42",
+      "title": "Signature and Lorentz choice",
+      "patterns": "Lorentz|Signature",
+      "historical": true
+    },
+    {
+      "id": "U-49-VLAD",
+      "parent": "T49",
+      "title": "Regional Vladimirov and Pearson-Bellissard",
+      "patterns": "Vladimirov|Pearson",
+      "historical": true
+    },
+    {
+      "id": "U-50-ZETA",
+      "parent": "T50",
+      "title": "Spectral counting and zeta function",
+      "patterns": "Zeta|Spectral",
+      "historical": true
+    },
+    {
+      "id": "U-52-DIRAC",
+      "parent": "T52",
+      "title": "Jump gradient and Dirac operator",
+      "patterns": "Dirac|Jump",
+      "historical": true
+    },
+    {
+      "id": "U-61-FIBER",
+      "parent": "T61",
+      "title": "Information fibres and reconstruction deficits",
+      "patterns": "Fiber|Information",
+      "historical": true
+    },
+    {
+      "id": "U-63-BIRTH",
+      "parent": "T63",
+      "title": "Birth signature and provenance",
+      "patterns": "Birth|Provenance",
+      "historical": true
+    },
+    {
+      "id": "U-64-PREFIX",
+      "parent": "T64",
+      "title": "Prefix operators and structure reconstruction",
+      "patterns": "Prefix|Reconstruction",
+      "historical": true
+    },
+    {
+      "id": "U-66-ROOT",
+      "parent": "T66",
+      "title": "Rooted versus rootless completions",
+      "patterns": "Completion|Rootless",
+      "historical": true
+    },
+    {
+      "id": "U-70-PAR",
+      "parent": "T70",
+      "title": "Parallel notions and canonicity",
+      "patterns": "Equiv|Canonical|Parallel",
+      "historical": true
+    },
+    {
+      "id": "U-06-CHOICE",
+      "parent": "T06",
+      "title": "Representative choice and constructive completeness",
+      "patterns": "Choice|Lifting|Completeness",
+      "historical": true
+    },
+    {
+      "id": "U-06-APART",
+      "parent": "T06",
+      "title": "Real apartness, LPO and Cauchy names",
+      "patterns": "Apartness|Scalar|Cauchy",
+      "historical": true
+    },
+    {
+      "id": "U-08-ROOTLESS",
+      "parent": "T08",
+      "title": "Omega tree, orientation and acyclicity",
+      "patterns": "Omega|Rootless",
+      "historical": true
+    },
+    {
+      "id": "U-09-END",
+      "parent": "T09",
+      "title": "End spaces and prefix topology",
+      "patterns": "End|Prefix",
+      "historical": true
+    },
+    {
+      "id": "U-19-BOUND",
+      "parent": "T19",
+      "title": "Ground, wired and free finite network energy",
+      "patterns": "Ground|Wired|Free",
+      "historical": true
+    },
+    {
+      "id": "U-26-COFINAL",
+      "parent": "T26",
+      "title": "Cofinal cuts and counterexamples",
+      "patterns": "Cofinal|Cut",
+      "historical": true
+    },
+    {
+      "id": "U-32-DTN",
+      "parent": "T32",
+      "title": "DtN limits and convergence",
+      "patterns": "DtN|Operator",
+      "historical": true
+    },
+    {
+      "id": "U-33-DIRECT",
+      "parent": "T33",
+      "title": "Directed cuts and Haar truncation",
+      "patterns": "Directed|Truncation",
+      "historical": true
+    },
+    {
+      "id": "U-36-COMM",
+      "parent": "T36",
+      "title": "Global algebra and commutant",
+      "patterns": "Commutant|Algebra",
+      "historical": true
+    },
+    {
+      "id": "U-37-COVER",
+      "parent": "T37",
+      "title": "Subcarriers, parity and covering",
+      "patterns": "Parity|Cover|Subcarrier",
+      "historical": true
+    },
+    {
+      "id": "U-43-RADICAL",
+      "parent": "T43",
+      "title": "Radicals, defects and form families",
+      "patterns": "Radical|Defect|Forms",
+      "historical": true
+    },
+    {
+      "id": "U-45-LOC",
+      "parent": "T45",
+      "title": "Algebra nets and local regions",
+      "patterns": "Region|Locality|Net",
+      "historical": true
+    },
+    {
+      "id": "U-46-COMPL",
+      "parent": "T46",
+      "title": "Relative commutants and duality obstruction",
+      "patterns": "Commutant|Duality",
+      "historical": true
+    },
+    {
+      "id": "U-48-AUTO",
+      "parent": "T48",
+      "title": "Persistence and autonomy in Response",
+      "patterns": "Autonomy|Persistence|History",
+      "historical": true
+    },
+    {
+      "id": "U-55-MASS",
+      "parent": "T55",
+      "title": "Measure and metric obstructions",
+      "patterns": "Mass|Metric|Measure",
+      "historical": true
+    },
+    {
+      "id": "U-56-HODGE",
+      "parent": "T56",
+      "title": "Flows and Hodge",
+      "patterns": "Hodge|Current|Flow",
+      "historical": true
+    },
+    {
+      "id": "U-60-BRIDGE",
+      "parent": "T60",
+      "title": "Independence of local/global genesis",
+      "patterns": "LocalGlobal|Glue|Bridge",
+      "historical": true
+    },
+    {
+      "id": "U-68-SCHUR",
+      "parent": "T68",
+      "title": "Four-child observation and Schur elimination",
+      "patterns": "Four|Schur|TwoStar",
+      "historical": true
+    },
+    {
+      "id": "U-69-BRANCH",
+      "parent": "T69",
+      "title": "Infinite branching and transverse structure",
+      "patterns": "Infinite|Branch|Transverse",
+      "historical": true
+    },
+    {
+      "id": "U-42-SPLIT",
+      "parent": "T42",
+      "title": "Marked split Lie structures (not network branching)",
+      "patterns": "Split.*Lie|Lie.*Split|ParaComplex",
+      "historical": true
+    },
+    {
+      "id": "T57.A",
+      "parent": "T57",
+      "title": "Detector records, loading and protected outputs",
+      "patterns": "DRP|Detector|ProtectedRecord|AutonomousDetector"
+    },
+    {
+      "id": "T57.B",
+      "parent": "T57",
+      "title": "Logical decision and event-selection boundary",
+      "patterns": "RecordLogic|XorBoundary|ExclusiveRecord|LogicalBoundary|DecisionTransfer|SelectionNoGo|PhaseMeasure"
+    },
+    {
+      "id": "T61.A",
+      "parent": "T61",
+      "title": "Regional phase, information and observability",
+      "patterns": "PhaseRead|ObservationFactor|Observability|Readout|FoilEnergy|RegionalSeparation|FutureQuotient"
+    },
+    {
+      "id": "T71.A",
+      "parent": "T71",
+      "title": "Exact angle comparisons and discrete orbits",
+      "patterns": "Sturm|ExactComparison|AngleCayley|FoilNativeFlow|FoilAutonomy|ResponseOrbit|RotationOrder"
+    },
+    {
+      "id": "T71.B",
+      "parent": "T71",
+      "title": "Adjacent transport, chord clock and continuum flow",
+      "patterns": "AdjacentTransport|FoilGreenClockBoundary|FoilNativeFlow|FoilRegionalNative|FoilCutBackAction"
+    },
+    {
+      "id": "T72.A",
+      "parent": "T72",
+      "title": "Preparation, control and synthesis",
+      "patterns": "Preparation|Control|Synthesis|ReflectionWord|WordLength|PrimitivePhaseProbe"
+    },
+    {
+      "id": "T72.B",
+      "parent": "T72",
+      "title": "Capture, release, storage and return",
+      "patterns": "Capture|Holding|Loading|Release|Reservoir|ReturnBudget|ReturnFree|Outlet|Routing"
+    },
+    {
+      "id": "T23.A",
+      "parent": "T23",
+      "title": "Response-induced coupling and resistance networks",
+      "patterns": "Gasket|Conductance|Resistance|ComplementNetwork|Kron|ExteriorAct|ComplementMixedEdge"
+    }
+  ],
+  "main_threads": [
+    {
+      "id": "H-HILBERT",
+      "title": "Hilbert-space route: energy, Haar and completion",
+      "threads": [
+        "T07",
+        "T27",
+        "T30",
+        "T31",
+        "T32",
+        "T33",
+        "T34",
+        "T66"
+      ]
+    },
+    {
+      "id": "H-ORDER-COMPLEX-SPLIT",
+      "title": "Order, complex and split-complex structures",
+      "threads": [
+        "T05",
+        "T06",
+        "T10",
+        "T12",
+        "T15",
+        "T16",
+        "T17",
+        "T18",
+        "T37",
+        "T39",
+        "T42",
+        "T63"
+      ]
+    },
+    {
+      "id": "H-CONTINUUM",
+      "title": "Discrete-to-continuum and logical measurement interface",
+      "threads": [
+        "T26",
+        "T35",
+        "T57",
+        "T58",
+        "T61",
+        "T71",
+        "T72"
+      ]
+    }
+  ],
+  "excluded_layers": [
+    "Verification",
+    "Pending"
+  ],
+  "note": "Editorial subject rules on current registered source module basenames; overlapping, not a proof of semantic equivalence. Prior membership is retained as provenance, not silently reapproved. Subject patterns match only at token starts (CamelCase, digit or underscore boundaries); compound_patterns lists the few intended mid-word compounds explicitly.",
+  "anchor_examples": {
+    "T71": [
+      "LocalStar.Rootless.ff_foil_sturm_native_nonzero",
+      "LocalStar.Rootless.ff_foil_adjacent_actual_iterate",
+      "LocalStar.Rootless.ff_foil_adjacent_actual_read"
+    ],
+    "T72": [
+      "LocalStar.Rootless.p3ps_word_existing",
+      "LocalStar.Rootless.p3rq_exact_delayed_arrival",
+      "LocalStar.Rootless.p3wl_operational_bridge"
+    ],
+    "T57": [
+      "LocalStar.Rootless.ff_foil_tap_record_decision_equiv",
+      "LocalStar.Rootless.ff_foil_tap_no_finite_dark_certificate"
+    ]
+  },
+  "compound_patterns": {
+    "T04": "InfiniteChild",
+    "T14": "Ultrametric",
+    "T26": "Noncofinal"
+  }
+}

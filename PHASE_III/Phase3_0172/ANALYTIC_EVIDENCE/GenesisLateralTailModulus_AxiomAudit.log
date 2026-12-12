@@ -1,0 +1,18 @@
+Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)
+Archive: CNNA 3.0171 (detached build)
+Archive SHA-256: 00695e1de0fc4d7c3bf63457b09052523cb1e38abf2b6753ac00bef18c5b9311
+GenesisLateralCycle SHA-256: 96802ddda26f7c69f47c55f3c8c6f8163e68b231266db6eb0e86a89b2ac5ce82
+GenesisBilateralBuffer SHA-256: 9fc6b4f61fdc612119e4b4ccee413cce956ad5a598acc5306890db8186df7d0b
+GenesisLateralNormObstruction SHA-256: f31e087ffff636c365f690f88b7f8ad9abd5aaa14466d10b50356506b0b0942c
+GenesisLateralTailModulus SHA-256: 71970072dcb0556a69103e962e63159e24054806f3a16b699c6dd56d1d021231
+'LocalStar.Rootless.ff_tail_edge_depth_bound' does not depend on any axioms
+'LocalStar.Rootless.ff_tail_sector_edges_deep' does not depend on any axioms
+'LocalStar.Rootless.ff_tail_layer_packet_zero' depends on axioms: [propext, Quot.sound]
+'LocalStar.Rootless.ff_tail_layer_projection_bound' depends on axioms: [propext, Quot.sound]
+'LocalStar.Rootless.ff_tail_uniform_layer' depends on axioms: [propext, Quot.sound]
+'LocalStar.Rootless.ff_tail_named_layer' depends on axioms: [propext, Quot.sound]
+'LocalStar.Rootless.ff_tail_uniform_sector' depends on axioms: [propext, Quot.sound]
+'LocalStar.Rootless.ff_tail_arm_depth' does not depend on any axioms
+'LocalStar.Rootless.ff_tail_arms_disjoint' depends on axioms: [propext]
+'LocalStar.Rootless.ff_tail_named_two_arms' depends on axioms: [propext, Quot.sound]
+'LocalStar.Rootless.ff_tail_two_arms_strong_zero' depends on axioms: [propext, Quot.sound]

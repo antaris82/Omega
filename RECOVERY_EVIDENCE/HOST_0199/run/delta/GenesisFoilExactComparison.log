@@ -1,0 +1,5 @@
+'LocalStar.Rootless.ff_foil_sturm_odd_step' depends on axioms: [propext]
+'LocalStar.Rootless.ff_foil_sturm_pair_odd' depends on axioms: [propext]
+'LocalStar.Rootless.ff_foil_sturm_pair_nonzero' depends on axioms: [propext]
+'LocalStar.Rootless.ff_foil_sturm_native_nonzero' depends on axioms: [propext]
+'LocalStar.Rootless.ff_foil_sturm_count_pair' does not depend on any axioms

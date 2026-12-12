@@ -1,0 +1,113 @@
+--- a/PHASE_III/Phase3_0176/GenesisOutletIteration.lean
++++ b/PHASE_III/Phase3_0176/GenesisOutletIteration.lean
+@@ -53,7 +53,7 @@
+   | nil => exact ff_outlet_iter_zero_fixed p b
+   | cons j n ih =>
+     cases j
+-    change P p b (A p (S p (ffOutletPower c n) w) (T (ffOutletIterTail p T c w n))) = _
++    change P p b (A p (S p (ffOutletPower c n) w) (T (ffOutletIterTail p T c w n))) = A p (S p (ffOutletPower c n) w) (T (ffOutletIterTail p T c w n))
+     rw [omegaHaarCompletion_reminimize_add,omegaHaarCompletion_reminimize_scale,hw,hi _ ih]
+ 
+ theorem ff_outlet_iteration_projected (p : N) (T : H p → H p) (c : R) (u w : H p)
+--- a/PHASE_III/Phase3_0176/GenesisPhaseStationarity.lean
++++ b/PHASE_III/Phase3_0176/GenesisPhaseStationarity.lean
+@@ -41,8 +41,8 @@
+       omegaHaarCompletion_pair_zero_right]
+   | cons u n ih =>
+     cases u
+-    change P p (C g) (A p (ffPersistentOutputFlat p g n) (X p g n)) = _
+-    rw [omegaHaarCompletion_reminimize_add,ih,ff_buffer_read_same p g.node g.arity g.out n]
++    change P p (C g) (A p (ffPersistentOutputFlat p g n) (X p g n)) = A p (ffPersistentOutputFlat p g n) (X p g n)
++    rw [omegaHaarCompletion_reminimize_add,ih,show P p (C g) (X p g n) = X p g n from ff_buffer_read_same p g.node g.arity g.out n]
+ 
+ theorem ff_stationarity_flat_defect_effect (p : N) (g : FFLateralSite) (n : TreeN) :
+     ffPersistentPhaseEffect p g true (ffPersistentOutputFlat p g (s n)) =
+@@ -94,7 +94,7 @@
+         congrArg (fun x => B p x (ffPersistentPhasePacket p g (s n) (-𝟙))) hp.symm
+       _ = _ := by rw [omegaHaarCompletion_reminimize_selfAdjoint,hm,omegaHaarCompletion_pair_zero_right]
+   rw [ff_stationarity_cross_age] at he
+-  exact one_ne_zero' he
++  exact TreeR.lt_irrefl (𝟘 : TreeR QStar) (by have h := TreeR.zero_lt_one (K := QStar); rw [he] at h; exact h)
+ 
+ theorem ff_stationarity_inlet_pullback (p : N) (g : FFLateralSite) (n j : TreeN) (x : H p) :
+     B p (ffLateralIn p g j) (cnnaMemory_iter p (U p g false) n x) =
+@@ -112,7 +112,7 @@
+       En p (P p (C g) (cnnaMemory_iter p (U p g false) n x)) +
+         B p (ffLateralIn p g n) x * B p (ffLateralIn p g n) x := by
+   change En p (P p (C g) (U p g false (cnnaMemory_iter p (U p g false) n x))) = _
+-  rw [ff_lateral_limit_capture_energy,ff_stationarity_inlet_pullback,TreeN.add_zero]
++  rw [show En p (P p (C g) (U p g false (cnnaMemory_iter p (U p g false) n x))) = En p (P p (C g) (cnnaMemory_iter p (U p g false) n x)) + B p (ffLateralIn p g o) (cnnaMemory_iter p (U p g false) n x) * B p (ffLateralIn p g o) (cnnaMemory_iter p (U p g false) n x) from ff_lateral_limit_capture_energy p g _,ff_stationarity_inlet_pullback,TreeN.add_zero]
+ 
+ end LocalStar.Rootless
+ 
+--- a/PHASE_III/Phase3_0176/CANDIDATE_INDEX.tsv
++++ b/PHASE_III/Phase3_0176/CANDIDATE_INDEX.tsv
+@@ -1,8 +1,8 @@
+ file	line	declaration	status	sha256
+-GenesisOutletIteration.lean	27	LocalStar.Rootless.ff_outlet_iteration_decompose	kandidat	b4646d881612dd6c94cfb1ffd825d790db0bbe3ce88ad59e146d7c61fc1f646c
+-GenesisOutletIteration.lean	48	LocalStar.Rootless.ff_outlet_iteration_tail_fixed	kandidat	b4646d881612dd6c94cfb1ffd825d790db0bbe3ce88ad59e146d7c61fc1f646c
+-GenesisOutletIteration.lean	59	LocalStar.Rootless.ff_outlet_iteration_projected	kandidat	b4646d881612dd6c94cfb1ffd825d790db0bbe3ce88ad59e146d7c61fc1f646c
+-GenesisOutletIteration.lean	72	LocalStar.Rootless.ff_outlet_iteration_energy	kandidat	b4646d881612dd6c94cfb1ffd825d790db0bbe3ce88ad59e146d7c61fc1f646c
++GenesisOutletIteration.lean	27	LocalStar.Rootless.ff_outlet_iteration_decompose	kandidat	cdbcf43c605c2e7e583cd3283e57c6a69b700c7740496942e8689e927bacd802
++GenesisOutletIteration.lean	48	LocalStar.Rootless.ff_outlet_iteration_tail_fixed	kandidat	cdbcf43c605c2e7e583cd3283e57c6a69b700c7740496942e8689e927bacd802
++GenesisOutletIteration.lean	59	LocalStar.Rootless.ff_outlet_iteration_projected	kandidat	cdbcf43c605c2e7e583cd3283e57c6a69b700c7740496942e8689e927bacd802
++GenesisOutletIteration.lean	72	LocalStar.Rootless.ff_outlet_iteration_energy	kandidat	cdbcf43c605c2e7e583cd3283e57c6a69b700c7740496942e8689e927bacd802
+ GenesisPersistentPhaseAccess.lean	39	LocalStar.Rootless.ff_phase_access_nonzero_translate_dark	kandidat	cafb849c455ae9351e97c3bdd66823de9a2f1da40a0f71587ac0c105e8db8325
+ GenesisPersistentPhaseAccess.lean	70	LocalStar.Rootless.ff_phase_access_tail_scalar	kandidat	cafb849c455ae9351e97c3bdd66823de9a2f1da40a0f71587ac0c105e8db8325
+ GenesisPersistentPhaseAccess.lean	131	LocalStar.Rootless.ff_phase_access_packet_scalar	kandidat	cafb849c455ae9351e97c3bdd66823de9a2f1da40a0f71587ac0c105e8db8325
+@@ -29,13 +29,13 @@
+ GenesisPersistentPhaseReadout.lean	302	LocalStar.Rootless.ff_phase_flat_boundary	kandidat	523f155e0e4daac35deaedaafac2dc2e9658fe3f2a95e9fb09515e494a561a5b
+ GenesisPersistentPhaseReadout.lean	331	LocalStar.Rootless.ff_phase_flat_defect_energy	kandidat	523f155e0e4daac35deaedaafac2dc2e9658fe3f2a95e9fb09515e494a561a5b
+ GenesisPersistentPhaseReadout.lean	342	LocalStar.Rootless.ff_phase_single_step_soft_packets	kandidat	523f155e0e4daac35deaedaafac2dc2e9658fe3f2a95e9fb09515e494a561a5b
+-GenesisPhaseStationarity.lean	33	LocalStar.Rootless.ff_stationarity_flat_fixed	kandidat	97162ddfa7dd9c65cf23e266c6bc38181219f56e43173f61b0d1076f9a99c2d0
+-GenesisPhaseStationarity.lean	47	LocalStar.Rootless.ff_stationarity_flat_defect_effect	kandidat	97162ddfa7dd9c65cf23e266c6bc38181219f56e43173f61b0d1076f9a99c2d0
+-GenesisPhaseStationarity.lean	71	LocalStar.Rootless.ff_stationarity_flat_effect_balance	kandidat	97162ddfa7dd9c65cf23e266c6bc38181219f56e43173f61b0d1076f9a99c2d0
+-GenesisPhaseStationarity.lean	76	LocalStar.Rootless.ff_stationarity_cross_age	kandidat	97162ddfa7dd9c65cf23e266c6bc38181219f56e43173f61b0d1076f9a99c2d0
+-GenesisPhaseStationarity.lean	87	LocalStar.Rootless.ff_stationarity_no_sharp_cut	kandidat	97162ddfa7dd9c65cf23e266c6bc38181219f56e43173f61b0d1076f9a99c2d0
+-GenesisPhaseStationarity.lean	99	LocalStar.Rootless.ff_stationarity_inlet_pullback	kandidat	97162ddfa7dd9c65cf23e266c6bc38181219f56e43173f61b0d1076f9a99c2d0
+-GenesisPhaseStationarity.lean	110	LocalStar.Rootless.ff_stationarity_capture_step	kandidat	97162ddfa7dd9c65cf23e266c6bc38181219f56e43173f61b0d1076f9a99c2d0
++GenesisPhaseStationarity.lean	33	LocalStar.Rootless.ff_stationarity_flat_fixed	kandidat	5afd5b7d0fd025521e3339c052ab7bca1a3a46a3743c1bb2fbd81889e52635d0
++GenesisPhaseStationarity.lean	47	LocalStar.Rootless.ff_stationarity_flat_defect_effect	kandidat	5afd5b7d0fd025521e3339c052ab7bca1a3a46a3743c1bb2fbd81889e52635d0
++GenesisPhaseStationarity.lean	71	LocalStar.Rootless.ff_stationarity_flat_effect_balance	kandidat	5afd5b7d0fd025521e3339c052ab7bca1a3a46a3743c1bb2fbd81889e52635d0
++GenesisPhaseStationarity.lean	76	LocalStar.Rootless.ff_stationarity_cross_age	kandidat	5afd5b7d0fd025521e3339c052ab7bca1a3a46a3743c1bb2fbd81889e52635d0
++GenesisPhaseStationarity.lean	87	LocalStar.Rootless.ff_stationarity_no_sharp_cut	kandidat	5afd5b7d0fd025521e3339c052ab7bca1a3a46a3743c1bb2fbd81889e52635d0
++GenesisPhaseStationarity.lean	99	LocalStar.Rootless.ff_stationarity_inlet_pullback	kandidat	5afd5b7d0fd025521e3339c052ab7bca1a3a46a3743c1bb2fbd81889e52635d0
++GenesisPhaseStationarity.lean	110	LocalStar.Rootless.ff_stationarity_capture_step	kandidat	5afd5b7d0fd025521e3339c052ab7bca1a3a46a3743c1bb2fbd81889e52635d0
+ GenesisResponseRankFrontier.lean	31	LocalStar.Rootless.ff_frontier_period_six	kandidat	9b5edb84e8b9b16ff1a38eca8195e939206a582e78fa3d53e1437eaf171d1d94
+ GenesisResponseRankFrontier.lean	55	LocalStar.Rootless.ff_frontier_permanent_label_already_present	kandidat	9b5edb84e8b9b16ff1a38eca8195e939206a582e78fa3d53e1437eaf171d1d94
+ GenesisResponseRankFrontier.lean	63	LocalStar.Rootless.ff_frontier_same_region_no_distinct_permanent_labels	kandidat	9b5edb84e8b9b16ff1a38eca8195e939206a582e78fa3d53e1437eaf171d1d94
+--- a/PHASE_III/Phase3_0176/SOURCE_PROVENANCE.json
++++ b/PHASE_III/Phase3_0176/SOURCE_PROVENANCE.json
+@@ -3,9 +3,9 @@
+   "native": {
+     "GenesisPersistentPhaseAccess.lean": "cafb849c455ae9351e97c3bdd66823de9a2f1da40a0f71587ac0c105e8db8325",
+     "GenesisPersistentPhaseReadout.lean": "523f155e0e4daac35deaedaafac2dc2e9658fe3f2a95e9fb09515e494a561a5b",
+-    "GenesisPhaseStationarity.lean": "97162ddfa7dd9c65cf23e266c6bc38181219f56e43173f61b0d1076f9a99c2d0",
++    "GenesisPhaseStationarity.lean": "5afd5b7d0fd025521e3339c052ab7bca1a3a46a3743c1bb2fbd81889e52635d0",
+     "GenesisResponseRankFrontier.lean": "9b5edb84e8b9b16ff1a38eca8195e939206a582e78fa3d53e1437eaf171d1d94",
+-    "GenesisOutletIteration.lean": "b4646d881612dd6c94cfb1ffd825d790db0bbe3ce88ad59e146d7c61fc1f646c"
++    "GenesisOutletIteration.lean": "cdbcf43c605c2e7e583cd3283e57c6a69b700c7740496942e8689e927bacd802"
+   },
+   "upstream": {
+     "GenesisResponseRankFrontier.lean": "9b5edb84e8b9b16ff1a38eca8195e939206a582e78fa3d53e1437eaf171d1d94",
+--- a/CLEAN_MANIFEST.tsv
++++ b/CLEAN_MANIFEST.tsv
+@@ -5691,14 +5691,14 @@
+ PHASE_III/Phase3_0176/ANALYTIC_EVIDENCE/GenesisResponseRankFrontier_LeanAudit.log	426614462b035373c4fe7c002962e3385b85c15a93cecb9c838a014f22029ee9
+ PHASE_III/Phase3_0176/ANALYTIC_EVIDENCE/HOST_MERGE.log	263fb272c9cdfc126cd2c0fc978725402deb98947edcc0ab5711b7fe0a410294
+ PHASE_III/Phase3_0176/ANALYTIC_EVIDENCE/STOCK_PREFLIGHT.json	e6ba21bfc39eb32d2f56cd5c79120a7ea79dd2c942785e61e2a2226890488992
+-PHASE_III/Phase3_0176/CANDIDATE_INDEX.tsv	444b3499cd950dea8a359c48f1a2a3a34a6134d53d3a6fbda499dab03eb26245
+-PHASE_III/Phase3_0176/GenesisOutletIteration.lean	b4646d881612dd6c94cfb1ffd825d790db0bbe3ce88ad59e146d7c61fc1f646c
++PHASE_III/Phase3_0176/CANDIDATE_INDEX.tsv	990d61fa196d924934984b504709ca410ad3a5ad802fa22a360bebeb895dc263
++PHASE_III/Phase3_0176/GenesisOutletIteration.lean	cdbcf43c605c2e7e583cd3283e57c6a69b700c7740496942e8689e927bacd802
+ PHASE_III/Phase3_0176/GenesisPersistentPhaseAccess.lean	cafb849c455ae9351e97c3bdd66823de9a2f1da40a0f71587ac0c105e8db8325
+ PHASE_III/Phase3_0176/GenesisPersistentPhaseReadout.lean	523f155e0e4daac35deaedaafac2dc2e9658fe3f2a95e9fb09515e494a561a5b
+-PHASE_III/Phase3_0176/GenesisPhaseStationarity.lean	97162ddfa7dd9c65cf23e266c6bc38181219f56e43173f61b0d1076f9a99c2d0
++PHASE_III/Phase3_0176/GenesisPhaseStationarity.lean	5afd5b7d0fd025521e3339c052ab7bca1a3a46a3743c1bb2fbd81889e52635d0
+ PHASE_III/Phase3_0176/GenesisResponseRankFrontier.lean	9b5edb84e8b9b16ff1a38eca8195e939206a582e78fa3d53e1437eaf171d1d94
+ PHASE_III/Phase3_0176/RESEARCH_FINDINGS.md	dab097965276e5aa2cbec5f1a59ebc7e2afcd5b81738d8e4670063561039e2b2
+-PHASE_III/Phase3_0176/SOURCE_PROVENANCE.json	54627968953e12a109d168b0403391f1f4c586ac8e361361c3cd256b36e24161
++PHASE_III/Phase3_0176/SOURCE_PROVENANCE.json	0650eb81d2d5d4543754c2d56431e62df7a88579694763bbe91a3ebf23ca7ae1
+ PHASE_III/Phase3_0176/STAGING.json	ade5803cd56cacef148d54b093e5b0e6c37917867571d7a422a77cffca1f511f
+ PROVENANCE_VERSION.md	f093cc6c33f50bd29884f7c3fe9903e645ed58070b2a5041c8c3527d1c0324bb
+ Pending/Review/Rootless_F0_A1/FiniteResponseBridge.lean	a858bf4130d92bda74c8c90bb0aed4993a3c15cf85cb09934acd375a87023bc5

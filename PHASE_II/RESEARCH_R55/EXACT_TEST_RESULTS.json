@@ -1,0 +1,35 @@
+{
+  "schema": "cnna.r55.layer-exact-tests.v1",
+  "status": "PASS_EXACT_FINITE_MODEL_ONLY",
+  "tested_energies": 1000,
+  "star_graph_premise": "primitive star with distinct leaves and positive rational conductances",
+  "effective_laplacian": "diag(g)-g*g^T/sum(g); all distinct terminal pairs coupled",
+  "response_cycle_for_k_ge_3": true,
+  "original_primitive_graph_acyclic": true,
+  "unit_action_pairs": 150720,
+  "4_to_2_adic_valuation_pairs": 4032,
+  "principal_block_vs_reminimization": {
+    "full_3_star_pair_block": [
+      [
+        "2/3",
+        "-1/3"
+      ],
+      [
+        "-1/3",
+        "2/3"
+      ]
+    ],
+    "reminimized_2_star": [
+      [
+        "1/2",
+        "-1/2"
+      ],
+      [
+        "-1/2",
+        "1/2"
+      ]
+    ],
+    "not_equal": true
+  },
+  "warning": "Finite rational model is NOT an execution of the real Ω omegaFiniteDtNMatrix or a Lean kernel proof; its transfer requires exact source-specific lemmas."
+}

@@ -1,0 +1,7 @@
+/home/claude/p3gp/controls/W4_no_even.lean:35:59: error: Type mismatch
+  rfl
+has type
+  ?m.5 = ?m.5
+but is expected to have type
+  q (S p (-𝟙) x✝) = q x✝
+'LocalStar.Rootless.w4_no_even' depends on axioms: [propext, sorryAx, Quot.sound]

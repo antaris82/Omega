@@ -1,0 +1,6 @@
+RANK 2: M=2, r=1, rigorous bound <= 61/10^4
+RANK 5: M=3, r=3, rigorous bound <= 53/10^7
+RANK 10: M=4, r=7, rigorous bound <= 18/10^13
+RANK 15: M=5, r=11, rigorous bound <= 51/10^21
+RANK 20: M=7, r=14, rigorous bound <= 16/10^29
+PASS 4491 {'commutator squared norm': 49, 'connected exterior uniqueness': 1620, 'disconnected zero component': 20, 'energy conservation': 49, 'exterior square split': 1620, 'leakage lower and upper': 980, 'rigorous rounded envelope': 5, 'single step leakage': 49, 'weight envelope': 99}

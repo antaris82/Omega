@@ -1,0 +1,27 @@
+{
+  "graph": {
+    "N": 31209,
+    "T": 330355,
+    "V": 699239
+  },
+  "actual_delta": {
+    "N": 44,
+    "T": 740,
+    "V": 1842
+  },
+  "order_endpoints": 457,
+  "hilbert_endpoints": 516,
+  "note": "Actual host T/V only, no candidate edges.",
+  "open": [
+    "New candidates not kernel checked.",
+    "Scope: canonical selected sector with branching q>=2; arbitrary selected labels, general cross pairing, exact optimal constant on named carrier pending.",
+    "Rev48, T19, N6 literal k=0, B4, Sigma1, SequenceLifting and Fan remain open.",
+    "H-CONTINUUM is a separate research index, no reverse imports; FR-ARI-007 B1 integer spectral sum already productive, no RH claim."
+  ],
+  "candidate_modules": [
+    "Phase3_0089.AmbientSectorProjection",
+    "Phase3_0089.NamedEdgeMask",
+    "Phase3_0089.SectorProjectionEndpoint"
+  ],
+  "candidate_count": 48
+}

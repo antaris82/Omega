@@ -1,0 +1,30 @@
+{
+  "status": "PENDING_HOST_BUILD_AND_NEW_COMPARISON_AUDIT",
+  "retired_copies": {
+    "Phase3_0125/MarkedChart.lean": {
+      "core_path": "PHASE_III/Phase3_0125/MarkedChart.lean",
+      "sha256": "4058cc5a0406a7b56329a974286f5c071e3082c5f6d0971e1dac1b868d0797df"
+    },
+    "Bridge/MarkedAlgebras.lean": {
+      "core_path": "PHASE_III/Phase3_0126/MarkedAlgebras.lean",
+      "sha256": "0dad33039897bdcdfd0b5381e2b1055b44c3be1b13a942bd5685ac319b2cd213"
+    }
+  },
+  "historical_snapshot_sha256": "1c19f7e0cca600c988896d0b624b6318b1fbbcfd21a60541a23eca3ac1fb5102",
+  "historical_migration_sha256": "1405930d470cc9fc6c411c181242d9fb98fca5c524f0c5ddfa57d9c29b849ca9",
+  "new_core_modules": [
+    "Phase3_0125.MarkedChart",
+    "Phase3_0125.QuaternionFixture",
+    "Phase3_0125.ResponseSpin",
+    "Phase3_0126.MarkedAlgebras",
+    "Phase3_0126.SpinAction",
+    "Phase3_0126.SpinChartTransport",
+    "Phase3_0126.SpinFaithfulness",
+    "Phase3_0126.SpinHamilton",
+    "Phase3_0126.SpinWanderBridge",
+    "Phase3_0126.WanderingIncrement",
+    "Phase3_0126.WanderingWindowBound"
+  ],
+  "host_baseline_sha256": "a47cd427ed991bbf2a1b75d9cd20c98757e9fee1aa17a2dbfcc48fd5d01add86",
+  "registry_and_kernel_graph": "frozen; do not treat worktree as release-consistent until actual exports are merged"
+}

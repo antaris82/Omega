@@ -1,0 +1,161 @@
+{
+  "scope": "Actual productive graph paths; null is no exported path found or ambiguous short name, not independence. Candidate source references separate.",
+  "paths": [
+    {
+      "start": "r164MarkedShell_adjacent_angle",
+      "end": "r164ShellProjection_angle",
+      "path": [
+        {
+          "source": "LocalStar.Rootless.r164MarkedShell_adjacent_angle",
+          "kind": "V",
+          "target": "LocalStar.Rootless.r164ShellProjection_angle"
+        }
+      ]
+    },
+    {
+      "start": "r164MarkedShell_adjacent_overlap",
+      "end": "omegaChildStar_parentEdge",
+      "path": [
+        {
+          "source": "LocalStar.Rootless.r164MarkedShell_adjacent_overlap",
+          "kind": "V",
+          "target": "LocalStar.Rootless.omegaChildStar_parentEdge"
+        }
+      ]
+    },
+    {
+      "start": "r165ShellPlane_complex_square",
+      "end": "r164MarkedShell_adjacent_angle",
+      "path": [
+        {
+          "source": "LocalStar.Rootless.r165ShellPlane_complex_square",
+          "kind": "V",
+          "target": "LocalStar.Rootless.r165ShellPlane_complex"
+        },
+        {
+          "source": "LocalStar.Rootless.r165ShellPlane_complex",
+          "kind": "V",
+          "target": "LocalStar.Rootless.r165ShellMode_product"
+        },
+        {
+          "source": "LocalStar.Rootless.r165ShellMode_product",
+          "kind": "V",
+          "target": "LocalStar.Rootless.r164BinaryTernaryShell_angle"
+        },
+        {
+          "source": "LocalStar.Rootless.r164BinaryTernaryShell_angle",
+          "kind": "V",
+          "target": "LocalStar.Rootless.r164MarkedShell_adjacent_angle"
+        }
+      ]
+    },
+    {
+      "start": "r165ShellPlane_clifford",
+      "end": "r165ShellPlane_complex",
+      "path": [
+        {
+          "source": "LocalStar.Rootless.r165ShellPlane_clifford",
+          "kind": "V",
+          "target": "LocalStar.Rootless.r165ShellPlane_mixed"
+        },
+        {
+          "source": "LocalStar.Rootless.r165ShellPlane_mixed",
+          "kind": "V",
+          "target": "LocalStar.Rootless.r165ShellPlane_complex"
+        }
+      ]
+    },
+    {
+      "start": "r168BinaryTernaryBinary_pair_preserved",
+      "end": "r167BinaryTernaryBinary_transport_coordinates",
+      "path": [
+        {
+          "source": "LocalStar.Rootless.r168BinaryTernaryBinary_pair_preserved",
+          "kind": "V",
+          "target": "LocalStar.Rootless.r167BinaryTernaryBinary_transport_coordinates"
+        }
+      ]
+    },
+    {
+      "start": "r169Rectangle_nonflat_of_gap",
+      "end": "r169LeftChange_coordinates",
+      "path": [
+        {
+          "source": "LocalStar.Rootless.r169Rectangle_nonflat_of_gap",
+          "kind": "V",
+          "target": "LocalStar.Rootless.r169RectanglePathRL_first"
+        },
+        {
+          "source": "LocalStar.Rootless.r169RectanglePathRL_first",
+          "kind": "V",
+          "target": "LocalStar.Rootless.r169LeftChange_coordinates"
+        }
+      ]
+    },
+    {
+      "start": "clique_conductance",
+      "end": "pivot_eq",
+      "path": [
+        {
+          "source": "LocalStar.clique_conductance",
+          "kind": "V",
+          "target": "LocalStar.pivot_eq"
+        }
+      ]
+    },
+    {
+      "start": "energy_preserved",
+      "end": "schur_response",
+      "path": [
+        {
+          "source": "LocalStar.energy_preserved",
+          "kind": "V",
+          "target": "LocalStar.schur_response"
+        }
+      ]
+    },
+    {
+      "start": "omegaFiniteFreeResponse_refinement_gap",
+      "end": "omegaFiniteFreeResponse_refine_own_trace",
+      "path": null
+    },
+    {
+      "start": "p3bm_pin_energy",
+      "end": "omegaFiniteDirichletLeast_orthogonal",
+      "path": [
+        {
+          "source": "LocalStar.Rootless.p3bm_pin_energy",
+          "kind": "V",
+          "target": "LocalStar.Rootless.omegaFiniteDirichletLeast_orthogonal"
+        }
+      ]
+    }
+  ],
+  "existing_anchor_resolution": {
+    "r163Completion_pair_overlap": "LocalStar.Rootless.r163Completion_pair_overlap",
+    "r164ShellNormal_sq": "LocalStar.Rootless.r164ShellNormal_sq",
+    "r164MarkedShell_adjacent_overlap": "LocalStar.Rootless.r164MarkedShell_adjacent_overlap",
+    "r164MarkedShell_adjacent_angle": "LocalStar.Rootless.r164MarkedShell_adjacent_angle",
+    "r165ShellPlane_clifford": "LocalStar.Rootless.r165ShellPlane_clifford",
+    "r165ShellPlane_complex_square": "LocalStar.Rootless.r165ShellPlane_complex_square",
+    "r169Rectangle_nonflat_of_gap": "LocalStar.Rootless.r169Rectangle_nonflat_of_gap",
+    "r35pos_iff_posGap": "LocalStar.Rootless.r35pos_iff_posGap",
+    "adv_no_additive_multiplicative": "LocalStar.Zorn.adv_no_additive_multiplicative",
+    "omegaChartResponse_schur_diamond": "LocalStar.Rootless.omegaChartResponse_schur_diamond",
+    "omegaMarkedHaarLongitudinal_normalizedBound": "LocalStar.Rootless.omegaMarkedHaarLongitudinal_normalizedBound"
+  },
+  "candidate_source_references": {
+    "AdjacentDefect": [
+      "Phase3_0064.ShellDefectBridge",
+      "Rootless_Global.G596MarkedShellProjector"
+    ]
+  },
+  "mathematical_bridges_not_kernel_edges": [
+    "Qv,Qw normal angle and fixed-projection order sensitivity",
+    "conditional two-projection Clifford/split-quaternion algebra",
+    "mixed center-preserving compression",
+    "true Schur order-independent after reorthogonalization",
+    "rank-one moments s>=2",
+    "finite support limit under density"
+  ]
+}

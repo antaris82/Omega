@@ -1,0 +1,7 @@
+/home/claude/p3gx/controls/W3_contrast_same_cell.lean:14:52: error: Tactic `assumption` failed
+
+p v : N
+n : TreeN
+c d : Child (r248Arity n)
+a b e f g h : F
+⊢ c.idx ≠ d.idx

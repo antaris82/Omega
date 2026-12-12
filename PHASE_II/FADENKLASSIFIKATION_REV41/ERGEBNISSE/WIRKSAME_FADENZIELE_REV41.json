@@ -1,0 +1,1141 @@
+{
+  "faeden": [
+    {
+      "id": "T01",
+      "keine_automatische_zielauswahl": true,
+      "komplexe": {
+        "K-GENESIS": "neben",
+        "K-LOG": "haupt"
+      },
+      "name": "Typentheorie und logische Basis",
+      "status": "fachliche_Endziele_noch_ungeprueft",
+      "zielsaetze": []
+    },
+    {
+      "id": "T02",
+      "keine_automatische_zielauswahl": true,
+      "komplexe": {
+        "K-GENESIS": "neben",
+        "K-WORT": "haupt"
+      },
+      "name": "Listen, Reihenfolge und Wiederholung",
+      "status": "fachliche_Endziele_noch_ungeprueft",
+      "zielsaetze": []
+    },
+    {
+      "id": "T03",
+      "keine_automatische_zielauswahl": true,
+      "komplexe": {
+        "K-REKON": "neben",
+        "K-WORT": "haupt"
+      },
+      "name": "Wortpräsentation und Normalformen",
+      "status": "fachliche_Endziele_noch_ungeprueft",
+      "zielsaetze": []
+    },
+    {
+      "id": "T04",
+      "keine_automatische_zielauswahl": true,
+      "komplexe": {
+        "K-OMEGA": "neben",
+        "K-WORT": "haupt"
+      },
+      "name": "Zählung, Kindalphabet, Verzweigung",
+      "status": "fachliche_Endziele_noch_ungeprueft",
+      "zielsaetze": []
+    },
+    {
+      "id": "T05",
+      "keine_automatische_zielauswahl": true,
+      "komplexe": {
+        "K-COMP": "neben",
+        "K-GENESIS": "haupt"
+      },
+      "name": "Zahlengenesis und rationale Identität",
+      "status": "fachliche_Endziele_noch_ungeprueft",
+      "zielsaetze": []
+    },
+    {
+      "id": "T06",
+      "keine_automatische_zielauswahl": true,
+      "komplexe": {
+        "K-COMP": "haupt",
+        "K-GENESIS": "neben",
+        "K-LOG": "neben"
+      },
+      "name": "Reelle Zahlen, Apartness und Vollständigkeit",
+      "status": "fachliche_Endziele_noch_ungeprueft",
+      "zielsaetze": []
+    },
+    {
+      "id": "T07",
+      "keine_automatische_zielauswahl": true,
+      "komplexe": {
+        "K-COMP": "haupt",
+        "K-HAAR": "neben"
+      },
+      "name": "Baryzentrische, Präfix- und L2-Abschlüsse",
+      "status": "fachliche_Endziele_noch_ungeprueft",
+      "zielsaetze": []
+    },
+    {
+      "id": "T08",
+      "keine_automatische_zielauswahl": true,
+      "komplexe": {
+        "K-LOCALGLOBAL": "neben",
+        "K-OMEGA": "haupt"
+      },
+      "name": "Wurzel-/Achsenlosigkeit und primitive Ω-Orientierung",
+      "status": "fachliche_Endziele_noch_ungeprueft",
+      "zielsaetze": []
+    },
+    {
+      "id": "T09",
+      "keine_automatische_zielauswahl": true,
+      "komplexe": {
+        "K-ENDS": "haupt",
+        "K-OMEGA": "neben"
+      },
+      "name": "Globale Ends und Präfixtopologie",
+      "status": "fachliche_Endziele_noch_ungeprueft",
+      "zielsaetze": []
+    },
+    {
+      "id": "T10",
+      "keine_automatische_zielauswahl": true,
+      "komplexe": {
+        "K-ENDS": "neben",
+        "K-WORT": "haupt"
+      },
+      "name": "Wortverschiebung und Graduierung",
+      "status": "fachliche_Endziele_noch_ungeprueft",
+      "zielsaetze": []
+    },
+    {
+      "id": "T11",
+      "keine_automatische_zielauswahl": true,
+      "komplexe": {
+        "K-LOCAL": "neben",
+        "K-LOCALGLOBAL": "haupt"
+      },
+      "name": "Wort-Response-Brücke und Chartisometrie",
+      "status": "fachliche_Endziele_noch_ungeprueft",
+      "zielsaetze": []
+    },
+    {
+      "id": "T12",
+      "keine_automatische_zielauswahl": true,
+      "komplexe": {
+        "K-B13": "neben",
+        "K-LOCAL": "haupt"
+      },
+      "name": "Endliche Dimension, longitudinal/transversal",
+      "status": "fachliche_Endziele_noch_ungeprueft",
+      "zielsaetze": []
+    },
+    {
+      "id": "T13",
+      "keine_automatische_zielauswahl": true,
+      "komplexe": {
+        "K-LOCAL": "haupt",
+        "K-NETZE": "haupt"
+      },
+      "name": "Lokaler Response, R/P und Schur",
+      "status": "fachliche_Endziele_noch_ungeprueft",
+      "zielsaetze": []
+    },
+    {
+      "id": "T14",
+      "keine_automatische_zielauswahl": true,
+      "komplexe": {
+        "K-LOCAL": "haupt",
+        "K-NETZE": "neben"
+      },
+      "name": "Geometrie, Distanz und lokale Symmetrie",
+      "status": "fachliche_Endziele_noch_ungeprueft",
+      "zielsaetze": []
+    },
+    {
+      "id": "T15",
+      "keine_automatische_zielauswahl": true,
+      "komplexe": {
+        "K-CPLX": "neben",
+        "K-INFO": "haupt"
+      },
+      "name": "Komplexe Historie und Informationsverlust",
+      "status": "fachliche_Endziele_noch_ungeprueft",
+      "zielsaetze": []
+    },
+    {
+      "id": "T16",
+      "keine_automatische_zielauswahl": true,
+      "komplexe": {
+        "K-CPLX": "haupt",
+        "K-HOL": "neben",
+        "K-ZORN": "neben"
+      },
+      "name": "Lie, Geburt, Clifford und Quaternionen",
+      "status": "tranche1_quellreview_teilweise",
+      "zielsaetze": []
+    },
+    {
+      "id": "T17",
+      "keine_automatische_zielauswahl": true,
+      "komplexe": {
+        "K-B13": "haupt",
+        "K-CPLX": "haupt"
+      },
+      "name": "Lorentz, Signatur und Normierungswahl",
+      "status": "tranche1_quellreview_teilweise",
+      "zielsaetze": [
+        {
+          "modul": "LocalStar.ResponseLorentzB13GenesisNormalization",
+          "reason": "Zulässig ∧ historienverträglich ⇔ G = Rohform: Historienverträglichkeit legt die Normierung fest.",
+          "role": "inhaltlich_quellbestaetigter_endzielkandidat",
+          "scope_note": "",
+          "source": "Interdisciplinary/B11_B12/LocalStar/ResponseLorentzB13GenesisNormalization.lean:62",
+          "status": "auswahl_redaktionelle_freigabe_ausstehend",
+          "theorem": "LocalStar.PLie.b18_history_compatible_iff"
+        },
+        {
+          "modul": "LocalStar.ResponseLorentzUniqueness",
+          "reason": "Zulässige invariante Formen auf dem DoubleZero-Träger sind genau die Skalarvielfachen der Rohform.",
+          "role": "inhaltlich_quellbestaetigter_endzielkandidat",
+          "scope_note": "",
+          "source": "LocalStars/Algebra/LocalStar/ResponseLorentzUniqueness.lean:125",
+          "status": "auswahl_redaktionelle_freigabe_ausstehend",
+          "theorem": "LocalStar.PLie.b12h_target"
+        }
+      ]
+    },
+    {
+      "id": "T18",
+      "keine_automatische_zielauswahl": true,
+      "komplexe": {
+        "K-CPLX": "haupt",
+        "K-ZORN": "haupt"
+      },
+      "name": "Zorn, G2 und alternative Produkte",
+      "status": "tranche1_quellreview_teilweise",
+      "zielsaetze": [
+        {
+          "modul": "LocalStar.ZornProperties",
+          "reason": "Zorn-Algebra: Eins, multiplikative Norm, nichtausgeartete Polarform, isotroper Vektor ≠ 0, alternativ ⇒ Split-Kompositionsalgebra.",
+          "role": "inhaltlich_quellbestaetigter_endzielkandidat",
+          "scope_note": "Hauptendsatz für U-18-ZORN.",
+          "source": "LocalStars/Algebra/LocalStar/ZornProperties.lean:300",
+          "status": "auswahl_redaktionelle_freigabe_ausstehend",
+          "theorem": "LocalStar.Zorn.composition_algebra"
+        },
+        {
+          "modul": "LocalStar.ZornDerivationCompleteness",
+          "reason": "Jede lineare Derivation hat eindeutige Parameter.",
+          "role": "inhaltlich_quellbestaetigter_endzielkandidat",
+          "scope_note": "",
+          "source": "LocalStars/Algebra/LocalStar/ZornDerivationCompleteness.lean:449",
+          "status": "auswahl_redaktionelle_freigabe_ausstehend",
+          "theorem": "LocalStar.Zorn.linearDerivation_existsUnique"
+        },
+        {
+          "modul": "LocalStar.ZornNormalizationIsomorphism",
+          "reason": "Skaliertes Produkt normerhaltend isomorph zum Standard ⇔ λμ=1.",
+          "role": "inhaltlich_quellbestaetigter_endzielkandidat",
+          "scope_note": "",
+          "source": "LocalStars/Algebra/LocalStar/ZornNormalizationIsomorphism.lean:132",
+          "status": "auswahl_redaktionelle_freigabe_ausstehend",
+          "theorem": "LocalStar.Zorn.zmulSZ_normIso_standard_iff"
+        },
+        {
+          "modul": "LocalStar.ZornPerm",
+          "reason": "Volle S4-Äquivarianz des Produkts unmöglich.",
+          "role": "inhaltlich_quellbestaetigter_endzielkandidat",
+          "scope_note": "Schärfer: actZ_aut_iff.",
+          "source": "LocalStars/Algebra/LocalStar/ZornPerm.lean:415",
+          "status": "auswahl_redaktionelle_freigabe_ausstehend",
+          "theorem": "LocalStar.Zorn.no_full_S4_equivariance"
+        },
+        {
+          "modul": "LocalStar.ZornPrerequisites",
+          "reason": "Permutation wirkt als Automorphismus ⇔ gerade.",
+          "role": "inhaltlich_quellbestaetigter_endzielkandidat",
+          "scope_note": "",
+          "source": "LocalStars/Algebra/LocalStar/ZornPrerequisites.lean:94",
+          "status": "auswahl_redaktionelle_freigabe_ausstehend",
+          "theorem": "LocalStar.ZornPre.actZ_aut_iff"
+        }
+      ]
+    },
+    {
+      "id": "T19",
+      "keine_automatische_zielauswahl": true,
+      "komplexe": {
+        "K-LOCAL": "neben",
+        "K-NETZE": "haupt"
+      },
+      "name": "Finite Netze, Ground/Wired/Free",
+      "status": "fachliche_Endziele_noch_ungeprueft",
+      "zielsaetze": []
+    },
+    {
+      "id": "T20",
+      "keine_automatische_zielauswahl": true,
+      "komplexe": {
+        "K-GLOBAL": "neben",
+        "K-OMEGA": "haupt"
+      },
+      "name": "Primitive Kanten, Cuts und globale Baumstruktur",
+      "status": "fachliche_Endziele_noch_ungeprueft",
+      "zielsaetze": []
+    },
+    {
+      "id": "T21",
+      "keine_automatische_zielauswahl": true,
+      "komplexe": {
+        "K-GLOBAL": "haupt",
+        "K-NETZE": "neben"
+      },
+      "name": "Globaler freier Response und Mehrterminalexistenz",
+      "status": "fachliche_Endziele_noch_ungeprueft",
+      "zielsaetze": []
+    },
+    {
+      "id": "T22",
+      "keine_automatische_zielauswahl": true,
+      "komplexe": {
+        "K-GLOBAL": "neben",
+        "K-NETZE": "haupt"
+      },
+      "name": "Schur und solverübergreifende Kanonizität",
+      "status": "fachliche_Endziele_noch_ungeprueft",
+      "zielsaetze": []
+    },
+    {
+      "id": "T23",
+      "keine_automatische_zielauswahl": true,
+      "komplexe": {
+        "K-GLOBAL": "haupt",
+        "K-LOCALGLOBAL": "haupt"
+      },
+      "name": "Komplementnetze, Gluing und lokale Rollen",
+      "status": "fachliche_Endziele_noch_ungeprueft",
+      "zielsaetze": []
+    },
+    {
+      "id": "T24",
+      "keine_automatische_zielauswahl": true,
+      "komplexe": {
+        "K-DTN": "haupt",
+        "K-GLOBAL": "neben"
+      },
+      "name": "Eichquotient, Green und Stromdualität",
+      "status": "fachliche_Endziele_noch_ungeprueft",
+      "zielsaetze": []
+    },
+    {
+      "id": "T25",
+      "keine_automatische_zielauswahl": true,
+      "komplexe": {
+        "K-DTN": "haupt",
+        "K-ENDS": "haupt"
+      },
+      "name": "Green-Geometrie der wirklichen Ends",
+      "status": "fachliche_Endziele_noch_ungeprueft",
+      "zielsaetze": []
+    },
+    {
+      "id": "T26",
+      "keine_automatische_zielauswahl": true,
+      "komplexe": {
+        "K-COMP": "neben",
+        "K-OMEGA": "haupt"
+      },
+      "name": "Kofinale Cuts und konstruktive Unmöglichkeit",
+      "status": "fachliche_Endziele_noch_ungeprueft",
+      "zielsaetze": []
+    },
+    {
+      "id": "T27",
+      "keine_automatische_zielauswahl": true,
+      "komplexe": {
+        "K-COMP": "haupt",
+        "K-HAAR": "neben"
+      },
+      "name": "Kantenintegration, primitive Completion",
+      "status": "fachliche_Endziele_noch_ungeprueft",
+      "zielsaetze": []
+    },
+    {
+      "id": "T28",
+      "keine_automatische_zielauswahl": true,
+      "komplexe": {
+        "K-ENDS": "haupt",
+        "K-GLOBAL": "neben"
+      },
+      "name": "Harmonische q-Sektoren und cofinite Sterne",
+      "status": "fachliche_Endziele_noch_ungeprueft",
+      "zielsaetze": []
+    },
+    {
+      "id": "T29",
+      "keine_automatische_zielauswahl": true,
+      "komplexe": {
+        "K-GLOBAL": "haupt",
+        "K-HAAR": "neben"
+      },
+      "name": "Variationsräume und rohe Strahlspuren",
+      "status": "fachliche_Endziele_noch_ungeprueft",
+      "zielsaetze": []
+    },
+    {
+      "id": "T30",
+      "keine_automatische_zielauswahl": true,
+      "komplexe": {
+        "K-COMP": "neben",
+        "K-HAAR": "haupt"
+      },
+      "name": "Haar-Zerlegung und tatsächlicher Randraum",
+      "status": "fachliche_Endziele_noch_ungeprueft",
+      "zielsaetze": []
+    },
+    {
+      "id": "T31",
+      "keine_automatische_zielauswahl": true,
+      "komplexe": {
+        "K-DTN": "neben",
+        "K-HAAR": "haupt"
+      },
+      "name": "Trace, Kapazität und Dirichlet-Operator",
+      "status": "fachliche_Endziele_noch_ungeprueft",
+      "zielsaetze": []
+    },
+    {
+      "id": "T32",
+      "keine_automatische_zielauswahl": true,
+      "komplexe": {
+        "K-DTN": "haupt",
+        "K-HAAR": "neben"
+      },
+      "name": "Endliche DtN-Grenzen und Operator-Konvergenz",
+      "status": "fachliche_Endziele_noch_ungeprueft",
+      "zielsaetze": []
+    },
+    {
+      "id": "T33",
+      "keine_automatische_zielauswahl": true,
+      "komplexe": {
+        "K-COMP": "haupt",
+        "K-HAAR": "haupt"
+      },
+      "name": "Sektortransfer, gerichtete Union und Approximation",
+      "status": "fachliche_Endziele_noch_ungeprueft",
+      "zielsaetze": []
+    },
+    {
+      "id": "T34",
+      "keine_automatische_zielauswahl": true,
+      "komplexe": {
+        "K-HOL": "neben",
+        "K-OPER": "haupt"
+      },
+      "name": "Globale Projektionen, Paarung und Nichtkommutation",
+      "status": "fachliche_Endziele_noch_ungeprueft",
+      "zielsaetze": []
+    },
+    {
+      "id": "T35",
+      "keine_automatische_zielauswahl": true,
+      "komplexe": {
+        "K-DYN": "haupt",
+        "K-INFO": "haupt",
+        "K-OPER": "neben"
+      },
+      "name": "Historie, dynamische Reihenfolge und Zeit",
+      "status": "fachliche_Endziele_noch_ungeprueft",
+      "zielsaetze": []
+    },
+    {
+      "id": "T36",
+      "keine_automatische_zielauswahl": true,
+      "komplexe": {
+        "K-LOCOP": "haupt",
+        "K-OPER": "haupt"
+      },
+      "name": "Globale Algebra und Kommutant",
+      "status": "fachliche_Endziele_noch_ungeprueft",
+      "zielsaetze": []
+    },
+    {
+      "id": "T37",
+      "keine_automatische_zielauswahl": true,
+      "komplexe": {
+        "K-CPLX": "neben",
+        "K-OPER": "haupt"
+      },
+      "name": "Komplexe Teilträgersysteme, Parität und Überdeckung",
+      "status": "fachliche_Endziele_noch_ungeprueft",
+      "zielsaetze": []
+    },
+    {
+      "id": "T38",
+      "keine_automatische_zielauswahl": true,
+      "komplexe": {
+        "K-OPER": "haupt",
+        "K-SPEK": "neben"
+      },
+      "name": "Ternäre Spektralkorrektur",
+      "status": "fachliche_Endziele_noch_ungeprueft",
+      "zielsaetze": []
+    },
+    {
+      "id": "T39",
+      "keine_automatische_zielauswahl": true,
+      "komplexe": {
+        "K-CPLX": "neben",
+        "K-HOL": "haupt",
+        "K-LOCALGLOBAL": "haupt"
+      },
+      "name": "Globale lokale Lie-/Clifford-Brücken",
+      "status": "fachliche_Endziele_noch_ungeprueft",
+      "zielsaetze": []
+    },
+    {
+      "id": "T40",
+      "keine_automatische_zielauswahl": true,
+      "komplexe": {
+        "K-HAAR": "neben",
+        "K-HOL": "haupt"
+      },
+      "name": "Schalentransport und Holonomie",
+      "status": "fachliche_Endziele_noch_ungeprueft",
+      "zielsaetze": []
+    },
+    {
+      "id": "T41",
+      "keine_automatische_zielauswahl": true,
+      "komplexe": {
+        "K-CPLX": "neben",
+        "K-HOL": "haupt"
+      },
+      "name": "Ambientholonomie und Lie-Gruppenabschlüsse",
+      "status": "fachliche_Endziele_noch_ungeprueft",
+      "zielsaetze": []
+    },
+    {
+      "id": "T42",
+      "keine_automatische_zielauswahl": true,
+      "komplexe": {
+        "K-B13": "haupt",
+        "K-CPLX": "haupt",
+        "K-HOL": "neben"
+      },
+      "name": "Twist, Lorentz, Split und Signatur",
+      "status": "tranche1_quellreview_teilweise",
+      "zielsaetze": [
+        {
+          "modul": "Rootless_Global.G658HaarMarkedLorentzRotationObstruction",
+          "reason": "Obstruktion verdrehter markierter Rotationen (Lorentz-Rotation).",
+          "role": "inhaltlich_quellbestaetigter_endzielkandidat",
+          "scope_note": "Typ nur teilweise gelesen.",
+          "source": "Interfaces/LocalGlobalBridge/Rootless_Global/G658HaarMarkedLorentzRotationObstruction.lean:10",
+          "status": "auswahl_redaktionelle_freigabe_ausstehend",
+          "theorem": "LocalStar.Rootless.r176Marked_twisted_rotation_obstruction"
+        }
+      ]
+    },
+    {
+      "id": "T43",
+      "keine_automatische_zielauswahl": true,
+      "komplexe": {
+        "K-B13": "haupt",
+        "K-OPER": "neben"
+      },
+      "name": "Formenscharen, Radikal, Defekt und Phasen",
+      "status": "fachliche_Endziele_noch_ungeprueft",
+      "zielsaetze": []
+    },
+    {
+      "id": "T44",
+      "keine_automatische_zielauswahl": true,
+      "komplexe": {
+        "K-GENESIS": "neben",
+        "K-SPEK": "haupt"
+      },
+      "name": "Gitter, diskrete Invarianten, Theta",
+      "status": "fachliche_Endziele_noch_ungeprueft",
+      "zielsaetze": []
+    },
+    {
+      "id": "T45",
+      "keine_automatische_zielauswahl": true,
+      "komplexe": {
+        "K-LOCOP": "haupt"
+      },
+      "name": "Algebrennetz, Regionsbegriff und Lokalität",
+      "status": "fachliche_Endziele_noch_ungeprueft",
+      "zielsaetze": []
+    },
+    {
+      "id": "T46",
+      "keine_automatische_zielauswahl": true,
+      "komplexe": {
+        "K-DTN": "neben",
+        "K-LOCOP": "haupt"
+      },
+      "name": "Zentrumsbereinigte Dualität und fehlende Brücken",
+      "status": "fachliche_Endziele_noch_ungeprueft",
+      "zielsaetze": []
+    },
+    {
+      "id": "T47",
+      "keine_automatische_zielauswahl": true,
+      "komplexe": {
+        "K-LOCOP": "haupt",
+        "K-PHYS": "neben"
+      },
+      "name": "Zustände, zyklische Darstellungen, Typen",
+      "status": "fachliche_Endziele_noch_ungeprueft",
+      "zielsaetze": []
+    },
+    {
+      "id": "T48",
+      "keine_automatische_zielauswahl": true,
+      "komplexe": {
+        "K-DYN": "haupt",
+        "K-PHYS": "neben"
+      },
+      "name": "Persistenz, Autonomie und Lokalisierung",
+      "status": "fachliche_Endziele_noch_ungeprueft",
+      "zielsaetze": []
+    },
+    {
+      "id": "T49",
+      "keine_automatische_zielauswahl": true,
+      "komplexe": {
+        "K-ENDS": "neben",
+        "K-SPEK": "haupt"
+      },
+      "name": "Pearson–Bellissard und regionaler Vladimirov",
+      "status": "fachliche_Endziele_noch_ungeprueft",
+      "zielsaetze": []
+    },
+    {
+      "id": "T50",
+      "keine_automatische_zielauswahl": true,
+      "komplexe": {
+        "K-SPEK": "haupt"
+      },
+      "name": "Spektralzählung, Zeta, Dimension",
+      "status": "fachliche_Endziele_noch_ungeprueft",
+      "zielsaetze": []
+    },
+    {
+      "id": "T51",
+      "keine_automatische_zielauswahl": true,
+      "komplexe": {
+        "K-DTN": "haupt",
+        "K-SPEK": "neben",
+        "K-STROM": "neben"
+      },
+      "name": "Green-Widerstand und Punktkapazität",
+      "status": "fachliche_Endziele_noch_ungeprueft",
+      "zielsaetze": []
+    },
+    {
+      "id": "T52",
+      "keine_automatische_zielauswahl": true,
+      "komplexe": {
+        "K-OPER": "neben",
+        "K-SPEK": "haupt"
+      },
+      "name": "Sprunggradient, Dirac und Spektraltripel",
+      "status": "fachliche_Endziele_noch_ungeprueft",
+      "zielsaetze": []
+    },
+    {
+      "id": "T53",
+      "keine_automatische_zielauswahl": true,
+      "komplexe": {
+        "K-ENDS": "neben",
+        "K-SPEK": "haupt"
+      },
+      "name": "Spektrale Zustand- und Randdistanz",
+      "status": "fachliche_Endziele_noch_ungeprueft",
+      "zielsaetze": []
+    },
+    {
+      "id": "T54",
+      "keine_automatische_zielauswahl": true,
+      "komplexe": {
+        "K-DYN": "haupt"
+      },
+      "name": "Dissipative Dynamik und kritische Diffusion",
+      "status": "fachliche_Endziele_noch_ungeprueft",
+      "zielsaetze": []
+    },
+    {
+      "id": "T55",
+      "keine_automatische_zielauswahl": true,
+      "komplexe": {
+        "K-ENDS": "haupt",
+        "K-SPEK": "neben"
+      },
+      "name": "Globale Maß- und Metrikobstruktionen",
+      "status": "fachliche_Endziele_noch_ungeprueft",
+      "zielsaetze": []
+    },
+    {
+      "id": "T56",
+      "keine_automatische_zielauswahl": true,
+      "komplexe": {
+        "K-DTN": "neben",
+        "K-STROM": "haupt"
+      },
+      "name": "Strom/Hodge und effektive Kreisflüsse",
+      "status": "fachliche_Endziele_noch_ungeprueft",
+      "zielsaetze": []
+    },
+    {
+      "id": "T57",
+      "keine_automatische_zielauswahl": true,
+      "komplexe": {
+        "K-LOCOP": "neben",
+        "K-PHYS": "haupt"
+      },
+      "name": "Positive Energiepaarungen, Zustandsfunktionale und Kovarianzfragen",
+      "status": "fachliche_Endziele_noch_ungeprueft",
+      "zielsaetze": []
+    },
+    {
+      "id": "T58",
+      "keine_automatische_zielauswahl": true,
+      "komplexe": {
+        "K-B13": "neben",
+        "K-PHYS": "haupt"
+      },
+      "name": "Relative Hoehe, Skalenrelationen und Ordnungsinvarianten",
+      "status": "fachliche_Endziele_noch_ungeprueft",
+      "zielsaetze": []
+    },
+    {
+      "id": "T59",
+      "keine_automatische_zielauswahl": true,
+      "komplexe": {
+        "K-META": "haupt"
+      },
+      "name": "Quellenabdeckung, historische Alternativen und Audit",
+      "status": "fachliche_Endziele_noch_ungeprueft",
+      "zielsaetze": []
+    },
+    {
+      "id": "T60",
+      "keine_automatische_zielauswahl": true,
+      "komplexe": {
+        "K-GENESIS": "neben",
+        "K-LOCALGLOBAL": "haupt"
+      },
+      "name": "Unabhängige lokale und globale Genesis",
+      "status": "fachliche_Endziele_noch_ungeprueft",
+      "zielsaetze": []
+    },
+    {
+      "id": "T61",
+      "keine_automatische_zielauswahl": true,
+      "komplexe": {
+        "K-INFO": "neben",
+        "K-REKON": "haupt"
+      },
+      "name": "Informationsfasern und Rekonstruktion",
+      "status": "fachliche_Endziele_noch_ungeprueft",
+      "zielsaetze": []
+    },
+    {
+      "id": "T62",
+      "keine_automatische_zielauswahl": true,
+      "komplexe": {
+        "K-OPER": "haupt",
+        "K-REKON": "neben"
+      },
+      "name": "Basis- und Koordinatenträger, finite Operatoren",
+      "status": "fachliche_Endziele_noch_ungeprueft",
+      "zielsaetze": []
+    },
+    {
+      "id": "T63",
+      "keine_automatische_zielauswahl": true,
+      "komplexe": {
+        "K-INFO": "haupt",
+        "K-REKON": "haupt"
+      },
+      "name": "Geburtsinnovation, Provenienz und endliche Signatur",
+      "status": "fachliche_Endziele_noch_ungeprueft",
+      "zielsaetze": []
+    },
+    {
+      "id": "T64",
+      "keine_automatische_zielauswahl": true,
+      "komplexe": {
+        "K-REKON": "haupt",
+        "K-WORT": "neben"
+      },
+      "name": "Präfixoperatoren und rekonstruierbare Baumrelationen",
+      "status": "fachliche_Endziele_noch_ungeprueft",
+      "zielsaetze": []
+    },
+    {
+      "id": "T65",
+      "keine_automatische_zielauswahl": true,
+      "komplexe": {
+        "K-LOCOP": "neben",
+        "K-PHYS": "haupt"
+      },
+      "name": "Regionale Dualitaet, Zentrum und Kopplungsobstruktionen",
+      "status": "fachliche_Endziele_noch_ungeprueft",
+      "zielsaetze": []
+    },
+    {
+      "id": "T66",
+      "keine_automatische_zielauswahl": true,
+      "komplexe": {
+        "K-COMP": "haupt",
+        "K-LOCALGLOBAL": "haupt"
+      },
+      "name": "Vervollständigungsträger im Vergleich (gewurzelt ↔ Ω)",
+      "status": "fachliche_Endziele_noch_ungeprueft",
+      "zielsaetze": []
+    },
+    {
+      "id": "T67",
+      "keine_automatische_zielauswahl": true,
+      "komplexe": {
+        "K-LOCALGLOBAL": "haupt",
+        "K-OMEGA": "neben"
+      },
+      "name": "Achse-0-Spezialisierung vs allgemeine Achse",
+      "status": "fachliche_Endziele_noch_ungeprueft",
+      "zielsaetze": []
+    },
+    {
+      "id": "T68",
+      "keine_automatische_zielauswahl": true,
+      "komplexe": {
+        "K-LOCALGLOBAL": "neben",
+        "K-NETZE": "haupt"
+      },
+      "name": "Vier-Kind-Beobachtung, Elternkante und Schur-Elimination",
+      "status": "fachliche_Endziele_noch_ungeprueft",
+      "zielsaetze": []
+    },
+    {
+      "id": "T69",
+      "keine_automatische_zielauswahl": true,
+      "komplexe": {
+        "K-B13": "neben",
+        "K-OMEGA": "haupt"
+      },
+      "name": "Longitudinal/transversal bei abzählbar unendlicher Verzweigung",
+      "status": "fachliche_Endziele_noch_ungeprueft",
+      "zielsaetze": []
+    },
+    {
+      "id": "T70",
+      "keine_automatische_zielauswahl": true,
+      "komplexe": {
+        "K-META": "haupt",
+        "K-REKON": "haupt"
+      },
+      "name": "Gleichnamige Parallelbegriffe und Kanonizität",
+      "status": "fachliche_Endziele_noch_ungeprueft",
+      "zielsaetze": []
+    }
+  ],
+  "hinweis": "Nicht gelistete Ziele sind NICHT redaktionell freigegeben. Unterfadenbelege Tranche 1 sind quellengeprüft, nicht Vollständigkeit.",
+  "unterfaeden_ziele": {
+    "T17": [
+      {
+        "modul": "LocalStar.ResponseLorentzB13GenesisNormalization",
+        "reason": "Zulässig ∧ historienverträglich ⇔ G = Rohform: Historienverträglichkeit legt die Normierung fest.",
+        "role": "inhaltlich_quellbestaetigter_endzielkandidat",
+        "scope_note": "",
+        "source": "Interdisciplinary/B11_B12/LocalStar/ResponseLorentzB13GenesisNormalization.lean:62",
+        "status": "auswahl_redaktionelle_freigabe_ausstehend",
+        "theorem": "LocalStar.PLie.b18_history_compatible_iff"
+      },
+      {
+        "modul": "LocalStar.ResponseLorentzUniqueness",
+        "reason": "Zulässige invariante Formen auf dem DoubleZero-Träger sind genau die Skalarvielfachen der Rohform.",
+        "role": "inhaltlich_quellbestaetigter_endzielkandidat",
+        "scope_note": "",
+        "source": "LocalStars/Algebra/LocalStar/ResponseLorentzUniqueness.lean:125",
+        "status": "auswahl_redaktionelle_freigabe_ausstehend",
+        "theorem": "LocalStar.PLie.b12h_target"
+      }
+    ],
+    "T18": [
+      {
+        "modul": "LocalStar.ZornProperties",
+        "reason": "Zorn-Algebra: Eins, multiplikative Norm, nichtausgeartete Polarform, isotroper Vektor ≠ 0, alternativ ⇒ Split-Kompositionsalgebra.",
+        "role": "inhaltlich_quellbestaetigter_endzielkandidat",
+        "scope_note": "Hauptendsatz für U-18-ZORN.",
+        "source": "LocalStars/Algebra/LocalStar/ZornProperties.lean:300",
+        "status": "auswahl_redaktionelle_freigabe_ausstehend",
+        "theorem": "LocalStar.Zorn.composition_algebra"
+      },
+      {
+        "modul": "LocalStar.ZornDerivationCompleteness",
+        "reason": "Jede lineare Derivation hat eindeutige Parameter.",
+        "role": "inhaltlich_quellbestaetigter_endzielkandidat",
+        "scope_note": "",
+        "source": "LocalStars/Algebra/LocalStar/ZornDerivationCompleteness.lean:449",
+        "status": "auswahl_redaktionelle_freigabe_ausstehend",
+        "theorem": "LocalStar.Zorn.linearDerivation_existsUnique"
+      },
+      {
+        "modul": "LocalStar.ZornNormalizationIsomorphism",
+        "reason": "Skaliertes Produkt normerhaltend isomorph zum Standard ⇔ λμ=1.",
+        "role": "inhaltlich_quellbestaetigter_endzielkandidat",
+        "scope_note": "",
+        "source": "LocalStars/Algebra/LocalStar/ZornNormalizationIsomorphism.lean:132",
+        "status": "auswahl_redaktionelle_freigabe_ausstehend",
+        "theorem": "LocalStar.Zorn.zmulSZ_normIso_standard_iff"
+      },
+      {
+        "modul": "LocalStar.ZornPerm",
+        "reason": "Volle S4-Äquivarianz des Produkts unmöglich.",
+        "role": "inhaltlich_quellbestaetigter_endzielkandidat",
+        "scope_note": "Schärfer: actZ_aut_iff.",
+        "source": "LocalStars/Algebra/LocalStar/ZornPerm.lean:415",
+        "status": "auswahl_redaktionelle_freigabe_ausstehend",
+        "theorem": "LocalStar.Zorn.no_full_S4_equivariance"
+      },
+      {
+        "modul": "LocalStar.ZornPrerequisites",
+        "reason": "Permutation wirkt als Automorphismus ⇔ gerade.",
+        "role": "inhaltlich_quellbestaetigter_endzielkandidat",
+        "scope_note": "",
+        "source": "LocalStars/Algebra/LocalStar/ZornPrerequisites.lean:94",
+        "status": "auswahl_redaktionelle_freigabe_ausstehend",
+        "theorem": "LocalStar.ZornPre.actZ_aut_iff"
+      }
+    ],
+    "T42": [
+      {
+        "modul": "Rootless_Global.G658HaarMarkedLorentzRotationObstruction",
+        "reason": "Obstruktion verdrehter markierter Rotationen (Lorentz-Rotation).",
+        "role": "inhaltlich_quellbestaetigter_endzielkandidat",
+        "scope_note": "Typ nur teilweise gelesen.",
+        "source": "Interfaces/LocalGlobalBridge/Rootless_Global/G658HaarMarkedLorentzRotationObstruction.lean:10",
+        "status": "auswahl_redaktionelle_freigabe_ausstehend",
+        "theorem": "LocalStar.Rootless.r176Marked_twisted_rotation_obstruction"
+      }
+    ],
+    "U-16-CLIFF": [
+      {
+        "modul": "LocalStar.CliffordBivectorLie",
+        "reason": "Jede schiefe Abbildung der Schalenform ist Wirkung eines Bivektors; mit actS_injective: Bivektoren ≅ schiefe Endomorphismen.",
+        "role": "inhaltlich_quellbestaetigter_endzielkandidat",
+        "scope_note": "Bisheriges Ziel actS_unique ist eine Wirkungsformel (Teilziel).",
+        "source": "LocalStars/Algebra/LocalStar/CliffordBivectorLie.lean:936",
+        "status": "auswahl_redaktionelle_freigabe_ausstehend",
+        "theorem": "LocalStar.Cliff.actS_surjective"
+      },
+      {
+        "modul": "LocalStar.CliffordBivectorLie",
+        "reason": "Treue der Bivektorwirkung; zusammen mit actS_surjective Bijektion.",
+        "role": "inhaltlich_quellbestaetigter_endzielkandidat",
+        "scope_note": "",
+        "source": "LocalStars/Algebra/LocalStar/CliffordBivectorLie.lean:901",
+        "status": "auswahl_redaktionelle_freigabe_ausstehend",
+        "theorem": "LocalStar.Cliff.actS_injective"
+      },
+      {
+        "modul": "LocalStar.CliffordShell",
+        "reason": "Pseudoskalar quadriert zu 5 (Skalar): bestimmt das Zentrum der geraden Unteralgebra (vgl. even_center).",
+        "role": "inhaltlich_quellbestaetigter_endzielkandidat",
+        "scope_note": "Zuordnung CliffordShell fehlt im Unterfadenmuster U-16-CLIFF.",
+        "source": "LocalStars/Algebra/LocalStar/CliffordShell.lean:138",
+        "status": "auswahl_redaktionelle_freigabe_ausstehend",
+        "theorem": "LocalStar.Cliff.omega_sq"
+      }
+    ],
+    "U-16-CLIFF-EVEN": [
+      {
+        "modul": "LocalStar.EvenCliffordClassification",
+        "reason": "Gerade Clifford-Unteralgebra ≅ Hamilton-Quaternionen über KW (Algebraisomorphismus mit Inversem invH).",
+        "role": "inhaltlich_quellbestaetigter_endzielkandidat",
+        "scope_note": "",
+        "source": "LocalStars/Algebra/LocalStar/EvenCliffordClassification.lean:975",
+        "status": "auswahl_redaktionelle_freigabe_ausstehend",
+        "theorem": "LocalStar.Cliff.even_clifford_hamilton"
+      },
+      {
+        "modul": "LocalStar.EvenCliffordClassification",
+        "reason": "Zentrum der geraden Unteralgebra = Bild von KW (quadratische Erweiterung, ω²=5).",
+        "role": "inhaltlich_quellbestaetigter_endzielkandidat",
+        "scope_note": "",
+        "source": "LocalStars/Algebra/LocalStar/EvenCliffordClassification.lean:932",
+        "status": "auswahl_redaktionelle_freigabe_ausstehend",
+        "theorem": "LocalStar.Cliff.even_center"
+      }
+    ],
+    "U-16-LIE": [
+      {
+        "modul": "LocalStar.ResponseFullLieClassification",
+        "reason": "Von der Response-Familie erzeugte Lie-Algebra = DoubleZero-Operatoren (b=4).",
+        "role": "inhaltlich_quellbestaetigter_endzielkandidat",
+        "scope_note": "Nur b=4 formalisiert; keine Auswahl von b behauptet.",
+        "source": "LocalStars/Algebra/LocalStar/ResponseFullLieClassification.lean:227",
+        "status": "auswahl_redaktionelle_freigabe_ausstehend",
+        "theorem": "LocalStar.FullLie.lieGen_respFam_iff_four"
+      },
+      {
+        "modul": "LocalStar.ResponseFullLieClassification",
+        "reason": "Koordinatenbijektion: Dimension 16.",
+        "role": "inhaltlich_quellbestaetigter_endzielkandidat",
+        "scope_note": "",
+        "source": "LocalStars/Algebra/LocalStar/ResponseFullLieClassification.lean:247",
+        "status": "auswahl_redaktionelle_freigabe_ausstehend",
+        "theorem": "LocalStar.FullLie.dimension_sixteen"
+      },
+      {
+        "modul": "LocalStar.ResponsePLieClassification",
+        "reason": "P-Lie-Algebra ≅ gl₃ (assoziativ und Lie, mit Inversem PsiM).",
+        "role": "inhaltlich_quellbestaetigter_endzielkandidat",
+        "scope_note": "",
+        "source": "LocalStars/Algebra/LocalStar/ResponsePLieClassification.lean:116",
+        "status": "auswahl_redaktionelle_freigabe_ausstehend",
+        "theorem": "LocalStar.PLie.lieGen_PFam_gl3"
+      },
+      {
+        "modul": "LocalStar.ResponsePLieClassification",
+        "reason": "Koordinatenbijektion: Dimension 9.",
+        "role": "inhaltlich_quellbestaetigter_endzielkandidat",
+        "scope_note": "",
+        "source": "LocalStars/Algebra/LocalStar/ResponsePLieClassification.lean:77",
+        "status": "auswahl_redaktionelle_freigabe_ausstehend",
+        "theorem": "LocalStar.PLie.dimension_nine"
+      }
+    ],
+    "U-16-QUAT": [
+      {
+        "modul": "LocalStar.QuaternionLie",
+        "reason": "Reine Quaternionen ≅ schiefe 3×3-Endomorphismen (für σ²=1).",
+        "role": "inhaltlich_quellbestaetigter_endzielkandidat",
+        "scope_note": "",
+        "source": "LocalStars/Algebra/LocalStar/QuaternionLie.lean:659",
+        "status": "auswahl_redaktionelle_freigabe_ausstehend",
+        "theorem": "LocalStar.Quat.adQ_bijective"
+      }
+    ],
+    "U-17-B13": [
+      {
+        "modul": "LocalStar.ResponseLorentzB13GramMatrix",
+        "reason": "Gram-Matrix in angepasster Basis = diag(1+¼, −1, −1, −1): Signatur (1,3).",
+        "role": "inhaltlich_quellbestaetigter_endzielkandidat",
+        "scope_note": "Ersetzt verworfenes Ziel b20_canonical_zorn_orientation.",
+        "source": "LocalStars/Algebra/LocalStar/ResponseLorentzB13GramMatrix.lean:45",
+        "status": "auswahl_redaktionelle_freigabe_ausstehend",
+        "theorem": "LocalStar.PLie.b13x_full_gram"
+      }
+    ],
+    "U-17-NORM": [
+      {
+        "modul": "LocalStar.ResponseLorentzB13SignAmbiguity",
+        "reason": "Rohform und ihr Negatives sind beide zulässig und verschieden.",
+        "role": "inhaltlich_quellbestaetigter_endzielkandidat",
+        "scope_note": "",
+        "source": "LocalStars/Algebra/LocalStar/ResponseLorentzB13SignAmbiguity.lean:24",
+        "status": "auswahl_redaktionelle_freigabe_ausstehend",
+        "theorem": "LocalStar.PLie.b13a_two_distinct_admissible"
+      },
+      {
+        "modul": "LocalStar.ResponseLorentzB13SelectionNoUnique",
+        "reason": "Keine eindeutige zulässige Form.",
+        "role": "inhaltlich_quellbestaetigter_endzielkandidat",
+        "scope_note": "",
+        "source": "LocalStars/Algebra/LocalStar/ResponseLorentzB13SelectionNoUnique.lean:12",
+        "status": "auswahl_redaktionelle_freigabe_ausstehend",
+        "theorem": "LocalStar.PLie.b13v_no_unique_admissible"
+      },
+      {
+        "modul": "LocalStar.ResponseLorentzB13GenesisNormalizationLimits",
+        "reason": "Zulässigkeit erzwingt Historienverträglichkeit nicht (Gegenstück zu b18).",
+        "role": "inhaltlich_quellbestaetigter_endzielkandidat",
+        "scope_note": "",
+        "source": "Interdisciplinary/B11_B12/LocalStar/ResponseLorentzB13GenesisNormalizationLimits.lean:46",
+        "status": "auswahl_redaktionelle_freigabe_ausstehend",
+        "theorem": "LocalStar.PLie.b19_admissibility_does_not_force_history_compatibility"
+      }
+    ],
+    "U-18-DER": [
+      {
+        "modul": "LocalStar.ZornDerivationCompleteness",
+        "reason": "Lineare Derivationen ≅ DerParam ≅ C14 (14 Koordinaten), Lie-verträglich.",
+        "role": "inhaltlich_quellbestaetigter_endzielkandidat",
+        "scope_note": "",
+        "source": "LocalStars/Algebra/LocalStar/ZornDerivationCompleteness.lean:900",
+        "status": "auswahl_redaktionelle_freigabe_ausstehend",
+        "theorem": "LocalStar.Zorn.linDer_classification"
+      }
+    ],
+    "U-18-G2": [
+      {
+        "modul": "LocalStar.ZornG2Simple",
+        "reason": "Zentralisator der Cartan-Algebra = Cartan-Algebra; jedes Ideal ≠ 0 ist alles; nichtabelsch ⇒ Derivationsalgebra einfach.",
+        "role": "inhaltlich_quellbestaetigter_endzielkandidat",
+        "scope_note": "Name ohne Signalwort; von der Namensheuristik nicht auffindbar.",
+        "source": "LocalStars/Algebra/LocalStar/ZornG2Simple.lean:401",
+        "status": "auswahl_redaktionelle_freigabe_ausstehend",
+        "theorem": "LocalStar.Zorn.phaseD_gate"
+      },
+      {
+        "modul": "LocalStar.ZornG2Structure",
+        "reason": "(ad e_A)^4 e_B = 0, (ad e_A)^3 e_B ≠ 0: Cartan-Eintrag −3 (Typ G₂).",
+        "role": "inhaltlich_quellbestaetigter_endzielkandidat",
+        "scope_note": "",
+        "source": "LocalStars/Algebra/LocalStar/ZornG2Structure.lean:421",
+        "status": "auswahl_redaktionelle_freigabe_ausstehend",
+        "theorem": "LocalStar.Zorn.serre_e"
+      },
+      {
+        "modul": "LocalStar.ZornG2Structure",
+        "reason": "Chevalley-Relationen der Erzeuger.",
+        "role": "inhaltlich_quellbestaetigter_endzielkandidat",
+        "scope_note": "",
+        "source": "LocalStars/Algebra/LocalStar/ZornG2Structure.lean:381",
+        "status": "auswahl_redaktionelle_freigabe_ausstehend",
+        "theorem": "LocalStar.Zorn.chevalley_relations"
+      }
+    ],
+    "U-42-SIGN": [
+      {
+        "modul": "Rootless_Global.G666HaarMarkedLorentzLieClassification",
+        "reason": "Klassifikation markierter links-Lorentz-Lie-Strukturen.",
+        "role": "inhaltlich_quellbestaetigter_endzielkandidat",
+        "scope_note": "Typ nur teilweise gelesen.",
+        "source": "Interfaces/LocalGlobalBridge/Rootless_Global/G666HaarMarkedLorentzLieClassification.lean:112",
+        "status": "auswahl_redaktionelle_freigabe_ausstehend",
+        "theorem": "LocalStar.Rootless.r177MarkedLeftLorentz_classification"
+      }
+    ],
+    "U-42-SPLIT (neu)": [
+      {
+        "modul": "Rootless_Global.G662HaarSplitLieGeneration",
+        "reason": "Zentralisator von E12+E34 unter der signierten Klammer = Split-Bivektoren (b13=−b24, b23=−b14).",
+        "role": "inhaltlich_quellbestaetigter_endzielkandidat",
+        "scope_note": "",
+        "source": "Interfaces/LocalGlobalBridge/Rootless_Global/G662HaarSplitLieGeneration.lean:265",
+        "status": "auswahl_redaktionelle_freigabe_ausstehend",
+        "theorem": "LocalStar.Rootless.r177Split_centralizer_iff"
+      },
+      {
+        "modul": "Rootless_Global.G664HaarMarkedSignedPrincipalChart",
+        "reason": "Klassifikation markierter Split-Hauptkarten.",
+        "role": "inhaltlich_quellbestaetigter_endzielkandidat",
+        "scope_note": "Typ nur teilweise gelesen.",
+        "source": "Interfaces/LocalGlobalBridge/Rootless_Global/G664HaarMarkedSignedPrincipalChart.lean:106",
+        "status": "auswahl_redaktionelle_freigabe_ausstehend",
+        "theorem": "LocalStar.Rootless.r177MarkedSplit_classification"
+      }
+    ]
+  }
+}

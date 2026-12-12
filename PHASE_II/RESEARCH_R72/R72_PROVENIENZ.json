@@ -1,0 +1,40 @@
+{
+  "status": "SOURCE_REFACTOR_DELTA_UNTESTED",
+  "date": "2026-11-22",
+  "basis_archive": "CNNA_R188_R71_HOSTCHECKED.zip",
+  "basis_sha256": "e0cb302212b992ea8f056e6fc91a149c0c8c2d21058c7bf8edf4c2f558d87331",
+  "last_full_release": "R67",
+  "last_incremental_release": "R70",
+  "isolated_R71C": "host-checked 2/2 theorems with [propext, Quot.sound]",
+  "old_source_sha256": "f54537fc683d491426b5bea1050e499b71eb9328d5528cacac03c030404b9032",
+  "new_source_sha256": "888058a61e63e80f23b0b499214c483d29ed65adb8dc46676adbcc020383f730",
+  "changed_math_sources": [
+    "Interfaces/LocalGlobalBridge/ConsolidatedR67/HaarCompletenessSandwich.lean"
+  ],
+  "unchanged_core": "ConsolidatedR69.PinnedCompleteLowerBound (r68D)",
+  "single_audit_file": "PHASE_II/CONSOLIDATION_R72/R72_OneAudit.lean",
+  "single_build": "R204_R70UniqueChoice",
+  "unverified_claims": [
+    "Lean kernel acceptance of modified R67C",
+    "transitive rebuild of R204",
+    "axiom profiles of refactored results"
+  ],
+  "r71C_relation": "r71G282Unit_eq_r67C_U0 was kernel-checked against historical R67C; the new R67C definition is definitional alias of r71G282Unit",
+  "no_full_export": true,
+  "editorial_gate": "NOT_READY",
+  "static_checks": {
+    "existing_lean_sources": 1625,
+    "modified_lean_sources": 1,
+    "declaration_signatures_retained": 35,
+    "project_modules": 1542,
+    "libraries": 247,
+    "import_dag": "1542 modules acyclic",
+    "r204_import_closure_nodes": 621,
+    "r71_log_sha_files": "3/3 verified",
+    "knowledge_projection": "PASS reproducible",
+    "review_gate": "NOT_READY",
+    "rev44_regressions": "PASS",
+    "r71_legacy_regression": "PASS",
+    "kernel_R72": "NOT_RUN"
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "integration_phases": [
+    "Phase3_0175",
+    "Phase3_0176",
+    "Phase3_0177",
+    "Phase3_0178"
+  ],
+  "new_detached_phases": [
+    "Phase3_0179"
+  ],
+  "integration_named_targets": 156,
+  "new_detached_named_targets": 36,
+  "baseline": "RECOVERY_EVIDENCE/HOST_0175/integration/HOST_BASELINE.json",
+  "status": "Frozen release 0174; host integrated through 0177 and isolated 0178; staged Lake registration through 0178; 0179 detached. Actual pending graph merge materialized separately; no canonical registry promotion."
+}

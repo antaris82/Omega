@@ -1,0 +1,12 @@
+import ConsolidatedR78.BishopProjectiveClosure
+
+#print axioms LocalStar.Rootless.r77_projection_energy_monotone
+#print axioms LocalStar.Rootless.r77_modulated_implies_bounded
+#print axioms LocalStar.Rootless.r77C_eq_of_sqDist_small
+#print axioms LocalStar.Rootless.r77C_limit_has_projections
+#print axioms LocalStar.Rootless.r77C_conditional_surjective
+#print axioms LocalStar.Rootless.r77C_conditional_surjective_of_choice
+#print axioms LocalStar.Rootless.r77C_preimage_unique
+#print axioms LocalStar.Rootless.r78C_haarComplete_withRepresentatives
+#print axioms LocalStar.Rootless.r78C_surjective_of_represented
+#print axioms LocalStar.Rootless.r78C_represented_preimage_unique

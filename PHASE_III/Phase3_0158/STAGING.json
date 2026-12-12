@@ -1,0 +1,12 @@
+{
+  "integration_phases": [
+    "Phase3_0154"
+  ],
+  "new_detached_phases": [
+    "Phase3_0158"
+  ],
+  "integration_named_targets": 402,
+  "new_detached_named_targets": 56,
+  "baseline": "CURRENT_HOST_EVIDENCE/HOST_BASELINE.json",
+  "status": "HOST_CHECKED_0157_PATCHED_INTEGRATION_PENDING; 0158 NATIVE CANDIDATES UNELABORATED"
+}

@@ -1,0 +1,14 @@
+PASS TV squared: 1225
+PASS affine mixture: 1225
+PASS balanced frame: 700
+PASS effect completeness: 49
+PASS effect evaluation: 2646
+PASS inverse square trace tail: 56
+PASS linear entropy tail: 100
+PASS order witness: 1
+PASS positive response budget: 2646
+PASS selfadjoint effects: 49
+PASS wave energy: 784
+PASS wave inverse: 784
+PASS zero middle: 378
+PASS total exact finite-model assertions: 10643

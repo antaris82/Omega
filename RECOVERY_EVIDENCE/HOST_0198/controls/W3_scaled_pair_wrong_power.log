@@ -1,0 +1,10 @@
+/home/claude/p3ha/controls/W3_scaled_pair_wrong_power.lean:12:2: error: Type mismatch
+  ff_foil_residual_scaled_pair o a d l r x h
+has type
+  omegaHaarCompletion_pair o (omegaHaarCompletion_scale o (ofQ r) (omegaHaarCompletion_commutator o a d x))
+      (omegaHaarCompletion_scale o (ofQ r) (omegaHaarCompletion_commutator o a d x)) =
+    ofQ (r * r * ffAngleEnergyQ l) * omegaHaarCompletion_pair o x x
+but is expected to have type
+  omegaHaarCompletion_pair o (omegaHaarCompletion_scale o (ofQ r) (omegaHaarCompletion_commutator o a d x))
+      (omegaHaarCompletion_scale o (ofQ r) (omegaHaarCompletion_commutator o a d x)) =
+    ofQ (r * ffAngleEnergyQ l) * omegaHaarCompletion_pair o x x

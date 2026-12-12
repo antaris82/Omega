@@ -1,0 +1,50 @@
+{
+  "id": "H-CONTINUUM/PERSISTENCE-METASTABILITY",
+  "status": "ACTIVE_SOURCE_LINKED_RESEARCH_NOT_A_KERNEL_THEOREM",
+  "scope": "Global energy completion, finite star probes, represented signed forms, reflection-group transport, return kernels and persistent records.",
+  "links": [
+    "CT-03",
+    "CT-06",
+    "H-HILBERT",
+    "H-CONTINUUM/VARIATION-INFORMATION",
+    "H-CONTINUUM/VARIATION-INFORMATION/OPERATOR-ALGEBRAS",
+    "H-CONTINUUM/VARIATION-INFORMATION/OPERATOR-ALGEBRAS/DETECTOR-RESPONSE"
+  ],
+  "candidate_index": "PHASE_III/Phase3_0106/CANDIDATE_INDEX.tsv",
+  "findings": "PHASE_III/Phase3_0106/RESEARCH_FINDINGS.md",
+  "source_map": "PHASE_III/Phase3_0106/PERSISTENCE_METASTABILITY_MAP.json",
+  "proof_obligations": [
+    "Host-integrate corrected 3.0103 and audit all adopted Dot declarations plus new RecordReturn module.",
+    "Constructive finite exit witnesses and fixed-arity genuine metastability.",
+    "Prove a justified coarse dynamics with controlled memory; do not identify unmonitored and monitored iteration.",
+    "Classify remaining mixed-arity central summands; compatible complex realization.",
+    "Establish strong response-group approximation or an intrinsic distributed update for the primitive translation; norm closure is obstructed.",
+    "Separate global height, fixed-anchor depth, and physical lapse/shift; derive a genuinely coupled Hamiltonian.",
+    "All sector-generated von Neumann algebras are type I in a compatible dense Hilbert realization by finite-rank commutators; formal analytic realization and central decomposition remain separate.",
+    "Treat all actual arities q=b+2 on common global carrier; unary is not a sector in the present indexing.",
+    "Verify analytic totality and polynomial orbit using rebased eta rank-one projectors, finite block approximation and G707 exhaustion.",
+    "Derive a certified rational approximation modulus for signed adjacent-atom swaps using the actual ternary crossed pair and three-sector shell reflections.",
+    "Verify the bilateral mode ladder on the common global carrier, derive distributed dynamics without selecting a preferred axis or parity, and distinguish strong closure from norm closure.",
+    "Derive weighted longitudinal readouts from global response; test local probes without assuming an exact B13 gluing or ADM."
+  ],
+  "negative_controls": [
+    "Zero commutator gives exact persistence, not finite escape.",
+    "Nearly invariant occupation does not imply vector near its original value (sign or phase).",
+    "Monitoring changes the retained weight; global unmonitored energy remains conserved.",
+    "No universally commuting sector projector; no inference that every history destabilizes it.",
+    "Fixed G719 wave evolution preserves depth shares; no G564/G719 carrier identification assumed.",
+    "No stochastic law, spontaneous amplification, thermodynamic equilibrium, irreversible physical decay or canonical history follows.",
+    "R251Cross requires strict arity inequality; equal-arity crossed anchors do not exist.",
+    "A small rotation of a long grouped history does not prove persistence during its internal elementary steps.",
+    "At fixed smaller arity, larger arity and deeper paths cannot make the nonzero R249 angle eigenvalue arbitrarily small.",
+    "Fixed isometry cannot amplify norm-distance between two globally nearby states; a detector needs distinct prepared-state interactions or a justified change of description.",
+    "Exact binary endpoint preservation does not imply autonomous population dynamics: two inputs with identical weights have output separation 576/625.",
+    "Atomic pinching and exterior-vector compression are distinct reductions; the five-letter endpoint has zero exterior leakage but nonzero coherence feedback.",
+    "Finite alphabet of sector projections generates finite-dimensional algebra, conditional Hilbert realization; recurrence obstructs permanent local recording.",
+    "Norm approximation of disjoint-cone translation by finite response words is impossible; strong approximation is a different question.",
+    "A transported action assumes transport; it cannot establish transport genesis.",
+    "Exact unmodified B13 gluing on every four-child test is not closable on the old energy space.",
+    "A common represented form balanced by every sector projection is scalar; no nondegenerate indefinite signature under that invariance.",
+    "Homogeneity is not necessary for escape in general; sign-gauge conjugation preserves site occupations."
+  ]
+}

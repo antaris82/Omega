@@ -1,0 +1,10 @@
+TV squared 180
+affine step L2 72
+coarse TV 180
+countercase different resolution 1
+countercase incomplete 1
+exact omitted mass 7560
+renormalised TV 7315
+signed pairing 7560
+unit 180
+PASS 23049 exact finite-model assertions; not Lean execution

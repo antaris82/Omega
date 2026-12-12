@@ -1,0 +1,28 @@
+{
+  "status": "NOT_READY_FOR_ASTRA",
+  "schema_validiert": true,
+  "taxonomie_entwurf_vollstaendig": true,
+  "alle_70_faeden_navigierbar": true,
+  "alle_476_module_mit_vorschlag_oder_quellpruefung": true,
+  "alte_registermitgliedschaften": 860,
+  "quellgepruefte_neue_fachzuordnungen": 17,
+  "noch_unbestaetigte_neue_zuordnungen": 459,
+  "zieltheoreme_vorgeschlagen": 280,
+  "zieltheoreme_redaktionell_endgueltig_bestaetigt": 0,
+  "unterfaeden_quellverankert": 60,
+  "unterfaeden_semantisch_vollstaendig_geprueft": 0,
+  "offene_praemissenkoepfe": 26,
+  "zusaetzliche_prinzipkoepfe": 47,
+  "praemissen_als_Future_ToDo_dokumentiert": 73,
+  "fehlerhafte_freigabe_waere": "redaktionelle Vorschläge und Kopfklassifikation als mathematische Vollständigkeit zu lesen",
+  "vor_freigabe_zu_pruefen": [
+    "459 unbestätigte Fachzuordnungen; 17 redaktionell testweise zugeordnet",
+    "endgültige semantische Auswahl der Zieltheoreme der 70 Registerfäden und Unterfäden",
+    "exakte binderbezogene Geltungsprüfung für Zielsätze und Träger, vor allem 47 nichtkanonische Klassen",
+    "Bestätigung der Haupt-/Nebenrollen je Komplex und Vollständigkeit von Nebenfäden",
+    "Unabhängige Sichtung der 38 analog_kandidat-Brücken; keine ungeprüfte transportiert-Kante",
+    "regenerierter Lean-Graph nach eventueller Projektänderung und Host-Audit"
+  ],
+  "kein_astra_ausgefuehrt": true,
+  "hinweis": "Dokumentations- und Taxonomietest, keine neue Kernelprüfung."
+}

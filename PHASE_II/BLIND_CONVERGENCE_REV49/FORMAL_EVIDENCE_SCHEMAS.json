@@ -1,0 +1,98 @@
+{
+  "schema": "cnna.blind-convergence.schemas.v1",
+  "outcomes_equal_status": [
+    "convergence",
+    "partial_convergence",
+    "independence",
+    "redundancy",
+    "obstruction",
+    "inconsistency",
+    "no_finding"
+  ],
+  "proof_status": [
+    "host_kernel_verified",
+    "kernel_candidate",
+    "formally_conditional",
+    "source_anchored_unreviewed",
+    "numerically_tested",
+    "hypothesis",
+    "refuted",
+    "unknown"
+  ],
+  "stage1": {
+    "required": [
+      "schema",
+      "stage1_bundle_sha256",
+      "findings",
+      "coverage_note",
+      "protocol_acknowledged",
+      "stage1_status"
+    ],
+    "finding_required": [
+      "id",
+      "outcome",
+      "status",
+      "hypotheses",
+      "formal_declarations",
+      "source_evidence",
+      "countercheck",
+      "limitations"
+    ],
+    "formal_declaration_required": [
+      "name",
+      "module",
+      "source_path",
+      "source_sha256",
+      "exact_type",
+      "axiom_status"
+    ],
+    "stage1_status_accepted_for_stage2": [
+      "completed"
+    ]
+  },
+  "stage2": {
+    "required": [
+      "schema",
+      "stage1_output_sha256",
+      "stage1_bundle_sha256",
+      "taxonomy_evaluations",
+      "unsupported_claims",
+      "unreviewed_coverage",
+      "conclusion",
+      "subthread_evaluations",
+      "membership_coverage"
+    ],
+    "taxonomy_evaluation_required": [
+      "original_thread_id",
+      "stage1_finding_ids",
+      "status",
+      "evidence",
+      "review_label",
+      "scope_limitations"
+    ],
+    "subthread_evaluation_required": [
+      "subthread_id",
+      "status",
+      "evidence",
+      "limitations"
+    ],
+    "status_values": [
+      "formally_supported",
+      "conditionally_supported",
+      "redundant",
+      "obstructed",
+      "refuted",
+      "unsupported",
+      "unreviewed",
+      "not_assessed"
+    ]
+  },
+  "prohibited_inferences": [
+    "Syntactic import or proof-reference edge by itself proves mathematical implication",
+    "An unproved statement is independent",
+    "A degenerate example proves nontrivial existence",
+    "A finite/local statement automatically extends globally",
+    "A candidate proof script establishes a kernel theorem",
+    "A result appears in a preferred domain and therefore deserves greater weight"
+  ]
+}

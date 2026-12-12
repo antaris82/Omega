@@ -1,0 +1,5 @@
+N=16: energy=2094709/33554432, exact CDF error=133573/4190036 (0.03187872), bound=271/8160
+N=64: energy=33508243/2147483648, exact CDF error=62749/7447360 (0.00842567), bound=319/32640
+N=256: energy=134023419/34359738368, exact CDF error=350219/134093056 (0.00261176), bound=511/130560
+N=1024: energy=134039257/137438953472, exact CDF error=1264079/1072485376 (0.00117864), bound=1279/522240
+PASS 7634 exact rational checks. No autonomous law, kernel, or spectral theorem claimed.

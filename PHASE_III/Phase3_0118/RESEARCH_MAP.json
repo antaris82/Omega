@@ -1,0 +1,345 @@
+{
+  "phase": "3.0118",
+  "reuse_anchors": [
+    {
+      "path": "Interfaces/LocalGlobalBridge/Rootless_Global/G705HaarRegionalAlgebraNet.lean",
+      "line": 86,
+      "head": "theorem r185RegionExpr_commute (p : OmegaNode TreeN.zero) (R : R185Region) (T : R165Endo p)",
+      "sha256": "432e61008f41548737859a32a0d258386e92de3750d4d4fc25028ba6039d9410"
+    },
+    {
+      "path": "PHASE_II/RESEARCH_R252_GENERAL_COMPLEX_SUPPORT/R252_RebaseSupport.lean",
+      "line": 83,
+      "head": "theorem r252_cross_rank_at (p : OmegaNode TreeN.zero) (a d : OmegaHaarAnchorIndex) (h : R251Cross a d) :",
+      "sha256": "41c602a7859819ce31040b11c03a088a5d8e08be460aefdfa93271fc019a1026"
+    },
+    {
+      "path": "PHASE_III/Phase3_0001/Reduction.lean",
+      "line": 93,
+      "head": "theorem p3_observation_memory (p : OmegaNode TreeN.zero) (R : R165Endo p)",
+      "sha256": "3237072dfcd7a04dbc3c6e5f01f2d4c034d7bcdf97d853ec33c9889f60797cfd"
+    },
+    {
+      "path": "PHASE_III/Phase3_0001/Reduction.lean",
+      "line": 106,
+      "head": "theorem p3_sector_compression (p : OmegaNode TreeN.zero) (a d : OmegaHaarAnchorIndex)",
+      "sha256": "3237072dfcd7a04dbc3c6e5f01f2d4c034d7bcdf97d853ec33c9889f60797cfd"
+    },
+    {
+      "path": "PHASE_III/Phase3_0100/GlobalCommutant.lean",
+      "line": 140,
+      "head": "theorem p3cx_global_real_commutant_scalar (U : H) : T U = S (p3cxAnchorScalar p T ⟨p,TreeN.zero⟩) U := by",
+      "sha256": "7f62f3dc49ac5025c82056effecf46fdd71d7deaa83a121a4c6b45fa3ff2e400"
+    },
+    {
+      "path": "PHASE_III/Phase3_0105/Memory.lean",
+      "line": 44,
+      "head": "theorem cnnaMemory_exact_eliminate (T : H → H) (hT : ∀ X Y, T (A X Y) = A (T X) (T Y))",
+      "sha256": "292558172ff91eb1c26dffe357fac199d967859680fae09414e4c66fdba8dc68"
+    },
+    {
+      "path": "PHASE_III/Phase3_0105/Memory.lean",
+      "line": 71,
+      "head": "theorem cnnaMemory_return_budget (T : H → H) (hT : ∀ Y, E (T Y) = E Y) (Y : H) (n : TreeN) :",
+      "sha256": "292558172ff91eb1c26dffe357fac199d967859680fae09414e4c66fdba8dc68"
+    },
+    {
+      "path": "PHASE_III/Phase3_0105/Memory.lean",
+      "line": 99,
+      "head": "theorem cnnaMemory_reflection_return_budget (cuts : TreeN → OmegaHaarAnchorIndex) (Y : H) (n : TreeN) :",
+      "sha256": "292558172ff91eb1c26dffe357fac199d967859680fae09414e4c66fdba8dc68"
+    },
+    {
+      "path": "PHASE_III/Phase3_0105/Trace.lean",
+      "line": 80,
+      "head": "theorem cnnaTrace_commutator_support (a d : OmegaHaarAnchorIndex) :",
+      "sha256": "f79f466f33b020d53f52c822e1d20567ed79c8b4e6ce2c1d2822f0bdf439a67c"
+    },
+    {
+      "path": "PHASE_III/Phase3_0114/StateReduction.lean",
+      "line": 36,
+      "head": "theorem p3dl_state_split (A : Alg) (P : R165Endo p) (hP : R165SelfAdjoint p P)",
+      "sha256": "daca3eb3a1bf46bf694bf2295febe303009c2c24e385f5d6e90d034237251d67"
+    },
+    {
+      "path": "PHASE_III/Phase3_0115/RegionalCoherence.lean",
+      "line": 27,
+      "head": "theorem cnna113_coherence_defect (a b : H) (k : TreeR QStar) (X : Alg) :",
+      "sha256": "3351a379d75ccd0d9d572adc7d4601b53e6340ea91425d7cd2fef887e5bac0ad"
+    },
+    {
+      "path": "PHASE_III/Phase3_0116/PrimitiveWordGroup.lean",
+      "line": 12,
+      "head": "def p3dnRestrictedFutureEqual (R L : R185Region)",
+      "sha256": "15355efe846a66ee812ea5f3896cfd421f7b96fa3f8c49b678ec93521188accd"
+    },
+    {
+      "path": "PHASE_III/Phase3_0117/PlaneConnectivity.lean",
+      "line": 48,
+      "head": "theorem p3do_eta_next_cross_image (a : OmegaHaarAnchorIndex) (c : Child (r248Arity a.b)) (w : R248Word a.b) :",
+      "sha256": "095df816839caeecdbff067f413c1717e1a7c8c4b4cbd724b2dca2e0bc566a2c"
+    },
+    {
+      "path": "PHASE_III/Phase3_0118/RegionalAccess.lean",
+      "line": 28,
+      "head": "theorem p3acc_cross_lower_witness (a d : OmegaHaarAnchorIndex) (hc : R251Cross a d) :",
+      "sha256": "aa5f80ed7a4add87e10059fe1bbf64dcbd6a31ae3ad9817ef921892a6f87deae"
+    },
+    {
+      "path": "PHASE_III/Phase3_0118/RegionalAccess.lean",
+      "line": 33,
+      "head": "theorem p3acc_cross_upper_witness (a d : OmegaHaarAnchorIndex) (hc : R251Cross a d) :",
+      "sha256": "aa5f80ed7a4add87e10059fe1bbf64dcbd6a31ae3ad9817ef921892a6f87deae"
+    },
+    {
+      "path": "PHASE_III/Phase3_0118/RegionalAccess.lean",
+      "line": 164,
+      "head": "theorem p3acc_boundary_sector_commute_iff (r a : OmegaHaarAnchorIndex) :",
+      "sha256": "aa5f80ed7a4add87e10059fe1bbf64dcbd6a31ae3ad9817ef921892a6f87deae"
+    },
+    {
+      "path": "PHASE_III/Phase3_0118/RegionalAccess.lean",
+      "line": 175,
+      "head": "theorem p3acc_boundary_reflection_commute_iff (r a : OmegaHaarAnchorIndex) :",
+      "sha256": "aa5f80ed7a4add87e10059fe1bbf64dcbd6a31ae3ad9817ef921892a6f87deae"
+    },
+    {
+      "path": "PHASE_III/Phase3_0118/RegionalAccess.lean",
+      "line": 195,
+      "head": "theorem p3acc_boundary_word_commute (r : OmegaHaarAnchorIndex) (w : List OmegaHaarAnchorIndex)",
+      "sha256": "aa5f80ed7a4add87e10059fe1bbf64dcbd6a31ae3ad9817ef921892a6f87deae"
+    },
+    {
+      "path": "PHASE_III/Phase3_0118/RegionalAccess.lean",
+      "line": 215,
+      "head": "theorem p3acc_boundary_pullback_commute (r : OmegaHaarAnchorIndex) (w : List OmegaHaarAnchorIndex)",
+      "sha256": "aa5f80ed7a4add87e10059fe1bbf64dcbd6a31ae3ad9817ef921892a6f87deae"
+    },
+    {
+      "path": "PHASE_III/Phase3_0118/RegionalAccess.lean",
+      "line": 228,
+      "head": "theorem p3acc_boundary_history_cross_read_zero (r : OmegaHaarAnchorIndex) (w : List OmegaHaarAnchorIndex)",
+      "sha256": "aa5f80ed7a4add87e10059fe1bbf64dcbd6a31ae3ad9817ef921892a6f87deae"
+    },
+    {
+      "path": "PHASE_III/Phase3_0118/RegionalAccess.lean",
+      "line": 279,
+      "head": "theorem p3acc_boundary_word_has_regional_readout (r : OmegaHaarAnchorIndex)",
+      "sha256": "aa5f80ed7a4add87e10059fe1bbf64dcbd6a31ae3ad9817ef921892a6f87deae"
+    },
+    {
+      "path": "PHASE_III/Phase3_0118/RegionalAccess.lean",
+      "line": 312,
+      "head": "theorem p3acc_controller_exterior_read_zero (r s : OmegaHaarAnchorIndex)",
+      "sha256": "aa5f80ed7a4add87e10059fe1bbf64dcbd6a31ae3ad9817ef921892a6f87deae"
+    },
+    {
+      "path": "PHASE_III/Phase3_0118/RegionalAutonomy.lean",
+      "line": 17,
+      "head": "theorem p3dp_boundary_future_now_iff (r : OmegaHaarAnchorIndex)",
+      "sha256": "63d6e8e5f8cb703af9fdf027eee9941f5af25e34d057c76c397582259e7debf5"
+    },
+    {
+      "path": "PHASE_III/Phase3_0118/RegionalAutonomy.lean",
+      "line": 30,
+      "head": "theorem p3dp_boundary_energy_fixed (r : OmegaHaarAnchorIndex) (w : List OmegaHaarAnchorIndex)",
+      "sha256": "63d6e8e5f8cb703af9fdf027eee9941f5af25e34d057c76c397582259e7debf5"
+    },
+    {
+      "path": "PHASE_III/Phase3_0118/RegionalAutonomy.lean",
+      "line": 36,
+      "head": "theorem p3dp_controller_pair_factor (r s : OmegaHaarAnchorIndex)",
+      "sha256": "63d6e8e5f8cb703af9fdf027eee9941f5af25e34d057c76c397582259e7debf5"
+    },
+    {
+      "path": "PHASE_III/Phase3_0118/RegionalAutonomy.lean",
+      "line": 48,
+      "head": "theorem p3dp_boundary_coherence_equal (r : OmegaHaarAnchorIndex) (w : List OmegaHaarAnchorIndex)",
+      "sha256": "63d6e8e5f8cb703af9fdf027eee9941f5af25e34d057c76c397582259e7debf5"
+    }
+  ],
+  "new_candidates": [
+    {
+      "file": "RegionalAccess.lean",
+      "line": 28,
+      "declaration": "LocalStar.Rootless.p3acc_cross_lower_witness",
+      "status": "kandidat",
+      "sha256": "aa5f80ed7a4add87e10059fe1bbf64dcbd6a31ae3ad9817ef921892a6f87deae"
+    },
+    {
+      "file": "RegionalAccess.lean",
+      "line": 33,
+      "declaration": "LocalStar.Rootless.p3acc_cross_upper_witness",
+      "status": "kandidat",
+      "sha256": "aa5f80ed7a4add87e10059fe1bbf64dcbd6a31ae3ad9817ef921892a6f87deae"
+    },
+    {
+      "file": "RegionalAccess.lean",
+      "line": 74,
+      "declaration": "LocalStar.Rootless.p3acc_nested_strict_witness",
+      "status": "kandidat",
+      "sha256": "aa5f80ed7a4add87e10059fe1bbf64dcbd6a31ae3ad9817ef921892a6f87deae"
+    },
+    {
+      "file": "RegionalAccess.lean",
+      "line": 94,
+      "declaration": "LocalStar.Rootless.p3acc_nonlocal_witness",
+      "status": "kandidat",
+      "sha256": "aa5f80ed7a4add87e10059fe1bbf64dcbd6a31ae3ad9817ef921892a6f87deae"
+    },
+    {
+      "file": "RegionalAccess.lean",
+      "line": 109,
+      "declaration": "LocalStar.Rootless.p3acc_range_inclusion_iff",
+      "status": "kandidat",
+      "sha256": "aa5f80ed7a4add87e10059fe1bbf64dcbd6a31ae3ad9817ef921892a6f87deae"
+    },
+    {
+      "file": "RegionalAccess.lean",
+      "line": 122,
+      "declaration": "LocalStar.Rootless.p3acc_exterior_kill_iff",
+      "status": "kandidat",
+      "sha256": "aa5f80ed7a4add87e10059fe1bbf64dcbd6a31ae3ad9817ef921892a6f87deae"
+    },
+    {
+      "file": "RegionalAccess.lean",
+      "line": 136,
+      "declaration": "LocalStar.Rootless.p3acc_reflection_neg_iff",
+      "status": "kandidat",
+      "sha256": "aa5f80ed7a4add87e10059fe1bbf64dcbd6a31ae3ad9817ef921892a6f87deae"
+    },
+    {
+      "file": "RegionalAccess.lean",
+      "line": 156,
+      "declaration": "LocalStar.Rootless.p3acc_exterior_silent_iff",
+      "status": "kandidat",
+      "sha256": "aa5f80ed7a4add87e10059fe1bbf64dcbd6a31ae3ad9817ef921892a6f87deae"
+    },
+    {
+      "file": "RegionalAccess.lean",
+      "line": 164,
+      "declaration": "LocalStar.Rootless.p3acc_boundary_sector_commute_iff",
+      "status": "kandidat",
+      "sha256": "aa5f80ed7a4add87e10059fe1bbf64dcbd6a31ae3ad9817ef921892a6f87deae"
+    },
+    {
+      "file": "RegionalAccess.lean",
+      "line": 175,
+      "declaration": "LocalStar.Rootless.p3acc_boundary_reflection_commute_iff",
+      "status": "kandidat",
+      "sha256": "aa5f80ed7a4add87e10059fe1bbf64dcbd6a31ae3ad9817ef921892a6f87deae"
+    },
+    {
+      "file": "RegionalAccess.lean",
+      "line": 195,
+      "declaration": "LocalStar.Rootless.p3acc_boundary_word_commute",
+      "status": "kandidat",
+      "sha256": "aa5f80ed7a4add87e10059fe1bbf64dcbd6a31ae3ad9817ef921892a6f87deae"
+    },
+    {
+      "file": "RegionalAccess.lean",
+      "line": 207,
+      "declaration": "LocalStar.Rootless.p3acc_cone_readout_commute",
+      "status": "kandidat",
+      "sha256": "aa5f80ed7a4add87e10059fe1bbf64dcbd6a31ae3ad9817ef921892a6f87deae"
+    },
+    {
+      "file": "RegionalAccess.lean",
+      "line": 215,
+      "declaration": "LocalStar.Rootless.p3acc_boundary_pullback_commute",
+      "status": "kandidat",
+      "sha256": "aa5f80ed7a4add87e10059fe1bbf64dcbd6a31ae3ad9817ef921892a6f87deae"
+    },
+    {
+      "file": "RegionalAccess.lean",
+      "line": 228,
+      "declaration": "LocalStar.Rootless.p3acc_boundary_history_cross_read_zero",
+      "status": "kandidat",
+      "sha256": "aa5f80ed7a4add87e10059fe1bbf64dcbd6a31ae3ad9817ef921892a6f87deae"
+    },
+    {
+      "file": "RegionalAccess.lean",
+      "line": 244,
+      "declaration": "LocalStar.Rootless.p3acc_pullback_eval_congr",
+      "status": "kandidat",
+      "sha256": "aa5f80ed7a4add87e10059fe1bbf64dcbd6a31ae3ad9817ef921892a6f87deae"
+    },
+    {
+      "file": "RegionalAccess.lean",
+      "line": 249,
+      "declaration": "LocalStar.Rootless.p3acc_remote_pullback_eq",
+      "status": "kandidat",
+      "sha256": "aa5f80ed7a4add87e10059fe1bbf64dcbd6a31ae3ad9817ef921892a6f87deae"
+    },
+    {
+      "file": "RegionalAccess.lean",
+      "line": 279,
+      "declaration": "LocalStar.Rootless.p3acc_boundary_word_has_regional_readout",
+      "status": "kandidat",
+      "sha256": "aa5f80ed7a4add87e10059fe1bbf64dcbd6a31ae3ad9817ef921892a6f87deae"
+    },
+    {
+      "file": "RegionalAccess.lean",
+      "line": 298,
+      "declaration": "LocalStar.Rootless.p3acc_common_exterior",
+      "status": "kandidat",
+      "sha256": "aa5f80ed7a4add87e10059fe1bbf64dcbd6a31ae3ad9817ef921892a6f87deae"
+    },
+    {
+      "file": "RegionalAccess.lean",
+      "line": 312,
+      "declaration": "LocalStar.Rootless.p3acc_controller_exterior_read_zero",
+      "status": "kandidat",
+      "sha256": "aa5f80ed7a4add87e10059fe1bbf64dcbd6a31ae3ad9817ef921892a6f87deae"
+    },
+    {
+      "file": "RegionalAccess.lean",
+      "line": 12,
+      "declaration": "LocalStar.Rootless.p3accBoundaryAlphabet",
+      "status": "kandidat",
+      "sha256": "aa5f80ed7a4add87e10059fe1bbf64dcbd6a31ae3ad9817ef921892a6f87deae"
+    },
+    {
+      "file": "RegionalAutonomy.lean",
+      "line": 17,
+      "declaration": "LocalStar.Rootless.p3dp_boundary_future_now_iff",
+      "status": "kandidat",
+      "sha256": "63d6e8e5f8cb703af9fdf027eee9941f5af25e34d057c76c397582259e7debf5"
+    },
+    {
+      "file": "RegionalAutonomy.lean",
+      "line": 30,
+      "declaration": "LocalStar.Rootless.p3dp_boundary_energy_fixed",
+      "status": "kandidat",
+      "sha256": "63d6e8e5f8cb703af9fdf027eee9941f5af25e34d057c76c397582259e7debf5"
+    },
+    {
+      "file": "RegionalAutonomy.lean",
+      "line": 36,
+      "declaration": "LocalStar.Rootless.p3dp_controller_pair_factor",
+      "status": "kandidat",
+      "sha256": "63d6e8e5f8cb703af9fdf027eee9941f5af25e34d057c76c397582259e7debf5"
+    },
+    {
+      "file": "RegionalAutonomy.lean",
+      "line": 48,
+      "declaration": "LocalStar.Rootless.p3dp_boundary_coherence_equal",
+      "status": "kandidat",
+      "sha256": "63d6e8e5f8cb703af9fdf027eee9941f5af25e34d057c76c397582259e7debf5"
+    },
+    {
+      "file": "RegionalAutonomy.lean",
+      "line": 67,
+      "declaration": "LocalStar.Rootless.p3dp_all_boundaries_word_scalar",
+      "status": "kandidat",
+      "sha256": "63d6e8e5f8cb703af9fdf027eee9941f5af25e34d057c76c397582259e7debf5"
+    }
+  ],
+  "analytic_results": [
+    "Regional crossing capacity",
+    "Single-input exposure budget",
+    "Sharp controller bound under local rotation availability",
+    "Exact regional autonomy and all-boundary scalar obstruction"
+  ],
+  "limits": "No new kernel graph edges; analytic results not formalized."
+}

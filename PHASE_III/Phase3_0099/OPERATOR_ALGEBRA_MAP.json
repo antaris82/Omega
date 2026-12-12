@@ -1,0 +1,193 @@
+{
+  "scope": "Source-linked semantic research branch, not newly asserted T/V relationships",
+  "anchors": [
+    {
+      "declaration": "LocalStar.Rootless.omegaHaarAnchorLE_common",
+      "module": "Rootless_Global.G537HaarAnchoredStageOrder",
+      "path": "Interfaces/LocalGlobalBridge/Rootless_Global/G537HaarAnchoredStageOrder.lean",
+      "line": 32,
+      "source_sha256": "55f456f887fa0f0807136e48d04a000a41cfa9d60e402153d98668f2e76b3d0a",
+      "status": "PRODUCTIVE_GRAPH"
+    },
+    {
+      "declaration": "LocalStar.Rootless.r249Eta",
+      "module": "RESEARCH_R249_GENERAL_BLOCKS.R249_AncestorInvariance",
+      "path": "PHASE_II/RESEARCH_R249_GENERAL_BLOCKS/R249_AncestorInvariance.lean",
+      "line": 25,
+      "source_sha256": "6565bb4800b50aa2d56ba69d802eaffd0603e7622cecaa60438ec2d63d7803cb",
+      "status": "PRODUCTIVE_GRAPH"
+    },
+    {
+      "declaration": "LocalStar.Rootless.r249_eta_cons",
+      "module": "RESEARCH_R249_GENERAL_BLOCKS.R249_AncestorInvariance",
+      "path": "PHASE_II/RESEARCH_R249_GENERAL_BLOCKS/R249_AncestorInvariance.lean",
+      "line": 30,
+      "source_sha256": "6565bb4800b50aa2d56ba69d802eaffd0603e7622cecaa60438ec2d63d7803cb",
+      "status": "PRODUCTIVE_GRAPH"
+    },
+    {
+      "declaration": "LocalStar.Rootless.r249_eval_pair",
+      "module": "RESEARCH_R249_GENERAL_BLOCKS.R249_BlockPairing",
+      "path": "PHASE_II/RESEARCH_R249_GENERAL_BLOCKS/R249_BlockPairing.lean",
+      "line": 139,
+      "source_sha256": "8105e23da0b9a3cd67f8f11e7592801c686d081fe78b1c8ac0062e1ba76f75a5",
+      "status": "PRODUCTIVE_GRAPH"
+    },
+    {
+      "declaration": "LocalStar.Rootless.r249_zero_of_block_orth",
+      "module": "RESEARCH_R249_GENERAL_BLOCKS.R249_BlockDensity",
+      "path": "PHASE_II/RESEARCH_R249_GENERAL_BLOCKS/R249_BlockDensity.lean",
+      "line": 14,
+      "source_sha256": "8b22ff42decf8c7fdc5fc1bba9fcb5d8f758ebacd0973daf4f2e03f9ab79460d",
+      "status": "PRODUCTIVE_GRAPH"
+    },
+    {
+      "declaration": "LocalStar.Rootless.r249C_ancestor_action_diag",
+      "module": "RESEARCH_R249_GENERAL_BLOCKS.R249C_PathProjectors",
+      "path": "PHASE_II/RESEARCH_R249_GENERAL_BLOCKS/R249C_PathProjectors.lean",
+      "line": 574,
+      "source_sha256": "bbaa002a839f60ede5adcf39da587ff5bd4205294b6e7bf1940b4dbb65e02c73",
+      "status": "PRODUCTIVE_GRAPH"
+    },
+    {
+      "declaration": "LocalStar.Rootless.p3k_eval_ancestor_rank",
+      "module": "Phase3_0011.GlobalMatrixUnits",
+      "path": "PHASE_III/Phase3_0011/GlobalMatrixUnits.lean",
+      "line": 58,
+      "source_sha256": "911555b2807aa4988282974adbbff713fdbc796fc4726f71adc124e243a50a1f",
+      "status": "PRODUCTIVE_GRAPH"
+    },
+    {
+      "declaration": "LocalStar.Rootless.r185RankFamily_eigen",
+      "module": "Rootless_Global.G709HaarRankFamilyCommutant",
+      "path": "Interfaces/LocalGlobalBridge/Rootless_Global/G709HaarRankFamilyCommutant.lean",
+      "line": 15,
+      "source_sha256": "278e88e97731b825eb030f52191ebbd16f7727e3bc084f4d52658e10fb523ac4",
+      "status": "PRODUCTIVE_GRAPH"
+    },
+    {
+      "declaration": "LocalStar.Rootless.r185RankFamily_coord",
+      "module": "Rootless_Global.G709HaarRankFamilyCommutant",
+      "path": "Interfaces/LocalGlobalBridge/Rootless_Global/G709HaarRankFamilyCommutant.lean",
+      "line": 27,
+      "source_sha256": "278e88e97731b825eb030f52191ebbd16f7727e3bc084f4d52658e10fb523ac4",
+      "status": "PRODUCTIVE_GRAPH"
+    },
+    {
+      "declaration": "LocalStar.Rootless.r185RankFamily_overlap",
+      "module": "Rootless_Global.G709HaarRankFamilyCommutant",
+      "path": "Interfaces/LocalGlobalBridge/Rootless_Global/G709HaarRankFamilyCommutant.lean",
+      "line": 51,
+      "source_sha256": "278e88e97731b825eb030f52191ebbd16f7727e3bc084f4d52658e10fb523ac4",
+      "status": "PRODUCTIVE_GRAPH"
+    },
+    {
+      "declaration": "LocalStar.Rootless.r185TotalRankFamily_scalar",
+      "module": "Rootless_Global.G709HaarRankFamilyCommutant",
+      "path": "Interfaces/LocalGlobalBridge/Rootless_Global/G709HaarRankFamilyCommutant.lean",
+      "line": 73,
+      "source_sha256": "278e88e97731b825eb030f52191ebbd16f7727e3bc084f4d52658e10fb523ac4",
+      "status": "PRODUCTIVE_GRAPH"
+    },
+    {
+      "declaration": "LocalStar.Rootless.r185RegionExpr_commute",
+      "module": "Rootless_Global.G705HaarRegionalAlgebraNet",
+      "path": "Interfaces/LocalGlobalBridge/Rootless_Global/G705HaarRegionalAlgebraNet.lean",
+      "line": 86,
+      "source_sha256": "432e61008f41548737859a32a0d258386e92de3750d4d4fc25028ba6039d9410",
+      "status": "PRODUCTIVE_GRAPH"
+    },
+    {
+      "declaration": "LocalStar.Rootless.r185VectorState",
+      "module": "Rootless_Global.G714HaarVectorStatesOrbit",
+      "path": "Interfaces/LocalGlobalBridge/Rootless_Global/G714HaarVectorStatesOrbit.lean",
+      "line": 11,
+      "source_sha256": "3d5b0a0486d1e01edda3da95746782bb6fc9258fd1c9a8f3af1baddee8a44093",
+      "status": "PRODUCTIVE_GRAPH"
+    },
+    {
+      "declaration": "LocalStar.Rootless.r183RootProjectorEntry",
+      "module": "Rootless_Global.G699HaarFiniteResponseCommutant",
+      "path": "Interfaces/LocalGlobalBridge/Rootless_Global/G699HaarFiniteResponseCommutant.lean",
+      "line": 219,
+      "source_sha256": "bc787feb5a8360cd760b9904ac9e1183116d615332eb478f7f0f34e782fba489",
+      "status": "PRODUCTIVE_GRAPH"
+    },
+    {
+      "declaration": "LocalStar.Rootless.r186AllProjectors_zero",
+      "module": "Rootless_Global.G718HaarUnrestrictedFixedVectors",
+      "path": "Interfaces/LocalGlobalBridge/Rootless_Global/G718HaarUnrestrictedFixedVectors.lean",
+      "line": 45,
+      "source_sha256": "3e5db8430d2ebbea3e53ab3311c7b46605ae724cf8bb1c37a1028d782abd4a93",
+      "status": "PRODUCTIVE_GRAPH"
+    },
+    {
+      "declaration": "LocalStar.Rootless.omegaHaarCompletion_reminimize_nested_down",
+      "module": "Rootless_Global.G556HaarCompletionProjectionGeometry",
+      "path": "Interfaces/LocalGlobalBridge/Rootless_Global/G556HaarCompletionProjectionGeometry.lean",
+      "line": 104,
+      "source_sha256": "f6f7868c14dac87b6f4297114168a741fd08a3453fe7143ad08e76b342f08f86",
+      "status": "PRODUCTIVE_GRAPH"
+    },
+    {
+      "declaration": "LocalStar.Rootless.omegaHaarCompletion_reminimize_nested_up",
+      "module": "Rootless_Global.G556HaarCompletionProjectionGeometry",
+      "path": "Interfaces/LocalGlobalBridge/Rootless_Global/G556HaarCompletionProjectionGeometry.lean",
+      "line": 94,
+      "source_sha256": "f6f7868c14dac87b6f4297114168a741fd08a3453fe7143ad08e76b342f08f86",
+      "status": "PRODUCTIVE_GRAPH"
+    },
+    {
+      "declaration": "LocalStar.Rootless.omegaHaarCompletion_binaryTernary_commutator_nonzero",
+      "module": "Rootless_Global.G562HaarConcreteNoncommutativity",
+      "path": "Interfaces/LocalGlobalBridge/Rootless_Global/G562HaarConcreteNoncommutativity.lean",
+      "line": 98,
+      "source_sha256": "1b2cbc6ef9b86d0c604a69a651b0c5e06694ef1c0e8ebfac6b37038926ac10f5",
+      "status": "PRODUCTIVE_GRAPH"
+    },
+    {
+      "declaration": "LocalStar.Rootless.p3cu_core_augmented_distance",
+      "module": "Phase3_0097.CoreDistance",
+      "path": "PHASE_III/Phase3_0097/CoreDistance.lean",
+      "line": 73,
+      "source_sha256": "0a768cc26950671344e709f8e6f9067ce16c10531b0ba429902d4752dae5ba9b",
+      "status": "PRODUCTIVE_GRAPH"
+    },
+    {
+      "declaration": "LocalStar.Rootless.p3ctWaveIterate",
+      "module": "Phase3_0096.WaveFiniteBudget",
+      "path": "PHASE_III/Phase3_0096/WaveFiniteBudget.lean",
+      "line": 13,
+      "source_sha256": "be5c843d1f5593b91add47b7721446c50e868da8004a535ccd61d8dd251ff2df",
+      "status": "PRODUCTIVE_GRAPH"
+    }
+  ],
+  "unresolved_names": [
+    "omegaHaarAnchorLE",
+    "p3cv_core_product_energy_lower",
+    "p3cv_core_product_energy_upper"
+  ],
+  "branch": {
+    "id": "H-CONTINUUM/VARIATION-INFORMATION/OPERATOR-ALGEBRAS",
+    "status": "ACTIVE_SOURCE_LINKED_RESEARCH_NOT_A_KERNEL_THEOREM",
+    "findings": "PHASE_III/Phase3_0099/RESEARCH_FINDINGS.md",
+    "candidate_index": "PHASE_III/Phase3_0099/CANDIDATE_INDEX.tsv",
+    "questions": [
+      "Actual eta totality and connectedness on every cone; scalar commutant on directed union.",
+      "Binary atom classification, mixed-arity regional corners, and entropy of actual restricted states.",
+      "Identify the G719 completed evolution with appropriate complex response actions only via proven carrier maps.",
+      "Quantify coherence loss by HS norm and distinguish entropy from energy loss."
+    ],
+    "obstructions": [
+      "Larger-arity rank construction need not be available in bounded regions.",
+      "Global B(H) purity not automatic on Response algebra.",
+      "Linear entropy tail bound does not imply logarithmic entropy tail bound.",
+      "Frozen root; singular endpoint reconstruction despite invertible phase map."
+    ],
+    "remaining": [
+      "Prove actual eta span and rebase, global density and compatible complex realization.",
+      "Actual binary atom rank/totality and full algebra closure.",
+      "Quotient group laws and strong continuous evolution; action telescope and adaptive HS."
+    ]
+  }
+}

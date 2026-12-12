@@ -1,0 +1,133 @@
+diff -ru original_files/CLEAN_MANIFEST.tsv patched_files/CLEAN_MANIFEST.tsv
+--- original_files/CLEAN_MANIFEST.tsv	2026-12-08 15:33:32.389045577 +0100
++++ patched_files/CLEAN_MANIFEST.tsv	2026-12-08 15:33:32.390649145 +0100
+@@ -5400,13 +5400,13 @@
+ PHASE_III/Phase3_0161/STAGING.json	afa5d223ef0eec0b77653402dc7578cdf6424df4f42367955c7b7fce5dc73550
+ PHASE_III/Phase3_0162/ANALYTIC_EVIDENCE/CHECK_REGIONAL_PHASE.log	fbcd690debb369c480d9bcb924cea9c1ad003f38f5d632d673977da61bd2588a
+ PHASE_III/Phase3_0162/ANALYTIC_EVIDENCE/CHECK_REGIONAL_PHASE.py	e3b9a383cdf10cbc3b1cf6256524f51a188449eeaf648c708be8c1e7b6a40a5e
+-PHASE_III/Phase3_0162/CANDIDATE_INDEX.tsv	b44ef66c987693fe422caa111db3f79829d93864552b222aed54a9a81138e86b
+-PHASE_III/Phase3_0162/DOT_SOURCE_PROVENANCE.json	170c74079766893fbf7ed3a38b06498e5e3efb12d056b0a272543ce8c0d4a70d
+-PHASE_III/Phase3_0162/GenesisStoredContrastBound.lean	c4566781b19312c5d6c03033ab27c6fda346f9f9cb6c519a3d39014a9acf88c6
+-PHASE_III/Phase3_0162/GenesisStoredPhaseDisturbance.lean	4583a275d643a6038b3d1365215c932d3934f65379107c9a37e73064de237139
++PHASE_III/Phase3_0162/CANDIDATE_INDEX.tsv	57920b044fc83556cd936ecc30e96015ab7e71b472adcfa70495098b5e212492
++PHASE_III/Phase3_0162/DOT_SOURCE_PROVENANCE.json	afb2380c7e0c4a7851c9d25ca8e135f6efb326c6e8cac1046d5ef68d7af5e032
++PHASE_III/Phase3_0162/GenesisStoredContrastBound.lean	d6027102666359793b46f0618f6e2138c49c6bfba747def0ff2c9e8d39d3fc6f
++PHASE_III/Phase3_0162/GenesisStoredPhaseDisturbance.lean	a54af975cf76922434b8264c64aaaeee40ecb1bbb89761db2119cec6faa836a1
+ PHASE_III/Phase3_0162/GenesisStoredPhaseHorizon.lean	8911a9f63ceba1b1dee90f015ca4d29d6b145d5e30b5d813a0631230790a449a
+ PHASE_III/Phase3_0162/GenesisStoredPhaseRegion.lean	b17d0f70b5ea17fc008bb8eb430b2764658839752958748b9faf030a08524b9a
+-PHASE_III/Phase3_0162/GenesisStoredShallowAccess.lean	a3630de260aa2fa65efdee8be8d3d0045d35f951d9f6acab7713189e41eb73e1
++PHASE_III/Phase3_0162/GenesisStoredShallowAccess.lean	2bcededc078ecca85d46e3940c3efba3d772d14b48d85a1cd7f22b9c17e81356
+ PHASE_III/Phase3_0162/RESEARCH_FINDINGS.md	e1eeb1720b16be226172c5727fa894c94c8c40c765b688bb0b271689ca12b294
+ PHASE_III/Phase3_0162/STAGING.json	20893f2242ea515c6cecb82adf2718399880176faf89c88c216922c94ec589f8
+ PROVENANCE_VERSION.md	f093cc6c33f50bd29884f7c3fe9903e645ed58070b2a5041c8c3527d1c0324bb
+diff -ru original_files/PHASE_III/Phase3_0162/CANDIDATE_INDEX.tsv patched_files/PHASE_III/Phase3_0162/CANDIDATE_INDEX.tsv
+--- original_files/PHASE_III/Phase3_0162/CANDIDATE_INDEX.tsv	2026-12-08 15:33:32.376747513 +0100
++++ patched_files/PHASE_III/Phase3_0162/CANDIDATE_INDEX.tsv	2026-12-08 15:33:32.378055354 +0100
+@@ -1,18 +1,18 @@
+ file	line	declaration	status	sha256
+-GenesisStoredContrastBound.lean	9	LocalStar.Rootless.ff_stored_compression_contrast_bound	kandidat	c4566781b19312c5d6c03033ab27c6fda346f9f9cb6c519a3d39014a9acf88c6
+-GenesisStoredPhaseDisturbance.lean	31	LocalStar.Rootless.ff_stored_signed_inputs	kandidat	4583a275d643a6038b3d1365215c932d3934f65379107c9a37e73064de237139
+-GenesisStoredPhaseDisturbance.lean	94	LocalStar.Rootless.ff_stored_phase_contrast_product	kandidat	4583a275d643a6038b3d1365215c932d3934f65379107c9a37e73064de237139
+-GenesisStoredPhaseDisturbance.lean	106	LocalStar.Rootless.ff_stored_phase_right_preserving	kandidat	4583a275d643a6038b3d1365215c932d3934f65379107c9a37e73064de237139
+-GenesisStoredPhaseDisturbance.lean	120	LocalStar.Rootless.ff_stored_reflection_preserves_energy	kandidat	4583a275d643a6038b3d1365215c932d3934f65379107c9a37e73064de237139
+-GenesisStoredPhaseDisturbance.lean	131	LocalStar.Rootless.ff_stored_deep_cross_nonzero	kandidat	4583a275d643a6038b3d1365215c932d3934f65379107c9a37e73064de237139
+-GenesisStoredPhaseDisturbance.lean	140	LocalStar.Rootless.ff_stored_deep_disturbs_right_line	kandidat	4583a275d643a6038b3d1365215c932d3934f65379107c9a37e73064de237139
+-GenesisStoredPhaseDisturbance.lean	112	LocalStar.Rootless.ff_stored_phase_left_preserving	kandidat	4583a275d643a6038b3d1365215c932d3934f65379107c9a37e73064de237139
+-GenesisStoredPhaseDisturbance.lean	156	LocalStar.Rootless.ff_stored_deep_exact_contrast	kandidat	4583a275d643a6038b3d1365215c932d3934f65379107c9a37e73064de237139
+-GenesisStoredPhaseDisturbance.lean	47	LocalStar.Rootless.ff_stored_signed_initial_right_scores	kandidat	4583a275d643a6038b3d1365215c932d3934f65379107c9a37e73064de237139
+-GenesisStoredPhaseDisturbance.lean	187	LocalStar.Rootless.ff_stored_deep_exact_crosstalk	kandidat	4583a275d643a6038b3d1365215c932d3934f65379107c9a37e73064de237139
+-GenesisStoredPhaseDisturbance.lean	87	LocalStar.Rootless.ff_stored_phase_existing_weight	kandidat	4583a275d643a6038b3d1365215c932d3934f65379107c9a37e73064de237139
+-GenesisStoredPhaseDisturbance.lean	203	LocalStar.Rootless.ff_stored_word_single	kandidat	4583a275d643a6038b3d1365215c932d3934f65379107c9a37e73064de237139
+-GenesisStoredPhaseDisturbance.lean	207	LocalStar.Rootless.ff_stored_word_right_preserving	kandidat	4583a275d643a6038b3d1365215c932d3934f65379107c9a37e73064de237139
++GenesisStoredContrastBound.lean	9	LocalStar.Rootless.ff_stored_compression_contrast_bound	kandidat	d6027102666359793b46f0618f6e2138c49c6bfba747def0ff2c9e8d39d3fc6f
++GenesisStoredPhaseDisturbance.lean	31	LocalStar.Rootless.ff_stored_signed_inputs	kandidat	a54af975cf76922434b8264c64aaaeee40ecb1bbb89761db2119cec6faa836a1
++GenesisStoredPhaseDisturbance.lean	94	LocalStar.Rootless.ff_stored_phase_contrast_product	kandidat	a54af975cf76922434b8264c64aaaeee40ecb1bbb89761db2119cec6faa836a1
++GenesisStoredPhaseDisturbance.lean	106	LocalStar.Rootless.ff_stored_phase_right_preserving	kandidat	a54af975cf76922434b8264c64aaaeee40ecb1bbb89761db2119cec6faa836a1
++GenesisStoredPhaseDisturbance.lean	120	LocalStar.Rootless.ff_stored_reflection_preserves_energy	kandidat	a54af975cf76922434b8264c64aaaeee40ecb1bbb89761db2119cec6faa836a1
++GenesisStoredPhaseDisturbance.lean	131	LocalStar.Rootless.ff_stored_deep_cross_nonzero	kandidat	a54af975cf76922434b8264c64aaaeee40ecb1bbb89761db2119cec6faa836a1
++GenesisStoredPhaseDisturbance.lean	140	LocalStar.Rootless.ff_stored_deep_disturbs_right_line	kandidat	a54af975cf76922434b8264c64aaaeee40ecb1bbb89761db2119cec6faa836a1
++GenesisStoredPhaseDisturbance.lean	112	LocalStar.Rootless.ff_stored_phase_left_preserving	kandidat	a54af975cf76922434b8264c64aaaeee40ecb1bbb89761db2119cec6faa836a1
++GenesisStoredPhaseDisturbance.lean	156	LocalStar.Rootless.ff_stored_deep_exact_contrast	kandidat	a54af975cf76922434b8264c64aaaeee40ecb1bbb89761db2119cec6faa836a1
++GenesisStoredPhaseDisturbance.lean	47	LocalStar.Rootless.ff_stored_signed_initial_right_scores	kandidat	a54af975cf76922434b8264c64aaaeee40ecb1bbb89761db2119cec6faa836a1
++GenesisStoredPhaseDisturbance.lean	187	LocalStar.Rootless.ff_stored_deep_exact_crosstalk	kandidat	a54af975cf76922434b8264c64aaaeee40ecb1bbb89761db2119cec6faa836a1
++GenesisStoredPhaseDisturbance.lean	87	LocalStar.Rootless.ff_stored_phase_existing_weight	kandidat	a54af975cf76922434b8264c64aaaeee40ecb1bbb89761db2119cec6faa836a1
++GenesisStoredPhaseDisturbance.lean	203	LocalStar.Rootless.ff_stored_word_single	kandidat	a54af975cf76922434b8264c64aaaeee40ecb1bbb89761db2119cec6faa836a1
++GenesisStoredPhaseDisturbance.lean	207	LocalStar.Rootless.ff_stored_word_right_preserving	kandidat	a54af975cf76922434b8264c64aaaeee40ecb1bbb89761db2119cec6faa836a1
+ GenesisStoredPhaseHorizon.lean	33	LocalStar.Rootless.ff_stored_undo_adj	kandidat	8911a9f63ceba1b1dee90f015ca4d29d6b145d5e30b5d813a0631230790a449a
+ GenesisStoredPhaseHorizon.lean	51	LocalStar.Rootless.ff_stored_undo_repeat	kandidat	8911a9f63ceba1b1dee90f015ca4d29d6b145d5e30b5d813a0631230790a449a
+ GenesisStoredPhaseHorizon.lean	69	LocalStar.Rootless.ff_stored_repeat_mark	kandidat	8911a9f63ceba1b1dee90f015ca4d29d6b145d5e30b5d813a0631230790a449a
+@@ -30,8 +30,8 @@
+ GenesisStoredPhaseRegion.lean	64	LocalStar.Rootless.ff_stored_fixed_region_probe	kandidat	b17d0f70b5ea17fc008bb8eb430b2764658839752958748b9faf030a08524b9a
+ GenesisStoredPhaseRegion.lean	74	LocalStar.Rootless.ff_stored_fixed_region_read_coefficients	kandidat	b17d0f70b5ea17fc008bb8eb430b2764658839752958748b9faf030a08524b9a
+ GenesisStoredPhaseRegion.lean	80	LocalStar.Rootless.ff_region_word_dark_arm	kandidat	b17d0f70b5ea17fc008bb8eb430b2764658839752958748b9faf030a08524b9a
+-GenesisStoredShallowAccess.lean	24	LocalStar.Rootless.ff_stored_spine_count	kandidat	a3630de260aa2fa65efdee8be8d3d0045d35f951d9f6acab7713189e41eb73e1
+-GenesisStoredShallowAccess.lean	35	LocalStar.Rootless.ff_stored_left_depth	kandidat	a3630de260aa2fa65efdee8be8d3d0045d35f951d9f6acab7713189e41eb73e1
+-GenesisStoredShallowAccess.lean	41	LocalStar.Rootless.ff_stored_shallow_word_signed	kandidat	a3630de260aa2fa65efdee8be8d3d0045d35f951d9f6acab7713189e41eb73e1
+-GenesisStoredShallowAccess.lean	54	LocalStar.Rootless.ff_stored_shallow_word_cross_zero	kandidat	a3630de260aa2fa65efdee8be8d3d0045d35f951d9f6acab7713189e41eb73e1
+-GenesisStoredShallowAccess.lean	77	LocalStar.Rootless.ff_stored_shallow_word_equal_reads	kandidat	a3630de260aa2fa65efdee8be8d3d0045d35f951d9f6acab7713189e41eb73e1
++GenesisStoredShallowAccess.lean	24	LocalStar.Rootless.ff_stored_spine_count	kandidat	2bcededc078ecca85d46e3940c3efba3d772d14b48d85a1cd7f22b9c17e81356
++GenesisStoredShallowAccess.lean	35	LocalStar.Rootless.ff_stored_left_depth	kandidat	2bcededc078ecca85d46e3940c3efba3d772d14b48d85a1cd7f22b9c17e81356
++GenesisStoredShallowAccess.lean	41	LocalStar.Rootless.ff_stored_shallow_word_signed	kandidat	2bcededc078ecca85d46e3940c3efba3d772d14b48d85a1cd7f22b9c17e81356
++GenesisStoredShallowAccess.lean	54	LocalStar.Rootless.ff_stored_shallow_word_cross_zero	kandidat	2bcededc078ecca85d46e3940c3efba3d772d14b48d85a1cd7f22b9c17e81356
++GenesisStoredShallowAccess.lean	77	LocalStar.Rootless.ff_stored_shallow_word_equal_reads	kandidat	2bcededc078ecca85d46e3940c3efba3d772d14b48d85a1cd7f22b9c17e81356
+diff -ru original_files/PHASE_III/Phase3_0162/DOT_SOURCE_PROVENANCE.json patched_files/PHASE_III/Phase3_0162/DOT_SOURCE_PROVENANCE.json
+--- original_files/PHASE_III/Phase3_0162/DOT_SOURCE_PROVENANCE.json	2026-12-08 15:33:32.382903588 +0100
++++ patched_files/PHASE_III/Phase3_0162/DOT_SOURCE_PROVENANCE.json	2026-12-08 15:33:32.384159077 +0100
+@@ -6,9 +6,9 @@
+   "native": {
+     "GenesisStoredPhaseRegion.lean": "b17d0f70b5ea17fc008bb8eb430b2764658839752958748b9faf030a08524b9a",
+     "GenesisStoredPhaseHorizon.lean": "8911a9f63ceba1b1dee90f015ca4d29d6b145d5e30b5d813a0631230790a449a",
+-    "GenesisStoredPhaseDisturbance.lean": "4583a275d643a6038b3d1365215c932d3934f65379107c9a37e73064de237139",
+-    "GenesisStoredShallowAccess.lean": "a3630de260aa2fa65efdee8be8d3d0045d35f951d9f6acab7713189e41eb73e1",
+-    "GenesisStoredContrastBound.lean": "c4566781b19312c5d6c03033ab27c6fda346f9f9cb6c519a3d39014a9acf88c6"
++    "GenesisStoredPhaseDisturbance.lean": "a54af975cf76922434b8264c64aaaeee40ecb1bbb89761db2119cec6faa836a1",
++    "GenesisStoredShallowAccess.lean": "2bcededc078ecca85d46e3940c3efba3d772d14b48d85a1cd7f22b9c17e81356",
++    "GenesisStoredContrastBound.lean": "d6027102666359793b46f0618f6e2138c49c6bfba747def0ff2c9e8d39d3fc6f"
+   },
+   "status": "Dot reports isolated checking of its original sources; no Dot logs supplied in this turn. Native ports and new statements are UNELABORATED. Standard Nat bridge replaced by TreeN arithmetic. No parallel source tree."
+ }
+diff -ru original_files/PHASE_III/Phase3_0162/GenesisStoredContrastBound.lean patched_files/PHASE_III/Phase3_0162/GenesisStoredContrastBound.lean
+--- original_files/PHASE_III/Phase3_0162/GenesisStoredContrastBound.lean	2026-12-08 15:33:32.370427964 +0100
++++ patched_files/PHASE_III/Phase3_0162/GenesisStoredContrastBound.lean	2026-12-08 15:33:32.371686132 +0100
+@@ -28,7 +28,7 @@
+       exact h
+     have hf : sq (omegaRealTwo * (a*b)) = sq omegaRealTwo * (sq a * sq b) := by
+       change (omegaRealTwo * (a*b)) * (omegaRealTwo * (a*b)) = _
+-      simp only [mul_assoc,mul_comm,mul_left_comm]
++      simp only [mul_comm,mul_left_comm]
+     rw [hf]
+     exact ⟨TreeR.mul_le_mul_of_nonneg_left (omegaReal_square_nonneg omegaRealTwo) (TreeR.le_trans hab h₁),
+       TreeR.mul_le_mul_of_nonneg_left (omegaReal_square_nonneg omegaRealTwo) (TreeR.le_trans hab h₂)⟩
+diff -ru original_files/PHASE_III/Phase3_0162/GenesisStoredPhaseDisturbance.lean patched_files/PHASE_III/Phase3_0162/GenesisStoredPhaseDisturbance.lean
+--- original_files/PHASE_III/Phase3_0162/GenesisStoredPhaseDisturbance.lean	2026-12-08 15:33:32.357630311 +0100
++++ patched_files/PHASE_III/Phase3_0162/GenesisStoredPhaseDisturbance.lean	2026-12-08 15:33:32.358945839 +0100
+@@ -171,7 +171,7 @@
+     rw [h₁,bankRat_mulInt]
+     have hd : (TreeN.two * (TreeN.two * (TreeN.two * (TreeN.two * (TreeN.two * (TreeN.two * (TreeN.two * (TreeN.succ (TreeN.succ (TreeN.succ (TreeN.succ (TreeN.succ (TreeN.succ TreeN.two))))))))))))) * (TreeN.succ (TreeN.succ (TreeN.succ (TreeN.succ TreeN.two)))) = (TreeN.two * (TreeN.two * (TreeN.two * (TreeN.succ (TreeN.succ (TreeN.succ (TreeN.succ TreeN.two))))))) * (TreeN.two * (TreeN.two * (TreeN.two * (TreeN.two * (TreeN.succ (TreeN.succ (TreeN.succ (TreeN.succ (TreeN.succ (TreeN.succ TreeN.two)))))))))) := by
+       change ((TreeN.succ (TreeN.succ (TreeN.succ (TreeN.succ (TreeN.succ (TreeN.succ TreeN.two)))))) * (TreeN.two * (TreeN.two * (TreeN.two * (TreeN.two * (TreeN.succ (TreeN.succ (TreeN.succ (TreeN.succ (TreeN.succ (TreeN.succ TreeN.two))))))))))) * (TreeN.succ (TreeN.succ (TreeN.succ (TreeN.succ TreeN.two)))) = ((TreeN.succ (TreeN.succ (TreeN.succ (TreeN.succ (TreeN.succ (TreeN.succ TreeN.two)))))) * (TreeN.succ (TreeN.succ (TreeN.succ (TreeN.succ TreeN.two))))) * (TreeN.two * (TreeN.two * (TreeN.two * (TreeN.two * (TreeN.succ (TreeN.succ (TreeN.succ (TreeN.succ (TreeN.succ (TreeN.succ TreeN.two))))))))))
+-      rw [TreeN.mul_assoc,TreeN.mul_assoc,TreeN.mul_comm ((TreeN.two * (TreeN.two * (TreeN.two * (TreeN.two * (TreeN.succ (TreeN.succ (TreeN.succ (TreeN.succ (TreeN.succ (TreeN.succ TreeN.two))))))))))) ((TreeN.succ (TreeN.succ (TreeN.succ (TreeN.succ TreeN.two)))))]
++      decide +kernel
+     have h₂ : bankRatQ ((TreeN.succ (TreeN.two * (TreeN.succ (TreeN.two * (TreeN.succ (TreeN.two * (TreeN.succ (TreeN.succ (TreeN.succ TreeN.two)))))))))) ((TreeN.two * (TreeN.two * (TreeN.two * (TreeN.two * (TreeN.two * (TreeN.two * (TreeN.two * (TreeN.succ (TreeN.succ (TreeN.succ (TreeN.succ (TreeN.succ (TreeN.succ TreeN.two)))))))))))))) =
+       bankRatQ ((TreeN.succ (TreeN.two * (TreeN.succ (TreeN.two * (TreeN.succ (TreeN.two * (TreeN.succ (TreeN.succ (TreeN.succ TreeN.two))))))))) * (TreeN.succ (TreeN.succ (TreeN.succ (TreeN.succ TreeN.two))))) ((TreeN.two * (TreeN.two * (TreeN.two * (TreeN.succ (TreeN.succ (TreeN.succ (TreeN.succ TreeN.two))))))) * (TreeN.two * (TreeN.two * (TreeN.two * (TreeN.two * (TreeN.succ (TreeN.succ (TreeN.succ (TreeN.succ (TreeN.succ (TreeN.succ TreeN.two))))))))))) := by
+       have hs := stored_rescale_product ((TreeN.succ (TreeN.two * (TreeN.succ (TreeN.two * (TreeN.succ (TreeN.two * (TreeN.succ (TreeN.succ (TreeN.succ TreeN.two)))))))))) ((TreeN.succ (TreeN.two * (TreeN.succ (TreeN.two * (TreeN.succ (TreeN.two * (TreeN.succ (TreeN.two * (TreeN.succ (TreeN.two * (TreeN.succ (TreeN.two * (TreeN.succ (TreeN.two * (TreeN.succ (TreeN.succ (TreeN.succ (TreeN.succ (TreeN.succ TreeN.two)))))))))))))))))))) ((TreeN.succ (TreeN.succ (TreeN.succ TreeN.two))))
+diff -ru original_files/PHASE_III/Phase3_0162/GenesisStoredShallowAccess.lean patched_files/PHASE_III/Phase3_0162/GenesisStoredShallowAccess.lean
+--- original_files/PHASE_III/Phase3_0162/GenesisStoredShallowAccess.lean	2026-12-08 15:33:32.363833450 +0100
++++ patched_files/PHASE_III/Phase3_0162/GenesisStoredShallowAccess.lean	2026-12-08 15:33:32.365185253 +0100
+@@ -19,7 +19,7 @@
+ local notation "c₀" => p3daBinaryChild
+ local notation "c₁" => cnnaBinaryOne
+ local notation "v" => (fun n => c₁ :: p3ppSpine (ffAutAge true n) [c₀,c₀])
+-local notation "cut" => (fun (o : N) (a : TreeN × W) => r249Deep o TreeN.zero a.1 a.2)
++local notation "cut" => (fun (o : N) (a : TreeN × W) => r249Deep o TreeN.zero (Prod.fst a) (Prod.snd a))
+ 
+ theorem ff_stored_spine_count (k : TreeN) (w : W) :
+     LocalStar.countL (p3ppSpine k w) = k + LocalStar.countL w := by
+@@ -68,7 +68,7 @@
+     have hp := (ff_capture_run_pair (O z) (cs.map (cut (O z))) (M z false n) (M z true n)).trans ho
+     rw [hb] at hp
+     cases b
+-    · exact hp
++    · simp only [ffSigned,Bool.false_eq_true,ite_false] at hp; exact hp
+     · simp only [ffSigned,ite_true,omegaHaarCompletion_pair_neg_left] at hp
+       have he := congrArg (fun r : TreeR QStar => -r) hp
+       rw [neg_neg,neg_zero] at he

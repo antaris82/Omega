@@ -1,0 +1,8 @@
+Phase 3.0193 host controls (against /tmp/CNNA_0193_HOSTLOGS/delta/olean plus integration build, Lean 4.35.0).
+Rejection of a mutant is not a refutation of its statement.
+W1_left_no_ortho          left coupling identity without <l,r> = 0              -> REJECTED (application type mismatch)
+W2_right_sign             right coupling with the sign of E_L E_R flipped       -> REJECTED (unsolved goals)
+W3_rotation_unnormalized  source rotation energy without c^2 + d^2 = 1          -> REJECTED (application type mismatch)
+W4_cayley_unit            Cayley unit identity with k instead of 2k             -> REJECTED (unsolved goals)
+C1_em                     Classical.em probe -> ACCEPTED, profile shows Classical.choice (detector live)
+P_unchanged               p1 axis_turn_left_pair, p2 axis_turn_tangent, p3 pulled_cayley_unit -> ACCEPTED [propext, Quot.sound]

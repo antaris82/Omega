@@ -1,0 +1,19 @@
+{
+  "graph": {
+    "N": 31124,
+    "T": 329005,
+    "V": 696092
+  },
+  "actual_delta": {
+    "N": 25,
+    "T": 309,
+    "V": 856
+  },
+  "order_endpoints": 450,
+  "hilbert_endpoints": 509,
+  "note": "Actual host T/V only, no candidate edges.",
+  "open": [
+    "New proofs not locally kernel checked.",
+    "Named closure convergence is conditional on a supplied convergent movement sequence. Uniform quantitative source-to-vector error, general real-input infinite projector, frontier Haar lift, sector kernel decomposition, cross pairing, bilateral/global T19, Rev48, N6 literal k=0, B4, Sigma1, SequenceLifting and Fan remain open."
+  ]
+}

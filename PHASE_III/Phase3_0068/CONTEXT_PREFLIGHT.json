@@ -1,0 +1,3651 @@
+{
+  "scope": "Lexical inventory all Lean files; direct selected source checks; not semantic exhaustion",
+  "lean_files": 1938,
+  "registry_index": 25920,
+  "hits": [
+    {
+      "path": "Pending/Review/Rootless_F0_A1/FiniteResponseBridge.lean",
+      "declarations": [
+        "schur_of_actual_stars_eq_dtn"
+      ]
+    },
+    {
+      "path": "PHASE_III/Phase3_0045/ProjectiveOrientation.lean",
+      "declarations": [
+        "p3au_signed_hermitian_transport",
+        "p3au_signed_scale_transport",
+        "p3au_signed_distance_transport"
+      ]
+    },
+    {
+      "path": "PHASE_III/Phase3_0015/QuaternionReadout.lean",
+      "declarations": [
+        "p3o_quat_transport_readout",
+        "p3o_quat_transport_volume"
+      ]
+    },
+    {
+      "path": "PHASE_III/Phase3_0015/PrefixSelection.lean",
+      "declarations": [
+        "p3o_even_cut_implies_band"
+      ]
+    },
+    {
+      "path": "PHASE_III/Phase3_0064/ShiftHolonomy.lean",
+      "declarations": [
+        "p3bn_shift_hermitian",
+        "p3bn_shift_bargmann"
+      ]
+    },
+    {
+      "path": "PHASE_III/Phase3_0001/MultiPair.lean",
+      "declarations": [
+        "p3_nested_mode_gram",
+        "p3_actual_path_gram"
+      ]
+    },
+    {
+      "path": "PHASE_III/Phase3_0042/ComplexLine.lean",
+      "declarations": [
+        "p3arComplexLine"
+      ]
+    },
+    {
+      "path": "PHASE_III/Phase3_0013/HistoryTransport.lean",
+      "declarations": [
+        "p3mHistoryTransport"
+      ]
+    },
+    {
+      "path": "PHASE_III/Phase3_0013/QuaternionTransport.lean",
+      "declarations": [
+        "p3mQuatTransport"
+      ]
+    },
+    {
+      "path": "PHASE_III/Phase3_0013/SpectralOrientation.lean",
+      "declarations": [
+        "p3m_spectral_normalizer_nonneg",
+        "p3m_spectral_innovation_sign",
+        "p3mForwardSpectralJ",
+        "p3m_spectral_frame_square",
+        "p3m_spectral_pair_coordinate_bridge"
+      ]
+    },
+    {
+      "path": "PHASE_III/Phase3_0053/EdgeDomination.lean",
+      "declarations": [
+        "p3bc_outer_edge_zero"
+      ]
+    },
+    {
+      "path": "PHASE_III/Phase3_0009/ComplexModule.lean",
+      "declarations": [
+        "p3iComplexAdd",
+        "p3i_complex_mul_add_left",
+        "p3i_complex_mul_add_right",
+        "p3i_complex_action_one",
+        "p3i_complex_action_mul",
+        "p3i_complex_action_add_scalar",
+        "p3i_complex_action_add_vector",
+        "p3i_complex_action_real",
+        "p3i_complex_action_i",
+        "p3i_complex_action_zero",
+        "p3i_complex_action_K",
+        "p3i_complex_action_energy"
+      ]
+    },
+    {
+      "path": "PHASE_III/Phase3_0009/PairDynamics.lean",
+      "declarations": [
+        "p3i_even_response_complex_linear_J",
+        "p3i_even_response_complex_scale"
+      ]
+    },
+    {
+      "path": "PHASE_III/Phase3_0011/ResponseExpressions.lean",
+      "declarations": [
+        "p3k_matrix_outer",
+        "p3k_skew_outer"
+      ]
+    },
+    {
+      "path": "PHASE_III/Phase3_0029/ShiftedStreams.lean",
+      "declarations": [
+        "p3acShiftStreams",
+        "p3ac_shift_zero",
+        "p3ac_shift_even",
+        "p3ac_shift_odd",
+        "p3ac_shift_pair_energy",
+        "p3ac_shift_prefix_step",
+        "p3ac_shift_prefix_invariant",
+        "p3ac_even_le_shift",
+        "p3ac_shift_le_next_even",
+        "p3ac_shift_tail",
+        "p3acShiftBlock"
+      ]
+    },
+    {
+      "path": "PHASE_III/Phase3_0029/ShiftedRotation.lean",
+      "declarations": [
+        "p3ac_shift_congr",
+        "p3ac_shift_odd_sum_converges"
+      ]
+    },
+    {
+      "path": "PHASE_III/Phase3_0014/ResidualNorm.lean",
+      "declarations": [
+        "p3n_orthogonal_outer_sum_energy"
+      ]
+    },
+    {
+      "path": "PHASE_III/Phase3_0014/ResidualCouplings.lean",
+      "declarations": [
+        "p3n_outer_energy",
+        "p3n_outer_bound",
+        "p3n_outer_difference_left",
+        "p3n_outer_difference_right"
+      ]
+    },
+    {
+      "path": "PHASE_III/Phase3_0008/PairSpaceLaws.lean",
+      "declarations": [
+        "p3hPairComplexScale",
+        "p3h_hermitian_complex_right"
+      ]
+    },
+    {
+      "path": "PHASE_III/Phase3_0058/PairShift.lean",
+      "declarations": [
+        "p3bhShiftName",
+        "p3bhShiftStreams",
+        "p3bh_shift_square",
+        "p3bhShiftBlock",
+        "p3bhPairShift",
+        "p3bh_shift_zero",
+        "p3bh_shift_one",
+        "p3bh_shift_even",
+        "p3bh_shift_odd",
+        "p3bh_back_shift",
+        "p3bh_shift_add",
+        "p3bh_shift_energy",
+        "p3bh_shift_pair"
+      ]
+    },
+    {
+      "path": "PHASE_III/Phase3_0058/AmbientShift.lean",
+      "declarations": [
+        "p3bh_ambient_shift_pair",
+        "p3bh_ambient_back_shift",
+        "p3bh_ambient_shift_first_zero",
+        "p3bh_ambient_shift_not_surjective",
+        "p3bh_pair_shift_zero_vector",
+        "p3bh_ambient_shift_fix_complement"
+      ]
+    },
+    {
+      "path": "PHASE_III/Phase3_0047/ResponseGeometryBridge.lean",
+      "declarations": [
+        "p3aw_projective_transport_of_intertwining"
+      ]
+    },
+    {
+      "path": "PHASE_III/Phase3_0039/UnitMetricBridge.lean",
+      "declarations": [
+        "p3ao_green_resistance_unit"
+      ]
+    },
+    {
+      "path": "PHASE_III/Phase3_0057/KappaMonotonicity.lean",
+      "declarations": [
+        "p3bg_partial_shift"
+      ]
+    },
+    {
+      "path": "PHASE_III/Phase3_0059/ShiftDefect.lean",
+      "declarations": [
+        "p3bi_shift_J",
+        "p3bi_shift_back_mask",
+        "p3bi_shift_adjoint"
+      ]
+    },
+    {
+      "path": "PHASE_III/Phase3_0059/AmbientShiftLaws.lean",
+      "declarations": [
+        "p3bi_ambient_shift_J",
+        "p3bi_ambient_shift_preserves_image"
+      ]
+    },
+    {
+      "path": "PHASE_III/Phase3_0066/RelativeMoments.lean",
+      "declarations": [
+        "p3bpRankOneMoment",
+        "p3bp_rank_one_moment_aux",
+        "p3bp_rank_one_relative_moments"
+      ]
+    },
+    {
+      "path": "PHASE_III/Phase3_0066/EmbeddedGram.lean",
+      "declarations": [
+        "p3bp_embedded_child_gram",
+        "p3bp_embedded_child_gram_inverse",
+        "p3bp_embedded_longitudinal_factor",
+        "p3bp_embedded_child_longitudinal"
+      ]
+    },
+    {
+      "path": "PHASE_III/Phase3_0061/PairChartTransport.lean",
+      "declarations": [
+        "p3bkChartTransport"
+      ]
+    },
+    {
+      "path": "PHASE_III/Phase3_0044/ProjectiveDistance.lean",
+      "declarations": [
+        "p3at_complex_distance_contraction"
+      ]
+    },
+    {
+      "path": "PHASE_III/Phase3_0051/FiniteCarrier.lean",
+      "declarations": [
+        "p3ba_exit_pivot"
+      ]
+    },
+    {
+      "path": "PHASE_III/Phase3_0016/QuaternionUniqueness.lean",
+      "declarations": [
+        "p3p_diagonal_quat_transport"
+      ]
+    },
+    {
+      "path": "PHASE_III/Phase3_0006/ComplexLie.lean",
+      "declarations": [
+        "p3f_outer_on_frame",
+        "p3f_outer_square_on_frame",
+        "p3f_outer_frame_energy_pair",
+        "p3fFrame4Complex",
+        "p3f_frame4_complex_apply",
+        "p3f_frame4_complex_square",
+        "p3f_outer_tail_norm_witness"
+      ]
+    },
+    {
+      "path": "PHASE_III/Phase3_0030/RealRotation.lean",
+      "declarations": [
+        "p3adShiftMask"
+      ]
+    },
+    {
+      "path": "PHASE_III/Phase3_0002/Lie.lean",
+      "declarations": [
+        "p3b_outer_skew_pair",
+        "p3b_outer_bracket_common",
+        "p3b_rankJ_outer"
+      ]
+    },
+    {
+      "path": "PHASE_III/Phase3_0017/SkewPivot.lean",
+      "declarations": [
+        "p3qSchur",
+        "p3q_schur_skew",
+        "p3q_schur_diagonal",
+        "p3q_schur_row",
+        "p3q_lift_pivot_a",
+        "p3q_lift_pivot_b"
+      ]
+    },
+    {
+      "path": "PHASE_III/Phase3_0017/LayerExpansion.lean",
+      "declarations": [
+        "p3q_layer_telescopes"
+      ]
+    },
+    {
+      "path": "PHASE_III/Phase3_0068/NormalContextTransport.lean",
+      "declarations": [
+        "p3brNormalTransport",
+        "p3br_normal_transport_pair",
+        "p3br_normal_transport_return",
+        "p3br_normal_transport_forward",
+        "p3br_normal_transport_complement"
+      ]
+    },
+    {
+      "path": "PHASE_III/Phase3_0068/GreenRelativeMoments.lean",
+      "declarations": [
+        "p3brGreenMatrix",
+        "p3brPinnedGreenMatrix",
+        "p3br_green_rank_one",
+        "p3br_green_relative_moments",
+        "p3br_green_pin_unique_trace",
+        "p3br_pinned_green_column_action"
+      ]
+    },
+    {
+      "path": "PHASE_III/Phase3_0067/CoupledAlgebra.lean",
+      "declarations": [
+        "p3bq_simple_outer",
+        "p3bq_coupled_clifford_frame"
+      ]
+    },
+    {
+      "path": "PHASE_III/Phase3_0067/CoupledElimination.lean",
+      "declarations": [
+        "p3bq_coupled_skew_outer"
+      ]
+    },
+    {
+      "path": "PHASE_III/Phase3_0067/GreenPinDual.lean",
+      "declarations": [
+        "p3bqGreenPinnedColumn",
+        "p3bq_green_pin_anchor",
+        "p3bq_green_pin_zero",
+        "p3bq_green_pin_prefix",
+        "p3bq_green_pin_reproduces"
+      ]
+    },
+    {
+      "path": "PHASE_III/Phase3_0067/CoupledDepthLie.lean",
+      "declarations": [
+        "p3bq_outer_bracket_chain",
+        "p3bq_depth_lie"
+      ]
+    },
+    {
+      "path": "PHASE_III/Phase3_0060/OmegaDefectBridge.lean",
+      "declarations": [
+        "p3bj_omega_shift_defect",
+        "p3bj_omega_shift_defect_twice",
+        "p3bj_omega_shift_defect_orthogonal_twice",
+        "p3bj_rotated_shift_defect",
+        "p3bj_marking_holonomy_realized_zero"
+      ]
+    },
+    {
+      "path": "PHASE_III/Phase3_0060/DefectTransport.lean",
+      "declarations": [
+        "p3bj_defect_transport_pair",
+        "p3bj_defect_transport",
+        "p3bj_transport_shift_pair",
+        "p3bj_transport_shift_adjoint"
+      ]
+    },
+    {
+      "path": "PHASE_III/Phase3_0007/OuterNorm.lean",
+      "declarations": [
+        "p3g_outer_skew_adjoint",
+        "p3g_outer_energy_coordinates",
+        "p3gOuterGram",
+        "p3g_outer_gram_nonneg",
+        "p3g_outer_second_energy",
+        "p3g_outer_sharp_upper",
+        "p3g_outer_tail_sharp_upper"
+      ]
+    },
+    {
+      "path": "Interfaces/FiniteResponse/Rootless_F0_A0/RootlessPrototype.lean",
+      "declarations": [
+        "omegaAddressHull_schur_freeResp",
+        "omega_finite_subgraph_schur_freeResp",
+        "omegaAddressHull_twoStar_schur_offdiag",
+        "twoStarOuterB",
+        "twoStarOuterB_self",
+        "twoStarOuterB_agree",
+        "twoStarOuterB_nonempty",
+        "twoStarOuterB_schur_second",
+        "twoStarOuterB_second_pivot_pos",
+        "twoStarOuterB_cross",
+        "twoStarOuterB_first_group",
+        "twoStarOuterB_second_group",
+        "twoStarOuterB_cross_closed",
+        "twoStarOuterB_first_group_closed",
+        "twoStarOuterB_second_group_closed",
+        "twoStarOuterB_symm",
+        "twoStarOuterB_row_sum",
+        "twoStarOuterB_psd"
+      ]
+    },
+    {
+      "path": "Interfaces/Bridges/Rootless_F2/F2aFiniteRetention.lean",
+      "declarations": [
+        "finiteSchur_terminalFreeExtension",
+        "finiteSchur_commonTerminals"
+      ]
+    },
+    {
+      "path": "Interfaces/Bridges/Rootless_F2/F2b4ResponseTransport.lean",
+      "declarations": [
+        "schurStep_wordSucc",
+        "schurSeq_wordSucc",
+        "liftFTreeSucc_schurSeq"
+      ]
+    },
+    {
+      "path": "Interfaces/LocalGlobalBridge/ConsolidatedR54/GeneratedCoverKernel.lean",
+      "declarations": [
+        "r54CliffordGeneratedGroup",
+        "r54_clifford_generated_group_nonempty"
+      ]
+    },
+    {
+      "path": "Interfaces/LocalGlobalBridge/ConsolidatedR78/BishopProjectiveClosure.lean",
+      "declarations": [
+        "r77_modulated_implies_bounded"
+      ]
+    },
+    {
+      "path": "Interfaces/LocalGlobalBridge/ConsolidatedR63/EnergyLimitTail.lean",
+      "declarations": [
+        "r63_energyLimit_implies_tailTight"
+      ]
+    },
+    {
+      "path": "Interfaces/LocalGlobalBridge/LocalGlobalBridge/G181CanonicalJunctionFoldBridge.lean",
+      "declarations": [
+        "omegaCanonicalWeightMoment",
+        "omegaCanonicalWeightMoment_value"
+      ]
+    },
+    {
+      "path": "Interfaces/LocalGlobalBridge/ConsolidatedRun2/B02_CyclicShellResponse.lean",
+      "declarations": [
+        "cyclicShell_response_and_green",
+        "cyclicShell_no_parent_map"
+      ]
+    },
+    {
+      "path": "Interfaces/LocalGlobalBridge/ConsolidatedRun2/B04MarkedHolonomy.lean",
+      "declarations": [
+        "run2B04_every_marking_has_moving_holonomy"
+      ]
+    },
+    {
+      "path": "Interfaces/LocalGlobalBridge/Rootless_Global/G0j36ConstructiveLimitPotential.lean",
+      "declarations": [
+        "omegaSpineOriginData"
+      ]
+    },
+    {
+      "path": "Interfaces/LocalGlobalBridge/Rootless_Global/G681HaarExternalPhaseInverse.lean",
+      "declarations": [
+        "R180ComplexVector",
+        "r180ComplexPhasePullback",
+        "r180ComplexPhase_nondegenerate"
+      ]
+    },
+    {
+      "path": "Interfaces/LocalGlobalBridge/Rootless_Global/G471HaarFormDepthProjection.lean",
+      "declarations": [
+        "omegaHaarFormMultiplier_symmetric"
+      ]
+    },
+    {
+      "path": "Interfaces/LocalGlobalBridge/Rootless_Global/G449FiniteHaarEnergyOperator.lean",
+      "declarations": [
+        "omegaHaarSpectralPot",
+        "omegaHaarSpectralPot_congr",
+        "omegaHaarSpectralPot_add",
+        "omegaHaarSpectralPot_smul",
+        "omegaHaarSpectralPot_balanced",
+        "omegaHaarSpectralPot_symmetric",
+        "omegaHaarSpectralPot_constant",
+        "omegaHaarSpectralPot_block"
+      ]
+    },
+    {
+      "path": "Interfaces/LocalGlobalBridge/Rootless_Global/G575HaarBinarySpectralTarget.lean",
+      "declarations": [
+        "omegaHaarBinarySpectralVector",
+        "omegaHaarBinarySpectralVector_fixed",
+        "omegaHaarBinarySpectralVector_nonzero",
+        "omegaHaarBinarySpectralLambda"
+      ]
+    },
+    {
+      "path": "Interfaces/LocalGlobalBridge/Rootless_Global/G0j7SpineConeRetraction.lean",
+      "declarations": [
+        "omegaSpineConeRetract",
+        "omegaSpineConeRetract_inside",
+        "omegaSpineConeRetract_outside",
+        "omegaSpineConeRetract_lands",
+        "omegaSpineConeRetract_idempotent",
+        "omegaSpineConeRetract_inside_step",
+        "omegaSpineConeRetract_outside_step",
+        "omegaSpineConeRetract_edge"
+      ]
+    },
+    {
+      "path": "Interfaces/LocalGlobalBridge/Rootless_Global/G370SectorCylinderCauchy.lean",
+      "declarations": [
+        "omegaSectorWindowTerms_telescope"
+      ]
+    },
+    {
+      "path": "Interfaces/LocalGlobalBridge/Rootless_Global/G673HaarIntrinsicComplexForm.lean",
+      "declarations": [
+        "r179ComplexForm",
+        "r179ComplexScale",
+        "r179Marked_complex_form",
+        "r179Complex_i_mul",
+        "r179ComplexScale_i",
+        "r179Marked_complex_linear_right",
+        "r179Marked_complex_symmetric"
+      ]
+    },
+    {
+      "path": "Interfaces/LocalGlobalBridge/Rootless_Global/G249ResponseClockVersusHeight.lean",
+      "declarations": [
+        "omegaResponseClock_green",
+        "omegaHeight_steps",
+        "omegaResponseClock_height_defect",
+        "omegaResponseClock_eq_height_forward",
+        "omegaResponseClock_eq_height_only_forward",
+        "omegaSiblings_same_height_positive_clock"
+      ]
+    },
+    {
+      "path": "Interfaces/LocalGlobalBridge/Rootless_Global/G764FiniteArithFormula.lean",
+      "declarations": [
+        "r36ArithFormula_outerWitnessChoice"
+      ]
+    },
+    {
+      "path": "Interfaces/LocalGlobalBridge/Rootless_Global/G734GreenOverlapAndDtNInverse.lean",
+      "declarations": [
+        "r190Green_anchor_zero",
+        "r190Green_common_edge_count",
+        "r190DtN_green_column_action",
+        "r190DtN_green_column_unique"
+      ]
+    },
+    {
+      "path": "Interfaces/LocalGlobalBridge/Rootless_Global/G577HistoricalMixedReflection.lean",
+      "declarations": [
+        "r160_wedge_birth_shift_cert"
+      ]
+    },
+    {
+      "path": "Interfaces/LocalGlobalBridge/Rootless_Global/G459HaarGraphWeakCharacterization.lean",
+      "declarations": [
+        "omegaHaarWeakGraph_shift_test"
+      ]
+    },
+    {
+      "path": "Interfaces/LocalGlobalBridge/Rootless_Global/G421BalancedChildGram.lean",
+      "declarations": [
+        "omegaBalancedChild_gram"
+      ]
+    },
+    {
+      "path": "Interfaces/LocalGlobalBridge/Rootless_Global/G747UnrestrictedRealGradientIntegration.lean",
+      "declarations": [
+        "r28SquareCauchy_implies_lpo",
+        "r28AllHaarRepresentable_implies_lpo"
+      ]
+    },
+    {
+      "path": "Interfaces/LocalGlobalBridge/Rootless_Global/G0i1FiniteProjective.lean",
+      "declarations": [
+        "omegaChartSupport_incl_earlier",
+        "omegaChartResponse_refine_earlier"
+      ]
+    },
+    {
+      "path": "Interfaces/LocalGlobalBridge/Rootless_Global/G462HaarProjectedOperatorBudget.lean",
+      "declarations": [
+        "omegaHaarCompletedMultiplier_norm_le",
+        "omegaHaarSpectralPot_multiplier",
+        "omegaHaarTrackedGraph_multiplier"
+      ]
+    },
+    {
+      "path": "Interfaces/LocalGlobalBridge/Rootless_Global/G613HaarRationalTransportLaws.lean",
+      "declarations": [
+        "r168MarkedHalfPlane_complex"
+      ]
+    },
+    {
+      "path": "Interfaces/LocalGlobalBridge/Rootless_Global/G733GreenPrimitiveDifference.lean",
+      "declarations": [
+        "r189Green_edge_drop",
+        "r189Green_source_parent_sub_child",
+        "r189Green_source_child_sub_parent",
+        "r189Green_parent_anchor_cut",
+        "r189GreenEdgeProbe",
+        "r189GreenEdgeProbe_drop",
+        "r189GreenEdgeProbe_truncation_drop",
+        "r189GreenEdgeProbe_reads_count",
+        "r189GreenFourPoint_primitive_edges",
+        "r189Green_edge_drop_zero_iff",
+        "r189GreenHullPotential",
+        "r189GreenHullPotential_drop",
+        "r189GreenHullPotential_signed_count",
+        "r189GreenHullPotential_support",
+        "r189GreenUnitColumn_free_on",
+        "r189GreenHullPotential_free_on",
+        "r189GreenHull_single_freeResponse",
+        "r189GreenHull_all_response_support"
+      ]
+    },
+    {
+      "path": "Interfaces/LocalGlobalBridge/Rootless_Global/G695HaarScaledGreenDensity.lean",
+      "declarations": [
+        "r182GreenFactor",
+        "r182ScaledGreenPot",
+        "r182ScaledGreen_inverse",
+        "r182GreenDensity",
+        "r182GreenDensity_base",
+        "r182GreenDensity_step"
+      ]
+    },
+    {
+      "path": "Interfaces/LocalGlobalBridge/Rootless_Global/G231BalancedGreenBilinear.lean",
+      "declarations": [
+        "omegaGreenBalancedPairing",
+        "omegaGreen_inner_balanced",
+        "omegaGreenBalancedPairing_distance",
+        "omegaGreenBalancedPairing_anchor_independent",
+        "omegaGreenUnitColumn_symmetric_unconditional",
+        "omegaGreenBalancedPairing_symmetric",
+        "omegaGreenBalancedPairing_linear_left",
+        "omegaGreenBalancedPairing_linear_right",
+        "omegaGreenWeightedPotential",
+        "omegaGreenWeightedPotential_current",
+        "omegaGreenWeightedPotential_anchor_zero",
+        "omegaGreenBalancedPairing_eq_current"
+      ]
+    },
+    {
+      "path": "Interfaces/LocalGlobalBridge/Rootless_Global/G572HaarSpectralCliffordPlane.lean",
+      "declarations": [
+        "omegaHaarSpectralPlane",
+        "omegaHaarSpectralPlane_complex",
+        "omegaHaarSpectralPlane_reflection",
+        "omegaHaarSpectralSecondReflection",
+        "omegaHaarSpectralPlane_second",
+        "omegaHaarSpectralPlane_second_involution",
+        "omegaHaarSpectralPlane_neg",
+        "omegaHaarSpectralPlane_complex_square",
+        "omegaHaarSpectralPlane_clifford",
+        "omegaHaarSpectralPlane_pair_left",
+        "omegaHaarSpectralPlane_pair_right",
+        "omegaHaarSpectralPlane_coordinates_injective"
+      ]
+    },
+    {
+      "path": "Interfaces/LocalGlobalBridge/Rootless_Global/G727HaarCriticalJumpMoment.lean",
+      "declarations": [
+        "r187CriticalShellMoment"
+      ]
+    },
+    {
+      "path": "Interfaces/LocalGlobalBridge/Rootless_Global/G465StrictHaarOperatorDomain.lean",
+      "declarations": [
+        "omegaBinaryHaarSeriesPot_spectral_eps"
+      ]
+    },
+    {
+      "path": "Interfaces/LocalGlobalBridge/Rootless_Global/G357BinaryBoundaryCapacity.lean",
+      "declarations": [
+        "omegaBinaryBoundaryShift",
+        "omegaBinaryBoundaryShift_value",
+        "omegaBinaryBoundaryShift_energy"
+      ]
+    },
+    {
+      "path": "Interfaces/LocalGlobalBridge/Rootless_Global/G610HaarAdjacentPlaneTransport.lean",
+      "declarations": [
+        "r167TransportThreeQ",
+        "r167TransportScale_cert",
+        "r167TransportScale",
+        "r167BinaryTernaryBinary_transport",
+        "r167BinaryTernaryBinary_transport_coordinates"
+      ]
+    },
+    {
+      "path": "Interfaces/LocalGlobalBridge/Rootless_Global/G571HaarComplexSpectralFiber.lean",
+      "declarations": [
+        "omegaHaarSpectralComplex",
+        "omegaHaarSpectralComplex_skew",
+        "omegaHaarSpectralComplex_square",
+        "omegaHaarSpectralComplex_pair_isometry",
+        "omegaHaarSpectralComplex_mode_energy",
+        "omegaHaarSpectralComplex_mode_transverse",
+        "omegaHaarSpectralComplex_diagonal_zero",
+        "omegaHaarSpectralComplex_reflection_mode"
+      ]
+    },
+    {
+      "path": "Interfaces/LocalGlobalBridge/Rootless_Global/G702HaarResponseRankOne.lean",
+      "declarations": [
+        "r184Outer",
+        "r184Outer_product",
+        "r184Outer_adjoint",
+        "r184Commutant_no_complex_of_line"
+      ]
+    },
+    {
+      "path": "Interfaces/LocalGlobalBridge/Rootless_Global/G428ShiftedHaarOrthogonality.lean",
+      "declarations": [
+        "omegaShiftedHaarMode_shell_drop_sum",
+        "omegaShiftedHaarMode_shell_drop_sum_zero",
+        "omegaShiftedHaarMode_nested_drop",
+        "omegaShiftedHaarMode_nested_shell_cross_zero",
+        "omegaShiftedHaarMode_nested_cut_cross_zero",
+        "omegaShiftedHaarMode_disjoint_cross_zero"
+      ]
+    },
+    {
+      "path": "Interfaces/LocalGlobalBridge/Rootless_Global/G0h2bSuffixDtNTransport.lean",
+      "declarations": [
+        "omegaSuffix_schurStep",
+        "omegaSuffix_schurSeq",
+        "omegaSuffixFTree_schurSeq"
+      ]
+    },
+    {
+      "path": "Interfaces/LocalGlobalBridge/Rootless_Global/G0gOriginRebase.lean",
+      "declarations": [
+        "descend_spine_rep"
+      ]
+    },
+    {
+      "path": "Interfaces/LocalGlobalBridge/Rootless_Global/G712HaarChildRegionNonadditivity.lean",
+      "declarations": [
+        "r185ChildAnchor_omits_parentEdge",
+        "r185TernaryParent_nonadditive"
+      ]
+    },
+    {
+      "path": "Interfaces/LocalGlobalBridge/Rootless_Global/G464HaarSeriesFormWitness.lean",
+      "declarations": [
+        "omegaHaarSeriesSpectral_vanish"
+      ]
+    },
+    {
+      "path": "Interfaces/LocalGlobalBridge/Rootless_Global/G725OmegaWordGradedShift.lean",
+      "declarations": [
+        "r187HeightMultiply",
+        "r187HeightPush_grade",
+        "r187HeightPull_grade",
+        "r187HeightMultiply_change_origin"
+      ]
+    },
+    {
+      "path": "Interfaces/LocalGlobalBridge/Rootless_Global/G223ExplicitCofinalSchedule.lean",
+      "declarations": [
+        "omegaSpineCoords",
+        "omegaSpineCoords_cover"
+      ]
+    },
+    {
+      "path": "Interfaces/LocalGlobalBridge/Rootless_Global/G433CofinalHaarEnergyOrthogonality.lean",
+      "declarations": [
+        "omegaShiftedHaarMode_nested_cofinal_cross_zero",
+        "omegaShiftedHaarMode_disjoint_cofinal_cross_zero",
+        "omegaShiftedHaarMode_exact_rational_energy",
+        "omegaShiftedHaarMode_nested_energy_exact"
+      ]
+    },
+    {
+      "path": "Interfaces/LocalGlobalBridge/Rootless_Global/G710HaarDipoleVariationalResistance.lean",
+      "declarations": [
+        "r185DipoleScaledGreen",
+        "r185DipoleScaledGreen_riesz",
+        "r185DipoleScaledGreen_eval",
+        "r185DipoleGreen",
+        "r185DipoleGreen_riesz",
+        "r185DipoleGreen_eval",
+        "r185DipoleGreen_energy"
+      ]
+    },
+    {
+      "path": "Interfaces/LocalGlobalBridge/Rootless_Global/G283ConstructiveSqrtFive.lean",
+      "declarations": [
+        "omegaSqrtFiveSeq_shift_step"
+      ]
+    },
+    {
+      "path": "Interfaces/LocalGlobalBridge/Rootless_Global/G703HaarSectorResidualProjection.lean",
+      "declarations": [
+        "r184Residual_parent_fixed"
+      ]
+    },
+    {
+      "path": "Interfaces/LocalGlobalBridge/Rootless_Global/G242GreenFourPointInvariant.lean",
+      "declarations": [
+        "omegaGreenFourPointPolarization",
+        "omegaGreenFourPointPolarization_distance",
+        "omegaGreenFourPointPolarization_anchor_independent",
+        "omegaGreenFourPointPolarization_left_degenerate",
+        "omegaGreenFourPointPolarization_right_degenerate"
+      ]
+    },
+    {
+      "path": "Interfaces/LocalGlobalBridge/Rootless_Global/G697HaarResponseCovariantAlgebra.lean",
+      "declarations": [
+        "r182Commutant_no_finiteRange_complex"
+      ]
+    },
+    {
+      "path": "Interfaces/LocalGlobalBridge/Rootless_Global/G420IntrinsicShiftedHaarMode.lean",
+      "declarations": [
+        "omegaShiftedHaarMode",
+        "omegaShiftedHaarMode_descend",
+        "omegaShiftedHaarMode_root",
+        "omegaShiftedHaarMode_exterior",
+        "omegaShiftedHaarMode_reference",
+        "omegaShiftedHaarMode_selected",
+        "omegaShiftedHaarMode_drop_reference",
+        "omegaShiftedHaarMode_selected_drop",
+        "omegaShiftedHaarMode_outside_children",
+        "omegaShiftedHaarMode_root_parent",
+        "omegaShiftedHaarMode_global_kirchhoff",
+        "omegaShiftedHaarMode_cut_energy",
+        "omegaShiftedHaarMode_nonzero_selected",
+        "omegaShiftedHaarMode_finite_cover",
+        "omegaShiftedHaarMode_finite_sample_bound",
+        "omegaShiftedHaarMode_global_energy_exact"
+      ]
+    },
+    {
+      "path": "Interfaces/LocalGlobalBridge/Rootless_Global/G728HaarTwoPlaneFactor.lean",
+      "declarations": [
+        "r187OuterSkew",
+        "r187OuterSkew_range",
+        "r187OuterSkew_skew",
+        "r187Commutator_outer_factor"
+      ]
+    },
+    {
+      "path": "Interfaces/LocalGlobalBridge/Rootless_Global/G653HaarMarkedTwistRanks.lean",
+      "declarations": [
+        "r176OuterProjection_actions",
+        "r176Outer_rank_cert",
+        "r176Outer_rankFormula"
+      ]
+    },
+    {
+      "path": "Interfaces/LocalGlobalBridge/Rootless_Global/G450HarmonicLiftCoherence.lean",
+      "declarations": [
+        "omegaShiftedHaarMode_zeroAmplitude",
+        "omegaShiftedHaarMode_addAmplitude"
+      ]
+    },
+    {
+      "path": "Interfaces/LocalGlobalBridge/Rootless_Global/G674HaarComplexPhaseDeformation.lean",
+      "declarations": [
+        "r179ExternalComplexPair"
+      ]
+    },
+    {
+      "path": "Interfaces/LocalGlobalBridge/Rootless_Global/G760SigmaOneComprehension.lean",
+      "declarations": [
+        "r35posGap",
+        "r35pos_iff_posGap"
+      ]
+    },
+    {
+      "path": "Interfaces/LocalGlobalBridge/Rootless_Global/G437CommonHaarCut.lean",
+      "declarations": [
+        "omegaShiftedHaarMode_common_cut_cover",
+        "omegaShiftedHaarMode_nested_common_cut_cross_zero",
+        "omegaShiftedHaarMode_nested_common_cut_cross_zero_of_depth"
+      ]
+    },
+    {
+      "path": "Interfaces/LocalGlobalBridge/Rootless_Global/G455HaarFormDomain.lean",
+      "declarations": [
+        "omegaHaarSpectralPot_neg",
+        "omegaHaarSpectralPot_sub",
+        "omegaHaarFormNorm_pair_shift_right"
+      ]
+    },
+    {
+      "path": "Interfaces/LocalGlobalBridge/Rootless_Global/G315TrackedSupDataObstruction.lean",
+      "declarations": [
+        "omegaAllTrackedLimitSupData_implies_LPO"
+      ]
+    },
+    {
+      "path": "Interfaces/LocalGlobalBridge/Rootless_Global/G340BalancedSectorCoMovingDirichlet.lean",
+      "declarations": [
+        "omegaMeanKirchhoff_implies_flux"
+      ]
+    },
+    {
+      "path": "Interfaces/LocalGlobalBridge/Rootless_Global/G463BinaryHaarSeries.lean",
+      "declarations": [
+        "omegaBinaryHaarSeriesLayer_spectral"
+      ]
+    },
+    {
+      "path": "Interfaces/LocalGlobalBridge/Rootless_Global/G696HaarCriticalGreenResistance.lean",
+      "declarations": [
+        "r182GreenWeight_same",
+        "r182GreenWeight_next",
+        "r182GreenDiag_step_cert",
+        "r182GreenDensity_diag",
+        "r182GreenDensity_off"
+      ]
+    },
+    {
+      "path": "Interfaces/LocalGlobalBridge/Rootless_Global/G466HaarRelativeAdjoint.lean",
+      "declarations": [
+        "omegaHaarWeakGraph_balanced_shift"
+      ]
+    },
+    {
+      "path": "Interfaces/LocalGlobalBridge/Rootless_Global/G566HaarCommutatorEnergyBound.lean",
+      "declarations": [
+        "omegaHaarScalar_parallelogram",
+        "omegaHaarCompletion_parallelogram"
+      ]
+    },
+    {
+      "path": "Interfaces/LocalGlobalBridge/Rootless_Global/G694HaarGeneralSpectralMultiplier.lean",
+      "declarations": [
+        "r182MultiplierPair",
+        "r182MultiplierLevelPot",
+        "r182MultiplierLevelPair",
+        "r182Multiplier_vanishFrom",
+        "r182MultiplierPair_comm",
+        "r182MultiplierPair_add_left",
+        "r182MultiplierPair_add_right",
+        "r182Multiplier_cross_zero",
+        "r182MultiplierWord_step",
+        "r182MultiplierCylinderPair",
+        "r182MultiplierCylinderPair_base",
+        "r182MultiplierCylinderPair_step"
+      ]
+    },
+    {
+      "path": "Interfaces/LocalGlobalBridge/Rootless_Global/G0j1ArityInfinityGate.lean",
+      "declarations": [
+        "omegaAritySucc_commonSchur"
+      ]
+    },
+    {
+      "path": "Interfaces/LocalGlobalBridge/Rootless_Global/G438FiniteHaarFamilies.lean",
+      "declarations": [
+        "omegaShiftedHaarMode_separated_common_cross_zero"
+      ]
+    },
+    {
+      "path": "Interfaces/LocalGlobalBridge/Rootless_Global/G548HaarCompletionDiagonal.lean",
+      "declarations": [
+        "omegaHaarNamedDiagonal_outerBound"
+      ]
+    },
+    {
+      "path": "Interfaces/LocalGlobalBridge/Rootless_Global/G268BalancedNontrivial.lean",
+      "declarations": [
+        "omegaBalancedSide_spine_step_zero",
+        "omegaSectorScan_inactive_parent_or_exit"
+      ]
+    },
+    {
+      "path": "Interfaces/LocalGlobalBridge/Rootless_Global/G590HaarConcreteNormalizerBridge.lean",
+      "declarations": [
+        "r163BinaryComplex_square"
+      ]
+    },
+    {
+      "path": "Interfaces/LocalGlobalBridge/Rootless_Global/G587ConstructiveSqrtSeven.lean",
+      "declarations": [
+        "r162SqrtSevenSeq_shift_step"
+      ]
+    },
+    {
+      "path": "Interfaces/LocalGlobalBridge/Rootless_Global/G372LocalizedSectorCapacity.lean",
+      "declarations": [
+        "omegaRegularSectorNode_height"
+      ]
+    },
+    {
+      "path": "Interfaces/LocalGlobalBridge/Rootless_Global/G118IntrinsicFluxIdentification.lean",
+      "declarations": [
+        "omegaIndependentFlux_implies_intrinsicCross"
+      ]
+    },
+    {
+      "path": "Interfaces/LocalGlobalBridge/Rootless_Global/G585OmegaShellSymmetryScope.lean",
+      "declarations": [
+        "r162OmegaShell_cyclic_no_parent_extension"
+      ]
+    },
+    {
+      "path": "Interfaces/LocalGlobalBridge/Rootless_Global/G137OmegaSchurHistoryBridge.lean",
+      "declarations": [
+        "omegaMarkedR_centerSchur_exact",
+        "omegaMarkedR_dual_afterSchur",
+        "omegaMarkedR_history_vs_schur"
+      ]
+    },
+    {
+      "path": "Interfaces/LocalGlobalBridge/Rootless_Global/G404SchurDiamond.lean",
+      "declarations": [
+        "omegaChartResponse_schur_diamond",
+        "omegaFiniteDtNEntry_schur_diamond"
+      ]
+    },
+    {
+      "path": "Interfaces/LocalGlobalBridge/Rootless_Global/G715HaarRegionalDualityObstruction.lean",
+      "declarations": [
+        "r186Cone_parent_dual"
+      ]
+    },
+    {
+      "path": "Interfaces/LocalGlobalBridge/Rootless_Global/G0i3GlobalStarComposition.lean",
+      "declarations": [
+        "omegaChartResponse_glue_schur"
+      ]
+    },
+    {
+      "path": "Interfaces/LocalGlobalBridge/Rootless_Global/G110OmegaT4AlgebraTransportGate.lean",
+      "declarations": [
+        "omegaT4Transport_no_complex"
+      ]
+    },
+    {
+      "path": "Interfaces/LocalGlobalBridge/Rootless_Global/G603MarkedShellSpinAction.lean",
+      "declarations": [
+        "r166ShellSpinInverse",
+        "r166ShellSpinInverse_action",
+        "r166ShellSpin_inverse_left",
+        "r166ShellSpin_inverse_right",
+        "r166ShellSpin_conjugate_S",
+        "r166ShellSpin_conjugate_F",
+        "r166ShellSpin_square_not_fixed",
+        "r166ShellSpin_not_fixed",
+        "r166ShellSpin_cube_not_fixed",
+        "r166ShellSpin_bivector"
+      ]
+    },
+    {
+      "path": "Interfaces/LocalGlobalBridge/Rootless_Global/G700HaarPointCapacity.lean",
+      "declarations": [
+        "r184Green_nil",
+        "r184PointGreen",
+        "r184PointGreen_riesz",
+        "r184PointGreen_eval"
+      ]
+    },
+    {
+      "path": "Interfaces/LocalGlobalBridge/Rootless_Global/G646HaarBivectorLieGeneration.lean",
+      "declarations": [
+        "r175ComplexCommutator_cert",
+        "r175ComplexCommutator"
+      ]
+    },
+    {
+      "path": "Interfaces/LocalGlobalBridge/Rootless_Global/G312FirstHitSupremum.lean",
+      "declarations": [
+        "omegaAllPinnedRationalEnergySupData_implies_LPO"
+      ]
+    },
+    {
+      "path": "Interfaces/LocalGlobalBridge/Rootless_Global/G667HaarFiniteRationalSectorTwist.lean",
+      "declarations": [
+        "r178ShiftQ",
+        "r178ShiftQ_drop"
+      ]
+    },
+    {
+      "path": "Interfaces/LocalGlobalBridge/Rootless_Global/G708HaarAlgebraComplexClassification.lean",
+      "declarations": [
+        "r185Expr_no_global_complex",
+        "r185Algebra_no_global_complex",
+        "r185SectorComplexExpr",
+        "r185SectorComplexExpr_eval",
+        "r185SectorComplexExpr_local",
+        "r185SectorComplex_not_commutant"
+      ]
+    },
+    {
+      "path": "Interfaces/LocalGlobalBridge/Rootless_Global/G729OmegaWordPlacement.lean",
+      "declarations": [
+        "r188ChartRel_height"
+      ]
+    },
+    {
+      "path": "Interfaces/LocalGlobalBridge/Rootless_Global/G579HistoricalCliffordRelations.lean",
+      "declarations": [
+        "r160Local_mixed_lorentz_not_longLie"
+      ]
+    },
+    {
+      "path": "Interfaces/LocalGlobalBridge/Rootless_Global/G282OneEdgeRealEmbedding.lean",
+      "declarations": [
+        "omegaOneEdgeUnit_parent"
+      ]
+    },
+    {
+      "path": "Interfaces/LocalGlobalBridge/Rootless_Global/G643HaarRotationFrameCovariance.lean",
+      "declarations": [
+        "r174Holonomy_positiveFrame_rotation"
+      ]
+    },
+    {
+      "path": "Interfaces/LocalGlobalBridge/Rootless_Global/G741LabelledDtNReconstruction.lean",
+      "declarations": [
+        "r197LabelGreen",
+        "r197TransportTrace",
+        "r197TransportTrace_eval",
+        "r197LabelGreen_action",
+        "r197DtN_agreement_green",
+        "r197Green_agreement_DtN"
+      ]
+    },
+    {
+      "path": "Interfaces/LocalGlobalBridge/Rootless_Global/G452HaarLevelMultiplier.lean",
+      "declarations": [
+        "omegaHaarLevelMultiplier",
+        "omegaHaarLevelMultiplier_congr",
+        "omegaHaarLevelMultiplier_add",
+        "omegaHaarLevelMultiplier_sub",
+        "omegaHaarLevelMultiplier_balanced",
+        "omegaHaarLevelMultiplier_symmetric",
+        "omegaHaarLevelMultiplier_sq_le",
+        "omegaHaarLevelMultiplierMC",
+        "omegaHaarLevelMultiplierMC_resp",
+        "omegaHaarCompletedMultiplier",
+        "omegaHaarCompletedMultiplier_embed",
+        "omegaHaarCompletedMultiplier_balanced",
+        "omegaHaarCompletedMultiplier_symmetric"
+      ]
+    },
+    {
+      "path": "Interfaces/LocalGlobalBridge/Rootless_Global/G460HaarGraphClosedness.lean",
+      "declarations": [
+        "omegaHaarCompletedMultiplier_distance_le",
+        "omegaHaarCompletedMultiplier_converges"
+      ]
+    },
+    {
+      "path": "Interfaces/LocalGlobalBridge/Rootless_Global/G270BalancedEnergy.lean",
+      "declarations": [
+        "omegaMatchedSide_spine_step_zero"
+      ]
+    },
+    {
+      "path": "Interfaces/LocalGlobalBridge/Rootless_Global/G726HaarComplexSupport.lean",
+      "declarations": [
+        "r187Complex_common_kernel",
+        "r187Complex_omitted_edge",
+        "r187Complex_omitted_coordinate",
+        "r187Complex_disjoint_region",
+        "r187Complex_disjoint_pair",
+        "r187ComplexSpec",
+        "r187ComplexFamilyBound",
+        "r187ComplexFamilyBound_member",
+        "r187FiniteComplexFamily_common_unit_kernel"
+      ]
+    },
+    {
+      "path": "Interfaces/LocalGlobalBridge/Rootless_Global/G608HaarAdjacentPlaneCrossGram.lean",
+      "declarations": [
+        "r167TwoStep_ne_parent"
+      ]
+    },
+    {
+      "path": "Interfaces/LocalGlobalBridge/Rootless_Global/G582OmegaShellSpinBridge.lean",
+      "declarations": [
+        "r161ParentChild_distance",
+        "r161ShellGreen_entry",
+        "r161OmegaShellGram",
+        "r161OmegaShellGram_eq_local",
+        "r161OmegaShell_clifford_square",
+        "r161OmegaShell_clifford_polar",
+        "r161ShellCoxeter_greenIsometry",
+        "r161ShellSpin_greenAction",
+        "r161Parent_ne_child",
+        "r161ParentPreserving_no_shell_swap"
+      ]
+    },
+    {
+      "path": "Interfaces/LocalGlobalBridge/Rootless_Global/G598HaarHalfAnglePlane.lean",
+      "declarations": [
+        "r165ProjectorComplex",
+        "r165ProjectorComplex_skew",
+        "r165HalfMode_complex",
+        "r165HalfMode_P_complex",
+        "r165HalfMode_Q_complex",
+        "r165HalfMode_complex_square",
+        "r165HalfMode_complex_pair",
+        "r165HalfPlane_complex"
+      ]
+    },
+    {
+      "path": "Interfaces/LocalGlobalBridge/Rootless_Global/G0j4OuterUniquenessRetraction.lean",
+      "declarations": [
+        "omegaChartOuterCertificate_drops_equal",
+        "omegaChartOuterCertificate_unique_reachable",
+        "omegaChartOuterCertificate_unique_zero"
+      ]
+    },
+    {
+      "path": "Interfaces/LocalGlobalBridge/Rootless_Global/G470HaarProjectionFormCompatibility.lean",
+      "declarations": [
+        "omegaHaarBalancePot_multiplier",
+        "omegaHaarBalancePot_spectral",
+        "omegaHaarBalanceProjection_multiplier"
+      ]
+    },
+    {
+      "path": "Interfaces/LocalGlobalBridge/Rootless_Global/G0i4MarkedPrimitiveOverlap.lean",
+      "declarations": [
+        "omegaChartResponse_overlap_schur"
+      ]
+    },
+    {
+      "path": "Interfaces/LocalGlobalBridge/Rootless_Global/G442ActualHaarModeTrace.lean",
+      "declarations": [
+        "omegaShiftedHaarMode_boundary_error_sq",
+        "omegaShiftedHaarMode_trace_block",
+        "omegaShiftedHaarMode_trace_norm"
+      ]
+    },
+    {
+      "path": "Interfaces/LocalGlobalBridge/Rootless_Global/G705HaarRegionalAlgebraNet.lean",
+      "declarations": [
+        "r185Cone_parent_central"
+      ]
+    },
+    {
+      "path": "Interfaces/LocalGlobalBridge/Rootless_Global/G626HaarIntersectionFixedTransport.lean",
+      "declarations": [
+        "r171FrameTransport_fixes_line",
+        "r171FrameTransport_characterization"
+      ]
+    },
+    {
+      "path": "Interfaces/LocalGlobalBridge/Rootless_Global/G609HaarHalfPlaneCrossGram.lean",
+      "declarations": [
+        "r167MarkedHalfMode_complex",
+        "r167BinaryTernaryBinary_crossGram"
+      ]
+    },
+    {
+      "path": "Interfaces/LocalGlobalBridge/Rootless_Global/G0hSuffixResistanceTransport.lean",
+      "declarations": [
+        "omegaSuffix_gramG",
+        "omegaSuffixTerminals_mem_shift",
+        "omegaSuffix_termGram"
+      ]
+    },
+    {
+      "path": "Interfaces/LocalGlobalBridge/Rootless_Global/G617HaarMarkingTransport.lean",
+      "declarations": [
+        "r169KeepTransport",
+        "r169KeepTransport_coordinates",
+        "r169KeepTransport_pair"
+      ]
+    },
+    {
+      "path": "Interfaces/LocalGlobalBridge/Rootless_Global/G599MarkedShellCliffordPlane.lean",
+      "declarations": [
+        "r165ShellComplex",
+        "r165ShellPlane_complex",
+        "r165ShellPlane_complex_square",
+        "r165ShellPlane_clifford",
+        "r165ShellPlane_complex_four"
+      ]
+    },
+    {
+      "path": "Interfaces/LocalGlobalBridge/Rootless_Global/G0j47StrongEnergyLimitUniqueness.lean",
+      "declarations": [
+        "omegaRealFourEps_shift"
+      ]
+    },
+    {
+      "path": "Interfaces/LocalGlobalBridge/Rootless_Global/G730HaarWordRotationObstruction.lean",
+      "declarations": [
+        "r188SectorEdge_parent_cone",
+        "r188TipComplex_no_intertwiner"
+      ]
+    },
+    {
+      "path": "Interfaces/LocalGlobalBridge/Rootless_Global/G322TrackedAddition.lean",
+      "declarations": [
+        "omegaGeneralFourEps_shift"
+      ]
+    },
+    {
+      "path": "Interfaces/LocalGlobalBridge/Rootless_Global/G0j39PinnedRealEnergyCarrier.lean",
+      "declarations": [
+        "omegaRealEdgeDrop_shift",
+        "omegaRealEnergyOn_shift",
+        "omegaRealBoundedEnergy_shift"
+      ]
+    },
+    {
+      "path": "Interfaces/LocalGlobalBridge/Rootless_Global/G141OmegaHistoricalDualSchurGate.lean",
+      "declarations": [
+        "omegaMarkedHistory_orientation_and_schurLoss",
+        "omegaMarkedR_dualSchur_pullback"
+      ]
+    },
+    {
+      "path": "Interfaces/LocalGlobalBridge/Rootless_Global/G576LocalHistoryAngle.lean",
+      "declarations": [
+        "r160_scaledOuter_product"
+      ]
+    },
+    {
+      "path": "Interfaces/LocalGlobalBridge/Rootless_Global/G441ShiftedHaarBoundaryData.lean",
+      "declarations": [
+        "omegaShiftedHaarMode_boundary_level"
+      ]
+    },
+    {
+      "path": "Interfaces/LocalGlobalBridge/Rootless_Global/G562HaarConcreteNoncommutativity.lean",
+      "declarations": [
+        "omegaHaarWitnessTernary_atParent"
+      ]
+    },
+    {
+      "path": "Interfaces/LocalGlobalBridge/Rootless_Global/G305UniversalCutObstruction.lean",
+      "declarations": [
+        "omegaUniversalBoundedCutCertificate_implies_LPO"
+      ]
+    },
+    {
+      "path": "Interfaces/LocalGlobalBridge/Rootless_Global/G365FiniteVariationBinaryCapacity.lean",
+      "declarations": [
+        "omegaBinaryChartNode_height"
+      ]
+    },
+    {
+      "path": "Interfaces/LocalGlobalBridge/Rootless_Global/G222CofinalFirstHitEncoding.lean",
+      "declarations": [
+        "omegaSpineLevel",
+        "omegaSpineUnitCut",
+        "omegaSpineUnitCut_cone_level",
+        "omegaSpineLevelFuel",
+        "omegaSpineLevelFuel_spec"
+      ]
+    },
+    {
+      "path": "Interfaces/LocalGlobalBridge/Rootless_Global/G706HaarRegionalBoundaryObstruction.lean",
+      "declarations": [
+        "r185RegionAlgebra_parent_obstruction"
+      ]
+    },
+    {
+      "path": "Interfaces/LocalGlobalBridge/Rootless_Global/G735GreenMedianReconstruction.lean",
+      "declarations": [
+        "r191Green_median_depth"
+      ]
+    },
+    {
+      "path": "Interfaces/LocalGlobalBridge/Rootless_Global/G689HaarHolonomyEndpoint.lean",
+      "declarations": [
+        "r181Holonomy_inverse_adjoint",
+        "r181Holonomy_not_unique_endpoint"
+      ]
+    },
+    {
+      "path": "Interfaces/LocalGlobalBridge/Rootless_Global/G444HaarBoundarySpectralEnergy.lean",
+      "declarations": [
+        "omegaShiftedHaarMode_exact_energy_boundary_rate",
+        "omegaShiftedHaarMode_energy_trace_rate"
+      ]
+    },
+    {
+      "path": "Interfaces/LocalGlobalBridge/Rootless_Global/G456HaarCommonCutConvergence.lean",
+      "declarations": [
+        "omegaShiftedHaarMode_rebased_cut_energy",
+        "omegaShiftedHaarMode_commonCut_converges"
+      ]
+    },
+    {
+      "path": "Interfaces/LocalGlobalBridge/Rootless_Global/G731HaarRotationIntertwining.lean",
+      "declarations": [
+        "r188Complex_rebase",
+        "r188Complex_intertwine",
+        "r188ComplexSquare_rebase"
+      ]
+    },
+    {
+      "path": "Interfaces/LocalGlobalBridge/Rootless_Global/G677HaarCliffordFormPencil.lean",
+      "declarations": [
+        "r179CliffordForm",
+        "r179CliffordForm_cert",
+        "r179Marked_clifford_form",
+        "r179CliffordDet_cert",
+        "r179CliffordDet"
+      ]
+    },
+    {
+      "path": "Interfaces/LocalGlobalBridge/Rootless_Global/G638HaarMarkingOrientation.lean",
+      "declarations": [
+        "r173Holonomy_orientation"
+      ]
+    },
+    {
+      "path": "Interfaces/LocalGlobalBridge/Rootless_Global/G0i2DirectedFiniteCharts.lean",
+      "declarations": [
+        "omegaChartJoinEarlier",
+        "omegaChartJoinEarlier_support",
+        "OmegaSchurRefines",
+        "omegaSchurRefines_of_support",
+        "omegaChartCommonSchur"
+      ]
+    },
+    {
+      "path": "Interfaces/LocalGlobalBridge/Rootless_Global/G656HaarMarkedHolonomyFrame.lean",
+      "declarations": [
+        "r176Marked_holonomy_rotation"
+      ]
+    },
+    {
+      "path": "Interfaces/LocalGlobalBridge/Rootless_Global/G615HaarPolarFrameTransport.lean",
+      "declarations": [
+        "r169FrameTransport",
+        "r169FrameTransport_coordinates",
+        "r169FrameTransport_pair",
+        "r169FrameTransport_reverse"
+      ]
+    },
+    {
+      "path": "Interfaces/LocalGlobalBridge/Rootless_Global/G600HaarCylinderEnergyRecursion.lean",
+      "declarations": [
+        "r165SpectralLevelPot",
+        "r165SpectralBasePot",
+        "r165SpectralPot_vanishFrom"
+      ]
+    },
+    {
+      "path": "Interfaces/LocalGlobalBridge/Rootless_Global/G490RealSectorGreenIdentity.lean",
+      "declarations": [
+        "omegaRealSector_shell_green",
+        "omegaRealSector_cut_green"
+      ]
+    },
+    {
+      "path": "Interfaces/LocalGlobalBridge/Rootless_Global/G588ShellGreenReciprocal.lean",
+      "declarations": [
+        "r162ShellGreenAct",
+        "r162ShellGreenAct_eq",
+        "r162ShellGreenAct_total",
+        "r162ShellReciprocal_green",
+        "r162ShellGreen_reciprocal"
+      ]
+    },
+    {
+      "path": "Interfaces/LocalGlobalBridge/Rootless_Global/G719HaarDiracCore.lean",
+      "declarations": [
+        "r186Spectral_meanFree",
+        "r186MeanFree_spectral"
+      ]
+    },
+    {
+      "path": "Interfaces/LocalGlobalBridge/Rootless_Global/G369BinaryCylinderCauchy.lean",
+      "declarations": [
+        "omegaBinaryWindowTerms_telescope"
+      ]
+    },
+    {
+      "path": "Interfaces/LocalGlobalBridge/Rootless_Global/G636HaarBasedMarkingHolonomy.lean",
+      "declarations": [
+        "r173Holonomy",
+        "r173Holonomy_id",
+        "r173Holonomy_member",
+        "r173Holonomy_pair",
+        "r173Holonomy_comp",
+        "r173Holonomy_inverse",
+        "r173Holonomy_congr",
+        "r173MarkedRectangle_holonomy_exists"
+      ]
+    },
+    {
+      "path": "Interfaces/LocalGlobalBridge/Rootless_Global/G0j3GlobalFreeVariation.lean",
+      "declarations": [
+        "OmegaChartOuterCertificate",
+        "omegaChartOuterCertificate_terminal_values",
+        "omegaChartOuterCertificate_finiteGradient",
+        "omegaChartOuterCertificate_energy_eq",
+        "omegaChartOuterCertificate_energyBound",
+        "omegaChartOuterCertificate_boundedEnergy",
+        "omegaChartOuterCertificate_global_minimal"
+      ]
+    },
+    {
+      "path": "Interfaces/LocalGlobalBridge/Rootless_Global/G445HaarFamilySpectralExtension.lean",
+      "declarations": [
+        "omegaHaarFamily_spectral_energy"
+      ]
+    },
+    {
+      "path": "Interfaces/LocalGlobalBridge/Rootless_Global/G0j22IntrinsicSchurRefinement.lean",
+      "declarations": [
+        "omegaNestedChart_schur",
+        "omegaFiniteDtNEntry_schur_any_chart",
+        "omegaFiniteDtNEntry_nested_schur_chart",
+        "omegaFiniteDtNEntry_nested_schur_exists"
+      ]
+    },
+    {
+      "path": "Interfaces/LocalGlobalBridge/Rootless_Global/G227GreenDipoleAnchorInvariance.lean",
+      "declarations": [
+        "omegaGreenDipoleQuadratic",
+        "omegaGreenDipoleQuadratic_eq_distance",
+        "omegaGreenDipoleQuadratic_anchor_independent",
+        "omegaGreenDipoleQuadratic_self_zero",
+        "omegaGreenDipoleQuadratic_distance_reconstruction"
+      ]
+    },
+    {
+      "path": "Interfaces/LocalGlobalBridge/ConsolidatedR53/FiveEdgeOperatorLaws.lean",
+      "declarations": [
+        "embed_gram"
+      ]
+    },
+    {
+      "path": "Interfaces/LocalGlobalBridge/ConsolidatedR87/MetricComplexRoot.lean",
+      "declarations": [
+        "r86D_complexModulus",
+        "r86D_complexModulus_nonneg",
+        "r86D_complexModulus_square"
+      ]
+    },
+    {
+      "path": "Interfaces/LocalGlobalBridge/ConsolidatedRun3/B04FiniteGram.lean",
+      "declarations": [
+        "finiteEdgeGram"
+      ]
+    },
+    {
+      "path": "Interfaces/LocalGlobalBridge/ConsolidatedR75/TraceSeparation.lean",
+      "declarations": [
+        "r74_trace_eq_implies_projection_eq",
+        "r74_all_traces_eq_implies_all_projections_eq"
+      ]
+    },
+    {
+      "path": "Verification/Tests/LocalStar/Task20Tests.lean",
+      "declarations": [
+        "c5_pivot",
+        "c9_schur",
+        "b1_nbr_gram"
+      ]
+    },
+    {
+      "path": "Verification/Tests/LocalStar/Task14Tests.lean",
+      "declarations": [
+        "schur_no_descent"
+      ]
+    },
+    {
+      "path": "Verification/Tests/LocalStar/Task17Tests.lean",
+      "declarations": [
+        "b4_transport"
+      ]
+    },
+    {
+      "path": "Verification/Tests/LocalStar/Task40Tests.lean",
+      "declarations": [
+        "span_vs_lie"
+      ]
+    },
+    {
+      "path": "Verification/Tests/LocalStar/Task31Tests.lean",
+      "declarations": [
+        "test_b2_completed_parent_child"
+      ]
+    },
+    {
+      "path": "Verification/Tests/LocalStar/Task25Tests.lean",
+      "declarations": [
+        "test_b1_back_shift",
+        "test_b2_back_shift_ne",
+        "test_b4_transport",
+        "test_b4_shift_not_preserved"
+      ]
+    },
+    {
+      "path": "Verification/Tests/LocalStar/Task15Tests.lean",
+      "declarations": [
+        "schur_control"
+      ]
+    },
+    {
+      "path": "Verification/Tests/LocalStar/Task30Tests.lean",
+      "declarations": [
+        "test_b1_l1_parent_child"
+      ]
+    },
+    {
+      "path": "Verification/Tests/LocalStar/Task21Tests.lean",
+      "declarations": [
+        "t1_parent_diag",
+        "t1_parent_child",
+        "t3_parent_child",
+        "t3_parent_diag"
+      ]
+    },
+    {
+      "path": "Verification/Tests/LocalStar/Task26Tests.lean",
+      "declarations": [
+        "test_b4_primGen_shift"
+      ]
+    },
+    {
+      "path": "Verification/Tests/LocalStar/ClassificationTests.lean",
+      "declarations": [
+        "C12_transport_b1",
+        "C12_not_transport_b2",
+        "C12_not_transport_b4"
+      ]
+    },
+    {
+      "path": "Verification/Tests/LocalStar/Task24Tests.lean",
+      "declarations": [
+        "test_b0_shift",
+        "test_b1_parent_child_root",
+        "test_b1_parent_child_nonroot",
+        "test_b4_shift_point",
+        "test_b4_parent_child_entry"
+      ]
+    },
+    {
+      "path": "Verification/Tests/LocalStar/Task32ATests.lean",
+      "declarations": [
+        "test_b2_first_moment"
+      ]
+    },
+    {
+      "path": "Verification/Tests/LocalStar/Task39Tests.lean",
+      "declarations": [
+        "test_R_outer_four",
+        "test_all16_in_lieGen",
+        "test_respP_in_lieGen"
+      ]
+    },
+    {
+      "path": "Verification/Tests/LocalStar/Task29Tests.lean",
+      "declarations": [
+        "test_b2_parent"
+      ]
+    },
+    {
+      "path": "Verification/Tests/LocalStar/Task10Tests.lean",
+      "declarations": [
+        "b2_complex_plane"
+      ]
+    },
+    {
+      "path": "Verification/Tests/LocalStar/Tests.lean",
+      "declarations": [
+        "test_gramRes_b4",
+        "test_gramCoord_b4",
+        "test_pivot_b4",
+        "test_pivots_differ_b4"
+      ]
+    },
+    {
+      "path": "Verification/Tests/LocalStar/PresentedPrefixTests.lean",
+      "declarations": [
+        "test_b2_parent"
+      ]
+    },
+    {
+      "path": "Verification/Tests/LocalStar/Task13Tests.lean",
+      "declarations": [
+        "b1_schur_comm",
+        "b4_schur_comm",
+        "b4_pivots_zero",
+        "b2_no_complex"
+      ]
+    },
+    {
+      "path": "Verification/Tests/LocalStar/Task23Tests.lean",
+      "declarations": [
+        "test_schurZ"
+      ]
+    },
+    {
+      "path": "GlobalOmega/Ends/Rootless_Ends/H1e2FiniteCutEscape.lean",
+      "declarations": [
+        "omegaForwardVertex_height"
+      ]
+    },
+    {
+      "path": "GlobalOmega/Ends/Rootless_Ends/H1e4bPrefixLift.lean",
+      "declarations": [
+        "omegaPrependLabel_shift"
+      ]
+    },
+    {
+      "path": "GlobalOmega/Ends/Rootless_Ends/H1e5aBackwardRaySimple.lean",
+      "declarations": [
+        "omegaHeight_parent",
+        "omegaHeight_parentIter",
+        "omegaParentIter_injective",
+        "omegaParentIter_primitive_edge"
+      ]
+    },
+    {
+      "path": "GlobalOmega/Ends/Rootless_Ends/H0CommonPast.lean",
+      "declarations": [
+        "omega_parent_ne_self"
+      ]
+    },
+    {
+      "path": "GlobalOmega/Ends/Rootless_Ends/H1e5cBackwardCutClass.lean",
+      "declarations": [
+        "omegaParentIter_add"
+      ]
+    },
+    {
+      "path": "GlobalOmega/Ends/Rootless_Ends/H1e4bGlobalCompleteness.lean",
+      "declarations": [
+        "omegaForwardCutEq_implies_tailEq"
+      ]
+    },
+    {
+      "path": "GlobalOmega/Ends/Rootless_Ends/H1e6aUndirectedRayDirection.lean",
+      "declarations": [
+        "omegaPrimitiveAdjacent_parent"
+      ]
+    },
+    {
+      "path": "GlobalOmega/Ends/Rootless_Ends/H1dForwardEndQuotient.lean",
+      "declarations": [
+        "omegaShiftRay",
+        "omegaForwardVertex_shift",
+        "omegaTailEq_shifted",
+        "omegaForwardEnd_shifted"
+      ]
+    },
+    {
+      "path": "GlobalOmega/Ends/Rootless_Ends/H1e5dBackwardForwardSeparation.lean",
+      "declarations": [
+        "omegaParentIter_succ_not_child_cone"
+      ]
+    },
+    {
+      "path": "GlobalOmega/Ends/Rootless_Ends/H1e3ForwardCutEndSoundness.lean",
+      "declarations": [
+        "omegaTailEq_implies_forwardCutEq",
+        "omegaForwardCutEq_shifted"
+      ]
+    },
+    {
+      "path": "GlobalOmega/Ends/Rootless_Ends/H1bBackwardEnd.lean",
+      "declarations": [
+        "omegaParentIter",
+        "omegaParentIter_zero",
+        "omegaParentIter_succ",
+        "omegaParentIter_step",
+        "omegaParentIter_descend",
+        "omegaParentIter_from_cone",
+        "omegaParentIter_nonstationary"
+      ]
+    },
+    {
+      "path": "GlobalOmega/Ends/Rootless_Ends/H1ForwardRays.lean",
+      "declarations": [
+        "omegaRayVertex_parent_succ"
+      ]
+    },
+    {
+      "path": "GlobalOmega/FreeResponse/Rootless_Global/G252ObservationHistoryInformationLoss.lean",
+      "declarations": [
+        "omegaTwoContextComplexCandidate_fourth"
+      ]
+    },
+    {
+      "path": "GlobalOmega/FreeResponse/Rootless_Global/G240FiniteTraceCofiniteLimit.lean",
+      "declarations": [
+        "omegaStarObserved_center_shift"
+      ]
+    },
+    {
+      "path": "GlobalOmega/FreeResponse/Rootless_Global/G138OmegaFiniteHistoryFlags.lean",
+      "declarations": [
+        "omegaHistoryScalarIncrement_telescope"
+      ]
+    },
+    {
+      "path": "GlobalOmega/FreeResponse/Rootless_Global/G160HeightDualProgress.lean",
+      "declarations": [
+        "omegaHeightOppositionMatch",
+        "omegaSiblingSameHeight",
+        "omegaHeightOpposition_has_two_matches"
+      ]
+    },
+    {
+      "path": "GlobalOmega/FreeResponse/Rootless_Global/G55WeightedFiniteBalance.lean",
+      "declarations": [
+        "omegaWeightedMoment",
+        "omegaWeightedCenter_moment"
+      ]
+    },
+    {
+      "path": "GlobalOmega/FreeResponse/Rootless_Global/G152OmegaFiniteHaarInverse.lean",
+      "declarations": [
+        "omegaHaar_synthesis_longitudinal"
+      ]
+    },
+    {
+      "path": "GlobalOmega/FreeResponse/Rootless_Global/G104PinnedExteriorResponse.lean",
+      "declarations": [
+        "omegaSiblingFreeResponse_parent_eq_center",
+        "omegaSiblingFreeResponse_parent_eq_mean",
+        "omegaSiblingPinnedParent_energy_lt_of_mismatch",
+        "omegaSiblingPinnedParent_strict_exists"
+      ]
+    },
+    {
+      "path": "GlobalOmega/FreeResponse/Rootless_Global/G251TwoContextProjectionAlgebra.lean",
+      "declarations": [
+        "omegaTwoContextComplexCandidate",
+        "omegaTwoContextComplexCandidate_formula",
+        "omegaTwoContextComplexCandidate_square"
+      ]
+    },
+    {
+      "path": "GlobalOmega/FreeResponse/Rootless_Global/G56WeightedFiniteVariance.lean",
+      "declarations": [
+        "omegaWeightedSquareShift"
+      ]
+    },
+    {
+      "path": "GlobalOmega/FreeResponse/Rootless_Global/G219InfiniteSiblingPinning.lean",
+      "declarations": [
+        "omegaAllChildrenEqual_forces_parent"
+      ]
+    },
+    {
+      "path": "GlobalOmega/FreeResponse/Rootless_Global/G145OmegaFiniteHaarCoordinates.lean",
+      "declarations": [
+        "omegaHaarLongitudinal",
+        "omegaHaar_free_center_longitudinal",
+        "omegaHaar_longitudinal_from_reconstruction"
+      ]
+    },
+    {
+      "path": "GlobalOmega/FreeResponse/Rootless_Global/G78BranchKey.lean",
+      "declarations": [
+        "omegaBranchKey_parent_avoids_child_edges",
+        "omegaBranchKey_parent_iff_no_child_cone",
+        "omegaBranchKey_parent_iff_outside_cone"
+      ]
+    },
+    {
+      "path": "GlobalOmega/FreeResponse/Rootless_Global/G121SignedOperatorNaturality.lean",
+      "declarations": [
+        "complex_natural"
+      ]
+    },
+    {
+      "path": "GlobalOmega/FreeResponse/Rootless_Global/G199GreenPairing.lean",
+      "declarations": [
+        "omegaGreen_current_test_scale",
+        "omegaGreenUnitColumn_current_test",
+        "omegaGreenUnitColumn_reciprocity",
+        "omegaGreenUnitColumn_self_pairing_distance",
+        "omegaGreenUnitColumn_cross_pairing"
+      ]
+    },
+    {
+      "path": "GlobalOmega/FreeResponse/Rootless_Global/G10SiblingResponse.lean",
+      "declarations": [
+        "omegaSiblingCutPotential_parent"
+      ]
+    },
+    {
+      "path": "GlobalOmega/FreeResponse/Rootless_Global/G107AbstractResponseDualAlgebra.lean",
+      "declarations": [
+        "complex",
+        "complex_square",
+        "complex_split_anticommute"
+      ]
+    },
+    {
+      "path": "GlobalOmega/FreeResponse/Rootless_Global/G158FiniteHaarProgress.lean",
+      "declarations": [
+        "omegaMarkedHaarLongitudinal_gauge"
+      ]
+    },
+    {
+      "path": "GlobalOmega/FreeResponse/Rootless_Global/G257FiniteEnergyPointVariation.lean",
+      "declarations": [
+        "omegaStep_ne_source_of_height"
+      ]
+    },
+    {
+      "path": "GlobalOmega/FreeResponse/Rootless_Global/G194AnchoredGreenDualReconstruction.lean",
+      "declarations": [
+        "omegaGreenUnitColumn_anchor_zero",
+        "omegaGreenFiniteSuperposition_anchor_zero",
+        "omegaGreenFiniteSuperposition_right_inverse_trace",
+        "omegaGreenFiniteSuperposition_right_inverse_quotient"
+      ]
+    },
+    {
+      "path": "GlobalOmega/FreeResponse/Rootless_Global/G38ConfluentExactSeparation.lean",
+      "declarations": [
+        "omegaCone_parent_iff_away_from_edge"
+      ]
+    },
+    {
+      "path": "GlobalOmega/FreeResponse/Rootless_Global/G200GreenThreePoint.lean",
+      "declarations": [
+        "omegaGreen_difference_current",
+        "omegaGreen_difference_voltage",
+        "omegaGreen_three_distance_double_distinct",
+        "omegaGreen_three_distance_distinct",
+        "omegaGreenUnitColumn_self_zero",
+        "omegaGreen_three_distance"
+      ]
+    },
+    {
+      "path": "GlobalOmega/FreeResponse/Rootless_Global/G0aFiniteFluxGate.lean",
+      "declarations": [
+        "omegaHeight_step_ne"
+      ]
+    },
+    {
+      "path": "GlobalOmega/FreeResponse/Rootless_Global/G197GreenDistanceDiagonal.lean",
+      "declarations": [
+        "omegaGreenUnitColumn_diagonal_distance",
+        "omegaGreenUnitColumn_diagonal_pos",
+        "omegaGreenUnitColumn_diagonal_reverse",
+        "omegaGreenUnitColumn_terminal_drop"
+      ]
+    },
+    {
+      "path": "GlobalOmega/FreeResponse/Rootless_Global/G248HeightSliceNonuniqueness.lean",
+      "declarations": [
+        "omegaObserverRelativeHeight_same_slice_iff",
+        "omegaObserverRelativeHeight_slice_anchor_independent",
+        "omegaObserverRelativeHeight_siblings_equal",
+        "omegaObserverRelativeHeight_not_injective"
+      ]
+    },
+    {
+      "path": "GlobalOmega/FreeResponse/Rootless_Global/G44ComputableConfluentBudget.lean",
+      "declarations": [
+        "omegaStepsToLowerSpine",
+        "omegaParentIter_spine_at_lower",
+        "omegaParentIter_side_at_base",
+        "omegaStepsToLowerSpine_correct",
+        "omegaSharedSpineLevel"
+      ]
+    },
+    {
+      "path": "GlobalOmega/FreeResponse/Rootless_Global/G34ConfluentTranslationCovariance.lean",
+      "declarations": [
+        "omegaTranslate_parent",
+        "omegaTranslate_parentIter"
+      ]
+    },
+    {
+      "path": "GlobalOmega/FreeResponse/Rootless_Global/G196DeduplicatedGreenQuotientInverse.lean",
+      "declarations": [
+        "omegaGreenFromDtNDedup",
+        "omegaGreenFromDtNDedup_right_inverse_trace",
+        "omegaGreenFromDtNDedup_right_inverse_quotient",
+        "omegaGreenRecoverQuotient",
+        "omegaGreenRecoverQuotient_right_inverse",
+        "omegaGreenFromCurrentCoordinates",
+        "omegaGreenFromCurrentCoordinates_left_inverse",
+        "omegaGreenRecoverBoundary",
+        "omegaGreenRecoverBoundary_eq_id"
+      ]
+    },
+    {
+      "path": "GlobalOmega/FreeResponse/Rootless_Global/G0tPrimitiveEdgeCut.lean",
+      "declarations": [
+        "omegaSpineCone_iff_base_le",
+        "omegaSpineConeDecidable",
+        "omegaPrimitiveCutProject_parent",
+        "omegaPrimitiveCutPotential_trace_parent"
+      ]
+    },
+    {
+      "path": "GlobalOmega/FreeResponse/Rootless_Global/G171ConstructiveSplitAssembler.lean",
+      "declarations": [
+        "omegaSplit_from_two_response_families_data_with_centre",
+        "omegaSplit_from_two_response_families_data"
+      ]
+    },
+    {
+      "path": "GlobalOmega/FreeResponse/Rootless_Global/G85AnchoredCutGluing.lean",
+      "declarations": [
+        "omegaFiniteCutSum_shift"
+      ]
+    },
+    {
+      "path": "GlobalOmega/FreeResponse/Rootless_Global/G83BranchGroupDisjoint.lean",
+      "declarations": [
+        "omegaBranchGroup_parent_avoids_cone"
+      ]
+    },
+    {
+      "path": "GlobalOmega/FreeResponse/Rootless_Global/G247ObserverRelativeHeight.lean",
+      "declarations": [
+        "omegaObserverRelativeHeight",
+        "omegaObserverRelativeHeight_origin",
+        "omegaObserverRelativeHeight_step",
+        "omegaObserverRelativeHeight_descend",
+        "omegaObserverRelativeHeight_change_origin",
+        "omegaObserverRelativeHeight_interval"
+      ]
+    },
+    {
+      "path": "GlobalOmega/FreeResponse/Rootless_Global/G153OmegaInfiniteHaarBound.lean",
+      "declarations": [
+        "omegaMarkedHaarLongitudinal_energyBound",
+        "omegaMarkedHaarLongitudinal_normalizedBound"
+      ]
+    },
+    {
+      "path": "GlobalOmega/FreeResponse/Rootless_Global/G30ConfluentSearch.lean",
+      "declarations": [
+        "omegaParentIter_inCone",
+        "omegaParentIter_start_parent",
+        "omegaInCone_parent_extend"
+      ]
+    },
+    {
+      "path": "GlobalOmega/FreeResponse/Rootless_Global/G230CofiniteSiblingPinning.lean",
+      "declarations": [
+        "omegaCofiniteChildrenEqual_forces_parent"
+      ]
+    },
+    {
+      "path": "GlobalOmega/FreeResponse/Rootless_Global/G212ObserverGreenMetric.lean",
+      "declarations": [
+        "omegaGreen_diagonal_unconditional",
+        "omegaGreen_double_distance_unconditional",
+        "omegaGreen_recovers_terminal_distance",
+        "omegaGreen_anchor_covariance_doubled"
+      ]
+    },
+    {
+      "path": "GlobalOmega/FreeResponse/Rootless_Global/G237FiniteFullSiblingCurrentBalance.lean",
+      "declarations": [
+        "omegaFiniteSibling_netCurrent_meanShift",
+        "omegaFiniteFullSibling_netCurrent_meanShift"
+      ]
+    },
+    {
+      "path": "GlobalOmega/FreeResponse/Rootless_Global/G256SymmetryTransverseNoGo.lean",
+      "declarations": [
+        "omegaSymmetricLongitudinalToTransverse_zero"
+      ]
+    },
+    {
+      "path": "GlobalOmega/FreeResponse/Rootless_Global/G16SiblingFiniteCuts.lean",
+      "declarations": [
+        "omegaSiblingFinitePotential_parent"
+      ]
+    },
+    {
+      "path": "GlobalOmega/FreeResponse/Rootless_Global/G102AdjacentStarOverlap.lean",
+      "declarations": [
+        "omegaChildStar_parentEdge"
+      ]
+    },
+    {
+      "path": "GlobalOmega/FreeResponse/Rootless_Global/G96SplitBranchBoundaryData.lean",
+      "declarations": [
+        "omegaSplitBranchBaseFamilies_exists"
+      ]
+    },
+    {
+      "path": "GlobalOmega/FreeResponse/Rootless_Global/G15FiniteVariance.lean",
+      "declarations": [
+        "omegaSquareShift"
+      ]
+    },
+    {
+      "path": "GlobalOmega/FreeResponse/Rootless_Global/G195GeneralAnchoredGreenInverse.lean",
+      "declarations": [
+        "omegaGreenChargesBy",
+        "omegaGreenChargesBy_valid",
+        "omegaGreenChargesBy_eval_outside",
+        "omegaGreenChargesBy_eval_nonanchor",
+        "omegaGreenFromDtNCurrents",
+        "omegaGreenFromDtNCurrents_right_inverse_trace",
+        "omegaGreenFromDtNCurrents_right_inverse_quotient"
+      ]
+    },
+    {
+      "path": "GlobalOmega/FreeResponse/Rootless_Global/G147OmegaMarkedHaarEnergy.lean",
+      "declarations": [
+        "omegaMarkedHaarLongitudinal"
+      ]
+    },
+    {
+      "path": "GlobalOmega/FreeResponse/Rootless_Global/G99UnconditionalVariationalSplit.lean",
+      "declarations": [
+        "omegaSplit_from_two_response_families"
+      ]
+    },
+    {
+      "path": "GlobalOmega/FreeResponse/Rootless_Global/G191GreenUnitCurrentSuperposition.lean",
+      "declarations": [
+        "omegaGreenUnitColumn",
+        "omegaGreenUnitColumn_current_target",
+        "omegaGreenUnitColumn_current_anchor",
+        "omegaGreenUnitColumn_current_other",
+        "omegaGreenFiniteSuperposition",
+        "omegaGreenFormalCurrent",
+        "omegaGreenFiniteSuperposition_current",
+        "omegaGreenUnitColumn_current_nonanchor",
+        "omegaGreenChargeEvaluation",
+        "omegaGreenAnchorEvaluation",
+        "omegaGreenFormalCurrent_nonanchor",
+        "omegaGreenFiniteSuperposition_nonanchor_current",
+        "omegaGreenFormalCurrent_anchor",
+        "omegaGreenFiniteSuperposition_anchor_current"
+      ]
+    },
+    {
+      "path": "GlobalOmega/FreeResponse/Rootless_Global/G127SignedTransportComposition.lean",
+      "declarations": [
+        "complex_composite_natural"
+      ]
+    },
+    {
+      "path": "GlobalOmega/Primitive/Rootless_F0_A0/PrimitiveOmegaCore.lean",
+      "declarations": [
+        "parent",
+        "parent_step",
+        "step_parent",
+        "every_vertex_has_parent",
+        "height",
+        "height_step",
+        "height_descend",
+        "parentIter",
+        "parentIter_descend",
+        "side_reaches_spine",
+        "spine_forward",
+        "spine_forward_many",
+        "spine_backward_many",
+        "origin_reaches_spine",
+        "side_reaches_spine_edges",
+        "node_reaches_spine",
+        "not_inCone_child_parent",
+        "inclNodeSucc_parent",
+        "inclNodeSucc_height",
+        "inclNodeTwo_height",
+        "omegaParent",
+        "omegaHeight",
+        "omegaNode_parent",
+        "omegaNode_height",
+        "omegaParent_step",
+        "omegaStep_parent",
+        "omega_spine_common",
+        "omegaHeight_step",
+        "omegaHeight_descend",
+        "omega_not_inCone_child_parent",
+        "omega_side_from_spine",
+        "omega_spine_repeat",
+        "omega_spine_below",
+        "omega_from_lower_spine"
+      ]
+    },
+    {
+      "path": "GlobalOmega/FiniteSlices/Rootless_Global/G0qForwardConeClosure.lean",
+      "declarations": [
+        "finiteForwardReach_parent_or_origin",
+        "finiteForwardReach_parent_of_ne_origin"
+      ]
+    },
+    {
+      "path": "GlobalOmega/FiniteSlices/Rootless_Global/G0mFiniteSliceBoundary.lean",
+      "declarations": [
+        "finiteSlice_exterior_child_parent"
+      ]
+    },
+    {
+      "path": "GlobalOmega/FiniteSlices/Rootless_Global/G0kFiniteOmegaSlices.lean",
+      "declarations": [
+        "finiteSlice_spine",
+        "finiteSlice_parent"
+      ]
+    },
+    {
+      "path": "Research/Integration/TreeAnalysis/ApproxClosure.lean",
+      "declarations": [
+        "twoPow_mul_eps_shift",
+        "double_shift",
+        "mulShift"
+      ]
+    },
+    {
+      "path": "Research/Alternative/BoundaryTopology/ManifoldConditions.lean",
+      "declarations": [
+        "chart_connected_transport",
+        "mem_ball_shift"
+      ]
+    },
+    {
+      "path": "PHASE_II/RESEARCH_R221_BRIDGES/R221_Bruecken_Lean_Kandidaten.lean",
+      "declarations": [
+        "r221_signed_split_conjugates_complex",
+        "r221_signed_complex_plus_to_minus",
+        "r221_P55_complex_square"
+      ]
+    },
+    {
+      "path": "PHASE_II/RESEARCH_R252_GENERAL_COMPLEX_SUPPORT/R252_SplitGeometry.lean",
+      "declarations": [
+        "r252_plane_gram"
+      ]
+    },
+    {
+      "path": "PHASE_II/RESEARCH_R226_P55_SPECTRAL_PROJECTORS/R226_P55SpectralProjectorLaws.lean",
+      "declarations": [
+        "r226_J_spectral_coordinates",
+        "r226_J_spectral_reconstruction"
+      ]
+    },
+    {
+      "path": "PHASE_II/RESEARCH_R242_BINARY_RETURN/R242_GaugeReturn.lean",
+      "declarations": [
+        "r242ShiftStage",
+        "r242_shift_stage_potential"
+      ]
+    },
+    {
+      "path": "PHASE_II/RESEARCH_R239_DIHEDRAL_FORMS/R239_ReflectionFamily.lean",
+      "declarations": [
+        "r239_form_shift"
+      ]
+    },
+    {
+      "path": "PHASE_II/RESEARCH_R222_HISTORY_LORENTZ/R222_HistoricalLorentzBridge.lean",
+      "declarations": [
+        "r222ShellHistoricalComplex",
+        "r222_shell_historical_complex_lift",
+        "r222_shell_historical_complex_square",
+        "r222HistoricalComplexCoord",
+        "r222_signed_complex_coordinate",
+        "r222_historical_complex_coord_square",
+        "r222_historical_complex_split_anticommute"
+      ]
+    },
+    {
+      "path": "PHASE_II/RESEARCH_R249_GENERAL_BLOCKS/R249C_PathProjectors.lean",
+      "declarations": [
+        "r249C_path_spectral"
+      ]
+    },
+    {
+      "path": "PHASE_II/RESEARCH_R247_GLOBAL_ORDER/R247C_PathProjectors.lean",
+      "declarations": [
+        "r247C_path_spectral"
+      ]
+    },
+    {
+      "path": "PHASE_II/RESEARCH_R247_GLOBAL_ORDER/R247_CompressionAlgebra.lean",
+      "declarations": [
+        "r247_quad_shift"
+      ]
+    },
+    {
+      "path": "PHASE_II/RESEARCH_R224_P55_COMPLEX_SPECTRUM/R224_P55ComplexFrame.lean",
+      "declarations": [
+        "r224_P55_plane_gram"
+      ]
+    },
+    {
+      "path": "PHASE_II/RESEARCH_R238_FORM_ORBIT/R238_FormOrbit.lean",
+      "declarations": [
+        "r238_form_shift"
+      ]
+    },
+    {
+      "path": "PHASE_II/RESEARCH_R223_UNITARY_CONTEXT/R223_HermitianHistory.lean",
+      "declarations": [
+        "r223_history_complex_linear"
+      ]
+    },
+    {
+      "path": "PHASE_II/RESEARCH_R229_P55_SPECTRAL_CLASSIFICATION/R229_SpectralProjectors.lean",
+      "declarations": [
+        "r229_quad_shift"
+      ]
+    },
+    {
+      "path": "PHASE_II/RESEARCH_R229_P55_SPECTRAL_CLASSIFICATION/R253_CompressionScalarCertificates.lean",
+      "declarations": [
+        "r229_alg_shift"
+      ]
+    },
+    {
+      "path": "PHASE_II/RESEARCH_R86_NORM_COMPLEX/R86D_ComplexUpperRoot.lean",
+      "declarations": [
+        "r86D_complexModulus",
+        "r86D_complexModulus_nonneg",
+        "r86D_complexModulus_square"
+      ]
+    },
+    {
+      "path": "PHASE_II/RESEARCH_R86_NORM_COMPLEX/R86_AllCandidates.lean",
+      "declarations": [
+        "r86D_complexModulus",
+        "r86D_complexModulus_nonneg",
+        "r86D_complexModulus_square"
+      ]
+    },
+    {
+      "path": "PHASE_II/RESEARCH_R227_ANGLE_CLASSIFICATION/R227_AngleEndpoints.lean",
+      "declarations": [
+        "r227_cut_parent_in_cone"
+      ]
+    },
+    {
+      "path": "PHASE_II/RESEARCH_R245_BINARY_Q_RANK/R245C_EndpointProjectors.lean",
+      "declarations": [
+        "r245C_quad_shift"
+      ]
+    },
+    {
+      "path": "PHASE_II/RESEARCH_R228_P55_CLASSIFICATION/R228_P55Classification.lean",
+      "declarations": [
+        "r228_shifted_scale"
+      ]
+    },
+    {
+      "path": "PHASE_II/RESEARCH_R237_GENESIS_DYNAMICS/R237_HeightResponse.lean",
+      "declarations": [
+        "r237_height_interval",
+        "r237_height_response_square_defect"
+      ]
+    },
+    {
+      "path": "PHASE_II/RESEARCH_R237_GENESIS_DYNAMICS/R237_Translation.lean",
+      "declarations": [
+        "r237_height_translate",
+        "r237_translate_shifted_mode"
+      ]
+    },
+    {
+      "path": "PHASE_II/RESEARCH_R251_GEOMETRIC_CLASSIFICATION/R253_TwoInvolutions.lean",
+      "declarations": [
+        "r251C_rot_eq_shift"
+      ]
+    },
+    {
+      "path": "PHASE_II/RESEARCH_R244_BINARY_Q/R244C_FamilyNull.lean",
+      "declarations": [
+        "r244C_lambda_q3_spectral"
+      ]
+    },
+    {
+      "path": "PHASE_II/RESEARCH_R74_HILBERT/CANDIDATES/R74_StageTraceFibers.lean",
+      "declarations": [
+        "r74_trace_eq_implies_projection_eq",
+        "r74_all_traces_eq_implies_all_projections_eq"
+      ]
+    },
+    {
+      "path": "PHASE_II/RESEARCH_R77_PROJECTIVE_IMAGE/CANDIDATES/R77D_ModulusImpliesBounded.lean",
+      "declarations": [
+        "r77_modulated_implies_bounded"
+      ]
+    },
+    {
+      "path": "PHASE_II/RESEARCH_R55/STAGED/R55PB11DistanceToResponse.lean",
+      "declarations": [
+        "distance_equivariance_implies_effective_DtN"
+      ]
+    },
+    {
+      "path": "PHASE_II/RESEARCH_R53/STAGED/R53SignedShellEmbedding.lean",
+      "declarations": [
+        "embed_gram"
+      ]
+    },
+    {
+      "path": "PHASE_II/CONSOLIDATION_R50/STAGED/CoxeterCliffordJoint.lean",
+      "declarations": [
+        "r50CoxeterCliffordJoint"
+      ]
+    },
+    {
+      "path": "PHASE_II/RESEARCH_R54/STAGED/R54CliffordGeneratedMonoid.lean",
+      "declarations": [
+        "r54CliffordGeneratedGroup",
+        "r54_clifford_generated_group_nonempty"
+      ]
+    },
+    {
+      "path": "Interdisciplinary/B11_B15/Finite_Sign/S4aElementaryBirths.lean",
+      "declarations": [
+        "pairBirthFull_pair_bracket_lieGen"
+      ]
+    },
+    {
+      "path": "Interdisciplinary/B11_B15/Finite_Sign/S1BirthWedge.lean",
+      "declarations": [
+        "birth_gram_det",
+        "birth_gram_pos"
+      ]
+    },
+    {
+      "path": "Interdisciplinary/B11_B15/Finite_Sign/S3BirthBrackets.lean",
+      "declarations": [
+        "birthFull_pair_bracket_lieGen"
+      ]
+    },
+    {
+      "path": "Interdisciplinary/B11_B15/Finite_Sign/S5BirthLieClosure.lean",
+      "declarations": [
+        "BirthLieGen",
+        "birthLieGen_pairSpan",
+        "pairSpan_birthLieGen",
+        "birthLieGen_iff_pairBirthSpan",
+        "birthLieGen_iff_skew"
+      ]
+    },
+    {
+      "path": "Interdisciplinary/B11_B12/LocalStar/ZornHistory.lean",
+      "declarations": [
+        "prodH_transport"
+      ]
+    },
+    {
+      "path": "Interdisciplinary/B11_B12/LocalStar/ResponseLorentzB13GenesisWedge.lean",
+      "declarations": [
+        "b16_last_wedge_longitudinal"
+      ]
+    },
+    {
+      "path": "Interdisciplinary/B11_B12/LocalStar/ResponseLorentzB13GenesisLorentz.lean",
+      "declarations": [
+        "b17_mixed_outer"
+      ]
+    },
+    {
+      "path": "Interdisciplinary/B11_B12/LocalStar/ResponseLorentzB13GenesisHistoryZorn.lean",
+      "declarations": [
+        "b20FirstComplex",
+        "b20_first_complex_eq_histJ",
+        "b20_first_complex_sq",
+        "b20_first_complex_orient"
+      ]
+    },
+    {
+      "path": "Interdisciplinary/B10_B14/LocalStar/Grounded.lean",
+      "declarations": [
+        "Kgr_schur",
+        "Kgr_pivots_pos"
+      ]
+    },
+    {
+      "path": "Interdisciplinary/B10_B14/LocalStar/GroundedTests.lean",
+      "declarations": [
+        "test4_two_schur",
+        "test2_two_schur",
+        "test4_two_pivot"
+      ]
+    },
+    {
+      "path": "Interdisciplinary/B10_B14/LocalStar/GroundedExamples.lean",
+      "declarations": [
+        "Klim_two_schur",
+        "Klim_two_schur_direct"
+      ]
+    },
+    {
+      "path": "Interdisciplinary/B10_B14/LocalStar/GroundedLimit.lean",
+      "declarations": [
+        "Kgr_schur_compat",
+        "Klim_schur_compat",
+        "Klim_schur_pivot_pos"
+      ]
+    },
+    {
+      "path": "Interdisciplinary/B10_B14/LocalStar/WiredRays.lean",
+      "declarations": [
+        "path_telescope"
+      ]
+    },
+    {
+      "path": "Foundation/Shared/Foundation/WordAlgebra.lean",
+      "declarations": [
+        "depth_of_parent",
+        "isParent_iff_act",
+        "isParent_isDesc"
+      ]
+    },
+    {
+      "path": "Foundation/Tree/TreeFoundation/AutomorphismCounterexample.lean",
+      "declarations": [
+        "subtreeSwap_isParent"
+      ]
+    },
+    {
+      "path": "Foundation/Tree/TreeFoundation/ArityEmbeddings.lean",
+      "declarations": [
+        "mapWord_isParent"
+      ]
+    },
+    {
+      "path": "Foundation/Tree/TreeFoundation/RayAutomorphism.lean",
+      "declarations": [
+        "wordAct_isParent",
+        "isParent_of_wordAct"
+      ]
+    },
+    {
+      "path": "Foundation/Tree/TreeFoundation/InfiniteRays.lean",
+      "declarations": [
+        "prefixAt_isParent"
+      ]
+    },
+    {
+      "path": "Foundation/Completions/TreeAnalysis/Instances.lean",
+      "declarations": [
+        "NeImpliesApart"
+      ]
+    },
+    {
+      "path": "Foundation/Completions/TreeAnalysis/ApartnessStrength.lean",
+      "declarations": [
+        "inv_iff_neImpliesApart",
+        "neImpliesApart_of_markov",
+        "markov_of_neImpliesApart",
+        "neImpliesApart_iff_markov",
+        "neImpliesApart_of_zeroOrApart"
+      ]
+    },
+    {
+      "path": "Foundation/Dimensions/DimensionFoundation/Instances.lean",
+      "declarations": [
+        "longitudinal_basis_treeQ"
+      ]
+    },
+    {
+      "path": "Foundation/Dimensions/DimensionFoundation/TransverseBasis.lean",
+      "declarations": [
+        "longitudinal_basis",
+        "tv_at_shift",
+        "lincomb_tv_at_shift"
+      ]
+    },
+    {
+      "path": "Foundation/Dimensions/DimensionFoundation/FiniteSums.lean",
+      "declarations": [
+        "shift",
+        "shift_ne_zeroC",
+        "shift_injective",
+        "ZeroOrShift",
+        "zeroOrShift",
+        "nonzero_is_shift"
+      ]
+    },
+    {
+      "path": "Foundation/FiniteTree/PrimitiveTree/FiniteWords.lean",
+      "declarations": [
+        "IsParent",
+        "root_no_parent",
+        "nonroot_has_parent",
+        "parent_unique",
+        "not_isDesc_parent"
+      ]
+    },
+    {
+      "path": "LocalStars/History/LocalStar/ResponseGenesisFivepointCanonicalSix.lean",
+      "declarations": [
+        "b22q_liegen_iff_six"
+      ]
+    },
+    {
+      "path": "LocalStars/History/LocalStar/ResponseGenesisStageProjectorMixedEquality.lean",
+      "declarations": [
+        "b23ad_left_outer",
+        "b23ad_right_outer"
+      ]
+    },
+    {
+      "path": "LocalStars/History/LocalStar/ResponseGenesisFivepointFrameBracket.lean",
+      "declarations": [
+        "b22l_actual_comm_clifford"
+      ]
+    },
+    {
+      "path": "LocalStars/History/LocalStar/ResponseGenesisFivepointLieCharacterization.lean",
+      "declarations": [
+        "b22p_liegen_doubleZero",
+        "b22p_liegen_biv",
+        "b22p_liegen_lorentz",
+        "b22p_lorentz_liegen",
+        "b22p_liegen_iff_lorentz"
+      ]
+    },
+    {
+      "path": "LocalStars/History/LocalStar/HistoryIncrements.lean",
+      "declarations": [
+        "final_telescope",
+        "state_telescope"
+      ]
+    },
+    {
+      "path": "LocalStars/History/LocalStar/LocalHistory.lean",
+      "declarations": [
+        "endpoint_not_implies_sigma"
+      ]
+    },
+    {
+      "path": "LocalStars/History/LocalStar/ResponseGenesisLongitudinalBirthCommutator.lean",
+      "declarations": [
+        "b23ah_longitudinal_comm_entry",
+        "b23ah_longitudinal_comm",
+        "b23ah_longitudinal_stage12",
+        "b23ah_longitudinal_stage23",
+        "b23ah_longitudinal_stage34"
+      ]
+    },
+    {
+      "path": "LocalStars/History/LocalStar/ResponseGenesisActualFrameRead.lean",
+      "declarations": [
+        "b22fOuter",
+        "b22f_outer_leaf",
+        "b22f_frame_read_outer"
+      ]
+    },
+    {
+      "path": "LocalStars/History/LocalStar/HistoryBoundary.lean",
+      "declarations": [
+        "shiftHist",
+        "level_ne_shift"
+      ]
+    },
+    {
+      "path": "LocalStars/History/LocalStar/ResponseGenesisStageLongitudinalIdempotence.lean",
+      "declarations": [
+        "b23ac_sigma_outer"
+      ]
+    },
+    {
+      "path": "LocalStars/History/LocalStar/ResponseGenesisLongitudinalLieGeneration.lean",
+      "declarations": [
+        "b23aj20_lieGen_carrier",
+        "b23aj20_carrier_lieGen",
+        "b23aj20_lieGen_iff_skewGauge"
+      ]
+    },
+    {
+      "path": "LocalStars/History/LocalStar/ResponseGenesisLongitudinalWedgeKernel.lean",
+      "declarations": [
+        "b23af_outer_comm",
+        "b23af_outer_comm_wedge"
+      ]
+    },
+    {
+      "path": "LocalStars/History/LocalStar/ResponseGenesisHistoryTransport.lean",
+      "declarations": [
+        "b21_history_first_complex_sq"
+      ]
+    },
+    {
+      "path": "LocalStars/History/LocalStar/ResponseGenesisActualOuterAction.lean",
+      "declarations": [
+        "b22c_longitudinal_of_inc",
+        "b22c_actual_mixed_outer",
+        "b22c_longitudinal_frame_pair"
+      ]
+    },
+    {
+      "path": "LocalStars/History/LocalStar/HistoryInterface.lean",
+      "declarations": [
+        "uschurAt",
+        "uschurAt_K1",
+        "ucomm_pivot_zero",
+        "historical_pivots_zero",
+        "schurK0_left_left",
+        "schurK0_right_row",
+        "schur_comm_incompatible",
+        "transport_ltA",
+        "transport_ttS",
+        "no_complex_of_const_kernel",
+        "composed_no_complex",
+        "transported_histJ_sq",
+        "no_complex_zero_col"
+      ]
+    },
+    {
+      "path": "LocalStars/History/LocalStar/ResponseGenesisLongitudinalBirthNonzero.lean",
+      "declarations": [
+        "b23ai_longitudinal_comm_nonzero"
+      ]
+    },
+    {
+      "path": "LocalStars/History/LocalStar/ResponseGenesisCanonicalBirthLieNormalForm.lean",
+      "declarations": [
+        "b22r_raw_last_birth_liegen",
+        "b22r_canonical_last_birth_liegen"
+      ]
+    },
+    {
+      "path": "LocalStars/History/LocalStar/ResponseGenesisLongitudinalNormalization.lean",
+      "declarations": [
+        "b23ag_Q_outer_entry",
+        "b23ag_Q_outer"
+      ]
+    },
+    {
+      "path": "LocalStars/Geometry/LocalStar/DepthGeometry.lean",
+      "declarations": [
+        "gramRoot",
+        "gramRoot_lca",
+        "gramRoot_diag",
+        "gramRoot_offdiag_lt",
+        "gramRef",
+        "gramRef_formula",
+        "gramRef_base_zero",
+        "gramRoot_eq_gcoord",
+        "gram_quad_eq",
+        "gram_pos_def",
+        "gram_kernel_trivial",
+        "gramRoot_pos_def"
+      ]
+    },
+    {
+      "path": "LocalStars/Geometry/LocalStar/TerminalFaces.lean",
+      "declarations": [
+        "xcoord_gram"
+      ]
+    },
+    {
+      "path": "LocalStars/Comparisons/LocalStar/GlobalLocalOperators.lean",
+      "declarations": [
+        "parent_off_child_star",
+        "parent_child_comm_entry",
+        "parent_child_comm_ne"
+      ]
+    },
+    {
+      "path": "LocalStars/Comparisons/LocalStar/GlobalComparison.lean",
+      "declarations": [
+        "relab_shift",
+        "proj_not_shift_comb"
+      ]
+    },
+    {
+      "path": "LocalStars/Comparisons/LocalStar/GlobalAlgebraReconstruction.lean",
+      "declarations": [
+        "adU_shift_not_shift"
+      ]
+    },
+    {
+      "path": "LocalStars/Comparisons/LocalStar/GlobalResistance.lean",
+      "declarations": [
+        "globalR_parent_child",
+        "globalR_schur"
+      ]
+    },
+    {
+      "path": "LocalStars/Comparisons/LocalStar/GlobalWordAction.lean",
+      "declarations": [
+        "shiftFn",
+        "shiftFn_appL",
+        "shiftFn_none",
+        "shiftFn_some",
+        "shiftPot",
+        "shiftWord",
+        "shiftGen",
+        "shiftWord_fn",
+        "shiftWord_point",
+        "shiftGen_point",
+        "shiftWord_nil",
+        "shiftWord_appL",
+        "shiftWord_root",
+        "shiftWord_injective",
+        "shiftWord_separates",
+        "shiftGen_comp",
+        "shift_deep",
+        "shift_comm_iff",
+        "shiftGen_noncomm",
+        "arity_one_shift_comm",
+        "shiftWord_cons",
+        "arity_zero_shift",
+        "shiftComb",
+        "shiftComb_root",
+        "shiftComb_indep",
+        "shiftComb_comp"
+      ]
+    },
+    {
+      "path": "LocalStars/Completions/LocalStar/BarycentricFlowFinite.lean",
+      "declarations": [
+        "firstMoment",
+        "firstMoment_eqv",
+        "first_moment",
+        "bdist_root_eq_firstMoment",
+        "realize_mass_telescope"
+      ]
+    },
+    {
+      "path": "LocalStars/Completions/LocalStar/BarycentricMetric.lean",
+      "declarations": [
+        "test_b2_parent_child"
+      ]
+    },
+    {
+      "path": "LocalStars/Completions/LocalStar/BarycentricRealFlow.lean",
+      "declarations": [
+        "realMass_telescope"
+      ]
+    },
+    {
+      "path": "LocalStars/Prefixes/LocalStar/PrefixMorphisms.lean",
+      "declarations": [
+        "anc_transport",
+        "isAnc_transport",
+        "isNCA_transport",
+        "rdist_transport"
+      ]
+    },
+    {
+      "path": "LocalStars/Prefixes/LocalStar/PrefixSpanBridge.lean",
+      "declarations": [
+        "span_shiftGen"
+      ]
+    },
+    {
+      "path": "LocalStars/Prefixes/LocalStar/GenericPrefixComparison.lean",
+      "declarations": [
+        "parent_compat"
+      ]
+    },
+    {
+      "path": "LocalStars/Prefixes/LocalStar/GlobalPrefixOperators.lean",
+      "declarations": [
+        "back_shift",
+        "back_shift_gen_self",
+        "back_shift_gen_ne",
+        "back_shift_ext",
+        "back_shift_ret",
+        "back_shift_incomp",
+        "prefProj_shift",
+        "prefProj_shift_ne"
+      ]
+    },
+    {
+      "path": "LocalStars/Prefixes/LocalStar/PresentedPrefixReconstruction.lean",
+      "declarations": [
+        "ParentQ",
+        "parentQ_iff_eval",
+        "parentQ_fwdWordQ_iff",
+        "ParentQS",
+        "parentQS_wordQ_iff"
+      ]
+    },
+    {
+      "path": "LocalStars/Prefixes/LocalStar/GenericPrefixReconstruction.lean",
+      "declarations": [
+        "ParentOn",
+        "parent_iff",
+        "ParentFDOn"
+      ]
+    },
+    {
+      "path": "LocalStars/Information/LocalStar/HistProjection.lean",
+      "declarations": [
+        "HistLieGenT",
+        "histSpan_lieGenT",
+        "histLieGenT_iff",
+        "CLieGen",
+        "cLieGen_skew",
+        "ProjCLie",
+        "projCLie_of_histSpan",
+        "projCLie_iff",
+        "cLieGen_not_hom",
+        "histJ_comp_lieGen"
+      ]
+    },
+    {
+      "path": "LocalStars/Response/LocalStar/ResponseCoherence.lean",
+      "declarations": [
+        "schurSeq_append",
+        "overlap_diagram",
+        "schurStep_homogeneous",
+        "schurStep_zero_scalar",
+        "schurStep_not_additive",
+        "schurStep_not_additive_child",
+        "schurStep_id"
+      ]
+    },
+    {
+      "path": "LocalStars/Response/LocalStar/TwoStarComm.lean",
+      "declarations": [
+        "inv_pivot_ne_zero"
+      ]
+    },
+    {
+      "path": "LocalStars/Response/LocalStar/TreeDirichlet.lean",
+      "declarations": [
+        "pivot_eq_energy",
+        "pivot_pos",
+        "dtnMat_gram"
+      ]
+    },
+    {
+      "path": "LocalStars/Response/LocalStar/GlobalResponses.lean",
+      "declarations": [
+        "schur_not_global_additive",
+        "schur_ne_compress"
+      ]
+    },
+    {
+      "path": "LocalStars/Response/LocalStar/TreeTests.lean",
+      "declarations": [
+        "parentOkB",
+        "test_path3_schur",
+        "test_pruned_pivots_pos",
+        "test_pruned_pivot_values",
+        "test_twoStar_pivot4",
+        "test_twoStar_pivot1",
+        "test_twoStar_pivot2"
+      ]
+    },
+    {
+      "path": "LocalStars/Response/LocalStar/ResponseCoordGeometry.lean",
+      "declarations": [
+        "gramG_coord_raw",
+        "gramG_coord",
+        "gramG_quad_eq",
+        "gramG_pos_def"
+      ]
+    },
+    {
+      "path": "LocalStars/Response/LocalStar/Schur.lean",
+      "declarations": [
+        "schurLeaves",
+        "schurLeaves_eq_respR",
+        "pivotElim",
+        "respR_pivot_ne_zero",
+        "pivotElim_respR"
+      ]
+    },
+    {
+      "path": "LocalStars/Response/LocalStar/TreeCompose.lean",
+      "declarations": [
+        "glue_reduce_schur"
+      ]
+    },
+    {
+      "path": "LocalStars/Response/LocalStar/FinEnergy.lean",
+      "declarations": [
+        "energy0_parallelogram"
+      ]
+    },
+    {
+      "path": "LocalStars/Response/LocalStar/FTree.lean",
+      "declarations": [
+        "parentEdge",
+        "mem_parentEdge",
+        "parentEdge_nodup",
+        "edge_parent_mem",
+        "edge_child_ne_parent",
+        "edge_unique_parent",
+        "anchor_no_parent_edge"
+      ]
+    },
+    {
+      "path": "LocalStars/Response/LocalStar/TreeStars.lean",
+      "declarations": [
+        "twoStar_pivot"
+      ]
+    },
+    {
+      "path": "LocalStars/Response/LocalStar/IdempotentTree.lean",
+      "declarations": [
+        "PrefParent",
+        "prefParent_prefDesc",
+        "prefParent_iff_isParent_reverse",
+        "isParent_iff_prefParent_reverse",
+        "growth_parent_two",
+        "prefix_parent_two"
+      ]
+    },
+    {
+      "path": "LocalStars/Response/LocalStar/TwoStarSimplex.lean",
+      "declarations": [
+        "globalR_parent_grandchild",
+        "nbr_gram",
+        "nbr_gram_ref",
+        "nbr_gram_pos",
+        "ecoord_parent_grandchild",
+        "K2_parent_diag",
+        "child_gram",
+        "child_gram_pos"
+      ]
+    },
+    {
+      "path": "LocalStars/Response/LocalStar/GreenEnergy.lean",
+      "declarations": [
+        "corePot_eq_Green"
+      ]
+    },
+    {
+      "path": "LocalStars/Response/LocalStar/TwoStarSchur.lean",
+      "declarations": [
+        "pivot",
+        "pivot_eq",
+        "pivot_ne_zero",
+        "schur",
+        "schur_row_shared",
+        "schur_col_shared",
+        "schur_symm",
+        "K2_eq_schur",
+        "schur_nbr",
+        "schur_far",
+        "schur_response",
+        "isolated_pivot",
+        "pivot_conductances_differ"
+      ]
+    },
+    {
+      "path": "LocalStars/Response/LocalStar/GlobalLaplacian.lean",
+      "declarations": [
+        "parentL",
+        "not_mem_nbhd_parent"
+      ]
+    },
+    {
+      "path": "LocalStars/Response/LocalStar/EnergyScope.lean",
+      "declarations": [
+        "task06_green"
+      ]
+    },
+    {
+      "path": "LocalStars/Response/LocalStar/TreeSchur.lean",
+      "declarations": [
+        "schurStep",
+        "schurSeq",
+        "schurSeq_congr",
+        "dtn_pivot_pos",
+        "dtn_schur_step",
+        "schurSeq_dtn",
+        "schur_eq_dtn",
+        "schur_order_independent",
+        "schur_empty_interior",
+        "schur_pivots_pos"
+      ]
+    },
+    {
+      "path": "LocalStars/Response/LocalStar/ResponseGramGeometry.lean",
+      "declarations": [
+        "gramG",
+        "gramG_symm",
+        "gramG_ref_left",
+        "gramG_ref_right",
+        "gramG_diag",
+        "globalR_gram",
+        "gramG_eq_gramRef",
+        "gramRef_independent",
+        "gramG_eq_effR",
+        "gramG_change_ref",
+        "gram_same_distances",
+        "termGram",
+        "termGram_restrict",
+        "termGram_eq_gramRef",
+        "termGram_subtree_independent",
+        "termGram_overlap",
+        "gramRef_overlap",
+        "recover_gram",
+        "gram_schur_measured"
+      ]
+    },
+    {
+      "path": "LocalStars/Response/LocalStar/FullDomainTree.lean",
+      "declarations": [
+        "anc_isParent_iff",
+        "isAnc_isParent_iff",
+        "ParentFD",
+        "parentFD_pair_iff",
+        "parentFD_fd_right",
+        "parentFD_cases",
+        "one_no_parentFD",
+        "exists_parentFD",
+        "parentFD_unique",
+        "anc_parentFD_iff",
+        "isAnc_parentFD_iff",
+        "ParentFDS"
+      ]
+    },
+    {
+      "path": "LocalStars/Response/LocalStar/TwoStarFreeResp.lean",
+      "declarations": [
+        "freeResp_nbr_parent_diag",
+        "freeResp_nbr_gram"
+      ]
+    },
+    {
+      "path": "LocalStars/Response/LocalStar/AlgebraicTreeDistance.lean",
+      "declarations": [
+        "rdist_isParent_iff",
+        "rdist_parent",
+        "EParent",
+        "eParent_growth"
+      ]
+    },
+    {
+      "path": "LocalStars/Response/LocalStar/PrefixTreeIsomorphisms.lean",
+      "declarations": [
+        "edgeFD_parent",
+        "parentFD_edge"
+      ]
+    },
+    {
+      "path": "LocalStars/Response/LocalStar/TreeLaplacian.lean",
+      "declarations": [
+        "green",
+        "parentEdge_sum"
+      ]
+    },
+    {
+      "path": "LocalStars/NumberBridges/LocalStar/ScalarSearch.lean",
+      "declarations": [
+        "pairDec_shift"
+      ]
+    },
+    {
+      "path": "LocalStars/NumberBridges/LocalStar/NumberRepresentations.lean",
+      "declarations": [
+        "pairRel_shift"
+      ]
+    },
+    {
+      "path": "LocalStars/Algebra/LocalStar/ResponseLorentzB13TransverseGram.lean",
+      "declarations": [
+        "b13w_gram_11",
+        "b13w_gram_12",
+        "b13w_gram_13",
+        "b13w_gram_21",
+        "b13w_gram_22",
+        "b13w_gram_23",
+        "b13w_gram_31",
+        "b13w_gram_32",
+        "b13w_gram_33"
+      ]
+    },
+    {
+      "path": "LocalStars/Algebra/LocalStar/ZornDerivationLie.lean",
+      "declarations": [
+        "derivZ_lie_hom",
+        "outerL",
+        "outerM",
+        "mat_outerL"
+      ]
+    },
+    {
+      "path": "LocalStars/Algebra/LocalStar/ResponseLorentzB13ZeroSum.lean",
+      "declarations": [
+        "b13z_longitudinal_sum_zero"
+      ]
+    },
+    {
+      "path": "LocalStars/Algebra/LocalStar/ResponseLorentzB13Carrier.lean",
+      "declarations": [
+        "b13c_longitudinal",
+        "b13c_longitudinal_center",
+        "b13c_longitudinal_leaf"
+      ]
+    },
+    {
+      "path": "LocalStars/Algebra/LocalStar/ResponsePLieBasis.lean",
+      "declarations": [
+        "lieGen_pCarrier",
+        "outer",
+        "opMul_outer",
+        "lieGen_pFam_pCarrier",
+        "gen9_lieGen",
+        "linSpan_lieGen",
+        "lieGen_pFam_iff_pCarrier",
+        "lieGen_pFam_iff_gen9",
+        "C1_lieGen_not_linSpan"
+      ]
+    },
+    {
+      "path": "LocalStars/Algebra/LocalStar/ZornObstruction.lean",
+      "declarations": [
+        "schurZ_no_induced_product",
+        "schurZ_product_not_factors"
+      ]
+    },
+    {
+      "path": "LocalStars/Algebra/LocalStar/ResponseFullLieClassification.lean",
+      "declarations": [
+        "lieGen_doubleZero",
+        "lieGen_respFam_doubleZero",
+        "lieGen_respFam_iff",
+        "lieGen_mono",
+        "lieGen_singFam_iff",
+        "lieGen_singFam_iff_respFam",
+        "lieGen_coord_unique",
+        "lieGen_respFam_iff_four",
+        "lieGen_singFam_iff_four",
+        "gen16_lieGen"
+      ]
+    },
+    {
+      "path": "LocalStars/Algebra/LocalStar/ZornPerm.lean",
+      "declarations": [
+        "shift_a",
+        "shift_b",
+        "shift_c"
+      ]
+    },
+    {
+      "path": "LocalStars/Algebra/LocalStar/ResponsePLieClassification.lean",
+      "declarations": [
+        "lieGen_PFam_iff",
+        "lieGen_PFam_iff_linSpan",
+        "lieGen_PFam_respFam",
+        "lieGen_PFam_strict",
+        "lieGen_PFam_doubleZero",
+        "lieGen_PFam_gl3",
+        "lieGen_PFam_defect_zero",
+        "lieGen_PFam_unit",
+        "compressFullToP_lieGen",
+        "compressFullToP_not_lie_of_defect_ne",
+        "a3_mul_outer_left",
+        "a3_mul_outer_right_symm",
+        "a3_mul_outer_outer",
+        "a3_mul_outer_left_smul",
+        "compressFullToP_not_lie_singletons",
+        "compressFullToP_not_lie_on_full"
+      ]
+    },
+    {
+      "path": "LocalStars/Algebra/LocalStar/ResponseFullLieTransport.lean",
+      "declarations": [
+        "gramG",
+        "gramG_eq_gramCoord",
+        "mulC_gram",
+        "gram_mulC",
+        "pivot_ne_zero",
+        "pivot_mul_sInv",
+        "one_sub_pivot",
+        "gram_gInv",
+        "gInv_gram"
+      ]
+    },
+    {
+      "path": "LocalStars/Algebra/LocalStar/ZornTransport.lean",
+      "declarations": [
+        "assoc_transport",
+        "schurZ",
+        "schurZ_LT",
+        "schurZ_additive",
+        "schurZ_idem",
+        "schurZ_one",
+        "schurZ_eLX1",
+        "schurZ_X1_ne",
+        "schurZ_not_kerIdeal",
+        "schurZ_not_descends",
+        "schurZ_not_multiplicative"
+      ]
+    },
+    {
+      "path": "LocalStars/Algebra/LocalStar/ZornSkewAction.lean",
+      "declarations": [
+        "longitudinal_obstruction"
+      ]
+    },
+    {
+      "path": "LocalStars/Algebra/LocalStar/ResponseLorentzDiagonalSymmetry.lean",
+      "declarations": [
+        "b12e_mixPQ_outer",
+        "b12e_mixQP_outer",
+        "b12e_singletonMixed_outer"
+      ]
+    },
+    {
+      "path": "LocalStars/Algebra/LocalStar/ZornInformation.lean",
+      "declarations": [
+        "schurZ_fiber",
+        "schurPair",
+        "schurProd",
+        "schur_collision",
+        "schur_not_descends"
+      ]
+    },
+    {
+      "path": "LocalStars/Algebra/LocalStar/ResponsePLieTransport.lean",
+      "declarations": [
+        "skew_iff_histLieGenT"
+      ]
+    },
+    {
+      "path": "LocalStars/Algebra/LocalStar/ResponseLorentzB13PermutationPrelude.lean",
+      "declarations": [
+        "b13r_longitudinal_perm"
+      ]
+    },
+    {
+      "path": "LocalStars/Algebra/LocalStar/ResponseLorentzB13BasisNondegenerate.lean",
+      "declarations": [
+        "b13t_gram_radical_zero",
+        "b13t_gram_nondegenerate"
+      ]
+    },
+    {
+      "path": "LocalStars/Algebra/LocalStar/ResponseLorentzB13GramMatrix.lean",
+      "declarations": [
+        "b13x_full_gram"
+      ]
+    },
+    {
+      "path": "LocalStars/Algebra/LocalStar/ResponseLie.lean",
+      "declarations": [
+        "LieGen",
+        "lieGen_comm",
+        "linSpan_sub_lieGen",
+        "firstComm_sub_lieGen"
+      ]
+    },
+    {
+      "path": "LocalStars/Algebra/LocalStar/ResponseLorentzB13PermutationPair.lean",
+      "declarations": [
+        "b13p_longitudinal_pair_perm"
+      ]
+    },
+    {
+      "path": "LocalStars/Algebra/LocalStar/ZornNormalizationIsomorphism.lean",
+      "declarations": [
+        "diagG_transport",
+        "diagZ_transport"
+      ]
+    },
+    {
+      "path": "LocalStars/Algebra/LocalStar/ResponseLorentzB13GramIndependence.lean",
+      "declarations": [
+        "b13y_gram_combine"
+      ]
+    },
+    {
+      "path": "LocalStars/Algebra/LocalStar/ResponseLorentzB13SpectralCarrier.lean",
+      "declarations": [
+        "b13g_longitudinal_P_zero",
+        "b13g_J_longitudinal"
+      ]
+    },
+    {
+      "path": "LocalStars/Algebra/LocalStar/EvenCliffordClassification.lean",
+      "declarations": [
+        "even_clifford_hamilton",
+        "test_spin_group"
+      ]
+    },
+    {
+      "path": "LocalStars/Algebra/LocalStar/ResponseFullLieBasis.lean",
+      "declarations": [
+        "lieGen_sumC"
+      ]
+    },
+    {
+      "path": "LocalStars/Algebra/LocalStar/ResponseLorentzB13MetricCross.lean",
+      "declarations": [
+        "b13k_longitudinal_pair_zero",
+        "b13k_pair_longitudinal_t1_zero",
+        "b13k_pair_longitudinal_t2_zero",
+        "b13k_pair_longitudinal_t3_zero",
+        "b13k_gram_longitudinal_t1_zero",
+        "b13k_gram_longitudinal_t2_zero",
+        "b13k_gram_longitudinal_t3_zero",
+        "b13k_gram_t1_longitudinal_zero",
+        "b13k_gram_t2_longitudinal_zero",
+        "b13k_gram_t3_longitudinal_zero"
+      ]
+    },
+    {
+      "path": "LocalStars/Algebra/LocalStar/ResponseLorentzB13MetricLongitudinal.lean",
+      "declarations": [
+        "b13n_pair_longitudinal",
+        "b13n_gram_longitudinal"
+      ]
+    },
+    {
+      "path": "LocalStars/Algebra/LocalStar/ResponseLorentzB13MetricPair.lean",
+      "declarations": [
+        "b13mGram",
+        "b13m_gram_eigen_pos",
+        "b13m_gram_eigen_neg",
+        "b13m_gram_longitudinal",
+        "b13m_gram_transverse_1",
+        "b13m_gram_transverse_2",
+        "b13m_gram_transverse_3"
+      ]
+    },
+    {
+      "path": "LocalStars/Green/LocalStar/GreenOperator.lean",
+      "declarations": [
+        "Green",
+        "Green_witness",
+        "Green_congr",
+        "Green_add",
+        "Green_smul",
+        "Green_linear",
+        "Green_unit",
+        "parentL",
+        "parent_mem_nbhd",
+        "Green_eq_mv",
+        "Green_kirchhoff"
+      ]
+    },
+    {
+      "path": "LocalStars/Green/LocalStar/GreenProjective.lean",
+      "declarations": [
+        "schurStep_solve",
+        "schurSeq_solve",
+        "Klim_schur_sub"
+      ]
+    },
+    {
+      "path": "LocalStars/Core/LocalStar/ComplexStructure.lean",
+      "declarations": [
+        "gramDet",
+        "gramDet_mandatory",
+        "mandatory_complex_plane",
+        "mandatory_complex_b2",
+        "no_complex_rowZero",
+        "no_complex_PP",
+        "no_complex_T2",
+        "no_canonical_complex"
+      ]
+    },
+    {
+      "path": "LocalStars/Core/LocalStar/Wedge.lean",
+      "declarations": [
+        "outer"
+      ]
+    },
+    {
+      "path": "LocalStars/Core/LocalStar/TailShunt.lean",
+      "declarations": [
+        "Kcore_schur",
+        "Kcore_pivots_pos"
+      ]
+    },
+    {
+      "path": "LocalStars/Core/LocalStar/PrimitiveGeneratedOperators.lean",
+      "declarations": [
+        "shiftGen_root",
+        "rootProj_shift",
+        "primGen_shiftWord",
+        "shiftGen_cons",
+        "back_shift_noncomm",
+        "band_shiftGen"
+      ]
+    },
+    {
+      "path": "LocalStars/Core/LocalStar/Shunt.lean",
+      "declarations": [
+        "greenS",
+        "pivotS_eq_energy",
+        "pivotS_pos",
+        "dtnMatS_gram",
+        "dtnS_pivot_pos",
+        "dtnS_schur_step",
+        "schurSeqS_dtn",
+        "schurS_eq_dtnS",
+        "schurS_order_independent",
+        "schurS_pivots_pos"
+      ]
+    },
+    {
+      "path": "LocalStars/Core/LocalStar/TransverseAlternatingObstruction.lean",
+      "declarations": [
+        "r205Pivot_span",
+        "r205Pivot_pair_zero"
+      ]
+    },
+    {
+      "path": "LocalStars/Core/LocalStar/Resistance.lean",
+      "declarations": [
+        "gramRes",
+        "gramRes_divisor_ne_zero",
+        "gramRes_eq_delta",
+        "gramResQuad",
+        "gramResQuad_eq",
+        "gramRes_pos_def",
+        "gramCoord",
+        "gramCoord_eq",
+        "gram_comparison"
+      ]
+    },
+    {
+      "path": "LocalStars/Core/LocalStar/SpaceAtlasCompleteness.lean",
+      "declarations": [
+        "close_shift"
+      ]
+    },
+    {
+      "path": "LocalStars/Core/LocalStar/CompositionTransport.lean",
+      "declarations": [
+        "local_comm_transport",
+        "C10_not_transport",
+        "C20_not_transport",
+        "C12_transport_iff"
+      ]
+    },
+    {
+      "path": "LocalStars/Core/LocalStar/ShellSymmetry.lean",
+      "declarations": [
+        "shell_gram",
+        "gramQuad",
+        "gramQuad_eq",
+        "gramQuad_measured",
+        "gramQuad_inS",
+        "gramQuad_inS_one",
+        "gramQuad_one_one",
+        "star_gram",
+        "fix_parent_order5",
+        "cyc5_moves_parent",
+        "rootedTreeMap_shell_parent"
+      ]
+    },
+    {
+      "path": "LocalStars/Core/LocalStar/AbstractTerminalComplex.lean",
+      "declarations": [
+        "faceResp_schur",
+        "faceResp_schur_canonical",
+        "face_recover_gram",
+        "face_termGram_overlap"
+      ]
+    },
+    {
+      "path": "LocalStars/Core/LocalStar/WordPrerequisites.lean",
+      "declarations": [
+        "isParent_iff_atom",
+        "mapL_isParent"
+      ]
+    },
+    {
+      "path": "LocalStars/Core/LocalStar/ComplexObstruction.lean",
+      "declarations": [
+        "no_complex_T4",
+        "no_complex_T4_matrix",
+        "complex_T3"
+      ]
+    },
+    {
+      "path": "LocalStars/Core/LocalStar/TransverseQuaternion.lean",
+      "declarations": [
+        "shift_a",
+        "shift_b",
+        "shift_c",
+        "uT_gram",
+        "fT_gram_det",
+        "cross_u1_not_complex"
+      ]
+    },
+    {
+      "path": "LocalStars/Core/LocalStar/Geometry.lean",
+      "declarations": [
+        "gram_R_offdiag",
+        "gram_R_diag",
+        "gram_P_offdiag",
+        "gram_P_diag"
+      ]
+    },
+    {
+      "path": "LocalStars/Core/LocalStar/ProvenanceData.lean",
+      "declarations": [
+        "provenance_diagram"
+      ]
+    },
+    {
+      "path": "LocalStars/Core/LocalStar/AddressReconstruction.lean",
+      "declarations": [
+        "parentW",
+        "head_parent_reconstruct",
+        "pathSum_head_parent_injective",
+        "parent_insufficient"
+      ]
+    },
+    {
+      "path": "LocalStars/Core/LocalStar/Operators.lean",
+      "declarations": [
+        "respR_outer"
+      ]
+    },
+    {
+      "path": "LocalStars/Core/LocalStar/StarSimplex.lean",
+      "declarations": [
+        "schur_scalar",
+        "respP_pivot",
+        "respP_pivot_ne_zero",
+        "pivotElim_respP",
+        "restriction_ne_schur"
+      ]
+    },
+    {
+      "path": "LocalStars/Core/LocalStar/NeighbourShell.lean",
+      "declarations": [
+        "gram_equidistant",
+        "shell_gram_any_ref",
+        "shellGram_inverse",
+        "shell_gram_det",
+        "shell_gram_pos",
+        "shell_gram_ne_star_gram",
+        "shell_sqPol_ne_gram",
+        "star_sqPol_ne_gram",
+        "test_b4_shell_root_parent",
+        "test_b4_metric_vs_gram"
+      ]
+    },
+    {
+      "path": "LocalStars/Core/LocalStar/Duality.lean",
+      "declarations": [
+        "dual_schur_compat",
+        "dual_schur_restriction",
+        "dual_schur_pullback"
+      ]
+    }
+  ]
+}

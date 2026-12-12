@@ -1,0 +1,31 @@
+{
+  "phase": "3.0079",
+  "source_inventory_lean_files": 1972,
+  "inventory_scope": "Lexical inventory and targeted interfaces, not exhaustive semantic review.",
+  "reused": [
+    "G361",
+    "G348",
+    "G346",
+    "G35",
+    "G267",
+    "G260",
+    "G432",
+    "G592",
+    "G556",
+    "RealListSums.sumRL_sub_carrier",
+    "Phase3_0006.ChainHilbert",
+    "Phase3_0074.FixedMarking",
+    "Phase3_0078.RadialProjection",
+    "Phase3_0078.RadialVariational"
+  ],
+  "new_candidates": 8,
+  "local_kernel": false,
+  "baseline_modules": 1890,
+  "host_log_hashes": 94,
+  "host_profiles": 15,
+  "graph": {
+    "N": 31021,
+    "T": 327286,
+    "V": 691513
+  }
+}

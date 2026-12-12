@@ -1,0 +1,2 @@
+id	exact_target	verified_dependencies_or_constructions	missing_proof_steps	current_status
+B03-3	Positive half-phase after nonrational scalar extension	LocalStar.FiveNonSquare; LocalStar.QuadraticOmega; ConsolidatedRun2.B03_RationalHalfAngle	Discharged by explicit r51HalfScalar and r51_half_phase_square_target; original historical question retained for provenance only	CLOSED_BY_R51_HOSTCHECKED_EXPLICIT_HALF_PHASE; PRODUCTIVE_R52_INTEGRATION_PENDING

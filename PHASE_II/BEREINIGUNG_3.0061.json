@@ -1,0 +1,10 @@
+{
+  "registry_semantic_equality": true,
+  "registry_before_sha256": "186ca813dc69e29c1fbf4b18832fbc38aa54a379e367d65cd122d4b3aa28e098",
+  "registry_after_sha256": "94e5bccca6662e8d55a7c9474aab3c8aacec31cd5935ea681ecd16cfca48eb39",
+  "removed": 302,
+  "bytes_removed": 22563034,
+  "indexed": 713,
+  "unresolved_archive_candidates": [],
+  "scope": "Conservative archival cleanup. Existing research reports, substantive Phase II data and all Lean sources retained. Historic missing references not classified as never delivered. Old checkpoint/cold archive deep check retained; new index restores from delivered ZIPs."
+}

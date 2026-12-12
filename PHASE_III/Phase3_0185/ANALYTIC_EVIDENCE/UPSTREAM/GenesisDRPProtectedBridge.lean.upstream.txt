@@ -1,0 +1,2224 @@
+import GenesisDRPSharpPackets
+import Phase3_0174.GenesisPairedLateralEntry
+
+open CSR CRing TField TOField TreeR ListOps
+namespace LocalStar.Rootless
+open Energy
+
+local notation "o" => TreeN.zero
+local notation "s" => TreeN.succ
+local notation "i1" => s o
+local notation "i2" => s i1
+local notation "i3" => s i2
+local notation "i4" => s i3
+local notation "i5" => s i4
+local notation "R" => TreeR QStar
+local notation "H" => OmegaHaarNamedEnergyCompletion
+local notation "N" => OmegaNode o
+local notation "A" => omegaHaarCompletion_add
+local notation "D" => omegaHaarCompletion_difference
+local notation "S" => omegaHaarCompletion_scale
+local notation "B" => omegaHaarCompletion_pair
+local notation "P" => omegaHaarCompletion_reminimize
+local notation "Z" => omegaHaarCompletion_zero
+local notation "X" => ffLateralOut
+local notation "Y" => ffLateralIn
+
+private def reg2 : Child (r248Arity i4) := ⟨i2,by decide⟩
+private def reg3 : Child (r248Arity i4) := ⟨i3,by decide⟩
+private def reg4 : Child (r248Arity i4) := ⟨i4,by decide⟩
+private def reg5 : Child (r248Arity i4) := ⟨i5,by decide⟩
+
+def ffDRPRegisterSite (g : FFLateralSite) : FFPairedLateralSite where
+    first := ⟨g.z,g.height,g.side,g.address,i4,reg2,reg3,by decide⟩
+    secondOut := reg4
+    secondIn := reg5
+    secondSeparate := by change i4 ≠ i5; decide
+    outOut := by change i2 ≠ i4; decide
+    outIn := by change i2 ≠ i5; decide
+    inOut := by change i3 ≠ i4; decide
+    inIn := by change i3 ≠ i5; decide
+
+def ffDRPRegisterLane (g : FFLateralSite) (b : Bool) : FFLateralSite :=
+    if b then (ffDRPRegisterSite g).second else (ffDRPRegisterSite g).first
+
+def ffDRPRegisterMode (p : N) (g : FFLateralSite) (b : Bool) (j : TreeN) : H p :=
+    X p (ffDRPRegisterLane g b) j
+
+def ffDRPRegisterCut (g : FFLateralSite) (b : Bool) : OmegaHaarAnchorIndex :=
+    ffComplexCut (ffDRPRegisterLane g b)
+
+def ffDRPRegisterPacket (p : N) (g : FFLateralSite) (b : Bool) (j : TreeN) : H p :=
+    A p (ffDRPRegisterMode p g b j) (ffDRPRegisterMode p g b (s j))
+
+private theorem reg_mode_gram (p : N) (g : FFLateralSite) (b : Bool) :
+    ffCycleGram p (ffDRPRegisterMode p g b) :=
+    ff_buffer_arm_gram p (ffDRPRegisterLane g b).node (ffDRPRegisterLane g b).arity (ffDRPRegisterLane g b).out
+
+private theorem reg_mode_fixed (p : N) (g : FFLateralSite) (b : Bool) (j : TreeN) :
+    P p (ffDRPRegisterCut g b) (ffDRPRegisterMode p g b j) = ffDRPRegisterMode p g b j :=
+    ff_buffer_read_same p (ffDRPRegisterLane g b).node (ffDRPRegisterLane g b).arity (ffDRPRegisterLane g b).out j
+
+private theorem reg_mode_cross (p : N) (g : FFLateralSite) (b d : Bool) (h : b ≠ d) (j : TreeN) :
+    P p (ffDRPRegisterCut g b) (ffDRPRegisterMode p g d j) = Z p := by
+    cases b <;> cases d
+    · exact (h rfl).elim
+    · exact ff_buffer_read_cross p g.node i4 reg2 reg4 (by decide) j
+    · exact ff_buffer_read_cross p g.node i4 reg4 reg2 (by decide) j
+    · exact (h rfl).elim
+
+private theorem reg_binary_out_lt (g : FFLateralSite) (h : g.arity = o) : TreeN.PathLT g.out.idx i2 := by
+    have hh := g.out.lt
+    change TreeN.PathLT g.out.idx (s (s g.arity)) at hh
+    exact (congrArg (fun k => TreeN.PathLT _ (s (s k))) h) ▸ hh
+
+private theorem reg_binary_in_lt (g : FFLateralSite) (h : g.arity = o) : TreeN.PathLT g.inlet.idx i2 := by
+    have hh := g.inlet.lt
+    change TreeN.PathLT g.inlet.idx (s (s g.arity)) at hh
+    exact (congrArg (fun k => TreeN.PathLT _ (s (s k))) h) ▸ hh
+
+private theorem reg_index_ge (g : FFLateralSite) (b : Bool) :
+    TreeN.PathLE i2 (ffDRPRegisterLane g b).out.idx := by
+    cases b
+    · exact TreeN.le_refl _
+    · change TreeN.PathLE i2 i4; decide
+
+private theorem reg_ne_out (g : FFLateralSite) (h : g.arity = o) (c : Child (r248Arity i4)) (hc : TreeN.PathLE i2 c.idx) :
+    g.out.idx ≠ c.idx := by
+    intro he
+    have hh := TreeN.lt_of_lt_of_le (reg_binary_out_lt g h) hc
+    exact TreeN.lt_irrefl _ (he ▸ hh)
+
+private theorem reg_ne_in (g : FFLateralSite) (h : g.arity = o) (c : Child (r248Arity i4)) (hc : TreeN.PathLE i2 c.idx) :
+    g.inlet.idx ≠ c.idx := by
+    intro he
+    have hh := TreeN.lt_of_lt_of_le (reg_binary_in_lt g h) hc
+    exact TreeN.lt_irrefl _ (he ▸ hh)
+
+private theorem reg_arm_source_dark (p : N) (g : FFLateralSite) (h : g.arity = o)
+    (c : Child (r248Arity i4)) (hc : TreeN.PathLE i2 c.idx) (x : H p) (hx : P p (ffBufferRead g.node i4 c) x = x) :
+    P p (ffPhaseOutput g) x = Z p ∧
+    P p (ffBufferRead g.node g.arity g.inlet) x = Z p := by
+    have hd₁ : R251EdgeDisjoint (ffPhaseOutput g) (ffBufferRead g.node i4 c) := by
+        apply r188SeparatedCones_disjoint
+        exact omega_distinct_child_cones o g.node _ _ (reg_ne_out g h c hc)
+    have hd₂ : R251EdgeDisjoint (ffBufferRead g.node g.arity g.inlet) (ffBufferRead g.node i4 c) := by
+        apply r188SeparatedCones_disjoint
+        exact omega_distinct_child_cones o g.node _ _ (reg_ne_in g h c hc)
+    rw [← hx]
+    exact ⟨omegaHaarCompletion_reminimize_disjoint_zero p _ _ _ hd₁,
+        omegaHaarCompletion_reminimize_disjoint_zero p _ _ _ hd₂⟩
+
+private theorem reg_arm_foreign_dark (p : N) (g : FFLateralSite) (h : g.arity = o)
+    (f : TreeN) (c : Child (r248Arity i4)) (hc : TreeN.PathLE i2 c.idx) (x : H p) (hx : P p (ffBufferRead g.node i4 c) x = x) :
+    P p (ffRecordForeign g f) x = Z p := by
+    rw [← hx]
+    apply omegaHaarCompletion_reminimize_disjoint_zero
+    apply r188SeparatedCones_disjoint
+    intro v hv
+    obtain ⟨t,ht⟩ := hv.1
+    let c₀ : Child (r248Arity g.arity) := Child.first (TreeN.zero_lt_succ (s g.arity))
+    have hh : OmegaInCone o (omegaStep o g.node g.out.idx) v := by
+        refine ⟨t ++ [c₀.idx],?_⟩
+        rw [← omega_descend_comp]
+        exact ht
+    exact omega_distinct_child_cones o g.node g.out.idx c.idx
+        (reg_ne_out g h c hc) v ⟨hh,hv.2⟩
+
+theorem ff_drp_original_step_fixes_register_arm (p : N) (g : FFLateralSite) (h : g.arity = o)
+    (f : TreeN) (c : Child (r248Arity i4)) (hc : TreeN.PathLE i2 c.idx) (x : H p) (hx : P p (ffBufferRead g.node i4 c) x = x) :
+    ffRecordMixedStep p g f x = x := by
+    obtain ⟨ho,hi⟩ := reg_arm_source_dark p g h c hc x hx
+    have hn : omegaHaarCompletion_neg p (Z p) = Z p := by
+        apply omegaHaarCompletion_pair_ext p
+        intro z
+        rw [omegaHaarCompletion_pair_neg_right,omegaHaarCompletion_pair_zero_right,neg_zero]
+    have hr : omegaHaarCompletion_responseStep p (ffPhaseOutput g) (ffRecordForeign g f) x = x := by
+        unfold omegaHaarCompletion_responseStep
+        rw [r234_reflection_zero_mode p _ _ (reg_arm_foreign_dark p g h f c hc x hx),
+            r234_reflection_zero_mode p _ _ (by rw [omegaHaarCompletion_reminimize_neg,ho,hn])]
+        apply omegaHaarCompletion_pair_ext p
+        intro z
+        rw [omegaHaarCompletion_pair_neg_right,omegaHaarCompletion_pair_neg_right,neg_neg]
+    unfold ffRecordMixedStep
+    rw [hr]
+    apply ff_lateral_limit_off_bank
+    intro k
+    constructor
+    · have hp : P p (ffPhaseOutput g) (X p g k) = X p g k :=
+          ff_buffer_read_same p g.node g.arity g.out k
+      rw [← hp,omegaHaarCompletion_reminimize_selfAdjoint,ho,omegaHaarCompletion_pair_zero_right]
+    · have hp : P p (ffBufferRead g.node g.arity g.inlet) (Y p g k) = Y p g k :=
+          ff_buffer_read_same p g.node g.arity g.inlet k
+      rw [← hp,omegaHaarCompletion_reminimize_selfAdjoint,hi,omegaHaarCompletion_pair_zero_right]
+
+private theorem reg_sector_source_dark (p : N) (g : FFLateralSite) (h : g.arity = o)
+    (b : Bool) (x : H p) (hx : P p (ffDRPRegisterCut g b) x = x) :
+    P p (ffPhaseOutput g) x = Z p ∧
+    P p (ffBufferRead g.node g.arity g.inlet) x = Z p := by
+    cases b
+    · exact reg_arm_source_dark p g h reg2 (reg_index_ge g false) x hx
+    · exact reg_arm_source_dark p g h reg4 (reg_index_ge g true) x hx
+
+theorem ff_drp_original_step_fixes_register_sector (p : N) (g : FFLateralSite) (h : g.arity = o)
+    (f : TreeN) (b : Bool) (x : H p) (hx : P p (ffDRPRegisterCut g b) x = x) :
+    ffRecordMixedStep p g f x = x := by
+    cases b
+    · exact ff_drp_original_step_fixes_register_arm p g h f reg2 (reg_index_ge g false) x hx
+    · exact ff_drp_original_step_fixes_register_arm p g h f reg4 (reg_index_ge g true) x hx
+
+private theorem reg_mode_source_dark (p : N) (g : FFLateralSite) (h : g.arity = o)
+    (b : Bool) (j : TreeN) :
+    P p (ffPhaseOutput g) (ffDRPRegisterMode p g b j) = Z p ∧
+    P p (ffBufferRead g.node g.arity g.inlet) (ffDRPRegisterMode p g b j) = Z p :=
+    reg_sector_source_dark p g h b _ (reg_mode_fixed p g b j)
+
+theorem ff_drp_original_step_fixes_register_mode (p : N) (g : FFLateralSite) (h : g.arity = o)
+    (f : TreeN) (b : Bool) (j : TreeN) :
+    ffRecordMixedStep p g f (ffDRPRegisterMode p g b j) = ffDRPRegisterMode p g b j :=
+    ff_drp_original_step_fixes_register_sector p g h f b _ (reg_mode_fixed p g b j)
+
+private theorem reg_packet_norm (p : N) (g : FFLateralSite) (b : Bool) (j : TreeN) :
+    B p (ffDRPRegisterPacket p g b j) (ffDRPRegisterPacket p g b j) = 𝟙+𝟙 := by
+    have hn : j ≠ s j := fun h => TreeN.lt_irrefl j (by have e := TreeN.lt_succ_self j; rwa [← h] at e)
+    simp only [ffDRPRegisterPacket,omegaHaarCompletion_pair_add_left,omegaHaarCompletion_pair_add_right,
+        (reg_mode_gram p g b).1,(reg_mode_gram p g b).2 _ _ hn,
+        (reg_mode_gram p g b).2 _ _ (Ne.symm hn),add_zero,zero_add]
+
+private theorem reg_source_packet_orth (p : N) (g : FFLateralSite) (h : g.arity = o)
+    (b d : Bool) (j k : TreeN) : B p (ffDRPPacket p g j b) (ffDRPRegisterPacket p g d k) = 𝟘 := by
+    have hf : P p (ffPhaseOutput g) (ffDRPPacket p g j b) = ffDRPPacket p g j b := by
+        unfold ffDRPPacket
+        rw [omegaHaarCompletion_reminimize_add,omegaHaarCompletion_reminimize_scale,
+            show P p (ffPhaseOutput g) (X p g (s j)) = X p g (s j) from
+                ff_buffer_read_same p g.node g.arity g.out (s j),
+            show P p (ffPhaseOutput g) (X p g (s (s j))) = X p g (s (s j)) from
+                ff_buffer_read_same p g.node g.arity g.out (s (s j))]
+    have hd : P p (ffPhaseOutput g) (ffDRPRegisterPacket p g d k) = Z p := by
+        unfold ffDRPRegisterPacket
+        rw [omegaHaarCompletion_reminimize_add,(reg_mode_source_dark p g h d k).1,
+            (reg_mode_source_dark p g h d (s k)).1,omegaHaarCompletion_zero_add]
+    rw [← hf,omegaHaarCompletion_reminimize_selfAdjoint,hd,omegaHaarCompletion_pair_zero_right]
+
+private theorem reg_packet_orth (p : N) (g : FFLateralSite) (b d : Bool) (h : b ≠ d)
+    (j k : TreeN) : B p (ffDRPRegisterPacket p g b j) (ffDRPRegisterPacket p g d k) = 𝟘 := by
+    have hf : P p (ffDRPRegisterCut g b) (ffDRPRegisterPacket p g b j) = ffDRPRegisterPacket p g b j := by
+        unfold ffDRPRegisterPacket
+        rw [omegaHaarCompletion_reminimize_add,reg_mode_fixed,reg_mode_fixed]
+    have hd : P p (ffDRPRegisterCut g b) (ffDRPRegisterPacket p g d k) = Z p := by
+        unfold ffDRPRegisterPacket
+        rw [omegaHaarCompletion_reminimize_add,reg_mode_cross p g b d h,reg_mode_cross p g b d h,
+            omegaHaarCompletion_zero_add]
+    rw [← hf,omegaHaarCompletion_reminimize_selfAdjoint,hd,omegaHaarCompletion_pair_zero_right]
+
+private theorem reg_half_two :
+    ofQ (eps (K := QStar) TreeN.one) * (𝟙+𝟙) = 𝟙 := by
+    change ofQ (eps (K := QStar) TreeN.one) * (ofQ (𝟙 : QStar) + ofQ (𝟙 : QStar)) = ofQ (𝟙 : QStar)
+    rw [← ofQ_add,← ofQ_mul]
+    exact congrArg ofQ (of_decide_eq_true (inst := decEqK _ _) rfl)
+
+def ffDRPNormTwoSwap (p : N) (u v x : H p) : H p :=
+    D p x (S p (ofQ (eps (K := QStar) TreeN.one) * B p (D p u v) x) (D p u v))
+
+private theorem reg_swap_left (p : N) (u v : H p) (hu : B p u u = 𝟙+𝟙)
+    (hvu : B p v u = 𝟘) : ffDRPNormTwoSwap p u v u = v := by
+    unfold ffDRPNormTwoSwap
+    rw [omegaHaarCompletion_pair_difference_left,hu,hvu,neg_zero,add_zero,reg_half_two,
+        omegaHaarCompletion_scale_one]
+    apply omegaHaarCompletion_pair_ext p
+    intro z
+    rw [omegaHaarCompletion_pair_difference_right,omegaHaarCompletion_pair_difference_right,
+        neg_add,neg_neg,← add_assoc,add_neg_cancel,zero_add]
+
+private theorem reg_swap_dark (p : N) (u v x : H p) (hu : B p u x = 𝟘) (hv : B p v x = 𝟘) :
+    ffDRPNormTwoSwap p u v x = x := by
+    unfold ffDRPNormTwoSwap
+    rw [omegaHaarCompletion_pair_difference_left,hu,hv,neg_zero,add_zero,mul_zero,
+        omegaHaarCompletion_scale_zero,p3gp_difference_zero_right]
+
+private theorem reg_swap_add (p : N) (u v x y : H p) :
+    ffDRPNormTwoSwap p u v (A p x y) = A p (ffDRPNormTwoSwap p u v x) (ffDRPNormTwoSwap p u v y) := by
+    unfold ffDRPNormTwoSwap
+    rw [omegaHaarCompletion_pair_add_right,left_distrib,omegaHaarCompletion_scale_add_scalar]
+    apply omegaHaarCompletion_pair_ext p
+    intro z
+    simp only [omegaHaarCompletion_pair_difference_right,omegaHaarCompletion_pair_add_right,neg_add]
+    simp only [add_assoc,add_left_comm]
+
+private theorem reg_swap_scale (p : N) (u v x : H p) (a : R) :
+    ffDRPNormTwoSwap p u v (S p a x) = S p a (ffDRPNormTwoSwap p u v x) := by
+    unfold ffDRPNormTwoSwap
+    rw [omegaHaarCompletion_pair_scale_right,← mul_assoc,mul_comm (ofQ (eps (K := QStar) TreeN.one)) a,
+        mul_assoc,← omegaHaarCompletion_scale_mul]
+    apply omegaHaarCompletion_pair_ext p
+    intro z
+    simp only [omegaHaarCompletion_pair_difference_right,omegaHaarCompletion_pair_scale_right,mul_neg,left_distrib]
+
+def ffDRPWriteRegisters (p : N) (g : FFLateralSite) (x : H p) : H p :=
+    ffDRPNormTwoSwap p (ffDRPPacket p g o true) (ffDRPRegisterPacket p g true o)
+      (ffDRPNormTwoSwap p (ffDRPPacket p g o false) (ffDRPRegisterPacket p g false o) x)
+
+theorem ff_drp_exact_register_write (p : N) (g : FFLateralSite) (h : g.arity = o) (a d : R) :
+    ffDRPWriteRegisters p g (ffDRPBank p g o [a+d,a + -d]) =
+        A p (S p a (ffDRPRegisterPacket p g false o)) (S p d (ffDRPRegisterPacket p g true o)) := by
+    have ha (b : Bool) : B p (ffDRPRegisterPacket p g b o) (ffDRPPacket p g o b) = 𝟘 := by
+        rw [omegaHaarCompletion_pair_comm,reg_source_packet_orth p g h]
+    rw [← ff_drp_pair_is_actual_bank]
+    unfold ffDRPWriteRegisters ffDRPPacketPair
+    rw [reg_swap_add,reg_swap_scale,reg_swap_scale,
+        reg_swap_left p _ _ (by rw [ff_drp_packet_gram,ite_eq_left rfl]) (ha false),
+        reg_swap_dark p (ffDRPPacket p g o false) (ffDRPRegisterPacket p g false o) (ffDRPPacket p g o true)
+            (by rw [ff_drp_packet_gram,ite_eq_right (by decide : false ≠ true)])
+            (by rw [omegaHaarCompletion_pair_comm,reg_source_packet_orth p g h]),
+        reg_swap_add,reg_swap_scale,reg_swap_scale,
+        reg_swap_dark p _ _ _ (reg_source_packet_orth p g h true false o o)
+            (reg_packet_orth p g true false (by decide) o o),
+        reg_swap_left p _ _ (by rw [ff_drp_packet_gram,ite_eq_left rfl]) (ha true)]
+
+private theorem reg_mixed_add (p : N) (g : FFLateralSite) (f : TreeN) (x y : H p) :
+    ffRecordMixedStep p g f (A p x y) = A p (ffRecordMixedStep p g f x) (ffRecordMixedStep p g f y) := by
+    unfold ffRecordMixedStep
+    rw [show omegaHaarCompletion_responseStep p (ffPhaseOutput g) (ffRecordForeign g f) (A p x y) =
+        A p (omegaHaarCompletion_responseStep p (ffPhaseOutput g) (ffRecordForeign g f) x)
+          (omegaHaarCompletion_responseStep p (ffPhaseOutput g) (ffRecordForeign g f) y) from
+        r247_iter_add_vec p _ _ TreeN.one x y,ff_lateral_limit_add]
+
+private theorem reg_mixed_scale (p : N) (g : FFLateralSite) (f : TreeN) (a : R) (x : H p) :
+    ffRecordMixedStep p g f (S p a x) = S p a (ffRecordMixedStep p g f x) := by
+    unfold ffRecordMixedStep
+    rw [show omegaHaarCompletion_responseStep p (ffPhaseOutput g) (ffRecordForeign g f) (S p a x) =
+        S p a (omegaHaarCompletion_responseStep p (ffPhaseOutput g) (ffRecordForeign g f) x) from
+        r247_iter_scale p _ _ TreeN.one x a,ff_lateral_limit_scale]
+
+def ffDRPRecordAdvance (p : N) (g : FFLateralSite) (f : TreeN) (x : H p) : H p :=
+    ffPairedLateralStep p (ffDRPRegisterSite g) (ffRecordMixedStep p g f x)
+
+private theorem reg_advance_add (p : N) (g : FFLateralSite) (f : TreeN) (x y : H p) :
+    ffDRPRecordAdvance p g f (A p x y) = A p (ffDRPRecordAdvance p g f x) (ffDRPRecordAdvance p g f y) := by
+    unfold ffDRPRecordAdvance ffPairedLateralStep
+    rw [reg_mixed_add,ff_lateral_limit_add,ff_lateral_limit_add]
+
+private theorem reg_advance_scale (p : N) (g : FFLateralSite) (f : TreeN) (a : R) (x : H p) :
+    ffDRPRecordAdvance p g f (S p a x) = S p a (ffDRPRecordAdvance p g f x) := by
+    unfold ffDRPRecordAdvance ffPairedLateralStep
+    rw [reg_mixed_scale,ff_lateral_limit_scale,ff_lateral_limit_scale]
+
+theorem ff_drp_register_advance (p : N) (g : FFLateralSite) (h : g.arity = o)
+    (f : TreeN) (b : Bool) (j : TreeN) :
+    ffDRPRecordAdvance p g f (ffDRPRegisterPacket p g b j) = ffDRPRegisterPacket p g b (s j) := by
+    have hh (k : TreeN) : ffDRPRecordAdvance p g f (ffDRPRegisterMode p g b k) =
+        ffDRPRegisterMode p g b (s k) := by
+        unfold ffDRPRecordAdvance
+        rw [ff_drp_original_step_fixes_register_mode p g h]
+        cases b
+        · exact (ff_paired_step_synchronous p (ffDRPRegisterSite g) k).2.2.1
+        · exact (ff_paired_step_synchronous p (ffDRPRegisterSite g) k).2.2.2
+    unfold ffDRPRegisterPacket
+    rw [reg_advance_add,hh,hh]
+
+def ffDRPStored (p : N) (g : FFLateralSite) (a d : R) (j : TreeN) : H p :=
+    A p (S p a (ffDRPRegisterPacket p g false j)) (S p d (ffDRPRegisterPacket p g true j))
+
+private theorem reg_stored_advance (p : N) (g : FFLateralSite) (h : g.arity = o)
+    (f : TreeN) (a d : R) (j : TreeN) :
+    ffDRPRecordAdvance p g f (ffDRPStored p g a d j) = ffDRPStored p g a d (s j) := by
+    unfold ffDRPStored
+    rw [reg_advance_add,reg_advance_scale,reg_advance_scale,
+        ff_drp_register_advance p g h,ff_drp_register_advance p g h]
+
+theorem ff_drp_fixed_register_reads (p : N) (g : FFLateralSite) (a d : R) (j : TreeN) :
+    P p (ffDRPRegisterCut g false) (ffDRPStored p g a d j) = S p a (ffDRPRegisterPacket p g false j) ∧
+    P p (ffDRPRegisterCut g true) (ffDRPStored p g a d j) = S p d (ffDRPRegisterPacket p g true j) := by
+    have hv (b : Bool) : P p (ffDRPRegisterCut g b) (ffDRPRegisterPacket p g b j) =
+        ffDRPRegisterPacket p g b j := by
+        unfold ffDRPRegisterPacket
+        rw [omegaHaarCompletion_reminimize_add,reg_mode_fixed,reg_mode_fixed]
+    have hz (b e : Bool) (h : b ≠ e) : P p (ffDRPRegisterCut g b) (ffDRPRegisterPacket p g e j) = Z p := by
+        unfold ffDRPRegisterPacket
+        rw [omegaHaarCompletion_reminimize_add,reg_mode_cross p g b e h,reg_mode_cross p g b e h,
+            omegaHaarCompletion_zero_add]
+    constructor <;> unfold ffDRPStored
+    · rw [omegaHaarCompletion_reminimize_add,omegaHaarCompletion_reminimize_scale,
+          omegaHaarCompletion_reminimize_scale,hv,hz false true (by decide),
+          omegaHaarCompletion_scale_zeroVector,omegaHaarCompletion_add_zero]
+    · rw [omegaHaarCompletion_reminimize_add,omegaHaarCompletion_reminimize_scale,
+          omegaHaarCompletion_reminimize_scale,hv,hz true false (by decide),
+          omegaHaarCompletion_scale_zeroVector,omegaHaarCompletion_zero_add]
+
+private theorem reg_packet_delayed_orth (p : N) (g : FFLateralSite) (b d : Bool) (k : TreeN) :
+    B p (ffDRPRegisterPacket p g b o) (ffDRPRegisterPacket p g d (s (s k))) = 𝟘 := by
+    by_cases h : b = d
+    · subst d
+      have hh : TreeN.PathLT i1 (s (s k)) :=
+          TreeN.lt_of_succ_le (TreeN.succ_le_of_lt (TreeN.lt_succ_of_le
+            (TreeN.succ_le_of_lt (TreeN.lt_succ_of_le (TreeN.zero_le k)))))
+      have h₀ := TreeN.lt_of_lt_of_le (TreeN.lt_succ_self o) (TreeN.le_of_lt hh)
+      have hd := TreeN.lt_of_lt_of_le hh (TreeN.le_of_lt (TreeN.lt_succ_self (s (s k))))
+      have h₀d := TreeN.lt_of_lt_of_le h₀ (TreeN.le_of_lt (TreeN.lt_succ_self (s (s k))))
+      have hn {i j : TreeN} (ht : TreeN.PathLT i j) : i ≠ j := fun he => TreeN.lt_irrefl _ (he ▸ ht)
+      simp only [ffDRPRegisterPacket,omegaHaarCompletion_pair_add_left,omegaHaarCompletion_pair_add_right,
+        (reg_mode_gram p g b).2 _ _ (hn hh),(reg_mode_gram p g b).2 _ _ (hn h₀),
+        (reg_mode_gram p g b).2 _ _ (hn hd),(reg_mode_gram p g b).2 _ _ (hn h₀d),add_zero]
+    · exact reg_packet_orth p g b d h _ _
+
+theorem ff_drp_write_leaves_older_packets (p : N) (g : FFLateralSite) (h : g.arity = o)
+    (a d : R) (j : TreeN) :
+    ffDRPWriteRegisters p g (ffDRPStored p g a d (s (s j))) = ffDRPStored p g a d (s (s j)) := by
+    have hh (b e : Bool) :
+        ffDRPNormTwoSwap p (ffDRPPacket p g o b) (ffDRPRegisterPacket p g b o)
+            (ffDRPRegisterPacket p g e (s (s j))) = ffDRPRegisterPacket p g e (s (s j)) :=
+        reg_swap_dark p _ _ _ (reg_source_packet_orth p g h b e o (s (s j))) (reg_packet_delayed_orth p g b e j)
+    unfold ffDRPWriteRegisters ffDRPStored
+    rw [reg_swap_add,reg_swap_scale,reg_swap_scale,hh,hh,reg_swap_add,reg_swap_scale,reg_swap_scale,hh,hh]
+
+def ffDRPProtectedRound (p : N) (g : FFLateralSite) (f : TreeN) (x : H p) : H p :=
+    ffDRPRecordAdvance p g f (ffDRPRecordAdvance p g f (ffDRPWriteRegisters p g x))
+
+theorem ff_drp_protected_first_write (p : N) (g : FFLateralSite) (h : g.arity = o)
+    (f : TreeN) (a d : R) :
+    ffDRPProtectedRound p g f (ffDRPBank p g o [a+d,a + -d]) = ffDRPStored p g a d i2 := by
+    unfold ffDRPProtectedRound
+    rw [ff_drp_exact_register_write p g h]
+    change ffDRPRecordAdvance p g f (ffDRPRecordAdvance p g f (ffDRPStored p g a d o)) = _
+    rw [reg_stored_advance p g h,reg_stored_advance p g h]
+
+theorem ff_drp_protected_retains (p : N) (g : FFLateralSite) (h : g.arity = o)
+    (f : TreeN) (a d : R) (j : TreeN) :
+    ffDRPProtectedRound p g f (ffDRPStored p g a d (s (s j))) = ffDRPStored p g a d (s (s (s (s j)))) := by
+    unfold ffDRPProtectedRound
+    rw [ff_drp_write_leaves_older_packets p g h,reg_stored_advance p g h,reg_stored_advance p g h]
+
+theorem ff_drp_protected_round_add (p : N) (g : FFLateralSite) (f : TreeN) (x y : H p) :
+    ffDRPProtectedRound p g f (A p x y) =
+        A p (ffDRPProtectedRound p g f x) (ffDRPProtectedRound p g f y) := by
+    unfold ffDRPProtectedRound ffDRPWriteRegisters
+    rw [reg_swap_add,reg_swap_add,reg_advance_add,reg_advance_add]
+
+theorem ff_drp_protected_write_with_old_record (p : N) (g : FFLateralSite) (h : g.arity = o)
+    (f : TreeN) (a d u v : R) (j : TreeN) :
+    ffDRPProtectedRound p g f (A p (ffDRPBank p g o [a+d,a + -d])
+        (ffDRPStored p g u v (s (s j)))) =
+      A p (ffDRPStored p g a d i2) (ffDRPStored p g u v (s (s (s (s j))))) := by
+    rw [ff_drp_protected_round_add,ff_drp_protected_first_write p g h,ff_drp_protected_retains p g h]
+
+theorem ff_drp_protected_fixed_energy (p : N) (g : FFLateralSite) (a d : R) (j : TreeN) :
+    omegaHaarCompletion_energy p (P p (ffDRPRegisterCut g false) (ffDRPStored p g a d j)) = a*a*(𝟙+𝟙) ∧
+    omegaHaarCompletion_energy p (P p (ffDRPRegisterCut g true) (ffDRPStored p g a d j)) = d*d*(𝟙+𝟙) := by
+    obtain ⟨hl,hr⟩ := ff_drp_fixed_register_reads p g a d j
+    rw [hl,hr,omegaHaarCompletion_energy_scale,omegaHaarCompletion_energy_scale,
+        ← omegaHaarCompletion_pair_self,← omegaHaarCompletion_pair_self,reg_packet_norm,reg_packet_norm]
+    exact ⟨rfl,rfl⟩
+
+theorem ff_drp_register_advance_preserves_cut (p : N) (g : FFLateralSite) (h : g.arity = o)
+    (f : TreeN) (b : Bool) (x : H p) (hx : P p (ffDRPRegisterCut g b) x = x) :
+    P p (ffDRPRegisterCut g b) (ffDRPRecordAdvance p g f x) = ffDRPRecordAdvance p g f x := by
+    unfold ffDRPRecordAdvance
+    rw [ff_drp_original_step_fixes_register_sector p g h f b x hx]
+    let r := ffDRPRegisterSite g
+    cases b
+    · have h₁ := ff_lateral_limit_outgoing p r.first x hx
+      have h₂ := ff_lateral_other_cut_fixed p r.second false r.first.out r.outOut r.outIn
+          (ffLateralLimit p r.first false x)
+      change ffLateralLimit p r.second false
+          (P p (ffComplexCut r.first) (ffLateralLimit p r.first false x)) =
+          P p (ffComplexCut r.first) (ffLateralLimit p r.first false x) at h₂
+      rw [h₁] at h₂
+      change P p (ffComplexCut r.first) (ffLateralLimit p r.second false (ffLateralLimit p r.first false x)) = ffLateralLimit p r.second false (ffLateralLimit p r.first false x)
+      rw [h₂]
+      exact h₁
+    · have h₂ := ff_lateral_other_cut_fixed p r.first false r.secondOut (Ne.symm r.outOut) (Ne.symm r.inOut) x
+      change ffLateralLimit p r.first false (P p (ffComplexCut r.second) x) =
+          P p (ffComplexCut r.second) x at h₂
+      change P p (ffComplexCut r.second) x = x at hx
+      rw [hx] at h₂
+      change P p (ffComplexCut r.second) (ffLateralLimit p r.second false (ffLateralLimit p r.first false x)) = ffLateralLimit p r.second false (ffLateralLimit p r.first false x)
+      rw [h₂]
+      exact ff_lateral_limit_outgoing p r.second x hx
+
+def ffDRPProtectedAge : TreeN → TreeN
+    | [] => o
+    | _ :: k => s (s (ffDRPProtectedAge k))
+
+theorem ff_drp_protected_iterate (p : N) (g : FFLateralSite) (h : g.arity = o)
+    (f : TreeN) (a d : R) (n : TreeN) :
+    cnnaMemory_iter p (ffDRPProtectedRound p g f) (s n) (ffDRPBank p g o [a+d,a + -d]) =
+        ffDRPStored p g a d (s (s (ffDRPProtectedAge n))) := by
+    induction n with
+    | nil => exact ff_drp_protected_first_write p g h f a d
+    | cons k n ih =>
+        cases k
+        change ffDRPProtectedRound p g f
+            (cnnaMemory_iter p (ffDRPProtectedRound p g f) (s n) (ffDRPBank p g o [a+d,a + -d])) = _
+        rw [ih,ff_drp_protected_retains p g h]
+        rfl
+
+theorem ff_drp_forever_fixed_energy (p : N) (g : FFLateralSite) (h : g.arity = o)
+    (f : TreeN) (a d : R) (n : TreeN) :
+    let y := cnnaMemory_iter p (ffDRPProtectedRound p g f) (s n) (ffDRPBank p g o [a+d,a + -d])
+    omegaHaarCompletion_energy p (P p (ffDRPRegisterCut g false) y) = a*a*(𝟙+𝟙) ∧
+    omegaHaarCompletion_energy p (P p (ffDRPRegisterCut g true) y) = d*d*(𝟙+𝟙) := by
+    dsimp only
+    rw [ff_drp_protected_iterate p g h]
+    exact ff_drp_protected_fixed_energy p g a d _
+
+def ffDRPRegisterInMode (p : N) (g : FFLateralSite) (b : Bool) (j : TreeN) : H p :=
+    Y p (ffDRPRegisterLane g b) j
+
+def ffDRPRegisterPrecursor (p : N) (g : FFLateralSite) (b : Bool) : H p :=
+    D p (ffDRPRegisterInMode p g b i1) (ffDRPRegisterInMode p g b o)
+
+def ffDRPRegisterContrast (p : N) (g : FFLateralSite) (b : Bool) (j : TreeN) : H p :=
+    D p (ffDRPRegisterMode p g b j) (ffDRPRegisterMode p g b (s j))
+
+private def reg_in_child (b : Bool) : Child (r248Arity i4) := if b then reg5 else reg3
+
+private theorem reg_in_mode_fixed (p : N) (g : FFLateralSite) (b : Bool) (j : TreeN) :
+    P p (ffBufferRead g.node i4 (reg_in_child b)) (ffDRPRegisterInMode p g b j) =
+        ffDRPRegisterInMode p g b j := by
+    cases b
+    · exact ff_buffer_read_same p g.node i4 reg3 j
+    · exact ff_buffer_read_same p g.node i4 reg5 j
+
+private theorem reg_in_ge (b : Bool) :
+    TreeN.PathLE i2 (reg_in_child b).idx := by
+    cases b
+    · change TreeN.PathLE i2 i3; decide
+    · change TreeN.PathLE i2 i5; decide
+
+private theorem reg_in_cross (p : N) (g : FFLateralSite) (b d : Bool) (j : TreeN) :
+    P p (ffDRPRegisterCut g b) (ffDRPRegisterInMode p g d j) = Z p := by
+    cases b <;> cases d
+    · exact ff_buffer_read_cross p g.node i4 reg2 reg3 (by decide) j
+    · exact ff_buffer_read_cross p g.node i4 reg2 reg5 (by decide) j
+    · exact ff_buffer_read_cross p g.node i4 reg4 reg3 (by decide) j
+    · exact ff_buffer_read_cross p g.node i4 reg4 reg5 (by decide) j
+
+theorem ff_drp_register_precursor_dark (p : N) (g : FFLateralSite) (h : g.arity = o)
+    (f : TreeN) (b d : Bool) :
+    let x := ffDRPRegisterPrecursor p g d
+    P p (ffDRPRegisterCut g b) x = Z p ∧
+    P p (ffPhaseOutput g) x = Z p ∧
+    P p (ffBufferRead g.node g.arity g.inlet) x = Z p ∧
+    P p (ffRecordForeign g f) x = Z p := by
+    have hl (j : TreeN) := reg_arm_source_dark p g h (reg_in_child d) (reg_in_ge d)
+        (ffDRPRegisterInMode p g d j) (reg_in_mode_fixed p g d j)
+    have hf (j : TreeN) := reg_arm_foreign_dark p g h f (reg_in_child d) (reg_in_ge d)
+        (ffDRPRegisterInMode p g d j) (reg_in_mode_fixed p g d j)
+    dsimp only
+    unfold ffDRPRegisterPrecursor
+    simp only [omegaHaarCompletion_reminimize_difference,reg_in_cross,(hl i1).1,(hl o).1,
+        (hl i1).2,(hl o).2,hf,p3gp_difference_zero_right,and_self]
+
+private theorem reg_advance_in (p : N) (g : FFLateralSite) (h : g.arity = o) (f : TreeN)
+    (b : Bool) :
+    ffDRPRecordAdvance p g f (ffDRPRegisterInMode p g b o) = ffDRPRegisterMode p g b o ∧
+    ffDRPRecordAdvance p g f (ffDRPRegisterInMode p g b i1) = ffDRPRegisterInMode p g b o := by
+    let r := ffDRPRegisterSite g
+    have ht (j : TreeN) := ff_drp_original_step_fixes_register_arm p g h f
+        (reg_in_child b) (reg_in_ge b) _ (reg_in_mode_fixed p g b j)
+    constructor <;> unfold ffDRPRecordAdvance <;> rw [ht]
+    · cases b
+      · exact (ff_paired_step_synchronous p r o).1
+      · exact (ff_paired_step_synchronous p r o).2.1
+    · cases b
+      · have ho := ff_lateral_other_cut_fixed p r.second false r.first.inlet r.inOut r.inIn
+            (Y p r.first o)
+        change ffLateralLimit p r.second false (P p (ffBufferRead g.node i4 reg3) (Y p r.first o)) = P p (ffBufferRead g.node i4 reg3) (Y p r.first o) at ho
+        rw [show P p (ffBufferRead g.node i4 reg3) (Y p r.first o) = Y p r.first o from
+            ff_buffer_read_same p g.node i4 reg3 o] at ho
+        change ffLateralLimit p r.second false (ffLateralLimit p r.first false (Y p r.first i1)) = Y p r.first o
+        rw [(ff_lateral_limit_arrows p r.first o).2.2.1]
+        exact ho
+      · have ho := ff_lateral_other_cut_fixed p r.first false r.secondIn (Ne.symm r.outIn) (Ne.symm r.inIn)
+            (Y p r.second i1)
+        change ffLateralLimit p r.first false (P p (ffBufferRead g.node i4 reg5) (Y p r.second i1)) = P p (ffBufferRead g.node i4 reg5) (Y p r.second i1) at ho
+        rw [show P p (ffBufferRead g.node i4 reg5) (Y p r.second i1) = Y p r.second i1 from
+            ff_buffer_read_same p g.node i4 reg5 i1] at ho
+        change ffLateralLimit p r.second false (ffLateralLimit p r.first false (Y p r.second i1)) = Y p r.second o
+        rw [ho]
+        exact (ff_lateral_limit_arrows p r.second o).2.2.1
+
+private theorem reg_advance_mode (p : N) (g : FFLateralSite) (h : g.arity = o) (f : TreeN)
+    (b : Bool) (k : TreeN) :
+    ffDRPRecordAdvance p g f (ffDRPRegisterMode p g b k) = ffDRPRegisterMode p g b (s k) := by
+    unfold ffDRPRecordAdvance
+    rw [ff_drp_original_step_fixes_register_mode p g h]
+    cases b
+    · exact (ff_paired_step_synchronous p (ffDRPRegisterSite g) k).2.2.1
+    · exact (ff_paired_step_synchronous p (ffDRPRegisterSite g) k).2.2.2
+
+private theorem reg_advance_difference (p : N) (g : FFLateralSite) (f : TreeN) (x y : H p) :
+    ffDRPRecordAdvance p g f (D p x y) = D p (ffDRPRecordAdvance p g f x) (ffDRPRecordAdvance p g f y) := by
+    have hd (u v : H p) : D p u v = A p u (S p (-𝟙) v) := by
+        apply omegaHaarCompletion_pair_ext p
+        intro z
+        rw [omegaHaarCompletion_pair_difference_right,omegaHaarCompletion_pair_add_right,
+            omegaHaarCompletion_pair_scale_right,neg_mul,one_mul]
+    rw [hd,reg_advance_add,reg_advance_scale,← hd]
+
+private theorem reg_source_fixed (p : N) (g : FFLateralSite) (b : Bool) (j : TreeN) :
+    P p (ffPhaseOutput g) (ffDRPPacket p g j b) = ffDRPPacket p g j b := by
+    unfold ffDRPPacket
+    rw [omegaHaarCompletion_reminimize_add,omegaHaarCompletion_reminimize_scale,
+        show P p (ffPhaseOutput g) (X p g (s j)) = X p g (s j) from
+            ff_buffer_read_same p g.node g.arity g.out (s j),
+        show P p (ffPhaseOutput g) (X p g (s (s j))) = X p g (s (s j)) from
+            ff_buffer_read_same p g.node g.arity g.out (s (s j))]
+
+private theorem reg_packet_fixed (p : N) (g : FFLateralSite) (b : Bool) (j : TreeN) :
+    P p (ffDRPRegisterCut g b) (ffDRPRegisterPacket p g b j) = ffDRPRegisterPacket p g b j := by
+    unfold ffDRPRegisterPacket
+    rw [omegaHaarCompletion_reminimize_add,reg_mode_fixed,reg_mode_fixed]
+
+private theorem reg_pre_writer (p : N) (g : FFLateralSite) (h : g.arity = o) (f : TreeN) (b : Bool) :
+    ffDRPWriteRegisters p g (ffDRPRegisterPrecursor p g b) = ffDRPRegisterPrecursor p g b := by
+    have hh (d : Bool) :
+        ffDRPNormTwoSwap p (ffDRPPacket p g o d) (ffDRPRegisterPacket p g d o)
+            (ffDRPRegisterPrecursor p g b) = ffDRPRegisterPrecursor p g b := by
+        apply reg_swap_dark
+        · rw [← reg_source_fixed p g d o,omegaHaarCompletion_reminimize_selfAdjoint,
+              (ff_drp_register_precursor_dark p g h f d b).2.1,omegaHaarCompletion_pair_zero_right]
+        · rw [← reg_packet_fixed p g d o,omegaHaarCompletion_reminimize_selfAdjoint,
+              (ff_drp_register_precursor_dark p g h f d b).1,omegaHaarCompletion_pair_zero_right]
+    unfold ffDRPWriteRegisters
+    rw [hh,hh]
+
+theorem ff_drp_register_precursor_writes (p : N) (g : FFLateralSite) (h : g.arity = o)
+    (f : TreeN) (b : Bool) :
+    ffDRPProtectedRound p g f (ffDRPRegisterPrecursor p g b) = ffDRPRegisterContrast p g b o := by
+    unfold ffDRPProtectedRound ffDRPRegisterContrast
+    rw [reg_pre_writer p g h f]
+    unfold ffDRPRegisterPrecursor
+    simp only [reg_advance_difference,
+        (reg_advance_in p g h f b).2,(reg_advance_in p g h f b).1,
+        reg_advance_mode p g h]
+
+theorem ff_drp_register_contrast_cut (p : N) (g : FFLateralSite) (b d : Bool) (j : TreeN) :
+    P p (ffDRPRegisterCut g b) (ffDRPRegisterContrast p g d j) =
+        if b = d then ffDRPRegisterContrast p g d j else Z p := by
+    by_cases h : b = d
+    · subst d
+      unfold ffDRPRegisterContrast
+      rw [ite_eq_left rfl,omegaHaarCompletion_reminimize_difference,reg_mode_fixed,reg_mode_fixed]
+    · unfold ffDRPRegisterContrast
+      rw [ite_eq_right h,omegaHaarCompletion_reminimize_difference,reg_mode_cross p g b d h,
+          reg_mode_cross p g b d h,p3gp_difference_zero_right]
+
+private theorem reg_contrast_dark_writer (p : N) (g : FFLateralSite) (h : g.arity = o)
+    (b d : Bool) (j : TreeN) (hj : j = o ∨ TreeN.PathLT i1 j) :
+    ffDRPNormTwoSwap p (ffDRPPacket p g o b) (ffDRPRegisterPacket p g b o)
+        (ffDRPRegisterContrast p g d j) = ffDRPRegisterContrast p g d j := by
+    apply reg_swap_dark
+    · unfold ffDRPRegisterContrast
+      rw [← reg_source_fixed p g b o,omegaHaarCompletion_reminimize_selfAdjoint,
+          omegaHaarCompletion_reminimize_difference,(reg_mode_source_dark p g h d j).1,
+          (reg_mode_source_dark p g h d (s j)).1,p3gp_difference_zero_right,
+          omegaHaarCompletion_pair_zero_right]
+    · by_cases hb : b = d
+      · subst b
+        rcases hj with hj | hj
+        · subst j
+          have hn : o ≠ i1 := by decide
+          rw [ffDRPRegisterPacket,ffDRPRegisterContrast,omegaHaarCompletion_pair_add_left]
+          simp only [omegaHaarCompletion_pair_difference_right,(reg_mode_gram p g d).1,
+              (reg_mode_gram p g d).2 _ _ hn,(reg_mode_gram p g d).2 _ _ (Ne.symm hn),
+              neg_zero,add_zero,zero_add,add_neg_cancel]
+        · have h₀ := TreeN.lt_of_lt_of_le (TreeN.lt_succ_self o) (TreeN.le_of_lt hj)
+          have hd := TreeN.lt_of_lt_of_le hj (TreeN.le_of_lt (TreeN.lt_succ_self j))
+          have h₀d := TreeN.lt_of_lt_of_le h₀ (TreeN.le_of_lt (TreeN.lt_succ_self j))
+          have hn {i k : TreeN} (ht : TreeN.PathLT i k) : i ≠ k := fun he => TreeN.lt_irrefl _ (he ▸ ht)
+          simp only [ffDRPRegisterPacket,ffDRPRegisterContrast,omegaHaarCompletion_pair_add_left,
+              omegaHaarCompletion_pair_difference_right,(reg_mode_gram p g d).2 _ _ (hn h₀),
+              (reg_mode_gram p g d).2 _ _ (hn hj),(reg_mode_gram p g d).2 _ _ (hn h₀d),
+              (reg_mode_gram p g d).2 _ _ (hn hd),neg_zero,add_zero]
+      · rw [← reg_packet_fixed p g b o,omegaHaarCompletion_reminimize_selfAdjoint,
+            ff_drp_register_contrast_cut,ite_eq_right hb,omegaHaarCompletion_pair_zero_right]
+
+theorem ff_drp_register_contrast_retains (p : N) (g : FFLateralSite) (h : g.arity = o)
+    (f : TreeN) (b : Bool) (j : TreeN) (hj : j = o ∨ TreeN.PathLT i1 j) :
+    ffDRPProtectedRound p g f (ffDRPRegisterContrast p g b j) =
+        ffDRPRegisterContrast p g b (s (s j)) := by
+    unfold ffDRPProtectedRound ffDRPWriteRegisters
+    rw [reg_contrast_dark_writer p g h false b j hj,reg_contrast_dark_writer p g h true b j hj]
+    unfold ffDRPRegisterContrast
+    simp only [reg_advance_difference,reg_advance_mode p g h]
+
+theorem ff_drp_register_precursor_iterate (p : N) (g : FFLateralSite) (h : g.arity = o)
+    (f : TreeN) (b : Bool) (n : TreeN) :
+    cnnaMemory_iter p (ffDRPProtectedRound p g f) (s n) (ffDRPRegisterPrecursor p g b) =
+        ffDRPRegisterContrast p g b (ffDRPProtectedAge n) := by
+    have ha (k : TreeN) : ffDRPProtectedAge k = o ∨ TreeN.PathLT i1 (ffDRPProtectedAge k) := by
+        cases k with
+        | nil => exact Or.inl rfl
+        | cons a k =>
+            change _ ∨ TreeN.PathLT i1 (s (s (ffDRPProtectedAge k)))
+            exact Or.inr (TreeN.lt_of_succ_le (TreeN.succ_le_of_lt (TreeN.lt_succ_of_le
+                (TreeN.succ_le_of_lt (TreeN.lt_succ_of_le (TreeN.zero_le (ffDRPProtectedAge k)))))))
+    induction n with
+    | nil => exact ff_drp_register_precursor_writes p g h f b
+    | cons k n ih =>
+        cases k
+        change ffDRPProtectedRound p g f
+            (cnnaMemory_iter p (ffDRPProtectedRound p g f) (s n) (ffDRPRegisterPrecursor p g b)) = _
+        rw [ih,ff_drp_register_contrast_retains p g h f b _ (ha n)]
+        rfl
+
+theorem ff_drp_register_contrast_norm (p : N) (g : FFLateralSite) (b : Bool) (j : TreeN) :
+    B p (ffDRPRegisterContrast p g b j) (ffDRPRegisterContrast p g b j) = 𝟙+𝟙 := by
+    have hn : j ≠ s j := fun h => TreeN.lt_irrefl j (by have e := TreeN.lt_succ_self j; rwa [← h] at e)
+    simp only [ffDRPRegisterContrast,omegaHaarCompletion_pair_difference_left,
+        omegaHaarCompletion_pair_difference_right,(reg_mode_gram p g b).1,
+        (reg_mode_gram p g b).2 _ _ hn,(reg_mode_gram p g b).2 _ _ (Ne.symm hn),
+        neg_zero,add_zero,zero_add,neg_neg]
+
+theorem ff_drp_register_precursor_energy_history (p : N) (g : FFLateralSite) (h : g.arity = o)
+    (f : TreeN) (b d : Bool) (n : TreeN) :
+    let y := cnnaMemory_iter p (ffDRPProtectedRound p g f) (s n) (ffDRPRegisterPrecursor p g d)
+    omegaHaarCompletion_energy p (P p (ffDRPRegisterCut g b) y) = if b = d then 𝟙+𝟙 else 𝟘 := by
+    dsimp only
+    rw [ff_drp_register_precursor_iterate p g h,ff_drp_register_contrast_cut]
+    by_cases hb : b = d
+    · rw [ite_eq_left hb,ite_eq_left hb,← omegaHaarCompletion_pair_self,
+          ff_drp_register_contrast_norm]
+    · rw [ite_eq_right hb,ite_eq_right hb,← omegaHaarCompletion_pair_self,
+          omegaHaarCompletion_pair_zero_right]
+def ffDRPRegisterLag (p : N) (g : FFLateralSite) (f : TreeN) (b : Bool) (x : H p) : R :=
+    B p (P p (ffDRPRegisterCut g b) x)
+        (ffDRPRecordAdvance p g f (P p (ffDRPRegisterCut g b) x))
+
+theorem ff_drp_register_lag_separates (p : N) (g : FFLateralSite) (h : g.arity = o)
+    (f : TreeN) (b : Bool) (i j : TreeN) :
+    ffDRPRegisterLag p g f b (ffDRPRegisterPacket p g b i) = 𝟙 ∧
+    ffDRPRegisterLag p g f b (ffDRPRegisterContrast p g b j) = -𝟙 := by
+    have hn (k : TreeN) : k ≠ s k := fun he => TreeN.lt_irrefl k (by have e := TreeN.lt_succ_self k; rwa [← he] at e)
+    have hnn (k : TreeN) : k ≠ s (s k) := fun he =>
+        TreeN.lt_irrefl k (by
+            have e := TreeN.lt_of_lt_of_le (TreeN.lt_succ_self k) (TreeN.le_of_lt (TreeN.lt_succ_self (s k)))
+            rwa [← he] at e)
+    constructor
+    · unfold ffDRPRegisterLag
+      rw [reg_packet_fixed,ff_drp_register_advance p g h]
+      simp only [ffDRPRegisterPacket,omegaHaarCompletion_pair_add_left,
+          omegaHaarCompletion_pair_add_right,(reg_mode_gram p g b).1,
+          (reg_mode_gram p g b).2 _ _ (hn i),(reg_mode_gram p g b).2 _ _ (hn (s i)),
+          (reg_mode_gram p g b).2 _ _ (hnn i),add_zero,zero_add]
+    · unfold ffDRPRegisterLag
+      rw [ff_drp_register_contrast_cut,ite_eq_left rfl]
+      simp only [ffDRPRegisterContrast,reg_advance_difference,reg_advance_mode p g h,
+          omegaHaarCompletion_pair_difference_left,omegaHaarCompletion_pair_difference_right,
+          (reg_mode_gram p g b).1,(reg_mode_gram p g b).2 _ _ (hn j),
+          (reg_mode_gram p g b).2 _ _ (hn (s j)),(reg_mode_gram p g b).2 _ _ (hnn j),
+          neg_zero,add_zero,zero_add]
+
+def ffDRPRegisterGenuine (p : N) (g : FFLateralSite) (b : Bool) : H p :=
+    if b then ffDRPBank p g o [(𝟘 : R)+𝟙,𝟘 + -𝟙] else
+        ffDRPBank p g o [(𝟙 : R)+𝟘,𝟙 + -𝟘]
+
+private theorem reg_stored_single (p : N) (g : FFLateralSite) (b : Bool) (j : TreeN) :
+    (if b then ffDRPStored p g 𝟘 𝟙 j else ffDRPStored p g 𝟙 𝟘 j) =
+        ffDRPRegisterPacket p g b j := by
+    cases b <;> simp only [Bool.false_eq_true, reduceIte, ffDRPStored,
+        omegaHaarCompletion_scale_zero,omegaHaarCompletion_scale_one,
+        omegaHaarCompletion_add_zero,omegaHaarCompletion_zero_add]
+
+theorem ff_drp_register_genuine_iterate (p : N) (g : FFLateralSite) (h : g.arity = o)
+    (f : TreeN) (b : Bool) (n : TreeN) :
+    cnnaMemory_iter p (ffDRPProtectedRound p g f) (s n) (ffDRPRegisterGenuine p g b) =
+        ffDRPRegisterPacket p g b (s (s (ffDRPProtectedAge n))) := by
+    rw [← reg_stored_single p g b]
+    cases b
+    · exact ff_drp_protected_iterate p g h f 𝟙 𝟘 n
+    · exact ff_drp_protected_iterate p g h f 𝟘 𝟙 n
+
+theorem ff_drp_register_same_energy_different_lag (p : N) (g : FFLateralSite) (h : g.arity = o)
+    (f : TreeN) (b d : Bool) (n : TreeN) :
+    let x := cnnaMemory_iter p (ffDRPProtectedRound p g f) (s n) (ffDRPRegisterGenuine p g d)
+    let y := cnnaMemory_iter p (ffDRPProtectedRound p g f) (s n) (ffDRPRegisterPrecursor p g d)
+    omegaHaarCompletion_energy p (P p (ffDRPRegisterCut g b) x) =
+        omegaHaarCompletion_energy p (P p (ffDRPRegisterCut g b) y) ∧
+    ffDRPRegisterLag p g f d x = 𝟙 ∧ ffDRPRegisterLag p g f d y = -𝟙 := by
+    dsimp only
+    constructor
+    · rw [ff_drp_register_precursor_energy_history p g h,
+          ff_drp_register_genuine_iterate p g h]
+      by_cases he : b = d
+      · subst b
+        rw [ite_eq_left rfl,reg_packet_fixed,← omegaHaarCompletion_pair_self,reg_packet_norm]
+      · rw [ite_eq_right he]
+        unfold ffDRPRegisterPacket
+        rw [omegaHaarCompletion_reminimize_add,reg_mode_cross p g b d he,reg_mode_cross p g b d he,
+            omegaHaarCompletion_zero_add,← omegaHaarCompletion_pair_self,omegaHaarCompletion_pair_zero_right]
+    · rw [ff_drp_register_genuine_iterate p g h,ff_drp_register_precursor_iterate p g h]
+      exact ff_drp_register_lag_separates p g h f d _ _
+
+theorem ff_drp_register_genuine_dark (p : N) (g : FFLateralSite) (h : g.arity = o)
+    (b d : Bool) : P p (ffDRPRegisterCut g b) (ffDRPRegisterGenuine p g d) = Z p := by
+    have hh (j : TreeN) : P p (ffDRPRegisterCut g b) (X p g j) = Z p := by
+        have hfix : P p (ffPhaseOutput g) (X p g j) = X p g j :=
+            ff_buffer_read_same p g.node g.arity g.out j
+        have hd : P p (ffDRPRegisterCut g b) (P p (ffPhaseOutput g) (X p g j)) = Z p := by
+            apply omegaHaarCompletion_reminimize_disjoint_zero
+            apply r188SeparatedCones_disjoint
+            cases b
+            · exact omega_distinct_child_cones o g.node _ _ (Ne.symm (reg_ne_out g h reg2 (reg_index_ge g false)))
+            · exact omega_distinct_child_cones o g.node _ _ (Ne.symm (reg_ne_out g h reg4 (reg_index_ge g true)))
+        rwa [hfix] at hd
+    cases d <;> simp only [ffDRPRegisterGenuine,Bool.false_eq_true,reduceIte,ffDRPBank,
+        omegaHaarCompletion_reminimize_add,omegaHaarCompletion_reminimize_scale,hh,
+        omegaHaarCompletion_scale_zeroVector,omegaHaarCompletion_zero_add,
+        omegaHaarCompletion_reminimize_zero]
+
+theorem ff_drp_register_all_energy_histories_match (p : N) (g : FFLateralSite) (h : g.arity = o)
+    (f : TreeN) (b d : Bool) (n : TreeN) :
+    let E := fun x => omegaHaarCompletion_energy p (P p (ffDRPRegisterCut g b)
+        (cnnaMemory_iter p (ffDRPProtectedRound p g f) n x))
+    E (ffDRPRegisterGenuine p g d) = E (ffDRPRegisterPrecursor p g d) := by
+    cases n with
+    | nil =>
+        change omegaHaarCompletion_energy p (P p (ffDRPRegisterCut g b) (ffDRPRegisterGenuine p g d)) =
+            omegaHaarCompletion_energy p (P p (ffDRPRegisterCut g b) (ffDRPRegisterPrecursor p g d))
+        rw [ff_drp_register_genuine_dark p g h,(ff_drp_register_precursor_dark p g h f b d).1]
+    | cons k n =>
+        cases k
+        exact (ff_drp_register_same_energy_different_lag p g h f b d n).1
+
+private theorem reg_writer_add (p : N) (g : FFLateralSite) (x y : H p) :
+    ffDRPWriteRegisters p g (A p x y) = A p (ffDRPWriteRegisters p g x) (ffDRPWriteRegisters p g y) := by
+    unfold ffDRPWriteRegisters
+    rw [reg_swap_add,reg_swap_add]
+
+private theorem reg_advance_zero (p : N) (g : FFLateralSite) (f : TreeN) :
+    ffDRPRecordAdvance p g f (Z p) = Z p := by
+    have hh := reg_advance_scale p g f 𝟘 (Z p)
+    simpa only [omegaHaarCompletion_scale_zero] using hh
+
+private theorem reg_writer_zero (p : N) (g : FFLateralSite) :
+    ffDRPWriteRegisters p g (Z p) = Z p := by
+    unfold ffDRPWriteRegisters
+    rw [reg_swap_dark p _ _ _ (omegaHaarCompletion_pair_zero_right p _) (omegaHaarCompletion_pair_zero_right p _),
+        reg_swap_dark p _ _ _ (omegaHaarCompletion_pair_zero_right p _) (omegaHaarCompletion_pair_zero_right p _)]
+
+private theorem reg_advance_in_succ (p : N) (g : FFLateralSite) (h : g.arity = o)
+    (f : TreeN) (b : Bool) (k : TreeN) :
+    ffDRPRecordAdvance p g f (ffDRPRegisterInMode p g b (s k)) = ffDRPRegisterInMode p g b k := by
+    let r := ffDRPRegisterSite g
+    unfold ffDRPRecordAdvance
+    rw [ff_drp_original_step_fixes_register_arm p g h f (reg_in_child b) (reg_in_ge b)
+        _ (reg_in_mode_fixed p g b (s k))]
+    cases b
+    · have ho := ff_lateral_other_cut_fixed p r.second false r.first.inlet r.inOut r.inIn (Y p r.first k)
+      change ffLateralLimit p r.second false (P p (ffBufferRead g.node i4 reg3) (Y p r.first k)) =
+          P p (ffBufferRead g.node i4 reg3) (Y p r.first k) at ho
+      rw [show P p (ffBufferRead g.node i4 reg3) (Y p r.first k) = Y p r.first k from
+          ff_buffer_read_same p g.node i4 reg3 k] at ho
+      change ffLateralLimit p r.second false (ffLateralLimit p r.first false (Y p r.first (s k))) = Y p r.first k
+      rw [(ff_lateral_limit_arrows p r.first k).2.2.1]
+      exact ho
+    · have ho := ff_lateral_other_cut_fixed p r.first false r.secondIn (Ne.symm r.outIn) (Ne.symm r.inIn)
+          (Y p r.second (s k))
+      change ffLateralLimit p r.first false (P p (ffBufferRead g.node i4 reg5) (Y p r.second (s k))) =
+          P p (ffBufferRead g.node i4 reg5) (Y p r.second (s k)) at ho
+      rw [show P p (ffBufferRead g.node i4 reg5) (Y p r.second (s k)) = Y p r.second (s k) from
+          ff_buffer_read_same p g.node i4 reg5 (s k)] at ho
+      change ffLateralLimit p r.second false (ffLateralLimit p r.first false (Y p r.second (s k))) = Y p r.second k
+      rw [ho]
+      exact (ff_lateral_limit_arrows p r.second k).2.2.1
+
+def ffDRPInPair (p : N) (g : FFLateralSite) (b : Bool) (j : TreeN) : H p :=
+    A p (ffDRPRegisterInMode p g b (s j)) (ffDRPRegisterInMode p g b j)
+
+private theorem reg_writer_in_mode (p : N) (g : FFLateralSite) (h : g.arity = o) (b : Bool) (k : TreeN) :
+    ffDRPWriteRegisters p g (ffDRPRegisterInMode p g b k) = ffDRPRegisterInMode p g b k := by
+    have hh (d : Bool) :
+        ffDRPNormTwoSwap p (ffDRPPacket p g o d) (ffDRPRegisterPacket p g d o)
+            (ffDRPRegisterInMode p g b k) = ffDRPRegisterInMode p g b k := by
+        apply reg_swap_dark
+        · rw [← reg_source_fixed p g d o,omegaHaarCompletion_reminimize_selfAdjoint,
+              (reg_arm_source_dark p g h (reg_in_child b) (reg_in_ge b)
+                _ (reg_in_mode_fixed p g b k)).1,omegaHaarCompletion_pair_zero_right]
+        · rw [← reg_packet_fixed p g d o,omegaHaarCompletion_reminimize_selfAdjoint,
+              reg_in_cross,omegaHaarCompletion_pair_zero_right]
+    unfold ffDRPWriteRegisters
+    rw [hh,hh]
+
+theorem ff_drp_in_pair_advance (p : N) (g : FFLateralSite) (h : g.arity = o)
+    (f : TreeN) (b : Bool) (j : TreeN) :
+    ffDRPProtectedRound p g f (ffDRPInPair p g b (s (s j))) = ffDRPInPair p g b j := by
+    unfold ffDRPProtectedRound ffDRPInPair
+    simp only [reg_writer_add,reg_writer_in_mode p g h,reg_advance_add,reg_advance_in_succ p g h]
+
+theorem ff_drp_in_pair_arrival (p : N) (g : FFLateralSite) (h : g.arity = o)
+    (f : TreeN) (b : Bool) :
+    ffDRPProtectedRound p g f (ffDRPInPair p g b o) = ffDRPRegisterPacket p g b o := by
+    unfold ffDRPProtectedRound ffDRPInPair ffDRPRegisterPacket
+    simp only [reg_writer_add,reg_writer_in_mode p g h,reg_advance_add,
+        reg_advance_in_succ p g h,(reg_advance_in p g h f b).1,reg_advance_mode p g h]
+
+private theorem reg_swap_right (p : N) (u v : H p) (hv : B p v v = 𝟙+𝟙) (huv : B p u v = 𝟘) :
+    ffDRPNormTwoSwap p u v v = u := by
+    unfold ffDRPNormTwoSwap
+    rw [omegaHaarCompletion_pair_difference_left,huv,hv,zero_add,mul_neg,reg_half_two]
+    apply omegaHaarCompletion_pair_ext p
+    intro z
+    simp only [omegaHaarCompletion_pair_difference_right,omegaHaarCompletion_pair_scale_right,
+        neg_mul,one_mul,neg_neg,add_comm,neg_add,← add_assoc]
+    rw [add_assoc,add_neg_cancel,add_zero]
+
+theorem ff_drp_writer_returns_front (p : N) (g : FFLateralSite) (h : g.arity = o) (b : Bool) :
+    ffDRPWriteRegisters p g (ffDRPRegisterPacket p g b o) = ffDRPPacket p g o b := by
+    unfold ffDRPWriteRegisters
+    cases b
+    · rw [reg_swap_right p _ _ (reg_packet_norm p g false o) (reg_source_packet_orth p g h false false o o),
+          reg_swap_dark p _ _ _ (by rw [ff_drp_packet_gram,ite_eq_right (by decide : true ≠ false)])
+            (by rw [omegaHaarCompletion_pair_comm,reg_source_packet_orth p g h])]
+    · rw [reg_swap_dark p _ _ _ (reg_source_packet_orth p g h false true o o)
+            (reg_packet_orth p g false true (by decide) o o),
+          reg_swap_right p _ _ (reg_packet_norm p g true o) (reg_source_packet_orth p g h true true o o)]
+
+private theorem reg_pair_bank_fixed (p : N) (g : FFLateralSite) (h : g.arity = o)
+    (x : H p) (hx : P p (ffPhaseOutput g) x = x) :
+    ffPairedLateralStep p (ffDRPRegisterSite g) x = x := by
+    have hh (b : Bool) : ffLateralLimit p (ffDRPRegisterLane g b) false x = x := by
+        apply ff_lateral_limit_off_bank
+        intro k
+        constructor
+        · change B p (X p (ffDRPRegisterLane g b) k) x = 𝟘
+          rw [← hx,← omegaHaarCompletion_reminimize_selfAdjoint]
+          change B p (P p (ffPhaseOutput g) (ffDRPRegisterMode p g b k)) x = 𝟘
+          rw [(reg_mode_source_dark p g h b k).1,omegaHaarCompletion_pair_zero_left]
+        · rw [← hx,← omegaHaarCompletion_reminimize_selfAdjoint]
+          change B p (P p (ffPhaseOutput g) (ffDRPRegisterInMode p g b k)) x = 𝟘
+          rw [(reg_arm_source_dark p g h (reg_in_child b) (reg_in_ge b)
+                _ (reg_in_mode_fixed p g b k)).1,omegaHaarCompletion_pair_zero_left]
+    unfold ffPairedLateralStep
+    exact (congrArg (ffLateralLimit p (ffDRPRegisterSite g).second false) (hh false)).trans (hh true)
+
+private theorem reg_advance_bank_packet (p : N) (g : FFLateralSite) (h : g.arity = o)
+    (f : TreeN) (hf : TreeN.PathLE g.arity f) (b : Bool) (j : TreeN) :
+    ffDRPRecordAdvance p g f (ffDRPPacket p g j b) = ffDRPPacket p g (s j) b := by
+    unfold ffDRPRecordAdvance
+    rw [ff_drp_packet_passes_actual_cell p g f j hf b]
+    exact reg_pair_bank_fixed p g h _ (reg_source_fixed p g b (s j))
+
+theorem ff_drp_front_return_round (p : N) (g : FFLateralSite) (h : g.arity = o)
+    (f : TreeN) (hf : TreeN.PathLE g.arity f) (b : Bool) :
+    ffDRPProtectedRound p g f (ffDRPRegisterPacket p g b o) = ffDRPPacket p g i2 b := by
+    unfold ffDRPProtectedRound
+    rw [ff_drp_writer_returns_front p g h,reg_advance_bank_packet p g h f hf,reg_advance_bank_packet p g h f hf]
+
+private theorem reg_writer_old_bank (p : N) (g : FFLateralSite) (h : g.arity = o) (b : Bool) (j : TreeN) :
+    ffDRPWriteRegisters p g (ffDRPPacket p g (s (s j)) b) = ffDRPPacket p g (s (s j)) b := by
+    have hh (d : Bool) :
+        ffDRPNormTwoSwap p (ffDRPPacket p g o d) (ffDRPRegisterPacket p g d o)
+            (ffDRPPacket p g (s (s j)) b) = ffDRPPacket p g (s (s j)) b := by
+        apply reg_swap_dark
+        · apply ff_drp_packets_disjoint
+          exact TreeN.lt_succ_of_le (TreeN.succ_le_of_lt (TreeN.lt_succ_of_le
+              (TreeN.succ_le_of_lt (TreeN.lt_succ_of_le (TreeN.zero_le j)))))
+        · rw [omegaHaarCompletion_pair_comm,reg_source_packet_orth p g h]
+    unfold ffDRPWriteRegisters
+    rw [hh,hh]
+
+theorem ff_drp_old_bank_passes_round (p : N) (g : FFLateralSite) (h : g.arity = o)
+    (f : TreeN) (hf : TreeN.PathLE g.arity f) (b : Bool) (j : TreeN) :
+    ffDRPProtectedRound p g f (ffDRPPacket p g (s (s j)) b) =
+        ffDRPPacket p g (s (s (s (s j)))) b := by
+    unfold ffDRPProtectedRound
+    rw [reg_writer_old_bank p g h,reg_advance_bank_packet p g h f hf,reg_advance_bank_packet p g h f hf]
+
+def ffDRPInBurst (p : N) (g : FFLateralSite) (b : Bool) (j : TreeN) : Nat → H p
+    | 0 => Z p
+    | n+1 => A p (ffDRPInPair p g b j) (ffDRPInBurst p g b (s (s j)) n)
+
+private theorem reg_round_zero (p : N) (g : FFLateralSite) (f : TreeN) :
+    ffDRPProtectedRound p g f (Z p) = Z p := by
+    unfold ffDRPProtectedRound
+    rw [reg_writer_zero,reg_advance_zero,reg_advance_zero]
+
+private theorem reg_burst_back (p : N) (g : FFLateralSite) (h : g.arity = o)
+    (f : TreeN) (b : Bool) (j : TreeN) (n : Nat) :
+    ffDRPProtectedRound p g f (ffDRPInBurst p g b (s (s j)) n) =
+        ffDRPInBurst p g b j n := by
+    induction n generalizing j with
+    | zero => exact reg_round_zero p g f
+    | succ n ih =>
+        rw [ffDRPInBurst,ffDRPInBurst,ff_drp_protected_round_add,
+            ff_drp_in_pair_advance p g h,ih]
+
+theorem ff_drp_burst_admits_one (p : N) (g : FFLateralSite) (h : g.arity = o)
+    (f : TreeN) (b : Bool) (n : Nat) :
+    ffDRPProtectedRound p g f (ffDRPInBurst p g b o (n+1)) =
+        A p (ffDRPRegisterPacket p g b o) (ffDRPInBurst p g b o n) := by
+    rw [ffDRPInBurst,ff_drp_protected_round_add,ff_drp_in_pair_arrival p g h,reg_burst_back p g h]
+
+theorem ff_drp_burst_register_dark (p : N) (g : FFLateralSite) (b d : Bool) (j : TreeN) (n : Nat) :
+    P p (ffDRPRegisterCut g d) (ffDRPInBurst p g b j n) = Z p := by
+    induction n generalizing j with
+    | zero => exact omegaHaarCompletion_reminimize_zero p _
+    | succ n ih =>
+        rw [ffDRPInBurst,omegaHaarCompletion_reminimize_add,ih,ffDRPInPair,
+            omegaHaarCompletion_reminimize_add,reg_in_cross,reg_in_cross,omegaHaarCompletion_zero_add,
+            omegaHaarCompletion_zero_add]
+
+inductive FFDRPSpent (p : N) (g : FFLateralSite) (b : Bool) : H p → Prop where
+    | zero : FFDRPSpent p g b (Z p)
+    | packet (j : TreeN) : FFDRPSpent p g b (ffDRPPacket p g (s (s j)) b)
+    | add {x y : H p} : FFDRPSpent p g b x → FFDRPSpent p g b y → FFDRPSpent p g b (A p x y)
+
+private theorem reg_spent_invariant (p : N) (g : FFLateralSite) (h : g.arity = o)
+    (f : TreeN) (hf : TreeN.PathLE g.arity f) (b : Bool) {x : H p}
+    (hx : FFDRPSpent p g b x) : FFDRPSpent p g b (ffDRPProtectedRound p g f x) := by
+    induction hx with
+    | zero => rw [reg_round_zero]; exact FFDRPSpent.zero
+    | packet j =>
+        rw [ff_drp_old_bank_passes_round p g h f hf]
+        exact FFDRPSpent.packet (s (s j))
+    | add hx hy ihx ihy => rw [ff_drp_protected_round_add]; exact FFDRPSpent.add ihx ihy
+
+private theorem reg_spent_dark (p : N) (g : FFLateralSite) (h : g.arity = o) (b d : Bool)
+    {x : H p} (hx : FFDRPSpent p g b x) :
+    P p (ffDRPRegisterCut g d) x = Z p := by
+    induction hx with
+    | zero => exact omegaHaarCompletion_reminimize_zero p _
+    | packet j =>
+        rw [← reg_source_fixed p g b (s (s j))]
+        apply omegaHaarCompletion_reminimize_disjoint_zero
+        apply r188SeparatedCones_disjoint
+        cases d
+        · exact omega_distinct_child_cones o g.node _ _ (Ne.symm (reg_ne_out g h reg2 (reg_index_ge g false)))
+        · exact omega_distinct_child_cones o g.node _ _ (Ne.symm (reg_ne_out g h reg4 (reg_index_ge g true)))
+    | add hx hy ihx ihy =>
+        rw [omegaHaarCompletion_reminimize_add,ihx,ihy,omegaHaarCompletion_zero_add]
+
+def ffDRPProtectedRounds (p : N) (g : FFLateralSite) (f : TreeN) (x : H p) : Nat → H p
+    | 0 => x
+    | n+1 => ffDRPProtectedRound p g f (ffDRPProtectedRounds p g f x n)
+
+theorem ff_drp_burst_normal_form (p : N) (g : FFLateralSite) (h : g.arity = o)
+    (f : TreeN) (hf : TreeN.PathLE g.arity f) (b : Bool) (k n : Nat) :
+    ∃ r : H p, FFDRPSpent p g b r ∧
+        ffDRPProtectedRounds p g f (ffDRPInBurst p g b o (k+1+n)) (k+1) =
+            A p (ffDRPRegisterPacket p g b o) (A p (ffDRPInBurst p g b o n) r) := by
+    induction k generalizing n with
+    | zero =>
+        refine ⟨Z p,FFDRPSpent.zero,?_⟩
+        rw [show 0+1+n = n+1 by omega,ffDRPProtectedRounds,ffDRPProtectedRounds,
+            ff_drp_burst_admits_one p g h,omegaHaarCompletion_add_zero]
+    | succ k ih =>
+        obtain ⟨r, hr, he⟩ := ih (n+1)
+        refine ⟨A p (ffDRPPacket p g i2 b) (ffDRPProtectedRound p g f r),
+            FFDRPSpent.add (FFDRPSpent.packet o) (reg_spent_invariant p g h f hf b hr),?_⟩
+        rw [show k+1+1+n = k+1+(n+1) by omega,ffDRPProtectedRounds,he,
+            ff_drp_protected_round_add,ff_drp_protected_round_add,
+            ff_drp_front_return_round p g h f hf,ff_drp_burst_admits_one p g h]
+        apply omegaHaarCompletion_pair_ext p
+        intro z
+        simp only [omegaHaarCompletion_pair_add_right,add_assoc,add_left_comm]
+
+theorem ff_drp_burst_cut_history (p : N) (g : FFLateralSite) (h : g.arity = o)
+    (f : TreeN) (hf : TreeN.PathLE g.arity f) (b d : Bool) (k n : Nat) :
+    P p (ffDRPRegisterCut g d)
+        (ffDRPProtectedRounds p g f (ffDRPInBurst p g b o (k+1+n)) (k+1)) =
+        if d = b then ffDRPRegisterPacket p g b o else Z p := by
+    obtain ⟨r,hr,he⟩ := ff_drp_burst_normal_form p g h f hf b k n
+    rw [he,omegaHaarCompletion_reminimize_add,omegaHaarCompletion_reminimize_add,
+        ff_drp_burst_register_dark,reg_spent_dark p g h b d hr,
+        omegaHaarCompletion_zero_add,omegaHaarCompletion_add_zero]
+    by_cases hd : d = b
+    · subst d
+      rw [ite_eq_left rfl,reg_packet_fixed]
+    · rw [ite_eq_right hd]
+      unfold ffDRPRegisterPacket
+      rw [omegaHaarCompletion_reminimize_add,reg_mode_cross p g d b hd,reg_mode_cross p g d b hd,
+          omegaHaarCompletion_zero_add]
+
+theorem ff_drp_burst_positive_lag (p : N) (g : FFLateralSite) (h : g.arity = o)
+    (f : TreeN) (hf : TreeN.PathLE g.arity f) (b : Bool) (k n : Nat) :
+    let x := ffDRPProtectedRounds p g f (ffDRPInBurst p g b o (k+1+n)) (k+1)
+    omegaHaarCompletion_energy p (P p (ffDRPRegisterCut g b) x) = 𝟙+𝟙 ∧
+    ffDRPRegisterLag p g f b x = 𝟙 := by
+    dsimp only
+    have hc := ff_drp_burst_cut_history p g h f hf b b k n
+    rw [ite_eq_left rfl] at hc
+    constructor
+    · rw [hc,← omegaHaarCompletion_pair_self,reg_packet_norm]
+    · unfold ffDRPRegisterLag
+      rw [hc,← reg_packet_fixed p g b o]
+      exact (ff_drp_register_lag_separates p g h f b o o).1
+
+theorem ff_drp_burst_original_cuts_dark (p : N) (g : FFLateralSite) (h : g.arity = o)
+    (f : TreeN) (b : Bool) (j : TreeN) (n : Nat) :
+    let x := ffDRPInBurst p g b j n
+    P p (ffPhaseOutput g) x = Z p ∧
+    P p (ffBufferRead g.node g.arity g.inlet) x = Z p ∧
+    P p (ffRecordForeign g f) x = Z p := by
+    have hh (k : TreeN) := reg_arm_source_dark p g h (reg_in_child b) (reg_in_ge b)
+        _ (reg_in_mode_fixed p g b k)
+    have hf (k : TreeN) := reg_arm_foreign_dark p g h f (reg_in_child b) (reg_in_ge b)
+        _ (reg_in_mode_fixed p g b k)
+    induction n generalizing j with
+    | zero =>
+        exact ⟨omegaHaarCompletion_reminimize_zero p _,omegaHaarCompletion_reminimize_zero p _,
+            omegaHaarCompletion_reminimize_zero p _⟩
+    | succ n ih =>
+        dsimp only
+        obtain ⟨ha,hb,hc⟩ := ih (s (s j))
+        simp only [ffDRPInBurst,ffDRPInPair,omegaHaarCompletion_reminimize_add,
+            ha,hb,hc,(hh j).1,(hh (s j)).1,(hh j).2,(hh (s j)).2,hf,
+            omegaHaarCompletion_zero_add,and_self]
+
+private theorem reg_in_gram (p : N) (g : FFLateralSite) (b : Bool) :
+    ffCycleGram p (ffDRPRegisterInMode p g b) :=
+    ff_buffer_arm_gram p (ffDRPRegisterLane g b).node (ffDRPRegisterLane g b).arity (ffDRPRegisterLane g b).inlet
+
+private theorem reg_lt_ne {i j : TreeN} (h : TreeN.PathLT i j) : i ≠ j :=
+    fun he => TreeN.lt_irrefl _ (he ▸ h)
+
+private theorem reg_pair_in_norm (p : N) (g : FFLateralSite) (b : Bool) (j : TreeN) :
+    B p (ffDRPInPair p g b j) (ffDRPInPair p g b j) = 𝟙+𝟙 := by
+    have hn := reg_lt_ne (TreeN.lt_succ_self j)
+    simp only [ffDRPInPair,omegaHaarCompletion_pair_add_left,omegaHaarCompletion_pair_add_right,
+        (reg_in_gram p g b).1,(reg_in_gram p g b).2 _ _ hn,
+        (reg_in_gram p g b).2 _ _ (Ne.symm hn),add_zero,zero_add]
+
+private theorem reg_early_in_orthogonal (p : N) (g : FFLateralSite) (b : Bool)
+    (k j : TreeN) (h : TreeN.PathLT k j) (n : Nat) :
+    B p (ffDRPRegisterInMode p g b k) (ffDRPInBurst p g b j n) = 𝟘 := by
+    induction n generalizing j with
+    | zero => exact omegaHaarCompletion_pair_zero_right p _
+    | succ n ih =>
+        have h₁ := TreeN.lt_of_lt_of_le h (TreeN.le_of_lt (TreeN.lt_succ_self j))
+        have h₂ := TreeN.lt_of_lt_of_le h₁ (TreeN.le_of_lt (TreeN.lt_succ_self (s j)))
+        rw [ffDRPInBurst,omegaHaarCompletion_pair_add_right,ih (s (s j)) h₂,ffDRPInPair,
+            omegaHaarCompletion_pair_add_right,(reg_in_gram p g b).2 _ _ (reg_lt_ne h₁),
+            (reg_in_gram p g b).2 _ _ (reg_lt_ne h),add_zero,add_zero]
+
+def ffDRPBurstBudget : Nat → R
+    | 0 => 𝟘
+    | n+1 => (𝟙+𝟙) + ffDRPBurstBudget n
+
+theorem ff_drp_burst_budget (p : N) (g : FFLateralSite) (b : Bool) (j : TreeN) (n : Nat) :
+    omegaHaarCompletion_energy p (ffDRPInBurst p g b j n) = ffDRPBurstBudget n := by
+    induction n generalizing j with
+    | zero =>
+        rw [ffDRPInBurst,ffDRPBurstBudget,← omegaHaarCompletion_pair_self,omegaHaarCompletion_pair_zero_right]
+    | succ n ih =>
+        have hz : B p (ffDRPInPair p g b j) (ffDRPInBurst p g b (s (s j)) n) = 𝟘 := by
+            rw [ffDRPInPair,omegaHaarCompletion_pair_add_left,
+                reg_early_in_orthogonal p g b (s j) _ (TreeN.lt_succ_self _) n,
+                reg_early_in_orthogonal p g b j _ (TreeN.lt_of_lt_of_le (TreeN.lt_succ_self j)
+                    (TreeN.le_of_lt (TreeN.lt_succ_self (s j)))) n,add_zero]
+        rw [ffDRPInBurst,ffDRPBurstBudget,← omegaHaarCompletion_pair_self,omegaHaarCompletion_pair_add_left,
+            omegaHaarCompletion_pair_add_right,omegaHaarCompletion_pair_add_right,reg_pair_in_norm,hz,
+            omegaHaarCompletion_pair_comm p (ffDRPInBurst p g b (s (s j)) n) (ffDRPInPair p g b j),hz,
+            add_zero,zero_add,omegaHaarCompletion_pair_self,ih]
+
+theorem ff_drp_burst_exhausted (p : N) (g : FFLateralSite) (h : g.arity = o)
+    (f : TreeN) (hf : TreeN.PathLE g.arity f) (b : Bool) (k : Nat) :
+    FFDRPSpent p g b (ffDRPProtectedRounds p g f (ffDRPInBurst p g b o (k+1)) (k+2)) := by
+    obtain ⟨r,hr,he⟩ := ff_drp_burst_normal_form p g h f hf b k 0
+    rw [Nat.add_zero,ffDRPInBurst,omegaHaarCompletion_zero_add] at he
+    rw [ffDRPProtectedRounds,he,ff_drp_protected_round_add,ff_drp_front_return_round p g h f hf]
+    exact FFDRPSpent.add (FFDRPSpent.packet o) (reg_spent_invariant p g h f hf b hr)
+
+theorem ff_drp_burst_dark_forever_after (p : N) (g : FFLateralSite) (h : g.arity = o)
+    (f : TreeN) (hf : TreeN.PathLE g.arity f) (b d : Bool) (k n : Nat) :
+    P p (ffDRPRegisterCut g d) (ffDRPProtectedRounds p g f (ffDRPInBurst p g b o (k+1)) (k+2+n)) = Z p := by
+    apply reg_spent_dark p g h b d
+    induction n with
+    | zero => exact ff_drp_burst_exhausted p g h f hf b k
+    | succ n ih =>
+        rw [show k+2+(n+1) = (k+2+n)+1 by omega,ffDRPProtectedRounds]
+        exact reg_spent_invariant p g h f hf b ih
+
+private theorem reg_round_genuine_packet (p : N) (g : FFLateralSite) (h : g.arity = o)
+    (f : TreeN) (b : Bool) (j : TreeN) :
+    ffDRPProtectedRound p g f (ffDRPRegisterPacket p g b (s (s j))) =
+        ffDRPRegisterPacket p g b (s (s (s (s j)))) := by
+    have hh (d : Bool) :
+        ffDRPNormTwoSwap p (ffDRPPacket p g o d) (ffDRPRegisterPacket p g d o)
+            (ffDRPRegisterPacket p g b (s (s j))) = ffDRPRegisterPacket p g b (s (s j)) :=
+        reg_swap_dark p _ _ _ (reg_source_packet_orth p g h d b o (s (s j))) (reg_packet_delayed_orth p g d b j)
+    unfold ffDRPProtectedRound ffDRPWriteRegisters
+    rw [hh,hh,ff_drp_register_advance p g h,ff_drp_register_advance p g h]
+
+private def reg_nat_age : Nat → TreeN
+    | 0 => o
+    | n+1 => s (s (reg_nat_age n))
+
+theorem ff_drp_genuine_rounds_normal (p : N) (g : FFLateralSite) (h : g.arity = o)
+    (f : TreeN) (b : Bool) (k : Nat) :
+    ffDRPProtectedRounds p g f (ffDRPRegisterGenuine p g b) (k+1) =
+        ffDRPRegisterPacket p g b (s (s (reg_nat_age k))) := by
+    induction k with
+    | zero => exact ff_drp_register_genuine_iterate p g h f b o
+    | succ k ih =>
+        rw [ffDRPProtectedRounds,ih,reg_round_genuine_packet p g h]
+        rfl
+
+theorem ff_drp_burst_mimics_energy_and_lag (p : N) (g : FFLateralSite) (h : g.arity = o)
+    (f : TreeN) (hf : TreeN.PathLE g.arity f) (b d : Bool) (k n : Nat) :
+    let x := ffDRPProtectedRounds p g f (ffDRPRegisterGenuine p g b) (k+1)
+    let y := ffDRPProtectedRounds p g f (ffDRPInBurst p g b o (k+1+n)) (k+1)
+    omegaHaarCompletion_energy p (P p (ffDRPRegisterCut g d) x) =
+        omegaHaarCompletion_energy p (P p (ffDRPRegisterCut g d) y) ∧
+    ffDRPRegisterLag p g f b x = ffDRPRegisterLag p g f b y := by
+    dsimp only
+    rw [ff_drp_genuine_rounds_normal p g h]
+    constructor
+    · rw [ff_drp_burst_cut_history p g h f hf]
+      by_cases he : d = b
+      · subst d
+        rw [ite_eq_left rfl,reg_packet_fixed,← omegaHaarCompletion_pair_self,
+            ← omegaHaarCompletion_pair_self,reg_packet_norm,reg_packet_norm]
+      · rw [ite_eq_right he]
+        unfold ffDRPRegisterPacket
+        rw [omegaHaarCompletion_reminimize_add,reg_mode_cross p g d b he,reg_mode_cross p g d b he,
+            omegaHaarCompletion_zero_add]
+    · rw [(ff_drp_register_lag_separates p g h f b _ o).1,
+          (ff_drp_burst_positive_lag p g h f hf b k n).2]
+
+def ffDRPRegisterContinuity (p : N) (g : FFLateralSite) (f : TreeN) (b : Bool) (x y : H p) : R :=
+    B p (ffDRPRecordAdvance p g f (ffDRPRecordAdvance p g f (P p (ffDRPRegisterCut g b) x)))
+        (P p (ffDRPRegisterCut g b) y)
+
+theorem ff_drp_burst_vs_genuine_cross_round (p : N) (g : FFLateralSite) (h : g.arity = o)
+    (f : TreeN) (hf : TreeN.PathLE g.arity f) (b : Bool) (k n : Nat) :
+    let Xr := ffDRPProtectedRounds p g f (ffDRPRegisterGenuine p g b)
+    let Yr := ffDRPProtectedRounds p g f (ffDRPInBurst p g b o (k+2+n))
+    ffDRPRegisterContinuity p g f b (Xr (k+1)) (Xr (k+2)) = 𝟙+𝟙 ∧
+    ffDRPRegisterContinuity p g f b (Yr (k+1)) (Yr (k+2)) = 𝟘 := by
+    dsimp only
+    unfold ffDRPRegisterContinuity
+    constructor
+    · rw [ff_drp_genuine_rounds_normal p g h f b k,ff_drp_genuine_rounds_normal p g h f b (k+1)]
+      change B p (ffDRPRecordAdvance p g f (ffDRPRecordAdvance p g f
+        (P p (ffDRPRegisterCut g b) (ffDRPRegisterPacket p g b (s (s (reg_nat_age k)))))))
+          (P p (ffDRPRegisterCut g b) (ffDRPRegisterPacket p g b (s (s (s (s (reg_nat_age k))))))) = 𝟙+𝟙
+      rw [reg_packet_fixed,reg_packet_fixed,ff_drp_register_advance p g h,ff_drp_register_advance p g h,reg_packet_norm]
+    · have h₁ := ff_drp_burst_cut_history p g h f hf b b k (n+1)
+      have h₂ := ff_drp_burst_cut_history p g h f hf b b (k+1) n
+      rw [ite_eq_left rfl,show k+1+(n+1) = k+2+n by omega] at h₁
+      rw [ite_eq_left rfl] at h₂
+      rw [h₁,h₂,ff_drp_register_advance p g h,ff_drp_register_advance p g h,
+          omegaHaarCompletion_pair_comm]
+      exact reg_packet_delayed_orth p g b b o
+
+theorem ff_drp_record_advance_isometry (p : N) (g : FFLateralSite) (f : TreeN) (x y : H p) :
+    B p (ffDRPRecordAdvance p g f x) (ffDRPRecordAdvance p g f y) = B p x y := by
+    unfold ffDRPRecordAdvance ffPairedLateralStep ffRecordMixedStep
+    rw [ff_lateral_limit_pair,ff_lateral_limit_pair,ff_lateral_limit_pair,
+        omegaHaarCompletion_responseStep_pair]
+
+theorem ff_drp_norm_two_swap_selfadjoint (p : N) (u v x y : H p) :
+    B p (ffDRPNormTwoSwap p u v x) y = B p x (ffDRPNormTwoSwap p u v y) := by
+    unfold ffDRPNormTwoSwap
+    rw [omegaHaarCompletion_pair_difference_left,omegaHaarCompletion_pair_difference_right,
+        omegaHaarCompletion_pair_scale_left,omegaHaarCompletion_pair_scale_right,
+        omegaHaarCompletion_pair_comm p x (D p u v),mul_assoc,mul_assoc,
+        mul_comm (B p (D p u v) x) (B p (D p u v) y)]
+
+private theorem reg_writer_kernel_pair (p : N) (g : FFLateralSite) (h : g.arity = o)
+    (b : Bool) (x : H p) :
+    B p (ffDRPRegisterPacket p g b o) (ffDRPWriteRegisters p g x) =
+        B p (ffDRPPacket p g o b) x := by
+    unfold ffDRPWriteRegisters
+    rw [← ff_drp_norm_two_swap_selfadjoint,← ff_drp_norm_two_swap_selfadjoint]
+    cases b
+    · rw [reg_swap_dark p _ _ _ (reg_source_packet_orth p g h true false o o)
+            (reg_packet_orth p g true false (by decide) o o),
+          reg_swap_right p _ _ (reg_packet_norm p g false o) (reg_source_packet_orth p g h false false o o)]
+    · rw [reg_swap_right p _ _ (reg_packet_norm p g true o) (reg_source_packet_orth p g h true true o o),
+          reg_swap_dark p _ _ _ (by rw [ff_drp_packet_gram,ite_eq_right (by decide : false ≠ true)])
+            (by rw [omegaHaarCompletion_pair_comm,reg_source_packet_orth p g h])]
+
+private theorem reg_writer_older_kernel_pair (p : N) (g : FFLateralSite) (h : g.arity = o)
+    (b : Bool) (j : TreeN) (x : H p) :
+    B p (ffDRPRegisterPacket p g b (s (s j))) (ffDRPWriteRegisters p g x) =
+        B p (ffDRPRegisterPacket p g b (s (s j))) x := by
+    have hh (d : Bool) :
+        ffDRPNormTwoSwap p (ffDRPPacket p g o d) (ffDRPRegisterPacket p g d o)
+            (ffDRPRegisterPacket p g b (s (s j))) = ffDRPRegisterPacket p g b (s (s j)) :=
+        reg_swap_dark p _ _ _ (reg_source_packet_orth p g h d b o (s (s j))) (reg_packet_delayed_orth p g d b j)
+    unfold ffDRPWriteRegisters
+    rw [← ff_drp_norm_two_swap_selfadjoint,← ff_drp_norm_two_swap_selfadjoint,hh,hh]
+
+theorem ff_drp_new_record_pullback (p : N) (g : FFLateralSite) (h : g.arity = o)
+    (f : TreeN) (b : Bool) (x : H p) :
+    B p (ffDRPRegisterPacket p g b i2) (ffDRPProtectedRound p g f x) = B p (ffDRPPacket p g o b) x := by
+    unfold ffDRPProtectedRound
+    rw [← ff_drp_register_advance p g h f b i1,← ff_drp_register_advance p g h f b o,
+        ff_drp_record_advance_isometry,ff_drp_record_advance_isometry]
+    exact reg_writer_kernel_pair p g h b x
+
+theorem ff_drp_old_record_pullback (p : N) (g : FFLateralSite) (h : g.arity = o)
+    (f : TreeN) (b : Bool) (j : TreeN) (x : H p) :
+    B p (ffDRPRegisterPacket p g b (s (s (s (s j))))) (ffDRPProtectedRound p g f x) =
+        B p (ffDRPRegisterPacket p g b (s (s j))) x := by
+    unfold ffDRPProtectedRound
+    rw [← ff_drp_register_advance p g h f b (s (s (s j))),← ff_drp_register_advance p g h f b (s (s j)),
+        ff_drp_record_advance_isometry,ff_drp_record_advance_isometry]
+    exact reg_writer_older_kernel_pair p g h b j x
+
+theorem ff_drp_record_cohort_pullback (p : N) (g : FFLateralSite) (h : g.arity = o)
+    (f : TreeN) (b : Bool) (k n : Nat) (x : H p) :
+    B p (ffDRPRegisterPacket p g b (s (s (reg_nat_age n)))) (ffDRPProtectedRounds p g f x (k+1+n)) =
+        B p (ffDRPPacket p g o b) (ffDRPProtectedRounds p g f x k) := by
+    induction n with
+    | zero =>
+        rw [Nat.add_zero,ffDRPProtectedRounds]
+        exact ff_drp_new_record_pullback p g h f b _
+    | succ n ih =>
+        rw [show k+1+(n+1) = (k+1+n)+1 by omega,ffDRPProtectedRounds]
+        change B p (ffDRPRegisterPacket p g b (s (s (s (s (reg_nat_age n))))))
+            (ffDRPProtectedRound p g f (ffDRPProtectedRounds p g f x (k+1+n))) = _
+        rw [ff_drp_old_record_pullback p g h,ih]
+
+def ffDRPCohortRead (p : N) (g : FFLateralSite) (b : Bool) (n : Nat) (x : H p) : H p :=
+    let u := ffDRPRegisterPacket p g b (s (s (reg_nat_age n)))
+    S p (ofQ (eps (K := QStar) TreeN.one) * B p u x) u
+
+theorem ff_drp_cohort_read_regional (p : N) (g : FFLateralSite) (b : Bool) (n : Nat) (x : H p) :
+    ffDRPCohortRead p g b n (P p (ffDRPRegisterCut g b) x) = ffDRPCohortRead p g b n x := by
+    unfold ffDRPCohortRead
+    dsimp only
+    rw [← omegaHaarCompletion_reminimize_selfAdjoint,reg_packet_fixed]
+
+theorem ff_drp_cohort_read_idempotent (p : N) (g : FFLateralSite) (b : Bool) (n : Nat) (x : H p) :
+    ffDRPCohortRead p g b n (ffDRPCohortRead p g b n x) = ffDRPCohortRead p g b n x := by
+    unfold ffDRPCohortRead
+    dsimp only
+    rw [omegaHaarCompletion_pair_scale_right,reg_packet_norm,mul_comm _ (𝟙+𝟙),
+        ← mul_assoc,reg_half_two,one_mul]
+
+theorem ff_drp_cohort_read_selfadjoint (p : N) (g : FFLateralSite) (b : Bool) (n : Nat) (x y : H p) :
+    B p (ffDRPCohortRead p g b n x) y = B p x (ffDRPCohortRead p g b n y) := by
+    unfold ffDRPCohortRead
+    dsimp only
+    rw [omegaHaarCompletion_pair_scale_left,omegaHaarCompletion_pair_scale_right,
+        omegaHaarCompletion_pair_comm p x _,mul_assoc,mul_assoc,
+        mul_comm (B p (ffDRPRegisterPacket p g b (s (s (reg_nat_age n)))) x)
+            (B p (ffDRPRegisterPacket p g b (s (s (reg_nat_age n)))) y)]
+
+theorem ff_drp_cohort_energy_exact (p : N) (g : FFLateralSite) (h : g.arity = o)
+    (f : TreeN) (b : Bool) (k n : Nat) (x : H p) :
+    omegaHaarCompletion_energy p (ffDRPCohortRead p g b n (ffDRPProtectedRounds p g f x (k+1+n))) =
+        omegaHaarCompletion_energy p (ffDRPSharp p g o b (ffDRPProtectedRounds p g f x k)) := by
+    unfold ffDRPCohortRead ffDRPSharp
+    dsimp only
+    rw [ff_drp_record_cohort_pullback p g h,omegaHaarCompletion_energy_scale,
+        omegaHaarCompletion_energy_scale,← omegaHaarCompletion_pair_self,← omegaHaarCompletion_pair_self,
+        reg_packet_norm,ff_drp_packet_gram,ite_eq_left rfl]
+
+theorem ff_drp_cohort_dark_without_source (p : N) (g : FFLateralSite) (h : g.arity = o)
+    (f : TreeN) (b : Bool) (k n : Nat) (x : H p)
+    (hx : P p (ffPhaseOutput g) (ffDRPProtectedRounds p g f x k) = Z p) :
+    ffDRPCohortRead p g b n (ffDRPProtectedRounds p g f x (k+1+n)) = Z p := by
+    unfold ffDRPCohortRead
+    dsimp only
+    rw [ff_drp_record_cohort_pullback p g h,← reg_source_fixed p g b o,
+        omegaHaarCompletion_reminimize_selfAdjoint,hx,omegaHaarCompletion_pair_zero_right,
+        mul_zero,omegaHaarCompletion_scale_zero]
+
+private theorem reg_age_disjoint (k n : Nat) (h : k < n) :
+    TreeN.PathLT (s (s (s (reg_nat_age k)))) (s (s (reg_nat_age n))) := by
+    induction n generalizing k with
+    | zero => omega
+    | succ n ih =>
+        by_cases he : k = n
+        · subst k
+          exact TreeN.lt_succ_self _
+        · have hh : k < n := by omega
+          change TreeN.PathLT (s (s (s (reg_nat_age k)))) (s (s (s (s (reg_nat_age n)))))
+          exact TreeN.lt_of_lt_of_le (ih k hh) (TreeN.le_trans (TreeN.le_of_lt (TreeN.lt_succ_self _))
+              (TreeN.le_of_lt (TreeN.lt_succ_self _)))
+
+theorem ff_drp_distinct_cohort_pair (p : N) (g : FFLateralSite) (b d : Bool) (k n : Nat)
+    (h : b ≠ d ∨ k ≠ n) :
+    B p (ffDRPRegisterPacket p g b (s (s (reg_nat_age k))))
+        (ffDRPRegisterPacket p g d (s (s (reg_nat_age n)))) = 𝟘 := by
+    have hh (e : Bool) (i j : TreeN) (ht : TreeN.PathLT (s i) j) :
+        B p (ffDRPRegisterPacket p g e i) (ffDRPRegisterPacket p g e j) = 𝟘 := by
+        have h₀ := TreeN.lt_of_lt_of_le (TreeN.lt_succ_self i) (TreeN.le_of_lt ht)
+        have h₁ := TreeN.lt_of_lt_of_le ht (TreeN.le_of_lt (TreeN.lt_succ_self j))
+        have h₂ := TreeN.lt_of_lt_of_le h₀ (TreeN.le_of_lt (TreeN.lt_succ_self j))
+        simp only [ffDRPRegisterPacket,omegaHaarCompletion_pair_add_left,omegaHaarCompletion_pair_add_right,
+            (reg_mode_gram p g e).2 _ _ (reg_lt_ne ht),(reg_mode_gram p g e).2 _ _ (reg_lt_ne h₀),
+            (reg_mode_gram p g e).2 _ _ (reg_lt_ne h₁),(reg_mode_gram p g e).2 _ _ (reg_lt_ne h₂),add_zero]
+    by_cases hd : b = d
+    · subst d
+      have hkn : k ≠ n := h.resolve_left (fun hn => hn rfl)
+      by_cases hl : k < n
+      · exact hh b _ _ (reg_age_disjoint k n hl)
+      · rw [omegaHaarCompletion_pair_comm]
+        exact hh b _ _ (reg_age_disjoint n k (by omega))
+    · exact reg_packet_orth p g b d hd _ _
+
+theorem ff_drp_distinct_cohorts_annihilate (p : N) (g : FFLateralSite) (b d : Bool) (k n : Nat)
+    (h : b ≠ d ∨ k ≠ n) (x : H p) :
+    ffDRPCohortRead p g b k (ffDRPCohortRead p g d n x) = Z p := by
+    unfold ffDRPCohortRead
+    dsimp only
+    rw [omegaHaarCompletion_pair_scale_right,ff_drp_distinct_cohort_pair p g b d k n h,
+        mul_zero,mul_zero,omegaHaarCompletion_scale_zero]
+
+theorem ff_drp_burst_all_written_cohorts_dark (p : N) (g : FFLateralSite) (h : g.arity = o)
+    (f : TreeN) (hf : TreeN.PathLE g.arity f) (b d : Bool) (k n j : Nat) :
+    ffDRPCohortRead p g d j
+        (ffDRPProtectedRounds p g f (ffDRPInBurst p g b o (k+1+n)) (k+1)) = Z p := by
+    have hc := ff_drp_burst_cut_history p g h f hf b d k n
+    rw [← ff_drp_cohort_read_regional, hc]
+    by_cases hd : d = b
+    · subst d
+      rw [ite_eq_left rfl]
+      have hp := reg_packet_delayed_orth p g b b (reg_nat_age j)
+      unfold ffDRPCohortRead
+      dsimp only
+      rw [omegaHaarCompletion_pair_comm,hp,mul_zero,omegaHaarCompletion_scale_zero]
+    · rw [ite_eq_right hd]
+      unfold ffDRPCohortRead
+      dsimp only
+      rw [omegaHaarCompletion_pair_zero_right,mul_zero,omegaHaarCompletion_scale_zero]
+
+local notation "EN" => omegaHaarCompletion_energy
+
+private theorem reg_swap_involutive (p : N) (u v x : H p) (hu : B p u u = 𝟙+𝟙)
+    (hv : B p v v = 𝟙+𝟙) (huv : B p u v = 𝟘) :
+    ffDRPNormTwoSwap p u v (ffDRPNormTwoSwap p u v x) = x := by
+    let d := D p u v
+    let c : R := ofQ (eps (K := QStar) TreeN.one)
+    have hvu : B p v u = 𝟘 := by rw [omegaHaarCompletion_pair_comm,huv]
+    have hdd : B p d d = (𝟙+𝟙)+(𝟙+𝟙) := by
+        dsimp only [d]
+        simp only [omegaHaarCompletion_pair_difference_left,omegaHaarCompletion_pair_difference_right,
+            hu,hv,huv,hvu,neg_zero,add_zero,zero_add,neg_neg]
+    have hcd : c * B p d d = 𝟙+𝟙 := by
+        rw [hdd,left_distrib]
+        rw [show c * (𝟙+𝟙) = 𝟙 from reg_half_two]
+    have hp : B p d (D p x (S p (c * B p d x) d)) = -B p d x := by
+        rw [omegaHaarCompletion_pair_difference_right,omegaHaarCompletion_pair_scale_right,
+            mul_comm c (B p d x),mul_assoc,hcd,left_distrib,mul_one,neg_add,← add_assoc,add_neg_cancel,zero_add]
+    change D p (D p x (S p (c * B p d x) d)) (S p (c * B p d (D p x (S p (c * B p d x) d))) d) = x
+    rw [hp,mul_neg]
+    apply omegaHaarCompletion_pair_ext p
+    intro z
+    simp only [omegaHaarCompletion_pair_difference_right,omegaHaarCompletion_pair_scale_right,
+        neg_mul,neg_neg,add_assoc,neg_add_cancel,add_zero]
+
+theorem ff_drp_writer_isometry (p : N) (g : FFLateralSite) (h : g.arity = o) (x y : H p) :
+    B p (ffDRPWriteRegisters p g x) (ffDRPWriteRegisters p g y) = B p x y := by
+    have hh (b : Bool) (x y : H p) :
+        B p (ffDRPNormTwoSwap p (ffDRPPacket p g o b) (ffDRPRegisterPacket p g b o) x)
+            (ffDRPNormTwoSwap p (ffDRPPacket p g o b) (ffDRPRegisterPacket p g b o) y) = B p x y := by
+        rw [ff_drp_norm_two_swap_selfadjoint,
+            reg_swap_involutive p _ _ _ (by rw [ff_drp_packet_gram,ite_eq_left rfl])
+                (reg_packet_norm p g b o) (reg_source_packet_orth p g h b b o o)]
+    unfold ffDRPWriteRegisters
+    rw [hh,hh]
+
+theorem ff_drp_protected_round_isometry (p : N) (g : FFLateralSite) (h : g.arity = o)
+    (f : TreeN) (x y : H p) :
+    B p (ffDRPProtectedRound p g f x) (ffDRPProtectedRound p g f y) = B p x y := by
+    unfold ffDRPProtectedRound
+    rw [ff_drp_record_advance_isometry,ff_drp_record_advance_isometry,ff_drp_writer_isometry p g h]
+
+theorem ff_drp_protected_rounds_energy (p : N) (g : FFLateralSite) (h : g.arity = o)
+    (f : TreeN) (x : H p) (n : Nat) :
+    EN p (ffDRPProtectedRounds p g f x n) = EN p x := by
+    induction n with
+    | zero => rfl
+    | succ n ih =>
+        rw [ffDRPProtectedRounds,← omegaHaarCompletion_pair_self,ff_drp_protected_round_isometry p g h,
+            omegaHaarCompletion_pair_self,ih]
+
+abbrev FFDRPCohortLabel := Bool × Nat
+
+def ffDRPCohortSumEnergy (p : N) (g : FFLateralSite) (x : H p) : List FFDRPCohortLabel → R
+    | [] => 𝟘
+    | a :: as => EN p (ffDRPCohortRead p g a.1 a.2 x) + ffDRPCohortSumEnergy p g x as
+
+private theorem reg_cohort_read_difference (p : N) (g : FFLateralSite) (b : Bool) (n : Nat) (x y : H p) :
+    ffDRPCohortRead p g b n (D p x y) = D p (ffDRPCohortRead p g b n x) (ffDRPCohortRead p g b n y) := by
+    unfold ffDRPCohortRead
+    dsimp only
+    apply omegaHaarCompletion_pair_ext p
+    intro z
+    simp only [omegaHaarCompletion_pair_difference_right,omegaHaarCompletion_pair_scale_right,
+        left_distrib,neg_mul,mul_neg,right_distrib]
+
+private theorem reg_projector_pythagoras (p : N) (Q : H p → H p)
+    (ha : ∀ x y, B p (Q x) y = B p x (Q y)) (hi : ∀ x, Q (Q x) = Q x) (x : H p) :
+    EN p x = EN p (Q x) + EN p (D p x (Q x)) := by
+    have hs : B p (Q x) x = B p (Q x) (Q x) := by
+        have hh := ha (Q x) x
+        rw [hi] at hh
+        exact hh
+    have hp : B p x (Q x) = B p (Q x) (Q x) := by
+        rw [omegaHaarCompletion_pair_comm p x (Q x),hs]
+    simp only [← omegaHaarCompletion_pair_self,omegaHaarCompletion_pair_difference_left,
+        omegaHaarCompletion_pair_difference_right,hs,hp,add_neg_cancel,neg_zero,add_zero]
+    rw [add_comm,add_assoc,neg_add_cancel,add_zero]
+
+private theorem reg_cohort_sum_congr (p : N) (g : FFLateralSite) (x y : H p)
+    (as : List FFDRPCohortLabel) (hh : ∀ a ∈ as, ffDRPCohortRead p g a.1 a.2 x = ffDRPCohortRead p g a.1 a.2 y) :
+    ffDRPCohortSumEnergy p g x as = ffDRPCohortSumEnergy p g y as := by
+    induction as with
+    | nil => rfl
+    | cons a as ih =>
+        rw [ffDRPCohortSumEnergy,ffDRPCohortSumEnergy,hh a List.mem_cons_self,
+            ih (fun q hq => hh q (List.mem_cons_of_mem _ hq))]
+
+private theorem reg_labels_separate {a d : FFDRPCohortLabel} (h : a ≠ d) :
+    a.1 ≠ d.1 ∨ a.2 ≠ d.2 := by
+    by_cases h₁ : a.1 = d.1
+    · exact Or.inr (fun h₂ => h (Prod.ext h₁ h₂))
+    · exact Or.inl h₁
+
+def ffDRPCohortRemainder (p : N) (g : FFLateralSite) : H p → List FFDRPCohortLabel → H p
+    | x, [] => x
+    | x, a :: as => ffDRPCohortRemainder p g (D p x (ffDRPCohortRead p g a.1 a.2 x)) as
+
+theorem ff_drp_cohort_energy_split (p : N) (g : FFLateralSite) (x : H p)
+    (as : List FFDRPCohortLabel) (h : as.Nodup) :
+    EN p x = ffDRPCohortSumEnergy p g x as + EN p (ffDRPCohortRemainder p g x as) := by
+    induction as generalizing x with
+    | nil => rw [ffDRPCohortSumEnergy,ffDRPCohortRemainder,zero_add]
+    | cons a as ih =>
+        obtain ⟨hna,hn⟩ := List.nodup_cons.mp h
+        let q := ffDRPCohortRead p g a.1 a.2 x
+        let r := D p x q
+        have hr : ffDRPCohortSumEnergy p g r as = ffDRPCohortSumEnergy p g x as := by
+            apply reg_cohort_sum_congr
+            intro d hd
+            have hda : d ≠ a := fun he => hna (he ▸ hd)
+            dsimp only [r,q]
+            rw [reg_cohort_read_difference,ff_drp_distinct_cohorts_annihilate p g d.1 a.1 d.2 a.2
+                (reg_labels_separate hda),p3gp_difference_zero_right]
+        change EN p x = (EN p q + ffDRPCohortSumEnergy p g x as) + EN p (ffDRPCohortRemainder p g r as)
+        rw [← hr,add_assoc,← ih r hn]
+        exact reg_projector_pythagoras p _ (ff_drp_cohort_read_selfadjoint p g a.1 a.2)
+            (ff_drp_cohort_read_idempotent p g a.1 a.2) x
+
+theorem ff_drp_cohort_bessel (p : N) (g : FFLateralSite) (x : H p)
+    (as : List FFDRPCohortLabel) (h : as.Nodup) : ffDRPCohortSumEnergy p g x as ≤ EN p x := by
+    have hh := TreeR.add_le_add_left (ffDRPCohortSumEnergy p g x as)
+        (omegaHaarCompletion_energy_nonneg p (ffDRPCohortRemainder p g x as))
+    rwa [add_zero,← ff_drp_cohort_energy_split p g x as h] at hh
+
+def ffDRPWrittenLabels : Nat → List FFDRPCohortLabel
+    | 0 => []
+    | n+1 => (false,n) :: (true,n) :: ffDRPWrittenLabels n
+
+theorem ff_drp_written_labels_mem (a : FFDRPCohortLabel) (n : Nat) :
+    a ∈ ffDRPWrittenLabels n ↔ a.2 < n := by
+    induction n with
+    | zero => exact ⟨fun h => (List.not_mem_nil h).elim,fun h => by omega⟩
+    | succ n ih =>
+        rw [ffDRPWrittenLabels,List.mem_cons,List.mem_cons,ih]
+        constructor
+        · intro h
+          rcases h with h | h | h
+          · rw [h]; omega
+          · rw [h]; omega
+          · omega
+        · intro h
+          by_cases h₁ : a.2 < n
+          · exact Or.inr (Or.inr h₁)
+          · have h₂ : a.2 = n := by omega
+            rcases a with ⟨b,k⟩
+            cases b
+            · exact Or.inl (Prod.ext rfl h₂)
+            · exact Or.inr (Or.inl (Prod.ext rfl h₂))
+
+theorem ff_drp_written_labels_nodup (n : Nat) : (ffDRPWrittenLabels n).Nodup := by
+    induction n with
+    | zero => exact List.nodup_nil
+    | succ n ih =>
+        rw [ffDRPWrittenLabels,List.nodup_cons,List.nodup_cons]
+        refine ⟨?_,?_,ih⟩
+        · rw [List.mem_cons,ff_drp_written_labels_mem]
+          intro h
+          rcases h with h | h
+          · exact Bool.noConfusion (congrArg Prod.fst h)
+          · exact Nat.lt_irrefl _ h
+        · rw [ff_drp_written_labels_mem]
+          exact Nat.lt_irrefl n
+
+def ffDRPSourceHistoryEnergy (p : N) (g : FFLateralSite) (f : TreeN) (x : H p)
+    (N₀ : Nat) : List FFDRPCohortLabel → R
+    | [] => 𝟘
+    | a :: as =>
+        EN p (ffDRPSharp p g o a.1 (ffDRPProtectedRounds p g f x (N₀-(a.2+1)))) +
+            ffDRPSourceHistoryEnergy p g f x N₀ as
+
+theorem ff_drp_cohort_sum_pulls_back (p : N) (g : FFLateralSite) (h : g.arity = o)
+    (f : TreeN) (x : H p) (n : Nat) (as : List FFDRPCohortLabel) (ht : ∀ a ∈ as, a.2 < n) :
+    ffDRPCohortSumEnergy p g (ffDRPProtectedRounds p g f x n) as =
+        ffDRPSourceHistoryEnergy p g f x n as := by
+    induction as with
+    | nil => rfl
+    | cons a as ih =>
+        have ha := ht a List.mem_cons_self
+        have he : (n-(a.2+1))+1+a.2 = n := by omega
+        have hc := ff_drp_cohort_energy_exact p g h f a.1 (n-(a.2+1)) a.2 x
+        rw [he] at hc
+        rw [ffDRPCohortSumEnergy,ffDRPSourceHistoryEnergy,hc,ih (fun q hq => ht q (List.mem_cons_of_mem _ hq))]
+
+theorem ff_drp_selected_history_energy_split (p : N) (g : FFLateralSite) (h : g.arity = o)
+    (f : TreeN) (x : H p) (n : Nat) (as : List FFDRPCohortLabel)
+    (hn : as.Nodup) (ht : ∀ a ∈ as, a.2 < n) :
+    EN p x = ffDRPSourceHistoryEnergy p g f x n as +
+        EN p (ffDRPCohortRemainder p g (ffDRPProtectedRounds p g f x n) as) := by
+    have hh := ff_drp_cohort_energy_split p g (ffDRPProtectedRounds p g f x n) as hn
+    rw [ff_drp_cohort_sum_pulls_back p g h f x n as ht,ff_drp_protected_rounds_energy p g h] at hh
+    exact hh
+
+theorem ff_drp_selected_history_budget (p : N) (g : FFLateralSite) (h : g.arity = o)
+    (f : TreeN) (x : H p) (n : Nat) (as : List FFDRPCohortLabel)
+    (hn : as.Nodup) (ht : ∀ a ∈ as, a.2 < n) :
+    ffDRPSourceHistoryEnergy p g f x n as ≤ EN p x := by
+    rw [← ff_drp_cohort_sum_pulls_back p g h f x n as ht,← ff_drp_protected_rounds_energy p g h f x n]
+    exact ff_drp_cohort_bessel p g _ as hn
+
+theorem ff_drp_full_written_history_budget (p : N) (g : FFLateralSite) (h : g.arity = o)
+    (f : TreeN) (x : H p) (n : Nat) :
+    ffDRPSourceHistoryEnergy p g f x n (ffDRPWrittenLabels n) ≤ EN p x :=
+    ff_drp_selected_history_budget p g h f x n _ (ff_drp_written_labels_nodup n)
+        (fun a ha => (ff_drp_written_labels_mem a n).1 ha)
+
+def ffDRPThresholdUnits (q : R) : Nat → R
+    | 0 => 𝟘
+    | n+1 => q + ffDRPThresholdUnits q n
+
+theorem ff_drp_threshold_selected_budget (p : N) (g : FFLateralSite) (h : g.arity = o)
+    (f : TreeN) (x : H p) (n : Nat) (as : List FFDRPCohortLabel)
+    (hn : as.Nodup) (ht : ∀ a ∈ as, a.2 < n) (q : R)
+    (hq : ∀ a ∈ as, q ≤ EN p (ffDRPSharp p g o a.1 (ffDRPProtectedRounds p g f x (n-(a.2+1))))) :
+    ffDRPThresholdUnits q as.length ≤ EN p x := by
+    have hb : ffDRPThresholdUnits q as.length ≤ ffDRPSourceHistoryEnergy p g f x n as := by
+        induction as with
+        | nil => exact TreeR.le_refl _
+        | cons a as ih =>
+            rw [List.length_cons,ffDRPThresholdUnits,ffDRPSourceHistoryEnergy]
+            exact TreeR.add_le_add (hq a List.mem_cons_self)
+                (ih (List.nodup_cons.mp hn).2 (fun d hd => ht d (List.mem_cons_of_mem _ hd))
+                    (fun d hd => hq d (List.mem_cons_of_mem _ hd)))
+    exact TreeR.le_trans hb (ff_drp_selected_history_budget p g h f x n as hn ht)
+
+theorem ff_drp_certified_cohort_scaled_energy (p : N) (g : FFLateralSite) (h : g.arity = o)
+    (f : TreeN) (b : Bool) (a : R) (n : Nat) :
+    EN p (ffDRPCohortRead p g b n
+        (ffDRPProtectedRounds p g f (S p a (ffDRPPacket p g o b)) (1+n))) =
+        a*a*(𝟙+𝟙) := by
+    change EN p (ffDRPCohortRead p g b n
+        (ffDRPProtectedRounds p g f (S p a (ffDRPPacket p g o b)) (0+1+n))) = _
+    rw [ff_drp_cohort_energy_exact p g h f b 0 n,ffDRPProtectedRounds,
+        ff_drp_sharp_exact,ite_eq_left rfl,omegaHaarCompletion_energy_scale,
+        ← omegaHaarCompletion_pair_self,ff_drp_packet_gram,ite_eq_left rfl]
+
+private theorem reg_sector_pair_source (p : N) (g : FFLateralSite) (h : g.arity = o)
+    (f : TreeN) (c : Child (r248Arity i4)) (hc : TreeN.PathLE i2 c.idx) (r : H p)
+    (hr : P p (ffBufferRead g.node i4 c) r = r) :
+    (∀ j, B p r (X p g j) = 𝟘 ∧ B p r (Y p g j) = 𝟘) ∧ B p r (ffRecordTransverse p g f) = 𝟘 := by
+    obtain ⟨ho,hi⟩ := reg_arm_source_dark p g h c hc r hr
+    have hh (j : TreeN) : B p r (X p g j) = 𝟘 ∧ B p r (Y p g j) = 𝟘 := by
+        constructor
+        · rw [← (show P p (ffPhaseOutput g) (X p g j) = X p g j from ff_buffer_read_same p g.node g.arity g.out j),
+              ← omegaHaarCompletion_reminimize_selfAdjoint,
+              ho,omegaHaarCompletion_pair_zero_left]
+        · rw [← (show P p (ffBufferRead g.node g.arity g.inlet) (Y p g j) = Y p g j from ff_buffer_read_same p g.node g.arity g.inlet j),
+              ← omegaHaarCompletion_reminimize_selfAdjoint,
+              hi,omegaHaarCompletion_pair_zero_left]
+    refine ⟨hh,?_⟩
+    unfold ffRecordTransverse omegaHaarAngleTransverse
+    rw [omegaHaarCompletion_pair_difference_right,← omegaHaarCompletion_reminimize_selfAdjoint,
+        reg_arm_foreign_dark p g h f c hc r hr,omegaHaarCompletion_pair_zero_left,
+        omegaHaarCompletion_pair_scale_right,(hh o).1,mul_zero,neg_zero,add_zero]
+
+private def regSourcePlane (p : N) (g : FFLateralSite) (_f : TreeN) (x : H p) : Prop :=
+    ∀ (c : Child (r248Arity i4)), TreeN.PathLE i2 c.idx →
+        ∀ r : H p, P p (ffBufferRead g.node i4 c) r = r → B p r x = 𝟘
+
+private theorem reg_source_zero (p : N) (g : FFLateralSite) (f : TreeN) : regSourcePlane p g f (Z p) :=
+    fun _ _ _ _ => omegaHaarCompletion_pair_zero_right p _
+
+private theorem reg_source_add (p : N) (g : FFLateralSite) (f : TreeN) {x y : H p}
+    (hx : regSourcePlane p g f x) (hy : regSourcePlane p g f y) : regSourcePlane p g f (A p x y) := by
+    intro c hc r hr
+    rw [omegaHaarCompletion_pair_add_right,hx c hc r hr,hy c hc r hr,add_zero]
+
+private theorem reg_source_scale (p : N) (g : FFLateralSite) (f : TreeN) (a : R) {x : H p}
+    (hx : regSourcePlane p g f x) : regSourcePlane p g f (S p a x) := by
+    intro c hc r hr
+    rw [omegaHaarCompletion_pair_scale_right,hx c hc r hr,mul_zero]
+
+private theorem reg_state_source_plane (p : N) (g : FFLateralSite) (h : g.arity = o)
+    (f : TreeN) (a t : R) (xs bs : List R) : regSourcePlane p g f (ffDRPState p g f a t xs bs) := by
+    have ht (j : TreeN) (xs : List R) : regSourcePlane p g f (ffDRPTrain p g j xs) := by
+        induction xs generalizing j with
+        | nil => exact reg_source_zero p g f
+        | cons a xs ih =>
+            exact reg_source_add p g f (reg_source_scale p g f a (fun c hc r hr =>
+                ((reg_sector_pair_source p g h f c hc r hr).1 j).2)) (ih (s j))
+    have hb (j : TreeN) (bs : List R) : regSourcePlane p g f (ffDRPBank p g j bs) := by
+        induction bs generalizing j with
+        | nil => exact reg_source_zero p g f
+        | cons a bs ih =>
+            exact reg_source_add p g f (reg_source_scale p g f a (fun c hc r hr =>
+                ((reg_sector_pair_source p g h f c hc r hr).1 (s j)).1)) (ih (s j))
+    exact reg_source_add p g f
+        (reg_source_add p g f
+            (reg_source_scale p g f a (fun c hc r hr => ((reg_sector_pair_source p g h f c hc r hr).1 o).1))
+            (reg_source_scale p g f t (fun c hc r hr => (reg_sector_pair_source p g h f c hc r hr).2)))
+        (reg_source_add p g f (ht o xs) (hb o bs))
+
+private theorem reg_paired_fixes_source_plane (p : N) (g : FFLateralSite) (f : TreeN) (x : H p)
+    (hx : regSourcePlane p g f x) : ffPairedLateralStep p (ffDRPRegisterSite g) x = x := by
+    have hh (b : Bool) : ffLateralLimit p (ffDRPRegisterLane g b) false x = x := by
+        apply ff_lateral_limit_off_bank
+        intro j
+        constructor
+        · change B p (ffDRPRegisterMode p g b j) x = 𝟘
+          cases b
+          · exact hx reg2 (reg_index_ge g false) _ (reg_mode_fixed p g false j)
+          · exact hx reg4 (reg_index_ge g true) _ (reg_mode_fixed p g true j)
+        · exact hx (reg_in_child b) (reg_in_ge b) _ (reg_in_mode_fixed p g b j)
+    unfold ffPairedLateralStep
+    exact (congrArg (ffLateralLimit p (ffDRPRegisterSite g).second false) (hh false)).trans (hh true)
+
+theorem ff_drp_register_advance_autonomous_port (p : N) (g : FFLateralSite) (h : g.arity = o)
+    (f : TreeN) (hf : TreeN.PathLE g.arity f) (a t u : R) (xs bs : List R) :
+    ffDRPRecordAdvance p g f (ffDRPState p g f a t (u :: xs) bs) =
+        ffDRPState p g f u (ffDRPNext g f a t) xs (ffDRPEmit g f a t :: bs) := by
+    unfold ffDRPRecordAdvance
+    rw [ff_drp_autonomous_round p g f hf]
+    exact reg_paired_fixes_source_plane p g f _ (reg_state_source_plane p g h f _ _ _ _)
+
+private theorem reg_packet_pair_core_zero (p : N) (g : FFLateralSite) (f : TreeN)
+    (hf : TreeN.PathLE g.arity f) (b : Bool) (a t : R) (xs : List R) :
+    B p (ffDRPPacket p g o b) (ffDRPState p g f a t xs []) = 𝟘 := by
+    have hmouth : B p (ffDRPPacket p g o b) (X p g o) = 𝟘 := by
+        unfold ffDRPPacket
+        rw [omegaHaarCompletion_pair_add_left,omegaHaarCompletion_pair_scale_left,
+            show B p (X p g i1) (X p g o) = 𝟘 from
+                (ff_buffer_arm_gram p g.node g.arity g.out).2 _ _ (by decide),
+            show B p (X p g i2) (X p g o) = 𝟘 from
+                (ff_buffer_arm_gram p g.node g.arity g.out).2 _ _ (by decide),mul_zero,add_zero]
+    have htrans : B p (ffDRPPacket p g o b) (ffRecordTransverse p g f) = 𝟘 := by
+        rw [← reg_source_fixed p g b o,omegaHaarCompletion_reminimize_selfAdjoint,
+            ff_record_foreign_transverse_dark p g f hf,omegaHaarCompletion_pair_zero_right]
+    have htrain (j : TreeN) (ys : List R) : B p (ffDRPPacket p g o b) (ffDRPTrain p g j ys) = 𝟘 := by
+        induction ys generalizing j with
+        | nil => exact omegaHaarCompletion_pair_zero_right p _
+        | cons u ys ih =>
+            have hp : B p (ffDRPPacket p g o b) (Y p g j) = 𝟘 := by
+                unfold ffDRPPacket
+                rw [omegaHaarCompletion_pair_add_left,omegaHaarCompletion_pair_scale_left,
+                    show B p (X p g i1) (Y p g j) = 𝟘 from ff_buffer_arms_orthogonal p g.node g.arity g.out g.inlet
+                        (fun he => g.separate (congrArg Child.idx he)) i1 j,
+                    show B p (X p g i2) (Y p g j) = 𝟘 from ff_buffer_arms_orthogonal p g.node g.arity g.out g.inlet
+                        (fun he => g.separate (congrArg Child.idx he)) i2 j,mul_zero,add_zero]
+            rw [ffDRPTrain,omegaHaarCompletion_pair_add_right,omegaHaarCompletion_pair_scale_right,
+                hp,ih,mul_zero,add_zero]
+    unfold ffDRPState
+    simp only [ffDRPBank,omegaHaarCompletion_pair_add_right,omegaHaarCompletion_pair_scale_right,
+        hmouth,htrans,htrain,omegaHaarCompletion_pair_zero_right,mul_zero,add_zero]
+
+private theorem reg_writer_core_fixed (p : N) (g : FFLateralSite) (h : g.arity = o) (f : TreeN)
+    (hf : TreeN.PathLE g.arity f) (a t : R) (xs : List R) :
+    ffDRPWriteRegisters p g (ffDRPState p g f a t xs []) = ffDRPState p g f a t xs [] := by
+    have hh (b : Bool) : ffDRPNormTwoSwap p (ffDRPPacket p g o b) (ffDRPRegisterPacket p g b o)
+            (ffDRPState p g f a t xs []) = ffDRPState p g f a t xs [] := by
+        apply reg_swap_dark
+        · exact reg_packet_pair_core_zero p g f hf b a t xs
+        · have hz := reg_state_source_plane p g h f a t xs []
+          cases b
+          · exact hz reg2 (reg_index_ge g false) _ (reg_packet_fixed p g false o)
+          · exact hz reg4 (reg_index_ge g true) _ (reg_packet_fixed p g true o)
+    unfold ffDRPWriteRegisters
+    rw [hh,hh]
+
+theorem ff_drp_writer_captures_driven_bank (p : N) (g : FFLateralSite) (h : g.arity = o)
+    (f : TreeN) (hf : TreeN.PathLE g.arity f) (a t c d : R) (xs : List R) :
+    ffDRPWriteRegisters p g (ffDRPState p g f a t xs [c+d,c + -d]) =
+        A p (ffDRPState p g f a t xs []) (ffDRPStored p g c d o) := by
+    have he : ffDRPState p g f a t xs [c+d,c + -d] =
+        A p (ffDRPState p g f a t xs []) (ffDRPBank p g o [c+d,c + -d]) := by
+        unfold ffDRPState
+        simp only [show ffDRPBank p g o [] = Z p from rfl,omegaHaarCompletion_add_zero,
+            omegaHaarCompletion_add_assoc]
+    rw [he,reg_writer_add,reg_writer_core_fixed p g h f hf,ff_drp_exact_register_write p g h]
+    rfl
+
+theorem ff_drp_protected_driven_block (p : N) (g : FFLateralSite) (h : g.arity = o)
+    (f : TreeN) (hf : TreeN.PathLE g.arity f) (a t u v c d : R) (xs : List R) :
+    let t₁ := ffDRPNext g f a t
+    let t₂ := ffDRPNext g f u t₁
+    let e₀ := ffDRPEmit g f a t
+    let e₁ := ffDRPEmit g f u t₁
+    ffDRPProtectedRound p g f (ffDRPState p g f a t (u :: v :: xs) [c+d,c + -d]) =
+        A p (ffDRPState p g f v t₂ xs [e₁,e₀]) (ffDRPStored p g c d i2) := by
+    dsimp only
+    unfold ffDRPProtectedRound
+    rw [ff_drp_writer_captures_driven_bank p g h f hf,reg_advance_add,reg_advance_add,
+        ff_drp_register_advance_autonomous_port p g h f hf,
+        ff_drp_register_advance_autonomous_port p g h f hf,reg_stored_advance p g h,reg_stored_advance p g h]
+
+theorem ff_drp_protected_driven_block_with_record (p : N) (g : FFLateralSite) (h : g.arity = o)
+    (f : TreeN) (hf : TreeN.PathLE g.arity f) (a t u v c d r w : R) (xs : List R) (j : TreeN) :
+    let t₁ := ffDRPNext g f a t
+    let t₂ := ffDRPNext g f u t₁
+    let e₀ := ffDRPEmit g f a t
+    let e₁ := ffDRPEmit g f u t₁
+    ffDRPProtectedRound p g f
+        (A p (ffDRPState p g f a t (u :: v :: xs) [c+d,c + -d]) (ffDRPStored p g r w (s (s j)))) =
+        A p (ffDRPState p g f v t₂ xs [e₁,e₀])
+            (A p (ffDRPStored p g c d i2) (ffDRPStored p g r w (s (s (s (s j)))))) := by
+    dsimp only
+    rw [ff_drp_protected_round_add,ff_drp_protected_driven_block p g h f hf,ff_drp_protected_retains p g h,
+        omegaHaarCompletion_add_assoc]
+
+def ffDRPStoredSeries (p : N) (g : FFLateralSite) (c d : R) (j : TreeN) : Nat → H p
+    | 0 => Z p
+    | n+1 => A p (ffDRPStored p g c d j) (ffDRPStoredSeries p g c d (s (s j)) n)
+
+private theorem reg_series_retained (p : N) (g : FFLateralSite) (h : g.arity = o)
+    (f : TreeN) (c d : R) (j : TreeN) (n : Nat) :
+    ffDRPProtectedRound p g f (ffDRPStoredSeries p g c d (s (s j)) n) =
+        ffDRPStoredSeries p g c d (s (s (s (s j)))) n := by
+    induction n generalizing j with
+    | zero => exact reg_round_zero p g f
+    | succ n ih =>
+        rw [ffDRPStoredSeries,ffDRPStoredSeries,ff_drp_protected_round_add,
+            ff_drp_protected_retains p g h,ih]
+
+def ffDRPPeriodicInlet (u a : R) : Nat → List R
+    | 0 => []
+    | n+1 => u :: a :: ffDRPPeriodicInlet u a n
+
+def FFDRPPeriodTwo (g : FFLateralSite) (f : TreeN) (a u t c d : R) : Prop :=
+    let t₁ := ffDRPNext g f a t
+    ffDRPNext g f u t₁ = t ∧
+        ffDRPEmit g f u t₁ = c+d ∧ ffDRPEmit g f a t = c + -d
+
+theorem ff_drp_period_two_step (p : N) (g : FFLateralSite) (h : g.arity = o)
+    (f : TreeN) (hf : TreeN.PathLE g.arity f) (a u t c d : R)
+    (hs : FFDRPPeriodTwo g f a u t c d) (n m : Nat) :
+    ffDRPProtectedRound p g f
+        (A p (ffDRPState p g f a t (ffDRPPeriodicInlet u a (n+1)) [c+d,c + -d])
+            (ffDRPStoredSeries p g c d i2 m)) =
+        A p (ffDRPState p g f a t (ffDRPPeriodicInlet u a n) [c+d,c + -d])
+            (ffDRPStoredSeries p g c d i2 (m+1)) := by
+    obtain ⟨ht,h₁,h₀⟩ := hs
+    rw [ffDRPPeriodicInlet,ff_drp_protected_round_add,ff_drp_protected_driven_block p g h f hf]
+    rw [ht,h₁,h₀,reg_series_retained p g h f c d o,omegaHaarCompletion_add_assoc]
+    rfl
+
+private theorem reg_rounds_first (p : N) (g : FFLateralSite) (f : TreeN) (x : H p) (n : Nat) :
+    ffDRPProtectedRounds p g f x (n+1) =
+        ffDRPProtectedRounds p g f (ffDRPProtectedRound p g f x) n := by
+    induction n with
+    | zero => rfl
+    | succ n ih =>
+        change ffDRPProtectedRound p g f (ffDRPProtectedRounds p g f x (n+1)) =
+            ffDRPProtectedRound p g f (ffDRPProtectedRounds p g f (ffDRPProtectedRound p g f x) n)
+        rw [ih]
+
+theorem ff_drp_period_two_prefix (p : N) (g : FFLateralSite) (h : g.arity = o)
+    (f : TreeN) (hf : TreeN.PathLE g.arity f) (a u t c d : R)
+    (hs : FFDRPPeriodTwo g f a u t c d) (n k m : Nat) :
+    ffDRPProtectedRounds p g f
+        (A p (ffDRPState p g f a t (ffDRPPeriodicInlet u a (n+k)) [c+d,c + -d])
+            (ffDRPStoredSeries p g c d i2 m)) n =
+        A p (ffDRPState p g f a t (ffDRPPeriodicInlet u a k) [c+d,c + -d])
+            (ffDRPStoredSeries p g c d i2 (m+n)) := by
+    induction n generalizing m with
+    | zero => rw [Nat.zero_add,Nat.add_zero,ffDRPProtectedRounds]
+    | succ n ih =>
+        rw [show n+1+k = (n+k)+1 by omega,reg_rounds_first,
+            ff_drp_period_two_step p g h f hf a u t c d hs,
+            ih (m+1),show m+1+n = m+(n+1) by omega]
+
+private def drpNatQ (n : Nat) : QStar := (natCast : TreeN → QStar) (List.replicate n UnitChild.only)
+
+private def drpOfInt (z : Int) : R :=
+    match z with
+    | .ofNat n => ofQ (drpNatQ n)
+    | .negSucc n => ofQ (-drpNatQ (n+1))
+
+set_option maxRecDepth 8192 in
+theorem ff_drp_period_two_binary_ternary_example (g : FFLateralSite) (h : g.arity = o) :
+    FFDRPPeriodTwo g i1 (drpOfInt 8) (drpOfInt 6) (drpOfInt 0) (drpOfInt (-7)) (drpOfInt (-1)) := by
+    obtain ⟨hc,hd⟩ := ff_drp_binary_ternary_coeffs g h
+    have hc' : ffRecordSelfAmplitude g i1 = ofQ ffDRPCQ := hc
+    have hd' : omegaRealTwo * ((𝟙 + -ffRecordAngle g i1) * ffRecordAngle g i1) = ofQ ffDRPDQ := hd
+    have htwo : -omegaRealTwo = ofQ (-(𝟙+𝟙 : QStar)) := by
+        change -(ofQ (𝟙 : QStar)+ofQ (𝟙 : QStar)) = _
+        rw [← ofQ_add,← ofQ_neg]
+    have hz : drpOfInt 0 = 𝟘 := rfl
+    have ht : ffDRPNext g i1 (drpOfInt 8) (drpOfInt 0) = drpOfInt (-16) := by
+        unfold ffDRPNext
+        rw [hz,zero_mul,add_zero,htwo]
+        change ofQ (drpNatQ 8) * ofQ (-(𝟙+𝟙 : QStar)) = ofQ (-drpNatQ 16)
+        rw [← ofQ_mul]
+        exact congrArg ofQ (of_decide_eq_true (inst := decEqK _ _) rfl)
+    unfold FFDRPPeriodTwo
+    dsimp only
+    rw [ht]
+    constructor
+    · unfold ffDRPNext
+      rw [hc',htwo]
+      simp only [drpOfInt,← ofQ_mul]
+      exact congrArg ofQ (of_decide_eq_true (inst := decEqK _ _) rfl)
+    · constructor
+      · unfold ffDRPEmit
+        have hcq : ffDRPCQ = -(drpNatQ 3 * eps (K := QStar) i2) :=
+            of_decide_eq_true (inst := decEqK _ _) rfl
+        rw [hc',hd',hcq]
+        have e₁ : drpOfInt 6 * ofQ (-(drpNatQ 3 * eps (K := QStar) i2)) =
+            ofQ (-(drpNatQ 9 * eps (K := QStar) i1)) := by
+            change ofQ (drpNatQ 6) * _ = _
+            rw [← ofQ_mul]
+            exact congrArg ofQ (of_decide_eq_true (inst := decEqK _ _) rfl)
+        have e₂ : drpOfInt (-16) * ofQ ffDRPDQ =
+            ofQ (-(drpNatQ 7 * eps (K := QStar) i1)) := by
+            change ofQ (-drpNatQ 16) * _ = _
+            rw [← ofQ_mul]
+            exact congrArg ofQ (of_decide_eq_true (inst := decEqK _ _) rfl)
+        rw [e₁,e₂]
+        simp only [drpOfInt,← ofQ_add]
+        exact congrArg ofQ (of_decide_eq_true (inst := decEqK _ _) rfl)
+      · unfold ffDRPEmit
+        rw [hz,zero_mul,add_zero,hc']
+        simp only [drpOfInt,← ofQ_mul]
+        exact congrArg ofQ (of_decide_eq_true (inst := decEqK _ _) rfl)
+
+set_option maxRecDepth 8192 in
+theorem ff_drp_stationary_pair_register_energies (p : N) (g : FFLateralSite) (j : TreeN) :
+    EN p (P p (ffDRPRegisterCut g false) (ffDRPStored p g (drpOfInt (-7)) (drpOfInt (-1)) j))
+        = drpOfInt 98 ∧
+    EN p (P p (ffDRPRegisterCut g true) (ffDRPStored p g (drpOfInt (-7)) (drpOfInt (-1)) j))
+        = drpOfInt 2 := by
+    obtain ⟨h₁,h₂⟩ := ff_drp_protected_fixed_energy p g (drpOfInt (-7)) (drpOfInt (-1)) j
+    rw [h₁,h₂]
+    change (ofQ (-drpNatQ 7) * ofQ (-drpNatQ 7)) * (ofQ (𝟙 : QStar)+ofQ (𝟙 : QStar)) = ofQ (drpNatQ 98) ∧
+        (ofQ (-drpNatQ 1) * ofQ (-drpNatQ 1)) * (ofQ (𝟙 : QStar)+ofQ (𝟙 : QStar)) = ofQ (drpNatQ 2)
+    simp only [← ofQ_mul,← ofQ_add]
+    exact ⟨congrArg ofQ (of_decide_eq_true (inst := decEqK _ _) rfl),
+        congrArg ofQ (of_decide_eq_true (inst := decEqK _ _) rfl)⟩
+
+theorem ff_drp_period_two_from_empty (p : N) (g : FFLateralSite) (h : g.arity = o)
+    (f : TreeN) (hf : TreeN.PathLE g.arity f) (a u t c d : R)
+    (hs : FFDRPPeriodTwo g f a u t c d) (n k : Nat) :
+    ffDRPProtectedRounds p g f
+        (ffDRPState p g f a t (ffDRPPeriodicInlet u a ((n+k)+1)) []) (n+1) =
+        A p (ffDRPState p g f a t (ffDRPPeriodicInlet u a k) [c+d,c + -d])
+            (ffDRPStoredSeries p g c d i2 n) := by
+    have hh := ff_drp_period_two_prefix p g h f hf a u t c d hs n k 0
+    obtain ⟨ht,h₁,h₀⟩ := hs
+    rw [reg_rounds_first]
+    have he : ffDRPProtectedRound p g f
+        (ffDRPState p g f a t (ffDRPPeriodicInlet u a ((n+k)+1)) []) =
+        ffDRPState p g f a t (ffDRPPeriodicInlet u a (n+k)) [c+d,c + -d] := by
+        unfold ffDRPProtectedRound
+        rw [reg_writer_core_fixed p g h f hf,ffDRPPeriodicInlet,
+            ff_drp_register_advance_autonomous_port p g h f hf,
+            ff_drp_register_advance_autonomous_port p g h f hf,ht,h₁,h₀]
+    rw [he]
+    rw [ffDRPStoredSeries,omegaHaarCompletion_add_zero,Nat.zero_add] at hh
+    exact hh
+
+def ffDRPRecordCoordinates (p : N) (g : FFLateralSite) (x : H p) (b : Bool) (n : Nat) : R :=
+    ofQ (eps (K := QStar) TreeN.one) *
+        B p (ffDRPRegisterPacket p g b (s (s (reg_nat_age n)))) x
+
+def ffDRPSourceCoordinate (p : N) (g : FFLateralSite) (x : H p) (b : Bool) : R :=
+    ofQ (eps (K := QStar) TreeN.one) * B p (ffDRPPacket p g o b) x
+
+def ffDRPRecordPush (boundary : Bool → R) (z : Bool → Nat → R) : Bool → Nat → R :=
+    fun b n => match n with
+    | 0 => boundary b
+    | n+1 => z b n
+
+theorem ff_drp_exact_regional_update (p : N) (g : FFLateralSite) (h : g.arity = o)
+    (f : TreeN) (x : H p) :
+    ffDRPRecordCoordinates p g (ffDRPProtectedRound p g f x) =
+        ffDRPRecordPush (ffDRPSourceCoordinate p g x) (ffDRPRecordCoordinates p g x) := by
+    funext b n
+    cases n with
+    | zero =>
+        change ofQ (eps (K := QStar) TreeN.one) *
+            B p (ffDRPRegisterPacket p g b i2) (ffDRPProtectedRound p g f x) = _
+        rw [ff_drp_new_record_pullback p g h]
+        rfl
+    | succ n =>
+        change ofQ (eps (K := QStar) TreeN.one) *
+            B p (ffDRPRegisterPacket p g b (s (s (s (s (reg_nat_age n)))))) (ffDRPProtectedRound p g f x) = _
+        rw [ff_drp_old_record_pullback p g h]
+        rfl
+
+theorem ff_drp_record_coords_regional (p : N) (g : FFLateralSite) (x : H p) (b : Bool) (n : Nat) :
+    ffDRPRecordCoordinates p g (P p (ffDRPRegisterCut g b) x) b n = ffDRPRecordCoordinates p g x b n := by
+    unfold ffDRPRecordCoordinates
+    rw [← omegaHaarCompletion_reminimize_selfAdjoint,reg_packet_fixed]
+
+theorem ff_drp_regional_input_iff (p : N) (g : FFLateralSite) (h : g.arity = o)
+    (f : TreeN) (x y : H p) :
+    ffDRPRecordCoordinates p g (ffDRPProtectedRound p g f x) =
+        ffDRPRecordCoordinates p g (ffDRPProtectedRound p g f y) ↔
+      ffDRPRecordCoordinates p g x = ffDRPRecordCoordinates p g y ∧
+        ffDRPSourceCoordinate p g x = ffDRPSourceCoordinate p g y := by
+    rw [ff_drp_exact_regional_update p g h,ff_drp_exact_regional_update p g h]
+    constructor
+    · intro he
+      constructor
+      · funext b n
+        exact congrFun (congrFun he b) (n+1)
+      · funext b
+        exact congrFun (congrFun he b) 0
+    · intro ⟨hr,hs⟩
+      rw [hr,hs]
+
+private theorem reg_source_amplitudes_pair (p : N) (g : FFLateralSite) (a d : R) :
+    ffDRPSourceCoordinate p g (ffDRPPacketPair p g o a d) false = a ∧
+    ffDRPSourceCoordinate p g (ffDRPPacketPair p g o a d) true = d := by
+    unfold ffDRPSourceCoordinate ffDRPPacketPair
+    simp only [omegaHaarCompletion_pair_add_right,omegaHaarCompletion_pair_scale_right,
+        ff_drp_packet_gram,Bool.false_eq_true,Bool.true_eq_false,ite_true,ite_false,
+        mul_zero,add_zero,zero_add]
+    constructor
+    · rw [mul_comm a,← mul_assoc,reg_half_two,one_mul]
+    · rw [mul_comm d,← mul_assoc,reg_half_two,one_mul]
+
+private theorem reg_packet_binary_source_dark_on_register (p : N) (g : FFLateralSite) (h : g.arity = o)
+    (b d : Bool) (j : TreeN) :
+    P p (ffDRPRegisterCut g b) (ffDRPPacket p g j d) = Z p := by
+    rw [← reg_source_fixed p g d j]
+    apply omegaHaarCompletion_reminimize_disjoint_zero
+    apply r188SeparatedCones_disjoint
+    cases b
+    · exact omega_distinct_child_cones o g.node _ _ (Ne.symm (reg_ne_out g h reg2 (reg_index_ge g false)))
+    · exact omega_distinct_child_cones o g.node _ _ (Ne.symm (reg_ne_out g h reg4 (reg_index_ge g true)))
+
+theorem ff_drp_dark_full_register_arbitrary_boundary (p : N) (g : FFLateralSite)
+    (h : g.arity = o) (a d : R) :
+    ∃ x : H p, (∀ b, P p (ffDRPRegisterCut g b) x = Z p) ∧
+        ffDRPSourceCoordinate p g x false = a ∧ ffDRPSourceCoordinate p g x true = d := by
+    refine ⟨ffDRPPacketPair p g o a d,?_,reg_source_amplitudes_pair p g a d⟩
+    intro b
+    unfold ffDRPPacketPair
+    rw [omegaHaarCompletion_reminimize_add,omegaHaarCompletion_reminimize_scale,omegaHaarCompletion_reminimize_scale,
+        reg_packet_binary_source_dark_on_register p g h,reg_packet_binary_source_dark_on_register p g h,
+        omegaHaarCompletion_scale_zeroVector,omegaHaarCompletion_scale_zeroVector,omegaHaarCompletion_zero_add]
+
+private theorem reg_record_coords_zero (p : N) (g : FFLateralSite) :
+    ffDRPRecordCoordinates p g (Z p) = fun _ _ => 𝟘 := by
+    funext b n
+    unfold ffDRPRecordCoordinates
+    rw [omegaHaarCompletion_pair_zero_right,mul_zero]
+
+private theorem reg_source_coord_zero (p : N) (g : FFLateralSite) :
+    ffDRPSourceCoordinate p g (Z p) = fun _ => 𝟘 := by
+    funext b
+    unfold ffDRPSourceCoordinate
+    rw [omegaHaarCompletion_pair_zero_right,mul_zero]
+
+theorem ff_drp_no_closed_register_step (p : N) (g : FFLateralSite) (h : g.arity = o) (f : TreeN) :
+    ¬ ∃ L : (Bool → Nat → R) → (Bool → Nat → R), ∀ x : H p,
+        L (ffDRPRecordCoordinates p g x) = ffDRPRecordCoordinates p g (ffDRPProtectedRound p g f x) := by
+    intro ⟨L,hL⟩
+    obtain ⟨x,hx,h₁,_⟩ := ff_drp_dark_full_register_arbitrary_boundary p g h 𝟙 𝟘
+    have he : ffDRPRecordCoordinates p g x = ffDRPRecordCoordinates p g (Z p) := by
+        funext b n
+        rw [← ff_drp_record_coords_regional p g x b n,hx]
+    have hn : ffDRPRecordCoordinates p g (ffDRPProtectedRound p g f x) =
+        ffDRPRecordCoordinates p g (ffDRPProtectedRound p g f (Z p)) :=
+        (hL x).symm.trans ((congrArg L he).trans (hL (Z p)))
+    have hh := congrFun ((ff_drp_regional_input_iff p g h f x (Z p)).1 hn).2 false
+    rw [h₁,reg_source_coord_zero] at hh
+    have hn := TreeR.zero_lt_one (K := QStar)
+    rw [hh] at hn
+    exact TreeR.lt_irrefl _ hn
+
+def ffDRPRegisterPairRead (p : N) (g : FFLateralSite) (x : H p) : H p × H p :=
+    (P p (ffDRPRegisterCut g false) x,P p (ffDRPRegisterCut g true) x)
+
+theorem ff_drp_no_closed_full_register_step (p : N) (g : FFLateralSite) (h : g.arity = o) (f : TreeN) :
+    ¬ ∃ L : (H p × H p) → (H p × H p), ∀ x : H p,
+        L (ffDRPRegisterPairRead p g x) = ffDRPRegisterPairRead p g (ffDRPProtectedRound p g f x) := by
+    intro ⟨L,hL⟩
+    obtain ⟨x,hx,h₁,_⟩ := ff_drp_dark_full_register_arbitrary_boundary p g h 𝟙 𝟘
+    have he : ffDRPRegisterPairRead p g x = ffDRPRegisterPairRead p g (Z p) := by
+        unfold ffDRPRegisterPairRead
+        rw [hx,hx,omegaHaarCompletion_reminimize_zero,omegaHaarCompletion_reminimize_zero]
+    have hn : ffDRPRegisterPairRead p g (ffDRPProtectedRound p g f x) =
+        ffDRPRegisterPairRead p g (ffDRPProtectedRound p g f (Z p)) :=
+        (hL x).symm.trans ((congrArg L he).trans (hL (Z p)))
+    have hr : ffDRPRecordCoordinates p g (ffDRPProtectedRound p g f x) false 0 =
+            ffDRPRecordCoordinates p g (ffDRPProtectedRound p g f (Z p)) false 0 := by
+        rw [← ff_drp_record_coords_regional p g (ffDRPProtectedRound p g f x) false 0,
+            ← ff_drp_record_coords_regional p g (ffDRPProtectedRound p g f (Z p)) false 0]
+        exact congrArg (fun z => ffDRPRecordCoordinates p g z false 0) (congrArg Prod.fst hn)
+    rw [ff_drp_exact_regional_update p g h,ff_drp_exact_regional_update p g h] at hr
+    change ffDRPSourceCoordinate p g x false = ffDRPSourceCoordinate p g (Z p) false at hr
+    rw [h₁,reg_source_coord_zero] at hr
+    have hn := TreeR.zero_lt_one (K := QStar)
+    rw [hr] at hn
+    exact TreeR.lt_irrefl _ hn
+
+theorem ff_drp_late_register_prearrival (p : N) (g : FFLateralSite) (h : g.arity = o)
+    (f : TreeN) (b : Bool) (k n : Nat) :
+    ffDRPProtectedRounds p g f (ffDRPInPair p g b (reg_nat_age (k+n))) k =
+        ffDRPInPair p g b (reg_nat_age n) := by
+    induction k with
+    | zero => rw [Nat.zero_add,ffDRPProtectedRounds]
+    | succ k ih =>
+        rw [show k+1+n = (k+n)+1 by omega,reg_rounds_first]
+        change ffDRPProtectedRounds p g f
+            (ffDRPProtectedRound p g f (ffDRPInPair p g b (s (s (reg_nat_age (k+n)))))) k = _
+        rw [ff_drp_in_pair_advance p g h,ih]
+
+theorem ff_drp_late_full_register_history (p : N) (g : FFLateralSite) (h : g.arity = o)
+    (f : TreeN) (b e : Bool) (delay k : Nat) (hk : k ≤ delay) :
+    P p (ffDRPRegisterCut g e)
+        (ffDRPProtectedRounds p g f (ffDRPInPair p g b (reg_nat_age delay)) k) = Z p := by
+    have hh := ff_drp_late_register_prearrival p g h f b k (delay-k)
+    rw [show k+(delay-k) = delay by omega] at hh
+    rw [hh]
+    unfold ffDRPInPair
+    rw [omegaHaarCompletion_reminimize_add,reg_in_cross,reg_in_cross,omegaHaarCompletion_zero_add]
+
+theorem ff_drp_late_full_register_appears (p : N) (g : FFLateralSite) (h : g.arity = o)
+    (f : TreeN) (b : Bool) (delay : Nat) :
+    EN p (P p (ffDRPRegisterCut g b)
+        (ffDRPProtectedRounds p g f (ffDRPInPair p g b (reg_nat_age delay)) (delay+1))) =
+        𝟙+𝟙 := by
+    have hh := ff_drp_late_register_prearrival p g h f b delay 0
+    rw [Nat.add_zero] at hh
+    rw [ffDRPProtectedRounds,hh]
+    change EN p (P p (ffDRPRegisterCut g b) (ffDRPProtectedRound p g f (ffDRPInPair p g b o))) = _
+    rw [ff_drp_in_pair_arrival p g h,reg_packet_fixed,← omegaHaarCompletion_pair_self,reg_packet_norm]
+
+theorem ff_drp_no_finite_register_history_predicts (p : N) (g : FFLateralSite) (h : g.arity = o)
+    (f : TreeN) (delay : Nat) :
+    ∃ x : H p, EN p x = 𝟙+𝟙 ∧
+        (∀ k ≤ delay, ffDRPRegisterPairRead p g (ffDRPProtectedRounds p g f x k) =
+            ffDRPRegisterPairRead p g (ffDRPProtectedRounds p g f (Z p) k)) ∧
+        ffDRPRegisterPairRead p g (ffDRPProtectedRounds p g f x (delay+1)) ≠
+            ffDRPRegisterPairRead p g (ffDRPProtectedRounds p g f (Z p) (delay+1)) := by
+    let x := ffDRPInPair p g false (reg_nat_age delay)
+    have hz (n : Nat) : ffDRPProtectedRounds p g f (Z p) n = Z p := by
+        induction n with
+        | zero => rfl
+        | succ n ih => rw [ffDRPProtectedRounds,ih,reg_round_zero]
+    refine ⟨x,?_,?_,?_⟩
+    · rw [← omegaHaarCompletion_pair_self]
+      exact reg_pair_in_norm p g false _
+    · intro k hk
+      unfold ffDRPRegisterPairRead
+      rw [hz,omegaHaarCompletion_reminimize_zero,omegaHaarCompletion_reminimize_zero]
+      exact Prod.ext (ff_drp_late_full_register_history p g h f false false delay k hk)
+          (ff_drp_late_full_register_history p g h f false true delay k hk)
+    · intro he
+      have hh := congrArg (fun q : H p × H p => EN p q.1) he
+      change EN p (P p (ffDRPRegisterCut g false) (ffDRPProtectedRounds p g f x (delay+1))) =
+        EN p (P p (ffDRPRegisterCut g false) (ffDRPProtectedRounds p g f (Z p) (delay+1))) at hh
+      rw [ff_drp_late_full_register_appears p g h f false delay,hz,omegaHaarCompletion_reminimize_zero,
+          ← omegaHaarCompletion_pair_self,omegaHaarCompletion_pair_zero_right] at hh
+      have hn : (𝟘 : R) < 𝟙+𝟙 := by
+          have ht := TreeR.add_lt_add_right (𝟙 : R) (TreeR.zero_lt_one (K := QStar))
+          rw [zero_add] at ht
+          exact TreeR.lt_trans TreeR.zero_lt_one ht
+      rw [hh] at hn
+      exact TreeR.lt_irrefl _ hn
+
+#print axioms ff_drp_original_step_fixes_register_mode
+#print axioms ff_drp_original_step_fixes_register_sector
+#print axioms ff_drp_exact_register_write
+#print axioms ff_drp_register_advance
+#print axioms ff_drp_fixed_register_reads
+#print axioms ff_drp_write_leaves_older_packets
+#print axioms ff_drp_protected_first_write
+#print axioms ff_drp_protected_retains
+#print axioms ff_drp_protected_round_add
+#print axioms ff_drp_protected_write_with_old_record
+#print axioms ff_drp_protected_fixed_energy
+#print axioms ff_drp_register_advance_preserves_cut
+#print axioms ff_drp_protected_iterate
+#print axioms ff_drp_forever_fixed_energy
+#print axioms ff_drp_original_step_fixes_register_arm
+#print axioms ff_drp_register_precursor_dark
+#print axioms ff_drp_register_precursor_writes
+#print axioms ff_drp_register_contrast_cut
+#print axioms ff_drp_register_contrast_retains
+#print axioms ff_drp_register_precursor_iterate
+#print axioms ff_drp_register_contrast_norm
+#print axioms ff_drp_register_precursor_energy_history
+#print axioms ff_drp_register_lag_separates
+#print axioms ff_drp_register_genuine_iterate
+#print axioms ff_drp_register_same_energy_different_lag
+#print axioms ff_drp_register_genuine_dark
+#print axioms ff_drp_register_all_energy_histories_match
+#print axioms ff_drp_in_pair_advance
+#print axioms ff_drp_in_pair_arrival
+#print axioms ff_drp_writer_returns_front
+#print axioms ff_drp_front_return_round
+#print axioms ff_drp_old_bank_passes_round
+#print axioms ff_drp_burst_admits_one
+#print axioms ff_drp_burst_register_dark
+#print axioms ff_drp_burst_normal_form
+#print axioms ff_drp_burst_cut_history
+#print axioms ff_drp_burst_positive_lag
+#print axioms ff_drp_burst_original_cuts_dark
+#print axioms ff_drp_burst_budget
+#print axioms ff_drp_burst_exhausted
+#print axioms ff_drp_burst_dark_forever_after
+#print axioms ff_drp_genuine_rounds_normal
+#print axioms ff_drp_burst_mimics_energy_and_lag
+#print axioms ff_drp_burst_vs_genuine_cross_round
+#print axioms ff_drp_record_advance_isometry
+#print axioms ff_drp_norm_two_swap_selfadjoint
+#print axioms ff_drp_new_record_pullback
+#print axioms ff_drp_old_record_pullback
+#print axioms ff_drp_record_cohort_pullback
+#print axioms ff_drp_cohort_read_regional
+#print axioms ff_drp_cohort_read_idempotent
+#print axioms ff_drp_cohort_read_selfadjoint
+#print axioms ff_drp_cohort_energy_exact
+#print axioms ff_drp_cohort_dark_without_source
+#print axioms ff_drp_distinct_cohort_pair
+#print axioms ff_drp_distinct_cohorts_annihilate
+#print axioms ff_drp_burst_all_written_cohorts_dark
+#print axioms ff_drp_writer_isometry
+#print axioms ff_drp_protected_round_isometry
+#print axioms ff_drp_protected_rounds_energy
+#print axioms ff_drp_cohort_energy_split
+#print axioms ff_drp_cohort_bessel
+#print axioms ff_drp_written_labels_mem
+#print axioms ff_drp_written_labels_nodup
+#print axioms ff_drp_cohort_sum_pulls_back
+#print axioms ff_drp_selected_history_energy_split
+#print axioms ff_drp_selected_history_budget
+#print axioms ff_drp_full_written_history_budget
+#print axioms ff_drp_threshold_selected_budget
+#print axioms ff_drp_certified_cohort_scaled_energy
+#print axioms ff_drp_register_advance_autonomous_port
+#print axioms ff_drp_writer_captures_driven_bank
+#print axioms ff_drp_protected_driven_block
+#print axioms ff_drp_protected_driven_block_with_record
+#print axioms ff_drp_period_two_step
+#print axioms ff_drp_period_two_prefix
+#print axioms ff_drp_period_two_binary_ternary_example
+#print axioms ff_drp_stationary_pair_register_energies
+#print axioms ff_drp_period_two_from_empty
+#print axioms ff_drp_exact_regional_update
+#print axioms ff_drp_record_coords_regional
+#print axioms ff_drp_regional_input_iff
+#print axioms ff_drp_dark_full_register_arbitrary_boundary
+#print axioms ff_drp_no_closed_register_step
+#print axioms ff_drp_no_closed_full_register_step
+#print axioms ff_drp_late_register_prearrival
+#print axioms ff_drp_late_full_register_history
+#print axioms ff_drp_late_full_register_appears
+#print axioms ff_drp_no_finite_register_history_predicts
+end LocalStar.Rootless

@@ -1,0 +1,1 @@
+PASS 0170 integration and sequential 0171/0172 isolated deltas; canonical registry update still required.

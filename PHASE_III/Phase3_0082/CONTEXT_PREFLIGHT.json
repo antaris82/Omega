@@ -1,0 +1,31 @@
+{
+  "phase": "3.0082",
+  "source_inventory_lean_files": 1977,
+  "inventory_scope": "Lexical inventory and targeted interfaces, not exhaustive semantic review.",
+  "reused": [
+    "G266",
+    "G420",
+    "G477",
+    "G493",
+    "G494",
+    "G526-G530",
+    "G534",
+    "G550",
+    "G551-G556",
+    "R241",
+    "Phase3_0081"
+  ],
+  "new_candidates": [
+    "LocalStar.Rootless.p3cf_cut_canonical_bound",
+    "LocalStar.Rootless.p3cf_cut_finite_bound",
+    "LocalStar.Rootless.p3cf_sector_input_energy",
+    "LocalStar.Rootless.p3cf_support_cut_converges",
+    "LocalStar.Rootless.p3cf_reminimize_kirchhoff",
+    "LocalStar.Rootless.p3cf_reminimize_of_cut_kirchhoff",
+    "LocalStar.Rootless.p3cf_reminimize_fixed_iff_flow"
+  ],
+  "open": [
+    "New proofs not locally kernel checked.",
+    "Sector kernel codimension-one decomposition requires explicit approximation witnesses; arbitrary labels, bilateral/global T19, Rev48, N6 literal k=0, B4, Sigma1, SequenceLifting and Fan remain open."
+  ]
+}

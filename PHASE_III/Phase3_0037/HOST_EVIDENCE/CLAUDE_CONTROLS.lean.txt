@@ -1,0 +1,133 @@
+import Phase3_0036.OrbitCarrier
+
+/-! Claude-Hostkontrollen 3.0036 (nicht Teil des Quellbaums), Praefix p3alHost. -/
+
+open CSR CRing TField TOField TreeR ListOps
+namespace LocalStar.Rootless
+open Energy FTree Ground
+
+section
+variable (o : OmegaNode TreeN.zero) (b : TreeN) (x : Child (r248Arity b)) (ρ : R248Word b)
+local notation "V" => P3hPairSpace o b x ρ
+local notation "E" => p3hPairE o b x ρ
+local notation "R" => p3hPairRealize o b x ρ
+local notation "M" => p3iPairMask o b x ρ
+local notation "T" => p3vSignedJ o b x ρ
+local notation "δ" => r73HaarSqDist o
+local notation "u" => p3iPairUnit o b x ρ
+local notation "ev" => p3gTwice
+local notation "L" => p3cArityLimit o b (x::ρ)
+local notation "F" => (omegaRealTwo*omegaRealTwo)
+
+/-- N1: Ohne Disjunktheit keine Orthogonalitaet (s = t = alles, A = B = e_0). -/
+theorem p3alHostNEG_overlap_not_orthogonal :
+    ¬ ∀ (s t : TreeN → Bool) (A B : V), E (M s A) (M t B) = 𝟘 := by
+  intro h
+  have hh := h (fun _ => true) (fun _ => true) (u TreeN.zero) (u TreeN.zero)
+  rw [p3ak_mask_all,p3i_pair_unit_energy] at hh
+  exact TreeR.zero_ne_one hh.symm
+
+/-- N2: Am Nullvektor ist die Parametrisierung nicht injektiv (hA ist noetig). -/
+theorem p3alHostNEG_zero_probe_not_injective :
+    p3akOrbitEncode o b x ρ (p3hPairZero o b x ρ) (fun _ => false) =
+      p3akOrbitEncode o b x ρ (p3hPairZero o b x ρ) (fun _ => true) :=
+  Subtype.ext ((p3v_signed_zero o b x ρ _).trans (p3v_signed_zero o b x ρ _).symm)
+
+/-- N2': am Nullvektor fallen Antipoden zusammen (Abstand 4 E(0,0) = 0). -/
+theorem p3alHostPOS_antipode_zero_probe (σ : Ray Bool) :
+    T (fun i => !(σ i)) (p3hPairZero o b x ρ) = T σ (p3hPairZero o b x ρ) :=
+  (p3v_signed_zero o b x ρ _).trans (p3v_signed_zero o b x ρ _).symm
+
+/-- N3: keine Ultrametrik am Grenzvektor (zwei Bits): der Abstand σ↔υ ist echt
+    groesser als jeder der beiden Teilabstaende. -/
+theorem p3alHostNEG_not_ultrametric (A : V) (hA : R A = L) :
+    let σ : Ray Bool := fun _ => false
+    let τ : Ray Bool := fun a => decide (a = TreeN.zero)
+    let υ : Ray Bool := fun a => decide (a = TreeN.zero ∨ a = TreeN.succ TreeN.zero)
+    δ (R (T σ A)) (R (T τ A)) < δ (R (T σ A)) (R (T υ A)) ∧
+      δ (R (T τ A)) (R (T υ A)) < δ (R (T σ A)) (R (T υ A)) := by
+  intro σ τ υ
+  have h01 : TreeN.zero ≠ TreeN.succ TreeN.zero := fun h => TreeN.succ_ne_zero TreeN.zero h.symm
+  have hu : p3yDifferenceMask σ υ =
+      fun i => p3yDifferenceMask σ τ i || p3yDifferenceMask τ υ i := by
+    funext i
+    unfold p3yDifferenceMask
+    change (!(false == decide ((p3gPairAddress i).1 = TreeN.zero ∨ (p3gPairAddress i).1 = TreeN.succ TreeN.zero))) =
+      ((!(false == decide ((p3gPairAddress i).1 = TreeN.zero))) ||
+        !(decide ((p3gPairAddress i).1 = TreeN.zero) ==
+          decide ((p3gPairAddress i).1 = TreeN.zero ∨ (p3gPairAddress i).1 = TreeN.succ TreeN.zero)))
+    by_cases h0 : (p3gPairAddress i).1 = TreeN.zero
+    · rw [decide_eq_true (Or.inl h0),decide_eq_true h0]; rfl
+    · by_cases h1 : (p3gPairAddress i).1 = TreeN.succ TreeN.zero
+      · rw [decide_eq_true (Or.inr h1),decide_eq_false h0]; rfl
+      · rw [decide_eq_false (fun h => h.elim h0 h1),decide_eq_false h0]; rfl
+  have hd : (fun i => !(p3yDifferenceMask σ τ i) && p3yDifferenceMask τ υ i) = p3yDifferenceMask τ υ := by
+    funext i
+    unfold p3yDifferenceMask
+    change ((!(!(false == decide ((p3gPairAddress i).1 = TreeN.zero)))) &&
+        !(decide ((p3gPairAddress i).1 = TreeN.zero) ==
+          decide ((p3gPairAddress i).1 = TreeN.zero ∨ (p3gPairAddress i).1 = TreeN.succ TreeN.zero))) =
+      !(decide ((p3gPairAddress i).1 = TreeN.zero) ==
+          decide ((p3gPairAddress i).1 = TreeN.zero ∨ (p3gPairAddress i).1 = TreeN.succ TreeN.zero))
+    by_cases h0 : (p3gPairAddress i).1 = TreeN.zero
+    · rw [decide_eq_true (Or.inl h0),decide_eq_true h0]; rfl
+    · rw [decide_eq_false h0]; rfl
+  have hsum : δ (R (T σ A)) (R (T υ A)) = δ (R (T σ A)) (R (T τ A)) + δ (R (T τ A)) (R (T υ A)) := by
+    rw [p3y_signed_distance_exact,p3y_signed_distance_exact,p3y_signed_distance_exact,hu,
+      p3ak_mask_union_energy,hd,left_distrib]
+  have hpos : ∀ (α β : Ray Bool) (n : TreeN), α n ≠ β n → 𝟘 < δ (R (T α A)) (R (T β A)) := by
+    intro α β n hn
+    have hg := p3ai_limit_probe_gap o b x ρ A hA α β n hn
+    have hp := TreeR.ofQ_lt_ofQ (p3f_incrementQ_pos b x ρ (ev n))
+    rw [TreeR.ofQ_zero] at hp
+    exact TreeR.lt_of_lt_of_le hp hg
+  have hlt : ∀ y z : TreeR QStar, 𝟘 < z → y < y + z := by
+    intro y z hz
+    have h := TreeR.add_lt_add_right y hz
+    rw [zero_add,add_comm] at h
+    exact h
+  have hτυ : τ (TreeN.succ TreeN.zero) ≠ υ (TreeN.succ TreeN.zero) := by
+    change decide (TreeN.succ TreeN.zero = TreeN.zero) ≠
+      decide (TreeN.succ TreeN.zero = TreeN.zero ∨ TreeN.succ TreeN.zero = TreeN.succ TreeN.zero)
+    rw [decide_eq_false (fun h => h01 h.symm),decide_eq_true (Or.inr rfl)]
+    exact Bool.noConfusion
+  have hστ : σ TreeN.zero ≠ τ TreeN.zero := by
+    change false ≠ decide (TreeN.zero = TreeN.zero)
+    rw [decide_eq_true rfl]
+    exact Bool.noConfusion
+  rw [hsum]
+  refine ⟨hlt _ _ (hpos τ υ _ hτυ),?_⟩
+  have h := hlt (δ (R (T τ A)) (R (T υ A))) _ (hpos σ τ _ hστ)
+  rw [add_comm] at h
+  exact h
+
+end
+end LocalStar.Rootless
+
+#print axioms LocalStar.Rootless.p3alHostNEG_overlap_not_orthogonal
+#print axioms LocalStar.Rootless.p3alHostNEG_zero_probe_not_injective
+#print axioms LocalStar.Rootless.p3alHostPOS_antipode_zero_probe
+#print axioms LocalStar.Rootless.p3alHostNEG_not_ultrametric
+
+namespace LocalStar.Rootless
+open Energy FTree Ground
+section
+variable (o : OmegaNode TreeN.zero) (b : TreeN) (x : Child (r248Arity b)) (ρ : R248Word b)
+local notation "V" => P3hPairSpace o b x ρ
+local notation "R" => p3hPairRealize o b x ρ
+local notation "M" => p3iPairMask o b x ρ
+local notation "δ" => r73HaarSqDist o
+local notation "ev" => p3gTwice
+local notation "L" => p3cArityLimit o b (x::ρ)
+
+/-- P1 (zu M3): die vertauschte Distanzrichtung ist ebenfalls wahr (Symmetrie);
+    die Ablehnung von M3 ist rein beweisabhaengig. -/
+theorem p3alHostPOS_tail_exact_swapped (A : V) (hA : R A = L) (r : TreeN) :
+    δ (R (M (p3iCutMask (ev r)) A)) (R A) = ofQ (p3cTailQ b (Word.depth (x::ρ)) (b+ev r)) := by
+  rw [p3g_sqdist_symm]
+  exact p3ak_limit_probe_tail_exact o b x ρ A hA r
+
+end
+end LocalStar.Rootless
+
+#print axioms LocalStar.Rootless.p3alHostPOS_tail_exact_swapped

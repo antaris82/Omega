@@ -1,0 +1,1 @@
+PASS 18958 exact rational checks (refinement, arity tail, and coarsening identities; not Lean tests)

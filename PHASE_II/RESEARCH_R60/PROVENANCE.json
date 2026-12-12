@@ -1,0 +1,14 @@
+{
+  "schema": "cnna.r60.provenance.v1",
+  "project_basis": "R59",
+  "r59_base_zip_sha256": "e10a9e604e779787a364c43d27b4f5d87fdc9745dea4fddfae22e173b37f4ac0",
+  "r59_environment_zip_sha256": "106d73b3ec806f1b9d000d4af59c4c1e5f923113363d29506e7c6a592dd28905",
+  "verified_r59_export_hashes": 11,
+  "environment_sha256": "608c7bba88498a3bd7d5168171dea919c01e8bb5e3d8be6436651f558b64c466",
+  "graph_sha256": "2d7ac1ac591b8f27ebcfb3c4cecbfa849a33e2321bd2e148b277934fcb000c21",
+  "lean_math_files_in_base": 1582,
+  "new_lean_candidate_outside_lake_count": 3,
+  "new_kernel_build_here": false,
+  "editorial_gate": "NOT_READY",
+  "dataset_materialization": "R59 export is external evidence; no full 9.4MB duplicate embedded in complete project"
+}

@@ -1,0 +1,4 @@
+N current 37246 frozen 37246 added 0 removed 0
+T current 413641 frozen 413641 added 0 removed 0
+V current 891453 frozen 891453 added 0 removed 0
+PASS: fresh actual graph reproduces all snapshot declaration identities and type/value dependency edges.

@@ -1,0 +1,12 @@
+Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)
+'LocalStar.Rootless.ff_self_outside_dark' depends on axioms: [propext, Quot.sound]
+'LocalStar.Rootless.ff_self_outside_selfAdjoint' depends on axioms: [propext, Quot.sound]
+'LocalStar.Rootless.ff_self_exterior_selfAdjoint' depends on axioms: [propext, Quot.sound]
+'LocalStar.Rootless.ff_self_exterior_nonneg' depends on axioms: [propext, Quot.sound]
+'LocalStar.Rootless.ff_self_ingress_egress_adjoint' depends on axioms: [propext, Quot.sound]
+'LocalStar.Rootless.ff_self_two_shift_pair' depends on axioms: [propext, Quot.sound]
+'LocalStar.Rootless.ff_self_regional_divided_difference' depends on axioms: [propext, Quot.sound]
+'LocalStar.Rootless.ff_self_shifted_energy_lower' depends on axioms: [propext, Quot.sound]
+'LocalStar.Rootless.ff_self_divided_difference_residual' depends on axioms: [propext, Quot.sound]
+'LocalStar.Rootless.ff_self_residual_iteration_exact' depends on axioms: [propext, Quot.sound]
+PASS: exact residual signs, finite static value with divergent slope, and positive-shift iteration bounds.

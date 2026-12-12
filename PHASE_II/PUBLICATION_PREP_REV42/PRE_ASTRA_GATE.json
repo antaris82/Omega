@@ -1,0 +1,57 @@
+{
+  "schema": "cnna.pre-astra-readiness.v1",
+  "status": "NOT_READY_FOR_ASTRA",
+  "mathematical_baseline": "Rev41 externally host-confirmed, productive source unchanged",
+  "documentation_package": "Rev42 English documentation and evidence candidate",
+  "checked": {
+    "lean_module_inventory": 1472,
+    "lake_libraries": 231,
+    "original_markdown_files": 74,
+    "german_dominant_markdown": 67,
+    "english_dominant_markdown": 1,
+    "mixed_or_technical_markdown": 6,
+    "tranche2_memberships_reviewed": 103,
+    "tranche2_confirmed": 85,
+    "tranche2_reassigned": 18,
+    "tranche2_evidence_theorems": 40
+  },
+  "release_blockers": [
+    {
+      "id": "R-LANG",
+      "state": "open",
+      "reason": "Active research and registry narrative is not yet consistently represented by reviewed English content; original 67 German-dominant Markdown files remain."
+    },
+    {
+      "id": "R-SCOPE",
+      "state": "open",
+      "reason": "Stable controlled vocabulary for ontic-static versus indexed growth/birth is now documented but historical usages are not all semantically classified."
+    },
+    {
+      "id": "R-TARGETS",
+      "state": "open",
+      "reason": "All 70 research threads, 61 subthread candidates and target theorem sets need semantic review; earlier name-based scores are not valid."
+    },
+    {
+      "id": "R-MEMBERS",
+      "state": "open",
+      "reason": "Complete historical memberships must be reviewed; tranche2 decisions are staged but not globally merged and verified."
+    },
+    {
+      "id": "R-PREM",
+      "state": "open",
+      "reason": "Noncanonical premises must be exposed as conditional or closed for specific theorem scopes; P55 has no proved spectral mode witness."
+    },
+    {
+      "id": "R-ENV",
+      "state": "open",
+      "reason": "Integrate G769 and G770 together if accepted, then regenerate fresh graph and binders; do not use the Rev39 graph as if it included them."
+    },
+    {
+      "id": "R-REPRO",
+      "state": "open",
+      "reason": "English publication projection must be deterministically generated, anchored, and independently proofread."
+    }
+  ],
+  "policy": "Astra must not be run on a purportedly complete current classification until all release blockers are closed or explicitly scoped out with completeness impact.",
+  "prior_gate": "NOT_READY_FOR_ASTRA"
+}

@@ -1,0 +1,77 @@
+{
+  "inputs": [
+    {
+      "path": "PHASE_III/Phase3_0147/DOT_REVIEW/CNNA_3.0146_Actual_Second_Lane_Lean_Review.zip",
+      "sha256": "3505473fb3d97726b6b7db888a6a08a48c284410f305e6ed68a54c4e108823fe",
+      "reported_intrinsic_audit_count": 108,
+      "status": "External isolated evidence, not current host integration",
+      "members": {
+        "GlobalOutput.lean": "5b88b8214887387b01e2aa95d0810af03fba8c5f196a25b18c49e75ba1551177",
+        "SideSeed.lean": "d3e265b0f3727a7fb108191526aed95d073189a74905817f21319a58e14be367",
+        "ActualWander.lean": "f8cf47bd3c08e41681156d16cb4f1e1a1b2050e2c3912c532999bf2ebd95f71a",
+        "LaneRead.lean": "2ce04fbff07ca6ae06a9011eee751e226c8c1b185beb953931d1ce7eb9fbdbe0",
+        "ActualSharp.lean": "a0fb488584b236c62e7061d95fb803b3dbd09565657f23a442b7459323d01695",
+        "AuxCompletion.lean": "d9ded411291b7dd6ca6975032f68d8c58a530fcb55dd01b3f01d6dcbe2873ae6",
+        "ActualAux.lean": "edf2c6ecfbcbbc3040ee4e574df447f15602d918ee9bbb6488ae9fc161ad9daa",
+        "HeadCellDelay.lean": "1221010957af0114ada988b5d2c2895ad5d159f68cb7cfa3ccba5aaa5e12b43a",
+        "ActualHistory.lean": "cf193e7f22de3bd2586659b52b1eb8874e1f70adf679e567e668fe5855c5e177",
+        "CarrierAudit.lean": "a5c1dfb3e06b64a87b0e2a066afd0826333a1f95cc1de0a8ff1fba07352b0700",
+        "FiniteSpectral.lean": "037390e5e4abe7e43e7e8ff9a87ac9246d9fb7904c0002db5e86b0b80748803e",
+        "README.md": "45f893e05e17e10c59916da1dc5283c65bc3eae2d3ad69cb0e09a4dd26f9db49",
+        "VALIDATE.sh": "305efcadc9b7745ea296331b3ac97434dfbb0c2138489955377566ad2a6f9d56",
+        "PACKAGE.sh": "35541c7d961c82f22b2d5a9fd05b8ed137a5d56420096ec7b3aa549664eba28b",
+        "CARRIER_AUDIT.log": "724dbe3ba36f307c748d80dcb6dcc6c619985ea3a5fe179da50706ba2df0c7d5",
+        "LANE.log": "241ea202a5e8f9175ad8bfaf0c630d8dbb312921a7d459e3065a62cfb3cc55f6",
+        "AUX_EXT.log": "e404e9e98ed8df69bfcbd666a7b1b2e1b5821c9ac7b193ef233d41950e7820b6",
+        "HEAD.log": "573fd54ed3e02736f8f03915a6f17e293bb889beab3fec26519d0b78e6954eca",
+        "FOURIER.log": "5a97214805333b3cb54f87895aa5b6557879257ec2164ac6e4490cf8342bf55f",
+        "base/BASE.log": "62ff2b5cc53437dd3cd28d9b3f5299826c485f45dca135f35402409198bdc2e0",
+        "base/AuxHistory.lean": "ffff7f7ccf194ade4f1d4cb651ed3af3f377222d9e42143a8f84b20d99aff235",
+        "base/AxiomAudit.lean": "3d4494b8d7c633d7c2d20ecbd705af471a5e542c42468192b2bdf4971a05694f",
+        "base/ChannelStep.lean": "0923803a713e3a100b3cd1e2ba28eec00c7b9c1be419caa9960577fec17239c3",
+        "base/ConverterWord.lean": "61db08110c755fd1e7d201357c923b536cee361556b5435a7dfe336b624192e6",
+        "base/CorrectedOutput.lean": "e0963e15ba61955cb692795e76f5f6d64ca623a5d46c2648ed99137c09702a3a",
+        "base/FrontShadowTree.lean": "3b5b8541f199b65da1b492fb13ec000342922ac2c5053eca12f20597f8efb15d",
+        "base/HoldingApply.lean": "50315f9a458850a49059453cadd836cf32c68562186bc9734d0501422e1baedd",
+        "base/HoldingDiagonal.lean": "11689519cf21471f3ba4a43ea93a7a47bd985566d09db0cb7fc910468dfb6e6d",
+        "base/HoldingPlane.lean": "25e0f2aae3c5906742e7ec71ca2a1878e0dd7111ab1ac009cf3c42c64d800f3c",
+        "base/PacketPassage.lean": "ac51863095b1dfd04bc0d12fe9ee9a4a0a8ebba9297364f7ce7becad171327b3",
+        "base/PrimitiveFront.lean": "002b68f3184f1556aa74848c6609e8b860a66554d5fa7613dc2b76328303d9a2",
+        "base/ProtectedRecord.lean": "8030d6e618ce314a413acca53156bdc255357dc0352497e5c2a3b68e1d7502de",
+        "base/ProvenanceAudit.lean": "6c9780176aa66837b228d85fc543c4672a848ec6f3dc59caa18b6f48f9ae64c9",
+        "base/ProvenanceExact.lean": "7ebe0b696822ab0142e0fc451b8f2a1e75a63a192405ba606c6412e8270f90bd",
+        "base/ProvenanceMoments.lean": "fe7b85a3d2485b1ae4d06ed3e45d4ec4a9c7311ecf8f064e742d8799604d5d69",
+        "base/RecordApply.lean": "4abf994e7d9f12e92693cc5c0585a700892215e7c06a0894f9f634d6fe5b5ed2",
+        "base/TwoStepLabels.lean": "6e64a20df27f3c3a54cad489bb2b0557e0b65d83fe93272d39624b6ccac49424",
+        "base/VALIDATE.sh": "544c5c15e1ccc38db44f0072b830153f5228225b2db315eac14a34e74d512a2d",
+        "base/NEW_VALIDATE.sh": "f740febdc778fb75c2c773f9b2f6eddf33a976c0908d51b526910b3dd379ff09",
+        "base/Phase3_0107/ModeLadder.lean": "41b7776ebc20f4c0e651f1998bf0b1efb2fec8ae7e5b3ba056054c37cb088d22"
+      }
+    },
+    {
+      "path": "PHASE_III/Phase3_0147/DOT_REVIEW/CNNA_3.0146_Preparation_Rule_Lean_Addendum.zip",
+      "sha256": "be2d5eb2d749f3f8eb10bef02a01d5cc0be3507f4cb20743db8496297a339df9",
+      "reported_intrinsic_audit_count": 28,
+      "status": "External isolated evidence, not current host integration",
+      "members": {
+        "PreparationRule.lean": "d1a088fae3a17b6cd775f42ac44d58c39130ada21e72ad24ff22192fb2e39623",
+        "PreparationAudit.lean": "b46580fcb0a57f4ca1f4413bff6446ce5d5b0c3ef9eac73f3ada955c2cebaf06",
+        "VALIDATE_PREPARATION.sh": "942755d0fb3e9fa9bcedae66c26fe8d57aa094e76d4ae9403a2673d5d5537f02",
+        "README_PREPARATION.md": "b230a9af500b76a26ddd584b0127c911477a8282a964abaedc23158f8c9c2e08",
+        "PREPARATION_VALIDATION.log": "325aa6f60702f17d2705cb7cac6ba8ac2c361d87e272611f8b2a27c2e3667cca"
+      }
+    }
+  ],
+  "separate_mathlib_comparison_count": 13,
+  "ported_named_targets": 67,
+  "uncompiled": true,
+  "pending": [
+    "LaneRead",
+    "ActualSharp",
+    "AuxCompletion",
+    "ActualAux",
+    "HeadCellDelay",
+    "ActualHistory",
+    "FiniteSpectral carrier bridge"
+  ]
+}

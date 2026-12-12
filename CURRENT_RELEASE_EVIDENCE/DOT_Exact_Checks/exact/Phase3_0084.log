@@ -1,0 +1,13 @@
+PASS 17676 exact assertions
+coercivity 96
+coordinate 1616
+denominator 12
+direct 496
+energy 96
+gram 726
+root_value 96
+row 496
+selected_potential 5488
+side_cone 7648
+solve 496
+zero_extension_counterexample 410

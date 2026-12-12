@@ -1,0 +1,3 @@
+PASS rational density, complement memory and wave checks (vector-step cases): 486
+PASS finite-cycle pre-wrap capture checks: 294
+LIMIT: finite cycles recur; no evidence here for infinite-rank, Fredholm, GNS type, or KMS conclusions.

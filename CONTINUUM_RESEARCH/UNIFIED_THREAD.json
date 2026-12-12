@@ -1,0 +1,1638 @@
+{
+  "contracts": [
+    {
+      "id": "GRC-01",
+      "kind": "SEMANTIC_RESEARCH_DEPENDENCY_NOT_KERNEL_EDGE",
+      "modules": [
+        "TreeAnalysis.Instances",
+        "TreeAnalysis.ArityCompletionTransfer",
+        "TreeAnalysis.CompletionCharacterization"
+      ],
+      "obligation": "Scalar maps must descend actual quotient relations and preserve operations/order; distinguish named vs classical completeness.",
+      "source": "FOUNDATION",
+      "target": "RESPONSE_VARIATION"
+    },
+    {
+      "id": "GRC-02",
+      "kind": "SEMANTIC_RESEARCH_DEPENDENCY_NOT_KERNEL_EDGE",
+      "modules": [
+        "Rootless_Global.G548HaarCompletionDiagonal",
+        "Rootless_Global.G549HaarCompletionEnergyAlgebra",
+        "Rootless_Global.G550HaarCompletionBilinearEnergy",
+        "Rootless_Global.G551HaarCompletionReminimization"
+      ],
+      "obligation": "Global free minimization and named response energy, not primitive distance, feed geometric carriers.",
+      "source": "DERIVED_OMEGA",
+      "target": "RESPONSE_VARIATION"
+    },
+    {
+      "id": "GRC-03",
+      "kind": "SEMANTIC_RESEARCH_DEPENDENCY_NOT_KERNEL_EDGE",
+      "modules": [
+        "Phase3_0006.ChainHilbert",
+        "Rootless_Global.G644HaarBivectorCoordinateBridge",
+        "Rootless_Global.G663HaarSignedFrameReflection",
+        "Rootless_Global.G664HaarMarkedSignedPrincipalChart",
+        "Rootless_Global.G665HaarLorentzFrameAdaptation",
+        "Rootless_Global.G666HaarMarkedLorentzLieClassification"
+      ],
+      "obligation": "Actual normalized increments and transported signed pairing; arbitrary k,n; no arity/dimension selection.",
+      "source": "RESPONSE_VARIATION",
+      "target": "ALGEBRA_AND_MARKING"
+    },
+    {
+      "id": "GRC-04",
+      "kind": "SEMANTIC_RESEARCH_DEPENDENCY_NOT_KERNEL_EDGE",
+      "modules": [
+        "Rootless_Global.G654HaarTwistedSkewComparison",
+        "Rootless_Global.G659HaarTwistedLieBridge",
+        "LocalStar.CliffordBivectorLie",
+        "LocalStar.EvenCliffordClassification",
+        "LocalStar.TransverseQuaternion",
+        "LocalStar.ZornAssociativeObstruction"
+      ],
+      "obligation": "Intertwine products, orientation and marking; preserve distinct positive and signed forms; no automatic boost identification.",
+      "source": "ALGEBRA_AND_MARKING",
+      "target": "TRANSPORT_AND_TOPOLOGY"
+    },
+    {
+      "id": "GRC-05",
+      "kind": "SEMANTIC_RESEARCH_DEPENDENCY_NOT_KERNEL_EDGE",
+      "modules": [
+        "Phase3_0062.LineHolonomy",
+        "Phase3_0092.WaveCore",
+        "Phase3_0122.WaveReadout"
+      ],
+      "obligation": "Construct actual compatible atlas, group lifts and domains; compare spectral dynamics on that carrier, not primitive tree.",
+      "source": "TRANSPORT_AND_TOPOLOGY",
+      "target": "SPECTRAL_AND_DYNAMICS"
+    },
+    {
+      "id": "GRC-06",
+      "kind": "SEMANTIC_RESEARCH_DEPENDENCY_NOT_KERNEL_EDGE",
+      "modules": [
+        "Phase3_0123.WaveLift",
+        "Phase3_0124.RecordMonotonicity",
+        "Phase3_0124.JointRead",
+        "Phase3_0124.SplitPulse"
+      ],
+      "obligation": "Liftability, finite vs strong recurrence, regional absorber vs stable joint records. No particle or Born selection postulate.",
+      "source": "SPECTRAL_AND_DYNAMICS",
+      "target": "STATES_RECORDS"
+    },
+    {
+      "id": "GRC-07",
+      "kind": "SEMANTIC_RESEARCH_DEPENDENCY_NOT_KERNEL_EDGE",
+      "modules": [
+        "DimensionFoundation.TransverseBasis",
+        "LocalStar.CliffordCore",
+        "LocalStar.CliffordSpinCerts",
+        "LocalStar.QuaternionLie",
+        "LocalStar.ResponseFullLieClassification",
+        "LocalStar.ZornDerivationCompleteness"
+      ],
+      "obligation": "Import existing product carriers and certificates rather than parallel arithmetic. Verify orientation and algebra isomorphism.",
+      "source": "FOUNDATION",
+      "target": "ALGEBRA_AND_MARKING"
+    },
+    {
+      "id": "GRC-08",
+      "kind": "SEMANTIC_RESEARCH_DEPENDENCY_NOT_KERNEL_EDGE",
+      "modules": [],
+      "obligation": "Source, host, semantic and classical bridge evidence remain separate. No new kernel edges from this navigation.",
+      "source": "EVIDENCE",
+      "target": "FOUNDATION"
+    }
+  ],
+  "existing_main_threads": [
+    "H-HILBERT",
+    "H-ORDER-COMPLEX-SPLIT",
+    "H-CONTINUUM"
+  ],
+  "external_comparison": {
+    "bridge_modules": [
+      "Bridge/AlgebraEvaluation.lean",
+      "Bridge/DynamicsFormPort.lean",
+      "Bridge/E2OrientationFixture.lean",
+      "Bridge/ExactScalarPorts.lean",
+      "Bridge/FiniteIndexPort.lean",
+      "Bridge/NumberEvaluation.lean",
+      "Bridge/RealEvaluation.lean",
+      "Bridge/ResponseChart.lean",
+      "Bridge/ScalarChartPort.lean"
+    ],
+    "build_evidence": "MATHLIB_BRIDGE/BUILD_VERDICT.md",
+    "core_build_independent": true,
+    "historical_build_evidence": "3.0125 independent full build before copy retirement",
+    "migration_delta_sha256": "7ca6cc5429dfeb7404df2485071f0dd502b51d2ddb9a661333a006f40bf28762",
+    "path": "CONTINUUM_RESEARCH/MATHLIB_BRIDGE",
+    "release_scope": "MATHLIB_BRIDGE/COMPARISON_BASELINE.json",
+    "retired_copies": {
+      "Bridge/MarkedAlgebras.lean": {
+        "core_path": "PHASE_III/Phase3_0126/MarkedAlgebras.lean",
+        "sha256": "0dad33039897bdcdfd0b5381e2b1055b44c3be1b13a942bd5685ac319b2cd213"
+      },
+      "Phase3_0125/MarkedChart.lean": {
+        "core_path": "PHASE_III/Phase3_0125/MarkedChart.lean",
+        "sha256": "4058cc5a0406a7b56329a974286f5c071e3082c5f6d0971e1dac1b868d0797df"
+      }
+    },
+    "source_counts": {
+      "Bridge": 9,
+      "Dynamics": 335,
+      "Kinematics": 153,
+      "Phase3_0125": 0
+    },
+    "source_index_sha256": "0602d4a29008e38725086f08658b97aeecb7d6a4091641f7b780001c4b7e21fa",
+    "status": "REBUILD_REQUIRED_AFTER_CORE_INTEGRATION"
+  },
+  "id": "H-GENESIS-RESPONSE-CONTINUUM",
+  "lexical_inventory": {
+    "all_core_lean_files": 2190,
+    "all_core_lean_lines": 324835,
+    "matched_files": 2165,
+    "migration_note": "Seven historical candidate rows now point to host-checked Phase3_0197 copies; original census totals retained as historical totals.",
+    "path": "CONTINUUM_RESEARCH/STRUCTURE_INDEX.tsv",
+    "sha256": "13f9ade45c6e9d5edb01a3aa15ecac3d34234512a4bd1699a6aab948d9b4a49b"
+  },
+  "open": [
+    "Constructive Haar shell modulus",
+    "Actual common response geometry under refinement",
+    "Complete number-carrier and prerequisite transport to E1/E2",
+    "Chart transition intertwiners, topology, Spin cocycle",
+    "Distinguish local real complex structures from global complexification",
+    "Intrinsic selection of dimension, dynamics, orientation, time remains open",
+    "Record and spectral carrier bridge without new postulates"
+  ],
+  "source_anchors": [
+    {
+      "contract": "GRC-01",
+      "declarations": [
+        [
+          "abbrev",
+          "TreeRStar",
+          22
+        ],
+        [
+          "def",
+          "ofZR",
+          27
+        ],
+        [
+          "theorem",
+          "exists_inv_of_ne_of_markov",
+          53
+        ]
+      ],
+      "module": "TreeAnalysis.Instances",
+      "path": "Foundation/Completions/TreeAnalysis/Instances.lean",
+      "sha256": "6e7f9b36f2ec5142592e750976ef619584705b9be286339e791176fcd5d9be49",
+      "status": "kernelgeprueft"
+    },
+    {
+      "contract": "GRC-01",
+      "declarations": [
+        [
+          "structure",
+          "OFieldHom",
+          34
+        ],
+        [
+          "def",
+          "mapSeq",
+          79
+        ],
+        [
+          "structure",
+          "RealIso",
+          171
+        ]
+      ],
+      "module": "TreeAnalysis.ArityCompletionTransfer",
+      "path": "Foundation/Completions/TreeAnalysis/ArityCompletionTransfer.lean",
+      "sha256": "4373602dac12550d45dcafb4831fc08142ebe8fe705f806128b3e4d7a211d412",
+      "status": "kernelgeprueft"
+    },
+    {
+      "contract": "GRC-01",
+      "declarations": [
+        [
+          "def",
+          "UCMod",
+          39
+        ],
+        [
+          "def",
+          "mapSeqUC",
+          43
+        ],
+        [
+          "theorem",
+          "extendR_unique",
+          94
+        ]
+      ],
+      "module": "TreeAnalysis.CompletionCharacterization",
+      "path": "Foundation/Completions/TreeAnalysis/CompletionCharacterization.lean",
+      "sha256": "5279b6b6f493d0ee5194a97987069b16dcfd633cfea91b6de9fdc2e437dcda48",
+      "status": "kernelgeprueft"
+    },
+    {
+      "contract": "GRC-02",
+      "declarations": [
+        [
+          "def",
+          "OmegaHaarCompletionConverges",
+          97
+        ],
+        [
+          "theorem",
+          "omegaHaarCompletion_limit_unique",
+          102
+        ],
+        [
+          "theorem",
+          "omegaHaarCompletion_complete_of_named",
+          108
+        ]
+      ],
+      "module": "Rootless_Global.G548HaarCompletionDiagonal",
+      "path": "Interfaces/LocalGlobalBridge/Rootless_Global/G548HaarCompletionDiagonal.lean",
+      "sha256": "6444a49bfa8118ebbddca1064a0202c935af18a41f4749abd8e2df5583cf9b84",
+      "status": "kernelgeprueft"
+    },
+    {
+      "contract": "GRC-02",
+      "declarations": [
+        [
+          "def",
+          "omegaHaarNamedSumCut",
+          10
+        ],
+        [
+          "def",
+          "omegaHaarNamedSumData",
+          38
+        ],
+        [
+          "theorem",
+          "omegaHaarCompletion_energy_zero_iff",
+          145
+        ]
+      ],
+      "module": "Rootless_Global.G549HaarCompletionEnergyAlgebra",
+      "path": "Interfaces/LocalGlobalBridge/Rootless_Global/G549HaarCompletionEnergyAlgebra.lean",
+      "sha256": "31e2d5601adcda73f5ff1e9cfe13bb1f9e967a7bda79c47ce07995af516e4782",
+      "status": "kernelgeprueft"
+    },
+    {
+      "contract": "GRC-02",
+      "declarations": [
+        [
+          "theorem",
+          "omegaHaarCompletion_exhaustion_converges",
+          15
+        ],
+        [
+          "def",
+          "omegaHaarCompletion_pair",
+          37
+        ],
+        [
+          "theorem",
+          "omegaHaarCompletion_pair_converges",
+          41
+        ]
+      ],
+      "module": "Rootless_Global.G550HaarCompletionBilinearEnergy",
+      "path": "Interfaces/LocalGlobalBridge/Rootless_Global/G550HaarCompletionBilinearEnergy.lean",
+      "sha256": "42a275621f48ba0730a019287e2fc6d69ffc0eaa896f5e36be106432373c962a",
+      "status": "kernelgeprueft"
+    },
+    {
+      "contract": "GRC-02",
+      "declarations": [
+        [
+          "theorem",
+          "omegaHaarStageTrace_unique",
+          11
+        ],
+        [
+          "def",
+          "omegaHaarNamedReminimize",
+          19
+        ],
+        [
+          "theorem",
+          "omegaHaarCompletion_reminimize_energy_eq_iff",
+          112
+        ]
+      ],
+      "module": "Rootless_Global.G551HaarCompletionReminimization",
+      "path": "Interfaces/LocalGlobalBridge/Rootless_Global/G551HaarCompletionReminimization.lean",
+      "sha256": "6bc4f882dafbfbab5f94d743459a8a985993d749dc6caab2592d08deba96fe93",
+      "status": "kernelgeprueft"
+    },
+    {
+      "contract": "GRC-03",
+      "declarations": [
+        [
+          "theorem",
+          "p3f_pair_zero_of_strong_limit",
+          11
+        ],
+        [
+          "theorem",
+          "p3f_residual_pair_stage",
+          43
+        ],
+        [
+          "theorem",
+          "p3f_residual_pair_limit",
+          54
+        ],
+        [
+          "theorem",
+          "p3f_tail_pair_stage",
+          59
+        ],
+        [
+          "theorem",
+          "p3f_tail_pair_ancestor",
+          70
+        ],
+        [
+          "def",
+          "p3fIncrementQ",
+          96
+        ],
+        [
+          "theorem",
+          "p3f_increment_pair_rational",
+          99
+        ],
+        [
+          "theorem",
+          "p3f_incrementQ_pos",
+          105
+        ],
+        [
+          "def",
+          "p3fSqrtName",
+          113
+        ],
+        [
+          "theorem",
+          "p3f_sqrt_name_class",
+          116
+        ],
+        [
+          "def",
+          "p3fUnitScale",
+          120
+        ],
+        [
+          "def",
+          "p3fUnitIncrement",
+          123
+        ],
+        [
+          "theorem",
+          "p3f_unit_scale_certificate",
+          126
+        ],
+        [
+          "theorem",
+          "p3f_unit_increment_self",
+          133
+        ],
+        [
+          "theorem",
+          "p3f_unit_increment_pair_zero",
+          139
+        ],
+        [
+          "theorem",
+          "p3f_unit_increment_pair_distinct",
+          144
+        ],
+        [
+          "theorem",
+          "p3f_unit_frame",
+          152
+        ],
+        [
+          "def",
+          "p3fIncrementName",
+          157
+        ],
+        [
+          "theorem",
+          "p3f_increment_name_class",
+          160
+        ],
+        [
+          "def",
+          "p3fUnitIncrementName",
+          166
+        ],
+        [
+          "theorem",
+          "p3f_unit_name_class",
+          169
+        ],
+        [
+          "theorem",
+          "p3f_unit_projector_fixed",
+          174
+        ],
+        [
+          "theorem",
+          "p3f_unit_projector_killed",
+          182
+        ],
+        [
+          "def",
+          "p3fFrame4",
+          190
+        ]
+      ],
+      "module": "Phase3_0006.ChainHilbert",
+      "path": "PHASE_III/Phase3_0006/ChainHilbert.lean",
+      "sha256": "5681d85bce3db382fbf37c545df82f95e6861be61c53c52ae154310a47757329",
+      "status": "HOST_KERNEL_CHECKED_PRODUCTIVE"
+    },
+    {
+      "contract": "GRC-03",
+      "declarations": [
+        [
+          "structure",
+          "R175Frame",
+          15
+        ],
+        [
+          "theorem",
+          "r175Difference_cert",
+          63
+        ],
+        [
+          "theorem",
+          "r175Embed_difference",
+          69
+        ]
+      ],
+      "module": "Rootless_Global.G644HaarBivectorCoordinateBridge",
+      "path": "Interfaces/LocalGlobalBridge/Rootless_Global/G644HaarBivectorCoordinateBridge.lean",
+      "sha256": "bf864989374da6eede97b65b9504c381b79f1c56cfdd7e91661fd6800cc1ba98",
+      "status": "kernelgeprueft"
+    },
+    {
+      "contract": "GRC-03",
+      "declarations": [
+        [
+          "theorem",
+          "r177Reflection_image",
+          11
+        ],
+        [
+          "theorem",
+          "r177Reflection_kernel",
+          17
+        ],
+        [
+          "theorem",
+          "r177Frame_diagonal",
+          24
+        ]
+      ],
+      "module": "Rootless_Global.G663HaarSignedFrameReflection",
+      "path": "Interfaces/LocalGlobalBridge/Rootless_Global/G663HaarSignedFrameReflection.lean",
+      "sha256": "5e6028a7c17d269ed8a1d23ed9172c3001a07f2f60d648dcdcfe9f0fe7b4ca7d",
+      "status": "kernelgeprueft"
+    },
+    {
+      "contract": "GRC-03",
+      "declarations": [
+        [
+          "theorem",
+          "r177Marked_principalChart_exists",
+          10
+        ],
+        [
+          "theorem",
+          "r177MarkedMiddle_modes",
+          85
+        ],
+        [
+          "theorem",
+          "r177MarkedSplit_classification",
+          106
+        ]
+      ],
+      "module": "Rootless_Global.G664HaarMarkedSignedPrincipalChart",
+      "path": "Interfaces/LocalGlobalBridge/Rootless_Global/G664HaarMarkedSignedPrincipalChart.lean",
+      "sha256": "09feafb20a89f8e19c1e2b91435d829069a5a8879698fea7da5a2bf6be8da5b0",
+      "status": "kernelgeprueft"
+    },
+    {
+      "contract": "GRC-03",
+      "declarations": [
+        [
+          "def",
+          "r177RotateFrame",
+          10
+        ],
+        [
+          "def",
+          "r177RotateCoordinates",
+          23
+        ],
+        [
+          "theorem",
+          "r177RotateEmbed_cert",
+          26
+        ]
+      ],
+      "module": "Rootless_Global.G665HaarLorentzFrameAdaptation",
+      "path": "Interfaces/LocalGlobalBridge/Rootless_Global/G665HaarLorentzFrameAdaptation.lean",
+      "sha256": "41d866e64b7ebf2cd66a10fccdf85fb214ef5d751fe4b9452b38305253243944",
+      "status": "kernelgeprueft"
+    },
+    {
+      "contract": "GRC-03",
+      "declarations": [
+        [
+          "def",
+          "r177LineImage",
+          10
+        ],
+        [
+          "theorem",
+          "r177Line_scale",
+          13
+        ],
+        [
+          "theorem",
+          "r177Line_difference",
+          20
+        ]
+      ],
+      "module": "Rootless_Global.G666HaarMarkedLorentzLieClassification",
+      "path": "Interfaces/LocalGlobalBridge/Rootless_Global/G666HaarMarkedLorentzLieClassification.lean",
+      "sha256": "6a0427616d871b9e0fdd236585d9cc3b450980228db1b065127b3b380581e34b",
+      "status": "kernelgeprueft"
+    },
+    {
+      "contract": "GRC-04",
+      "declarations": [
+        [
+          "def",
+          "r176TwistedPair",
+          10
+        ],
+        [
+          "theorem",
+          "r176TwistedSkew_iff_commute",
+          16
+        ],
+        [
+          "theorem",
+          "r176TwistedSimple_not_skew",
+          79
+        ]
+      ],
+      "module": "Rootless_Global.G654HaarTwistedSkewComparison",
+      "path": "Interfaces/LocalGlobalBridge/Rootless_Global/G654HaarTwistedSkewComparison.lean",
+      "sha256": "7c2d39bf39e167a1117200435a7024a074a19df5af4b7d274c149710b649d3cb",
+      "status": "kernelgeprueft"
+    },
+    {
+      "contract": "GRC-04",
+      "declarations": [
+        [
+          "theorem",
+          "r177Twist_skew_iff",
+          41
+        ],
+        [
+          "theorem",
+          "r177MarkedTwist_skew_iff",
+          55
+        ],
+        [
+          "def",
+          "r177SignedAction",
+          66
+        ]
+      ],
+      "module": "Rootless_Global.G659HaarTwistedLieBridge",
+      "path": "Interfaces/LocalGlobalBridge/Rootless_Global/G659HaarTwistedLieBridge.lean",
+      "sha256": "300c08ac80c612fdbc8e99e8ccfb7157abed2e1f045603ae91b0a9b9e4848790",
+      "status": "kernelgeprueft"
+    },
+    {
+      "contract": "GRC-04",
+      "declarations": [
+        [
+          "structure",
+          "Biv",
+          50
+        ],
+        [
+          "structure",
+          "V4",
+          59
+        ],
+        [
+          "theorem",
+          "actS_unique",
+          813
+        ]
+      ],
+      "module": "LocalStar.CliffordBivectorLie",
+      "path": "LocalStars/Algebra/LocalStar/CliffordBivectorLie.lean",
+      "sha256": "41dd04bc7d026dd2d6680fe9d5c1cf06c8ef3fa83545e046d9e2ad3df030636c",
+      "status": "kernelgeprueft"
+    },
+    {
+      "contract": "GRC-04",
+      "declarations": [
+        [
+          "structure",
+          "KP",
+          62
+        ],
+        [
+          "theorem",
+          "isEven_iff",
+          357
+        ],
+        [
+          "theorem",
+          "even_clifford_hamilton",
+          975
+        ]
+      ],
+      "module": "LocalStar.EvenCliffordClassification",
+      "path": "LocalStars/Algebra/LocalStar/EvenCliffordClassification.lean",
+      "sha256": "c773fea84828f6f821a0ccdc63c39d8cc7e5c1e331d0cc68725d89172bc1850e",
+      "status": "kernelgeprueft"
+    },
+    {
+      "contract": "GRC-04",
+      "declarations": [
+        [
+          "theorem",
+          "crossNaive_unique",
+          538
+        ],
+        [
+          "theorem",
+          "qmul_no_zero_divisors",
+          732
+        ],
+        [
+          "theorem",
+          "qmul_orientations_differ",
+          787
+        ]
+      ],
+      "module": "LocalStar.TransverseQuaternion",
+      "path": "LocalStars/Core/LocalStar/TransverseQuaternion.lean",
+      "sha256": "4796860a8cefe6e98cbb62bbbefd161f858e3fa31876b6046f7fbdac970ce832",
+      "status": "kernelgeprueft"
+    },
+    {
+      "contract": "GRC-04",
+      "declarations": [
+        [
+          "class",
+          "AdvAssocRing",
+          14
+        ],
+        [
+          "theorem",
+          "cancel_self",
+          24
+        ],
+        [
+          "theorem",
+          "mul_zero'",
+          28
+        ],
+        [
+          "def",
+          "uPE",
+          33
+        ],
+        [
+          "def",
+          "onePE",
+          34
+        ],
+        [
+          "theorem",
+          "c_usq",
+          35
+        ],
+        [
+          "theorem",
+          "adv_assoc_sq",
+          37
+        ],
+        [
+          "theorem",
+          "adv_no_additive_multiplicative",
+          42
+        ]
+      ],
+      "module": "LocalStar.ZornAssociativeObstruction",
+      "path": "LocalStars/Algebra/LocalStar/ZornAssociativeObstruction.lean",
+      "sha256": "848734948b9cffe49b9ea529887ed448c6c68f6188e21a8fab551651ca43f82b",
+      "status": "kernelgeprueft"
+    },
+    {
+      "contract": "GRC-05",
+      "declarations": [
+        [
+          "def",
+          "p3blBargmann",
+          31
+        ],
+        [
+          "theorem",
+          "p3bl_bargmann_cyclic",
+          35
+        ],
+        [
+          "theorem",
+          "p3bl_bargmann_phase_left",
+          39
+        ],
+        [
+          "theorem",
+          "p3bl_bargmann_phase",
+          46
+        ],
+        [
+          "theorem",
+          "p3bl_bargmann_norm",
+          56
+        ],
+        [
+          "theorem",
+          "p3bl_line_loop",
+          61
+        ],
+        [
+          "theorem",
+          "p3bl_line_loop_read",
+          67
+        ],
+        [
+          "theorem",
+          "p3bl_line_loop_energy",
+          71
+        ]
+      ],
+      "module": "Phase3_0062.LineHolonomy",
+      "path": "PHASE_III/Phase3_0062/LineHolonomy.lean",
+      "sha256": "b153b434376ced5aea1156d353871f116009ed81a7ad7c3c819e670dc53c0599",
+      "status": "PRODUCTIVE_HOST_CONFIRMED"
+    },
+    {
+      "contract": "GRC-05",
+      "declarations": [
+        [
+          "def",
+          "cnnaWaveGenerator",
+          10
+        ],
+        [
+          "theorem",
+          "cnnaWaveGenerator_skew",
+          13
+        ],
+        [
+          "theorem",
+          "cnnaWaveGenerator_square",
+          30
+        ],
+        [
+          "def",
+          "cnnaWaveA",
+          42
+        ],
+        [
+          "def",
+          "cnnaWaveB",
+          43
+        ],
+        [
+          "theorem",
+          "cnnaWaveCayley_unit",
+          57
+        ],
+        [
+          "theorem",
+          "cnnaWaveCayley_Haar_unit",
+          67
+        ],
+        [
+          "def",
+          "cnnaWaveMode",
+          73
+        ],
+        [
+          "theorem",
+          "cnnaWaveMode_energy",
+          97
+        ],
+        [
+          "theorem",
+          "cnnaWaveMode_symplectic",
+          107
+        ]
+      ],
+      "module": "Phase3_0092.WaveCore",
+      "path": "PHASE_III/Phase3_0092/WaveCore.lean",
+      "sha256": "a8a9ad9b4fadf59c643268eec444a6e0e18775992bc9f92be32465e9204b591c",
+      "status": "kernelgeprueft"
+    },
+    {
+      "contract": "GRC-05",
+      "declarations": [
+        [
+          "theorem",
+          "p3dt_two_layer_full",
+          18
+        ],
+        [
+          "def",
+          "p3dtWaveStep",
+          29
+        ],
+        [
+          "theorem",
+          "p3dt_wave_inverse",
+          31
+        ],
+        [
+          "theorem",
+          "p3dt_wave_centered_read",
+          44
+        ],
+        [
+          "theorem",
+          "p3dt_wave_adjacent_read",
+          58
+        ]
+      ],
+      "module": "Phase3_0122.WaveReadout",
+      "path": "PHASE_III/Phase3_0122/WaveReadout.lean",
+      "sha256": "7d97ee91a74ee08d60658d5d6ded9cec626993361128e31d533399c214d41fe1",
+      "status": "PRODUCTIVE_INTEGRATED"
+    },
+    {
+      "contract": "GRC-06",
+      "declarations": [
+        [
+          "def",
+          "p3iwExterior",
+          16
+        ],
+        [
+          "def",
+          "p3iwCompress",
+          18
+        ],
+        [
+          "def",
+          "p3iwLiftChannel",
+          20
+        ],
+        [
+          "def",
+          "p3iwLiftDual",
+          22
+        ],
+        [
+          "theorem",
+          "p3iw_exterior_selfAdjoint",
+          24
+        ],
+        [
+          "theorem",
+          "p3iw_exterior_killed",
+          30
+        ],
+        [
+          "theorem",
+          "p3iw_exterior_idem",
+          36
+        ],
+        [
+          "theorem",
+          "p3iw_cross_adjoint",
+          46
+        ],
+        [
+          "theorem",
+          "p3iw_cross_covariance",
+          52
+        ],
+        [
+          "theorem",
+          "p3iw_cross_gram",
+          63
+        ],
+        [
+          "theorem",
+          "p3iw_dual_energy_bound",
+          70
+        ],
+        [
+          "theorem",
+          "p3iw_observation_kernel",
+          83
+        ],
+        [
+          "theorem",
+          "p3iw_read_reverse",
+          104
+        ]
+      ],
+      "module": "Phase3_0123.WaveLift",
+      "path": "PHASE_III/Phase3_0123/WaveLift.lean",
+      "sha256": "44bb0c1e3fb67b5131680548bdbe66d2bdcc3907511906845d520ea30d4c5fa2",
+      "status": "PRODUCTIVE_INTEGRATED"
+    },
+    {
+      "contract": "GRC-06",
+      "declarations": [
+        [
+          "theorem",
+          "p3dz_nested_read_budget",
+          17
+        ],
+        [
+          "theorem",
+          "p3dz_nested_read_mono",
+          23
+        ],
+        [
+          "theorem",
+          "p3dz_translate_anchor_inverse",
+          30
+        ],
+        [
+          "theorem",
+          "p3dz_fixed_read_transport",
+          36
+        ],
+        [
+          "theorem",
+          "p3dz_transport_record_budget",
+          46
+        ],
+        [
+          "theorem",
+          "p3dz_transport_record_mono",
+          52
+        ],
+        [
+          "theorem",
+          "p3dz_spine_step_order",
+          58
+        ],
+        [
+          "theorem",
+          "p3dz_spine_monotone",
+          67
+        ]
+      ],
+      "module": "Phase3_0124.RecordMonotonicity",
+      "path": "PHASE_III/Phase3_0124/RecordMonotonicity.lean",
+      "sha256": "c25b436010b6cbbeda36dc941bd2ee591722f304b4f088fbe89321bc37aa6a3f",
+      "status": "ISOLATED_KERNEL_CHECKED_INTEGRATION_PENDING"
+    },
+    {
+      "contract": "GRC-06",
+      "declarations": [
+        [
+          "theorem",
+          "p3dz_joint_hadamard_zero",
+          19
+        ],
+        [
+          "theorem",
+          "p3dz_joint_nonaffine",
+          27
+        ],
+        [
+          "theorem",
+          "p3dz_two_region_signal",
+          36
+        ],
+        [
+          "theorem",
+          "p3dz_side_null_iff",
+          51
+        ],
+        [
+          "theorem",
+          "p3dz_side_image_iff",
+          88
+        ]
+      ],
+      "module": "Phase3_0124.JointRead",
+      "path": "PHASE_III/Phase3_0124/JointRead.lean",
+      "sha256": "66b4baa064228066d6813d89be2c5244842573401778a06174029e4e0dd92a29",
+      "status": "ISOLATED_KERNEL_CHECKED_INTEGRATION_PENDING"
+    },
+    {
+      "contract": "GRC-06",
+      "declarations": [
+        [
+          "theorem",
+          "p3tr_pulse_read",
+          23
+        ],
+        [
+          "def",
+          "p3trBlank",
+          52
+        ],
+        [
+          "theorem",
+          "p3tr_blank_zero",
+          82
+        ],
+        [
+          "theorem",
+          "p3tr_slot_pair₀",
+          104
+        ],
+        [
+          "theorem",
+          "p3tr_slot_pair₁",
+          110
+        ],
+        [
+          "theorem",
+          "p3tr_blank_shell",
+          119
+        ],
+        [
+          "theorem",
+          "p3tr_both_signals",
+          126
+        ],
+        [
+          "theorem",
+          "p3tr_five_reflections",
+          140
+        ],
+        [
+          "theorem",
+          "p3tr_blank_energy_pair",
+          157
+        ],
+        [
+          "theorem",
+          "p3tr_written_energy_pairs",
+          170
+        ],
+        [
+          "theorem",
+          "p3tr_written_joint_zero",
+          184
+        ],
+        [
+          "theorem",
+          "p3tr_temporal_transfer",
+          188
+        ]
+      ],
+      "module": "Phase3_0124.SplitPulse",
+      "path": "PHASE_III/Phase3_0124/SplitPulse.lean",
+      "sha256": "c6e0f99c77d24f83738bfd84c872f9a38454b2a31776b753a9ad3dbb9bd16ef8",
+      "status": "ISOLATED_KERNEL_CHECKED_INTEGRATION_PENDING"
+    },
+    {
+      "contract": "GRC-07",
+      "declarations": [
+        [
+          "def",
+          "pred",
+          27
+        ],
+        [
+          "structure",
+          "IsBasisOf",
+          47
+        ],
+        [
+          "theorem",
+          "decomposition_unique",
+          194
+        ]
+      ],
+      "module": "DimensionFoundation.TransverseBasis",
+      "path": "Foundation/Dimensions/DimensionFoundation/TransverseBasis.lean",
+      "sha256": "3e5937c5ba7e44ff7695959bb02b74505c616a5406117621c86b8bf09c4eccdb",
+      "status": "kernelgeprueft"
+    },
+    {
+      "contract": "GRC-07",
+      "declarations": [
+        [
+          "structure",
+          "P2",
+          39
+        ],
+        [
+          "structure",
+          "Lv",
+          44
+        ],
+        [
+          "def",
+          "base",
+          57
+        ]
+      ],
+      "module": "LocalStar.CliffordCore",
+      "path": "LocalStars/Algebra/LocalStar/CliffordCore.lean",
+      "sha256": "4502783f4b12aa1453859bd37b4f3c5b74e9fb446391149544767fdd792232f0",
+      "status": "kernelgeprueft"
+    },
+    {
+      "contract": "GRC-07",
+      "declarations": [
+        [
+          "def",
+          "tv",
+          26
+        ],
+        [
+          "def",
+          "fiveG",
+          29
+        ],
+        [
+          "def",
+          "dG1",
+          32
+        ]
+      ],
+      "module": "LocalStar.CliffordSpinCerts",
+      "path": "LocalStars/Algebra/LocalStar/CliffordSpinCerts.lean",
+      "sha256": "eec4df48efc4da05fbaf2066cb5aacd3ca95d09a27d4ef31468c4079d46872d5",
+      "status": "kernelgeprueft"
+    },
+    {
+      "contract": "GRC-07",
+      "declarations": [
+        [
+          "def",
+          "hbr",
+          68
+        ],
+        [
+          "theorem",
+          "crossO_orientations_differ",
+          732
+        ],
+        [
+          "theorem",
+          "sOf_not_skew",
+          761
+        ]
+      ],
+      "module": "LocalStar.QuaternionLie",
+      "path": "LocalStars/Algebra/LocalStar/QuaternionLie.lean",
+      "sha256": "8a3bc96f83afc004c421898f617d6128b23d9c71da024fa766fc7ea1b9d3393f",
+      "status": "kernelgeprueft"
+    },
+    {
+      "contract": "GRC-07",
+      "declarations": [
+        [
+          "theorem",
+          "lieGen_respFam_iff",
+          175
+        ],
+        [
+          "theorem",
+          "lieGen_singFam_iff",
+          201
+        ],
+        [
+          "theorem",
+          "lieGen_singFam_iff_respFam",
+          206
+        ]
+      ],
+      "module": "LocalStar.ResponseFullLieClassification",
+      "path": "LocalStars/Algebra/LocalStar/ResponseFullLieClassification.lean",
+      "sha256": "2a71c091795ef00d189e41a42f28abc38e9a08e2a4d8b6a1c157794ac2a55d2b",
+      "status": "kernelgeprueft"
+    },
+    {
+      "contract": "GRC-07",
+      "declarations": [
+        [
+          "theorem",
+          "linearDerivation_complete",
+          391
+        ],
+        [
+          "theorem",
+          "linearDerivation_unique",
+          397
+        ],
+        [
+          "theorem",
+          "linearDerivation_existsUnique",
+          449
+        ]
+      ],
+      "module": "LocalStar.ZornDerivationCompleteness",
+      "path": "LocalStars/Algebra/LocalStar/ZornDerivationCompleteness.lean",
+      "sha256": "aab57a42b4bfec03df6707de44f53d43ffdf3599b029720d77dd67b4013ddd78",
+      "status": "kernelgeprueft"
+    }
+  ],
+  "status": "RESEARCH_NAVIGATION_NO_NEW_KERNEL_EDGES",
+  "thread_groups": {
+    "ALGEBRA_AND_MARKING": [
+      "T12",
+      "T15",
+      "T16",
+      "T17",
+      "T18",
+      "T36",
+      "T37",
+      "T38",
+      "T39",
+      "T42",
+      "T43",
+      "T62",
+      "T63",
+      "T70"
+    ],
+    "DERIVED_OMEGA": [
+      "T08",
+      "T09",
+      "T10",
+      "T20",
+      "T64",
+      "T67"
+    ],
+    "EVIDENCE": [
+      "T59"
+    ],
+    "FOUNDATION": [
+      "T01",
+      "T02",
+      "T03",
+      "T04",
+      "T05",
+      "T06",
+      "T07"
+    ],
+    "RESPONSE_VARIATION": [
+      "T11",
+      "T13",
+      "T14",
+      "T19",
+      "T21",
+      "T22",
+      "T23",
+      "T24",
+      "T25",
+      "T26",
+      "T27",
+      "T28",
+      "T29",
+      "T30",
+      "T31",
+      "T32",
+      "T33",
+      "T34",
+      "T60",
+      "T68",
+      "T69"
+    ],
+    "SPECTRAL_AND_DYNAMICS": [
+      "T44",
+      "T49",
+      "T50",
+      "T52",
+      "T54",
+      "T58"
+    ],
+    "STATES_RECORDS": [
+      "T47",
+      "T48",
+      "T57",
+      "T61"
+    ],
+    "TRANSPORT_AND_TOPOLOGY": [
+      "T35",
+      "T40",
+      "T41",
+      "T45",
+      "T46",
+      "T51",
+      "T53",
+      "T55",
+      "T56",
+      "T65",
+      "T66"
+    ]
+  },
+  "threads": [
+    {
+      "id": "T01",
+      "title": "Typentheorie und logische Basis"
+    },
+    {
+      "id": "T02",
+      "title": "Listen, Reihenfolge und Wiederholung"
+    },
+    {
+      "id": "T03",
+      "title": "Wortpräsentation und Normalformen"
+    },
+    {
+      "id": "T04",
+      "title": "Zählung, Kindalphabet, Verzweigung"
+    },
+    {
+      "id": "T05",
+      "title": "Zahlengenesis und rationale Identität"
+    },
+    {
+      "id": "T06",
+      "title": "Reelle Zahlen, Apartness und Vollständigkeit"
+    },
+    {
+      "id": "T07",
+      "title": "Baryzentrische, Präfix- und L2-Abschlüsse"
+    },
+    {
+      "id": "T08",
+      "title": "Wurzel-/Achsenlosigkeit und primitive Ω-Orientierung"
+    },
+    {
+      "id": "T09",
+      "title": "Globale Ends und Präfixtopologie"
+    },
+    {
+      "id": "T10",
+      "title": "Wortverschiebung und Graduierung"
+    },
+    {
+      "id": "T11",
+      "title": "Wort-Response-Brücke und Chartisometrie"
+    },
+    {
+      "id": "T12",
+      "title": "Endliche Dimension, longitudinal/transversal"
+    },
+    {
+      "id": "T13",
+      "title": "Lokaler Response, R/P und Schur"
+    },
+    {
+      "id": "T14",
+      "title": "Geometrie, Distanz und lokale Symmetrie"
+    },
+    {
+      "id": "T15",
+      "title": "Komplexe Historie und Informationsverlust"
+    },
+    {
+      "id": "T16",
+      "title": "Lie, Geburt, Clifford und Quaternionen"
+    },
+    {
+      "id": "T17",
+      "title": "Lorentz, Signatur und Normierungswahl"
+    },
+    {
+      "id": "T18",
+      "title": "Zorn, G2 und alternative Produkte"
+    },
+    {
+      "id": "T19",
+      "title": "Finite Netze, Ground/Wired/Free"
+    },
+    {
+      "id": "T20",
+      "title": "Primitive Kanten, Cuts und globale Baumstruktur"
+    },
+    {
+      "id": "T21",
+      "title": "Globaler freier Response und Mehrterminalexistenz"
+    },
+    {
+      "id": "T22",
+      "title": "Schur und solverübergreifende Kanonizität"
+    },
+    {
+      "id": "T23",
+      "title": "Komplementnetze, Gluing und lokale Rollen"
+    },
+    {
+      "id": "T24",
+      "title": "Eichquotient, Green und Stromdualität"
+    },
+    {
+      "id": "T25",
+      "title": "Green-Geometrie der wirklichen Ends"
+    },
+    {
+      "id": "T26",
+      "title": "Kofinale Cuts und konstruktive Unmöglichkeit"
+    },
+    {
+      "id": "T27",
+      "title": "Kantenintegration, primitive Completion"
+    },
+    {
+      "id": "T28",
+      "title": "Harmonische q-Sektoren und cofinite Sterne"
+    },
+    {
+      "id": "T29",
+      "title": "Variationsräume und rohe Strahlspuren"
+    },
+    {
+      "id": "T30",
+      "title": "Haar-Zerlegung und tatsächlicher Randraum"
+    },
+    {
+      "id": "T31",
+      "title": "Trace, Kapazität und Dirichlet-Operator"
+    },
+    {
+      "id": "T32",
+      "title": "Endliche DtN-Grenzen und Operator-Konvergenz"
+    },
+    {
+      "id": "T33",
+      "title": "Sektortransfer, gerichtete Union und Approximation"
+    },
+    {
+      "id": "T34",
+      "title": "Globale Projektionen, Paarung und Nichtkommutation"
+    },
+    {
+      "id": "T35",
+      "title": "Historie, dynamische Reihenfolge und Zeit"
+    },
+    {
+      "id": "T36",
+      "title": "Globale Algebra und Kommutant"
+    },
+    {
+      "id": "T37",
+      "title": "Komplexe Teilträgersysteme, Parität und Überdeckung"
+    },
+    {
+      "id": "T38",
+      "title": "Ternäre Spektralkorrektur"
+    },
+    {
+      "id": "T39",
+      "title": "Globale lokale Lie-/Clifford-Brücken"
+    },
+    {
+      "id": "T40",
+      "title": "Schalentransport und Holonomie"
+    },
+    {
+      "id": "T41",
+      "title": "Ambientholonomie und Lie-Gruppenabschlüsse"
+    },
+    {
+      "id": "T42",
+      "title": "Twist, Lorentz, Split und Signatur"
+    },
+    {
+      "id": "T43",
+      "title": "Formenscharen, Radikal, Defekt und Phasen"
+    },
+    {
+      "id": "T44",
+      "title": "Gitter, diskrete Invarianten, Theta"
+    },
+    {
+      "id": "T45",
+      "title": "Algebrennetz, Regionsbegriff und Lokalität"
+    },
+    {
+      "id": "T46",
+      "title": "Zentrumsbereinigte Dualität und fehlende Brücken"
+    },
+    {
+      "id": "T47",
+      "title": "Zustände, zyklische Darstellungen, Typen"
+    },
+    {
+      "id": "T48",
+      "title": "Persistenz, Autonomie und Lokalisierung"
+    },
+    {
+      "id": "T49",
+      "title": "Pearson–Bellissard und regionaler Vladimirov"
+    },
+    {
+      "id": "T50",
+      "title": "Spektralzählung, Zeta, Dimension"
+    },
+    {
+      "id": "T51",
+      "title": "Green-Widerstand und Punktkapazität"
+    },
+    {
+      "id": "T52",
+      "title": "Sprunggradient, Dirac und Spektraltripel"
+    },
+    {
+      "id": "T53",
+      "title": "Spektrale Zustand- und Randdistanz"
+    },
+    {
+      "id": "T54",
+      "title": "Dissipative Dynamik und kritische Diffusion"
+    },
+    {
+      "id": "T55",
+      "title": "Globale Maß- und Metrikobstruktionen"
+    },
+    {
+      "id": "T56",
+      "title": "Strom/Hodge und effektive Kreisflüsse"
+    },
+    {
+      "id": "T57",
+      "title": "Statistische/Quanten-Rekonstruktion und Messung"
+    },
+    {
+      "id": "T58",
+      "title": "Physikalische Skalen, Signatur und Zeitkalibrierung"
+    },
+    {
+      "id": "T59",
+      "title": "Quellenabdeckung, historische Alternativen und Audit"
+    },
+    {
+      "id": "T60",
+      "title": "Unabhängige lokale und globale Genesis"
+    },
+    {
+      "id": "T61",
+      "title": "Informationsfasern und Rekonstruktion"
+    },
+    {
+      "id": "T62",
+      "title": "Basis- und Koordinatenträger, finite Operatoren"
+    },
+    {
+      "id": "T63",
+      "title": "Geburtsinnovation, Provenienz und endliche Signatur"
+    },
+    {
+      "id": "T64",
+      "title": "Präfixoperatoren und rekonstruierbare Baumrelationen"
+    },
+    {
+      "id": "T65",
+      "title": "Nichtlokale Kopplung und physikalische Vergleichstheorie"
+    },
+    {
+      "id": "T66",
+      "title": "Vervollständigungsträger im Vergleich (gewurzelt ↔ Ω)"
+    },
+    {
+      "id": "T67",
+      "title": "Achse-0-Spezialisierung vs allgemeine Achse"
+    },
+    {
+      "id": "T68",
+      "title": "Vier-Kind-Beobachtung, Elternkante und Schur-Elimination"
+    },
+    {
+      "id": "T69",
+      "title": "Longitudinal/transversal bei abzählbar unendlicher Verzweigung"
+    },
+    {
+      "id": "T70",
+      "title": "Gleichnamige Parallelbegriffe und Kanonizität"
+    }
+  ]
+}

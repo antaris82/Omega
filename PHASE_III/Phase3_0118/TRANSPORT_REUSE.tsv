@@ -1,0 +1,31 @@
+PHASE_III/Phase3_0103/HistoryRobustness.lean	34	theorem p3da_history_dist (L : List (OmegaHaarAnchorIndex × OmegaHaarAnchorIndex)) (U V : H) :
+PHASE_III/Phase3_0103/HistoryRobustness.lean	56	theorem p3da_history_residual_dist_le (a : OmegaHaarAnchorIndex) (L : List (OmegaHaarAnchorIndex × OmegaHaarAnchorIndex)) (U V : H) :
+PHASE_III/Phase3_0115/CoherenceTransfer.lean	175	theorem cnna113_aligned_sibling_no_update (o : OmegaNode TreeN.zero) (b d : TreeN)
+PHASE_III/Phase3_0070/SymmetricGreen.lean	60	theorem p3bt_shifted_rank_update (z : QStar) (M N D : COp b) (h : M = addC N D) :
+PHASE_II/RESEARCH_R55/STAGED/R55PB11DistanceToResponse.lean	9	theorem distance_equivariance_implies_effective_DtN
+LocalStars/History/LocalStar/ResponseGenesisBirthInnovationBridge.lean	20	def b23tUpdateRate : QStar :=
+LocalStars/History/LocalStar/ResponseGenesisBirthInnovationBridge.lean	51	def b23tEffectiveUpdateGoal : Prop :=
+LocalStars/History/LocalStar/ResponseGenesisEffectiveUpdateReduction.lean	36	theorem b23u_update_center_left (w : LV four) :
+LocalStars/History/LocalStar/ResponseGenesisEffectiveUpdateReduction.lean	44	theorem b23u_update_center_right (u : LV four) :
+LocalStars/History/LocalStar/ResponseGenesisEffectiveBirthUpdate.lean	152	theorem b23v_leaf_update (i j : Child four) :
+LocalStars/History/LocalStar/ResponseGenesisEffectiveBirthUpdate.lean	178	theorem b23v_effective_update : b23tEffectiveUpdateGoal :=
+LocalStars/Algebra/LocalStar/ZornPerm.lean	415	theorem no_full_S4_equivariance :
+LocalStars/Algebra/LocalStar/EvenCliffordClassification.lean	975	theorem even_clifford_hamilton :
+LocalStars/Core/LocalStar/SymmetryThreeLetterSeparation.lean	53	theorem swap01_no_equivariant_section :
+LocalStars/Core/LocalStar/TransverseAlternatingObstruction.lean	115	def SwapEquivariant (B : AlternatingBilinear b) : Prop :=
+LocalStars/Core/LocalStar/TransverseAlternatingObstruction.lean	155	theorem r205Alternating_swap_equivariant_zero (B : AlternatingBilinear b) (he : SwapEquivariant B)
+LocalStars/Core/LocalStar/TransverseAlternatingObstruction.lean	172	theorem r205Alternating_equivariant_zero (B : AlternatingBilinear b)
+LocalStars/Core/LocalStar/ProvenanceTransfer.lean	128	theorem no_equivariant_map (σ : α → α) (hσ : Function.Injective σ) (hfree : ∀ a, σ a ≠ a)
+LocalStars/Core/LocalStar/ProvenanceTransfer.lean	134	theorem no_equivariant_section (σ : α → α) (hσ : Function.Injective σ) (hfree : ∀ a, σ a ≠ a)
+LocalStars/Core/LocalStar/ProvenanceFixedLetters.lean	57	theorem r195Equivariant_section_of_fixed_pair (σ : α → α) (hσ : Function.Injective σ)
+LocalStars/Core/LocalStar/ProvenanceFixedLetters.lean	90	theorem r195Equivariant_section_iff_fixed_pair [DecidableEq α] [TwoLetters α]
+Interfaces/LocalGlobalBridge/Rootless_Global/G725OmegaWordGradedShift.lean	20	theorem r187WordPull_push_distinct (axis c d : TreeN) (f : OmegaNode axis → TreeZ)
+Interfaces/LocalGlobalBridge/Rootless_Global/G644HaarBivectorCoordinateBridge.lean	94	def r175ToHamilton {K : Type} (x : Cliff.V4 K) : Quat.H4 K := ⟨x.y1,x.y2,x.y3,x.y4⟩
+Interfaces/LocalGlobalBridge/Rootless_Global/G644HaarBivectorCoordinateBridge.lean	95	def r175FromHamilton {K : Type} (x : Quat.H4 K) : Cliff.V4 K := ⟨x.a,x.x1,x.x2,x.x3⟩
+Interfaces/LocalGlobalBridge/Rootless_Global/G644HaarBivectorCoordinateBridge.lean	97	theorem r175FromHamilton_to (x : R175Coordinates) : r175FromHamilton (r175ToHamilton x)=x := by cases x; rfl
+Interfaces/LocalGlobalBridge/Rootless_Global/G644HaarBivectorCoordinateBridge.lean	99	theorem r175ToHamilton_from (x : Quat.H4 R175Scalar) : r175ToHamilton (r175FromHamilton x)=x := by cases x; rfl
+Interfaces/LocalGlobalBridge/Rootless_Global/G730HaarWordRotationObstruction.lean	72	theorem r188TipWitness_original_history_distinct (o : OmegaNode TreeN.zero) :
+Interfaces/LocalGlobalBridge/Rootless_Global/G688HaarHistoricalAdjoint.lean	46	theorem r181History_sameSupport_distinct (p : OmegaNode TreeN.zero) :
+Interfaces/LocalGlobalBridge/ConsolidatedR61/HaarCauchySchwarz.lean	80	theorem r61C_lagrange_sum {α : Type} (f g : α → TreeR QStar) (x : α) (l : List α) :
+Interfaces/LocalGlobalBridge/ConsolidatedR61/HaarCauchySchwarz.lean	93	theorem r61C_lagrange {α : Type} (f g : α → TreeR QStar) :
+Verification/Tests/LocalStar/Task17Tests.lean	94	theorem b2_no_equivariant_section :

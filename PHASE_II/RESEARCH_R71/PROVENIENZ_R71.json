@@ -1,0 +1,44 @@
+{
+  "status": "R71_SOURCE_REVIEW_AND_ISOLATED_UNTESTED_CANDIDATE",
+  "last_full_release": "R67",
+  "incremental_release": "R70 DELTA HOST PASS (R68,R69,R70)",
+  "r70_hostchecked_zip_sha256": "a44fb08e6f38c9760010b69e2218290d4bc43af3ed43a7509c3de04a6bf32efe",
+  "r70_delta_hostlog_sha256": "bf83d96d5cfa87a92308a83d8834842c282ddb1bd5ee8b9bcf7001f51eb2cc9a",
+  "r70_log_checksums_verified": {
+    "delta_axioms.log": "fa6d6304c5822773e84c1e920b74630f3d4619d7466eada53e9f9cfb8fe37653",
+    "delta_build.log": "0a85c43fbcc10220d9d20cac8fb058a3c494a346f6e6912902d388d062ff9d36",
+    "lean_version.log": "eb22144228dd41cd51a0c84af4f976cd0cef473102dcf99b60be756b11f2b95a",
+    "static_verify.log": "89f4985e7e71640d6291ea9795013aeb61a428d8e186410be3c388dd65ae7f77",
+    "INCREMENTAL_PASS.txt": "128d053e067b405816e6609c2d306e4a982e5e25b8f88e75f859dd9dbc51edb8"
+  },
+  "r67_graph_source_sha256": "072fa25c96671dfbd0d191d88496fa68310c452d5814f8c04d7ae109d1ec6ef2",
+  "r67_graph_not_current_for_R70": true,
+  "lean_executable_available_here": false,
+  "math_source_changes": 0,
+  "lean_candidates": [
+    {
+      "path": "PHASE_II/RESEARCH_R71/CANDIDATES/R71C_OneEdgeReuse.lean",
+      "status": "UNTESTED; NOT IN LAKE",
+      "new_declarations": [
+        "r71G282Unit",
+        "r71G282Unit_edgeDrop",
+        "r71G282Unit_eq_r67C_U0"
+      ]
+    }
+  ],
+  "editorial_gate": "NOT_READY",
+  "self_checks": {
+    "legacy_lean_byteidentical": "1624/1624",
+    "clean_verify": "PASS_STATIC",
+    "module_count": 1542,
+    "libraries": 247,
+    "R71_review_anchor_count": 62,
+    "R71_direct_V_edges_in_R67_graph": 143,
+    "knowledge_build": "PASS",
+    "knowledge_validate": "PASS",
+    "rev44_tests": "PASS",
+    "host_build_R71": "NOT_RUN",
+    "reason": "lean and lake not installed in this execution environment",
+    "new_candidate_lean": "NOT_KERNEL_TESTED"
+  }
+}

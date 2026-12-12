@@ -1,0 +1,116 @@
+{
+  "phase": "3.0112",
+  "reuse_anchors": [
+    {
+      "declaration": "omegaHaarCylinder_split",
+      "path": "Interfaces/LocalGlobalBridge/Rootless_Global/G441ShiftedHaarBoundaryData.lean",
+      "line": 29,
+      "source_sha256": "d7cc2955e15f7cee9df1ac688957582739dd940e0d2802385dc88a61b33ff53d"
+    },
+    {
+      "declaration": "omegaEqualDepthPrefix_suffix_unique",
+      "path": "Interfaces/LocalGlobalBridge/Rootless_Global/G491RealSectorLevelCapacity.lean",
+      "line": 9,
+      "source_sha256": "110a1cfc051b8ec85f36eaf9337602e12f97fe68afd1bd16c91467f90f06c5bd"
+    },
+    {
+      "declaration": "r165ProjectorReflection",
+      "path": "Interfaces/LocalGlobalBridge/Rootless_Global/G598HaarHalfAnglePlane.lean",
+      "line": 39,
+      "source_sha256": "a36e8ac9a4985717eb1b4c5719c80c006f8255025c8d9bc4846c6ef90dfee26d"
+    },
+    {
+      "declaration": "r177Reflection_involution",
+      "path": "Interfaces/LocalGlobalBridge/Rootless_Global/G659HaarTwistedLieBridge.lean",
+      "line": 31,
+      "source_sha256": "300c08ac80c612fdbc8e99e8ccfb7157abed2e1f045603ae91b0a9b9e4848790"
+    },
+    {
+      "declaration": "r177Reflection_selfAdjoint",
+      "path": "Interfaces/LocalGlobalBridge/Rootless_Global/G659HaarTwistedLieBridge.lean",
+      "line": 9,
+      "source_sha256": "300c08ac80c612fdbc8e99e8ccfb7157abed2e1f045603ae91b0a9b9e4848790"
+    },
+    {
+      "declaration": "r186HistoryExpr",
+      "path": "Interfaces/LocalGlobalBridge/Rootless_Global/G716HaarResponseHistories.lean",
+      "line": 22,
+      "source_sha256": "7b3518026c6fc8ecbc2c87b84cc3010c8104dda94c925dac7f1d37aac1671d5b"
+    },
+    {
+      "declaration": "r181ResponseEval_scale",
+      "path": "Interfaces/LocalGlobalBridge/Rootless_Global/G685HaarGeneratedResponseAlgebra.lean",
+      "line": 76,
+      "source_sha256": "cefe082377726036899c61c162fa8946e5fe2e6b46e742b66af93cc5bd84cd17"
+    },
+    {
+      "declaration": "r185RegionExpr",
+      "path": "Interfaces/LocalGlobalBridge/Rootless_Global/G705HaarRegionalAlgebraNet.lean",
+      "line": 14,
+      "source_sha256": "432e61008f41548737859a32a0d258386e92de3750d4d4fc25028ba6039d9410"
+    },
+    {
+      "declaration": "r185AnchorDisjoint",
+      "path": "Interfaces/LocalGlobalBridge/Rootless_Global/G705HaarRegionalAlgebraNet.lean",
+      "line": 106,
+      "source_sha256": "432e61008f41548737859a32a0d258386e92de3750d4d4fc25028ba6039d9410"
+    },
+    {
+      "declaration": "p3cy_history_budget_bound",
+      "path": "PHASE_III/Phase3_0101/HistoryPersistence.lean",
+      "line": 56,
+      "source_sha256": "55d79f9330a11a23907baecd652faa14e432e1cff56e0da9fa0e2b45a1aad8f9"
+    },
+    {
+      "declaration": "p3cz_iterate_angle_leakage",
+      "path": "PHASE_III/Phase3_0102/AngleIterationReadout.lean",
+      "line": 58,
+      "source_sha256": "72e4df46a0bd11978ca02b9589674977c19a640a77fdcf26b89c6cfd661e4445"
+    },
+    {
+      "declaration": "p3di_supernode_equalise",
+      "path": "PHASE_III/Phase3_0111/ExteriorMinimum.lean",
+      "line": 40,
+      "source_sha256": "7813acdf2c5972b70d31936dc2f0bfe5227d9b423cb75a8aab5ba07de9e05609"
+    },
+    {
+      "declaration": "r249_Q_ancestor",
+      "path": "PHASE_II/RESEARCH_R249_GENERAL_BLOCKS/R249_AncestorMatrix.lean",
+      "line": 53,
+      "source_sha256": "231f519490485068a2b01ddba136f18c76d2758a1525ec90f16f35375a2c199c"
+    },
+    {
+      "declaration": "r184Outer_product",
+      "path": "Interfaces/LocalGlobalBridge/Rootless_Global/G702HaarResponseRankOne.lean",
+      "line": 13,
+      "source_sha256": "d7fd332d407dbba6f1217bd0eb55ec4c8de10aae9facd35a64a051bc53560da4"
+    },
+    {
+      "declaration": "p3di_response_rank_transport",
+      "path": "PHASE_III/Phase3_0111/RankTransport.lean",
+      "line": 15,
+      "source_sha256": "64e759feb7116a4d16431d5cf42fa3a51732b49e567bce1fe2d2a77b47c2ad9e"
+    },
+    {
+      "declaration": "p3cx_global_real_commutant_scalar",
+      "path": "PHASE_III/Phase3_0100/GlobalCommutant.lean",
+      "line": 140,
+      "source_sha256": "7f62f3dc49ac5025c82056effecf46fdd71d7deaa83a121a4c6b45fa3ff2e400"
+    }
+  ],
+  "candidate_modules": [
+    "Phase3_0112.AnchorExistence",
+    "Phase3_0112.ExteriorConnectivity",
+    "Phase3_0112.GeneratedWord",
+    "Phase3_0112.ResidualCells",
+    "Phase3_0112.ResidualProjectors"
+  ],
+  "analytical_word": "16 generated residual reflections, not primitive sector word",
+  "bound": "norm error <= 360 h^3 per complete cycle; prefix leakage amplitude <= 24 h + 360 n h^3",
+  "open": [
+    "primitive word realization",
+    "intrinsic selection",
+    "infinite exterior minimization admissibility",
+    "operator-valued Hankel carrier map"
+  ]
+}

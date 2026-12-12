@@ -1,0 +1,19 @@
+{
+  "status": "host_pending",
+  "source_rev48_sha256": {
+    "PHASE_II/FADENKLASSIFIKATION_REV41/CLAUDE_ORIGINAL/G769PCarrierZornDerivations.lean": "bcef177d7cfc24dc1b2d9d0c13f115d600d5ec0bfac56b31f68442d7c9f8a4b9",
+    "PHASE_II/PUBLICATION_PREP_REV42/STAGED_PROOFS/G770ConformalTransportLieGeneration.lean": "5c1552d564d274c2611283116f8fdcace69a7ced097ae68bf4f2a120fa803410",
+    "PHASE_II/KNOWLEDGE_BASE_REV43/INPUTS/G771AngleModeZeroWitness.lean": "af0248221d032debb55a0ac96d7a7fb7fa257981b78bf87b8b3603fbc6bb0a3e",
+    "PHASE_II/PREMISE_ATTACK_REV45/G772PremiseConcreteWitnesses.lean": "818122a8455f02d4bf036126cccc46a839d0da4c14d46029e3f66b4d4c662ee3",
+    "PHASE_II/PREMISE_ATTACK_REV45/STAGED_G773/G773TransitiveLockWitnesses.lean": "a4fe4af25608a38da061995598dacb1ad66cd6fe6ce6332e2f2f37631e5b4cfc",
+    "PHASE_II/PREMISE_ATTACK_REV45/STAGED_G774/G774LockBasisConsolidation.lean": "2591a40836b690038460b30dcfa41fe413c02f3d4ecbcab9045d558d5ac5c45e"
+  },
+  "destination": {
+    "Rootless_Global.G769PCarrierZornDerivations": "Interfaces/LocalGlobalBridge/Rootless_Global/G769PCarrierZornDerivations.lean",
+    "Rootless_Global.G770ConformalTransportLieGeneration": "Interfaces/LocalGlobalBridge/Rootless_Global/G770ConformalTransportLieGeneration.lean",
+    "Rootless_Global.G771AngleModeZeroWitness": "Interfaces/LocalGlobalBridge/Rootless_Global/G771AngleModeZeroWitness.lean",
+    "Rootless_Global.G772PremiseConcreteWitnesses": "Interfaces/LocalGlobalBridge/Rootless_Global/G772PremiseConcreteWitnesses.lean",
+    "Rootless_Global.G773TransitiveLockWitnesses": "Interfaces/LocalGlobalBridge/Rootless_Global/G773TransitiveLockWitnesses.lean",
+    "Rootless_Global.G774LockBasisConsolidation": "Interfaces/LocalGlobalBridge/Rootless_Global/G774LockBasisConsolidation.lean"
+  }
+}

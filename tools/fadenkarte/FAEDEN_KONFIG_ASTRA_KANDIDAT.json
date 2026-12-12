@@ -1,0 +1,66 @@
+{
+  "hinweis": "KANDIDAT FUER ASTRA – redaktionelle Endsätze und 476 unzugeordnete mathematische Module müssen noch geprüft werden; NICHT FREIGEGEBEN.",
+  "ausgeschlossene_schichten": [
+    "Verification",
+    "Pending"
+  ],
+  "basisschichten": [
+    "Foundation"
+  ],
+  "kantenschwelle": 50,
+  "hauptfaeden": [
+    {
+      "id": "H-OMEGA",
+      "name": "Primitive Ω-Struktur, globaler Response, Gluing",
+      "ziel_faeden": [
+        "T20",
+        "T23"
+      ]
+    },
+    {
+      "id": "H-DTN",
+      "name": "DtN, Green und Randrekonstruktion",
+      "ziel_faeden": [
+        "T24",
+        "T25"
+      ]
+    },
+    {
+      "id": "H-HAAR",
+      "name": "Haar, Completion, Kantenintegration",
+      "ziel_faeden": [
+        "T27",
+        "T30"
+      ]
+    },
+    {
+      "id": "H-OP",
+      "name": "Globale Projektionen, Holonomie, Operatoralgebra",
+      "ziel_faeden": [
+        "T34",
+        "T40",
+        "T41"
+      ]
+    },
+    {
+      "id": "H-LOCAL",
+      "name": "Lokale Lie-/Clifford- und Geometriestrukturen",
+      "ziel_faeden": [
+        "T14",
+        "T16",
+        "T17"
+      ]
+    },
+    {
+      "id": "H-GENESIS",
+      "name": "NumberFoundation, reale Abschlüsse, Kanonizität",
+      "ziel_faeden": [
+        "T05",
+        "T06",
+        "T07",
+        "T70"
+      ]
+    }
+  ],
+  "binderexport": "binders.tsv"
+}

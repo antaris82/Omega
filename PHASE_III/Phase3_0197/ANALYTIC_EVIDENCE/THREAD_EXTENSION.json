@@ -1,0 +1,41 @@
+{
+  "status": "semantic continuation, not actual kernel edges",
+  "extends": [
+    "TreeAnalysis.RayDecisionPrinciples",
+    "TreeAnalysis.ApartnessStrength",
+    "Rootless_Global.G311FirstHitCertificateEquivalence",
+    "Rootless_Global.G746BoundedEnergyTailTightLPO",
+    "Rootless_Global.G751LPOUniqueBinaryChoice",
+    "Rootless_Global.G774LockBasisConsolidation",
+    "Rootless_Global.G711HaarSectorMeasureCompatibility",
+    "Phase3_0090.ErrorDecomposition",
+    "Phase3_0092.GradientNecessity",
+    "Phase3_0159.GenesisEntryObstruction",
+    "Phase3_0189.GenesisDRPExclusiveRecord",
+    "Phase3_0190.GenesisFoilSelectionNoGo",
+    "Phase3_0196.GenesisDRPWordBank"
+  ],
+  "new_candidates": [
+    "Phase3_0197.G768NonvacuityCandidates",
+    "Phase3_0197.GenesisDRPAffineResponse",
+    "Phase3_0197.GenesisFoilLogicalBoundary",
+    "Phase3_0197.HaarLimitNamedSup",
+    "Phase3_0197.R221_Bruecken_Lean_Kandidaten",
+    "Phase3_0197.R55PB01DepthNoDigits",
+    "Phase3_0197.R55PB04CylinderEntourages",
+    "Phase3_0197.R55PB11DistanceToResponse",
+    "Phase3_0197.R71C_OneEdgeReuse"
+  ],
+  "analytic": [
+    "restricted logic discharge",
+    "chart counting refinement and error enclosure",
+    "dense-open versus null-set Booleanization counterexample",
+    "projection logic distinct from proof logic"
+  ],
+  "open": [
+    "derived physical residual measure",
+    "actual exclusive record predicate and operational interpretation",
+    "minimal logical discharge",
+    "canonical registry promotion"
+  ]
+}

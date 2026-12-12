@@ -1,0 +1,5 @@
+'LocalStar.Rootless.ff_foil_cell_mix_normal_pair' depends on axioms: [propext, Quot.sound]
+'LocalStar.Rootless.ff_foil_cell_reflect_pair' depends on axioms: [propext, Quot.sound]
+'LocalStar.Rootless.ff_foil_cell_reflect_right_read' depends on axioms: [propext, Quot.sound]
+'LocalStar.Rootless.ff_foil_cell_reflect_cross' depends on axioms: [propext, Quot.sound]
+'LocalStar.Rootless.ff_foil_cell_reflect_spectator' depends on axioms: [propext, Quot.sound]

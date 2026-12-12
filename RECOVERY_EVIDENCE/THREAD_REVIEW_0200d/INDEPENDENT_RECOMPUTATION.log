@@ -1,0 +1,35 @@
+graph nodes 37272 narrative nodes 36450 theorems 26458
+registered modules 2463 eligible 2324
+reference classes from narrative sources {'T:in': 324296, 'T:not_a_graph_node': 81825, 'T:to_excluded_layer_node': 41, 'V:in': 600996, 'V:not_a_graph_node': 278368, 'V:to_excluded_layer_node': 59}
+excluded nodes used by narrative nodes 12 excluded nodes depending on narrative nodes 771
+scope-bridging excluded nodes (narrative->excluded->narrative) 12
+narrative T edges 324296 V edges 600996
+acyclic True
+profiles 164 mismatches 0
+selected main cones {'H-HILBERT': 10638, 'H-ORDER-COMPLEX-SPLIT': 12505, 'H-CONTINUUM': 10091} union 14542
+expanded main cones {'H-HILBERT-EXT': 20141, 'H-ORDER-COMPLEX-SPLIT-EXT': 22643, 'H-CONTINUUM-EXT': 19981} union 30298
+old FADENKARTE cones {'H-HILBERT': 10638, 'H-ORDER-COMPLEX-SPLIT': 12505, 'H-CONTINUUM': 10091}
+member modules 2143 member nodes 34260 =94.0% unassigned modules 181 unassigned nodes 2190
+eligible modules without any narrative node 8
+--- bridge nodes
+   LocalStar.GreenTests.test2_nonroot LocalStar.GreenTests Verification thm
+   LocalStar.GreenTests.test2_root_row LocalStar.GreenTests Verification thm
+   LocalStar.Tests.c1 LocalStar.Tests Verification def
+   LocalStar.Tests.c2_ne LocalStar.Tests Verification thm
+   LocalStar.Tests.c2a LocalStar.Tests Verification def
+   LocalStar.Tests.c2b LocalStar.Tests Verification def
+   LocalStar.Tests.c4_ne LocalStar.Tests Verification thm
+   LocalStar.Tests.c4a LocalStar.Tests Verification def
+   LocalStar.Tests.c4b LocalStar.Tests Verification def
+   LocalStar.Tests.lt02 LocalStar.Tests Verification thm
+   LocalStar.Tests.lt04 LocalStar.Tests Verification thm
+   LocalStar.Tests.v4 LocalStar.Tests Verification def
+contracted extra edges 246
+UNASSIGNED recheck 1682 479 10222
+selected-main/unassigned: frontier(dropped),frontier(contracted),cone(dropped),cone(contracted)
+   ('H-HILBERT', 893, 893, 10638, 10638)
+   ('H-ORDER-COMPLEX-SPLIT', 969, 969, 12505, 12505)
+   ('H-CONTINUUM', 705, 705, 10091, 10091)
+   ('UNASSIGNED', 479, 479, 10222, 10259)
+ordinary/branch profiles with changed TV frontier under contraction 0 of 141
+outside selected-main union: nodes 21908 theorems 15809

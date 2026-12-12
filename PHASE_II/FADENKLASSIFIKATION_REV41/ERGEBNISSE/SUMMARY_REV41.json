@@ -1,0 +1,27 @@
+{
+  "G769_status": "extern_kernelerprobt_nicht_im_Lake_integriert",
+  "all_old_membership_edges": 1481,
+  "astra": "NOT_READY",
+  "binder_sha256": "8afc6ce7d32b001567a33ee28316733e23f38e5e9d0fce3fb5d5119d1a648ea3",
+  "curated_endziel_candidates": 29,
+  "curated_subthreads_with_endziel_candidates": 10,
+  "effective_main_threads_with_review": 3,
+  "kernel_test_this_run": false,
+  "legacy_goal_rows": 280,
+  "raw_graph_sha256": "e52706073a893fe0717393c3c1b2319b58fbf3c7b218b54cc166d39d7ad78f6e",
+  "reader_queue_rows": 19749,
+  "reference_source_hash": "77545a3907f005ca159771771779361210f6e15f7a9f34628fa85a9abbb8cfed",
+  "remaining_threads_without_review": 66,
+  "review_tranche": 1,
+  "reviewed_goal_decisions": 45,
+  "reviewed_old_membership_edges": 158,
+  "source_sha256": {
+    "G769PCarrierZornDerivations.lean": "bcef177d7cfc24dc1b2d9d0c13f115d600d5ec0bfac56b31f68442d7c9f8a4b9",
+    "REVIEW_REV40_CLAUDE.md": "7a823e3a473b592de24fec99c56e8398503a9e73e003b03f2b3e32684338224a",
+    "TRANCHE1_BEZIEHUNGEN.tsv": "c480a4ec2b8f399e57f4ffeb4ed12d2b572d327f9e15bac3e30b65c66e31a3a2",
+    "TRANCHE1_MITGLIEDSCHAFT_T16_T17_T18.tsv": "c54deb8f051a92286b56b63db8df8c251e228415d228239c2888d3bcd54a10fb",
+    "TRANCHE1_ZIELSAETZE_ALGEBRA.tsv": "23c9229c6092523d3615d124e6d150fb47c5b4b0ce6f7b6573d1db317149ab0d"
+  },
+  "t18_B13_without_direct_evidence": 14,
+  "unique_legacy_goals": 213
+}

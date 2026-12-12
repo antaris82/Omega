@@ -1,0 +1,23 @@
+{
+  "schema": "cnna.archive-checkpoint.v1",
+  "host_through": "3.0058",
+  "graph_sha256": "7eefb09485bcdb116457c416eaa47028d33467d3bfc419c72be9e30ec5f4a23b",
+  "graph_bytes": 60010590,
+  "counts": {
+    "N": 30508,
+    "T": 319483,
+    "V": 674390
+  },
+  "links": 50,
+  "prefix_index_sha256": "a91a979ee1eb6cf71673a22715c6fc5724033c7369f04d8099db179d555e77a4",
+  "prefix_registry_sha256": "4943e84675f9dc1dfc82bec4ff64c5a4a71e3bfa33be181d69ccbe89fb75f227",
+  "hostlogs_manifest_sha256": "85442397403dc0c7cf53dc67f5b6ac56af0b768286d737c2781001b9a8938dc0",
+  "baseline_chain_sha256": "b089f3b082ae4298b364403fe9c13b6d0ca872e2ca8e9ff01607306f61b89695",
+  "cold_paths_sha256": "7ca90be8ceda6adbcfb297cbec9ba8f46105415f02f408d7884e6b4b071d9f03",
+  "cold_archive_name": "CNNA_KALTARCHIV_bis_3.0058.zip",
+  "cold_archive_sha256": "d90ba69f181217d3785db7eed47e42d42d8f27fc567b854a312587e56c5e27b3",
+  "scope": "Patched 3.0059 input; historical raw ZIP/member hashes checked once. Later graph append remains separate. No claim of external signature.",
+  "archive_index_prefix_bytes": 208422,
+  "archive_index_prefix_sha256": "ce0eb6d5afd1ed813edea759f27b32d19dd88cd22c2a1e2255ad6284b5d0d070",
+  "archive_index_prefix_rows": 717
+}

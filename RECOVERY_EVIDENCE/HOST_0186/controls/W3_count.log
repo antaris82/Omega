@@ -1,0 +1,7 @@
+/home/claude/p3gn/controls/W3_count.lean:34:4: error: Type mismatch
+  ff_drp_repeat_count a n
+has type
+  countL (ffDRPRepeat a n) = n
+but is expected to have type
+  countL (ffDRPRepeat a n) = s n
+'LocalStar.Rootless.w3_count' depends on axioms: [sorryAx]

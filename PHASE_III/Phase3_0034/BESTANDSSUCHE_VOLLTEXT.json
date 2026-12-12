@@ -1,0 +1,987 @@
+{
+  "files_scanned": 1887,
+  "matched_files": 46,
+  "lexical_only": true,
+  "hits": [
+    {
+      "source": "LocalStars/NumberBridges/LocalStar/ScalarStrength.lean",
+      "sha256": "7b2ea8e4c62c9d5e2ef3f24eecea45b3416002a0dcd520a42637e1c436277fb0",
+      "matches": [
+        [
+          477,
+          "def UniqueBitMotive (P : TreeR K → Bool → Prop) (y : TreeR K) : Type :="
+        ],
+        [
+          487,
+          "def uniqueBit (P : TreeR K → Bool → Prop) (d : CSeq K → Bool) (hd : ∀ c, P (mkR c) (d c))"
+        ]
+      ]
+    },
+    {
+      "source": "LocalStars/Core/LocalStar/MetricTopology.lean",
+      "sha256": "cf6e20ba08b6643278889aa500916658e9e530eb193f21468cc16154f81b974e",
+      "matches": [
+        [
+          12,
+          "the topology is a value of the Foundation structure `Topology X` (`BoundaryTopology.PrefixTopology`),"
+        ]
+      ]
+    },
+    {
+      "source": "LocalStars/Core/LocalStar/RealTopologyBridge.lean",
+      "sha256": "c2e960b89a52561ab3e10dd12fc30f05724b57870a47e3a38056e373f55114ce",
+      "matches": [
+        [
+          241,
+          "theorem intervalsConnected_iff_origin :"
+        ]
+      ]
+    },
+    {
+      "source": "LocalStars/Core/LocalStar/StarSimplex.lean",
+      "sha256": "e2953858d8875ff2e62cd7bc3f9963c064533cacd7397e406e0ba7b79522e36f",
+      "matches": [
+        [
+          153,
+          "theorem isolated_star_simplex {A : Child b → Bool} {i0 : Child b} (h0 : A i0 = true) :"
+        ]
+      ]
+    },
+    {
+      "source": "LocalStars/Completions/LocalStar/BarycentricRealFlow.lean",
+      "sha256": "3f370c768ac968fec6ee3a38050ba08978fefb004db8921b8393fc67142f2ad6",
+      "matches": [
+        [
+          607,
+          "theorem exists_rat_simplex_approx {S : List (Word (Child b))} (hS : NodupL S) {a : Word (Child b)}"
+        ],
+        [
+          848,
+          "def ratSimplexFn (S : List (Word (Child b))) (a : Word (Child b)) (f : Word (Child b) → QStar)"
+        ],
+        [
+          852,
+          "theorem ratSimplexFn_vanish {S : List (Word (Child b))} {a : Word (Child b)} (ha : InL a S)"
+        ],
+        [
+          889,
+          "theorem ratSimplexFn_nonneg {S : List (Word (Child b))} (a : Word (Child b))"
+        ],
+        [
+          897,
+          "theorem ratSimplexFn_total {S : List (Word (Child b))} (hS : NodupL S) {a : Word (Child b)}"
+        ],
+        [
+          906,
+          "def ratSimplexPt {S : List (Word (Child b))} (hS : NodupL S) {a : Word (Child b)} (ha : InL a S)"
+        ],
+        [
+          916,
+          "theorem ratSimplexPt_err {S : List (Word (Child b))} (hS : NodupL S) {a : Word (Child b)}"
+        ]
+      ]
+    },
+    {
+      "source": "LocalStars/Completions/LocalStar/PrefixUniformCompletion.lean",
+      "sha256": "f530518f7c1609337e20f71eca2a3933a0a13d68074863a596669f8013c51ee4",
+      "matches": [
+        [
+          184,
+          "theorem fan_of_compact (h : (prefixTopology α).Compact (fun _ => True)) : FanPrinciple α := by"
+        ],
+        [
+          319,
+          "theorem compact_b1 : (prefixTopology (Child TreeN.one)).Compact (fun _ => True) :="
+        ],
+        [
+          324,
+          "theorem compact_b0 : (prefixTopology (Child TreeN.zero)).Compact (fun _ => True) :="
+        ]
+      ]
+    },
+    {
+      "source": "LocalStars/Response/LocalStar/ResponseCoordGeometry.lean",
+      "sha256": "598d98cc0aac81ebb017ebef3065cfc7b79c92be617cb3a6b921ffe6371193c2",
+      "matches": [
+        [
+          314,
+          "theorem simplex_gluing {B₁ B₂ : List (Word (Child b))} (h₁ : NodupL B₁) (h₂ : NodupL B₂)"
+        ]
+      ]
+    },
+    {
+      "source": "LocalStars/Response/LocalStar/FTree.lean",
+      "sha256": "f1e8fabf8c5ad5e2674a5f6ea92511e0bbca961d04335fd4cfc5aae92c0e07e8",
+      "matches": [
+        [
+          199,
+          "theorem connected (T : FTree b) {x y : Word (Child b)} (hx : InL x T.verts) (hy : InL y T.verts) :"
+        ]
+      ]
+    },
+    {
+      "source": "LocalStars/Response/LocalStar/FreeTrace.lean",
+      "sha256": "56c413107f1f440f3059fe0e7928a82f001c9e4b88c162bf9c17f18eae2e5e24",
+      "matches": [
+        [
+          391,
+          "theorem hull_connected (B : Terminals b) {x y : Word (Child b)} (hx : InL x (hull B).verts)"
+        ]
+      ]
+    },
+    {
+      "source": "Research/Alternative/BoundaryTopology/PrefixTopology.lean",
+      "sha256": "b2e36c0f647d48eb60b4b3e0d4cceb08042ed6470f4e186f7054f125f89ed8cc",
+      "matches": [
+        [
+          42,
+          "def prefixTopology (α : Type) : Topology (Ray α) where"
+        ]
+      ]
+    },
+    {
+      "source": "Research/Alternative/BoundaryTopology/TopologicalObstructions.lean",
+      "sha256": "c1734f6fc4284d19a5e36c617cf0d8604b7b9c64f5b3a279a4c9ff1f18d68493",
+      "matches": [
+        [
+          35,
+          "def Connected (S : X → Prop) : Prop :="
+        ],
+        [
+          88,
+          "theorem not_isolated (r : Ray α) : ¬ (prefixTopology α).IsolatedPoint r := by"
+        ],
+        [
+          105,
+          "theorem not_connected_of_cyl {S : Ray α → Prop} (w : Word α) {x y : Ray α} (hx : S x) (hy : S y)"
+        ],
+        [
+          119,
+          "theorem boundary_disconnected : ¬ (prefixTopology α).Connected (fun _ => True) :="
+        ],
+        [
+          124,
+          "theorem open_not_connected {S : Ray α → Prop} (hS : PrefixOpen S) {r : Ray α} (hr : S r) :"
+        ],
+        [
+          133,
+          "theorem connected_subsingleton {S : Ray α → Prop} (hc : (prefixTopology α).Connected S)"
+        ],
+        [
+          162,
+          "theorem cyl_not_compact (w : Word TreeN) : ¬ (prefixTopology TreeN).Compact (Cyl w) := by"
+        ],
+        [
+          219,
+          "theorem not_locallyCompactAt (r : Ray TreeN) : ¬ (prefixTopology TreeN).LocallyCompactAt r := by"
+        ]
+      ]
+    },
+    {
+      "source": "Research/Alternative/BoundaryTopology/ManifoldConditions.lean",
+      "sha256": "4ecadc5d8d57e2226d90323ad9c2317e9d078cf64033339878dfd76951521afd",
+      "matches": [
+        [
+          37,
+          "def ContinuousOn (f : X → Y) (U : X → Prop) : Prop :="
+        ],
+        [
+          58,
+          "theorem chart_connected_transport (c : Chart TX TY) {W : Y → Prop} (hWV : ∀ y, W y → c.V y)"
+        ],
+        [
+          75,
+          "def HasConnectedPairs (TY : Topology Y) : Prop :="
+        ],
+        [
+          96,
+          "theorem chart_connected_subsingleton [DecidableEq α] (c : Chart (prefixTopology α) TY)"
+        ],
+        [
+          109,
+          "theorem no_chart_of_connectedPairs [DecidableEq α] (hY : HasConnectedPairs TY)"
+        ],
+        [
+          117,
+          "theorem no_zero_dim_chart [DecidableEq α] [TwoLetters α] (c : Chart (prefixTopology α) pointTopology)"
+        ],
+        [
+          127,
+          "def unaryChart : Chart (prefixTopology (Child TreeN.one)) pointTopology where"
+        ],
+        [
+          208,
+          "def IntervalsConnected (K : Type) [TOField K] : Prop :="
+        ],
+        [
+          212,
+          "theorem connectedPairs_of_intervals (h : IntervalsConnected K) :"
+        ]
+      ]
+    },
+    {
+      "source": "GlobalOmega/Primitive/Rootless_F0_A0/PrimitiveOmegaCore.lean",
+      "sha256": "89f60d08fb9cc600b778ed52eeb3dfc11450f1e1a6a8df708953cd627db4b32d",
+      "matches": [
+        [
+          380,
+          "theorem primitive_connected (axis : Child b) (u v : Node b axis) :"
+        ],
+        [
+          1177,
+          "theorem omega_primitive_connected (u v : OmegaNode TreeN.zero) :"
+        ]
+      ]
+    },
+    {
+      "source": "GlobalOmega/Ends/Rootless_Ends/H1e2FiniteCutEscape.lean",
+      "sha256": "2caede7e205a8cdbb4be5834be3cf60d6f76816878472d996fa87bd4b2a6ab90",
+      "matches": [
+        [
+          124,
+          "theorem omegaForwardRay_tail_connected {axis : TreeN}"
+        ],
+        [
+          169,
+          "theorem omegaForwardRay_tails_connected {axis : TreeN}"
+        ]
+      ]
+    },
+    {
+      "source": "GlobalOmega/Ends/Rootless_Ends/H1e6cUndirectedCutTails.lean",
+      "sha256": "d82f70412633bc4c34887b486b53f0eef980d752cdcb037685efa6395badb5bc",
+      "matches": [
+        [
+          19,
+          "theorem omegaUndirectedRay_forward_cut_connected {axis : TreeN}"
+        ],
+        [
+          50,
+          "theorem omegaUndirectedRay_backward_cut_connected {axis : TreeN}"
+        ]
+      ]
+    },
+    {
+      "source": "GlobalOmega/Ends/Rootless_Ends/H1e5bBackwardFiniteCutEscape.lean",
+      "sha256": "eb5c1cd5df91c0be6e7a4047166d1eb0c2e9061f58d96ab37a5ce01c25b04d6f",
+      "matches": [
+        [
+          106,
+          "theorem omegaBackwardRay_tail_connected (axis : TreeN)"
+        ],
+        [
+          167,
+          "theorem omegaBackwardRay_tails_connected (axis : TreeN)"
+        ]
+      ]
+    },
+    {
+      "source": "PHASE_II/RESEARCH_R73_HILBERT/CANDIDATES/R73_HilbertBridges.lean",
+      "sha256": "e86b31ea8a60e037e09a52a483c1c133e56caf2cb58a70cd1eaf5d788410de86",
+      "matches": [
+        [
+          18,
+          "def r73HaarSqDist (p : OmegaNode TreeN.zero)"
+        ],
+        [
+          22,
+          "theorem r73_sqDist_nonneg (p : OmegaNode TreeN.zero)"
+        ],
+        [
+          29,
+          "theorem r73_haarCauchy_iff_sqDist (p : OmegaNode TreeN.zero)"
+        ],
+        [
+          54,
+          "theorem r73_haarConverges_iff_sqDist (p : OmegaNode TreeN.zero)"
+        ],
+        [
+          94,
+          "theorem r73_sqDist_rebase (p t : OmegaNode TreeN.zero)"
+        ],
+        [
+          103,
+          "theorem r73_sqDist_reminimize_le (p : OmegaNode TreeN.zero) (a : OmegaHaarAnchorIndex)"
+        ]
+      ]
+    },
+    {
+      "source": "PHASE_III/Phase3_0002/ArityChain.lean",
+      "sha256": "a03d31a0712d92d12d8d1f7830ed73fa7b8a0dc9c272b75d0e41530678b76d88",
+      "matches": [
+        [
+          70,
+          "private theorem p3b_sqdist_symm (o : OmegaNode TreeN.zero) (X Y : OmegaHaarNamedEnergyCompletion o) :"
+        ]
+      ]
+    },
+    {
+      "source": "PHASE_III/Phase3_0024/SignCompleteness.lean",
+      "sha256": "540e2ee833f4f48b0e15729179afa5001f94e49484784fee2f6db99b79f38633",
+      "matches": [
+        [
+          15,
+          "def p3xCofinalBits (T : V → V) (hs : ∀ A B, E (T A) B = -E A (T B))"
+        ]
+      ]
+    },
+    {
+      "source": "PHASE_III/Phase3_0007/SquareSeries.lean",
+      "sha256": "e9ebf3645b3c06f1422b91b3aaad16b419c4115318e411fa6ff5e69b7b13f0a6",
+      "matches": [
+        [
+          11,
+          "private theorem p3g_alg_sqdist_cert : polyCheck (((PE.var TreeN.zero) + -(PE.var (TreeN.succ (TreeN.succ TreeN.zero)))) + (-(PE.var (TreeN.succ (TreeN.succ TreeN.zero))) + (PE.var (TreeN.succ TreeN.zero)))) (((PE.var (TreeN.succ TreeN.zero)) + -(PE.var (TreeN.succ (TreeN.succ TreeN.zero)))) + (-(PE.var (TreeN.succ (TreeN.succ TreeN.zero))) + (PE.var TreeN.zero))) = true := by decide +kernel"
+        ],
+        [
+          12,
+          "private theorem p3g_alg_sqdist (a b c : TreeR QStar) : (a + -c) + (-c + b) = (b + -c) + (-c + a) :="
+        ],
+        [
+          33,
+          "theorem p3g_partial_sqdist (o : OmegaNode TreeN.zero) (b : TreeN) (x : Child (r248Arity b)) (ρ : R248Word b)"
+        ],
+        [
+          46,
+          "theorem p3g_sqdist_symm (o : OmegaNode TreeN.zero) (A B : R174Vector o) : r73HaarSqDist o A B = r73HaarSqDist o B A := by"
+        ]
+      ]
+    },
+    {
+      "source": "PHASE_III/Phase3_0003/LimitGeometry.lean",
+      "sha256": "ad39194c9d3690651236736461573e5ed15828ef24b1713a59a6474e236e505a",
+      "matches": [
+        [
+          35,
+          "theorem p3c_limit_sqdist_bound (o : OmegaNode TreeN.zero) (V : TreeN → OmegaHaarNamedEnergyCompletion o)"
+        ]
+      ]
+    },
+    {
+      "source": "PHASE_III/Phase3_0010/PresentedClosure.lean",
+      "sha256": "a699cee48ca6c066e69b291bbc55bc0a8335c6a8f71f89e036b33653cc0ddc9d",
+      "matches": [
+        [
+          66,
+          "theorem p3j_sqdist_triangle_bound (X Y Z : R174Vector o) : δ X Z ≤ omegaRealTwo * δ X Y + omegaRealTwo * δ Y Z := by"
+        ]
+      ]
+    },
+    {
+      "source": "PHASE_III/Phase3_0008/LinearSeries.lean",
+      "sha256": "754602c54bc684fd9bb2e6afd2102ce4893c83e1e98bb25c623a8f5d5dcad149",
+      "matches": [
+        [
+          53,
+          "theorem p3h_sqdist_add_bound (o : OmegaNode TreeN.zero) (A B C D : R174Vector o) :"
+        ],
+        [
+          67,
+          "theorem p3h_sqdist_scale (o : OmegaNode TreeN.zero) (r : TreeR QStar) (A B : R174Vector o) :"
+        ]
+      ]
+    },
+    {
+      "source": "PHASE_III/Phase3_0012/ResidualRank.lean",
+      "sha256": "93a050b9f757d9ba4eeb321208a3c71234b43d1f0185e91a6c5f82ff99f5e275",
+      "matches": [
+        [
+          73,
+          "theorem p3l_residual_distance (n : TreeN) : r73HaarSqDist o (Δ U L) (Δ U (Y n)) = TreeR.ofQ (p3cTailQ b (Word.depth (x::ρ)) (b+n)) := by"
+        ]
+      ]
+    },
+    {
+      "source": "PHASE_III/Phase3_0025/SignGeometry.lean",
+      "sha256": "05aa34b8f4336637c82e64b341822a7536b5b3d4bdef76f421e41918b6ffda65",
+      "matches": [
+        [
+          9,
+          "private theorem p3y_sign_sub (s t : Bool) (a : TreeR QStar) :"
+        ],
+        [
+          13,
+          "private theorem p3y_sign_sub_even (s t : Bool) (a : TreeR QStar) :"
+        ],
+        [
+          37,
+          "theorem p3y_signed_difference (σ τ : TreeN → Bool) (A : V) :"
+        ],
+        [
+          53,
+          "theorem p3y_signed_distance_exact (σ τ : TreeN → Bool) (A : V) :"
+        ],
+        [
+          60,
+          "theorem p3y_signed_distance_bound (σ τ : TreeN → Bool) (A : V) :"
+        ],
+        [
+          65,
+          "theorem p3y_mask_subset (s t : TreeN → Bool) (h : ∀ i, s i = true → t i = true) (A : V) : M s (M t A) = M s A := by"
+        ],
+        [
+          74,
+          "theorem p3y_mask_subset_energy (s t : TreeN → Bool) (h : ∀ i, s i = true → t i = true) (A : V) :"
+        ],
+        [
+          80,
+          "theorem p3y_mask_tail_difference (s : TreeN → Bool) (A : V) :"
+        ],
+        [
+          91,
+          "theorem p3y_tail_energy (r : TreeN) (A : V) :"
+        ],
+        [
+          101,
+          "theorem p3y_difference_outside (σ τ : TreeN → Bool) (r : TreeN) (h : p3yPrefixAgreement σ τ r) (i : TreeN) :"
+        ],
+        [
+          127,
+          "theorem p3y_prefix_distance_bound (σ τ : TreeN → Bool) (r : TreeN) (h : p3yPrefixAgreement σ τ r) (A : V) :"
+        ],
+        [
+          133,
+          "theorem p3y_prefix_agreement_strong (σ : TreeN → TreeN → Bool) (τ : TreeN → Bool)"
+        ],
+        [
+          148,
+          "theorem p3y_gap_gt_one : (𝟙 : TreeR QStar) < omegaRealTwo*omegaRealTwo := by"
+        ],
+        [
+          158,
+          "theorem p3y_strong_bit_eventual (σ : TreeN → TreeN → Bool) (τ : TreeN → Bool)"
+        ],
+        [
+          171,
+          "theorem p3y_twice_lt_iff (i r : TreeN) : TreeN.PathLT (p3gTwice i) (p3gTwice r) ↔ TreeN.PathLT i r := by"
+        ],
+        [
+          183,
+          "theorem p3y_eventual_prefix (σ : TreeN → TreeN → Bool) (τ : TreeN → Bool)"
+        ],
+        [
+          208,
+          "theorem p3y_signed_strong_iff (σ : TreeN → TreeN → Bool) (τ : TreeN → Bool) :"
+        ]
+      ]
+    },
+    {
+      "source": "PHASE_III/Phase3_0033/BallBits.lean",
+      "sha256": "7d130b1b4a5e6bf8847c20a52cef184ce31cfd86167486c1d1905b9e51b51963",
+      "matches": [
+        [
+          15,
+          "theorem p3ag_mix_same (a : TreeR K) (t : p3afUnit K) : p3agMix a a t = a := by"
+        ],
+        [
+          19,
+          "theorem p3ag_mix_zero (a b : TreeR K) : p3agMix a b p3afUnitZero = a := by"
+        ],
+        [
+          23,
+          "theorem p3ag_mix_one (a b : TreeR K) : p3agMix a b p3afUnitOne = b := by"
+        ],
+        [
+          27,
+          "theorem p3ag_mix_left_nonneg (t : p3afUnit K) : (𝟘 : TreeR K) ≤ 𝟙 + -t.val :="
+        ],
+        [
+          30,
+          "theorem p3ag_mix_strict {a b c d : TreeR K} (hab : a < c) (hbd : b < d) (t : p3afUnit K) :"
+        ],
+        [
+          45,
+          "theorem p3ag_mix_ball {x a b : TreeR K} {k : TreeN} (ha : Ball x k a) (hb : Ball x k b) (t : p3afUnit K) :"
+        ],
+        [
+          58,
+          "theorem p3ag_segment_zero {x : TreeR K} {k : TreeN} (a b : p3agBall x k) :"
+        ],
+        [
+          61,
+          "theorem p3ag_segment_one {x : TreeR K} {k : TreeN} (a b : p3agBall x k) :"
+        ],
+        [
+          64,
+          "theorem p3ag_mix_affine (a b : TreeR K) (t : p3afUnit K) : p3agMix a b t = a+t.val*(b + -a) := by"
+        ],
+        [
+          68,
+          "theorem p3ag_ball_difference_bound {x a b : TreeR K} {k : TreeN} (ha : Ball x k a) (hb : Ball x k b) :"
+        ],
+        [
+          74,
+          "theorem p3ag_segment_close {x : TreeR K} {k : TreeN} (a b : p3agBall x k) (s t : p3afUnit K) (n : TreeN)"
+        ],
+        [
+          85,
+          "theorem p3ag_ball_bit_constant {x : TreeR K} {k : TreeN} (f : p3agBall x k → Bool)"
+        ],
+        [
+          97,
+          "theorem p3ag_partition_bit_false {x : TreeR K} {k : TreeN} (U V : TreeR K → Prop)"
+        ],
+        [
+          111,
+          "theorem p3ag_connected_ball_of_bits {x : TreeR K} {k : TreeN} (U V : TreeR K → Prop)"
+        ]
+      ]
+    },
+    {
+      "source": "PHASE_III/Phase3_0033/PrefixChart.lean",
+      "sha256": "84aac04ee9b8e5069b22869364ef59084966a9b5b59702fa29a3f8bef5ccc33d",
+      "matches": [
+        [
+          9,
+          "theorem p3ag_ray_coordinate_open [DecidableEq α] (i : TreeN) (a : α) :"
+        ],
+        [
+          14,
+          "theorem p3ag_chart_ball_coordinate (c : Topology.Chart (Ray.prefixTopology α) (realTopology K))"
+        ],
+        [
+          35,
+          "theorem p3ag_chart_ball_constant (c : Topology.Chart (Ray.prefixTopology α) (realTopology K))"
+        ],
+        [
+          41,
+          "theorem p3ag_no_chart_into_real (c : Topology.Chart (Ray.prefixTopology α) (realTopology K))"
+        ]
+      ]
+    },
+    {
+      "source": "PHASE_III/Phase3_0032/UnitIntervalBits.lean",
+      "sha256": "1a59a23585ee088cb2b0fec1f34107846a4e74abf6eeaf1696202e7f25476647",
+      "matches": [
+        [
+          21,
+          "theorem p3af_rational_bit_of_mem (f : p3afUnit K → Bool) (q : K) (h : 𝟘 ≤ q ∧ q ≤ 𝟙) :"
+        ],
+        [
+          26,
+          "theorem p3af_unit_bit_endpoints (f : p3afUnit K → Bool)"
+        ],
+        [
+          50,
+          "theorem p3af_unit_scale_zero (a : p3afUnit K) : p3afUnitScale a p3afUnitZero = p3afUnitZero := by"
+        ],
+        [
+          55,
+          "theorem p3af_unit_scale_one (a : p3afUnit K) : p3afUnitScale a p3afUnitOne = a := by"
+        ],
+        [
+          60,
+          "theorem p3af_unit_scale_close (a s t : p3afUnit K) (k : TreeN) (h : RClose s.val t.val (eps k)) :"
+        ],
+        [
+          76,
+          "theorem p3af_unit_bit_constant (f : p3afUnit K → Bool)"
+        ]
+      ]
+    },
+    {
+      "source": "PHASE_III/Phase3_0032/OptimalContinuity.lean",
+      "sha256": "5a0d604ec78f99889186625756c336807fe16992b8d4add5297f17aad1bfe80e",
+      "matches": [
+        [
+          23,
+          "theorem p3af_optimal_path_constant (T : U → V → V)"
+        ],
+        [
+          44,
+          "theorem p3af_optimal_path_endpoints (T : U → V → V)"
+        ],
+        [
+          51,
+          "theorem p3af_optimal_path_no_sign_change (T : U → V → V) (σ τ : TreeN → Bool)"
+        ]
+      ]
+    },
+    {
+      "source": "PHASE_III/Phase3_0032/BitBisection.lean",
+      "sha256": "afa4a532da1cea2538474b895f730914cad23e96b7cb6ddb98100b62356a7ed6",
+      "matches": [
+        [
+          18,
+          "theorem p3af_bisect_left_zero (f : K → Bool) : p3afBisectLeft f TreeN.zero = 𝟘 := rfl"
+        ],
+        [
+          20,
+          "theorem p3af_bisect_right_zero (f : K → Bool) : p3afBisectRight f TreeN.zero = 𝟙 := by"
+        ],
+        [
+          24,
+          "theorem p3af_bisect_left_step (f : K → Bool) (n : TreeN) :"
+        ],
+        [
+          29,
+          "theorem p3af_bisect_right_step (f : K → Bool) (n : TreeN) :"
+        ],
+        [
+          39,
+          "theorem p3af_bisect_order (f : K → Bool) (n : TreeN) :"
+        ],
+        [
+          43,
+          "theorem p3af_bisect_nested_step (f : K → Bool) (n : TreeN) :"
+        ],
+        [
+          53,
+          "theorem p3af_bisect_nested (f : K → Bool) {k n : TreeN} (h : TreeN.PathLE k n) :"
+        ],
+        [
+          68,
+          "theorem p3af_bisect_unit (f : K → Bool) (n : TreeN) :"
+        ],
+        [
+          76,
+          "theorem p3af_bisect_bits (f : K → Bool) (h : f 𝟘 ≠ f 𝟙) (n : TreeN) :"
+        ],
+        [
+          93,
+          "theorem p3af_bisect_modulus (f : K → Bool) : IsModulus (p3afBisectLeft f) (fun k => k) := by"
+        ],
+        [
+          113,
+          "def p3afBisectName (f : K → Bool) : CSeq K := ⟨p3afBisectLeft f,fun k => k,p3af_bisect_modulus f⟩"
+        ],
+        [
+          117,
+          "theorem p3af_bisect_left_close (f : K → Bool) {k n : TreeN} (h : TreeN.PathLE k n) :"
+        ],
+        [
+          121,
+          "theorem p3af_bisect_limit_unit (f : K → Bool) :"
+        ],
+        [
+          133,
+          "theorem p3af_bisect_width_close (f : K → Bool) (n : TreeN) :"
+        ],
+        [
+          141,
+          "theorem p3af_bisect_right_close (f : K → Bool) (k : TreeN) :"
+        ],
+        [
+          148,
+          "theorem p3af_rational_bits_rigid (f : K → Bool)"
+        ]
+      ]
+    },
+    {
+      "source": "PHASE_III/Phase3_0031/CrossWitness.lean",
+      "sha256": "806658c7149f74e772b6c02cc29d6071cac4a961a2fc8787e5754728ea2e5fc8",
+      "matches": [
+        [
+          14,
+          "theorem p3ae_even_odd_ne (n k : TreeN) : ev n ≠ od k := by"
+        ],
+        [
+          21,
+          "theorem p3ae_even_injective : Function.Injective ev := by"
+        ],
+        [
+          27,
+          "theorem p3ae_parity_agreement (σ τ : TreeN → Bool) (n : TreeN)"
+        ],
+        [
+          37,
+          "theorem p3ae_first_difference (σ τ : TreeN → Bool) (n : TreeN) (hn : σ n ≠ τ n) :"
+        ],
+        [
+          59,
+          "theorem p3ae_first_debt_rise (σ τ : TreeN → Bool) (n : TreeN) (hn : σ n ≠ τ n) :"
+        ],
+        [
+          69,
+          "theorem p3ae_sign_product_square (s : Bool) (d : TreeR QStar) :"
+        ],
+        [
+          87,
+          "theorem p3ae_rotation_even_inactive (σ τ : TreeN → Bool) (a d : TreeR QStar) (A : V) (n : TreeN)"
+        ],
+        [
+          98,
+          "theorem p3ae_rotation_odd_off_unit (m' : TreeN → Bool) (a d : TreeR QStar) (n k : TreeN)"
+        ],
+        [
+          105,
+          "theorem p3ae_cross_read (σ τ : TreeN → Bool) (a d : TreeR QStar) (n : TreeN)"
+        ],
+        [
+          122,
+          "theorem p3ae_cross_transfer (σ τ : TreeN → Bool) (a d : TreeR QStar) (n : TreeN)"
+        ],
+        [
+          129,
+          "theorem p3ae_cross_J_zero (n : TreeN) : t J (ev n) (ev (TreeN.succ n)) = 𝟘 := by"
+        ],
+        [
+          134,
+          "theorem p3ae_parallel_not_optimal_rise (σ τ : TreeN → Bool) (a d : TreeR QStar)"
+        ],
+        [
+          145,
+          "theorem p3ae_parallel_not_optimal (σ τ : TreeN → Bool) (a d : TreeR QStar)"
+        ]
+      ]
+    },
+    {
+      "source": "PHASE_III/Phase3_0031/DiscretePaths.lean",
+      "sha256": "512e8ff66c6bcea075edbacfefe2163836adef102d3dda96dedfc42687fa6547",
+      "matches": [
+        [
+          19,
+          "theorem p3ae_signed_near_bit (σ τ : TreeN → Bool) (i : TreeN)"
+        ],
+        [
+          26,
+          "theorem p3ae_signed_chain_gap (σ : TreeN → TreeN → Bool) (N i : TreeN)"
+        ],
+        [
+          40,
+          "theorem p3ae_signed_chain_constant (σ : TreeN → TreeN → Bool) (N : TreeN)"
+        ],
+        [
+          50,
+          "theorem p3ae_optimal_chain_constant (T : TreeN → V → V) (N : TreeN)"
+        ]
+      ]
+    },
+    {
+      "source": "PHASE_III/Phase3_0031/PathRigidity.lean",
+      "sha256": "42d3aba97f470e8b2b36d78cacc0cacec99d2c88e530fa4b19c563c3efc54e83",
+      "matches": [
+        [
+          7,
+          "theorem p3ae_circle_inv_ne_zero (s : TreeR QStar) : p3abCircleInv s ≠ 𝟘 := by"
+        ],
+        [
+          13,
+          "theorem p3ae_circle_D_zero_iff (s : TreeR QStar) : p3abCircleD s = 𝟘 ↔ s = 𝟙 ∨ s = -𝟙 := by"
+        ],
+        [
+          25,
+          "theorem p3ae_circle_D_pos (s : TreeR QStar) (h : s*s < 𝟙) : 𝟘 < p3abCircleD s := by"
+        ],
+        [
+          46,
+          "theorem p3ae_rotation_inactive (m : TreeN → Bool) (h : ∀ n, m n = false) (a d : TreeR QStar) (A : V) : G m a d A = A := by"
+        ],
+        [
+          59,
+          "theorem p3ae_parallel_equal_bits (σ : TreeN → Bool) (a d : TreeR QStar) (A : V) : T σ σ a d A = Jσ σ A := by"
+        ],
+        [
+          64,
+          "theorem p3ae_parallel_axis_optimal (σ τ : TreeN → Bool) (a d : TreeR QStar) (hc : a*a+d*d = 𝟙) (hd : d = 𝟘) : O (T σ τ a d) := by"
+        ],
+        [
+          77,
+          "theorem p3ae_parallel_optimal_iff_axis (σ τ : TreeN → Bool) (a d : TreeR QStar) (hc : a*a+d*d = 𝟙)"
+        ],
+        [
+          86,
+          "theorem p3ae_parallel_optimal_iff_equal (σ τ : TreeN → Bool) (a d : TreeR QStar) (hc : a*a+d*d = 𝟙)"
+        ],
+        [
+          99,
+          "theorem p3ae_path_optimal_iff_endpoints (σ τ : TreeN → Bool) (s : TreeR QStar) (n : TreeN) (hn : σ n ≠ τ n) :"
+        ],
+        [
+          104,
+          "theorem p3ae_path_optimal_iff_equal (σ τ : TreeN → Bool) (s : TreeR QStar) (h₁ : s ≠ 𝟙) (h₂ : s ≠ -𝟙) :"
+        ]
+      ]
+    },
+    {
+      "source": "Interfaces/LocalGlobalBridge/ConsolidatedR78/BishopProjectiveClosure.lean",
+      "sha256": "a15a78e738c66e7af2c7c98ff55636b324f5351bd59e4cb58eaf8ac48c44e292",
+      "matches": [
+        [
+          68,
+          "theorem r77C_eq_of_sqDist_small (p : OmegaNode TreeN.zero)"
+        ]
+      ]
+    },
+    {
+      "source": "Interfaces/LocalGlobalBridge/ConsolidatedR73/HilbertBridges.lean",
+      "sha256": "e86b31ea8a60e037e09a52a483c1c133e56caf2cb58a70cd1eaf5d788410de86",
+      "matches": [
+        [
+          18,
+          "def r73HaarSqDist (p : OmegaNode TreeN.zero)"
+        ],
+        [
+          22,
+          "theorem r73_sqDist_nonneg (p : OmegaNode TreeN.zero)"
+        ],
+        [
+          29,
+          "theorem r73_haarCauchy_iff_sqDist (p : OmegaNode TreeN.zero)"
+        ],
+        [
+          54,
+          "theorem r73_haarConverges_iff_sqDist (p : OmegaNode TreeN.zero)"
+        ],
+        [
+          94,
+          "theorem r73_sqDist_rebase (p t : OmegaNode TreeN.zero)"
+        ],
+        [
+          103,
+          "theorem r73_sqDist_reminimize_le (p : OmegaNode TreeN.zero) (a : OmegaHaarAnchorIndex)"
+        ]
+      ]
+    },
+    {
+      "source": "Interfaces/LocalGlobalBridge/Rootless_Global/G636HaarBasedMarkingHolonomy.lean",
+      "sha256": "f06dcda25f6aec6dec2ac5bc7a7ee5d57ebab19ff853984eb8d4486b8485d77c",
+      "matches": [
+        [
+          27,
+          "def r173Holonomy (p v : OmegaNode TreeN.zero) (c : TreeN) (M : r173Marking c)"
+        ],
+        [
+          32,
+          "theorem r173Holonomy_id (p v : OmegaNode TreeN.zero) (c : TreeN) (M : r173Marking c) :"
+        ],
+        [
+          36,
+          "theorem r173Holonomy_member (p v : OmegaNode TreeN.zero) (c : TreeN) (M : r173Marking c)"
+        ],
+        [
+          44,
+          "theorem r173Holonomy_pair (p v : OmegaNode TreeN.zero) (c : TreeN) (M : r173Marking c)"
+        ],
+        [
+          53,
+          "theorem r173Holonomy_comp (p v : OmegaNode TreeN.zero) (c : TreeN) (M : r173Marking c)"
+        ],
+        [
+          64,
+          "theorem r173Holonomy_inverse (p v : OmegaNode TreeN.zero) (c : TreeN) (M : r173Marking c)"
+        ],
+        [
+          76,
+          "theorem r173Holonomy_congr (p v : OmegaNode TreeN.zero) (c : TreeN) (M : r173Marking c)"
+        ],
+        [
+          83,
+          "theorem r173MarkedRectangle_holonomy_exists (p v : OmegaNode TreeN.zero) (c : TreeN) (cs es ds fs : List TreeN)"
+        ]
+      ]
+    },
+    {
+      "source": "Interfaces/LocalGlobalBridge/Rootless_Global/G0j60SchurChainCompletionIdentification.lean",
+      "sha256": "9266d9ed91b8d8a95139ac7a22e88224da4e9257fb5dc3a5eec8a22911e6794b",
+      "matches": [
+        [
+          67,
+          "theorem omegaChain_trackedLimit_eq_pathIntegral"
+        ],
+        [
+          120,
+          "theorem omegaChain_genericLimit_eq_pathIntegral"
+        ]
+      ]
+    },
+    {
+      "source": "Interfaces/LocalGlobalBridge/Rootless_Global/G656HaarMarkedHolonomyFrame.lean",
+      "sha256": "c8e748df813e3da0878a8d93d10030e363a7075bda331ff96e1c1b23ce80b3c5",
+      "matches": [
+        [
+          92,
+          "theorem r176Marked_holonomy_rotation (p v : OmegaNode TreeN.zero) (c : TreeN) (M : r173Marking c) :"
+        ]
+      ]
+    },
+    {
+      "source": "Interfaces/LocalGlobalBridge/Rootless_Global/G689HaarHolonomyEndpoint.lean",
+      "sha256": "3d5f0064bd02670d7294b01b7f12e94cb00d8042402826dac15ae128683b646c",
+      "matches": [
+        [
+          11,
+          "theorem r181Holonomy_inverse_adjoint (p v : OmegaNode TreeN.zero) (c : TreeN) (M : r173Marking c)"
+        ],
+        [
+          25,
+          "theorem r181Holonomy_not_unique_endpoint (p v : OmegaNode TreeN.zero) (c : TreeN) (M : r173Marking c)"
+        ]
+      ]
+    },
+    {
+      "source": "Interfaces/LocalGlobalBridge/Rootless_Global/G187SolverCompletionBridge.lean",
+      "sha256": "32365857d555850129dcc15b9587df1cfdbb29fd2351672975f72b9a8124c5c7",
+      "matches": [
+        [
+          61,
+          "theorem omegaSolvedTerminalTrackedLimit_eq_pathIntegral"
+        ]
+      ]
+    },
+    {
+      "source": "Interfaces/LocalGlobalBridge/Rootless_Global/G643HaarRotationFrameCovariance.lean",
+      "sha256": "92ae08b7ffa43eb37de805b2154bd31a9e81e653fa9b15ede4645b6e77211ba6",
+      "matches": [
+        [
+          32,
+          "theorem r174Holonomy_positiveFrame_rotation (p v : OmegaNode TreeN.zero) (c : TreeN)"
+        ]
+      ]
+    },
+    {
+      "source": "Interfaces/LocalGlobalBridge/Rootless_Global/G638HaarMarkingOrientation.lean",
+      "sha256": "62b904d34352b2c0ca74109488df3b5ee592639f1c193fe5e10867f60970b552",
+      "matches": [
+        [
+          187,
+          "theorem r173Holonomy_orientation (p v : OmegaNode TreeN.zero) (c : TreeN) (M : r173Marking c)"
+        ]
+      ]
+    },
+    {
+      "source": "Interfaces/LocalGlobalBridge/ConsolidatedRun2/B04MarkedHolonomy.lean",
+      "sha256": "d0ca2e818e04687c27f774e1404a7d541850c5852ee05deb1569611d1a2863d6",
+      "matches": [
+        [
+          8,
+          "theorem run2B04_every_marking_has_moving_holonomy (p v : OmegaNode TreeN.zero)"
+        ]
+      ]
+    },
+    {
+      "source": "Foundation/FiniteTree/PrimitiveTree/FiniteWords.lean",
+      "sha256": "c48cf37b1b03d0409b5313fcc37218273df45e33d64b1134c55a3039b18ceb8f",
+      "matches": [
+        [
+          187,
+          "theorem connected (u v : Word α) : ∃ es, Walk u v es := by"
+        ]
+      ]
+    },
+    {
+      "source": "Verification/Tests/LocalStar/Task20Tests.lean",
+      "sha256": "12799a59bf3983866cdaba515fc143cd12a099c809cad6d0ca1c409f4c01885a",
+      "matches": [
+        [
+          155,
+          "theorem c8_four_simplex (v : Word (Child four)) (c : Child four) (mu : Child four → QStar)"
+        ]
+      ]
+    },
+    {
+      "source": "Verification/Tests/LocalStar/Task30Tests.lean",
+      "sha256": "80bf5ffa4221754692003f195b6dca182647f4d0974c75cbce9860fef024abc1",
+      "matches": [
+        [
+          42,
+          "theorem test_b0_compact : (prefixTopology (Child TreeN.zero)).Compact (fun _ => True) := compact_b0"
+        ],
+        [
+          44,
+          "theorem test_b1_compact : (prefixTopology (Child TreeN.one)).Compact (fun _ => True) := compact_b1"
+        ]
+      ]
+    }
+  ]
+}

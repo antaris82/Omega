@@ -1,0 +1,31 @@
+{
+  "carriers": {
+    "global_real_norm": "OmegaHaarNamedEnergyCompletion p (G546)",
+    "external_complex_pairs": "r173RotationCoord = TreeR QStar × TreeR QStar (G637)",
+    "intrinsic_J_modes": "omegaHaarSpectralComplex restricted to omegaHaarAngleMode assumptions (G571)",
+    "local_completion": "OmegaHaarCompletion q hq (G425), not bridged isometrically"
+  },
+  "kernel_checked": [
+    "r84C_sqrtR_nonneg",
+    "r84C_sqrtR_square under x>=0",
+    "r85D_energyNorm_triangle",
+    "r85D_energyNorm_scale",
+    "r85D_pair_le_norm_mul"
+  ],
+  "candidate": [
+    "r86C_haarDist_nonneg",
+    "r86C_haarDist_square",
+    "r86C_haarDist_zero_iff",
+    "r86D_upperCandidate_re_nonneg",
+    "r86D_upperCandidate_im_nonneg"
+  ],
+  "open": [
+    "global complex square-root function with square identity",
+    "Prop-level ∀z ∃w root on TreeR pair complex field",
+    "no continuous global square-root branch theorem for this pair topology",
+    "norm metric symmetry triangle and topology equivalence",
+    "global-to-local energy isometry",
+    "operator connection aI+bJ for a mode"
+  ],
+  "no_asserted_general_choice_independence": true
+}

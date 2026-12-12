@@ -1,0 +1,3 @@
+PASS R81-R218 HOST HISTORY: 162 unique profiles, 14 positive log streams, 8 archives
+PASS CURRENT-R218 SOURCE & HOST 1556 modules 4653 imports 305 source-decls 41 host-axioms; KERNEL-T/V EXPORTED
+PASS H-HILBERT CURRENT HOST KERNEL: 28691 declarations 291913 T 615616 V 3238 P55 reachable incl external; 3016 internal; V proof paths G464/G449/G575 verified

@@ -1,0 +1,7 @@
+W1 ff_atlas_tail_later_full: hypothesis PathLT n j weakened to PathLE n j (false at j = n): rejected (type mismatch, unsolved goals).
+W2 ff_atlas_tail_prefix_blind: blindness claimed for PathLE n j instead of PathLE j n (false for later cuts): rejected (type mismatch).
+W3 ff_algebraic_dark_other_zero: P p b replaced by P p a (false: the dark projector is fixed by P p a): rejected (type mismatch).
+C1 Classical.em probe appended to GenesisComplementBudget: compiles, Classical.choice reported -> audit fails.
+P2 unchanged GenesisComplementBudget: clean, 10 targets [propext, Quot.sound] or axiom-free.
+P3 unchanged GenesisAlgebraicDarkProjector: clean, 7 targets [propext, Quot.sound] or axiom-free.
+Compiled against the fresh integration with the delta oleans on LEAN_PATH. Rejection of a mutant is not a refutation.

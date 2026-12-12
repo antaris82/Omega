@@ -1,0 +1,25 @@
+Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)
+872 cached project-module sources in the recursive import closure byte-match the verified 3.0177 archive.
+df52240352e26175ff23902cd195cefff90646a29c3a6dbcf3ce83f49d612595  CNNA_Phase_3.0177_OutletGeometry_FullProject.zip
+3887929a72f6e953fb1eb270835473ffe7108ae5f029cd02d8df497eb8005295  cnna-atlas-stability/GenesisComplementReconstruction.lean
+'LocalStar.Rootless.ffComplementRead' depends on axioms: [propext, Quot.sound]
+'LocalStar.Rootless.ff_reconstruct_residual_zero_iff' depends on axioms: [propext, Quot.sound]
+'LocalStar.Rootless.ff_reconstruct_pair_kernel' depends on axioms: [propext, Quot.sound]
+'LocalStar.Rootless.ff_reconstruct_reach_shared_cut' does not depend on any axioms
+'LocalStar.Rootless.ff_reconstruct_overlap_shared_cut' does not depend on any axioms
+'LocalStar.Rootless.ff_reconstruct_cut_nonzero' depends on axioms: [propext, Quot.sound]
+'LocalStar.Rootless.ff_reconstruct_nested_fixes' depends on axioms: [propext, Quot.sound]
+'LocalStar.Rootless.ff_reconstruct_overlap_blind' depends on axioms: [propext, Quot.sound]
+'LocalStar.Rootless.ff_reconstruct_project_opposite_complement' depends on axioms: [propext, Quot.sound]
+'LocalStar.Rootless.ff_reconstruct_disjoint_decode' depends on axioms: [propext, Quot.sound]
+'LocalStar.Rootless.ff_reconstruct_injective_iff' depends on axioms: [propext, Quot.sound]
+'LocalStar.Rootless.ff_reconstruct_disjoint_bound' depends on axioms: [propext, Quot.sound]
+'LocalStar.Rootless.ff_reconstruct_injective_bound' depends on axioms: [propext, Quot.sound]
+'LocalStar.Rootless.ff_reconstruct_old_resonance_criterion' depends on axioms: [propext, Quot.sound]
+'LocalStar.Rootless.ffComplementInnovation' depends on axioms: [propext, Quot.sound]
+'LocalStar.Rootless.ff_reconstruct_innovation' depends on axioms: [propext, Quot.sound]
+'LocalStar.Rootless.ffComplementDecodeCross' depends on axioms: [propext, Quot.sound]
+'LocalStar.Rootless.ff_reconstruct_cross_decode' depends on axioms: [propext, Quot.sound]
+'LocalStar.Rootless.ff_reconstruct_cross_common_fixed' depends on axioms: [propext, Quot.sound]
+'LocalStar.Rootless.ff_reconstruct_cross_common_identity' depends on axioms: [propext, Quot.sound]
+'LocalStar.Rootless.ff_reconstruct_cross_decode_orthogonal' depends on axioms: [propext, Quot.sound]

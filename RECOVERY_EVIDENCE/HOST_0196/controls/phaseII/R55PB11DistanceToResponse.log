@@ -1,0 +1,1 @@
+'LocalStar.ArithBoundary.distance_equivariance_implies_effective_DtN' depends on axioms: [propext, Quot.sound]

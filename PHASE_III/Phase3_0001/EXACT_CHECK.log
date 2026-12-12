@@ -1,0 +1,14 @@
+cauchy_bound 120
+conservation 153
+difference_factor 17
+gram_determinant 120
+increments_positive 120
+lie_bracket 35
+memory 272
+observation_defect 153
+root_scalar 1
+skew_span 5
+wave_defects 153
+wave_energy 153
+PASS exact algebraic model assertions: 1302
+Scope: rational finite models and scalar identities only; no Lean or infinite Omega validation.

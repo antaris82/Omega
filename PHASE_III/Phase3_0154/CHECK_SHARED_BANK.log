@@ -1,0 +1,3 @@
+PASS 6825 exact opposite-bank Gram entries
+PASS 120 exact squared channel norm checks; uniform and mixed partner widths
+The fixed-bank lower bound is analytical, not a test of unrestricted primitive words.

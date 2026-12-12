@@ -1,0 +1,19 @@
+{
+  "status": "actual-host registry supplement; frozen release registry not promoted",
+  "rows": 4656,
+  "unique_names": 4656,
+  "previous_rows": 1919,
+  "earlier_export_names": 2689,
+  "early_named_targets_verified": 994,
+  "reported_early_named_targets": 1028,
+  "unreconciled_report_count_difference": 34,
+  "coverage": "earlier 0154-0174 actual graph and premise declarations in overlay, plus all pending exports through integrated 0190; historical column names retained, edge counts now refer to combined actual graph",
+  "current_source_matches": 4656,
+  "multi_owner_observations": 4,
+  "actual_graph_counts": {
+    "V": 880198,
+    "T": 408323,
+    "N": 36870
+  },
+  "sha256": "5b5aed430f29ca0799f24ce4626d93da7b5bad0bbedc1cc565708aa35ec641f3"
+}

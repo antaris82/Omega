@@ -1,0 +1,34 @@
+{
+  "schema": "cnna.r57.candidate-index.v1",
+  "candidates": [
+    {
+      "source": "PHASE_II/RESEARCH_R57/STAGED/R57StarChartCorrection.lean",
+      "sha256": "a6cf7057773be76be0e45b41e18d25ff67bc457e340eed3d401de7658b458ce5",
+      "imports": [
+        "Rootless_Global.G0j19IntrinsicDtNEntries",
+        "LocalStar.TreeStars"
+      ],
+      "kernel_status": "R57_STANDALONE_7_7_QUERIES_HOST_CHECKED",
+      "theorems": [
+        "LocalStar.Rootless.r57_global_dropB_inconsistent",
+        "LocalStar.Rootless.r57_starLeaf_contained",
+        "LocalStar.Rootless.r57_starLeaf_local_dropB",
+        "LocalStar.Rootless.r57_starLeaf_freeResp_offdiag",
+        "LocalStar.Rootless.r57_chartTerminalImages_cover",
+        "LocalStar.Rootless.r57_star_anchor_mem",
+        "LocalStar.Rootless.r57_starOmega_intrinsic_entry"
+      ],
+      "definitions": [
+        "r57StarLeafTerminals",
+        "r57StarChart",
+        "r57ChartTerminalImages"
+      ],
+      "proposed_productive_integration": "COMBINED_R57C_FULL_PROOF_SOURCE_ONLY; R57_NOT_DUPLICATED"
+    }
+  ],
+  "dependency": {
+    "R56_Haar": "NO CHANGE",
+    "R56_DTN_Polarization": "NO CHANGE; still under independent host review",
+    "R56_DTN_Star": "UNREALIZABLE premises; must be superseded, not automatically promoted to mathematical star existence"
+  }
+}

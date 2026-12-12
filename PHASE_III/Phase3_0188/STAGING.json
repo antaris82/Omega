@@ -1,0 +1,24 @@
+{
+  "integration_phases": [
+    "Phase3_0175",
+    "Phase3_0176",
+    "Phase3_0177",
+    "Phase3_0178",
+    "Phase3_0179",
+    "Phase3_0180",
+    "Phase3_0181",
+    "Phase3_0182",
+    "Phase3_0183",
+    "Phase3_0184",
+    "Phase3_0185",
+    "Phase3_0186",
+    "Phase3_0187"
+  ],
+  "new_detached_phases": [
+    "Phase3_0188"
+  ],
+  "integration_named_targets": 808,
+  "new_detached_named_targets": 37,
+  "baseline": "RECOVERY_EVIDENCE/HOST_0175/integration/HOST_BASELINE.json",
+  "status": "Frozen canonical release 0174; actual integrated host evidence through 0186. 0187 isolated host PASS without patch. Integrate 0187, then audit 0188 candidates."
+}

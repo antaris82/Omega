@@ -1,0 +1,3 @@
+PASS 1944 exact outgoing orbit/energy/inverse comparisons
+PASS 2000 exact passive attenuation and comparison checks
+PASS symbolic blank-exterior second-order contrast identity

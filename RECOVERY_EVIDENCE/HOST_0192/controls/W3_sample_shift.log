@@ -1,0 +1,7 @@
+/home/claude/p3gu/controls/W3_sample_shift.lean:21:71: error: unsolved goals
+p : N
+g : FFLateralSite
+x : H p
+n : TreeN
+⊢ B p (Y p g n) x = B p (Y p g (s n)) x
+'LocalStar.Rootless.w3' depends on axioms: [propext, sorryAx, Quot.sound]

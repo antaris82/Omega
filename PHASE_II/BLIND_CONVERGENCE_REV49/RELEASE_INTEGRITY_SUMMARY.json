@@ -1,0 +1,35 @@
+{
+  "schema": "cnna.rev49.integrity.v1",
+  "baseline": "Rev48 host-confirmed per Claude uploaded host logs; 6 staged source files externally checked individually",
+  "mathematical_prior_lean_files_unchanged": 1505,
+  "existing_exporter_lean_source_updated": "tools/export/ExportDeps_All.lean (imports and exhaustive allow-list only; no new theorem)",
+  "new_lean_files": [
+    "Interfaces/LocalGlobalBridge/Rootless_Global/G769PCarrierZornDerivations.lean",
+    "Interfaces/LocalGlobalBridge/Rootless_Global/G770ConformalTransportLieGeneration.lean",
+    "Interfaces/LocalGlobalBridge/Rootless_Global/G771AngleModeZeroWitness.lean",
+    "Interfaces/LocalGlobalBridge/Rootless_Global/G772PremiseConcreteWitnesses.lean",
+    "Interfaces/LocalGlobalBridge/Rootless_Global/G773TransitiveLockWitnesses.lean",
+    "Interfaces/LocalGlobalBridge/Rootless_Global/G774LockBasisConsolidation.lean",
+    "PHASE_II/BLIND_CONVERGENCE_REV49/Rev49AxiomProbe.lean"
+  ],
+  "new_lake_modules": 6,
+  "new_theorems_from_staged_sources": 23,
+  "target_lake_module_count": 1478,
+  "existing_lake_libraries": 231,
+  "build_status": "HOST_OFFEN: no local Lean or Lake compiler available; actual integration build not performed",
+  "current_env_export_status": "HOST_OFFEN: generated only on host after green build; older registry theorem index not current",
+  "research_taxonomy": "70 hypotheses/61 subthreads/1481 historical memberships; 85 theorem-review occurrences (84 active and 1 superseded)",
+  "blind_stage1_gate": "requires actual host files + source-hash attestation + theorem types/binders/current proof/type graph",
+  "stage2_gate": "requires SHA-256 sealed Stage1 result; taxonomy exposed only after seal; output coverage 70/61/1481",
+  "publication_gate": "NOT_READY",
+  "outcome_categories_equal": [
+    "convergence",
+    "partial_convergence",
+    "independence",
+    "redundancy",
+    "obstruction",
+    "inconsistency",
+    "no_finding"
+  ],
+  "neutrality_limit": "Code still has meaningful source names/comments; separation and adversarial review mitigate but do not guarantee bias-free cognition."
+}

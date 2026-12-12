@@ -1,0 +1,656 @@
+{
+  "scope": "All registered Lean modules, plus complete satzindex lexical search; no semantic completeness guarantee",
+  "modules_searched": 1744,
+  "theorem_index_records": 24804,
+  "pattern": "plane.*(rotat|conjug|inverse|pair)|rotat.*(plane|conjug|action|inverse)|quat.*(frame|transport|coordinate)|matrix.*(unit|adjoint)|skew.*(scalar|add|adjoint)|signed.*(distance|converg|classification)",
+  "source_matches": [
+    {
+      "path": "LocalStars/Information/LocalStar/HistTransverse.lean",
+      "line": 475,
+      "declaration": "skewT_addL",
+      "source_head": "theorem skewT_addL {S U : LinT} (hS : SkewT S) (hU : SkewT U) : SkewT (addL S U) := fun x y => by"
+    },
+    {
+      "path": "Interfaces/LocalGlobalBridge/Rootless_Global/G567HaarSkewOperatorBracket.lean",
+      "line": 25,
+      "declaration": "omegaHaarSkewOperator_add",
+      "source_head": "theorem omegaHaarSkewOperator_add (p : OmegaNode TreeN.zero)"
+    },
+    {
+      "path": "Interfaces/LocalGlobalBridge/Rootless_Global/G572HaarSpectralCliffordPlane.lean",
+      "line": 94,
+      "declaration": "omegaHaarSpectralPlane_pair_left",
+      "source_head": "theorem omegaHaarSpectralPlane_pair_left (p : OmegaNode TreeN.zero) (a d : OmegaHaarAnchorIndex)"
+    },
+    {
+      "path": "Interfaces/LocalGlobalBridge/Rootless_Global/G572HaarSpectralCliffordPlane.lean",
+      "line": 101,
+      "declaration": "omegaHaarSpectralPlane_pair_right",
+      "source_head": "theorem omegaHaarSpectralPlane_pair_right (p : OmegaNode TreeN.zero) (a d : OmegaHaarAnchorIndex)"
+    },
+    {
+      "path": "Interfaces/LocalGlobalBridge/Rootless_Global/G584TwistedSkewLieClosure.lean",
+      "line": 65,
+      "declaration": "r162TwistedSkew_additive",
+      "source_head": "theorem r162TwistedSkew_additive (p : OmegaNode TreeN.zero) (a : OmegaHaarAnchorIndex)"
+    },
+    {
+      "path": "Interfaces/LocalGlobalBridge/Rootless_Global/G610HaarAdjacentPlaneTransport.lean",
+      "line": 16,
+      "declaration": "r167PlaneProjection_pair_first",
+      "source_head": "theorem r167PlaneProjection_pair_first (p : OmegaNode TreeN.zero) (V W : OmegaHaarNamedEnergyCompletion p)"
+    },
+    {
+      "path": "Interfaces/LocalGlobalBridge/Rootless_Global/G610HaarAdjacentPlaneTransport.lean",
+      "line": 24,
+      "declaration": "r167PlaneProjection_pair_second",
+      "source_head": "theorem r167PlaneProjection_pair_second (p : OmegaNode TreeN.zero) (V W : OmegaHaarNamedEnergyCompletion p)"
+    },
+    {
+      "path": "Interfaces/LocalGlobalBridge/Rootless_Global/G610HaarAdjacentPlaneTransport.lean",
+      "line": 45,
+      "declaration": "r167TernaryPlaneInverse",
+      "source_head": "def r167TernaryPlaneInverse : TreeR QStar := TreeR.ofQ (inv r167TernaryWeightQ)"
+    },
+    {
+      "path": "Interfaces/LocalGlobalBridge/Rootless_Global/G610HaarAdjacentPlaneTransport.lean",
+      "line": 50,
+      "declaration": "r167TernaryPlaneInverse_cert",
+      "source_head": "theorem r167TernaryPlaneInverse_cert : inv r167TernaryWeightQ * r167TernaryWeightQ = 𝟙 :="
+    },
+    {
+      "path": "Interfaces/LocalGlobalBridge/Rootless_Global/G613HaarRationalTransportLaws.lean",
+      "line": 50,
+      "declaration": "r168MarkedHalfPlane_pair",
+      "source_head": "theorem r168MarkedHalfPlane_pair (p v : OmegaNode TreeN.zero) (c : TreeN) (cs ds : List TreeN)"
+    },
+    {
+      "path": "Interfaces/LocalGlobalBridge/Rootless_Global/G637HaarRotationCoordinates.lean",
+      "line": 103,
+      "declaration": "r173RotationAction",
+      "source_head": "def r173RotationAction (p : OmegaNode TreeN.zero) (A B : OmegaHaarNamedEnergyCompletion p)"
+    },
+    {
+      "path": "Interfaces/LocalGlobalBridge/Rootless_Global/G637HaarRotationCoordinates.lean",
+      "line": 109,
+      "declaration": "r173RotationAction_coordinates",
+      "source_head": "theorem r173RotationAction_coordinates (p : OmegaNode TreeN.zero) (A B : OmegaHaarNamedEnergyCompletion p)"
+    },
+    {
+      "path": "Interfaces/LocalGlobalBridge/Rootless_Global/G637HaarRotationCoordinates.lean",
+      "line": 116,
+      "declaration": "r173RotationAction_pair",
+      "source_head": "theorem r173RotationAction_pair (p : OmegaNode TreeN.zero) (A B : OmegaHaarNamedEnergyCompletion p)"
+    },
+    {
+      "path": "Interfaces/LocalGlobalBridge/Rootless_Global/G637HaarRotationCoordinates.lean",
+      "line": 127,
+      "declaration": "r173RotationAction_comp",
+      "source_head": "theorem r173RotationAction_comp (p : OmegaNode TreeN.zero) (A B : OmegaHaarNamedEnergyCompletion p)"
+    },
+    {
+      "path": "Interfaces/LocalGlobalBridge/Rootless_Global/G637HaarRotationCoordinates.lean",
+      "line": 140,
+      "declaration": "r173RotationAction_comm",
+      "source_head": "theorem r173RotationAction_comm (p : OmegaNode TreeN.zero) (A B : OmegaHaarNamedEnergyCompletion p)"
+    },
+    {
+      "path": "Interfaces/LocalGlobalBridge/Rootless_Global/G637HaarRotationCoordinates.lean",
+      "line": 146,
+      "declaration": "r173RotationAction_one",
+      "source_head": "theorem r173RotationAction_one (p : OmegaNode TreeN.zero) (A B : OmegaHaarNamedEnergyCompletion p)"
+    },
+    {
+      "path": "Interfaces/LocalGlobalBridge/Rootless_Global/G637HaarRotationCoordinates.lean",
+      "line": 153,
+      "declaration": "r173RotationAction_inverse",
+      "source_head": "theorem r173RotationAction_inverse (p : OmegaNode TreeN.zero) (A B : OmegaHaarNamedEnergyCompletion p)"
+    },
+    {
+      "path": "Interfaces/LocalGlobalBridge/Rootless_Global/G637HaarRotationCoordinates.lean",
+      "line": 160,
+      "declaration": "r173RotationAction_faithful",
+      "source_head": "theorem r173RotationAction_faithful (p : OmegaNode TreeN.zero) (A B : OmegaHaarNamedEnergyCompletion p)"
+    },
+    {
+      "path": "Interfaces/LocalGlobalBridge/Rootless_Global/G639HaarAmbientRotation.lean",
+      "line": 157,
+      "declaration": "r174AmbientRotation_inverse",
+      "source_head": "theorem r174AmbientRotation_inverse (p : OmegaNode TreeN.zero) (A B U : R174Vector p)"
+    },
+    {
+      "path": "Interfaces/LocalGlobalBridge/Rootless_Global/G642HaarRotationNormalForm.lean",
+      "line": 23,
+      "declaration": "r174Rotation_cancel_inverse",
+      "source_head": "theorem r174Rotation_cancel_inverse (q x y : r173RotationCoord) (hq : r173RotationUnit q)"
+    },
+    {
+      "path": "Interfaces/LocalGlobalBridge/Rootless_Global/G642HaarRotationNormalForm.lean",
+      "line": 52,
+      "declaration": "r174OrientedPlaneIso_rotation",
+      "source_head": "theorem r174OrientedPlaneIso_rotation (p : OmegaNode TreeN.zero) (A B : R174Vector p)"
+    },
+    {
+      "path": "Interfaces/LocalGlobalBridge/Rootless_Global/G643HaarRotationFrameCovariance.lean",
+      "line": 18,
+      "declaration": "r174FrameTransfer_rotation_conjugate",
+      "source_head": "theorem r174FrameTransfer_rotation_conjugate (p : OmegaNode TreeN.zero) (A B C D : R174Vector p)"
+    },
+    {
+      "path": "Interfaces/LocalGlobalBridge/Rootless_Global/G643HaarRotationFrameCovariance.lean",
+      "line": 26,
+      "declaration": "r174AmbientRotation_samePlane_comm",
+      "source_head": "theorem r174AmbientRotation_samePlane_comm (p : OmegaNode TreeN.zero) (A B U : R174Vector p)"
+    },
+    {
+      "path": "Interfaces/LocalGlobalBridge/Rootless_Global/G665HaarLorentzFrameAdaptation.lean",
+      "line": 81,
+      "declaration": "r177RotateAction_first",
+      "source_head": "theorem r177RotateAction_first (p : OmegaNode TreeN.zero) (F : R175Frame p) (u v : R175Scalar)"
+    },
+    {
+      "path": "Interfaces/LocalGlobalBridge/Rootless_Global/G665HaarLorentzFrameAdaptation.lean",
+      "line": 97,
+      "declaration": "r177RotateAction_second",
+      "source_head": "theorem r177RotateAction_second (p : OmegaNode TreeN.zero) (F : R175Frame p) (u v r t s w : R175Scalar)"
+    },
+    {
+      "path": "Interfaces/LocalGlobalBridge/Rootless_Global/G673HaarIntrinsicComplexForm.lean",
+      "line": 16,
+      "declaration": "r179MarkedPlane_pair",
+      "source_head": "theorem r179MarkedPlane_pair (p v : OmegaNode TreeN.zero) (c : TreeN) (cs ds : List TreeN)"
+    },
+    {
+      "path": "PHASE_II/RESEARCH_R230_P55_COMMUTATOR/R230_RotationBridge.lean",
+      "line": 64,
+      "declaration": "r230_rotation_inverse",
+      "source_head": "theorem r230_rotation_inverse (o : OmegaNode TreeN.zero) (q : r173RotationCoord) (hq : r173RotationUnit q)"
+    },
+    {
+      "path": "PHASE_II/RESEARCH_R237_GENESIS_DYNAMICS/R237_SplitMotion.lean",
+      "line": 56,
+      "declaration": "r237_plane_pair",
+      "source_head": "theorem r237_plane_pair (o : OmegaNode TreeN.zero) (x y u v : TreeR QStar) :"
+    },
+    {
+      "path": "PHASE_III/Phase3_0007/OuterNorm.lean",
+      "line": 19,
+      "declaration": "p3g_outer_skew_adjoint",
+      "source_head": "theorem p3g_outer_skew_adjoint (p : OmegaNode TreeN.zero) (A U X Y : R174Vector p) :"
+    },
+    {
+      "path": "PHASE_III/Phase3_0011/ResponseCoupling.lean",
+      "line": 119,
+      "declaration": "p3kRawMatrixUnit",
+      "source_head": "def p3kRawMatrixUnit (j i : TreeN) (X : H) : H :="
+    },
+    {
+      "path": "PHASE_III/Phase3_0011/ResponseCoupling.lean",
+      "line": 122,
+      "declaration": "p3k_raw_matrix_unit_on_increment",
+      "source_head": "theorem p3k_raw_matrix_unit_on_increment (j i : TreeN) : p3kRawMatrixUnit o b x ρ j i (D i) = D j := by"
+    },
+    {
+      "path": "PHASE_III/Phase3_0011/ResponseCoupling.lean",
+      "line": 127,
+      "declaration": "p3k_raw_matrix_unit_realized",
+      "source_head": "theorem p3k_raw_matrix_unit_realized (j i : TreeN) (A : V) :"
+    },
+    {
+      "path": "PHASE_III/Phase3_0011/ResponseCoupling.lean",
+      "line": 139,
+      "declaration": "p3kNormalizedMatrixUnit",
+      "source_head": "def p3kNormalizedMatrixUnit (j i : TreeN) (X : H) : H :="
+    },
+    {
+      "path": "PHASE_III/Phase3_0011/ResponseCoupling.lean",
+      "line": 142,
+      "declaration": "p3k_normalized_matrix_unit_realized",
+      "source_head": "theorem p3k_normalized_matrix_unit_realized (j i : TreeN) (A : V) :"
+    },
+    {
+      "path": "PHASE_III/Phase3_0011/MatrixUnits.lean",
+      "line": 33,
+      "declaration": "p3kPairMatrixUnit",
+      "source_head": "def p3kPairMatrixUnit (j i : TreeN) (A : H) : H := Aₛ (c A i) (u j)"
+    },
+    {
+      "path": "PHASE_III/Phase3_0011/MatrixUnits.lean",
+      "line": 35,
+      "declaration": "p3k_pair_matrix_unit_response",
+      "source_head": "theorem p3k_pair_matrix_unit_response (j i : TreeN) (A : H) :"
+    },
+    {
+      "path": "PHASE_III/Phase3_0011/MatrixUnits.lean",
+      "line": 44,
+      "declaration": "p3k_matrix_unit_coefficient",
+      "source_head": "theorem p3k_matrix_unit_coefficient (j i l : TreeN) (A : H) :"
+    },
+    {
+      "path": "PHASE_III/Phase3_0011/MatrixUnits.lean",
+      "line": 49,
+      "declaration": "p3k_matrix_unit_on_unit",
+      "source_head": "theorem p3k_matrix_unit_on_unit (j i : TreeN) : p3kPairMatrixUnit o b x ρ j i (u i) = u j := by"
+    },
+    {
+      "path": "PHASE_III/Phase3_0011/MatrixUnits.lean",
+      "line": 53,
+      "declaration": "p3k_matrix_unit_comp",
+      "source_head": "theorem p3k_matrix_unit_comp (k j i : TreeN) (A : H) :"
+    },
+    {
+      "path": "PHASE_III/Phase3_0011/MatrixUnits.lean",
+      "line": 58,
+      "declaration": "p3k_matrix_unit_comp_disjoint",
+      "source_head": "theorem p3k_matrix_unit_comp_disjoint (k l j i : TreeN) (h : l ≠ j) (A : H) :"
+    },
+    {
+      "path": "PHASE_III/Phase3_0011/MatrixUnits.lean",
+      "line": 63,
+      "declaration": "p3k_matrix_unit_adjoint",
+      "source_head": "theorem p3k_matrix_unit_adjoint (j i : TreeN) (A B : H) :"
+    },
+    {
+      "path": "PHASE_III/Phase3_0011/MatrixUnits.lean",
+      "line": 74,
+      "declaration": "p3k_pair_skew_adjoint",
+      "source_head": "theorem p3k_pair_skew_adjoint (j i : TreeN) (A B : H) : E (p3kPairSkew o b x ρ j i A) B = -E A (p3kPairSkew o b x ρ j i B) := by"
+    },
+    {
+      "path": "PHASE_III/Phase3_0013/QuaternionTransport.lean",
+      "line": 10,
+      "declaration": "p3mQuatCoordinates",
+      "source_head": "def p3mQuatCoordinates (q : Quat.H4 QStar) : R175Coordinates :="
+    },
+    {
+      "path": "PHASE_III/Phase3_0013/QuaternionTransport.lean",
+      "line": 13,
+      "declaration": "p3mQuatTransport",
+      "source_head": "def p3mQuatTransport (o : OmegaNode TreeN.zero) (b : TreeN) (x : Child (r248Arity b)) (ρ : R248Word b)"
+    },
+    {
+      "path": "PHASE_III/Phase3_0013/QuaternionTransport.lean",
+      "line": 17,
+      "declaration": "p3m_quat_J_coordinates",
+      "source_head": "theorem p3m_quat_J_coordinates (q : Quat.H4 QStar) :"
+    },
+    {
+      "path": "PHASE_III/Phase3_0013/QuaternionTransport.lean",
+      "line": 24,
+      "declaration": "p3m_quat_I_coordinates",
+      "source_head": "theorem p3m_quat_I_coordinates (q : Quat.H4 QStar) :"
+    },
+    {
+      "path": "PHASE_III/Phase3_0015/PairQuadraticScore.lean",
+      "line": 44,
+      "declaration": "p3o_pair_skew_scalar",
+      "source_head": "theorem p3o_pair_skew_scalar (T : V → V) (hs : ∀ A B, E (T A) B = -E A (T B))"
+    },
+    {
+      "path": "PHASE_III/Phase3_0015/QuaternionReadout.lean",
+      "line": 23,
+      "declaration": "p3o_quat_coordinates_volume",
+      "source_head": "theorem p3o_quat_coordinates_volume (a b c : QStar) (x y z : Zorn.TT) :"
+    },
+    {
+      "path": "PHASE_III/Phase3_0015/QuaternionReadout.lean",
+      "line": 44,
+      "declaration": "p3o_quat_transport_readout",
+      "source_head": "theorem p3o_quat_transport_readout (q : QStar × Zorn.TT) :"
+    },
+    {
+      "path": "PHASE_III/Phase3_0015/QuaternionReadout.lean",
+      "line": 49,
+      "declaration": "p3o_quat_transport_volume",
+      "source_head": "theorem p3o_quat_transport_volume (a₀ a₁ a₂ : QStar) (u v w : Zorn.TT) :"
+    },
+    {
+      "path": "PHASE_III/Phase3_0016/QuaternionUniqueness.lean",
+      "line": 9,
+      "declaration": "p3pDiagonalQuatCoordinates",
+      "source_head": "def p3pDiagonalQuatCoordinates (s t v : TreeR QStar) (q : Quat.H4 QStar) : R175Coordinates :="
+    },
+    {
+      "path": "PHASE_III/Phase3_0016/QuaternionUniqueness.lean",
+      "line": 33,
+      "declaration": "p3p_diagonal_quat_transport",
+      "source_head": "theorem p3p_diagonal_quat_transport (q : Quat.H4 QStar) :"
+    },
+    {
+      "path": "PHASE_III/Phase3_0022/SignActions.lean",
+      "line": 176,
+      "declaration": "p3v_signed_classification",
+      "source_head": "theorem p3v_signed_classification (T' : V → V) (hs : ∀ A B, E (T' A) B = -E A (T' B))"
+    },
+    {
+      "path": "PHASE_III/Phase3_0022/SignedResponse.lean",
+      "line": 83,
+      "declaration": "p3v_signed_distance",
+      "source_head": "theorem p3v_signed_distance (σ : TreeN → Bool) (A B : V) : δ (R (T σ A)) (R (T σ B)) = δ (R A) (R B) := by"
+    },
+    {
+      "path": "PHASE_III/Phase3_0025/SignGeometry.lean",
+      "line": 53,
+      "declaration": "p3y_signed_distance_exact",
+      "source_head": "theorem p3y_signed_distance_exact (σ τ : TreeN → Bool) (A : V) :"
+    },
+    {
+      "path": "PHASE_III/Phase3_0025/SignGeometry.lean",
+      "line": 60,
+      "declaration": "p3y_signed_distance_bound",
+      "source_head": "theorem p3y_signed_distance_bound (σ τ : TreeN → Bool) (A : V) :"
+    }
+  ],
+  "registry_matches": [
+    {
+      "name": "LocalStar.Rootless.r173RotationAction_faithful",
+      "module": "Rootless_Global.G637HaarRotationCoordinates",
+      "type": "∀ (p : LocalStar.Rootless.OmegaNode TreeN.zero) (A B : LocalStar.Rootless.OmegaHaarNamedEnergyCompletion p)   (q r : LocalStar.Rootless.r173RotationCoord),   LocalStar.Rootless.r170OrthonormalFrame p A B →     LocalStar.Rootless.r173RotationAction p A B q A = LocalStar.Rootless.r173RotationAction p A B r A → q = r"
+    },
+    {
+      "name": "LocalStar.Rootless.r168MarkedHalfPlane_pair",
+      "module": "Rootless_Global.G613HaarRationalTransportLaws",
+      "type": "∀ (p v : LocalStar.Rootless.OmegaNode TreeN.zero) (c : TreeN) (cs ds : List TreeN),   ListOps.NodupL cs →     ListOps.NodupL ds →       ListOps.InL c cs →         (𝟙 + -LocalStar.Rootless.r164MarkedShellReciprocal cs) *               (𝟙 + -LocalStar.Rootless.r164MarkedShellReciprocal ds) =             TreeR.ofQ (TOField.eps TreeN.one) →           ∀ (x y s t : TreeR QStar),             LocalStar.Rootless.omegaHaarCompletion_pair p (LocalStar.Rootless.r165ShellPlane p v c cs ds x y)                 (LocalStar.Rootless.r165ShellPlane p v c cs ds s t) =               (𝟙 + -LocalStar.Rootless.r164MarkedShellReciprocal cs) * (x * s + y * t)"
+    },
+    {
+      "name": "LocalStar.Rootless.r173RotationAction_coordinates",
+      "module": "Rootless_Global.G637HaarRotationCoordinates",
+      "type": "∀ (p : LocalStar.Rootless.OmegaNode TreeN.zero) (A B : LocalStar.Rootless.OmegaHaarNamedEnergyCompletion p)   (q : LocalStar.Rootless.r173RotationCoord),   LocalStar.Rootless.r170OrthonormalFrame p A B →     ∀ (x y : TreeR QStar),       LocalStar.Rootless.r173RotationAction p A B q (LocalStar.Rootless.r169Frame p A B x y) =         LocalStar.Rootless.r169Frame p A B (q.fst * x + -(q.snd * y)) (q.snd * x + q.fst * y)"
+    },
+    {
+      "name": "LocalStar.HistLie.skewT_addL",
+      "module": "LocalStar.HistTransverse",
+      "type": "∀ {S U : LocalStar.Zorn.LinT},   LocalStar.Zorn.SkewT S → LocalStar.Zorn.SkewT U → LocalStar.Zorn.SkewT (LocalStar.Zorn.addL S U)"
+    },
+    {
+      "name": "LocalStar.Quat.qbr_frame_pos",
+      "module": "LocalStar.QuaternionLie",
+      "type": "LocalStar.Quat.qbr 𝟙 (𝟘, LocalStar.Quat.u1) (𝟘, LocalStar.Quat.u2) =   (𝟘, LocalStar.Zorn.addT (LocalStar.Zorn.smulT (-𝟙) LocalStar.Quat.u3) (LocalStar.Zorn.smulT (-𝟙) LocalStar.Quat.u3))"
+    },
+    {
+      "name": "LocalStar.Rootless.r167TernaryPlaneInverse_cert",
+      "module": "Rootless_Global.G610HaarAdjacentPlaneTransport",
+      "type": "TField.inv LocalStar.Rootless.r167TernaryWeightQ * LocalStar.Rootless.r167TernaryWeightQ = 𝟙"
+    },
+    {
+      "name": "LocalStar.Rootless.r173PlaneIso.right_inverse",
+      "module": "Rootless_Global.G634HaarReversiblePlaneMaps",
+      "type": "∀ {p : LocalStar.Rootless.OmegaNode TreeN.zero} {A B C D : LocalStar.Rootless.OmegaHaarNamedEnergyCompletion p}   (self : LocalStar.Rootless.r173PlaneIso p A B C D) (U : LocalStar.Rootless.OmegaHaarNamedEnergyCompletion p),   LocalStar.Rootless.r171FrameMember p C D U → self.forward (self.backward U) = U"
+    },
+    {
+      "name": "LocalStar.Quat.qs_frame",
+      "module": "LocalStar.TransverseQuaternion",
+      "type": "∀ (σ : QStar) (q : QStar × LocalStar.Zorn.TT),   LocalStar.Quat.qs σ q =     q.fst * q.fst +       -LocalStar.Zorn.dot3 (LocalStar.Quat.pc1 q.snd) (LocalStar.Quat.pc2 q.snd) (LocalStar.Quat.pc3 q.snd)           (LocalStar.Quat.pc1 q.snd) (LocalStar.Quat.pc2 q.snd) (LocalStar.Quat.pc3 q.snd)"
+    },
+    {
+      "name": "LocalStar.Rootless.r173PlaneIso.forward_pair",
+      "module": "Rootless_Global.G634HaarReversiblePlaneMaps",
+      "type": "∀ {p : LocalStar.Rootless.OmegaNode TreeN.zero} {A B C D : LocalStar.Rootless.OmegaHaarNamedEnergyCompletion p}   (self : LocalStar.Rootless.r173PlaneIso p A B C D) (U V : LocalStar.Rootless.OmegaHaarNamedEnergyCompletion p),   LocalStar.Rootless.r171FrameMember p A B U →     LocalStar.Rootless.r171FrameMember p A B V →       LocalStar.Rootless.omegaHaarCompletion_pair p (self.forward U) (self.forward V) =         LocalStar.Rootless.omegaHaarCompletion_pair p U V"
+    },
+    {
+      "name": "LocalStar.Rootless.r174Rotation_cancel_inverse",
+      "module": "Rootless_Global.G642HaarRotationNormalForm",
+      "type": "∀ (q x y : LocalStar.Rootless.r173RotationCoord),   LocalStar.Rootless.r173RotationUnit q →     LocalStar.Rootless.r173RotationMul (LocalStar.Rootless.r173RotationInv q) x = y →       x = LocalStar.Rootless.r173RotationMul q y"
+    },
+    {
+      "name": "LocalStar.Rootless.r174AmbientRotation_inverse",
+      "module": "Rootless_Global.G639HaarAmbientRotation",
+      "type": "∀ (p : LocalStar.Rootless.OmegaNode TreeN.zero) (A B U : LocalStar.Rootless.R174Vector p),   LocalStar.Rootless.r170OrthonormalFrame p A B →     ∀ (q : LocalStar.Rootless.r173RotationCoord),       LocalStar.Rootless.r173RotationUnit q →         LocalStar.Rootless.r174AmbientRotation p A B (LocalStar.Rootless.r173RotationInv q)             (LocalStar.Rootless.r174AmbientRotation p A B q U) =           U"
+    },
+    {
+      "name": "LocalStar.Rootless.r173RotationAction_pair",
+      "module": "Rootless_Global.G637HaarRotationCoordinates",
+      "type": "∀ (p : LocalStar.Rootless.OmegaNode TreeN.zero) (A B : LocalStar.Rootless.OmegaHaarNamedEnergyCompletion p)   (q : LocalStar.Rootless.r173RotationCoord),   LocalStar.Rootless.r173RotationUnit q →     LocalStar.Rootless.r170OrthonormalFrame p A B →       ∀ (x y s t : TreeR QStar),         LocalStar.Rootless.omegaHaarCompletion_pair p             (LocalStar.Rootless.r173RotationAction p A B q (LocalStar.Rootless.r169Frame p A B x y))             (LocalStar.Rootless.r173RotationAction p A B q (LocalStar.Rootless.r169Frame p A B s t)) =           LocalStar.Rootless.omegaHaarCompletion_pair p (LocalStar.Rootless.r169Frame p A B x y)             (LocalStar.Rootless.r169Frame p A B s t)"
+    },
+    {
+      "name": "LocalStar.Rootless.r173RotationAction_comm",
+      "module": "Rootless_Global.G637HaarRotationCoordinates",
+      "type": "∀ (p : LocalStar.Rootless.OmegaNode TreeN.zero) (A B : LocalStar.Rootless.OmegaHaarNamedEnergyCompletion p)   (q r : LocalStar.Rootless.r173RotationCoord),   LocalStar.Rootless.r170OrthonormalFrame p A B →     ∀ (x y : TreeR QStar),       LocalStar.Rootless.r173RotationAction p A B q           (LocalStar.Rootless.r173RotationAction p A B r (LocalStar.Rootless.r169Frame p A B x y)) =         LocalStar.Rootless.r173RotationAction p A B r           (LocalStar.Rootless.r173RotationAction p A B q (LocalStar.Rootless.r169Frame p A B x y))"
+    },
+    {
+      "name": "_private.LocalStar.TransverseQuaternion.0.LocalStar.Quat.vol_frame._proof_1_1",
+      "module": "LocalStar.TransverseQuaternion",
+      "type": "LocalStar.PolyId.polyCheck     (LocalStar.Zorn.det3 LocalStar.PolyId.PE.one LocalStar.PolyId.PE.zero LocalStar.PolyId.PE.zero       LocalStar.PolyId.PE.zero LocalStar.PolyId.PE.one LocalStar.PolyId.PE.zero LocalStar.PolyId.PE.zero       LocalStar.PolyId.PE.zero LocalStar.PolyId.PE.one)     LocalStar.PolyId.PE.one =   Bool.true"
+    },
+    {
+      "name": "LocalStar.Quat.vol_frame",
+      "module": "LocalStar.TransverseQuaternion",
+      "type": "(𝟙 + 𝟙) * LocalStar.Zorn.vol LocalStar.Quat.u1 LocalStar.Quat.u2 LocalStar.Quat.u3 = -𝟙"
+    },
+    {
+      "name": "LocalStar.Rootless.r177RotateAction_first",
+      "module": "Rootless_Global.G665HaarLorentzFrameAdaptation",
+      "type": "∀ (p : LocalStar.Rootless.OmegaNode TreeN.zero) (F : LocalStar.Rootless.R175Frame p)   (u v : LocalStar.Rootless.R175Scalar) (hu : u * u + v * v = 𝟙) (U : LocalStar.Rootless.R174Vector p),   LocalStar.Rootless.r175BivAction p (LocalStar.Rootless.r177RotateFrame p F u v hu) LocalStar.Rootless.r175E12 U =     LocalStar.Rootless.r175BivAction p F LocalStar.Rootless.r175E12 U"
+    },
+    {
+      "name": "LocalStar.Rootless.omegaHaarSpectralPlane_pair_left",
+      "module": "Rootless_Global.G572HaarSpectralCliffordPlane",
+      "type": "∀ (p : LocalStar.Rootless.OmegaNode TreeN.zero) (a d : LocalStar.Rootless.OmegaHaarAnchorIndex) (r : TreeR QStar)   (U : LocalStar.Rootless.OmegaHaarNamedEnergyCompletion p) (x y : TreeR QStar),   LocalStar.Rootless.omegaHaarCompletion_pair p U (LocalStar.Rootless.omegaHaarSpectralPlane p a d r U x y) =     x * LocalStar.Rootless.omegaHaarCompletion_pair p U U"
+    },
+    {
+      "name": "_private.RESEARCH_R240_ROTATION_ORDERS.R240_ModeTransfer.0.LocalStar.Rootless.r240_cert_mode_plane._proof_1_1",
+      "module": "RESEARCH_R240_ROTATION_ORDERS.R240_ModeTransfer",
+      "type": "LocalStar.PolyId.polyCheck     (LocalStar.PolyId.PE.var TreeN.zero.succ.succ *         (((LocalStar.PolyId.PE.one + LocalStar.PolyId.PE.one) * LocalStar.PolyId.PE.var TreeN.zero +               -LocalStar.PolyId.PE.one) *             LocalStar.PolyId.PE.var TreeN.zero.succ.succ.succ.succ +           -((LocalStar.PolyId.PE.one + LocalStar.PolyId.PE.one) *               LocalStar.PolyId.PE.var TreeN.zero.succ.succ.succ.succ.succ)) +       LocalStar.PolyId.PE.var TreeN.zero.succ.succ.succ *         -(LocalStar.PolyId.PE.var TreeN.zero.succ *             ((LocalStar.PolyId.PE.one + LocalStar.PolyId.PE.one) *                   ((LocalStar.PolyId.PE.one + -LocalStar.PolyId.PE.var TreeN.zero) *                     LocalStar.PolyId.PE.var TreeN.zero) *                 LocalStar.PolyId.PE.var TreeN.zero.succ.succ.succ.succ +               ((LocalStar.PolyId.PE.one + LocalStar.PolyId.PE.one) * LocalStar.PolyId.PE.var TreeN.zero +                   -LocalStar.PolyId.PE.one) *                 LocalStar.PolyId.PE.var TreeN.zero.succ.succ.succ.succ.succ)))     ((((LocalStar.PolyId.PE.one + LocalStar.PolyId.PE.one) * LocalStar.PolyId.PE.var TreeN.zero +                 -LocalStar.PolyId.PE.one) *               LocalStar.PolyId.PE.var TreeN.zero.succ.succ +             -((LocalStar.PolyId.PE.one + LocalStar.PolyId.PE.one) *                   (LocalStar.PolyId.PE.var TreeN.zero.succ *                     ((LocalStar.PolyId.PE.one + -LocalStar.PolyId.PE.var TreeN.zero) *                       LocalStar.PolyId.PE.var TreeN.zero)) *                 LocalStar.PolyId.PE.var TreeN.zero.succ.succ.succ)) *           LocalStar.PolyId.PE.var TreeN.zero.succ.succ.succ.succ +         ((LocalStar.PolyId.PE.one + LocalStar.PolyId.PE.one) *                 (LocalStar.PolyId.PE.var TreeN.zero.succ *                   ((LocalStar.PolyId.PE.one + -LocalStar.PolyId.PE.var TreeN.zero) *                     LocalStar.PolyId.PE.var TreeN.zero)) *               LocalStar.PolyId.PE.var TreeN.zero.succ.succ +             ((LocalStar.PolyId.PE.one + LocalStar.PolyId.PE.one) * LocalStar.PolyId.PE.var TreeN.zero +                 -LocalStar.PolyId.PE.one) *               LocalStar.PolyId.PE.var TreeN.zero.succ.succ.succ) *           -(LocalStar.PolyId.PE.var TreeN.zero.succ * LocalStar.PolyId.PE.var TreeN.zero.succ.succ.succ.succ.succ) +       (LocalStar.PolyId.PE.one + LocalStar.PolyId.PE.one) * LocalStar.PolyId.PE.var TreeN.zero.succ.succ *           LocalStar.PolyId.PE.var TreeN.zero.succ.succ.succ.succ.succ *         (LocalStar.PolyId.PE.var TreeN.zero.succ * LocalStar.PolyId.PE.var TreeN.zero.succ *             ((LocalStar.PolyId.PE.one + -LocalStar.PolyId.PE.var TreeN.zero) * LocalStar.PolyId.PE.var TreeN.zero) +           -LocalStar.PolyId.PE.one)) =   Bool.true"
+    },
+    {
+      "name": "LocalStar.Rootless.r174AmbientRotation_samePlane_comm",
+      "module": "Rootless_Global.G643HaarRotationFrameCovariance",
+      "type": "∀ (p : LocalStar.Rootless.OmegaNode TreeN.zero) (A B U : LocalStar.Rootless.R174Vector p),   LocalStar.Rootless.r170OrthonormalFrame p A B →     ∀ (q s : LocalStar.Rootless.r173RotationCoord),       LocalStar.Rootless.r174AmbientRotation p A B q (LocalStar.Rootless.r174AmbientRotation p A B s U) =         LocalStar.Rootless.r174AmbientRotation p A B s (LocalStar.Rootless.r174AmbientRotation p A B q U)"
+    },
+    {
+      "name": "LocalStar.Quat.qbr_frame_neg",
+      "module": "LocalStar.QuaternionLie",
+      "type": "LocalStar.Quat.qbr (-𝟙) (𝟘, LocalStar.Quat.u1) (𝟘, LocalStar.Quat.u2) =   (𝟘, LocalStar.Zorn.addT (LocalStar.Zorn.smulT 𝟙 LocalStar.Quat.u3) (LocalStar.Zorn.smulT 𝟙 LocalStar.Quat.u3))"
+    },
+    {
+      "name": "LocalStar.Rootless.r230_rotation_inverse",
+      "module": "RESEARCH_R230_P55_COMMUTATOR.R230_RotationBridge",
+      "type": "∀ (o : LocalStar.Rootless.OmegaNode TreeN.zero) (q : LocalStar.Rootless.r173RotationCoord),   LocalStar.Rootless.r173RotationUnit q →     ∀ (X : LocalStar.Rootless.OmegaHaarNamedEnergyCompletion o),       LocalStar.Rootless.r176RotationPolynomial o (LocalStar.Rootless.r230J o) (LocalStar.Rootless.r173RotationInv q)           (LocalStar.Rootless.r176RotationPolynomial o (LocalStar.Rootless.r230J o) q X) =         X"
+    },
+    {
+      "name": "LocalStar.Rootless.r173PlaneIso.left_inverse",
+      "module": "Rootless_Global.G634HaarReversiblePlaneMaps",
+      "type": "∀ {p : LocalStar.Rootless.OmegaNode TreeN.zero} {A B C D : LocalStar.Rootless.OmegaHaarNamedEnergyCompletion p}   (self : LocalStar.Rootless.r173PlaneIso p A B C D) (U : LocalStar.Rootless.OmegaHaarNamedEnergyCompletion p),   LocalStar.Rootless.r171FrameMember p A B U → self.backward (self.forward U) = U"
+    },
+    {
+      "name": "LocalStar.Rootless.r174OrientedPlaneIso_rotation",
+      "module": "Rootless_Global.G642HaarRotationNormalForm",
+      "type": "∀ (p : LocalStar.Rootless.OmegaNode TreeN.zero) (A B : LocalStar.Rootless.R174Vector p),   LocalStar.Rootless.r170OrthonormalFrame p A B →     ∀ (T : LocalStar.Rootless.r173PlaneIso p A B A B),       (∃ a b c d,           T.forward A = LocalStar.Rootless.r169Frame p A B a b ∧             T.forward B = LocalStar.Rootless.r169Frame p A B c d ∧ 𝟘 < a * d + -(b * c)) →         ∃ q,           LocalStar.Rootless.r173RotationUnit q ∧             ∀ (x y : TreeR QStar),               T.forward (LocalStar.Rootless.r169Frame p A B x y) =                 LocalStar.Rootless.r173RotationAction p A B q (LocalStar.Rootless.r169Frame p A B x y)"
+    },
+    {
+      "name": "LocalStar.Rootless.r173PlaneIso.backward_pair",
+      "module": "Rootless_Global.G634HaarReversiblePlaneMaps",
+      "type": "∀ {p : LocalStar.Rootless.OmegaNode TreeN.zero} {A B C D : LocalStar.Rootless.OmegaHaarNamedEnergyCompletion p}   (self : LocalStar.Rootless.r173PlaneIso p A B C D) (U V : LocalStar.Rootless.OmegaHaarNamedEnergyCompletion p),   LocalStar.Rootless.r171FrameMember p C D U →     LocalStar.Rootless.r171FrameMember p C D V →       LocalStar.Rootless.omegaHaarCompletion_pair p (self.backward U) (self.backward V) =         LocalStar.Rootless.omegaHaarCompletion_pair p U V"
+    },
+    {
+      "name": "LocalStar.Rootless.r173RotationAction_inverse",
+      "module": "Rootless_Global.G637HaarRotationCoordinates",
+      "type": "∀ (p : LocalStar.Rootless.OmegaNode TreeN.zero) (A B : LocalStar.Rootless.OmegaHaarNamedEnergyCompletion p)   (q : LocalStar.Rootless.r173RotationCoord),   LocalStar.Rootless.r173RotationUnit q →     LocalStar.Rootless.r170OrthonormalFrame p A B →       ∀ (x y : TreeR QStar),         LocalStar.Rootless.r173RotationAction p A B (LocalStar.Rootless.r173RotationInv q)             (LocalStar.Rootless.r173RotationAction p A B q (LocalStar.Rootless.r169Frame p A B x y)) =           LocalStar.Rootless.r169Frame p A B x y"
+    },
+    {
+      "name": "LocalStar.Rootless.r173RotationAction_one",
+      "module": "Rootless_Global.G637HaarRotationCoordinates",
+      "type": "∀ (p : LocalStar.Rootless.OmegaNode TreeN.zero) (A B : LocalStar.Rootless.OmegaHaarNamedEnergyCompletion p),   LocalStar.Rootless.r170OrthonormalFrame p A B →     ∀ (x y : TreeR QStar),       LocalStar.Rootless.r173RotationAction p A B LocalStar.Rootless.r173RotationOne           (LocalStar.Rootless.r169Frame p A B x y) =         LocalStar.Rootless.r169Frame p A B x y"
+    },
+    {
+      "name": "LocalStar.Rootless.r237_plane_pair",
+      "module": "RESEARCH_R237_GENESIS_DYNAMICS.R237_SplitMotion",
+      "type": "∀ (o : LocalStar.Rootless.OmegaNode TreeN.zero) (x y u v : TreeR QStar),   LocalStar.Rootless.omegaHaarCompletion_pair o (LocalStar.Rootless.r230Plane o x y)       (LocalStar.Rootless.r230Plane o u v) =     x * u + y * v"
+    },
+    {
+      "name": "_private.RESEARCH_R240_ROTATION_ORDERS.R240_ModeTransfer.0.LocalStar.Rootless.r240_cert_mode_plane",
+      "module": "RESEARCH_R240_ROTATION_ORDERS.R240_ModeTransfer",
+      "type": "LocalStar.PolyId.polyCheck     (LocalStar.PolyId.PE.var TreeN.zero.succ.succ *         (((LocalStar.PolyId.PE.one + LocalStar.PolyId.PE.one) * LocalStar.PolyId.PE.var TreeN.zero +               -LocalStar.PolyId.PE.one) *             LocalStar.PolyId.PE.var TreeN.zero.succ.succ.succ.succ +           -((LocalStar.PolyId.PE.one + LocalStar.PolyId.PE.one) *               LocalStar.PolyId.PE.var TreeN.zero.succ.succ.succ.succ.succ)) +       LocalStar.PolyId.PE.var TreeN.zero.succ.succ.succ *         -(LocalStar.PolyId.PE.var TreeN.zero.succ *             ((LocalStar.PolyId.PE.one + LocalStar.PolyId.PE.one) *                   ((LocalStar.PolyId.PE.one + -LocalStar.PolyId.PE.var TreeN.zero) *                     LocalStar.PolyId.PE.var TreeN.zero) *                 LocalStar.PolyId.PE.var TreeN.zero.succ.succ.succ.succ +               ((LocalStar.PolyId.PE.one + LocalStar.PolyId.PE.one) * LocalStar.PolyId.PE.var TreeN.zero +                   -LocalStar.PolyId.PE.one) *                 LocalStar.PolyId.PE.var TreeN.zero.succ.succ.succ.succ.succ)))     ((((LocalStar.PolyId.PE.one + LocalStar.PolyId.PE.one) * LocalStar.PolyId.PE.var TreeN.zero +                 -LocalStar.PolyId.PE.one) *               LocalStar.PolyId.PE.var TreeN.zero.succ.succ +             -((LocalStar.PolyId.PE.one + LocalStar.PolyId.PE.one) *                   (LocalStar.PolyId.PE.var TreeN.zero.succ *                     ((LocalStar.PolyId.PE.one + -LocalStar.PolyId.PE.var TreeN.zero) *                       LocalStar.PolyId.PE.var TreeN.zero)) *                 LocalStar.PolyId.PE.var TreeN.zero.succ.succ.succ)) *           LocalStar.PolyId.PE.var TreeN.zero.succ.succ.succ.succ +         ((LocalStar.PolyId.PE.one + LocalStar.PolyId.PE.one) *                 (LocalStar.PolyId.PE.var TreeN.zero.succ *                   ((LocalStar.PolyId.PE.one + -LocalStar.PolyId.PE.var TreeN.zero) *                     LocalStar.PolyId.PE.var TreeN.zero)) *               LocalStar.PolyId.PE.var TreeN.zero.succ.succ +             ((LocalStar.PolyId.PE.one + LocalStar.PolyId.PE.one) * LocalStar.PolyId.PE.var TreeN.zero +                 -LocalStar.PolyId.PE.one) *               LocalStar.PolyId.PE.var TreeN.zero.succ.succ.succ) *           -(LocalStar.PolyId.PE.var TreeN.zero.succ * LocalStar.PolyId.PE.var TreeN.zero.succ.succ.succ.succ.succ) +       (LocalStar.PolyId.PE.one + LocalStar.PolyId.PE.one) * LocalStar.PolyId.PE.var TreeN.zero.succ.succ *           LocalStar.PolyId.PE.var TreeN.zero.succ.succ.succ.succ.succ *         (LocalStar.PolyId.PE.var TreeN.zero.succ * LocalStar.PolyId.PE.var TreeN.zero.succ *             ((LocalStar.PolyId.PE.one + -LocalStar.PolyId.PE.var TreeN.zero) * LocalStar.PolyId.PE.var TreeN.zero) +           -LocalStar.PolyId.PE.one)) =   Bool.true"
+    },
+    {
+      "name": "LocalStar.Rootless.omegaHaarSkewOperator_add",
+      "module": "Rootless_Global.G567HaarSkewOperatorBracket",
+      "type": "∀ (p : LocalStar.Rootless.OmegaNode TreeN.zero)   (F : LocalStar.Rootless.OmegaHaarNamedEnergyCompletion p → LocalStar.Rootless.OmegaHaarNamedEnergyCompletion p),   LocalStar.Rootless.OmegaHaarSkewOperator p F →     ∀ (A B : LocalStar.Rootless.OmegaHaarNamedEnergyCompletion p),       F (LocalStar.Rootless.omegaHaarCompletion_add p A B) = LocalStar.Rootless.omegaHaarCompletion_add p (F A) (F B)"
+    },
+    {
+      "name": "LocalStar.Rootless.r162TwistedSkew_additive",
+      "module": "Rootless_Global.G584TwistedSkewLieClosure",
+      "type": "∀ (p : LocalStar.Rootless.OmegaNode TreeN.zero) (a : LocalStar.Rootless.OmegaHaarAnchorIndex)   (F : LocalStar.Rootless.OmegaHaarNamedEnergyCompletion p → LocalStar.Rootless.OmegaHaarNamedEnergyCompletion p),   LocalStar.Rootless.R162TwistedSkew p a F →     ∀ (A B : LocalStar.Rootless.OmegaHaarNamedEnergyCompletion p),       F (LocalStar.Rootless.omegaHaarCompletion_add p A B) = LocalStar.Rootless.omegaHaarCompletion_add p (F A) (F B)"
+    },
+    {
+      "name": "LocalStar.Rootless.r167PlaneProjection_pair_first",
+      "module": "Rootless_Global.G610HaarAdjacentPlaneTransport",
+      "type": "∀ (p : LocalStar.Rootless.OmegaNode TreeN.zero) (V W : LocalStar.Rootless.OmegaHaarNamedEnergyCompletion p)   (t : TreeR QStar),   t * LocalStar.Rootless.omegaHaarCompletion_pair p V V = 𝟙 →     LocalStar.Rootless.omegaHaarCompletion_pair p W V = 𝟘 →       ∀ (X : LocalStar.Rootless.OmegaHaarNamedEnergyCompletion p),         LocalStar.Rootless.omegaHaarCompletion_pair p (LocalStar.Rootless.r167PlaneProjection p V W t X) V =           LocalStar.Rootless.omegaHaarCompletion_pair p X V"
+    },
+    {
+      "name": "LocalStar.Quat.bqs_frame",
+      "module": "LocalStar.TransverseQuaternion",
+      "type": "LocalStar.Quat.bqs LocalStar.Quat.fr0 LocalStar.Quat.fr0 = 𝟙 ∧   LocalStar.Quat.bqs LocalStar.Quat.fr1 LocalStar.Quat.fr1 = -𝟙 ∧     LocalStar.Quat.bqs LocalStar.Quat.fr2 LocalStar.Quat.fr2 = -𝟙 ∧       LocalStar.Quat.bqs LocalStar.Quat.fr3 LocalStar.Quat.fr3 = -𝟙 ∧         LocalStar.Quat.bqs LocalStar.Quat.fr0 LocalStar.Quat.fr1 = 𝟘 ∧           LocalStar.Quat.bqs LocalStar.Quat.fr0 LocalStar.Quat.fr2 = 𝟘 ∧             LocalStar.Quat.bqs LocalStar.Quat.fr0 LocalStar.Quat.fr3 = 𝟘 ∧               LocalStar.Quat.bqs LocalStar.Quat.fr1 LocalStar.Quat.fr2 = 𝟘 ∧                 LocalStar.Quat.bqs LocalStar.Quat.fr1 LocalStar.Quat.fr3 = 𝟘 ∧                   LocalStar.Quat.bqs LocalStar.Quat.fr2 LocalStar.Quat.fr3 = 𝟘"
+    },
+    {
+      "name": "LocalStar.Rootless.r167PlaneProjection_pair_second",
+      "module": "Rootless_Global.G610HaarAdjacentPlaneTransport",
+      "type": "∀ (p : LocalStar.Rootless.OmegaNode TreeN.zero) (V W : LocalStar.Rootless.OmegaHaarNamedEnergyCompletion p)   (t : TreeR QStar),   t * LocalStar.Rootless.omegaHaarCompletion_pair p W W = 𝟙 →     LocalStar.Rootless.omegaHaarCompletion_pair p V W = 𝟘 →       ∀ (X : LocalStar.Rootless.OmegaHaarNamedEnergyCompletion p),         LocalStar.Rootless.omegaHaarCompletion_pair p (LocalStar.Rootless.r167PlaneProjection p V W t X) W =           LocalStar.Rootless.omegaHaarCompletion_pair p X W"
+    },
+    {
+      "name": "_private.RESEARCH_R240_ROTATION_ORDERS.R240_ModeTransfer.0.LocalStar.Rootless.r240_alg_mode_plane",
+      "module": "RESEARCH_R240_ROTATION_ORDERS.R240_ModeTransfer",
+      "type": "∀ (l r x y u z : TreeR QStar),   x * (((𝟙 + 𝟙) * l + -𝟙) * u + -((𝟙 + 𝟙) * z)) + y * -(r * ((𝟙 + 𝟙) * ((𝟙 + -l) * l) * u + ((𝟙 + 𝟙) * l + -𝟙) * z)) =     (((𝟙 + 𝟙) * l + -𝟙) * x + -((𝟙 + 𝟙) * (r * ((𝟙 + -l) * l)) * y)) * u +         ((𝟙 + 𝟙) * (r * ((𝟙 + -l) * l)) * x + ((𝟙 + 𝟙) * l + -𝟙) * y) * -(r * z) +       (𝟙 + 𝟙) * x * z * (r * r * ((𝟙 + -l) * l) + -𝟙)"
+    },
+    {
+      "name": "LocalStar.Rootless.omegaHaarSpectralPlane_pair_right",
+      "module": "Rootless_Global.G572HaarSpectralCliffordPlane",
+      "type": "∀ (p : LocalStar.Rootless.OmegaNode TreeN.zero) (a d : LocalStar.Rootless.OmegaHaarAnchorIndex) (r l : TreeR QStar)   (U : LocalStar.Rootless.OmegaHaarNamedEnergyCompletion p),   LocalStar.Rootless.OmegaHaarAngleMode p a d l U →     r * r * ((𝟙 + -l) * l) = 𝟙 →       ∀ (x y : TreeR QStar),         LocalStar.Rootless.omegaHaarCompletion_pair p (LocalStar.Rootless.omegaHaarSpectralComplex p a d r U)             (LocalStar.Rootless.omegaHaarSpectralPlane p a d r U x y) =           y * LocalStar.Rootless.omegaHaarCompletion_pair p U U"
+    },
+    {
+      "name": "LocalStar.Quat.linT_frame",
+      "module": "LocalStar.QuaternionLie",
+      "type": "∀ (S : LocalStar.Zorn.LinT) (y : LocalStar.Zorn.TT),   S.fn y =     LocalStar.Zorn.addT       (LocalStar.Zorn.addT (LocalStar.Zorn.smulT (LocalStar.Quat.pc1 y) (S.fn LocalStar.Quat.u1))         (LocalStar.Zorn.smulT (LocalStar.Quat.pc2 y) (S.fn LocalStar.Quat.u2)))       (LocalStar.Zorn.smulT (LocalStar.Quat.pc3 y) (S.fn LocalStar.Quat.u3))"
+    },
+    {
+      "name": "LocalStar.Rootless.r179MarkedPlane_pair",
+      "module": "Rootless_Global.G673HaarIntrinsicComplexForm",
+      "type": "∀ (p v : LocalStar.Rootless.OmegaNode TreeN.zero) (c : TreeN) (cs ds : List TreeN),   ListOps.NodupL cs →     ListOps.NodupL ds →       ListOps.InL c cs →         LocalStar.countL cs = TreeN.one.succ →           LocalStar.countL ds = TreeN.one.succ.succ →             ∀ (x y s t : LocalStar.Rootless.R175Scalar),               LocalStar.Rootless.omegaHaarCompletion_pair p (LocalStar.Rootless.r165ShellPlane p v c cs ds x y)                   (LocalStar.Rootless.r165ShellPlane p v c cs ds s t) =                 LocalStar.Rootless.omegaHaarCompletion_pair p (LocalStar.Rootless.r165ShellMode p v c cs)                     (LocalStar.Rootless.r165ShellMode p v c cs) *                   (x * s + y * t)"
+    },
+    {
+      "name": "LocalStar.Rootless.r174FrameTransfer_rotation_conjugate",
+      "module": "Rootless_Global.G643HaarRotationFrameCovariance",
+      "type": "∀ (p : LocalStar.Rootless.OmegaNode TreeN.zero) (A B C D : LocalStar.Rootless.R174Vector p),   LocalStar.Rootless.r170OrthonormalFrame p A B →     LocalStar.Rootless.r170OrthonormalFrame p C D →       ∀ (q : LocalStar.Rootless.r173RotationCoord) (x y : TreeR QStar),         LocalStar.Rootless.r170FlatTransfer p A B C D             (LocalStar.Rootless.r173RotationAction p A B q               (LocalStar.Rootless.r170FlatTransfer p C D A B (LocalStar.Rootless.r169Frame p C D x y))) =           LocalStar.Rootless.r173RotationAction p C D q (LocalStar.Rootless.r169Frame p C D x y)"
+    },
+    {
+      "name": "LocalStar.Quat.qbr_frame",
+      "module": "LocalStar.QuaternionLie",
+      "type": "∀ (σ : QStar),   LocalStar.Quat.qbr σ (𝟘, LocalStar.Quat.u1) (𝟘, LocalStar.Quat.u2) =       (𝟘,         LocalStar.Zorn.addT (LocalStar.Zorn.smulT (-σ) LocalStar.Quat.u3)           (LocalStar.Zorn.smulT (-σ) LocalStar.Quat.u3)) ∧     LocalStar.Quat.qbr σ (𝟘, LocalStar.Quat.u2) (𝟘, LocalStar.Quat.u3) =         (𝟘,           LocalStar.Zorn.addT (LocalStar.Zorn.smulT (-σ) LocalStar.Quat.u1)             (LocalStar.Zorn.smulT (-σ) LocalStar.Quat.u1)) ∧       LocalStar.Quat.qbr σ (𝟘, LocalStar.Quat.u3) (𝟘, LocalStar.Quat.u1) =         (𝟘,           LocalStar.Zorn.addT (LocalStar.Zorn.smulT (-σ) LocalStar.Quat.u2)             (LocalStar.Zorn.smulT (-σ) LocalStar.Quat.u2))"
+    },
+    {
+      "name": "LocalStar.Rootless.r173RotationAction_comp",
+      "module": "Rootless_Global.G637HaarRotationCoordinates",
+      "type": "∀ (p : LocalStar.Rootless.OmegaNode TreeN.zero) (A B : LocalStar.Rootless.OmegaHaarNamedEnergyCompletion p)   (q r : LocalStar.Rootless.r173RotationCoord),   LocalStar.Rootless.r170OrthonormalFrame p A B →     ∀ (x y : TreeR QStar),       LocalStar.Rootless.r173RotationAction p A B q           (LocalStar.Rootless.r173RotationAction p A B r (LocalStar.Rootless.r169Frame p A B x y)) =         LocalStar.Rootless.r173RotationAction p A B (LocalStar.Rootless.r173RotationMul q r)           (LocalStar.Rootless.r169Frame p A B x y)"
+    },
+    {
+      "name": "LocalStar.Rootless.r177RotateAction_second",
+      "module": "Rootless_Global.G665HaarLorentzFrameAdaptation",
+      "type": "∀ (p : LocalStar.Rootless.OmegaNode TreeN.zero) (F : LocalStar.Rootless.R175Frame p)   (u v r t s w : LocalStar.Rootless.R175Scalar) (hu : u * u + v * v = 𝟙) (U : LocalStar.Rootless.R174Vector p),   LocalStar.Rootless.r175BivAction p (LocalStar.Rootless.r177RotateFrame p F u v hu)       (LocalStar.Rootless.r175Wedge { y1 := u * r, y2 := -(v * r), y3 := s, y4 := 𝟘 }         { y1 := v * t, y2 := u * t, y3 := 𝟘, y4 := w })       U =     LocalStar.Rootless.r175BivAction p F (LocalStar.Rootless.r175Second (r * t) (r * w) (-(s * t)) (s * w)) U"
+    },
+    {
+      "name": "LocalStar.Rootless.p3g_outer_skew_adjoint",
+      "module": "Phase3_0007.OuterNorm",
+      "type": "∀ (p : LocalStar.Rootless.OmegaNode TreeN.zero) (A U X Y : LocalStar.Rootless.R174Vector p),   LocalStar.Rootless.omegaHaarCompletion_pair p X (LocalStar.Rootless.r187OuterSkew p A U Y) =     -LocalStar.Rootless.omegaHaarCompletion_pair p (LocalStar.Rootless.r187OuterSkew p A U X) Y"
+    },
+    {
+      "name": "LocalStar.Rootless.p3k_matrix_unit_comp",
+      "module": "Phase3_0011.MatrixUnits",
+      "type": "∀ (o : LocalStar.Rootless.OmegaNode TreeN.zero) (b : TreeN) (x : Child (LocalStar.Rootless.r248Arity b))   (ρ : LocalStar.Rootless.R248Word b) (k j i : TreeN) (A : LocalStar.Rootless.P3hPairSpace o b x ρ),   LocalStar.Rootless.p3kPairMatrixUnit o b x ρ k j (LocalStar.Rootless.p3kPairMatrixUnit o b x ρ j i A) =     LocalStar.Rootless.p3kPairMatrixUnit o b x ρ k i A"
+    },
+    {
+      "name": "LocalStar.Rootless.p3k_raw_matrix_unit_realized",
+      "module": "Phase3_0011.ResponseCoupling",
+      "type": "∀ (o : LocalStar.Rootless.OmegaNode TreeN.zero) (b : TreeN) (x : Child (LocalStar.Rootless.r248Arity b))   (ρ : LocalStar.Rootless.R248Word b) (j i : TreeN) (A : LocalStar.Rootless.P3hPairSpace o b x ρ),   LocalStar.Rootless.p3kRawMatrixUnit o b x ρ j i (LocalStar.Rootless.p3hPairRealize o b x ρ A) =     LocalStar.Rootless.omegaHaarCompletion_scale o       (LocalStar.Rootless.omegaHaarCompletion_pair o (LocalStar.Rootless.p3fUnitIncrement o b (x :: ρ) i)           (LocalStar.Rootless.p3hPairRealize o b x ρ A) *         LocalStar.Rootless.p3fUnitScale b (x :: ρ) i)       (LocalStar.Rootless.p3bPathIncrement o b (x :: ρ) j)"
+    },
+    {
+      "name": "LocalStar.Rootless.p3k_normalized_matrix_unit_realized",
+      "module": "Phase3_0011.ResponseCoupling",
+      "type": "∀ (o : LocalStar.Rootless.OmegaNode TreeN.zero) (b : TreeN) (x : Child (LocalStar.Rootless.r248Arity b))   (ρ : LocalStar.Rootless.R248Word b) (j i : TreeN) (A : LocalStar.Rootless.P3hPairSpace o b x ρ),   LocalStar.Rootless.p3kNormalizedMatrixUnit o b x ρ j i (LocalStar.Rootless.p3hPairRealize o b x ρ A) =     LocalStar.Rootless.omegaHaarCompletion_scale o       (LocalStar.Rootless.omegaHaarCompletion_pair o (LocalStar.Rootless.p3fUnitIncrement o b (x :: ρ) i)         (LocalStar.Rootless.p3hPairRealize o b x ρ A))       (LocalStar.Rootless.p3fUnitIncrement o b (x :: ρ) j)"
+    },
+    {
+      "name": "LocalStar.Rootless.p3k_matrix_unit_on_unit",
+      "module": "Phase3_0011.MatrixUnits",
+      "type": "∀ (o : LocalStar.Rootless.OmegaNode TreeN.zero) (b : TreeN) (x : Child (LocalStar.Rootless.r248Arity b))   (ρ : LocalStar.Rootless.R248Word b) (j i : TreeN),   LocalStar.Rootless.p3kPairMatrixUnit o b x ρ j i (LocalStar.Rootless.p3iPairUnit o b x ρ i) =     LocalStar.Rootless.p3iPairUnit o b x ρ j"
+    },
+    {
+      "name": "LocalStar.Rootless.p3k_pair_skew_adjoint",
+      "module": "Phase3_0011.MatrixUnits",
+      "type": "∀ (o : LocalStar.Rootless.OmegaNode TreeN.zero) (b : TreeN) (x : Child (LocalStar.Rootless.r248Arity b))   (ρ : LocalStar.Rootless.R248Word b) (j i : TreeN) (A B : LocalStar.Rootless.P3hPairSpace o b x ρ),   LocalStar.Rootless.p3hPairE o b x ρ (LocalStar.Rootless.p3kPairSkew o b x ρ j i A) B =     -LocalStar.Rootless.p3hPairE o b x ρ A (LocalStar.Rootless.p3kPairSkew o b x ρ j i B)"
+    },
+    {
+      "name": "LocalStar.Rootless.p3k_raw_matrix_unit_on_increment",
+      "module": "Phase3_0011.ResponseCoupling",
+      "type": "∀ (o : LocalStar.Rootless.OmegaNode TreeN.zero) (b : TreeN) (x : Child (LocalStar.Rootless.r248Arity b))   (ρ : LocalStar.Rootless.R248Word b) (j i : TreeN),   LocalStar.Rootless.p3kRawMatrixUnit o b x ρ j i (LocalStar.Rootless.p3bPathIncrement o b (x :: ρ) i) =     LocalStar.Rootless.p3bPathIncrement o b (x :: ρ) j"
+    },
+    {
+      "name": "LocalStar.Rootless.p3k_matrix_unit_comp_disjoint",
+      "module": "Phase3_0011.MatrixUnits",
+      "type": "∀ (o : LocalStar.Rootless.OmegaNode TreeN.zero) (b : TreeN) (x : Child (LocalStar.Rootless.r248Arity b))   (ρ : LocalStar.Rootless.R248Word b) (k l j i : TreeN),   l ≠ j →     ∀ (A : LocalStar.Rootless.P3hPairSpace o b x ρ),       LocalStar.Rootless.p3kPairMatrixUnit o b x ρ k l (LocalStar.Rootless.p3kPairMatrixUnit o b x ρ j i A) =         LocalStar.Rootless.p3hPairScale o b x ρ 𝟘 (LocalStar.Rootless.p3iPairUnit o b x ρ k)"
+    },
+    {
+      "name": "LocalStar.Rootless.p3k_matrix_unit_adjoint",
+      "module": "Phase3_0011.MatrixUnits",
+      "type": "∀ (o : LocalStar.Rootless.OmegaNode TreeN.zero) (b : TreeN) (x : Child (LocalStar.Rootless.r248Arity b))   (ρ : LocalStar.Rootless.R248Word b) (j i : TreeN) (A B : LocalStar.Rootless.P3hPairSpace o b x ρ),   LocalStar.Rootless.p3hPairE o b x ρ (LocalStar.Rootless.p3kPairMatrixUnit o b x ρ j i A) B =     LocalStar.Rootless.p3hPairE o b x ρ A (LocalStar.Rootless.p3kPairMatrixUnit o b x ρ i j B)"
+    },
+    {
+      "name": "LocalStar.Rootless.p3k_pair_matrix_unit_response",
+      "module": "Phase3_0011.MatrixUnits",
+      "type": "∀ (o : LocalStar.Rootless.OmegaNode TreeN.zero) (b : TreeN) (x : Child (LocalStar.Rootless.r248Arity b))   (ρ : LocalStar.Rootless.R248Word b) (j i : TreeN) (A : LocalStar.Rootless.P3hPairSpace o b x ρ),   LocalStar.Rootless.p3hPairRealize o b x ρ (LocalStar.Rootless.p3kPairMatrixUnit o b x ρ j i A) =     LocalStar.Rootless.p3kNormalizedMatrixUnit o b x ρ j i (LocalStar.Rootless.p3hPairRealize o b x ρ A)"
+    },
+    {
+      "name": "LocalStar.Rootless.p3k_matrix_unit_coefficient",
+      "module": "Phase3_0011.MatrixUnits",
+      "type": "∀ (o : LocalStar.Rootless.OmegaNode TreeN.zero) (b : TreeN) (x : Child (LocalStar.Rootless.r248Arity b))   (ρ : LocalStar.Rootless.R248Word b) (j i l : TreeN) (A : LocalStar.Rootless.P3hPairSpace o b x ρ),   LocalStar.Rootless.p3iPairCoefficient o b x ρ (LocalStar.Rootless.p3kPairMatrixUnit o b x ρ j i A) l =     LocalStar.Rootless.p3iPairCoefficient o b x ρ A i *       LocalStar.Rootless.p3iPairCoefficient o b x ρ (LocalStar.Rootless.p3iPairUnit o b x ρ j) l"
+    },
+    {
+      "name": "LocalStar.Rootless.p3m_quat_J_coordinates",
+      "module": "Phase3_0013.QuaternionTransport",
+      "type": "∀ (q : LocalStar.Quat.H4 QStar),   LocalStar.Rootless.p3mQuatCoordinates (LocalStar.Quat.hmulS (-𝟙) { a := 𝟘, x1 := 𝟙, x2 := 𝟘, x3 := 𝟘 } q) =     { y1 := -(LocalStar.Rootless.p3mQuatCoordinates q).y2, y2 := (LocalStar.Rootless.p3mQuatCoordinates q).y1,       y3 := -(LocalStar.Rootless.p3mQuatCoordinates q).y4, y4 := (LocalStar.Rootless.p3mQuatCoordinates q).y3 }"
+    },
+    {
+      "name": "LocalStar.Rootless.p3m_quat_I_coordinates",
+      "module": "Phase3_0013.QuaternionTransport",
+      "type": "∀ (q : LocalStar.Quat.H4 QStar),   LocalStar.Rootless.p3mQuatCoordinates (LocalStar.Quat.hmulS (-𝟙) { a := 𝟘, x1 := 𝟘, x2 := 𝟙, x3 := 𝟘 } q) =     { y1 := -(LocalStar.Rootless.p3mQuatCoordinates q).y3, y2 := (LocalStar.Rootless.p3mQuatCoordinates q).y4,       y3 := (LocalStar.Rootless.p3mQuatCoordinates q).y1, y4 := -(LocalStar.Rootless.p3mQuatCoordinates q).y2 }"
+    },
+    {
+      "name": "LocalStar.Rootless.p3mQuatCoordinates.eq_1",
+      "module": "Phase3_0013.QuaternionTransport",
+      "type": "∀ (q : LocalStar.Quat.H4 QStar),   LocalStar.Rootless.p3mQuatCoordinates q =     { y1 := TreeR.ofQ q.a, y2 := TreeR.ofQ q.x1, y3 := TreeR.ofQ q.x2, y4 := -TreeR.ofQ q.x3 }"
+    },
+    {
+      "name": "LocalStar.Rootless.p3o_quat_transport_readout",
+      "module": "Phase3_0015.QuaternionReadout",
+      "type": "∀ (o : LocalStar.Rootless.OmegaNode TreeN.zero) (b : TreeN) (x : Child (LocalStar.Rootless.r248Arity b))   (ρ : LocalStar.Rootless.R248Word b) (q : QStar × LocalStar.Zorn.TT),   LocalStar.Rootless.r175Coords o (LocalStar.Rootless.p3fFrame4 o b x ρ)       (LocalStar.Rootless.p3mQuatTransport o b x ρ q) =     LocalStar.Rootless.p3mQuatCoordinates (LocalStar.Quat.toH q)"
+    },
+    {
+      "name": "LocalStar.Rootless.p3o_pair_skew_scalar",
+      "module": "Phase3_0015.PairQuadraticScore",
+      "type": "∀ (o : LocalStar.Rootless.OmegaNode TreeN.zero) (b : TreeN) (x : Child (LocalStar.Rootless.r248Arity b))   (ρ : LocalStar.Rootless.R248Word b)   (T : LocalStar.Rootless.P3hPairSpace o b x ρ → LocalStar.Rootless.P3hPairSpace o b x ρ),   (∀ (A B : LocalStar.Rootless.P3hPairSpace o b x ρ),       LocalStar.Rootless.p3hPairE o b x ρ (T A) B = -LocalStar.Rootless.p3hPairE o b x ρ A (T B)) →     ∀ (a : TreeR QStar) (A : LocalStar.Rootless.P3hPairSpace o b x ρ),       T (LocalStar.Rootless.p3hPairScale o b x ρ a A) = LocalStar.Rootless.p3hPairScale o b x ρ a (T A)"
+    },
+    {
+      "name": "LocalStar.Rootless.p3o_quat_coordinates_volume",
+      "module": "Phase3_0015.QuaternionReadout",
+      "type": "∀ (a b c : QStar) (x y z : LocalStar.Zorn.TT),   LocalStar.Rootless.p3oImaginaryDet (LocalStar.Rootless.p3mQuatCoordinates (LocalStar.Quat.toH (a, x)))       (LocalStar.Rootless.p3mQuatCoordinates (LocalStar.Quat.toH (b, y)))       (LocalStar.Rootless.p3mQuatCoordinates (LocalStar.Quat.toH (c, z))) =     TreeR.ofQ ((𝟙 + 𝟙) * LocalStar.Zorn.vol x y z)"
+    },
+    {
+      "name": "LocalStar.Rootless.p3o_quat_transport_volume",
+      "module": "Phase3_0015.QuaternionReadout",
+      "type": "∀ (o : LocalStar.Rootless.OmegaNode TreeN.zero) (b : TreeN) (x : Child (LocalStar.Rootless.r248Arity b))   (ρ : LocalStar.Rootless.R248Word b) (a₀ a₁ a₂ : QStar) (u v w : LocalStar.Zorn.TT),   LocalStar.Rootless.p3oImaginaryDet       (LocalStar.Rootless.r175Coords o (LocalStar.Rootless.p3fFrame4 o b x ρ)         (LocalStar.Rootless.p3mQuatTransport o b x ρ (a₀, u)))       (LocalStar.Rootless.r175Coords o (LocalStar.Rootless.p3fFrame4 o b x ρ)         (LocalStar.Rootless.p3mQuatTransport o b x ρ (a₁, v)))       (LocalStar.Rootless.r175Coords o (LocalStar.Rootless.p3fFrame4 o b x ρ)         (LocalStar.Rootless.p3mQuatTransport o b x ρ (a₂, w))) =     TreeR.ofQ ((𝟙 + 𝟙) * LocalStar.Zorn.vol u v w)"
+    },
+    {
+      "name": "LocalStar.Rootless.p3p_diagonal_quat_transport",
+      "module": "Phase3_0016.QuaternionUniqueness",
+      "type": "∀ (q : LocalStar.Quat.H4 QStar),   LocalStar.Rootless.p3pDiagonalQuatCoordinates 𝟙 𝟙 (-𝟙) q = LocalStar.Rootless.p3mQuatCoordinates q"
+    },
+    {
+      "name": "LocalStar.Rootless.p3v_signed_distance",
+      "module": "Phase3_0022.SignedResponse",
+      "type": "∀ (o : LocalStar.Rootless.OmegaNode TreeN.zero) (b : TreeN) (x : Child (LocalStar.Rootless.r248Arity b))   (ρ : LocalStar.Rootless.R248Word b) (σ : TreeN → Bool) (A B : LocalStar.Rootless.P3hPairSpace o b x ρ),   LocalStar.Rootless.r73HaarSqDist o       (LocalStar.Rootless.p3hPairRealize o b x ρ (LocalStar.Rootless.p3vSignedJ o b x ρ σ A))       (LocalStar.Rootless.p3hPairRealize o b x ρ (LocalStar.Rootless.p3vSignedJ o b x ρ σ B)) =     LocalStar.Rootless.r73HaarSqDist o (LocalStar.Rootless.p3hPairRealize o b x ρ A)       (LocalStar.Rootless.p3hPairRealize o b x ρ B)"
+    },
+    {
+      "name": "LocalStar.Rootless.p3v_signed_classification",
+      "module": "Phase3_0022.SignActions",
+      "type": "∀ (o : LocalStar.Rootless.OmegaNode TreeN.zero) (b : TreeN) (x : Child (LocalStar.Rootless.r248Arity b))   (ρ : LocalStar.Rootless.R248Word b)   (T' : LocalStar.Rootless.P3hPairSpace o b x ρ → LocalStar.Rootless.P3hPairSpace o b x ρ),   (∀ (A B : LocalStar.Rootless.P3hPairSpace o b x ρ),       LocalStar.Rootless.p3hPairE o b x ρ (T' A) B = -LocalStar.Rootless.p3hPairE o b x ρ A (T' B)) →     (∀ (A : LocalStar.Rootless.P3hPairSpace o b x ρ),         LocalStar.Rootless.p3hPairE o b x ρ (T' A) (T' A) ≤ LocalStar.Rootless.p3hPairE o b x ρ A A) →       LocalStar.Rootless.p3tCofinalOptimal o b x ρ T' →         ∀ (σ : TreeN → Bool),           (∀ (n : TreeN), LocalStar.Rootless.p3uBlockSign o b x ρ T' n = LocalStar.Rootless.p3iSign (σ n)) →             ∀ (A : LocalStar.Rootless.P3hPairSpace o b x ρ), T' A = LocalStar.Rootless.p3vSignedJ o b x ρ σ A"
+    }
+  ]
+}

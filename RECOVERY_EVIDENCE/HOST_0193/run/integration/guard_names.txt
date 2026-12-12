@@ -1,0 +1,9 @@
+LocalStar.Rootless.ff_foil_fresh_prefix_balance
+LocalStar.Rootless.ff_foil_fresh_prefix_budget
+LocalStar.Rootless.ff_foil_fresh_total_bound
+LocalStar.Rootless.ff_foil_inlet_prefix_realization
+LocalStar.Rootless.ff_foil_lateral_sample_read
+LocalStar.Rootless.ff_foil_race_cell_cut_fixed
+LocalStar.Rootless.ff_foil_race_cell_fresh_energy
+LocalStar.Rootless.ff_foil_race_cell_fresh_orthogonal
+LocalStar.Rootless.ff_foil_race_cell_frozen

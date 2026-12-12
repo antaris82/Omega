@@ -1,0 +1,11 @@
+theorem	profile	log_source
+r66D_truncationData_zero	[propext, Quot.sound]	R66_RELEASE_HOST_LOGS.zip
+r66D_truncationData_add	[propext, Quot.sound]	R66_RELEASE_HOST_LOGS.zip
+r66D_truncationData_neg	[propext, Quot.sound]	R66_RELEASE_HOST_LOGS.zip
+r66D_truncationData_scale	[propext, Quot.sound]	R66_RELEASE_HOST_LOGS.zip
+r67C_sq_le_of_abs_le	[propext, Quot.sound]	R66_RELEASE_HOST_LOGS.zip
+r67C_abs_le_of_sq_le	[propext, Quot.sound]	R66_RELEASE_HOST_LOGS.zip
+r67C_U0_haarRep	[propext, Quot.sound]	R66_RELEASE_HOST_LOGS.zip
+r67C_haarClassComplete_of_choice	[propext, Quot.sound]	R66_RELEASE_HOST_LOGS.zip
+r67C_unrestrictedCompleteness_of_haarClassComplete	[propext, Quot.sound]	R66_RELEASE_HOST_LOGS.zip
+r67C_haarClassComplete_sandwich	[propext, Quot.sound]	R66_RELEASE_HOST_LOGS.zip

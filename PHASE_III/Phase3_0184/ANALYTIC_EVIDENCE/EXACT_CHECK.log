@@ -1,0 +1,14 @@
+parity witness input [Fraction(-28, 25), Fraction(-21, 25), Fraction(3, 25), Fraction(-4, 25)] initial memory -64/175 output [Fraction(1, 1), Fraction(1, 1), Fraction(0, 1), Fraction(0, 1)] origin0 (Fraction(1, 2), Fraction(0, 1)) origin1 (Fraction(1, 4), Fraction(1, 4))
+bounded_memory 32076
+calibrated_seam_count 2187
+calibrated_settled_pair 6318
+cyclic_port_exact 410
+foreign_difference_preserved 15625
+matched_record_provenance 15625
+moment_conservation 324
+pairing_average 81
+sharp_total 162
+transient_bound 1
+unrestricted_count_balance 7500
+writer_energy 15625
+TOTAL 95934 PASS

@@ -1,0 +1,4 @@
+PASS arbitrary input-layer full-tail comparisons: 27
+PASS mixed shift exact descendant counts: 576
+PASS exact centering matrix products: 10219
+PASS telescoping, shift difference and final rational constants

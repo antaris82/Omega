@@ -1,0 +1,4 @@
+'LocalStar.Rootless.ffDRPStoredTrain' depends on axioms: [propext, Quot.sound]
+'LocalStar.Rootless.ff_drp_protected_train_advance' depends on axioms: [propext, Quot.sound]
+'LocalStar.Rootless.ff_drp_protected_train_write' depends on axioms: [propext, Quot.sound]
+'LocalStar.Rootless.ff_drp_register_energy_origin_ambiguous' depends on axioms: [propext, Quot.sound]

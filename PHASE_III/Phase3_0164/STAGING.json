@@ -1,0 +1,12 @@
+{
+  "integration_phases": [
+    "Phase3_0163"
+  ],
+  "new_detached_phases": [
+    "Phase3_0164"
+  ],
+  "integration_named_targets": 55,
+  "new_detached_named_targets": 29,
+  "baseline": "RECOVERY_EVIDENCE/HOST_0163/integration/HOST_BASELINE.json",
+  "status": "0162 HOST INTEGRATED; 0163 ISOLATED KERNEL CHECKED; 0164 NATIVE PORTS AND CANDIDATES UNELABORATED"
+}

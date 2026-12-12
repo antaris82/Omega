@@ -1,0 +1,9 @@
+Phase 3.0192 host controls (against /tmp/CNNA_0192_HOSTLOGS/delta/olean plus integration build, Lean 4.35.0).
+Rejection of a mutant is not a refutation of its statement.
+W1_cell_is_out    fresh-energy split with the race cell placed in the OUTPUT child     -> REJECTED (application type mismatch)
+W2_frozen_inlet   frozen cell without the inlet-distinctness hypothesis               -> REJECTED (application type mismatch)
+W3_sample_shift   lateral sample read with index shifted (Y (s n) instead of Y n)      -> REJECTED (unsolved goals)
+W4_budget_strict  fresh budget claimed strict (<)                                      -> REJECTED (type mismatch)
+C1_em             Classical.em probe -> ACCEPTED, profile shows Classical.choice (detector live)
+P_unchanged       p1 fresh_energy, p2 sample_read, p3 prefix_budget -> ACCEPTED [propext, Quot.sound]
+                  plus #print axioms ff_bank_converter_coefficients (Phase3_0158) -> [propext, Quot.sound]

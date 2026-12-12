@@ -1,0 +1,69 @@
+{
+  "hinweis": "REDAKTIONELLER KANDIDAT – KEINE ASTRA FREIGABE. Die Ziele sind Environment-bestätigt, aber noch nicht semantisch freigegeben.",
+  "ausgeschlossene_schichten": [
+    "Verification",
+    "Pending"
+  ],
+  "basisschichten": [
+    "Foundation"
+  ],
+  "kantenschwelle": 50,
+  "hauptfaeden": [
+    {
+      "id": "T08",
+      "name": "Wurzel-/Achsenlosigkeit und primitive Ω-Orientierung",
+      "ziele": [
+        "LocalStar.Rootless.omegaSelectedWordReach_step_iff",
+        "LocalStar.Rootless.inclNodeSucc_cone_iff",
+        "LocalStar.Rootless.r188ChartRel_unique",
+        "LocalStar.PrefixPartial.npo_pair_iff"
+      ]
+    },
+    {
+      "id": "T20",
+      "name": "Primitive Kanten, Cuts und globale Baumstruktur",
+      "ziele": [
+        "LocalStar.Rootless.omegaFiniteFreeResponse_primitiveEdge_unique",
+        "LocalStar.Rootless.r197DtN_agreement_iff_terminal_distances",
+        "LocalStar.Rootless.omegaPrimitiveFreeResponse_const_unique",
+        "LocalStar.Rootless.r196LabelRealizations_unique_isometry"
+      ]
+    },
+    {
+      "id": "T26",
+      "name": "Kofinale Cuts und konstruktive Unmöglichkeit",
+      "ziele": [
+        "LocalStar.Rootless.r31BMC_iff_lpo_of_uniqueBinary",
+        "LocalStar.Rootless.omegaPinnedRealTightEnergyEnvelope_strong_iff_finiteEnergy",
+        "LocalStar.Rootless.omegaPinnedRealUniformFiniteGradient_strong_iff_edgewise",
+        "LocalStar.Rootless.omegaPinnedRealTightEnergyEnvelope_strong_iff_edgewise"
+      ]
+    },
+    {
+      "id": "T69",
+      "name": "Longitudinal/transversal bei abzählbar unendlicher Verzweigung",
+      "ziele": [
+        "LocalStar.Rootless.omegaHaar_synthesis_reconstruct",
+        "LocalStar.Rootless.omegaSymmetricLongitudinalToTransverse_zero",
+        "LocalStar.Rootless.omegaMarkedHaarLongitudinal_normalizedBound",
+        "LocalStar.Rootless.omegaSiblingFreeResponse_uniform_flux_zero"
+      ]
+    }
+  ],
+  "komplex": "K-OMEGA",
+  "nebenfaeden_als_kontext": [
+    {
+      "id": "T04",
+      "rolle": "neben"
+    },
+    {
+      "id": "T09",
+      "rolle": "neben"
+    },
+    {
+      "id": "T67",
+      "rolle": "neben"
+    }
+  ],
+  "binderexport": "binders.tsv"
+}

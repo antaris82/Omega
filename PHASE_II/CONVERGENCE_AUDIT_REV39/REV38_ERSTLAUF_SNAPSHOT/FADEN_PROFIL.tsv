@@ -1,0 +1,71 @@
+faden	titel	ebene	konstanten	saetze	konstruktionen	max_konstruktionstiefe	stuetzt_faeden	stuetzt_sich_auf
+T01	Typentheorie und logische Basis	Fundament	287	219	68	29	69	20
+T02	Listen, Reihenfolge und Wiederholung	Fundament	509	342	167	25	69	26
+T03	Wortpräsentation und Normalformen	Fundament	517	287	230	13	6	13
+T04	Zählung, Kindalphabet, Verzweigung	Fundament	332	201	131	29	69	24
+T05	Zahlengenesis und rationale Identität	Fundament	1105	759	346	23	69	16
+T06	Reelle Zahlen, Apartness und Vollständigkeit	Fundament	1264	908	356	32	69	22
+T07	Baryzentrische, Präfix- und L2-Abschlüsse	Fundament	1180	864	316	36	29	17
+T08	Wurzel-/Achsenlosigkeit und primitive Ω-Orientierung	Fundament	488	288	200	17	60	21
+T09	Globale Ends und Präfixtopologie	Fundament	772	527	245	28	42	34
+T10	Wortverschiebung und Graduierung	Fundament	528	371	157	27	13	20
+T11	Wort-Response-Brücke und Chartisometrie	Fundament	103	69	34	50	36	36
+T12	Endliche Dimension, longitudinal/transversal	LocalStar	307	233	74	24	42	22
+T13	Lokaler Response, R/P und Schur	LocalStar	326	273	53	33	31	26
+T14	Geometrie, Distanz und lokale Symmetrie	LocalStar	295	226	69	36	24	26
+T15	Komplexe Historie und Informationsverlust	LocalStar	1136	853	283	54	33	41
+T16	Lie, Geburt, Clifford und Quaternionen	LocalStar	1766	1265	501	31	18	24
+T17	Lorentz, Signatur und Normierungswahl	LocalStar	469	373	96	31	30	24
+T18	Zorn, G2 und alternative Produkte	LocalStar	945	607	338	54	17	37
+T19	Finite Netze, Ground/Wired/Free	LocalStar	585	441	144	38	34	20
+T20	Primitive Kanten, Cuts und globale Baumstruktur	GlobalΩ	432	257	175	32	64	29
+T21	Globaler freier Response und Mehrterminalexistenz	GlobalΩ	221	170	51	34	20	27
+T22	Schur und solverübergreifende Kanonizität	GlobalΩ	255	187	68	34	27	27
+T23	Komplementnetze, Gluing und lokale Rollen	GlobalΩ	327	268	59	47	26	34
+T24	Eichquotient, Green und Stromdualität	GlobalΩ	456	317	139	38	40	34
+T25	Green-Geometrie der wirklichen Ends	GlobalΩ	194	147	47	38	23	27
+T26	Kofinale Cuts und konstruktive Unmöglichkeit	GlobalΩ	401	306	95	47	30	27
+T27	Kantenintegration, primitive Completion	GlobalΩ	580	373	207	50	58	34
+T28	Harmonische q-Sektoren und cofinite Sterne	GlobalΩ	159	126	33	36	50	31
+T29	Variationsräume und rohe Strahlspuren	GlobalΩ	210	177	33	27	25	27
+T30	Haar-Zerlegung und tatsächlicher Randraum	GlobalΩ	275	209	66	51	24	35
+T31	Trace, Kapazität und Dirichlet-Operator	GlobalΩ	207	153	54	32	21	28
+T32	Endliche DtN-Grenzen und Operator-Konvergenz	GlobalΩ	74	64	10	31	5	28
+T33	Sektortransfer, gerichtete Union und Approximation	GlobalΩ	321	202	119	50	37	29
+T34	Globale Projektionen, Paarung und Nichtkommutation	Response	244	197	47	52	32	46
+T35	Historie, dynamische Reihenfolge und Zeit	Response	428	313	115	56	26	53
+T36	Globale Algebra und Kommutant	Response	167	95	72	56	14	29
+T37	Komplexe Teilträgersysteme, Parität und Überdeckung	Response	309	242	67	55	31	40
+T38	Ternäre Spektralkorrektur	Response	156	123	33	55	18	31
+T39	Globale lokale Lie-/Clifford-Brücken	Response	416	336	80	56	32	41
+T40	Schalentransport und Holonomie	Response	421	313	108	61	11	25
+T41	Ambientholonomie und Lie-Gruppenabschlüsse	Response	281	206	75	56	26	28
+T42	Twist, Lorentz, Split und Signatur	Response	478	362	116	53	23	47
+T43	Formenscharen, Radikal, Defekt und Phasen	Response	258	182	76	56	9	37
+T44	Gitter, diskrete Invarianten, Theta	Response	216	153	63	30	14	33
+T45	Algebrennetz, Regionsbegriff und Lokalität	Regionen	123	90	33	56	27	32
+T46	Zentrumsbereinigte Dualität und fehlende Brücken	Regionen	75	57	18	56	11	39
+T47	Zustände, zyklische Darstellungen, Typen	Regionen	50	33	17	58	8	25
+T48	Persistenz, Autonomie und Lokalisierung	Regionen	47	40	7	56	9	37
+T49	Pearson–Bellissard und regionaler Vladimirov	Randanalysis	90	73	17	31	16	20
+T50	Spektralzählung, Zeta, Dimension	Randanalysis	43	35	8	23	13	20
+T51	Green-Widerstand und Punktkapazität	Randanalysis	92	68	24	32	5	22
+T52	Sprunggradient, Dirac und Spektraltripel	Randanalysis	89	69	20	31	21	21
+T53	Spektrale Zustand- und Randdistanz	Randanalysis	244	174	70	58	20	37
+T54	Dissipative Dynamik und kritische Diffusion	Randanalysis	70	55	15	28	18	25
+T55	Globale Maß- und Metrikobstruktionen	Randanalysis	83	67	16	22	35	32
+T56	Strom/Hodge und effektive Kreisflüsse	Blätter	96	72	24	36	30	24
+T57	Statistische/Quanten-Rekonstruktion und Messung	Blätter	64	46	18	58	15	25
+T58	Physikalische Skalen, Signatur und Zeitkalibrierung	Blätter	84	71	13	52	18	38
+T59	Quellenabdeckung, historische Alternativen und Audit	Meta	28	22	6	14	20	11
+T60	Unabhängige lokale und globale Genesis	Brücken	782	573	209	33	59	44
+T61	Informationsfasern und Rekonstruktion	LocalStar	551	423	128	31	22	43
+T62	Basis- und Koordinatenträger, finite Operatoren	LocalStar	353	290	63	32	18	23
+T63	Geburtsinnovation, Provenienz und endliche Signatur	LocalStar	649	486	163	31	12	21
+T64	Präfixoperatoren und rekonstruierbare Baumrelationen	Brücken	700	439	261	24	13	17
+T65	Nichtlokale Kopplung und physikalische Vergleichstheorie	Blätter	57	42	15	58	11	29
+T66	Vervollständigungsträger im Vergleich (gewurzelt ↔ Ω)	Brücken	1171	865	306	47	54	29
+T67	Achse-0-Spezialisierung vs allgemeine Achse	GlobalΩ	113	58	55	32	11	18
+T68	Vier-Kind-Beobachtung, Elternkante und Schur-Elimination	Brücken	110	89	21	26	7	26
+T69	Longitudinal/transversal bei abzählbar unendlicher Verzweigung	GlobalΩ	132	98	34	23	20	16
+T70	Gleichnamige Parallelbegriffe und Kanonizität	Meta	930	611	319	36	59	28

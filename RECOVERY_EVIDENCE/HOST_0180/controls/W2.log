@@ -1,0 +1,15 @@
+/tmp/p3gf_ctl/W2.lean:51:77: error: unsolved goals
+case calc.step
+p : N
+b d : OmegaHaarAnchorIndex
+x : H p
+⊢ omegaHaarCompletion_energy p (P p d (P p b x)) +
+        omegaHaarCompletion_energy p (omegaHaarCompletion_residual p d (P p b x)) +
+      omegaHaarCompletion_energy p (omegaHaarCompletion_residual p b x) =
+    omegaHaarCompletion_energy p (P p d (P p b x)) + omegaHaarCompletion_energy p (omegaHaarCompletion_residual p d x) +
+      omegaHaarCompletion_energy p (omegaHaarCompletion_residual p b x)
+'LocalStar.Rootless.ff_atlas_ternary_full_polynomial' depends on axioms: [propext, Quot.sound]
+'LocalStar.Rootless.ff_atlas_ternary_middle_rank_one' depends on axioms: [propext, Quot.sound]
+'LocalStar.Rootless.ff_atlas_returning_equal_visible' depends on axioms: [propext, Quot.sound]
+'LocalStar.Rootless.ff_atlas_returning_equal_visible_iff' depends on axioms: [propext, Quot.sound]
+'LocalStar.Rootless.ff_atlas_two_step_visible_energy' depends on axioms: [propext, sorryAx, Quot.sound]

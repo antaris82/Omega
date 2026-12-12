@@ -1,0 +1,80 @@
+{
+  "schema": "cnna.research.r61.provenance.v1",
+  "lean_toolchain": "leanprover/lean4:v4.35.0",
+  "baseline": {
+    "r60_full_zip_sha256": "1e57ef6421f92e6e857aebe43c8167cb396addcf02eccb7a4a4a50e0225f5b5b",
+    "r60_checked_zip_sha256": "b1baa6f27441ecb93972b915f7e18dd9aed3ed55c27d4f0b63d1c6b6a99d87dd",
+    "r60_patch_sha256": "aae4251bc523961bc070feb0ba687f8d5d79fd231ab374d8406e781b6e25914e"
+  },
+  "host_evidence": {
+    "r60_logs_zip_sha256": "a318b9fb9f0ef14d41046ef8ba3aaad81f67b61c6210566471f3d3cf76dd954c",
+    "r61C_uploaded_source_sha256": "6f83c9f1139f8bc4a10d328538f00d8de0ec8e28f1a999898b3c57727239d75c",
+    "reported_lean": "4.35.0",
+    "axioms_reported": "[propext, Quot.sound]",
+    "standalone_targets": [
+      "r60_omegaRealTailTight_scale",
+      "r60_haarPair_square_le_energyProduct_of_finite",
+      "r60_starTriangle_offdiag_of_three_distinct",
+      "r61C_lagR_nonneg",
+      "r61C_lagrange",
+      "r61C_sumRL_cauchySchwarz",
+      "r61C_primitiveCross_cauchySchwarz",
+      "r61C_haarPair_cauchySchwarz"
+    ],
+    "r61C_queries_in_log": 6,
+    "r60_unique_candidate_checks_in_log": 3
+  },
+  "integrated_lean_files": [
+    {
+      "module": "ConsolidatedR61.TailTightScale",
+      "source": "Interfaces/LocalGlobalBridge/ConsolidatedR61/TailTightScale.lean",
+      "sha256": "a11e7161404cf1fefb26bc309f133bd57bb8e5e0278e4f4e2437fdac31da968a"
+    },
+    {
+      "module": "ConsolidatedR61.HaarCauchySchwarz",
+      "source": "Interfaces/LocalGlobalBridge/ConsolidatedR61/HaarCauchySchwarz.lean",
+      "sha256": "6f83c9f1139f8bc4a10d328538f00d8de0ec8e28f1a999898b3c57727239d75c"
+    },
+    {
+      "module": "ConsolidatedR61.StarTriangle",
+      "source": "Interfaces/LocalGlobalBridge/ConsolidatedR61/StarTriangle.lean",
+      "sha256": "bccec35baef2393d0e52498baddd7add505949004a65c6577283a66ad6c0e11b"
+    }
+  ],
+  "verification_here": "static inventory, source hashes, deterministic KB, clean manifest; no Lean executable or built .olean",
+  "status": "JOINT_HOST_RELEASE_CONFIRMED_R61",
+  "fresh_r61_oleans": "HOST_PASS_1524_INVENTORY; .olean files not included in full project ZIP",
+  "R59_export_status": "HISTORICAL_1521; R61_1524_EXPORT_HOST_PASS",
+  "zip_naming_resolution": "Retained R60 original Unicode filenames; inserted only byte-identical hostchecked TailTightScale fix; avoid 3 mojibake ZIP entries in supplied hostchecked ZIP",
+  "supersessions": "UNCHANGED_HISTORICAL_R56_CONTRACT",
+  "fadenkarte": "70 existing threads unchanged; human review of proposed thread extensions required",
+  "host_release_confirmed": {
+    "schema": "cnna.r61.host-release.actual-logs.v1",
+    "status": "JOINT_HOST_CONFIRMED",
+    "lean": "4.35.0",
+    "lean_commit": "eb6cafb7290e8bd5f2937522d8d804f58f02bafc",
+    "project_archive_sha256": "1eeac89fb2e18c3db00f5061be385969450d8b7b9d269d2298f47d9ca5a002e5",
+    "host_log_archive_sha256": "ff9efc723dc34ddd648376e72018b1a8d7c2acd1d6776dd234f538f2fc2a2818",
+    "host_log_archive": "R61_RELEASE_HOST_LOGS.zip",
+    "r194_build_jobs": 615,
+    "full_build_jobs": 1645,
+    "release_audit_jobs": 1397,
+    "lake_check": "PASS_DEFAULT_KERNEL",
+    "warnings": 5,
+    "lake_modules": 1524,
+    "lake_libraries": 237,
+    "environment_constants": 33207,
+    "environment_theorems": 21106,
+    "environment_sha256": "aedcf3f454503c3d7dfccac2a54800b878b7f710c0bef0dcfc4724882f5a3c26",
+    "tv_graph_sha256": "23b6e4d707bc137776c2524d74bed9121501d2cf7d1f5b9c3a317d2f02482a4b",
+    "transitive_axioms_of_8_new_public_queries": "[propext, Quot.sound] (per each query)",
+    "audit_scope_caveat": "Classical.choice in global lake check environment; not in any eight selected R61 theorem profiles",
+    "source_files_sha256": {
+      "TailTightScale": "a11e7161404cf1fefb26bc309f133bd57bb8e5e0278e4f4e2437fdac31da968a",
+      "HaarCauchySchwarz": "6f83c9f1139f8bc4a10d328538f00d8de0ec8e28f1a999898b3c57727239d75c",
+      "StarTriangle": "bccec35baef2393d0e52498baddd7add505949004a65c6577283a66ad6c0e11b"
+    },
+    "knowledge_validation": "PASS_NOT_READY",
+    "host_evidence_scope": "Uploaded host log ZIP independently opened and hashes recomputed; no new Lean executable available in this sandbox"
+  }
+}

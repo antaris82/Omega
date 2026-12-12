@@ -1,0 +1,5 @@
+# R56 — FTree/Ω DtN bridge and named Haar completeness
+
+**Historical stage:** This describes the work at this revision, not the current host status. See the [current project overview](../../README.md). Historical commands below are reference information, not required routine validation.
+
+Two staged files on the 1,519-module R55 base targeted ten axiom queries. `R56HaarStrongClosedOfChoice.lean` uses TailTight closure, G541 and G0j47, ChoiceNN, explicit moduli and G745 to study strong closure of the named Haar image. No quotient-representative selection or unconditional completeness follows. `R56FiniteDtNPolarizationBridge.lean` connects G0j18 polarised energy and G173 solver flux, conditionally via chart/terminal/anchor hypotheses. The original global selection premise was subsequently refuted as an actual finite-star instantiation; see R57. `MATHEMATICAL_DERIVATIONS.md`, `FORMAL_RESULTS.md`, `CANDIDATES.json` and `OPEN_PROOF_OBLIGATIONS.tsv` retain the precise scope. The historical isolated command was `bash PHASE_II/RESEARCH_R56/check_host.sh /tmp/cnna_r56_host`.

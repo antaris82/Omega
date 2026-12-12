@@ -1,0 +1,1191 @@
+{
+  "id": "H-CONTINUUM/PERSISTENCE-METASTABILITY",
+  "status": "ACTIVE_SOURCE_LINKED_RESEARCH_NOT_A_KERNEL_THEOREM",
+  "scope": "Actual G716/G565 histories, monitored operator Gram partition, robust residual norm transfer, binary block readout and conditional atomic exhaustion.",
+  "links": [
+    "CT-03",
+    "CT-06",
+    "H-HILBERT",
+    "H-CONTINUUM/VARIATION-INFORMATION",
+    "H-CONTINUUM/VARIATION-INFORMATION/OPERATOR-ALGEBRAS",
+    "H-CONTINUUM/VARIATION-INFORMATION/OPERATOR-ALGEBRAS/DETECTOR-RESPONSE"
+  ],
+  "candidate_index": "PHASE_III/Phase3_0103/CANDIDATE_INDEX.tsv",
+  "findings": "PHASE_III/Phase3_0103/RESEARCH_FINDINGS.md",
+  "source_map": "PHASE_III/Phase3_0103/PERSISTENCE_METASTABILITY_MAP.json",
+  "proof_obligations": [
+    "Host-integrate corrected 3.0102 and isolate 3.0103.",
+    "Kernel-formalize the finite rational exit witness inequalities (8q, 10q) and monitored half-survival.",
+    "Check the generic robustness transfer and finite monitored operator effects on the actual carrier.",
+    "Complete the binary atom projection identification, then the analytic realization and closure separately.",
+    "Investigate nontrivial mixed-arity histories with every elementary reflection counted. No arbitrary padding.",
+    "Keep state spectral moment and thermodynamic/DRP event mechanism open."
+  ],
+  "negative_controls": [
+    "Zero commutator gives exact persistence, not finite escape.",
+    "Nearly invariant occupation does not imply vector near its original value (sign or phase).",
+    "Monitoring changes the retained weight; global unmonitored energy remains conserved.",
+    "No universally commuting sector projector; no inference that every history destabilizes it.",
+    "Fixed G719 wave evolution preserves depth shares; no G564/G719 carrier identification assumed.",
+    "No stochastic law, spontaneous amplification, thermodynamic equilibrium, irreversible physical decay or canonical history follows.",
+    "R251Cross requires strict arity inequality; equal-arity crossed anchors do not exist.",
+    "A small rotation of a long grouped history does not prove persistence during its internal elementary steps.",
+    "At fixed smaller arity, larger arity and deeper paths cannot make the nonzero R249 angle eigenvalue arbitrarily small.",
+    "Fixed isometry cannot amplify norm-distance between two globally nearby states; a detector needs distinct prepared-state interactions or a justified change of description."
+  ],
+  "anchors": [
+    {
+      "declaration": "LocalStar.Rootless.R251Cross",
+      "module": "RESEARCH_R251_GEOMETRIC_CLASSIFICATION.R251_SectorGeometry",
+      "path": "PHASE_II/RESEARCH_R251_GEOMETRIC_CLASSIFICATION/R251_SectorGeometry.lean",
+      "line": 23,
+      "source_sha256": "0eed9c06e62efd757a9bc29c65609b70a83ee61a30dd1adefa6bf15d80df71f5",
+      "status": "PRODUCTIVE_GRAPH"
+    },
+    {
+      "declaration": "LocalStar.Rootless.cnnaActionContinuantPair",
+      "module": "Phase3_0099.ActionContinuant",
+      "path": "PHASE_III/Phase3_0099/ActionContinuant.lean",
+      "line": 8,
+      "source_sha256": "689540bb24d697c00e8efbbc160bd4c07a128086e0f3a68f59cb78fb2e6e96be",
+      "status": "PRODUCTIVE_GRAPH"
+    },
+    {
+      "declaration": "LocalStar.Rootless.cnnaMode_position_recurrence",
+      "module": "Phase3_0099.ActionContinuant",
+      "path": "PHASE_III/Phase3_0099/ActionContinuant.lean",
+      "line": 25,
+      "source_sha256": "689540bb24d697c00e8efbbc160bd4c07a128086e0f3a68f59cb78fb2e6e96be",
+      "status": "PRODUCTIVE_GRAPH"
+    },
+    {
+      "declaration": "LocalStar.Rootless.omegaHaarAngleMode_product",
+      "module": "Rootless_Global.G570HaarAngleEigenplane",
+      "path": "Interfaces/LocalGlobalBridge/Rootless_Global/G570HaarAngleEigenplane.lean",
+      "line": 20,
+      "source_sha256": "4e34ed8f6f7c417448414b767f3276c12ca9b7a6ef3fbae106bfaecb082d9f01",
+      "status": "PRODUCTIVE_GRAPH"
+    },
+    {
+      "declaration": "LocalStar.Rootless.omegaHaarAngleTransverse_orthogonal",
+      "module": "Rootless_Global.G570HaarAngleEigenplane",
+      "path": "Interfaces/LocalGlobalBridge/Rootless_Global/G570HaarAngleEigenplane.lean",
+      "line": 36,
+      "source_sha256": "4e34ed8f6f7c417448414b767f3276c12ca9b7a6ef3fbae106bfaecb082d9f01",
+      "status": "PRODUCTIVE_GRAPH"
+    },
+    {
+      "declaration": "LocalStar.Rootless.omegaHaarAngleTransverse_projector",
+      "module": "Rootless_Global.G570HaarAngleEigenplane",
+      "path": "Interfaces/LocalGlobalBridge/Rootless_Global/G570HaarAngleEigenplane.lean",
+      "line": 50,
+      "source_sha256": "4e34ed8f6f7c417448414b767f3276c12ca9b7a6ef3fbae106bfaecb082d9f01",
+      "status": "PRODUCTIVE_GRAPH"
+    },
+    {
+      "declaration": "LocalStar.Rootless.omegaHaarAngleTransverse_projector_zero",
+      "module": "Rootless_Global.G570HaarAngleEigenplane",
+      "path": "Interfaces/LocalGlobalBridge/Rootless_Global/G570HaarAngleEigenplane.lean",
+      "line": 28,
+      "source_sha256": "4e34ed8f6f7c417448414b767f3276c12ca9b7a6ef3fbae106bfaecb082d9f01",
+      "status": "PRODUCTIVE_GRAPH"
+    },
+    {
+      "declaration": "LocalStar.Rootless.omegaHaarCompletion_reminimize_pythagoras",
+      "module": "Rootless_Global.G555HaarCompletionExactOrthogonality",
+      "path": "Interfaces/LocalGlobalBridge/Rootless_Global/G555HaarCompletionExactOrthogonality.lean",
+      "line": 111,
+      "source_sha256": "d5e4f02a2c634858abb88f5c5185d42e218cb2a7ef8b34f99e27e3ee3ae166c6",
+      "status": "PRODUCTIVE_GRAPH"
+    },
+    {
+      "declaration": "LocalStar.Rootless.omegaHaarCompletion_responseIterate_energy",
+      "module": "Rootless_Global.G565HaarResponseIteration",
+      "path": "Interfaces/LocalGlobalBridge/Rootless_Global/G565HaarResponseIteration.lean",
+      "line": 49,
+      "source_sha256": "44c4290afc2d9d90311183d5a6f525248c3890208fce7eb0fd31db1e14e1d575",
+      "status": "PRODUCTIVE_GRAPH"
+    },
+    {
+      "declaration": "LocalStar.Rootless.omegaHaarCompletion_responseIterate_inverse",
+      "module": "Rootless_Global.G565HaarResponseIteration",
+      "path": "Interfaces/LocalGlobalBridge/Rootless_Global/G565HaarResponseIteration.lean",
+      "line": 55,
+      "source_sha256": "44c4290afc2d9d90311183d5a6f525248c3890208fce7eb0fd31db1e14e1d575",
+      "status": "PRODUCTIVE_GRAPH"
+    },
+    {
+      "declaration": "LocalStar.Rootless.omegaHaarCompletion_responseIterate_pair",
+      "module": "Rootless_Global.G565HaarResponseIteration",
+      "path": "Interfaces/LocalGlobalBridge/Rootless_Global/G565HaarResponseIteration.lean",
+      "line": 36,
+      "source_sha256": "44c4290afc2d9d90311183d5a6f525248c3890208fce7eb0fd31db1e14e1d575",
+      "status": "PRODUCTIVE_GRAPH"
+    },
+    {
+      "declaration": "LocalStar.Rootless.omegaHaarCompletion_responseStep_inverse",
+      "module": "Rootless_Global.G564HaarReversibleResponseStep",
+      "path": "Interfaces/LocalGlobalBridge/Rootless_Global/G564HaarReversibleResponseStep.lean",
+      "line": 14,
+      "source_sha256": "cd1fa3895167f51b66b8d3e9eb09e3b3389151602651cd1e59a86417a990da7f",
+      "status": "PRODUCTIVE_GRAPH"
+    },
+    {
+      "declaration": "LocalStar.Rootless.omegaHaarSpectralComplex_mode_energy",
+      "module": "Rootless_Global.G571HaarComplexSpectralFiber",
+      "path": "Interfaces/LocalGlobalBridge/Rootless_Global/G571HaarComplexSpectralFiber.lean",
+      "line": 41,
+      "source_sha256": "f4da2ce3249d833fbb8292979e7c72c11eb08cd47c59c586254f5c1a797f30fe",
+      "status": "PRODUCTIVE_GRAPH"
+    },
+    {
+      "declaration": "LocalStar.Rootless.omegaHaarSpectralComplex_mode_transverse",
+      "module": "Rootless_Global.G571HaarComplexSpectralFiber",
+      "path": "Interfaces/LocalGlobalBridge/Rootless_Global/G571HaarComplexSpectralFiber.lean",
+      "line": 48,
+      "source_sha256": "f4da2ce3249d833fbb8292979e7c72c11eb08cd47c59c586254f5c1a797f30fe",
+      "status": "PRODUCTIVE_GRAPH"
+    },
+    {
+      "declaration": "LocalStar.Rootless.p3bl_zeta_exact_remainder",
+      "module": "Phase3_0062.SpectralRemainder",
+      "path": "PHASE_III/Phase3_0062/SpectralRemainder.lean",
+      "line": 70,
+      "source_sha256": "0b2174936f4a2b40731e6de5fb8b7ad67629f35e11ca1da21f540190bff261f0",
+      "status": "PRODUCTIVE_GRAPH"
+    },
+    {
+      "declaration": "LocalStar.Rootless.p3cv_core_depth_energy_invariant",
+      "module": "Phase3_0098.ResolutionInformation",
+      "path": "PHASE_III/Phase3_0098/ResolutionInformation.lean",
+      "line": 12,
+      "source_sha256": "fd08e016bb2833c19417216cd296f84295b4bbf64dfc54887c346c34df6b06aa",
+      "status": "PRODUCTIVE_GRAPH"
+    },
+    {
+      "declaration": "LocalStar.Rootless.p3cx_completed_add",
+      "module": "Phase3_0100.CompletedGroup",
+      "path": "PHASE_III/Phase3_0100/CompletedGroup.lean",
+      "line": 87,
+      "source_sha256": "90aafa1e84d100c7c1db1653b152f6344ab51b1a9c7451afa279de09082a4bb7",
+      "status": "PRODUCTIVE_GRAPH"
+    },
+    {
+      "declaration": "LocalStar.Rootless.p3cx_eta_at_root_unit",
+      "module": "Phase3_0100.GlobalCommutant",
+      "path": "PHASE_III/Phase3_0100/GlobalCommutant.lean",
+      "line": 29,
+      "source_sha256": "7f62f3dc49ac5025c82056effecf46fdd71d7deaa83a121a4c6b45fa3ff2e400",
+      "status": "PRODUCTIVE_GRAPH"
+    },
+    {
+      "declaration": "LocalStar.Rootless.p3cx_global_real_commutant_scalar",
+      "module": "Phase3_0100.GlobalCommutant",
+      "path": "PHASE_III/Phase3_0100/GlobalCommutant.lean",
+      "line": 140,
+      "source_sha256": "7f62f3dc49ac5025c82056effecf46fdd71d7deaa83a121a4c6b45fa3ff2e400",
+      "status": "PRODUCTIVE_GRAPH"
+    },
+    {
+      "declaration": "LocalStar.Rootless.p3cx_response_complete",
+      "module": "Phase3_0100.DetectorResponse",
+      "path": "PHASE_III/Phase3_0100/DetectorResponse.lean",
+      "line": 89,
+      "source_sha256": "99d8caaadf744c4b98c46dd40f8d3e85e0ad31c6a4c8d45fc678ab55e53ac4f0",
+      "status": "PRODUCTIVE_GRAPH"
+    },
+    {
+      "declaration": "LocalStar.Rootless.p3cyHistoryBudget",
+      "module": "Phase3_0101.HistoryPersistence",
+      "path": "PHASE_III/Phase3_0101/HistoryPersistence.lean",
+      "line": 53,
+      "source_sha256": "55d79f9330a11a23907baecd652faa14e432e1cff56e0da9fa0e2b45a1aad8f9",
+      "status": "PRODUCTIVE_GRAPH"
+    },
+    {
+      "declaration": "LocalStar.Rootless.p3cyHistoryDefect",
+      "module": "Phase3_0101.HistoryPersistence",
+      "path": "PHASE_III/Phase3_0101/HistoryPersistence.lean",
+      "line": 32,
+      "source_sha256": "55d79f9330a11a23907baecd652faa14e432e1cff56e0da9fa0e2b45a1aad8f9",
+      "status": "PRODUCTIVE_GRAPH"
+    },
+    {
+      "declaration": "LocalStar.Rootless.p3cyMonitoredLoss",
+      "module": "Phase3_0101.MonitoredResponse",
+      "path": "PHASE_III/Phase3_0101/MonitoredResponse.lean",
+      "line": 19,
+      "source_sha256": "320d51ef8020cafb95cfc4c4270dcdb24abb91e0920dcc30c8b4b957043e9e31",
+      "status": "PRODUCTIVE_GRAPH"
+    },
+    {
+      "declaration": "LocalStar.Rootless.p3cyMonitoredState",
+      "module": "Phase3_0101.MonitoredResponse",
+      "path": "PHASE_III/Phase3_0101/MonitoredResponse.lean",
+      "line": 15,
+      "source_sha256": "320d51ef8020cafb95cfc4c4270dcdb24abb91e0920dcc30c8b4b957043e9e31",
+      "status": "PRODUCTIVE_GRAPH"
+    },
+    {
+      "declaration": "LocalStar.Rootless.p3cy_adjacent_angle_mode",
+      "module": "Phase3_0101.AnglePersistence",
+      "path": "PHASE_III/Phase3_0101/AnglePersistence.lean",
+      "line": 49,
+      "source_sha256": "40e3ba6ec6c70fd36aecb499bf640e01394ce1eab36b52468416534f0cefaf13",
+      "status": "PRODUCTIVE_GRAPH"
+    },
+    {
+      "declaration": "LocalStar.Rootless.p3cy_adjacent_angle_strict",
+      "module": "Phase3_0101.AnglePersistence",
+      "path": "PHASE_III/Phase3_0101/AnglePersistence.lean",
+      "line": 54,
+      "source_sha256": "40e3ba6ec6c70fd36aecb499bf640e01394ce1eab36b52468416534f0cefaf13",
+      "status": "PRODUCTIVE_GRAPH"
+    },
+    {
+      "declaration": "LocalStar.Rootless.p3cy_adjacent_angle_unit",
+      "module": "Phase3_0101.AnglePersistence",
+      "path": "PHASE_III/Phase3_0101/AnglePersistence.lean",
+      "line": 59,
+      "source_sha256": "40e3ba6ec6c70fd36aecb499bf640e01394ce1eab36b52468416534f0cefaf13",
+      "status": "PRODUCTIVE_GRAPH"
+    },
+    {
+      "declaration": "LocalStar.Rootless.p3cy_adjacent_lambda_exact",
+      "module": "Phase3_0101.AnglePersistence",
+      "path": "PHASE_III/Phase3_0101/AnglePersistence.lean",
+      "line": 65,
+      "source_sha256": "40e3ba6ec6c70fd36aecb499bf640e01394ce1eab36b52468416534f0cefaf13",
+      "status": "PRODUCTIVE_GRAPH"
+    },
+    {
+      "declaration": "LocalStar.Rootless.p3cy_angle_mode_scale",
+      "module": "Phase3_0101.AnglePersistence",
+      "path": "PHASE_III/Phase3_0101/AnglePersistence.lean",
+      "line": 35,
+      "source_sha256": "40e3ba6ec6c70fd36aecb499bf640e01394ce1eab36b52468416534f0cefaf13",
+      "status": "PRODUCTIVE_GRAPH"
+    },
+    {
+      "declaration": "LocalStar.Rootless.p3cy_angle_step_energy_split",
+      "module": "Phase3_0101.AnglePersistence",
+      "path": "PHASE_III/Phase3_0101/AnglePersistence.lean",
+      "line": 28,
+      "source_sha256": "40e3ba6ec6c70fd36aecb499bf640e01394ce1eab36b52468416534f0cefaf13",
+      "status": "PRODUCTIVE_GRAPH"
+    },
+    {
+      "declaration": "LocalStar.Rootless.p3cy_angle_step_projected",
+      "module": "Phase3_0101.AnglePersistence",
+      "path": "PHASE_III/Phase3_0101/AnglePersistence.lean",
+      "line": 16,
+      "source_sha256": "40e3ba6ec6c70fd36aecb499bf640e01394ce1eab36b52468416534f0cefaf13",
+      "status": "PRODUCTIVE_GRAPH"
+    },
+    {
+      "declaration": "LocalStar.Rootless.p3cy_history_budget_bound",
+      "module": "Phase3_0101.HistoryPersistence",
+      "path": "PHASE_III/Phase3_0101/HistoryPersistence.lean",
+      "line": 57,
+      "source_sha256": "55d79f9330a11a23907baecd652faa14e432e1cff56e0da9fa0e2b45a1aad8f9",
+      "status": "PRODUCTIVE_GRAPH"
+    },
+    {
+      "declaration": "LocalStar.Rootless.p3cy_history_budget_nonneg",
+      "module": "Phase3_0101.HistoryPersistence",
+      "path": "PHASE_III/Phase3_0101/HistoryPersistence.lean",
+      "line": 69,
+      "source_sha256": "55d79f9330a11a23907baecd652faa14e432e1cff56e0da9fa0e2b45a1aad8f9",
+      "status": "PRODUCTIVE_GRAPH"
+    },
+    {
+      "declaration": "LocalStar.Rootless.p3cy_history_defect_nonneg",
+      "module": "Phase3_0101.HistoryPersistence",
+      "path": "PHASE_III/Phase3_0101/HistoryPersistence.lean",
+      "line": 35,
+      "source_sha256": "55d79f9330a11a23907baecd652faa14e432e1cff56e0da9fa0e2b45a1aad8f9",
+      "status": "PRODUCTIVE_GRAPH"
+    },
+    {
+      "declaration": "LocalStar.Rootless.p3cy_history_leakage_bound",
+      "module": "Phase3_0101.HistoryPersistence",
+      "path": "PHASE_III/Phase3_0101/HistoryPersistence.lean",
+      "line": 38,
+      "source_sha256": "55d79f9330a11a23907baecd652faa14e432e1cff56e0da9fa0e2b45a1aad8f9",
+      "status": "PRODUCTIVE_GRAPH"
+    },
+    {
+      "declaration": "LocalStar.Rootless.p3cy_history_local_defect_zero",
+      "module": "Phase3_0101.HistoryPersistence",
+      "path": "PHASE_III/Phase3_0101/HistoryPersistence.lean",
+      "line": 44,
+      "source_sha256": "55d79f9330a11a23907baecd652faa14e432e1cff56e0da9fa0e2b45a1aad8f9",
+      "status": "PRODUCTIVE_GRAPH"
+    },
+    {
+      "declaration": "LocalStar.Rootless.p3cy_history_norm",
+      "module": "Phase3_0101.HistoryPersistence",
+      "path": "PHASE_III/Phase3_0101/HistoryPersistence.lean",
+      "line": 28,
+      "source_sha256": "55d79f9330a11a23907baecd652faa14e432e1cff56e0da9fa0e2b45a1aad8f9",
+      "status": "PRODUCTIVE_GRAPH"
+    },
+    {
+      "declaration": "LocalStar.Rootless.p3cy_history_persistent_energy",
+      "module": "Phase3_0101.HistoryPersistence",
+      "path": "PHASE_III/Phase3_0101/HistoryPersistence.lean",
+      "line": 79,
+      "source_sha256": "55d79f9330a11a23907baecd652faa14e432e1cff56e0da9fa0e2b45a1aad8f9",
+      "status": "PRODUCTIVE_GRAPH"
+    },
+    {
+      "declaration": "LocalStar.Rootless.p3cy_monitored_energy_budget",
+      "module": "Phase3_0101.MonitoredResponse",
+      "path": "PHASE_III/Phase3_0101/MonitoredResponse.lean",
+      "line": 23,
+      "source_sha256": "320d51ef8020cafb95cfc4c4270dcdb24abb91e0920dcc30c8b4b957043e9e31",
+      "status": "PRODUCTIVE_GRAPH"
+    },
+    {
+      "declaration": "LocalStar.Rootless.p3cy_monitored_energy_le",
+      "module": "Phase3_0101.MonitoredResponse",
+      "path": "PHASE_III/Phase3_0101/MonitoredResponse.lean",
+      "line": 44,
+      "source_sha256": "320d51ef8020cafb95cfc4c4270dcdb24abb91e0920dcc30c8b4b957043e9e31",
+      "status": "PRODUCTIVE_GRAPH"
+    },
+    {
+      "declaration": "LocalStar.Rootless.p3cy_monitored_loss_nonneg",
+      "module": "Phase3_0101.MonitoredResponse",
+      "path": "PHASE_III/Phase3_0101/MonitoredResponse.lean",
+      "line": 34,
+      "source_sha256": "320d51ef8020cafb95cfc4c4270dcdb24abb91e0920dcc30c8b4b957043e9e31",
+      "status": "PRODUCTIVE_GRAPH"
+    },
+    {
+      "declaration": "LocalStar.Rootless.p3cy_monitored_single_angle",
+      "module": "Phase3_0101.AnglePersistence",
+      "path": "PHASE_III/Phase3_0101/AnglePersistence.lean",
+      "line": 41,
+      "source_sha256": "40e3ba6ec6c70fd36aecb499bf640e01394ce1eab36b52468416534f0cefaf13",
+      "status": "PRODUCTIVE_GRAPH"
+    },
+    {
+      "declaration": "LocalStar.Rootless.p3cy_sector_not_universal_commutant",
+      "module": "Phase3_0101.SectorPersistenceObstruction",
+      "path": "PHASE_III/Phase3_0101/SectorPersistenceObstruction.lean",
+      "line": 7,
+      "source_sha256": "2e9d5f62ec7f67f217a7dcb607799538d4c945444d8a28d10f7500af9547bbc4",
+      "status": "PRODUCTIVE_GRAPH"
+    },
+    {
+      "declaration": "LocalStar.Rootless.r163EdgeUnit_pair_self",
+      "module": "Rootless_Global.G592HaarEdgeCoordinatePair",
+      "path": "Interfaces/LocalGlobalBridge/Rootless_Global/G592HaarEdgeCoordinatePair.lean",
+      "line": 78,
+      "source_sha256": "88c7fb4ccb13dc00e6957af26028dd7910f8c14864e27287df3a9b03caf70610",
+      "status": "PRODUCTIVE_GRAPH"
+    },
+    {
+      "declaration": "LocalStar.Rootless.r181AlgebraRep_injective",
+      "module": "Rootless_Global.G691HaarResponseAlgebraQuotient",
+      "path": "Interfaces/LocalGlobalBridge/Rootless_Global/G691HaarResponseAlgebraQuotient.lean",
+      "line": 20,
+      "source_sha256": "c03d489f6ec65d7e2cbe51cb8f5f0a65f5994362f28f25ca8e9b182de007fd56",
+      "status": "PRODUCTIVE_GRAPH"
+    },
+    {
+      "declaration": "LocalStar.Rootless.r185OmitRegion_incoming",
+      "module": "Rootless_Global.G706HaarRegionalBoundaryObstruction",
+      "path": "Interfaces/LocalGlobalBridge/Rootless_Global/G706HaarRegionalBoundaryObstruction.lean",
+      "line": 21,
+      "source_sha256": "df9aaa5537f99aa7bdd18378552d15ef73cd2d651bbfe8e950b1368a51993a46",
+      "status": "PRODUCTIVE_GRAPH"
+    },
+    {
+      "declaration": "LocalStar.Rootless.r185Omitted_unit_zero",
+      "module": "Rootless_Global.G706HaarRegionalBoundaryObstruction",
+      "path": "Interfaces/LocalGlobalBridge/Rootless_Global/G706HaarRegionalBoundaryObstruction.lean",
+      "line": 25,
+      "source_sha256": "df9aaa5537f99aa7bdd18378552d15ef73cd2d651bbfe8e950b1368a51993a46",
+      "status": "PRODUCTIVE_GRAPH"
+    },
+    {
+      "declaration": "LocalStar.Rootless.r185RegionExpr_mono",
+      "module": "Rootless_Global.G705HaarRegionalAlgebraNet",
+      "path": "Interfaces/LocalGlobalBridge/Rootless_Global/G705HaarRegionalAlgebraNet.lean",
+      "line": 25,
+      "source_sha256": "432e61008f41548737859a32a0d258386e92de3750d4d4fc25028ba6039d9410",
+      "status": "PRODUCTIVE_GRAPH"
+    },
+    {
+      "declaration": "LocalStar.Rootless.r186History_commutes",
+      "module": "Rootless_Global.G717HaarRegionalDynamics",
+      "path": "Interfaces/LocalGlobalBridge/Rootless_Global/G717HaarRegionalDynamics.lean",
+      "line": 18,
+      "source_sha256": "4743978d5256548df3b5decdd6edfb4e9be7764666d304e10d77bc313c3fe92a",
+      "status": "PRODUCTIVE_GRAPH"
+    },
+    {
+      "declaration": "LocalStar.Rootless.r186History_cone_energy",
+      "module": "Rootless_Global.G717HaarRegionalDynamics",
+      "path": "Interfaces/LocalGlobalBridge/Rootless_Global/G717HaarRegionalDynamics.lean",
+      "line": 37,
+      "source_sha256": "4743978d5256548df3b5decdd6edfb4e9be7764666d304e10d77bc313c3fe92a",
+      "status": "PRODUCTIVE_GRAPH"
+    },
+    {
+      "declaration": "LocalStar.Rootless.r186History_energy",
+      "module": "Rootless_Global.G716HaarResponseHistories",
+      "path": "Interfaces/LocalGlobalBridge/Rootless_Global/G716HaarResponseHistories.lean",
+      "line": 49,
+      "source_sha256": "7b3518026c6fc8ecbc2c87b84cc3010c8104dda94c925dac7f1d37aac1671d5b",
+      "status": "PRODUCTIVE_GRAPH"
+    },
+    {
+      "declaration": "LocalStar.Rootless.r186History_pair",
+      "module": "Rootless_Global.G716HaarResponseHistories",
+      "path": "Interfaces/LocalGlobalBridge/Rootless_Global/G716HaarResponseHistories.lean",
+      "line": 38,
+      "source_sha256": "7b3518026c6fc8ecbc2c87b84cc3010c8104dda94c925dac7f1d37aac1671d5b",
+      "status": "PRODUCTIVE_GRAPH"
+    },
+    {
+      "declaration": "LocalStar.Rootless.r186History_star_left",
+      "module": "Rootless_Global.G716HaarResponseHistories",
+      "path": "Interfaces/LocalGlobalBridge/Rootless_Global/G716HaarResponseHistories.lean",
+      "line": 54,
+      "source_sha256": "7b3518026c6fc8ecbc2c87b84cc3010c8104dda94c925dac7f1d37aac1671d5b",
+      "status": "PRODUCTIVE_GRAPH"
+    },
+    {
+      "declaration": "LocalStar.Rootless.r186History_state_covariance",
+      "module": "Rootless_Global.G717HaarRegionalDynamics",
+      "path": "Interfaces/LocalGlobalBridge/Rootless_Global/G717HaarRegionalDynamics.lean",
+      "line": 69,
+      "source_sha256": "4743978d5256548df3b5decdd6edfb4e9be7764666d304e10d77bc313c3fe92a",
+      "status": "PRODUCTIVE_GRAPH"
+    },
+    {
+      "declaration": "LocalStar.Rootless.r240_mode_coord_unit",
+      "module": "RESEARCH_R240_ROTATION_ORDERS.R240_ModeTransfer",
+      "path": "PHASE_II/RESEARCH_R240_ROTATION_ORDERS/R240_ModeTransfer.lean",
+      "line": 29,
+      "source_sha256": "89609b6edb4afbedaf4add650817f09f5497457153f0d907ff56e45ba1a8cb09",
+      "status": "PRODUCTIVE_GRAPH"
+    },
+    {
+      "declaration": "LocalStar.Rootless.r240_mode_iterate",
+      "module": "RESEARCH_R240_ROTATION_ORDERS.R240_ModeTransfer",
+      "path": "PHASE_II/RESEARCH_R240_ROTATION_ORDERS/R240_ModeTransfer.lean",
+      "line": 97,
+      "source_sha256": "89609b6edb4afbedaf4add650817f09f5497457153f0d907ff56e45ba1a8cb09",
+      "status": "PRODUCTIVE_GRAPH"
+    },
+    {
+      "declaration": "LocalStar.Rootless.r240_mode_step_U_pair",
+      "module": "RESEARCH_R240_ROTATION_ORDERS.R240_ModeTransfer",
+      "path": "PHASE_II/RESEARCH_R240_ROTATION_ORDERS/R240_ModeTransfer.lean",
+      "line": 36,
+      "source_sha256": "89609b6edb4afbedaf4add650817f09f5497457153f0d907ff56e45ba1a8cb09",
+      "status": "PRODUCTIVE_GRAPH"
+    },
+    {
+      "declaration": "LocalStar.Rootless.r240_mode_step_Z_pair",
+      "module": "RESEARCH_R240_ROTATION_ORDERS.R240_ModeTransfer",
+      "path": "PHASE_II/RESEARCH_R240_ROTATION_ORDERS/R240_ModeTransfer.lean",
+      "line": 47,
+      "source_sha256": "89609b6edb4afbedaf4add650817f09f5497457153f0d907ff56e45ba1a8cb09",
+      "status": "PRODUCTIVE_GRAPH"
+    },
+    {
+      "declaration": "LocalStar.Rootless.r240_power_one",
+      "module": "RESEARCH_R240_ROTATION_ORDERS.R240_RotationOrders",
+      "path": "PHASE_II/RESEARCH_R240_ROTATION_ORDERS/R240_RotationOrders.lean",
+      "line": 43,
+      "source_sha256": "0a30c18920bfbf3cb0a4fe62fb6fe8588eb99516cd0908dd66d681589a267889",
+      "status": "PRODUCTIVE_GRAPH"
+    },
+    {
+      "declaration": "LocalStar.Rootless.r240_power_succ",
+      "module": "RESEARCH_R240_ROTATION_ORDERS.R240_RotationOrders",
+      "path": "PHASE_II/RESEARCH_R240_ROTATION_ORDERS/R240_RotationOrders.lean",
+      "line": 40,
+      "source_sha256": "0a30c18920bfbf3cb0a4fe62fb6fe8588eb99516cd0908dd66d681589a267889",
+      "status": "PRODUCTIVE_GRAPH"
+    },
+    {
+      "declaration": "LocalStar.Rootless.r240_rational_normalizer",
+      "module": "RESEARCH_R240_ROTATION_ORDERS.R240_ConcretePairs",
+      "path": "PHASE_II/RESEARCH_R240_ROTATION_ORDERS/R240_ConcretePairs.lean",
+      "line": 63,
+      "source_sha256": "baa65e364c89ddafe0ad3c86444a6d3d07d6cbf331fd3abf2b3ce823d407ce90",
+      "status": "PRODUCTIVE_GRAPH"
+    },
+    {
+      "declaration": "LocalStar.Rootless.r240_trace_recurrence",
+      "module": "RESEARCH_R240_ROTATION_ORDERS.R240_RotationOrders",
+      "path": "PHASE_II/RESEARCH_R240_ROTATION_ORDERS/R240_RotationOrders.lean",
+      "line": 46,
+      "source_sha256": "0a30c18920bfbf3cb0a4fe62fb6fe8588eb99516cd0908dd66d681589a267889",
+      "status": "PRODUCTIVE_GRAPH"
+    },
+    {
+      "declaration": "LocalStar.Rootless.r248CEnergy",
+      "module": "RESEARCH_R248_GENERAL_ARITY.R248C_FormTailLift",
+      "path": "PHASE_II/RESEARCH_R248_GENERAL_ARITY/R248C_FormTailLift.lean",
+      "line": 1204,
+      "source_sha256": "81947bec2351b4452d97306e2f109a5a8901eab28d57737dd0875ddf71b0074a",
+      "status": "PRODUCTIVE_GRAPH"
+    },
+    {
+      "declaration": "LocalStar.Rootless.r249C_lambda_closed",
+      "module": "RESEARCH_R249_GENERAL_BLOCKS.R249C_PathProjectors",
+      "path": "PHASE_II/RESEARCH_R249_GENERAL_BLOCKS/R249C_PathProjectors.lean",
+      "line": 195,
+      "source_sha256": "bbaa002a839f60ede5adcf39da587ff5bd4205294b6e7bf1940b4dbb65e02c73",
+      "status": "PRODUCTIVE_GRAPH"
+    },
+    {
+      "declaration": "LocalStar.Rootless.r249C_lambda_diag",
+      "module": "RESEARCH_R249_GENERAL_BLOCKS.R249C_PathProjectors",
+      "path": "PHASE_II/RESEARCH_R249_GENERAL_BLOCKS/R249C_PathProjectors.lean",
+      "line": 184,
+      "source_sha256": "bbaa002a839f60ede5adcf39da587ff5bd4205294b6e7bf1940b4dbb65e02c73",
+      "status": "PRODUCTIVE_GRAPH"
+    },
+    {
+      "declaration": "LocalStar.Rootless.r249C_lambda_lt_one",
+      "module": "RESEARCH_R249_GENERAL_BLOCKS.R249C_PathProjectors",
+      "path": "PHASE_II/RESEARCH_R249_GENERAL_BLOCKS/R249C_PathProjectors.lean",
+      "line": 176,
+      "source_sha256": "bbaa002a839f60ede5adcf39da587ff5bd4205294b6e7bf1940b4dbb65e02c73",
+      "status": "PRODUCTIVE_GRAPH"
+    },
+    {
+      "declaration": "LocalStar.Rootless.r249C_lambda_pos",
+      "module": "RESEARCH_R249_GENERAL_BLOCKS.R249C_PathProjectors",
+      "path": "PHASE_II/RESEARCH_R249_GENERAL_BLOCKS/R249C_PathProjectors.lean",
+      "line": 171,
+      "source_sha256": "bbaa002a839f60ede5adcf39da587ff5bd4205294b6e7bf1940b4dbb65e02c73",
+      "status": "PRODUCTIVE_GRAPH"
+    },
+    {
+      "declaration": "LocalStar.Rootless.r249C_path_decomposition",
+      "module": "RESEARCH_R249_GENERAL_BLOCKS.R249C_PathProjectors",
+      "path": "PHASE_II/RESEARCH_R249_GENERAL_BLOCKS/R249C_PathProjectors.lean",
+      "line": 362,
+      "source_sha256": "bbaa002a839f60ede5adcf39da587ff5bd4205294b6e7bf1940b4dbb65e02c73",
+      "status": "PRODUCTIVE_GRAPH"
+    },
+    {
+      "declaration": "LocalStar.Rootless.r249C_path_spectral",
+      "module": "RESEARCH_R249_GENERAL_BLOCKS.R249C_PathProjectors",
+      "path": "PHASE_II/RESEARCH_R249_GENERAL_BLOCKS/R249C_PathProjectors.lean",
+      "line": 415,
+      "source_sha256": "bbaa002a839f60ede5adcf39da587ff5bd4205294b6e7bf1940b4dbb65e02c73",
+      "status": "PRODUCTIVE_GRAPH"
+    },
+    {
+      "declaration": "LocalStar.Rootless.r249NormSq",
+      "module": "RESEARCH_R249_GENERAL_BLOCKS.R249_AncestorSpectrum",
+      "path": "PHASE_II/RESEARCH_R249_GENERAL_BLOCKS/R249_AncestorSpectrum.lean",
+      "line": 40,
+      "source_sha256": "f90edce287aa7e74bcf69b0ee1b1b40f921d5fe8ed05e5cbedbb09a7fe91149b",
+      "status": "PRODUCTIVE_GRAPH"
+    },
+    {
+      "declaration": "LocalStar.Rootless.r249_eta_angleMode",
+      "module": "RESEARCH_R249_GENERAL_BLOCKS.R249_AncestorSpectrum",
+      "path": "PHASE_II/RESEARCH_R249_GENERAL_BLOCKS/R249_AncestorSpectrum.lean",
+      "line": 115,
+      "source_sha256": "f90edce287aa7e74bcf69b0ee1b1b40f921d5fe8ed05e5cbedbb09a7fe91149b",
+      "status": "PRODUCTIVE_GRAPH"
+    },
+    {
+      "declaration": "LocalStar.Rootless.r249_eta_norm",
+      "module": "RESEARCH_R249_GENERAL_BLOCKS.R249_AncestorSpectrum",
+      "path": "PHASE_II/RESEARCH_R249_GENERAL_BLOCKS/R249_AncestorSpectrum.lean",
+      "line": 46,
+      "source_sha256": "f90edce287aa7e74bcf69b0ee1b1b40f921d5fe8ed05e5cbedbb09a7fe91149b",
+      "status": "PRODUCTIVE_GRAPH"
+    },
+    {
+      "declaration": "LocalStar.Rootless.r250_lambda_lt_inv",
+      "module": "RESEARCH_R250_PERIOD_CLASSIFICATION.R250_PeriodArithmetic",
+      "path": "PHASE_II/RESEARCH_R250_PERIOD_CLASSIFICATION/R250_PeriodArithmetic.lean",
+      "line": 86,
+      "source_sha256": "9140dd39264eefd68250042f591da90fce38f25bc10a812a3cd159d610b4dd80",
+      "status": "PRODUCTIVE_GRAPH"
+    },
+    {
+      "declaration": "LocalStar.Rootless.r251_commute_iff_not_cross",
+      "module": "RESEARCH_R251_GEOMETRIC_CLASSIFICATION.R251_SectorPeriods",
+      "path": "PHASE_II/RESEARCH_R251_GEOMETRIC_CLASSIFICATION/R251_SectorPeriods.lean",
+      "line": 220,
+      "source_sha256": "3f4c6ad87d70e963062d72e932635a17b7ea664619aeefbdc74e9f25635a583f",
+      "status": "PRODUCTIVE_GRAPH"
+    },
+    {
+      "declaration": "LocalStar.Rootless.r251_sector_cases",
+      "module": "RESEARCH_R251_GEOMETRIC_CLASSIFICATION.R251_SectorGeometry",
+      "path": "PHASE_II/RESEARCH_R251_GEOMETRIC_CLASSIFICATION/R251_SectorGeometry.lean",
+      "line": 153,
+      "source_sha256": "0eed9c06e62efd757a9bc29c65609b70a83ee61a30dd1adefa6bf15d80df71f5",
+      "status": "PRODUCTIVE_GRAPH"
+    },
+    {
+      "declaration": "LocalStar.Rootless.r251_square_iff_not_cross",
+      "module": "RESEARCH_R251_GEOMETRIC_CLASSIFICATION.R251_SectorPeriods",
+      "path": "PHASE_II/RESEARCH_R251_GEOMETRIC_CLASSIFICATION/R251_SectorPeriods.lean",
+      "line": 100,
+      "source_sha256": "3f4c6ad87d70e963062d72e932635a17b7ea664619aeefbdc74e9f25635a583f",
+      "status": "PRODUCTIVE_GRAPH"
+    },
+    {
+      "declaration": "LocalStar.Rootless.r85D_energyNorm_square",
+      "module": "ConsolidatedR85.HaarEnergyNorm",
+      "path": "Interfaces/LocalGlobalBridge/ConsolidatedR85/HaarEnergyNorm.lean",
+      "line": 63,
+      "source_sha256": "30eda136ab6c2c30c630232151702a1f3122d09903caabec17d70e312e08ad0a",
+      "status": "PRODUCTIVE_GRAPH"
+    },
+    {
+      "declaration": "LocalStar.Rootless.r85D_energyNorm_triangle",
+      "module": "ConsolidatedR85.HaarEnergyNorm",
+      "path": "Interfaces/LocalGlobalBridge/ConsolidatedR85/HaarEnergyNorm.lean",
+      "line": 130,
+      "source_sha256": "30eda136ab6c2c30c630232151702a1f3122d09903caabec17d70e312e08ad0a",
+      "status": "PRODUCTIVE_GRAPH"
+    },
+    {
+      "declaration": "LocalStar.Rootless.r86C_haarDist_zero_iff",
+      "module": "ConsolidatedR87.MetricComplexRoot",
+      "path": "Interfaces/LocalGlobalBridge/ConsolidatedR87/MetricComplexRoot.lean",
+      "line": 27,
+      "source_sha256": "e03231e86f45db3bb8508bd057b7fa72fb775347b31fb67ab1e6ae4d2636b20a",
+      "status": "PRODUCTIVE_GRAPH"
+    },
+    {
+      "declaration": "LocalStar.Rootless.r87C_haarDist_triangle",
+      "module": "ConsolidatedR87.MetricComplexRoot",
+      "path": "Interfaces/LocalGlobalBridge/ConsolidatedR87/MetricComplexRoot.lean",
+      "line": 168,
+      "source_sha256": "e03231e86f45db3bb8508bd057b7fa72fb775347b31fb67ab1e6ae4d2636b20a",
+      "status": "PRODUCTIVE_GRAPH"
+    },
+    {
+      "declaration": "LocalStar.Rootless.p3cz_rotation_imag_recurrence",
+      "module": "Phase3_0102.AngleContinuant",
+      "path": "PHASE_III/Phase3_0102/AngleContinuant.lean",
+      "line": 18,
+      "source_sha256": "5f408cec12e80f509f12286e0ff27269d1ab048ffbef0e43d69eeb1b799faab4",
+      "status": "ISOLATED_HOST_3.0102"
+    },
+    {
+      "declaration": "LocalStar.Rootless.p3cz_rotation_imag_continuant",
+      "module": "Phase3_0102.AngleContinuant",
+      "path": "PHASE_III/Phase3_0102/AngleContinuant.lean",
+      "line": 33,
+      "source_sha256": "5f408cec12e80f509f12286e0ff27269d1ab048ffbef0e43d69eeb1b799faab4",
+      "status": "ISOLATED_HOST_3.0102"
+    },
+    {
+      "declaration": "LocalStar.Rootless.p3cz_mode_imag_square",
+      "module": "Phase3_0102.AngleContinuant",
+      "path": "PHASE_III/Phase3_0102/AngleContinuant.lean",
+      "line": 61,
+      "source_sha256": "5f408cec12e80f509f12286e0ff27269d1ab048ffbef0e43d69eeb1b799faab4",
+      "status": "ISOLATED_HOST_3.0102"
+    },
+    {
+      "declaration": "LocalStar.Rootless.p3cz_rational_angle_leakage",
+      "module": "Phase3_0102.AngleContinuant",
+      "path": "PHASE_III/Phase3_0102/AngleContinuant.lean",
+      "line": 72,
+      "source_sha256": "5f408cec12e80f509f12286e0ff27269d1ab048ffbef0e43d69eeb1b799faab4",
+      "status": "ISOLATED_HOST_3.0102"
+    },
+    {
+      "declaration": "LocalStar.Rootless.p3cz_plane_project",
+      "module": "Phase3_0102.AngleIterationReadout",
+      "path": "PHASE_III/Phase3_0102/AngleIterationReadout.lean",
+      "line": 16,
+      "source_sha256": "72e4df46a0bd11978ca02b9589674977c19a640a77fdcf26b89c6cfd661e4445",
+      "status": "ISOLATED_HOST_3.0102"
+    },
+    {
+      "declaration": "LocalStar.Rootless.p3cz_plane_residual",
+      "module": "Phase3_0102.AngleIterationReadout",
+      "path": "PHASE_III/Phase3_0102/AngleIterationReadout.lean",
+      "line": 25,
+      "source_sha256": "72e4df46a0bd11978ca02b9589674977c19a640a77fdcf26b89c6cfd661e4445",
+      "status": "ISOLATED_HOST_3.0102"
+    },
+    {
+      "declaration": "LocalStar.Rootless.p3cz_plane_residual_energy",
+      "module": "Phase3_0102.AngleIterationReadout",
+      "path": "PHASE_III/Phase3_0102/AngleIterationReadout.lean",
+      "line": 37,
+      "source_sha256": "72e4df46a0bd11978ca02b9589674977c19a640a77fdcf26b89c6cfd661e4445",
+      "status": "ISOLATED_HOST_3.0102"
+    },
+    {
+      "declaration": "LocalStar.Rootless.p3cz_plane_unit_coordinate",
+      "module": "Phase3_0102.AngleIterationReadout",
+      "path": "PHASE_III/Phase3_0102/AngleIterationReadout.lean",
+      "line": 43,
+      "source_sha256": "72e4df46a0bd11978ca02b9589674977c19a640a77fdcf26b89c6cfd661e4445",
+      "status": "ISOLATED_HOST_3.0102"
+    },
+    {
+      "declaration": "LocalStar.Rootless.p3cz_iterate_angle_plane",
+      "module": "Phase3_0102.AngleIterationReadout",
+      "path": "PHASE_III/Phase3_0102/AngleIterationReadout.lean",
+      "line": 48,
+      "source_sha256": "72e4df46a0bd11978ca02b9589674977c19a640a77fdcf26b89c6cfd661e4445",
+      "status": "ISOLATED_HOST_3.0102"
+    },
+    {
+      "declaration": "LocalStar.Rootless.p3cz_iterate_angle_leakage",
+      "module": "Phase3_0102.AngleIterationReadout",
+      "path": "PHASE_III/Phase3_0102/AngleIterationReadout.lean",
+      "line": 59,
+      "source_sha256": "72e4df46a0bd11978ca02b9589674977c19a640a77fdcf26b89c6cfd661e4445",
+      "status": "ISOLATED_HOST_3.0102"
+    },
+    {
+      "declaration": "LocalStar.Rootless.p3cz_cross_arity_strict",
+      "module": "Phase3_0102.FixedArityDynamics",
+      "path": "PHASE_III/Phase3_0102/FixedArityDynamics.lean",
+      "line": 8,
+      "source_sha256": "3bdf3163d365450ef1b344263239f7eafd71850a07b98fe7e7f4c49c4a53effc",
+      "status": "ISOLATED_HOST_3.0102"
+    },
+    {
+      "declaration": "LocalStar.Rootless.p3cz_same_arity_not_cross",
+      "module": "Phase3_0102.FixedArityDynamics",
+      "path": "PHASE_III/Phase3_0102/FixedArityDynamics.lean",
+      "line": 15,
+      "source_sha256": "3bdf3163d365450ef1b344263239f7eafd71850a07b98fe7e7f4c49c4a53effc",
+      "status": "ISOLATED_HOST_3.0102"
+    },
+    {
+      "declaration": "LocalStar.Rootless.p3cz_same_arity_period_two",
+      "module": "Phase3_0102.FixedArityDynamics",
+      "path": "PHASE_III/Phase3_0102/FixedArityDynamics.lean",
+      "line": 26,
+      "source_sha256": "3bdf3163d365450ef1b344263239f7eafd71850a07b98fe7e7f4c49c4a53effc",
+      "status": "ISOLATED_HOST_3.0102"
+    },
+    {
+      "declaration": "LocalStar.Rootless.p3cz_same_arity_commute",
+      "module": "Phase3_0102.FixedArityDynamics",
+      "path": "PHASE_III/Phase3_0102/FixedArityDynamics.lean",
+      "line": 36,
+      "source_sha256": "3bdf3163d365450ef1b344263239f7eafd71850a07b98fe7e7f4c49c4a53effc",
+      "status": "ISOLATED_HOST_3.0102"
+    },
+    {
+      "declaration": "LocalStar.Rootless.p3czArityRegion",
+      "module": "Phase3_0102.FixedArityDynamics",
+      "path": "PHASE_III/Phase3_0102/FixedArityDynamics.lean",
+      "line": 41,
+      "source_sha256": "3bdf3163d365450ef1b344263239f7eafd71850a07b98fe7e7f4c49c4a53effc",
+      "status": "ISOLATED_HOST_3.0102"
+    },
+    {
+      "declaration": "LocalStar.Rootless.p3cz_arity_expr_sector_commute",
+      "module": "Phase3_0102.FixedArityDynamics",
+      "path": "PHASE_III/Phase3_0102/FixedArityDynamics.lean",
+      "line": 43,
+      "source_sha256": "3bdf3163d365450ef1b344263239f7eafd71850a07b98fe7e7f4c49c4a53effc",
+      "status": "ISOLATED_HOST_3.0102"
+    },
+    {
+      "declaration": "LocalStar.Rootless.p3cz_arity_expr_commute",
+      "module": "Phase3_0102.FixedArityDynamics",
+      "path": "PHASE_III/Phase3_0102/FixedArityDynamics.lean",
+      "line": 62,
+      "source_sha256": "3bdf3163d365450ef1b344263239f7eafd71850a07b98fe7e7f4c49c4a53effc",
+      "status": "ISOLATED_HOST_3.0102"
+    },
+    {
+      "declaration": "LocalStar.Rootless.p3cz_arity_history_preserves_sector",
+      "module": "Phase3_0102.FixedArityDynamics",
+      "path": "PHASE_III/Phase3_0102/FixedArityDynamics.lean",
+      "line": 82,
+      "source_sha256": "3bdf3163d365450ef1b344263239f7eafd71850a07b98fe7e7f4c49c4a53effc",
+      "status": "ISOLATED_HOST_3.0102"
+    },
+    {
+      "declaration": "LocalStar.Rootless.p3cz_arity_history_fixed_range",
+      "module": "Phase3_0102.FixedArityDynamics",
+      "path": "PHASE_III/Phase3_0102/FixedArityDynamics.lean",
+      "line": 89,
+      "source_sha256": "3bdf3163d365450ef1b344263239f7eafd71850a07b98fe7e7f4c49c4a53effc",
+      "status": "ISOLATED_HOST_3.0102"
+    },
+    {
+      "declaration": "LocalStar.Rootless.p3cz_binary_region_expr_commute",
+      "module": "Phase3_0102.FixedArityDynamics",
+      "path": "PHASE_III/Phase3_0102/FixedArityDynamics.lean",
+      "line": 95,
+      "source_sha256": "3bdf3163d365450ef1b344263239f7eafd71850a07b98fe7e7f4c49c4a53effc",
+      "status": "ISOLATED_HOST_3.0102"
+    },
+    {
+      "declaration": "LocalStar.Rootless.p3cz_binary_region_algebra_commute",
+      "module": "Phase3_0102.FixedArityDynamics",
+      "path": "PHASE_III/Phase3_0102/FixedArityDynamics.lean",
+      "line": 107,
+      "source_sha256": "3bdf3163d365450ef1b344263239f7eafd71850a07b98fe7e7f4c49c4a53effc",
+      "status": "ISOLATED_HOST_3.0102"
+    },
+    {
+      "declaration": "LocalStar.Rootless.p3czRepeatStep",
+      "module": "Phase3_0102.MonitoredAngleIteration",
+      "path": "PHASE_III/Phase3_0102/MonitoredAngleIteration.lean",
+      "line": 7,
+      "source_sha256": "148d22d4bc43fac1fd06f9846c928e313561b5add0b08ee915108d7c01010929",
+      "status": "ISOLATED_HOST_3.0102"
+    },
+    {
+      "declaration": "LocalStar.Rootless.p3czScalarPower",
+      "module": "Phase3_0102.MonitoredAngleIteration",
+      "path": "PHASE_III/Phase3_0102/MonitoredAngleIteration.lean",
+      "line": 11,
+      "source_sha256": "148d22d4bc43fac1fd06f9846c928e313561b5add0b08ee915108d7c01010929",
+      "status": "ISOLATED_HOST_3.0102"
+    },
+    {
+      "declaration": "LocalStar.Rootless.p3cz_monitored_angle_power",
+      "module": "Phase3_0102.MonitoredAngleIteration",
+      "path": "PHASE_III/Phase3_0102/MonitoredAngleIteration.lean",
+      "line": 21,
+      "source_sha256": "148d22d4bc43fac1fd06f9846c928e313561b5add0b08ee915108d7c01010929",
+      "status": "ISOLATED_HOST_3.0102"
+    },
+    {
+      "declaration": "LocalStar.Rootless.p3cz_monitored_angle_energy",
+      "module": "Phase3_0102.MonitoredAngleIteration",
+      "path": "PHASE_III/Phase3_0102/MonitoredAngleIteration.lean",
+      "line": 41,
+      "source_sha256": "148d22d4bc43fac1fd06f9846c928e313561b5add0b08ee915108d7c01010929",
+      "status": "ISOLATED_HOST_3.0102"
+    },
+    {
+      "declaration": "LocalStar.Rootless.p3cz_scalar_power_square",
+      "module": "Phase3_0102.MonitoredAngleIteration",
+      "path": "PHASE_III/Phase3_0102/MonitoredAngleIteration.lean",
+      "line": 47,
+      "source_sha256": "148d22d4bc43fac1fd06f9846c928e313561b5add0b08ee915108d7c01010929",
+      "status": "ISOLATED_HOST_3.0102"
+    },
+    {
+      "declaration": "LocalStar.Rootless.p3cz_monitored_angle_geometric_energy",
+      "module": "Phase3_0102.MonitoredAngleIteration",
+      "path": "PHASE_III/Phase3_0102/MonitoredAngleIteration.lean",
+      "line": 65,
+      "source_sha256": "148d22d4bc43fac1fd06f9846c928e313561b5add0b08ee915108d7c01010929",
+      "status": "ISOLATED_HOST_3.0102"
+    },
+    {
+      "declaration": "LocalStar.Rootless.p3daBinaryChild",
+      "module": "Phase3_0103.BinaryBlockReadout",
+      "path": "PHASE_III/Phase3_0103/BinaryBlockReadout.lean",
+      "line": 21,
+      "source_sha256": "ec4a8637e06226ac003ff38e427a6a58259565ad9f4162a3944e732a2e369443",
+      "status": "STATIC_CANDIDATE_3.0103"
+    },
+    {
+      "declaration": "LocalStar.Rootless.p3daBinaryMode",
+      "module": "Phase3_0103.BinaryBlockReadout",
+      "path": "PHASE_III/Phase3_0103/BinaryBlockReadout.lean",
+      "line": 23,
+      "source_sha256": "ec4a8637e06226ac003ff38e427a6a58259565ad9f4162a3944e732a2e369443",
+      "status": "STATIC_CANDIDATE_3.0103"
+    },
+    {
+      "declaration": "LocalStar.Rootless.p3da_binary_mode_unit",
+      "module": "Phase3_0103.BinaryBlockReadout",
+      "path": "PHASE_III/Phase3_0103/BinaryBlockReadout.lean",
+      "line": 25,
+      "source_sha256": "ec4a8637e06226ac003ff38e427a6a58259565ad9f4162a3944e732a2e369443",
+      "status": "STATIC_CANDIDATE_3.0103"
+    },
+    {
+      "declaration": "LocalStar.Rootless.p3da_binary_mode_fixed",
+      "module": "Phase3_0103.BinaryBlockReadout",
+      "path": "PHASE_III/Phase3_0103/BinaryBlockReadout.lean",
+      "line": 28,
+      "source_sha256": "ec4a8637e06226ac003ff38e427a6a58259565ad9f4162a3944e732a2e369443",
+      "status": "STATIC_CANDIDATE_3.0103"
+    },
+    {
+      "declaration": "LocalStar.Rootless.p3da_binary_mode_orth",
+      "module": "Phase3_0103.BinaryBlockReadout",
+      "path": "PHASE_III/Phase3_0103/BinaryBlockReadout.lean",
+      "line": 31,
+      "source_sha256": "ec4a8637e06226ac003ff38e427a6a58259565ad9f4162a3944e732a2e369443",
+      "status": "STATIC_CANDIDATE_3.0103"
+    },
+    {
+      "declaration": "LocalStar.Rootless.p3da_binary_block_line",
+      "module": "Phase3_0103.BinaryBlockReadout",
+      "path": "PHASE_III/Phase3_0103/BinaryBlockReadout.lean",
+      "line": 34,
+      "source_sha256": "ec4a8637e06226ac003ff38e427a6a58259565ad9f4162a3944e732a2e369443",
+      "status": "STATIC_CANDIDATE_3.0103"
+    },
+    {
+      "declaration": "LocalStar.Rootless.p3da_binary_modes_total",
+      "module": "Phase3_0103.BinaryBlockReadout",
+      "path": "PHASE_III/Phase3_0103/BinaryBlockReadout.lean",
+      "line": 60,
+      "source_sha256": "ec4a8637e06226ac003ff38e427a6a58259565ad9f4162a3944e732a2e369443",
+      "status": "STATIC_CANDIDATE_3.0103"
+    },
+    {
+      "declaration": "LocalStar.Rootless.p3da_equal_arity_ancestor_block_zero",
+      "module": "Phase3_0103.BinaryBlockReadout",
+      "path": "PHASE_III/Phase3_0103/BinaryBlockReadout.lean",
+      "line": 67,
+      "source_sha256": "ec4a8637e06226ac003ff38e427a6a58259565ad9f4162a3944e732a2e369443",
+      "status": "STATIC_CANDIDATE_3.0103"
+    },
+    {
+      "declaration": "LocalStar.Rootless.p3da_binary_project_below",
+      "module": "Phase3_0103.BinaryBlockReadout",
+      "path": "PHASE_III/Phase3_0103/BinaryBlockReadout.lean",
+      "line": 77,
+      "source_sha256": "ec4a8637e06226ac003ff38e427a6a58259565ad9f4162a3944e732a2e369443",
+      "status": "STATIC_CANDIDATE_3.0103"
+    },
+    {
+      "declaration": "LocalStar.Rootless.p3da_binary_project_above",
+      "module": "Phase3_0103.BinaryBlockReadout",
+      "path": "PHASE_III/Phase3_0103/BinaryBlockReadout.lean",
+      "line": 80,
+      "source_sha256": "ec4a8637e06226ac003ff38e427a6a58259565ad9f4162a3944e732a2e369443",
+      "status": "STATIC_CANDIDATE_3.0103"
+    },
+    {
+      "declaration": "LocalStar.Rootless.p3da_binary_project_disjoint",
+      "module": "Phase3_0103.BinaryBlockReadout",
+      "path": "PHASE_III/Phase3_0103/BinaryBlockReadout.lean",
+      "line": 84,
+      "source_sha256": "ec4a8637e06226ac003ff38e427a6a58259565ad9f4162a3944e732a2e369443",
+      "status": "STATIC_CANDIDATE_3.0103"
+    },
+    {
+      "declaration": "LocalStar.Rootless.p3da_algebra_difference",
+      "module": "Phase3_0103.HistoryRobustness",
+      "path": "PHASE_III/Phase3_0103/HistoryRobustness.lean",
+      "line": 28,
+      "source_sha256": "644d2e92f7a87ddb3853924160ad63f4732cc966d421b5bcc0d15b1b8b66768c",
+      "status": "STATIC_CANDIDATE_3.0103"
+    },
+    {
+      "declaration": "LocalStar.Rootless.p3da_history_dist",
+      "module": "Phase3_0103.HistoryRobustness",
+      "path": "PHASE_III/Phase3_0103/HistoryRobustness.lean",
+      "line": 34,
+      "source_sha256": "644d2e92f7a87ddb3853924160ad63f4732cc966d421b5bcc0d15b1b8b66768c",
+      "status": "STATIC_CANDIDATE_3.0103"
+    },
+    {
+      "declaration": "LocalStar.Rootless.p3da_residual_energy_le",
+      "module": "Phase3_0103.HistoryRobustness",
+      "path": "PHASE_III/Phase3_0103/HistoryRobustness.lean",
+      "line": 42,
+      "source_sha256": "644d2e92f7a87ddb3853924160ad63f4732cc966d421b5bcc0d15b1b8b66768c",
+      "status": "STATIC_CANDIDATE_3.0103"
+    },
+    {
+      "declaration": "LocalStar.Rootless.p3da_residual_norm_le",
+      "module": "Phase3_0103.HistoryRobustness",
+      "path": "PHASE_III/Phase3_0103/HistoryRobustness.lean",
+      "line": 47,
+      "source_sha256": "644d2e92f7a87ddb3853924160ad63f4732cc966d421b5bcc0d15b1b8b66768c",
+      "status": "STATIC_CANDIDATE_3.0103"
+    },
+    {
+      "declaration": "LocalStar.Rootless.p3da_residual_dist_le",
+      "module": "Phase3_0103.HistoryRobustness",
+      "path": "PHASE_III/Phase3_0103/HistoryRobustness.lean",
+      "line": 51,
+      "source_sha256": "644d2e92f7a87ddb3853924160ad63f4732cc966d421b5bcc0d15b1b8b66768c",
+      "status": "STATIC_CANDIDATE_3.0103"
+    },
+    {
+      "declaration": "LocalStar.Rootless.p3da_history_residual_dist_le",
+      "module": "Phase3_0103.HistoryRobustness",
+      "path": "PHASE_III/Phase3_0103/HistoryRobustness.lean",
+      "line": 56,
+      "source_sha256": "644d2e92f7a87ddb3853924160ad63f4732cc966d421b5bcc0d15b1b8b66768c",
+      "status": "STATIC_CANDIDATE_3.0103"
+    },
+    {
+      "declaration": "LocalStar.Rootless.p3da_norm_transfer",
+      "module": "Phase3_0103.HistoryRobustness",
+      "path": "PHASE_III/Phase3_0103/HistoryRobustness.lean",
+      "line": 61,
+      "source_sha256": "644d2e92f7a87ddb3853924160ad63f4732cc966d421b5bcc0d15b1b8b66768c",
+      "status": "STATIC_CANDIDATE_3.0103"
+    },
+    {
+      "declaration": "LocalStar.Rootless.p3da_history_robust",
+      "module": "Phase3_0103.HistoryRobustness",
+      "path": "PHASE_III/Phase3_0103/HistoryRobustness.lean",
+      "line": 66,
+      "source_sha256": "644d2e92f7a87ddb3853924160ad63f4732cc966d421b5bcc0d15b1b8b66768c",
+      "status": "STATIC_CANDIDATE_3.0103"
+    },
+    {
+      "declaration": "LocalStar.Rootless.p3da_repeat_iterate",
+      "module": "Phase3_0103.HistoryRobustness",
+      "path": "PHASE_III/Phase3_0103/HistoryRobustness.lean",
+      "line": 75,
+      "source_sha256": "644d2e92f7a87ddb3853924160ad63f4732cc966d421b5bcc0d15b1b8b66768c",
+      "status": "STATIC_CANDIDATE_3.0103"
+    },
+    {
+      "declaration": "LocalStar.Rootless.p3da_iterate_robust",
+      "module": "Phase3_0103.HistoryRobustness",
+      "path": "PHASE_III/Phase3_0103/HistoryRobustness.lean",
+      "line": 85,
+      "source_sha256": "644d2e92f7a87ddb3853924160ad63f4732cc966d421b5bcc0d15b1b8b66768c",
+      "status": "STATIC_CANDIDATE_3.0103"
+    },
+    {
+      "declaration": "LocalStar.Rootless.p3daGram",
+      "module": "Phase3_0103.MonitoredEffects",
+      "path": "PHASE_III/Phase3_0103/MonitoredEffects.lean",
+      "line": 23,
+      "source_sha256": "93894daea25bdc7c40930f05cd1db4ec454980d61c8ef6ec10298a4bae3a76ab",
+      "status": "STATIC_CANDIDATE_3.0103"
+    },
+    {
+      "declaration": "LocalStar.Rootless.p3daKeep",
+      "module": "Phase3_0103.MonitoredEffects",
+      "path": "PHASE_III/Phase3_0103/MonitoredEffects.lean",
+      "line": 25,
+      "source_sha256": "93894daea25bdc7c40930f05cd1db4ec454980d61c8ef6ec10298a4bae3a76ab",
+      "status": "STATIC_CANDIDATE_3.0103"
+    },
+    {
+      "declaration": "LocalStar.Rootless.p3daExit",
+      "module": "Phase3_0103.MonitoredEffects",
+      "path": "PHASE_III/Phase3_0103/MonitoredEffects.lean",
+      "line": 28,
+      "source_sha256": "93894daea25bdc7c40930f05cd1db4ec454980d61c8ef6ec10298a4bae3a76ab",
+      "status": "STATIC_CANDIDATE_3.0103"
+    },
+    {
+      "declaration": "LocalStar.Rootless.p3da_keep_eval",
+      "module": "Phase3_0103.MonitoredEffects",
+      "path": "PHASE_III/Phase3_0103/MonitoredEffects.lean",
+      "line": 31,
+      "source_sha256": "93894daea25bdc7c40930f05cd1db4ec454980d61c8ef6ec10298a4bae3a76ab",
+      "status": "STATIC_CANDIDATE_3.0103"
+    },
+    {
+      "declaration": "LocalStar.Rootless.p3da_exit_eval",
+      "module": "Phase3_0103.MonitoredEffects",
+      "path": "PHASE_III/Phase3_0103/MonitoredEffects.lean",
+      "line": 36,
+      "source_sha256": "93894daea25bdc7c40930f05cd1db4ec454980d61c8ef6ec10298a4bae3a76ab",
+      "status": "STATIC_CANDIDATE_3.0103"
+    },
+    {
+      "declaration": "LocalStar.Rootless.p3da_gram_pair",
+      "module": "Phase3_0103.MonitoredEffects",
+      "path": "PHASE_III/Phase3_0103/MonitoredEffects.lean",
+      "line": 41,
+      "source_sha256": "93894daea25bdc7c40930f05cd1db4ec454980d61c8ef6ec10298a4bae3a76ab",
+      "status": "STATIC_CANDIDATE_3.0103"
+    },
+    {
+      "declaration": "LocalStar.Rootless.p3da_gram_read",
+      "module": "Phase3_0103.MonitoredEffects",
+      "path": "PHASE_III/Phase3_0103/MonitoredEffects.lean",
+      "line": 45,
+      "source_sha256": "93894daea25bdc7c40930f05cd1db4ec454980d61c8ef6ec10298a4bae3a76ab",
+      "status": "STATIC_CANDIDATE_3.0103"
+    },
+    {
+      "declaration": "LocalStar.Rootless.p3da_gram_one",
+      "module": "Phase3_0103.MonitoredEffects",
+      "path": "PHASE_III/Phase3_0103/MonitoredEffects.lean",
+      "line": 49,
+      "source_sha256": "93894daea25bdc7c40930f05cd1db4ec454980d61c8ef6ec10298a4bae3a76ab",
+      "status": "STATIC_CANDIDATE_3.0103"
+    },
+    {
+      "declaration": "LocalStar.Rootless.p3da_gram_partition",
+      "module": "Phase3_0103.MonitoredEffects",
+      "path": "PHASE_III/Phase3_0103/MonitoredEffects.lean",
+      "line": 54,
+      "source_sha256": "93894daea25bdc7c40930f05cd1db4ec454980d61c8ef6ec10298a4bae3a76ab",
+      "status": "STATIC_CANDIDATE_3.0103"
+    },
+    {
+      "declaration": "LocalStar.Rootless.p3da_effect_complete",
+      "module": "Phase3_0103.MonitoredEffects",
+      "path": "PHASE_III/Phase3_0103/MonitoredEffects.lean",
+      "line": 68,
+      "source_sha256": "93894daea25bdc7c40930f05cd1db4ec454980d61c8ef6ec10298a4bae3a76ab",
+      "status": "STATIC_CANDIDATE_3.0103"
+    },
+    {
+      "declaration": "LocalStar.Rootless.p3daMonitoredOp",
+      "module": "Phase3_0103.MonitoredEffects",
+      "path": "PHASE_III/Phase3_0103/MonitoredEffects.lean",
+      "line": 74,
+      "source_sha256": "93894daea25bdc7c40930f05cd1db4ec454980d61c8ef6ec10298a4bae3a76ab",
+      "status": "STATIC_CANDIDATE_3.0103"
+    },
+    {
+      "declaration": "LocalStar.Rootless.p3daLossEffect",
+      "module": "Phase3_0103.MonitoredEffects",
+      "path": "PHASE_III/Phase3_0103/MonitoredEffects.lean",
+      "line": 78,
+      "source_sha256": "93894daea25bdc7c40930f05cd1db4ec454980d61c8ef6ec10298a4bae3a76ab",
+      "status": "STATIC_CANDIDATE_3.0103"
+    },
+    {
+      "declaration": "LocalStar.Rootless.p3da_monitor_complete",
+      "module": "Phase3_0103.MonitoredEffects",
+      "path": "PHASE_III/Phase3_0103/MonitoredEffects.lean",
+      "line": 82,
+      "source_sha256": "93894daea25bdc7c40930f05cd1db4ec454980d61c8ef6ec10298a4bae3a76ab",
+      "status": "STATIC_CANDIDATE_3.0103"
+    },
+    {
+      "declaration": "LocalStar.Rootless.p3da_monitor_state_read",
+      "module": "Phase3_0103.MonitoredEffects",
+      "path": "PHASE_III/Phase3_0103/MonitoredEffects.lean",
+      "line": 94,
+      "source_sha256": "93894daea25bdc7c40930f05cd1db4ec454980d61c8ef6ec10298a4bae3a76ab",
+      "status": "STATIC_CANDIDATE_3.0103"
+    },
+    {
+      "declaration": "LocalStar.Rootless.p3da_monitor_loss_read",
+      "module": "Phase3_0103.MonitoredEffects",
+      "path": "PHASE_III/Phase3_0103/MonitoredEffects.lean",
+      "line": 102,
+      "source_sha256": "93894daea25bdc7c40930f05cd1db4ec454980d61c8ef6ec10298a4bae3a76ab",
+      "status": "STATIC_CANDIDATE_3.0103"
+    },
+    {
+      "declaration": "LocalStar.Rootless.p3da_monitor_loss_nonneg",
+      "module": "Phase3_0103.MonitoredEffects",
+      "path": "PHASE_III/Phase3_0103/MonitoredEffects.lean",
+      "line": 112,
+      "source_sha256": "93894daea25bdc7c40930f05cd1db4ec454980d61c8ef6ec10298a4bae3a76ab",
+      "status": "STATIC_CANDIDATE_3.0103"
+    }
+  ],
+  "graph_sha256": "d5b4ee3bfdac663f718ae49dd45e4fc8b8de184b8828b79740859ef917f9f36a"
+}

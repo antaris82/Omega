@@ -1,0 +1,9 @@
+'LocalStar.Rootless.r221_signed_negPair_involutive' does not depend on any axioms
+'LocalStar.Rootless.r221_signed_split_minus_graph' does not depend on any axioms
+'LocalStar.Rootless.r221_signed_split_conjugates_complex' does not depend on any axioms
+'LocalStar.Rootless.r221_signed_complex_plus_to_minus' does not depend on any axioms
+'LocalStar.Rootless.r221_P55_complex_square' depends on axioms: [propext, Quot.sound]
+'LocalStar.Rootless.r221_P55_split_square' depends on axioms: [propext, Quot.sound]
+'LocalStar.Rootless.r221_P55_coordinates_injective' depends on axioms: [propext, Quot.sound]
+'LocalStar.Rootless.r221_P55_J_not_sector_commutant' depends on axioms: [propext, Quot.sound]
+'LocalStar.Rootless.r221_P55_J_generator_energy' depends on axioms: [propext, Quot.sound]

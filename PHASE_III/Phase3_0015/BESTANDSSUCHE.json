@@ -1,0 +1,1210 @@
+{
+  "kind": "LEXICAL_SOURCE_AND_REGISTERED_TYPE_SEARCH_NOT_KERNEL_CHECK",
+  "registry_sha256": "c5ebb44de41c1114430e029beb0b8d20d1235bef3b6aa18a19df6f5204f5c000",
+  "modules_scanned": 1696,
+  "terms": {
+    "prefix.*(commut|invar)": 52,
+    "polar.*(skew|complex)": 0,
+    "pair.*(orientation|matching)": 5,
+    "birth.*(successor|adjacent)": 1,
+    "residual.*rank": 7,
+    "det_pc_vol": 1
+  },
+  "hits": [
+    {
+      "module": "LocalStar.AlgebraicTreeDistance",
+      "source": "LocalStars/Response/LocalStar/AlgebraicTreeDistance.lean",
+      "line": 236,
+      "name": "globalR_iso_invariant",
+      "kind": "theorem",
+      "scope": "D",
+      "module_status": "kernelgeprueft",
+      "sha256": "8822696960c5594eb86a80ca9eb0330110e60b86ddf1fd57d755292730b66aad",
+      "registered_names": [
+        "LocalStar.PrefixPartial.globalR_iso_invariant"
+      ],
+      "registered_types": [
+        "∀ {b b' : TreeN} (φ : LocalStar.PrefixPartial.PIso b b') (u v : Word (Child b)),   LocalStar.FTree.globalR (ListOps.mapL (LocalStar.PrefixPartial.childMap φ) u)       (ListOps.mapL (LocalStar.PrefixPartial.childMap φ) v) =     LocalStar.FTree.globalR u v"
+      ],
+      "matched_terms": [
+        "prefix.*(commut|invar)"
+      ]
+    },
+    {
+      "module": "LocalStar.GenericPrefixComparison",
+      "source": "LocalStars/Prefixes/LocalStar/GenericPrefixComparison.lean",
+      "line": 298,
+      "name": "generic_arity_invariant",
+      "kind": "theorem",
+      "scope": "D",
+      "module_status": "kernelgeprueft",
+      "sha256": "305dba087e3000767c4db9356c1a34d213ecdc7b0f8a85397391efc09efe216f",
+      "registered_names": [
+        "LocalStar.GenericComparison.generic_arity_invariant"
+      ],
+      "registered_types": [
+        "∀ {b b' : TreeN} (f : LocalStar.PresentedOn.AlgIsoOn (Child b) (Child b')), b = b'"
+      ],
+      "matched_terms": [
+        "prefix.*(commut|invar)"
+      ]
+    },
+    {
+      "module": "LocalStar.GenericPrefixInvariance",
+      "source": "LocalStars/Prefixes/LocalStar/GenericPrefixInvariance.lean",
+      "line": 39,
+      "name": "AlgIsoOn",
+      "kind": "structure",
+      "scope": "D",
+      "module_status": "kernelgeprueft",
+      "sha256": "f77693822b5e3518e2a0249364767c284e40fc1d07aabbc796658226ad001003",
+      "registered_names": [],
+      "registered_types": [],
+      "matched_terms": [
+        "prefix.*(commut|invar)"
+      ]
+    },
+    {
+      "module": "LocalStar.GenericPrefixInvariance",
+      "source": "LocalStars/Prefixes/LocalStar/GenericPrefixInvariance.lean",
+      "line": 47,
+      "name": "AlphaEquiv",
+      "kind": "structure",
+      "scope": "D",
+      "module_status": "kernelgeprueft",
+      "sha256": "f77693822b5e3518e2a0249364767c284e40fc1d07aabbc796658226ad001003",
+      "registered_names": [],
+      "registered_types": [],
+      "matched_terms": [
+        "prefix.*(commut|invar)"
+      ]
+    },
+    {
+      "module": "LocalStar.GenericPrefixInvariance",
+      "source": "LocalStars/Prefixes/LocalStar/GenericPrefixInvariance.lean",
+      "line": 57,
+      "name": "toFun_injective",
+      "kind": "theorem",
+      "scope": "D",
+      "module_status": "kernelgeprueft",
+      "sha256": "f77693822b5e3518e2a0249364767c284e40fc1d07aabbc796658226ad001003",
+      "registered_names": [
+        "LocalStar.PresentedOn.AlgIsoOn.toFun_injective"
+      ],
+      "registered_types": [
+        "∀ {α β : Type} (f : LocalStar.PresentedOn.AlgIsoOn α β) {x y : LocalStar.PresentedOn α}, f.toFun x = f.toFun y → x = y"
+      ],
+      "matched_terms": [
+        "prefix.*(commut|invar)"
+      ]
+    },
+    {
+      "module": "LocalStar.GenericPrefixInvariance",
+      "source": "LocalStars/Prefixes/LocalStar/GenericPrefixInvariance.lean",
+      "line": 60,
+      "name": "invFun_mul",
+      "kind": "theorem",
+      "scope": "D",
+      "module_status": "kernelgeprueft",
+      "sha256": "f77693822b5e3518e2a0249364767c284e40fc1d07aabbc796658226ad001003",
+      "registered_names": [
+        "LocalStar.PresentedOn.AlgIsoOn.invFun_mul"
+      ],
+      "registered_types": [
+        "∀ {α β : Type} (f : LocalStar.PresentedOn.AlgIsoOn α β) (x y : LocalStar.PresentedOn β),   f.invFun (x.mulOn y) = (f.invFun x).mulOn (f.invFun y)"
+      ],
+      "matched_terms": [
+        "prefix.*(commut|invar)"
+      ]
+    },
+    {
+      "module": "LocalStar.GenericPrefixInvariance",
+      "source": "LocalStars/Prefixes/LocalStar/GenericPrefixInvariance.lean",
+      "line": 64,
+      "name": "symm",
+      "kind": "def",
+      "scope": "D",
+      "module_status": "kernelgeprueft",
+      "sha256": "f77693822b5e3518e2a0249364767c284e40fc1d07aabbc796658226ad001003",
+      "registered_names": [],
+      "registered_types": [],
+      "matched_terms": [
+        "prefix.*(commut|invar)"
+      ]
+    },
+    {
+      "module": "LocalStar.GenericPrefixInvariance",
+      "source": "LocalStars/Prefixes/LocalStar/GenericPrefixInvariance.lean",
+      "line": 67,
+      "name": "map_one",
+      "kind": "theorem",
+      "scope": "D",
+      "module_status": "kernelgeprueft",
+      "sha256": "f77693822b5e3518e2a0249364767c284e40fc1d07aabbc796658226ad001003",
+      "registered_names": [
+        "LocalStar.PresentedOn.AlgIsoOn.map_one"
+      ],
+      "registered_types": [
+        "∀ {α β : Type} (f : LocalStar.PresentedOn.AlgIsoOn α β),   f.toFun LocalStar.PresentedOn.oneOn = LocalStar.PresentedOn.oneOn"
+      ],
+      "matched_terms": [
+        "prefix.*(commut|invar)"
+      ]
+    },
+    {
+      "module": "LocalStar.GenericPrefixInvariance",
+      "source": "LocalStars/Prefixes/LocalStar/GenericPrefixInvariance.lean",
+      "line": 73,
+      "name": "map_zero",
+      "kind": "theorem",
+      "scope": "D",
+      "module_status": "kernelgeprueft",
+      "sha256": "f77693822b5e3518e2a0249364767c284e40fc1d07aabbc796658226ad001003",
+      "registered_names": [
+        "LocalStar.PresentedOn.AlgIsoOn.map_zero"
+      ],
+      "registered_types": [
+        "∀ {α β : Type} (f : LocalStar.PresentedOn.AlgIsoOn α β),   f.toFun LocalStar.PresentedOn.zeroOn = LocalStar.PresentedOn.zeroOn"
+      ],
+      "matched_terms": [
+        "prefix.*(commut|invar)"
+      ]
+    },
+    {
+      "module": "LocalStar.GenericPrefixInvariance",
+      "source": "LocalStars/Prefixes/LocalStar/GenericPrefixInvariance.lean",
+      "line": 77,
+      "name": "leftInv_map",
+      "kind": "theorem",
+      "scope": "D",
+      "module_status": "kernelgeprueft",
+      "sha256": "f77693822b5e3518e2a0249364767c284e40fc1d07aabbc796658226ad001003",
+      "registered_names": [
+        "LocalStar.PresentedOn.AlgIsoOn.leftInv_map"
+      ],
+      "registered_types": [
+        "∀ {α β : Type} (f : LocalStar.PresentedOn.AlgIsoOn α β) {x : LocalStar.PresentedOn α},   (∃ y, y.mulOn x = LocalStar.PresentedOn.oneOn) → ∃ y, y.mulOn (f.toFun x) = LocalStar.PresentedOn.oneOn"
+      ],
+      "matched_terms": [
+        "prefix.*(commut|invar)"
+      ]
+    },
+    {
+      "module": "LocalStar.GenericPrefixInvariance",
+      "source": "LocalStars/Prefixes/LocalStar/GenericPrefixInvariance.lean",
+      "line": 83,
+      "name": "irred_map",
+      "kind": "theorem",
+      "scope": "D",
+      "module_status": "kernelgeprueft",
+      "sha256": "f77693822b5e3518e2a0249364767c284e40fc1d07aabbc796658226ad001003",
+      "registered_names": [
+        "LocalStar.PresentedOn.AlgIsoOn.irred_map"
+      ],
+      "registered_types": [
+        "∀ {α β : Type} (f : LocalStar.PresentedOn.AlgIsoOn α β),   (∀ (x y : α), x = y ∨ x ≠ y) →     (∀ (x y : β), x = y ∨ x ≠ y) → ∀ {g : LocalStar.PresentedOn α}, g.IsIrredOn → (f.toFun g).IsIrredOn"
+      ],
+      "matched_terms": [
+        "prefix.*(commut|invar)"
+      ]
+    },
+    {
+      "module": "LocalStar.GenericPrefixInvariance",
+      "source": "LocalStars/Prefixes/LocalStar/GenericPrefixInvariance.lean",
+      "line": 104,
+      "name": "mapOn",
+      "kind": "def",
+      "scope": "D",
+      "module_status": "kernelgeprueft",
+      "sha256": "f77693822b5e3518e2a0249364767c284e40fc1d07aabbc796658226ad001003",
+      "registered_names": [],
+      "registered_types": [],
+      "matched_terms": [
+        "prefix.*(commut|invar)"
+      ]
+    },
+    {
+      "module": "LocalStar.GenericPrefixInvariance",
+      "source": "LocalStars/Prefixes/LocalStar/GenericPrefixInvariance.lean",
+      "line": 107,
+      "name": "mapOn_mk",
+      "kind": "theorem",
+      "scope": "D",
+      "module_status": "kernelgeprueft",
+      "sha256": "f77693822b5e3518e2a0249364767c284e40fc1d07aabbc796658226ad001003",
+      "registered_names": [
+        "LocalStar.PresentedOn.mapOn_mk"
+      ],
+      "registered_types": [
+        "∀ {α β : Type} (σ : α → β) (hσ : ∀ (x y : α), σ x = σ y → x = y) (t : LocalStar.RawTermOn α),   LocalStar.PresentedOn.mapOn σ hσ (LocalStar.PresentedOn.mk t) =     LocalStar.PresentedOn.mk (LocalStar.RawTermOn.mapRawOn σ t)"
+      ],
+      "matched_terms": [
+        "prefix.*(commut|invar)"
+      ]
+    },
+    {
+      "module": "LocalStar.GenericPrefixInvariance",
+      "source": "LocalStars/Prefixes/LocalStar/GenericPrefixInvariance.lean",
+      "line": 110,
+      "name": "mapOn_mul",
+      "kind": "theorem",
+      "scope": "D",
+      "module_status": "kernelgeprueft",
+      "sha256": "f77693822b5e3518e2a0249364767c284e40fc1d07aabbc796658226ad001003",
+      "registered_names": [
+        "LocalStar.PresentedOn.mapOn_mul"
+      ],
+      "registered_types": [
+        "∀ {α β : Type} (σ : α → β) (hσ : ∀ (x y : α), σ x = σ y → x = y) (x y : LocalStar.PresentedOn α),   LocalStar.PresentedOn.mapOn σ hσ (x.mulOn y) =     (LocalStar.PresentedOn.mapOn σ hσ x).mulOn (LocalStar.PresentedOn.mapOn σ hσ y)"
+      ],
+      "matched_terms": [
+        "prefix.*(commut|invar)"
+      ]
+    },
+    {
+      "module": "LocalStar.GenericPrefixInvariance",
+      "source": "LocalStars/Prefixes/LocalStar/GenericPrefixInvariance.lean",
+      "line": 116,
+      "name": "mapOn_comp",
+      "kind": "theorem",
+      "scope": "D",
+      "module_status": "kernelgeprueft",
+      "sha256": "f77693822b5e3518e2a0249364767c284e40fc1d07aabbc796658226ad001003",
+      "registered_names": [
+        "LocalStar.PresentedOn.mapOn_comp"
+      ],
+      "registered_types": [
+        "∀ {α β γ : Type} (σ : α → β) (hσ : ∀ (x y : α), σ x = σ y → x = y) (τ : β → γ) (hτ : ∀ (x y : β), τ x = τ y → x = y)   (x : LocalStar.PresentedOn α),   LocalStar.PresentedOn.mapOn τ hτ (LocalStar.PresentedOn.mapOn σ hσ x) =     LocalStar.PresentedOn.mapOn (fun a => τ (σ a)) ⋯ x"
+      ],
+      "matched_terms": [
+        "prefix.*(commut|invar)"
+      ]
+    },
+    {
+      "module": "LocalStar.GenericPrefixInvariance",
+      "source": "LocalStars/Prefixes/LocalStar/GenericPrefixInvariance.lean",
+      "line": 122,
+      "name": "mapOn_id_of",
+      "kind": "theorem",
+      "scope": "D",
+      "module_status": "kernelgeprueft",
+      "sha256": "f77693822b5e3518e2a0249364767c284e40fc1d07aabbc796658226ad001003",
+      "registered_names": [
+        "LocalStar.PresentedOn.mapOn_id_of"
+      ],
+      "registered_types": [
+        "∀ {α : Type} (σ : α → α) (hσ : ∀ (x y : α), σ x = σ y → x = y),   (∀ (x : α), σ x = x) → ∀ (x : LocalStar.PresentedOn α), LocalStar.PresentedOn.mapOn σ hσ x = x"
+      ],
+      "matched_terms": [
+        "prefix.*(commut|invar)"
+      ]
+    },
+    {
+      "module": "LocalStar.GenericPrefixInvariance",
+      "source": "LocalStars/Prefixes/LocalStar/GenericPrefixInvariance.lean",
+      "line": 130,
+      "name": "equiv_toFun_injective",
+      "kind": "theorem",
+      "scope": "D",
+      "module_status": "kernelgeprueft",
+      "sha256": "f77693822b5e3518e2a0249364767c284e40fc1d07aabbc796658226ad001003",
+      "registered_names": [
+        "LocalStar.PresentedOn.equiv_toFun_injective"
+      ],
+      "registered_types": [
+        "∀ {α β : Type} (e : LocalStar.PresentedOn.AlphaEquiv α β) (x y : α), e.toFun x = e.toFun y → x = y"
+      ],
+      "matched_terms": [
+        "prefix.*(commut|invar)"
+      ]
+    },
+    {
+      "module": "LocalStar.GenericPrefixInvariance",
+      "source": "LocalStars/Prefixes/LocalStar/GenericPrefixInvariance.lean",
+      "line": 133,
+      "name": "equiv_invFun_injective",
+      "kind": "theorem",
+      "scope": "D",
+      "module_status": "kernelgeprueft",
+      "sha256": "f77693822b5e3518e2a0249364767c284e40fc1d07aabbc796658226ad001003",
+      "registered_names": [
+        "LocalStar.PresentedOn.equiv_invFun_injective"
+      ],
+      "registered_types": [
+        "∀ {α β : Type} (e : LocalStar.PresentedOn.AlphaEquiv α β) (x y : β), e.invFun x = e.invFun y → x = y"
+      ],
+      "matched_terms": [
+        "prefix.*(commut|invar)"
+      ]
+    },
+    {
+      "module": "LocalStar.GenericPrefixInvariance",
+      "source": "LocalStars/Prefixes/LocalStar/GenericPrefixInvariance.lean",
+      "line": 137,
+      "name": "isoOfEquiv",
+      "kind": "def",
+      "scope": "D",
+      "module_status": "kernelgeprueft",
+      "sha256": "f77693822b5e3518e2a0249364767c284e40fc1d07aabbc796658226ad001003",
+      "registered_names": [],
+      "registered_types": [],
+      "matched_terms": [
+        "prefix.*(commut|invar)"
+      ]
+    },
+    {
+      "module": "LocalStar.GenericPrefixInvariance",
+      "source": "LocalStars/Prefixes/LocalStar/GenericPrefixInvariance.lean",
+      "line": 144,
+      "name": "isoOfEquiv_fwdOn",
+      "kind": "theorem",
+      "scope": "D",
+      "module_status": "kernelgeprueft",
+      "sha256": "f77693822b5e3518e2a0249364767c284e40fc1d07aabbc796658226ad001003",
+      "registered_names": [
+        "LocalStar.PresentedOn.isoOfEquiv_fwdOn"
+      ],
+      "registered_types": [
+        "∀ {α β : Type} (e : LocalStar.PresentedOn.AlphaEquiv α β) (x : α),   (LocalStar.PresentedOn.isoOfEquiv e).toFun (LocalStar.PresentedOn.fwdOn x) = LocalStar.PresentedOn.fwdOn (e.toFun x)"
+      ],
+      "matched_terms": [
+        "prefix.*(commut|invar)"
+      ]
+    },
+    {
+      "module": "LocalStar.GenericPrefixInvariance",
+      "source": "LocalStars/Prefixes/LocalStar/GenericPrefixInvariance.lean",
+      "line": 147,
+      "name": "isoOfEquiv_bwdOn",
+      "kind": "theorem",
+      "scope": "D",
+      "module_status": "kernelgeprueft",
+      "sha256": "f77693822b5e3518e2a0249364767c284e40fc1d07aabbc796658226ad001003",
+      "registered_names": [
+        "LocalStar.PresentedOn.isoOfEquiv_bwdOn"
+      ],
+      "registered_types": [
+        "∀ {α β : Type} (e : LocalStar.PresentedOn.AlphaEquiv α β) (x : α),   (LocalStar.PresentedOn.isoOfEquiv e).toFun (LocalStar.PresentedOn.bwdOn x) = LocalStar.PresentedOn.bwdOn (e.toFun x)"
+      ],
+      "matched_terms": [
+        "prefix.*(commut|invar)"
+      ]
+    },
+    {
+      "module": "LocalStar.GenericPrefixInvariance",
+      "source": "LocalStars/Prefixes/LocalStar/GenericPrefixInvariance.lean",
+      "line": 153,
+      "name": "leftInv_fwdOn_unique",
+      "kind": "theorem",
+      "scope": "D",
+      "module_status": "kernelgeprueft",
+      "sha256": "f77693822b5e3518e2a0249364767c284e40fc1d07aabbc796658226ad001003",
+      "registered_names": [
+        "LocalStar.PresentedOn.leftInv_fwdOn_unique"
+      ],
+      "registered_types": [
+        "∀ {α : Type},   (∀ (x y : α), x = y ∨ x ≠ y) →     ∀ {x : α} {y : LocalStar.PresentedOn α},       y.mulOn (LocalStar.PresentedOn.fwdOn x) = LocalStar.PresentedOn.oneOn → y = LocalStar.PresentedOn.bwdOn x"
+      ],
+      "matched_terms": [
+        "prefix.*(commut|invar)"
+      ]
+    },
+    {
+      "module": "LocalStar.GenericPrefixInvariance",
+      "source": "LocalStars/Prefixes/LocalStar/GenericPrefixInvariance.lean",
+      "line": 170,
+      "name": "headOf",
+      "kind": "def",
+      "scope": "D",
+      "module_status": "kernelgeprueft",
+      "sha256": "f77693822b5e3518e2a0249364767c284e40fc1d07aabbc796658226ad001003",
+      "registered_names": [],
+      "registered_types": [],
+      "matched_terms": [
+        "prefix.*(commut|invar)"
+      ]
+    },
+    {
+      "module": "LocalStar.GenericPrefixInvariance",
+      "source": "LocalStars/Prefixes/LocalStar/GenericPrefixInvariance.lean",
+      "line": 174,
+      "name": "headOf_single",
+      "kind": "theorem",
+      "scope": "D",
+      "module_status": "kernelgeprueft",
+      "sha256": "f77693822b5e3518e2a0249364767c284e40fc1d07aabbc796658226ad001003",
+      "registered_names": [
+        "LocalStar.PresentedOn.headOf_single"
+      ],
+      "registered_types": [
+        "∀ {β : Type} (c : β) (h : [c] ≠ []), LocalStar.PresentedOn.headOf [c] h = c"
+      ],
+      "matched_terms": [
+        "prefix.*(commut|invar)"
+      ]
+    },
+    {
+      "module": "LocalStar.GenericPrefixInvariance",
+      "source": "LocalStars/Prefixes/LocalStar/GenericPrefixInvariance.lean",
+      "line": 176,
+      "name": "headOf_eq",
+      "kind": "theorem",
+      "scope": "D",
+      "module_status": "kernelgeprueft",
+      "sha256": "f77693822b5e3518e2a0249364767c284e40fc1d07aabbc796658226ad001003",
+      "registered_names": [
+        "LocalStar.PresentedOn.headOf_eq"
+      ],
+      "registered_types": [
+        "∀ {β : Type} (w : Word β) (h : w ≠ []) (c : β), w = [c] → LocalStar.PresentedOn.headOf w h = c"
+      ],
+      "matched_terms": [
+        "prefix.*(commut|invar)"
+      ]
+    },
+    {
+      "module": "LocalStar.GenericPrefixInvariance",
+      "source": "LocalStars/Prefixes/LocalStar/GenericPrefixInvariance.lean",
+      "line": 184,
+      "name": "decProp",
+      "kind": "theorem",
+      "scope": "D",
+      "module_status": "kernelgeprueft",
+      "sha256": "f77693822b5e3518e2a0249364767c284e40fc1d07aabbc796658226ad001003",
+      "registered_names": [
+        "LocalStar.PresentedOn.decProp"
+      ],
+      "registered_types": [
+        "∀ (δ : Type) [DecidableEq δ] (x y : δ), x = y ∨ x ≠ y"
+      ],
+      "matched_terms": [
+        "prefix.*(commut|invar)"
+      ]
+    },
+    {
+      "module": "LocalStar.GenericPrefixInvariance",
+      "source": "LocalStars/Prefixes/LocalStar/GenericPrefixInvariance.lean",
+      "line": 187,
+      "name": "gen_image",
+      "kind": "theorem",
+      "scope": "D",
+      "module_status": "kernelgeprueft",
+      "sha256": "f77693822b5e3518e2a0249364767c284e40fc1d07aabbc796658226ad001003",
+      "registered_names": [
+        "LocalStar.PresentedOn.gen_image"
+      ],
+      "registered_types": [
+        "∀ {α β : Type} [DecidableEq α] [DecidableEq β] (f : LocalStar.PresentedOn.AlgIsoOn α β) (x : α),   ∃ c, f.toFun (LocalStar.PresentedOn.fwdOn x) = LocalStar.PresentedOn.fwdOn c"
+      ],
+      "matched_terms": [
+        "prefix.*(commut|invar)"
+      ]
+    },
+    {
+      "module": "LocalStar.GenericPrefixInvariance",
+      "source": "LocalStars/Prefixes/LocalStar/GenericPrefixInvariance.lean",
+      "line": 191,
+      "name": "fwdPartOn_fwdOn",
+      "kind": "theorem",
+      "scope": "D",
+      "module_status": "kernelgeprueft",
+      "sha256": "f77693822b5e3518e2a0249364767c284e40fc1d07aabbc796658226ad001003",
+      "registered_names": [
+        "LocalStar.PresentedOn.fwdPartOn_fwdOn"
+      ],
+      "registered_types": [
+        "∀ {β : Type} [inst : DecidableEq β] (c : β), (LocalStar.PresentedOn.fwdOn c).fwdPartOn = [c]"
+      ],
+      "matched_terms": [
+        "prefix.*(commut|invar)"
+      ]
+    },
+    {
+      "module": "LocalStar.GenericPrefixInvariance",
+      "source": "LocalStars/Prefixes/LocalStar/GenericPrefixInvariance.lean",
+      "line": 194,
+      "name": "gen_part_ne_nil",
+      "kind": "theorem",
+      "scope": "D",
+      "module_status": "kernelgeprueft",
+      "sha256": "f77693822b5e3518e2a0249364767c284e40fc1d07aabbc796658226ad001003",
+      "registered_names": [
+        "LocalStar.PresentedOn.gen_part_ne_nil"
+      ],
+      "registered_types": [
+        "∀ {α β : Type} [DecidableEq α] [inst : DecidableEq β] (f : LocalStar.PresentedOn.AlgIsoOn α β) (x : α),   (f.toFun (LocalStar.PresentedOn.fwdOn x)).fwdPartOn ≠ []"
+      ],
+      "matched_terms": [
+        "prefix.*(commut|invar)"
+      ]
+    },
+    {
+      "module": "LocalStar.GenericPrefixInvariance",
+      "source": "LocalStars/Prefixes/LocalStar/GenericPrefixInvariance.lean",
+      "line": 200,
+      "name": "genMap",
+      "kind": "def",
+      "scope": "D",
+      "module_status": "kernelgeprueft",
+      "sha256": "f77693822b5e3518e2a0249364767c284e40fc1d07aabbc796658226ad001003",
+      "registered_names": [],
+      "registered_types": [],
+      "matched_terms": [
+        "prefix.*(commut|invar)"
+      ]
+    },
+    {
+      "module": "LocalStar.GenericPrefixInvariance",
+      "source": "LocalStars/Prefixes/LocalStar/GenericPrefixInvariance.lean",
+      "line": 202,
+      "name": "genMap_spec",
+      "kind": "theorem",
+      "scope": "D",
+      "module_status": "kernelgeprueft",
+      "sha256": "f77693822b5e3518e2a0249364767c284e40fc1d07aabbc796658226ad001003",
+      "registered_names": [
+        "LocalStar.PresentedOn.genMap_spec"
+      ],
+      "registered_types": [
+        "∀ {α β : Type} [inst : DecidableEq α] [inst_1 : DecidableEq β] (f : LocalStar.PresentedOn.AlgIsoOn α β) (x : α),   f.toFun (LocalStar.PresentedOn.fwdOn x) = LocalStar.PresentedOn.fwdOn (LocalStar.PresentedOn.genMap f x)"
+      ],
+      "matched_terms": [
+        "prefix.*(commut|invar)"
+      ]
+    },
+    {
+      "module": "LocalStar.GenericPrefixInvariance",
+      "source": "LocalStars/Prefixes/LocalStar/GenericPrefixInvariance.lean",
+      "line": 208,
+      "name": "genMap_bwd",
+      "kind": "theorem",
+      "scope": "D",
+      "module_status": "kernelgeprueft",
+      "sha256": "f77693822b5e3518e2a0249364767c284e40fc1d07aabbc796658226ad001003",
+      "registered_names": [
+        "LocalStar.PresentedOn.genMap_bwd"
+      ],
+      "registered_types": [
+        "∀ {α β : Type} [inst : DecidableEq α] [inst_1 : DecidableEq β] (f : LocalStar.PresentedOn.AlgIsoOn α β) (x : α),   f.toFun (LocalStar.PresentedOn.bwdOn x) = LocalStar.PresentedOn.bwdOn (LocalStar.PresentedOn.genMap f x)"
+      ],
+      "matched_terms": [
+        "prefix.*(commut|invar)"
+      ]
+    },
+    {
+      "module": "LocalStar.GenericPrefixInvariance",
+      "source": "LocalStars/Prefixes/LocalStar/GenericPrefixInvariance.lean",
+      "line": 213,
+      "name": "genMap_symm_left",
+      "kind": "theorem",
+      "scope": "D",
+      "module_status": "kernelgeprueft",
+      "sha256": "f77693822b5e3518e2a0249364767c284e40fc1d07aabbc796658226ad001003",
+      "registered_names": [
+        "LocalStar.PresentedOn.genMap_symm_left"
+      ],
+      "registered_types": [
+        "∀ {α β : Type} [inst : DecidableEq α] [inst_1 : DecidableEq β] (f : LocalStar.PresentedOn.AlgIsoOn α β) (x : α),   LocalStar.PresentedOn.genMap f.symm (LocalStar.PresentedOn.genMap f x) = x"
+      ],
+      "matched_terms": [
+        "prefix.*(commut|invar)"
+      ]
+    },
+    {
+      "module": "LocalStar.GenericPrefixInvariance",
+      "source": "LocalStars/Prefixes/LocalStar/GenericPrefixInvariance.lean",
+      "line": 219,
+      "name": "genMap_symm_right",
+      "kind": "theorem",
+      "scope": "D",
+      "module_status": "kernelgeprueft",
+      "sha256": "f77693822b5e3518e2a0249364767c284e40fc1d07aabbc796658226ad001003",
+      "registered_names": [
+        "LocalStar.PresentedOn.genMap_symm_right"
+      ],
+      "registered_types": [
+        "∀ {α β : Type} [inst : DecidableEq α] [inst_1 : DecidableEq β] (f : LocalStar.PresentedOn.AlgIsoOn α β) (y : β),   LocalStar.PresentedOn.genMap f (LocalStar.PresentedOn.genMap f.symm y) = y"
+      ],
+      "matched_terms": [
+        "prefix.*(commut|invar)"
+      ]
+    },
+    {
+      "module": "LocalStar.GenericPrefixInvariance",
+      "source": "LocalStars/Prefixes/LocalStar/GenericPrefixInvariance.lean",
+      "line": 225,
+      "name": "genMap_injective",
+      "kind": "theorem",
+      "scope": "D",
+      "module_status": "kernelgeprueft",
+      "sha256": "f77693822b5e3518e2a0249364767c284e40fc1d07aabbc796658226ad001003",
+      "registered_names": [
+        "LocalStar.PresentedOn.genMap_injective"
+      ],
+      "registered_types": [
+        "∀ {α β : Type} [inst : DecidableEq α] [inst_1 : DecidableEq β] (f : LocalStar.PresentedOn.AlgIsoOn α β) (x y : α),   LocalStar.PresentedOn.genMap f x = LocalStar.PresentedOn.genMap f y → x = y"
+      ],
+      "matched_terms": [
+        "prefix.*(commut|invar)"
+      ]
+    },
+    {
+      "module": "LocalStar.GenericPrefixInvariance",
+      "source": "LocalStars/Prefixes/LocalStar/GenericPrefixInvariance.lean",
+      "line": 229,
+      "name": "genMap_surjective",
+      "kind": "theorem",
+      "scope": "D",
+      "module_status": "kernelgeprueft",
+      "sha256": "f77693822b5e3518e2a0249364767c284e40fc1d07aabbc796658226ad001003",
+      "registered_names": [
+        "LocalStar.PresentedOn.genMap_surjective"
+      ],
+      "registered_types": [
+        "∀ {α β : Type} [inst : DecidableEq α] [inst_1 : DecidableEq β] (f : LocalStar.PresentedOn.AlgIsoOn α β) (y : β),   ∃ x, LocalStar.PresentedOn.genMap f x = y"
+      ],
+      "matched_terms": [
+        "prefix.*(commut|invar)"
+      ]
+    },
+    {
+      "module": "LocalStar.GenericPrefixInvariance",
+      "source": "LocalStars/Prefixes/LocalStar/GenericPrefixInvariance.lean",
+      "line": 233,
+      "name": "iso_determined",
+      "kind": "theorem",
+      "scope": "D",
+      "module_status": "kernelgeprueft",
+      "sha256": "f77693822b5e3518e2a0249364767c284e40fc1d07aabbc796658226ad001003",
+      "registered_names": [
+        "LocalStar.PresentedOn.iso_determined"
+      ],
+      "registered_types": [
+        "∀ {α β : Type} [inst : DecidableEq α] [inst_1 : DecidableEq β] (f : LocalStar.PresentedOn.AlgIsoOn α β)   (x : LocalStar.PresentedOn α), f.toFun x = LocalStar.PresentedOn.mapOn (LocalStar.PresentedOn.genMap f) ⋯ x"
+      ],
+      "matched_terms": [
+        "prefix.*(commut|invar)"
+      ]
+    },
+    {
+      "module": "LocalStar.GenericPrefixInvariance",
+      "source": "LocalStars/Prefixes/LocalStar/GenericPrefixInvariance.lean",
+      "line": 248,
+      "name": "iso_ext_of_genMap",
+      "kind": "theorem",
+      "scope": "D",
+      "module_status": "kernelgeprueft",
+      "sha256": "f77693822b5e3518e2a0249364767c284e40fc1d07aabbc796658226ad001003",
+      "registered_names": [
+        "LocalStar.PresentedOn.iso_ext_of_genMap"
+      ],
+      "registered_types": [
+        "∀ {α β : Type} [inst : DecidableEq α] [inst_1 : DecidableEq β] (f g : LocalStar.PresentedOn.AlgIsoOn α β),   (∀ (x : α), LocalStar.PresentedOn.genMap f x = LocalStar.PresentedOn.genMap g x) →     ∀ (x : LocalStar.PresentedOn α), f.toFun x = g.toFun x"
+      ],
+      "matched_terms": [
+        "prefix.*(commut|invar)"
+      ]
+    },
+    {
+      "module": "LocalStar.GenericPrefixInvariance",
+      "source": "LocalStars/Prefixes/LocalStar/GenericPrefixInvariance.lean",
+      "line": 256,
+      "name": "equivOfIso",
+      "kind": "def",
+      "scope": "D",
+      "module_status": "kernelgeprueft",
+      "sha256": "f77693822b5e3518e2a0249364767c284e40fc1d07aabbc796658226ad001003",
+      "registered_names": [],
+      "registered_types": [],
+      "matched_terms": [
+        "prefix.*(commut|invar)"
+      ]
+    },
+    {
+      "module": "LocalStar.GenericPrefixInvariance",
+      "source": "LocalStars/Prefixes/LocalStar/GenericPrefixInvariance.lean",
+      "line": 260,
+      "name": "genMap_isoOfEquiv",
+      "kind": "theorem",
+      "scope": "D",
+      "module_status": "kernelgeprueft",
+      "sha256": "f77693822b5e3518e2a0249364767c284e40fc1d07aabbc796658226ad001003",
+      "registered_names": [
+        "LocalStar.PresentedOn.genMap_isoOfEquiv"
+      ],
+      "registered_types": [
+        "∀ {α β : Type} [inst : DecidableEq α] [inst_1 : DecidableEq β] (e : LocalStar.PresentedOn.AlphaEquiv α β) (x : α),   LocalStar.PresentedOn.genMap (LocalStar.PresentedOn.isoOfEquiv e) x = e.toFun x"
+      ],
+      "matched_terms": [
+        "prefix.*(commut|invar)"
+      ]
+    },
+    {
+      "module": "LocalStar.GenericPrefixInvariance",
+      "source": "LocalStars/Prefixes/LocalStar/GenericPrefixInvariance.lean",
+      "line": 264,
+      "name": "iso_classification",
+      "kind": "theorem",
+      "scope": "D",
+      "module_status": "kernelgeprueft",
+      "sha256": "f77693822b5e3518e2a0249364767c284e40fc1d07aabbc796658226ad001003",
+      "registered_names": [
+        "LocalStar.PresentedOn.iso_classification"
+      ],
+      "registered_types": [
+        "∀ {α β : Type} [DecidableEq α] [DecidableEq β],   Nonempty (LocalStar.PresentedOn.AlgIsoOn α β) ↔ Nonempty (LocalStar.PresentedOn.AlphaEquiv α β)"
+      ],
+      "matched_terms": [
+        "prefix.*(commut|invar)"
+      ]
+    },
+    {
+      "module": "LocalStar.GenericPrefixInvariance",
+      "source": "LocalStars/Prefixes/LocalStar/GenericPrefixInvariance.lean",
+      "line": 269,
+      "name": "automorphism_classification",
+      "kind": "theorem",
+      "scope": "D",
+      "module_status": "kernelgeprueft",
+      "sha256": "f77693822b5e3518e2a0249364767c284e40fc1d07aabbc796658226ad001003",
+      "registered_names": [
+        "LocalStar.PresentedOn.automorphism_classification"
+      ],
+      "registered_types": [
+        "∀ {α : Type} [inst : DecidableEq α] (f : LocalStar.PresentedOn.AlgIsoOn α α),   (∀ (x : LocalStar.PresentedOn α),       f.toFun x = (LocalStar.PresentedOn.isoOfEquiv (LocalStar.PresentedOn.equivOfIso f)).toFun x) ∧     ∀ (e : LocalStar.PresentedOn.AlphaEquiv α α),       (∀ (x : LocalStar.PresentedOn α), f.toFun x = (LocalStar.PresentedOn.isoOfEquiv e).toFun x) →         ∀ (a : α), e.toFun a = LocalStar.PresentedOn.genMap f a"
+      ],
+      "matched_terms": [
+        "prefix.*(commut|invar)"
+      ]
+    },
+    {
+      "module": "LocalStar.GenericPrefixInvariance",
+      "source": "LocalStars/Prefixes/LocalStar/GenericPrefixInvariance.lean",
+      "line": 282,
+      "name": "empty_alphabet_two_elements",
+      "kind": "theorem",
+      "scope": "D",
+      "module_status": "kernelgeprueft",
+      "sha256": "f77693822b5e3518e2a0249364767c284e40fc1d07aabbc796658226ad001003",
+      "registered_names": [
+        "LocalStar.PresentedOn.empty_alphabet_two_elements"
+      ],
+      "registered_types": [
+        "∀ {α : Type},   (∀ (a : α), False) →     (∀ (x : LocalStar.PresentedOn α), x = LocalStar.PresentedOn.zeroOn ∨ x = LocalStar.PresentedOn.oneOn) ∧       LocalStar.PresentedOn.zeroOn ≠ LocalStar.PresentedOn.oneOn"
+      ],
+      "matched_terms": [
+        "prefix.*(commut|invar)"
+      ]
+    },
+    {
+      "module": "LocalStar.GenericPrefixInvariance",
+      "source": "LocalStars/Prefixes/LocalStar/GenericPrefixInvariance.lean",
+      "line": 299,
+      "name": "two_generators_zero_product",
+      "kind": "theorem",
+      "scope": "D",
+      "module_status": "kernelgeprueft",
+      "sha256": "f77693822b5e3518e2a0249364767c284e40fc1d07aabbc796658226ad001003",
+      "registered_names": [
+        "LocalStar.PresentedOn.two_generators_zero_product"
+      ],
+      "registered_types": [
+        "∀ {α : Type} {x y : α},   x ≠ y →     (LocalStar.PresentedOn.bwdOn x).mulOn (LocalStar.PresentedOn.fwdOn y) = LocalStar.PresentedOn.zeroOn ∧       LocalStar.PresentedOn.bwdOn x ≠ LocalStar.PresentedOn.zeroOn ∧         LocalStar.PresentedOn.fwdOn y ≠ LocalStar.PresentedOn.zeroOn"
+      ],
+      "matched_terms": [
+        "prefix.*(commut|invar)"
+      ]
+    },
+    {
+      "module": "LocalStar.GenericPrefixInvariance",
+      "source": "LocalStars/Prefixes/LocalStar/GenericPrefixInvariance.lean",
+      "line": 305,
+      "name": "incompatible_prefix_zero",
+      "kind": "theorem",
+      "scope": "D",
+      "module_status": "kernelgeprueft",
+      "sha256": "f77693822b5e3518e2a0249364767c284e40fc1d07aabbc796658226ad001003",
+      "registered_names": [
+        "LocalStar.PresentedOn.incompatible_prefix_zero"
+      ],
+      "registered_types": [
+        "∀ {α : Type} {x y : α},   x ≠ y →     ∀ (v u : Word α),       (LocalStar.PresentedOn.bwdWordQ (x :: v)).mulOn (LocalStar.PresentedOn.fwdWordQ (y :: u)) =         LocalStar.PresentedOn.zeroOn"
+      ],
+      "matched_terms": [
+        "prefix.*(commut|invar)"
+      ]
+    },
+    {
+      "module": "LocalStar.GenericPrefixInvariance",
+      "source": "LocalStars/Prefixes/LocalStar/GenericPrefixInvariance.lean",
+      "line": 310,
+      "name": "two_generators_noncomm",
+      "kind": "theorem",
+      "scope": "D",
+      "module_status": "kernelgeprueft",
+      "sha256": "f77693822b5e3518e2a0249364767c284e40fc1d07aabbc796658226ad001003",
+      "registered_names": [
+        "LocalStar.PresentedOn.two_generators_noncomm"
+      ],
+      "registered_types": [
+        "∀ {α : Type} {x y : α},   x ≠ y →     (LocalStar.PresentedOn.fwdOn x).mulOn (LocalStar.PresentedOn.fwdOn y) ≠         (LocalStar.PresentedOn.fwdOn y).mulOn (LocalStar.PresentedOn.fwdOn x) ∧       (LocalStar.PresentedOn.bwdOn x).mulOn (LocalStar.PresentedOn.fwdOn y) ≠         (LocalStar.PresentedOn.fwdOn y).mulOn (LocalStar.PresentedOn.bwdOn x)"
+      ],
+      "matched_terms": [
+        "prefix.*(commut|invar)"
+      ]
+    },
+    {
+      "module": "LocalStar.GenericPrefixInvariance",
+      "source": "LocalStars/Prefixes/LocalStar/GenericPrefixInvariance.lean",
+      "line": 326,
+      "name": "trivial_alphabet_fwd_comm",
+      "kind": "theorem",
+      "scope": "D",
+      "module_status": "kernelgeprueft",
+      "sha256": "f77693822b5e3518e2a0249364767c284e40fc1d07aabbc796658226ad001003",
+      "registered_names": [
+        "LocalStar.PresentedOn.trivial_alphabet_fwd_comm"
+      ],
+      "registered_types": [
+        "∀ {α : Type},   (∀ (x y : α), x = y) →     ∀ (u v : Word α),       (LocalStar.PresentedOn.fwdWordQ u).mulOn (LocalStar.PresentedOn.fwdWordQ v) =         (LocalStar.PresentedOn.fwdWordQ v).mulOn (LocalStar.PresentedOn.fwdWordQ u)"
+      ],
+      "matched_terms": [
+        "prefix.*(commut|invar)"
+      ]
+    },
+    {
+      "module": "LocalStar.PrefixTreeIsomorphisms",
+      "source": "LocalStars/Response/LocalStar/PrefixTreeIsomorphisms.lean",
+      "line": 260,
+      "name": "arity_invariant",
+      "kind": "theorem",
+      "scope": "D",
+      "module_status": "kernelgeprueft",
+      "sha256": "c6079314a4dfbbda99401d6e7128c9cdbb47b89d08aec4f07b6be7f886951c39",
+      "registered_names": [
+        "LocalStar.PrefixPartial.arity_invariant"
+      ],
+      "registered_types": [
+        "∀ {b b' : TreeN} (φ : LocalStar.PrefixPartial.PIso b b'), b = b'"
+      ],
+      "matched_terms": [
+        "prefix.*(commut|invar)"
+      ]
+    },
+    {
+      "module": "LocalStar.PresentedPrefixDistance",
+      "source": "LocalStars/Prefixes/LocalStar/PresentedPrefixDistance.lean",
+      "line": 64,
+      "name": "globalR_presIso_invariant",
+      "kind": "theorem",
+      "scope": "D",
+      "module_status": "kernelgeprueft",
+      "sha256": "a0cac07a2fd8a9c99df94ce1f8ea256c25f1d82703d7392a46e266602c69736f",
+      "registered_names": [
+        "LocalStar.PresentedPrefix.globalR_presIso_invariant"
+      ],
+      "registered_types": [
+        "∀ {b b' : TreeN} (ψ : LocalStar.PresentedPrefix.PresAlgIso b b') (u v : Word (Child b)),   LocalStar.FTree.globalR (ListOps.mapL (LocalStar.PrefixPartial.childMap ψ.toPIso) u)       (ListOps.mapL (LocalStar.PrefixPartial.childMap ψ.toPIso) v) =     LocalStar.FTree.globalR u v"
+      ],
+      "matched_terms": [
+        "prefix.*(commut|invar)"
+      ]
+    },
+    {
+      "module": "LocalStar.PresentedPrefixHistory",
+      "source": "LocalStars/History/LocalStar/PresentedPrefixHistory.lean",
+      "line": 120,
+      "name": "balance_invariant",
+      "kind": "theorem",
+      "scope": "D",
+      "module_status": "kernelgeprueft",
+      "sha256": "29df5a4a21f80b279c3db95d6594533f171f95d651d23f0f4bb0298ddeaf0d35",
+      "registered_names": [
+        "LocalStar.PresentedPrefix.balance_invariant"
+      ],
+      "registered_types": [
+        "∀ {b : TreeN} {t s : LocalStar.RawPrefixTerm b},   t.PresentedRel s →     ∀ {u v : Word (Child b)},       LocalStar.PresentedPrefix.evalRaw t = LocalStar.PrefixPartial.pair u v →         LocalStar.PresentedPrefix.fwdCount t + LocalStar.PresentedPrefix.bwdCount s =           LocalStar.PresentedPrefix.fwdCount s + LocalStar.PresentedPrefix.bwdCount t"
+      ],
+      "matched_terms": [
+        "prefix.*(commut|invar)"
+      ]
+    },
+    {
+      "module": "LocalStar.PresentedPrefixHistory",
+      "source": "LocalStars/History/LocalStar/PresentedPrefixHistory.lean",
+      "line": 128,
+      "name": "profile_not_invariant",
+      "kind": "theorem",
+      "scope": "D",
+      "module_status": "kernelgeprueft",
+      "sha256": "29df5a4a21f80b279c3db95d6594533f171f95d651d23f0f4bb0298ddeaf0d35",
+      "registered_names": [
+        "LocalStar.PresentedPrefix.profile_not_invariant"
+      ],
+      "registered_types": [
+        "∀ {b : TreeN} (c : Child b),   ((LocalStar.RawPrefixTerm.bwd c).mul (LocalStar.RawPrefixTerm.fwd c)).PresentedRel LocalStar.RawPrefixTerm.one ∧     LocalStar.PresentedPrefix.fwdCount ((LocalStar.RawPrefixTerm.bwd c).mul (LocalStar.RawPrefixTerm.fwd c)) ≠         LocalStar.PresentedPrefix.fwdCount LocalStar.RawPrefixTerm.one ∧       LocalStar.PresentedPrefix.bwdCount ((LocalStar.RawPrefixTerm.bwd c).mul (LocalStar.RawPrefixTerm.fwd c)) ≠         LocalStar.PresentedPrefix.bwdCount LocalStar.RawPrefixTerm.one"
+      ],
+      "matched_terms": [
+        "prefix.*(commut|invar)"
+      ]
+    },
+    {
+      "module": "LocalStar.PresentedPrefixReconstruction",
+      "source": "LocalStars/Prefixes/LocalStar/PresentedPrefixReconstruction.lean",
+      "line": 428,
+      "name": "presented_arity_invariant",
+      "kind": "theorem",
+      "scope": "D",
+      "module_status": "kernelgeprueft",
+      "sha256": "80a839ab7d0bd6ef039fe3a9ae69af604de1d5be85138eda5821041e9d9dbcfa",
+      "registered_names": [
+        "LocalStar.PresentedPrefix.presented_arity_invariant"
+      ],
+      "registered_types": [
+        "∀ {b b' : TreeN} (ψ : LocalStar.PresentedPrefix.PresAlgIso b b'), b = b'"
+      ],
+      "matched_terms": [
+        "prefix.*(commut|invar)"
+      ]
+    },
+    {
+      "module": "LocalStar.ResponseGenesisEffectiveBirthUpdate",
+      "source": "LocalStars/History/LocalStar/ResponseGenesisEffectiveBirthUpdate.lean",
+      "line": 18,
+      "name": "b23v_card_successor",
+      "kind": "theorem",
+      "scope": "D",
+      "module_status": "kernelgeprueft",
+      "sha256": "f0c5aebec83a660b41eabda39258e134eca9502db8e8b89b710916540d5ba6ed",
+      "registered_names": [
+        "LocalStar.PLie.b23v_card_successor"
+      ],
+      "registered_types": [
+        "LocalStar.card LocalStar.four LocalStar.PLie.b15Stage4 = LocalStar.PLie.b23vOldCount + 𝟙"
+      ],
+      "matched_terms": [
+        "birth.*(successor|adjacent)"
+      ]
+    },
+    {
+      "module": "LocalStar.TransverseQuaternion",
+      "source": "LocalStars/Core/LocalStar/TransverseQuaternion.lean",
+      "line": 384,
+      "name": "det_pc_vol",
+      "kind": "theorem",
+      "scope": "D",
+      "module_status": "kernelgeprueft",
+      "sha256": "4796860a8cefe6e98cbb62bbbefd161f858e3fa31876b6046f7fbdac970ce832",
+      "registered_names": [
+        "LocalStar.Quat.det_pc_vol"
+      ],
+      "registered_types": [
+        "∀ (x y z : LocalStar.Zorn.TT),   LocalStar.Zorn.det3 (LocalStar.Quat.pc1 x) (LocalStar.Quat.pc2 x) (LocalStar.Quat.pc3 x) (LocalStar.Quat.pc1 y)       (LocalStar.Quat.pc2 y) (LocalStar.Quat.pc3 y) (LocalStar.Quat.pc1 z) (LocalStar.Quat.pc2 z)       (LocalStar.Quat.pc3 z) =     -((𝟙 + 𝟙) * LocalStar.Zorn.vol x y z)"
+      ],
+      "matched_terms": [
+        "det_pc_vol"
+      ]
+    },
+    {
+      "module": "Phase3_0012.ResidualRank",
+      "source": "PHASE_III/Phase3_0012/ResidualRank.lean",
+      "line": 43,
+      "name": "p3lResidualCutExpr",
+      "kind": "def",
+      "scope": "D",
+      "module_status": "HOST_KERNEL_CHECKED_PRODUCTIVE",
+      "sha256": "93a050b9f757d9ba4eeb321208a3c71234b43d1f0185e91a6c5f82ff99f5e275",
+      "registered_names": [],
+      "registered_types": [],
+      "matched_terms": [
+        "residual.*rank"
+      ]
+    },
+    {
+      "module": "Phase3_0012.ResidualRank",
+      "source": "PHASE_III/Phase3_0012/ResidualRank.lean",
+      "line": 46,
+      "name": "p3l_eval_residual_cut",
+      "kind": "theorem",
+      "scope": "D",
+      "module_status": "HOST_KERNEL_CHECKED_PRODUCTIVE",
+      "sha256": "93a050b9f757d9ba4eeb321208a3c71234b43d1f0185e91a6c5f82ff99f5e275",
+      "registered_names": [
+        "LocalStar.Rootless.p3l_eval_residual_cut"
+      ],
+      "registered_types": [
+        "∀ (o : LocalStar.Rootless.OmegaNode TreeN.zero) (b : TreeN) (x : Child (LocalStar.Rootless.r248Arity b))   (ρ : LocalStar.Rootless.R248Word b) (n : TreeN) (X : LocalStar.Rootless.R174Vector o),   LocalStar.Rootless.r181ResponseEval o (LocalStar.Rootless.p3lResidualCutExpr o b x ρ n) X =     LocalStar.Rootless.omegaHaarCompletion_difference o X (LocalStar.Rootless.p3dProjector o b (x :: ρ) n X)"
+      ],
+      "matched_terms": [
+        "residual.*rank"
+      ]
+    },
+    {
+      "module": "Phase3_0012.ResidualRank",
+      "source": "PHASE_III/Phase3_0012/ResidualRank.lean",
+      "line": 52,
+      "name": "p3l_residual_cut_selfAdjoint",
+      "kind": "theorem",
+      "scope": "D",
+      "module_status": "HOST_KERNEL_CHECKED_PRODUCTIVE",
+      "sha256": "93a050b9f757d9ba4eeb321208a3c71234b43d1f0185e91a6c5f82ff99f5e275",
+      "registered_names": [
+        "LocalStar.Rootless.p3l_residual_cut_selfAdjoint"
+      ],
+      "registered_types": [
+        "∀ (o : LocalStar.Rootless.OmegaNode TreeN.zero) (b : TreeN) (x : Child (LocalStar.Rootless.r248Arity b))   (ρ : LocalStar.Rootless.R248Word b) (n : TreeN),   LocalStar.Rootless.R165SelfAdjoint o     (LocalStar.Rootless.r181ResponseEval o (LocalStar.Rootless.p3lResidualCutExpr o b x ρ n))"
+      ],
+      "matched_terms": [
+        "residual.*rank"
+      ]
+    },
+    {
+      "module": "Phase3_0012.ResidualRank",
+      "source": "PHASE_III/Phase3_0012/ResidualRank.lean",
+      "line": 58,
+      "name": "p3lResidualRankExpr",
+      "kind": "def",
+      "scope": "D",
+      "module_status": "HOST_KERNEL_CHECKED_PRODUCTIVE",
+      "sha256": "93a050b9f757d9ba4eeb321208a3c71234b43d1f0185e91a6c5f82ff99f5e275",
+      "registered_names": [],
+      "registered_types": [],
+      "matched_terms": [
+        "residual.*rank"
+      ]
+    },
+    {
+      "module": "Phase3_0012.ResidualRank",
+      "source": "PHASE_III/Phase3_0012/ResidualRank.lean",
+      "line": 61,
+      "name": "p3l_eval_residual_rank",
+      "kind": "theorem",
+      "scope": "D",
+      "module_status": "HOST_KERNEL_CHECKED_PRODUCTIVE",
+      "sha256": "93a050b9f757d9ba4eeb321208a3c71234b43d1f0185e91a6c5f82ff99f5e275",
+      "registered_names": [
+        "LocalStar.Rootless.p3l_eval_residual_rank"
+      ],
+      "registered_types": [
+        "∀ (o : LocalStar.Rootless.OmegaNode TreeN.zero) (b : TreeN) (x : Child (LocalStar.Rootless.r248Arity b))   (ρ : LocalStar.Rootless.R248Word b) (n : TreeN) (X : LocalStar.Rootless.R174Vector o),   LocalStar.Rootless.r181ResponseEval o (LocalStar.Rootless.p3lResidualRankExpr o b x ρ n) X =     LocalStar.Rootless.r184Outer o       (LocalStar.Rootless.omegaHaarCompletion_difference o (LocalStar.Rootless.r249Eta o b (x :: ρ))         (LocalStar.Rootless.p3dStage o b (x :: ρ) n))       (LocalStar.Rootless.omegaHaarCompletion_difference o (LocalStar.Rootless.r249Eta o b (x :: ρ))         (LocalStar.Rootless.p3dStage o b (x :: ρ) n))       X"
+      ],
+      "matched_terms": [
+        "residual.*rank"
+      ]
+    },
+    {
+      "module": "Phase3_0012.ResidualRank",
+      "source": "PHASE_III/Phase3_0012/ResidualRank.lean",
+      "line": 70,
+      "name": "p3l_residual_tail_orthogonal",
+      "kind": "theorem",
+      "scope": "D",
+      "module_status": "HOST_KERNEL_CHECKED_PRODUCTIVE",
+      "sha256": "93a050b9f757d9ba4eeb321208a3c71234b43d1f0185e91a6c5f82ff99f5e275",
+      "registered_names": [
+        "LocalStar.Rootless.p3l_residual_tail_orthogonal"
+      ],
+      "registered_types": [
+        "∀ (o : LocalStar.Rootless.OmegaNode TreeN.zero) (b : TreeN) (x : Child (LocalStar.Rootless.r248Arity b))   (ρ : LocalStar.Rootless.R248Word b) (n : TreeN),   LocalStar.Rootless.omegaHaarCompletion_pair o       (LocalStar.Rootless.omegaHaarCompletion_difference o (LocalStar.Rootless.r249Eta o b (x :: ρ))         (LocalStar.Rootless.p3cArityLimit o b (x :: ρ)))       (LocalStar.Rootless.omegaHaarCompletion_difference o (LocalStar.Rootless.p3cArityLimit o b (x :: ρ))         (LocalStar.Rootless.p3dStage o b (x :: ρ) n)) =     𝟘"
+      ],
+      "matched_terms": [
+        "residual.*rank"
+      ]
+    },
+    {
+      "module": "Phase3_0012.ResidualRank",
+      "source": "PHASE_III/Phase3_0012/ResidualRank.lean",
+      "line": 73,
+      "name": "p3l_residual_distance",
+      "kind": "theorem",
+      "scope": "D",
+      "module_status": "HOST_KERNEL_CHECKED_PRODUCTIVE",
+      "sha256": "93a050b9f757d9ba4eeb321208a3c71234b43d1f0185e91a6c5f82ff99f5e275",
+      "registered_names": [
+        "LocalStar.Rootless.p3l_residual_distance"
+      ],
+      "registered_types": [
+        "∀ (o : LocalStar.Rootless.OmegaNode TreeN.zero) (b : TreeN) (x : Child (LocalStar.Rootless.r248Arity b))   (ρ : LocalStar.Rootless.R248Word b) (n : TreeN),   LocalStar.Rootless.r73HaarSqDist o       (LocalStar.Rootless.omegaHaarCompletion_difference o (LocalStar.Rootless.r249Eta o b (x :: ρ))         (LocalStar.Rootless.p3cArityLimit o b (x :: ρ)))       (LocalStar.Rootless.omegaHaarCompletion_difference o (LocalStar.Rootless.r249Eta o b (x :: ρ))         (LocalStar.Rootless.p3dStage o b (x :: ρ) n)) =     TreeR.ofQ (LocalStar.Rootless.p3cTailQ b (Word.depth (x :: ρ)) (b + n))"
+      ],
+      "matched_terms": [
+        "residual.*rank"
+      ]
+    },
+    {
+      "module": "Phase3_0013.AdjacentPairing",
+      "source": "PHASE_III/Phase3_0013/AdjacentPairing.lean",
+      "line": 8,
+      "name": "p3mAdjacentMatching",
+      "kind": "def",
+      "scope": "D",
+      "module_status": "ISOLATED_KERNEL_CHECKED_INTEGRATION_PENDING",
+      "sha256": "106c42437f33c26953d93f23325113889f7f45f240ca461dd343dc27a597d9a7",
+      "registered_names": [],
+      "registered_types": [],
+      "matched_terms": [
+        "pair.*(orientation|matching)"
+      ]
+    },
+    {
+      "module": "Phase3_0013.AdjacentPairing",
+      "source": "PHASE_III/Phase3_0013/AdjacentPairing.lean",
+      "line": 11,
+      "name": "p3m_adjacent_matching_even",
+      "kind": "theorem",
+      "scope": "D",
+      "module_status": "ISOLATED_KERNEL_CHECKED_INTEGRATION_PENDING",
+      "sha256": "106c42437f33c26953d93f23325113889f7f45f240ca461dd343dc27a597d9a7",
+      "registered_names": [],
+      "registered_types": [],
+      "matched_terms": [
+        "pair.*(orientation|matching)"
+      ]
+    },
+    {
+      "module": "Phase3_0013.AdjacentPairing",
+      "source": "PHASE_III/Phase3_0013/AdjacentPairing.lean",
+      "line": 33,
+      "name": "p3m_adjacent_matching_odd",
+      "kind": "theorem",
+      "scope": "D",
+      "module_status": "ISOLATED_KERNEL_CHECKED_INTEGRATION_PENDING",
+      "sha256": "106c42437f33c26953d93f23325113889f7f45f240ca461dd343dc27a597d9a7",
+      "registered_names": [],
+      "registered_types": [],
+      "matched_terms": [
+        "pair.*(orientation|matching)"
+      ]
+    },
+    {
+      "module": "Phase3_0013.AdjacentPairing",
+      "source": "PHASE_III/Phase3_0013/AdjacentPairing.lean",
+      "line": 37,
+      "name": "p3m_adjacent_matching_unique",
+      "kind": "theorem",
+      "scope": "D",
+      "module_status": "ISOLATED_KERNEL_CHECKED_INTEGRATION_PENDING",
+      "sha256": "106c42437f33c26953d93f23325113889f7f45f240ca461dd343dc27a597d9a7",
+      "registered_names": [],
+      "registered_types": [],
+      "matched_terms": [
+        "pair.*(orientation|matching)"
+      ]
+    },
+    {
+      "module": "Phase3_0013.OrderedPair",
+      "source": "PHASE_III/Phase3_0013/OrderedPair.lean",
+      "line": 97,
+      "name": "p3m_ordered_orientation",
+      "kind": "theorem",
+      "scope": "D",
+      "module_status": "ISOLATED_KERNEL_CHECKED_INTEGRATION_PENDING",
+      "sha256": "e993a866bb2e421672425d660b089a5b80b6c30d0793867f53f865ac73426c08",
+      "registered_names": [],
+      "registered_types": [],
+      "matched_terms": [
+        "pair.*(orientation|matching)"
+      ]
+    }
+  ],
+  "limitations": "No match is not proof of absence. Scope/status is copied from registry, not independently established. Read actual definitions and graph separately. Includes only registered modules."
+}

@@ -1,0 +1,20 @@
+Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)
+df52240352e26175ff23902cd195cefff90646a29c3a6dbcf3ce83f49d612595  drp-window/CNNA_Phase_3.0177_OutletGeometry_FullProject.zip
+30a73ec68c5a5768bd9e469586a4847e58c348ddec4abd372e2fed77e289985a  drp-window/GenesisDRPSourceCalibration.lean
+c5e103bf1f2cd7ef1b4894c386cfa929115a8409a2be3a014a9213e021efc85d  drp-window/GenesisDRPPortInverse.lean
+a471d69aed0d61430ae2452a3a88e5f2a97b5b1234df9f816299a6e0d0686a53  drp-window/GenesisDRPProtectedBurst.lean
+36ff5491b35b1e7178cad909074df2b2e9bf1054f9c1a5c7f6702c580ca5f6e8  drp-window/GenesisDRPProtectedBridge.lean
+d63f261129e4d996e3f237cb6b8cfe892a461c75bd28ce4af3e2394d52490b6a  cnna-exclusive-record/GenesisDRPExclusiveRecord.lean
+Targeted module check against archive-built dependencies and the source-calibration overlay.
+'LocalStar.Rootless.ff_drp_linear_records_both' depends on axioms: [propext, Quot.sound]
+'LocalStar.Rootless.ff_drp_calibrated_source_energy' depends on axioms: [propext, Quot.sound]
+'LocalStar.Rootless.ff_drp_calibrated_both_permanent' depends on axioms: [propext, Quot.sound]
+'LocalStar.Rootless.ff_drp_calibrated_balanced_common_rule' depends on axioms: [propext, Quot.sound]
+'LocalStar.Rootless.ff_drp_calibrated_no_equivariant_selection' depends on axioms: [propext, Quot.sound]
+'LocalStar.Rootless.ff_drp_no_quadratic_deterministic_recoding' depends on axioms: [propext, Quot.sound]
+'LocalStar.Rootless.ff_drp_binary_ternary_gain' depends on axioms: [propext, Quot.sound]
+'LocalStar.Rootless.ff_drp_binary_ternary_gain_nonzero' depends on axioms: [propext, Quot.sound]
+'LocalStar.Rootless.ff_drp_same_source_energy_two_records' depends on axioms: [propext, Quot.sound]
+'LocalStar.Rootless.ff_drp_binary_label_must_flip' does not depend on any axioms
+'LocalStar.Rootless.ff_drp_actual_source_no_quadratic_recoding' depends on axioms: [propext, Quot.sound]
+Explicit gain, equal-energy counterexample, symmetry and four sharp-recoding cases checked.

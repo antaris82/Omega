@@ -1,0 +1,9 @@
+/home/claude/p3gu/controls/W2_frozen_inlet.lean:24:38: error: Application type mismatch: The last
+  hc
+argument has type
+  c.idx ≠ g.out.idx
+but is expected to have type
+  c.idx ≠ g.inlet.idx
+in the application
+  ff_foil_race_cell_frozen p g c hc hc
+'LocalStar.Rootless.w2' depends on axioms: [propext, sorryAx, Quot.sound]

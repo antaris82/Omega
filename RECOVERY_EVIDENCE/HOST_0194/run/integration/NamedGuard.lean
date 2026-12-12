@@ -1,0 +1,54 @@
+import Lean
+import Phase3_0193.GenesisDRPRecordPullback
+import Phase3_0193.GenesisFoilPulledFeedback
+
+open Lean Elab Command in
+
+run_cmd do
+  let guardModules : List Lean.Name := [`Phase3_0193.GenesisDRPRecordPullback, `Phase3_0193.GenesisFoilPulledFeedback]
+  let localMode : Bool := false
+  let env ← getEnv
+  let allowed : List Name := [``propext, ``Quot.sound]
+  let mut bad : Array String := #[]
+  let mut n : Nat := 0
+  let mut seen : List Name := []
+  for (c, ci) in env.constants.toList do
+    let isLocal := (env.getModuleIdxFor? c).isNone
+    let m : Lean.Name := match env.getModuleIdxFor? c with
+      | some idx => (env.header.moduleNames[idx.toNat]?).getD Lean.Name.anonymous
+      | none => `_local
+    if isLocal then
+      if !localMode || c.isInternal then continue
+    else if !(guardModules.contains m) then continue
+    n := n + 1
+    if !seen.contains m then seen := m :: seen
+    if ci.type.hasSorry then bad := bad.push s!"{c}: sorry in type"
+    match ci.value? (allowOpaque := true) with
+    | some v => if v.hasSorry then bad := bad.push s!"{c}: sorry in value"
+    | none => pure ()
+    match ci with
+    | .axiomInfo _ => bad := bad.push s!"{c}: axiom declaration"
+    | .opaqueInfo _ => bad := bad.push s!"{c}: opaque declaration"
+    | _ => pure ()
+    if ci.isUnsafe then bad := bad.push s!"{c}: unsafe"
+    if (Compiler.implementedByAttr.getParam? env c).isSome then bad := bad.push s!"{c}: implemented_by"
+    let axs ← liftCoreM (collectAxioms c)
+    for a in axs do
+      if !allowed.contains a then bad := bad.push s!"{c}: forbidden axiom {a}"
+  for m in guardModules do
+    if !seen.contains m then bad := bad.push s!"module without constants: {m}"
+  if localMode && !seen.contains `_local then bad := bad.push "no local constants"
+  let targetNames : List Lean.Name := [`LocalStar.Rootless.ff_drp_protected_round_native_adjoint, `LocalStar.Rootless.ff_drp_protected_rounds_native_adjoint, `LocalStar.Rootless.ff_drp_pullback_recovers_source_axes, `LocalStar.Rootless.ff_drp_pulled_axes_complete, `LocalStar.Rootless.ff_drp_pulled_axes_energy, `LocalStar.Rootless.ff_drp_pulled_axes_initially_both_dark, `LocalStar.Rootless.ff_drp_pulled_axes_orthogonal, `LocalStar.Rootless.ff_drp_pulled_record_observed_energy, `LocalStar.Rootless.ff_drp_pulled_record_pair, `LocalStar.Rootless.ff_drp_record_advance_native_adjoint, `LocalStar.Rootless.ff_drp_register_projection_calibrated_source, `LocalStar.Rootless.ff_drp_reverse_protected_rounds_left_inverse, `LocalStar.Rootless.ff_drp_writer_native_adjoint, `LocalStar.Rootless.ff_foil_axis_turn_left_pair, `LocalStar.Rootless.ff_foil_axis_turn_right_pair, `LocalStar.Rootless.ff_foil_axis_turn_tangent, `LocalStar.Rootless.ff_foil_pulled_cayley_unit, `LocalStar.Rootless.ff_foil_pulled_feedback_read_locked, `LocalStar.Rootless.ff_foil_pulled_rotation_energy, `LocalStar.Rootless.ff_foil_pulled_turn_left_pair]
+  for c in targetNames do
+    match env.find? c with
+    | none => bad := bad.push s!"{c}: target constant missing"
+    | some ci =>
+      if ci.type.hasSorry then bad := bad.push s!"{c}: sorry in type (name lookup)"
+      match ci.value? (allowOpaque := true) with
+      | some v => if v.hasSorry then bad := bad.push s!"{c}: sorry in value (name lookup)"
+      | none => pure ()
+      let axs ← liftCoreM (collectAxioms c)
+      for a in axs do
+        if !allowed.contains a then bad := bad.push s!"{c}: forbidden axiom {a} (name lookup)"
+  if bad.isEmpty then Lean.logInfo m!"HOST GUARD PASS: {n} enumerated constants, {targetNames.length} named targets"
+  else throwError m!"HOST GUARD FAIL ({bad.size}): {bad.toList.take 20}"

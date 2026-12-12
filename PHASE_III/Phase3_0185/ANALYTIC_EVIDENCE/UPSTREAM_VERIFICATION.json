@@ -1,0 +1,32 @@
+{
+  "GenesisDRPReservoirPhase": {
+    "source_sha256": "6093d37d76b2ca8ed323996e7bb57c5c8778ccfda88efdbedc1d10e5266b1c93",
+    "audit_sha256": "578016545e82fddc17f98fe6874bd668fab47ae3df2b1dbac3b6b905c6fd40aa",
+    "native_targets": 15,
+    "status": "ISOLATED_UPSTREAM_KERNEL_CHECKED"
+  },
+  "GenesisDRPPhasePreparation": {
+    "source_sha256": "2c09d203ff635e824c7653b3dbe0a663777482cc8da546bd4fca6bbc38337801",
+    "audit_sha256": "d5b3685b7c75b79a7923ae227d2da8cedb78a0972392c3f54ceec7903353494c",
+    "native_targets": 13,
+    "status": "ISOLATED_UPSTREAM_KERNEL_CHECKED"
+  },
+  "GenesisDRPMatchedLoading": {
+    "source_sha256": "3426aadcaa7ffdc94b3a8e3bb1450f014a921145ac3fc4b8178f85e60aa90640",
+    "audit_sha256": "155502092b95d1e21589b42fadeffb0900c2e594c91d934470009678de7b40e8",
+    "native_targets": 11,
+    "status": "ISOLATED_UPSTREAM_KERNEL_CHECKED"
+  },
+  "GenesisDRPLoadOptimality": {
+    "source_sha256": "7bfa448c58ea2c0140b99d17573a2fe82329978ef973cbd8a071b5887d9c1ad4",
+    "audit_sha256": "a6ee56c65f1627e0d465f0f10218d30a42dada75884b031d4405cc02bf0df506",
+    "native_targets": 12,
+    "status": "ISOLATED_UPSTREAM_KERNEL_CHECKED"
+  },
+  "GenesisDRPDarkReserve": {
+    "source_sha256": "442ef22c77d2fa897c6cf649e619d2bc4c6def9a098052888af4812846e33c5f",
+    "audit_sha256": "de99e5fd2fe78d381ce4b4cb6c74adca2add80a0cf8d3eb9b1b79aebac42393f",
+    "native_targets": 12,
+    "status": "ISOLATED_UPSTREAM_KERNEL_CHECKED"
+  }
+}

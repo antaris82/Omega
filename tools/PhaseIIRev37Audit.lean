@@ -1,0 +1,6 @@
+import Rootless_Global.G766CompModulusDischarge
+
+#print axioms LocalStar.Rootless.r37CompCauchy_modulus_of_lpo_uniqueBinary
+#print axioms LocalStar.Rootless.r37CompModFree_of_complete_lpo_uniqueBinary
+#print axioms LocalStar.Rootless.r37CompConverges_named
+#print axioms LocalStar.Rootless.r37CompComplete_iff_modFree_of_lpo_uniqueBinary

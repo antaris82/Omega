@@ -1,0 +1,4 @@
+'LocalStar.Rootless.ffDRPBatchCount' depends on axioms: [Quot.sound]
+'LocalStar.Rootless.ff_drp_batch_count_balance' depends on axioms: [propext, Quot.sound]
+'LocalStar.Rootless.ff_drp_batch_count_bracket' depends on axioms: [propext, Quot.sound]
+'ff_batch_probe_em' depends on axioms: [propext, Classical.choice, Quot.sound]

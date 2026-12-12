@@ -1,0 +1,10 @@
+{
+  "last_full_release": "R72",
+  "r74_delta": "hostconfirmed",
+  "r75c_three_theorems": "isolated_host_kernel_checked",
+  "new_R206_library": "NOT_RUN",
+  "new_R75D_six_theorems": "NOT_RUN",
+  "source_module_sha256": "5090cbbf00b2afd29856e60512415ab9bd362d6d02876deda7604ada26a0f437",
+  "old_dag": "R72_1542_MODULES",
+  "editorial_gate": "NOT_READY"
+}

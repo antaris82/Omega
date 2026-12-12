@@ -1,0 +1,13 @@
+step	elapsed_seconds	exit
+versions	0	0
+plan	2	0
+default_build	3	0
+delta_axioms	1	0
+guard_generate	0	0
+named_guard	9	0
+delta_premises	2	0
+delta_premises_coverage	0	0
+graph_delta_prepare	0	0
+graph_delta_export	2	0
+graph_delta_coverage	0	0
+final_plan	2	0

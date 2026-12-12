@@ -1,0 +1,21 @@
+/tmp/p3gd_mut/W2.lean:51:46: error: Tactic `rewrite` failed: Did not find an occurrence of the pattern
+  B ?p ?A (S ?p ?r ?«B»)
+in the target expression
+  omegaRealTwo * omegaRealTwo * B p y (P p d x) +
+      (-(omegaRealTwo * B p y (P p a x)) + (-(omegaRealTwo * B p y (P p d x)) + B p y x)) =
+    B p y x + -B p y (p3netDelta p a d x)
+
+p : N
+a d : OmegaHaarAnchorIndex
+hd : OmegaHaarAnchorLE d a
+x y : H p
+⊢ omegaRealTwo * omegaRealTwo * B p y (P p d x) +
+      (-(omegaRealTwo * B p y (P p a x)) + (-(omegaRealTwo * B p y (P p d x)) + B p y x)) =
+    B p y x + -B p y (p3netDelta p a d x)
+'LocalStar.Rootless.ff_cell_nested_complement_idem' depends on axioms: [propext, Quot.sound]
+'LocalStar.Rootless.ff_cell_complement_word' depends on axioms: [propext, sorryAx, Quot.sound]
+'LocalStar.Rootless.ff_cell_cross_intertwine' depends on axioms: [propext, Quot.sound]
+'LocalStar.Rootless.ff_cell_dark_two_cycle' depends on axioms: [propext, Quot.sound]
+'LocalStar.Rootless.ff_cell_dark_full_orbit' depends on axioms: [propext, Quot.sound]
+'LocalStar.Rootless.ff_cell_dark_projected_orbit' depends on axioms: [propext, Quot.sound]
+'LocalStar.Rootless.ff_cell_dark_no_fresh_emission' depends on axioms: [propext, Quot.sound]

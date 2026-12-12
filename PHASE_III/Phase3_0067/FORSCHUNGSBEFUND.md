@@ -1,0 +1,22 @@
+# Phase 3.0067 — gekoppelter Eliminationsresponse
+
+## Forschungsprinzip
+Ω bleibt statisch. Keine ontische Selektion von b, Signatur oder Physik. Eine Elimination wirkt zugleich auf den erhaltenen Elternstern und den eliminierten Kindstern. Die vollständigen Kreuzblöcke sind wesentlich; generische Algebra ist ein legitimes Ergebnis der Genesis.
+
+## Mathematische Herleitung (nicht neuer Kernelbefund)
+Auf der Ebene aus eingehender Einheitskante e und normierter ausgehender Summe f gilt A=(b,√b;√b,1)/(b+1), R=ee*. X=RA(1−R)+(1−R)AR, K=[R,A]. X²=b/(b+1)² I, K²=−b/(b+1)² I. Normierung liefert S²=I, J²=−I; H=2R−I, HS=J, SH=−J. [H,S]=2J, [H,J]=2S, [S,J]=−2H. Cl(2,0), split-quaternionische Algebra, sl(2,R). Rotation aI+cJ erhält Energie wenn a²+c²=1; Boost aI+dS erhält H wenn a²−d²=1. Keine physikalische Identifikation.
+
+Vollständiger oberer Stern mit m Kanten: normiertes N_v hat Anteil 1/√m an e. Kompression auf N_v/√m und f: diagonal 1−1/[m(b+1)], 1/(b+1), offdiagonal √(b/m)/(b+1). Eigenwerte 1,(m−1)/[m(b+1)]. Für m>1 keine Projektion; transversaler Rest e−N_v/m muss erhalten bleiben (Orientierung der gemeinsamen Kante positiv). J auf gemeinsamer Ebene vertauscht Kern und Bild des Eliminationsprojektors; kein Abstieg auf dessen eindimensionalen Quotienten.
+
+## Tiefe, Lie, Quaternionen, Spin und Transport
+Zwei konsekutive Ebenen (A,B),(C,D): nur E(B,C)=1/√b unter den Kreuzpaarungen. Bei b>1 unabhängige vier Vektoren, b=1 dreidimensional, sofern nächste Verzweigung positiv. W(x,y)=xy*−yx*. [W(A,B),W(C,D)]=W(A,D)/√b. Weitere Klammern erzeugen W(B,D), W(A,C), W(B,C). Vollständiger reeller Lie-Abschluss so(4) bzw. so(3). Vergleich mit G647 (r175QuatPlus_bracket/r175QuatMinus_bracket), G649 und älteren ResponseGenesisLongitudinal-Modulen; Quaternionendarstellung auf gemeinsamer Viererebene mathematisch möglich, konkrete Identifikation mit Bestandsframe offen.
+
+Produkt der Reflexionen (2R−I)(2A−I) auf Ebene = ((b−1)I+2√b J)/(b+1). Rotor r=(√b I+J)/√(b+1), r²=R_rot; ±r liefern denselben Rotationswinkel bei Konjugation auf H,S. Spin-Anschluss lokal, nicht physikalischer Spin. Benachbarte solche Rotationen nicht kommutativ; D-Komponente des Unterschieds R2 R1 A−R1 R2 A (D normiert) = ±4√k/[(b+1)(k+1)] je nach Orientierung/Reihenfolge. Operationen-Gruppenkommutator nichttrivial; keine Behauptung über primitive geschlossene Wege oder eine bereits definierte Transportverbindung. Für geschlossene Baumwege und nichtverschwindende reelle Inzidenzüberlappungen tritt jede Kante gerade oft auf, Produkt positiv; keine entsprechende Z2-Phase. Keine globale J-Identifikation. Assoziative Operatoren ergeben nicht ohne weitere Operation die Oktonionenmultiplikation.
+
+## Green, Rand und Zeta
+Claudes Green-Präfix-Vorschlag bereits produktiv: G734 r190Green_common_edge_count/r190DtN_green_column_action, G735 r191DtN_inverse_median_depth, G736 r192Median_prefix. Kein Duplikat. Neu: bedingte Green-Spalte G_a^r(t,x)=G_a(t,x)−G_a(t,r)G_a(r,x)/G_a(r,r), a≠r, verschwindet an a,r; Test auf g(a)=g(r)=0 reproduziert g(t). Kandidat GreenPinDual nutzt bestehende Green/current Sätze. Wiederum T19; voller wired/globaler Grenzsatz offen.
+
+Für ein ausgewähltes reguläres b-Teilnetz mit vollständig geerdetem Tiefenrand auf Elternseite: R_n=(1−b^(−n))/(b−1), g_N=1/(1+R_(N−1)), b>1; b=1 g_N=1/N. Kein Randkontext ausgewählt. Nicht mit bloßer Erdung eines einzelnen Rückwärtsstrahls verwechseln. Wiedernutzung WiredClosedForm. RelativeMoments isoliert geprüft 3.0066; Anschluss an echte regularisierte Responseinverse noch offen. N6 literal k=0, B4, T19 wired, RUN2-B05-2, Rev48 Σ1/SequenceLifting/Fan offen, P97 produktiv. Keine neue behauptete Schließung dieser Pflichten.
+
+## Lean und Evidenz
+28 öffentliche statische Kandidaten (einschließlich Definitionen) in vier Modulen: CoupledElimination, CoupledAlgebra, CoupledDepthLie, GreenPinDual. Die tatsächlichen markierten Schalen, Normalen, Kantenprojektionen und äußeren Schiefoperatoren werden wiederverwendet. Vollständiger Lie-Abschluss, Rotor und Kompressionsspektrum oben sind mathematische Herleitungen, keine neuen Kernelsätze. EXACT_CHECK.py: 1782 exakte Modellassertionen, siehe Log. 1935 Lean-Dateien lexikalisch inventarisiert; gezielte Quellprüfung, keine vollständige semantische Prüfung. Host 3.0066 ohne Patch übernommen; 11 produktiv, 15 isoliert und zur Integration konfiguriert. Neue Kandidaten nicht in Lake. Keine lokale Lean-Installation. T/V-Graph nur Hostexport; Kandidatenreferenzen separat.

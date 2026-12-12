@@ -1,0 +1,31 @@
+{
+  "status": "semantic continuation, not actual kernel edges",
+  "actual_host_graph": {
+    "V": 881456,
+    "T": 408934,
+    "N": 36907
+  },
+  "extends": [
+    "Phase3_0159.GenesisEntryObstruction",
+    "Phase3_0185.GenesisDRPReadyCapacity",
+    "Phase3_0189.GenesisDRPExclusiveRecord",
+    "Phase3_0190.GenesisFoilSelectionNoGo",
+    "Phase3_0191.GenesisFoilAffineSegment",
+    "Phase3_0192.GenesisFoilExteriorBudget",
+    "Phase3_0193.GenesisFoilPulledFeedback"
+  ],
+  "new_native_reuse": [
+    "Phase3_0194.GenesisFoilOutgoingOrientation"
+  ],
+  "analytic": [
+    "outgoing boundary insufficient across allowed couplings",
+    "passive diagonal sign obstruction",
+    "finite injection into invariant finite outcomes obstruction",
+    "invertible finite flow versus singular asymptotic limit"
+  ],
+  "open": [
+    "derived state-dependent feedback and orientation",
+    "residual law",
+    "finite exclusive record"
+  ]
+}

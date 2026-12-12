@@ -1,0 +1,9 @@
+✔ [35/40] Built LocalStar.ChildPerm (1.5s)
+✔ [36/40] Built LocalStar.Census (3.2s)
+✔ [37/40] Built LocalStar.ResponseAtlas (559ms)
+✔ [38/40] Built LocalStar.SpectralClassification (943ms)
+✔ [39/40] Built LocalStar.PermutationClassification (745ms)
+✔ [40/40] Built LocalStar.StarSimplex (533ms)
+Build completed successfully (40 jobs).
+'LocalStar.cnnaStarDynamicDefectNumerator' depends on axioms: [propext, Quot.sound]
+'LocalStar.cnnaDynamicPivotDefect' depends on axioms: [propext, Quot.sound]

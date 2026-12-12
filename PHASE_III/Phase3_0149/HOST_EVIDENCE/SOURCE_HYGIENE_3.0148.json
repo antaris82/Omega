@@ -1,0 +1,136 @@
+{
+  "policy": "Line-preserving removal of file-wide resource options only. Claude reports individual modules compile without them; new integration must recheck the edited source. Original isolated index remains unchanged. Additionally remove the unused Init.Omega import from IntrinsicLaneRead (no omega tactic in the intrinsic source); this import removal has not been kernel-checked.",
+  "edits": [
+    {
+      "file": "CellCovariance.lean",
+      "old_sha256": "f2f68bd97bb2ce12dabcaccfa0c84f005c58bccdc55d1d0e5a90529a79ac2a85",
+      "new_sha256": "1c8dd96b575835ec47259ffea189e867232eacf7b2e9ae85f411036333f6fd22",
+      "removed": [
+        {
+          "line": 6,
+          "text": "set_option maxRecDepth 3500"
+        }
+      ]
+    },
+    {
+      "file": "DirectedAperture.lean",
+      "old_sha256": "fc8eda0015669d73d509d2f075860aefae9033953792281acfbdd16b4b36ed13",
+      "new_sha256": "003ec8e3606973b3a6f2274da2d1363ae87ffcfab8c3faa0b511277b494f105c",
+      "removed": [
+        {
+          "line": 6,
+          "text": "set_option maxRecDepth 3500"
+        },
+        {
+          "line": 7,
+          "text": "set_option maxHeartbeats 1500000"
+        }
+      ]
+    },
+    {
+      "file": "GenesisEdgePreparation.lean",
+      "old_sha256": "3e4a9a9948ba879fb9c62690a1b6a80e7027d6f28ce712825d1cad0f2e4b02cf",
+      "new_sha256": "e4a2613c3d97dc0f68e06639e8c83c32ee9ffc576f6f778c007132cf44b73895",
+      "removed": [
+        {
+          "line": 7,
+          "text": "set_option maxRecDepth 3500"
+        },
+        {
+          "line": 8,
+          "text": "set_option maxHeartbeats 1500000"
+        }
+      ]
+    },
+    {
+      "file": "GenesisResponseOrder.lean",
+      "old_sha256": "42997d0cd7e51b380c9bf93efaf31289636a0401d02db35c17adbe1f1561d4dd",
+      "new_sha256": "038d169a2afdb87b33ce66930a3ff6f33bd6b82063f939e0fc20429692e2b37b",
+      "removed": [
+        {
+          "line": 9,
+          "text": "set_option maxRecDepth 3500"
+        },
+        {
+          "line": 10,
+          "text": "set_option maxHeartbeats 1500000"
+        }
+      ]
+    },
+    {
+      "file": "IntrinsicActualAdapter.lean",
+      "old_sha256": "c234e2c435bc5c576ef1d39986998751efa75be17dfd8c40fdd0763e209d9ee2",
+      "new_sha256": "8da3577a484d40ef1939327a374d8c3e892164114f27a495ea921ed8267bef29",
+      "removed": [
+        {
+          "line": 8,
+          "text": "set_option maxRecDepth 3500"
+        },
+        {
+          "line": 9,
+          "text": "set_option maxHeartbeats 30000"
+        }
+      ]
+    },
+    {
+      "file": "IntrinsicHistoryBridge.lean",
+      "old_sha256": "48952a54d3ce9173865eea968398dbde0145bf7c11b6a4eede7b7000642373b4",
+      "new_sha256": "1d80f857a4b4ced03058db9e36c838adbff125e5625cf8d43e64032ec060c763",
+      "removed": [
+        {
+          "line": 6,
+          "text": "set_option maxRecDepth 3500"
+        },
+        {
+          "line": 7,
+          "text": "set_option maxHeartbeats 40000"
+        }
+      ]
+    },
+    {
+      "file": "IntrinsicLaneRead.lean",
+      "old_sha256": "0853d8e75936081c5660553053f9f6a3c6bbc92779beca453b86fea89ffe69ce",
+      "new_sha256": "b6fff406a1f6ee1581c8a8b208ecbb831c5ce973282a2454d874dd5a68645a85",
+      "removed": [
+        {
+          "line": 9,
+          "text": "set_option maxHeartbeats 1500000"
+        },
+        {
+          "line": 2,
+          "text": "import Init.Omega"
+        }
+      ]
+    },
+    {
+      "file": "ResponseComplementNet.lean",
+      "old_sha256": "deaee11f1879ef7dd025f2185f95a01693f0d0cea5b20cb5d0f73b1f2cd3b6e3",
+      "new_sha256": "e36c9af41e94f64b8279426970e4aea54e8f2608171df382a90401ba5a3b2c33",
+      "removed": [
+        {
+          "line": 7,
+          "text": "set_option maxRecDepth 3500"
+        },
+        {
+          "line": 8,
+          "text": "set_option maxHeartbeats 1500000"
+        }
+      ]
+    },
+    {
+      "file": "ResponseCoreResolution.lean",
+      "old_sha256": "28ba524370c8be0af4800f3811aa8a935f3b3445c7b5ad2f5a128bf62dba04fb",
+      "new_sha256": "4ec8b38966ad16ba699a27afd33775f954e0f4ecace5a56499417fec0ddf07d9",
+      "removed": [
+        {
+          "line": 7,
+          "text": "set_option maxRecDepth 3500"
+        },
+        {
+          "line": 8,
+          "text": "set_option maxHeartbeats 1500000"
+        }
+      ]
+    }
+  ]
+}

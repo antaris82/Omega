@@ -1,0 +1,9 @@
+/home/claude/p3gt/controls/W1_budget_nonstrict.lean:19:53: error: Application type mismatch: The argument
+  hb
+has type
+  s ≤ l + r
+but is expected to have type
+  s < l + r
+in the application
+  ff_foil_race_no_double_before_total w v l r s hw hb
+'LocalStar.Rootless.w1_budget' depends on axioms: [propext, sorryAx, Quot.sound]

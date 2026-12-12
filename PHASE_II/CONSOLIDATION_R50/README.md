@@ -1,0 +1,7 @@
+# R50 — Run-2 and Run-3 consolidation
+
+**Historical stage:** This describes the work at this revision, not the current host status. See the [current project overview](../../README.md). Historical commands below are reference information, not required routine validation.
+
+An additive evidence layer for 19 Run-2 and 13 Run-3 finding groups, with 30 individually host-checked Lean files. `RESULT_STATUS.tsv`, `OPEN_PROOF_OBLIGATIONS.tsv` and `CONSOLIDATION_INDEX.json` distinguish partial theorems, informal conclusions and integration. Run2CMarkovBridge replaces overlapping separate files; ExternalPhaseAdjoint uses the checked abbrev version; B01 uses its corrected file. The substantive findings concern energy/apartness, Markov-relative positivity and the external Hermitian adjoint of the projector phase. No general Hilbert completeness or physical time follows.
+
+The historical R50 joint host check subsequently passed with the corrected 81-declaration audit, four release audits and `lake check`. R51 was a separate investigation; R52 later integrated its four independently checked files. The concrete half-phase B03-3 is not a universal half-phase theorem. Informal Coxeter, Clifford, rate and Cartan derivations in `INFORMAL_PROOF_DERIVATIONS.md` and the staged module remain distinct from that release evidence. `bash PHASE_II/CONSOLIDATION_R50/check_release_host.sh` was the original release command.

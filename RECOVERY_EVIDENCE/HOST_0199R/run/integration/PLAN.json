@@ -1,0 +1,25 @@
+{
+  "baseline": "incremental:8f34f9318ad7fd9c",
+  "last_full_release": "3.0004",
+  "changed": [
+    "Phase3_0199.GenesisFoilAdjacentTransport",
+    "Phase3_0199.GenesisFoilExactComparison",
+    "Phase3_0199.GenesisFoilFutureQuotient"
+  ],
+  "affected": [
+    "Phase3_0199.GenesisFoilAdjacentTransport",
+    "Phase3_0199.GenesisFoilExactComparison",
+    "Phase3_0199.GenesisFoilFutureQuotient"
+  ],
+  "optional_libraries": [],
+  "math_audit": [
+    "Phase3_0199.GenesisFoilAdjacentTransport",
+    "Phase3_0199.GenesisFoilExactComparison",
+    "Phase3_0199.GenesisFoilFutureQuotient"
+  ],
+  "technical_audits": [],
+  "scope": "source delta plus reverse import closure; no fresh global premise/T/V export",
+  "baseline_sha256": "f5b034c5552dea31ffe8622a922665248227707cbe14aea957107b5e32ec54fe",
+  "premise_export_requested": true,
+  "graph_export_requested": true
+}

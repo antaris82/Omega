@@ -1,0 +1,22 @@
+Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)
+daf2e0359fbde054bad960c77e42fd6aa8053fc49759e5c9479fa81d86feddf4  drp-window/GenesisDRPFivePulse.lean
+93cb0f2c729fa784ae1614b766f41dfbdb29b1d8b245487a400486ca86e615fd  drp-window/GenesisDRPFixedLag.lean
+35232a0cab0cf1d5274e9605a89a0152356326c58d405e1ea9df959df7a925de  drp-window/GenesisDRPFixedWindow.lean
+855f28cfacb0d070e0972ec5db2d4aa588c5d785a905ed2738103564512eaad1  drp-window/GenesisDRPHomometric.lean
+62d5c817d221beb3dbe5649ed1a3c22ba22ae4ca8a0d9919b085af34970b328c  drp-window/GenesisDRPStationaryPort.lean
+3b1d7a594de08b6b777925f34c2b4e7f0d4f8d0096eb9518d7b7bcca8d66e2e3  drp-window/GenesisMixedRecord.lean
+aaf67b82a534dd71d921258bee5071966a04c4f41b018983f21ea34a0cbae29b  drp-window/GenesisRecordAperture.lean
+df52240352e26175ff23902cd195cefff90646a29c3a6dbcf3ce83f49d612595  drp-window/CNNA_Phase_3.0177_OutletGeometry_FullProject.zip
+Detached target; no full Lake build.
+'LocalStar.Rootless.ff_drp_window_deep_bank_dark' depends on axioms: [propext, Quot.sound]
+'LocalStar.Rootless.ff_drp_window_coast_split' depends on axioms: [propext, Quot.sound]
+'LocalStar.Rootless.ff_drp_window_mature' depends on axioms: [propext, Quot.sound]
+'LocalStar.Rootless.ff_drp_window_mature_after' depends on axioms: [propext, Quot.sound]
+'LocalStar.Rootless.ff_drp_window_mature_energy' depends on axioms: [propext, Quot.sound]
+'LocalStar.Rootless.ff_drp_window_forgets_prior_bank' depends on axioms: [propext, Quot.sound]
+'LocalStar.Rootless.ff_drp_window_generated_histories' depends on axioms: [propext, Quot.sound]
+'LocalStar.Rootless.ff_drp_window_generated_forgetting' depends on axioms: [propext, Quot.sound]
+'LocalStar.Rootless.ff_drp_window_generated_moving_record' depends on axioms: [propext, Quot.sound]
+'LocalStar.Rootless.ff_drp_window_binary_mark_nonzero' depends on axioms: [propext, Quot.sound]
+'LocalStar.Rootless.ff_drp_window_source_same_energy' depends on axioms: [propext, Quot.sound]
+'LocalStar.Rootless.ff_drp_window_binary_no_late_predictor' depends on axioms: [propext, Quot.sound]

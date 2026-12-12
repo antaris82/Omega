@@ -1,0 +1,6 @@
+'LocalStar.Rootless.ff_foil_future_shift' does not depend on any axioms
+'LocalStar.Rootless.ff_foil_future_fibre_invariant' depends on axioms: [Quot.sound]
+'LocalStar.Rootless.ff_foil_future_step_mk' depends on axioms: [Quot.sound]
+'LocalStar.Rootless.ff_foil_future_read_mk' does not depend on any axioms
+'LocalStar.Rootless.ff_foil_future_refinement' depends on axioms: [Quot.sound]
+'LocalStar.Rootless.ff_foil_future_refinement_class' depends on axioms: [Quot.sound]

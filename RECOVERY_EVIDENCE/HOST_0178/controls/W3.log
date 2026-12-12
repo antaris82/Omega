@@ -1,0 +1,17 @@
+/tmp/p3gd_mut/W3.lean:112:39: error: Tactic `rewrite` failed: Did not find an occurrence of the pattern
+  D p (P p a ?x) (Q p a ?x)
+in the target expression
+  Q p a (U p a d (D p (P p a (U p a d x)) (P p a (U p a d (P p a x))))) = Z p
+
+p : N
+a d : OmegaHaarAnchorIndex
+x : H p
+hx : P p a x = x
+⊢ Q p a (U p a d (D p (P p a (U p a d x)) (P p a (U p a d (P p a x))))) = Z p
+'LocalStar.Rootless.ff_cell_nested_complement_idem' depends on axioms: [propext, Quot.sound]
+'LocalStar.Rootless.ff_cell_complement_word' depends on axioms: [propext, Quot.sound]
+'LocalStar.Rootless.ff_cell_cross_intertwine' depends on axioms: [propext, sorryAx, Quot.sound]
+'LocalStar.Rootless.ff_cell_dark_two_cycle' depends on axioms: [propext, Quot.sound]
+'LocalStar.Rootless.ff_cell_dark_full_orbit' depends on axioms: [propext, Quot.sound]
+'LocalStar.Rootless.ff_cell_dark_projected_orbit' depends on axioms: [propext, Quot.sound]
+'LocalStar.Rootless.ff_cell_dark_no_fresh_emission' depends on axioms: [propext, Quot.sound]

@@ -1,0 +1,7 @@
+# R58 — Joint Haar and G173 integration
+
+**Historical stage:** This describes the work at this revision, not the current host status. See the [current project overview](../../README.md). Historical commands below are reference information, not required routine validation.
+
+The R59 provenance update records the R58 host-confirmed joint release: 1,521 modules, 236 libraries, Lean 4.35.0, 1,641 build jobs, `lake check`, four audits and 18 public axiom profiles (13 with propext/Quot.sound, five axiom-free). The external log hash is recorded in the source evidence. `ConsolidatedR58.StarOmegaG173` uses the full R57C version, subsuming the patched R56 and R57 chart results; `ConsolidatedR58.HaarStrongClosedOfChoice` contains five Haar results conditional on ChoiceNN and an explicit Cauchy modulus. Neither unrestricted completeness nor a complex Hilbert space follows automatically.
+
+The original global `hselection` was incompatible with finite terminal support and is preserved as a refuted instantiation. The corrected local selection yields the concrete G173 executable off-diagonal entry with a chosen anchor and two distinct children. Effective couplings are not primitive Ω edges. The historical release command was `bash PHASE_II/CONSOLIDATION_R58/host_release.sh /tmp/cnna_r58_release`. A fresh environment export was a separate obligation; the historical Rev38 index was not updated by assertion.

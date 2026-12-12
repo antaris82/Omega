@@ -1,0 +1,24 @@
+/tmp/p3gh_ctl/W1.lean:37:43: error: Application type mismatch: The argument
+  hj
+has type
+  n.PathLE j
+but is expected to have type
+  n.PathLT j
+in the application
+  ff_record_tail_before_age_dark p g j n hj
+/tmp/p3gh_ctl/W1.lean:34:97: error: unsolved goals
+p : N
+g : FFLateralSite
+n j : TreeN
+hj : n.PathLE j
+⊢ D p (ffLateralOut p g n) (P p (ffAtlasTailCut g j) (ffLateralOut p g n)) = ffLateralOut p g n
+'LocalStar.Rootless.ffAtlasTailCut' does not depend on any axioms
+'LocalStar.Rootless.ffAtlasTailRead' depends on axioms: [propext, Quot.sound]
+'LocalStar.Rootless.ff_atlas_tail_prefix_blind' depends on axioms: [propext, Quot.sound]
+'LocalStar.Rootless.ff_atlas_tail_later_full' depends on axioms: [propext, sorryAx, Quot.sound]
+'LocalStar.Rootless.ff_atlas_tail_all_zero' depends on axioms: [propext, Quot.sound]
+'LocalStar.Rootless.ff_atlas_tail_read_injective' depends on axioms: [propext, Quot.sound]
+'LocalStar.Rootless.ff_atlas_tail_fixed_energy_gap' depends on axioms: [propext, Quot.sound]
+'LocalStar.Rootless.ff_atlas_generic_visible_factor' depends on axioms: [propext, Quot.sound]
+'LocalStar.Rootless.ff_atlas_generic_visible_factor_iff' depends on axioms: [propext, Quot.sound]
+'LocalStar.Rootless.ff_atlas_word_hidden_budget' depends on axioms: [propext, Quot.sound]

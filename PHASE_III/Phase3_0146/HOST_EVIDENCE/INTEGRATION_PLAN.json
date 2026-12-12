@@ -1,0 +1,25 @@
+{
+  "baseline": "incremental:fe1f6ac0750616a9",
+  "last_full_release": "3.0004",
+  "changed": [
+    "Phase3_0144.FrontOperators",
+    "Phase3_0144.FrontPackets",
+    "Phase3_0144.OutputTransport"
+  ],
+  "affected": [
+    "Phase3_0144.FrontOperators",
+    "Phase3_0144.FrontPackets",
+    "Phase3_0144.OutputTransport"
+  ],
+  "optional_libraries": [],
+  "math_audit": [
+    "Phase3_0144.FrontOperators",
+    "Phase3_0144.FrontPackets",
+    "Phase3_0144.OutputTransport"
+  ],
+  "technical_audits": [],
+  "scope": "source delta plus reverse import closure; no fresh global premise/T/V export",
+  "baseline_sha256": "99803de02227dc4f86db586ee007fe1000601c7ca2ab365dfb391fd162004014",
+  "premise_export_requested": true,
+  "graph_export_requested": true
+}

@@ -1,0 +1,9 @@
+Projected actual kernel graph (N unique by name; T and V unique by (src,dst)).
+base  PHASE_II/HAUPTFADEN_HILBERT_R79/CURRENT_KERNEL/graph.tsv
+ + CURRENT_KERNEL_OVERLAY/ACTUAL_KERNEL_DELTA.tsv
+ + RECOVERY_EVIDENCE/HOST_01xx/integration/graph_delta/graph.tsv (pending host deltas, HOST_0185c annex excluded)
+pending only:                                   N 36170  T 396305  V 849973
+this run integration/graph_delta (17 modules):  N   272  T   4320   V  11490
+projected after 0184-bridge + 0185 integration: N 36442  T 400625  V 861463
+All 272/4320/11490 entries are new (no overlap with pending). Phase3_0186 is an isolated delta:
+no graph export (by design of run_0186.sh).

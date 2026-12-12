@@ -1,0 +1,5 @@
+'LocalStar.Rootless.p3ex_alg_base' depends on axioms: [propext, Quot.sound]
+'LocalStar.Rootless.p3ex_alg_childL' depends on axioms: [propext, Quot.sound]
+'LocalStar.Rootless.p3ex_alg_childR' depends on axioms: [propext, Quot.sound]
+'LocalStar.Rootless.p3ex_alg_outerL' depends on axioms: [propext, Quot.sound]
+'LocalStar.Rootless.p3ex_alg_outerR' depends on axioms: [propext, Quot.sound]

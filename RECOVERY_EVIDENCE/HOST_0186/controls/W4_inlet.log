@@ -1,0 +1,13 @@
+/home/claude/p3gn/controls/W4_inlet.lean:38:4: error: Type mismatch
+  ff_drp_load_inlet_realization p g f hf b n
+has type
+  ffDRPRun p g f (s n) (ffDRPTrain p g o (ffDRPLoadMouth g f b n :: ffDRPLoadTrain g f b n)) =
+    ffDRPState p g f 𝟘
+      (b * (𝟙 + -(ffDRPLoadPower (ffRecordSelfAmplitude g f) n * ffDRPLoadPower (ffRecordSelfAmplitude g f) n))) []
+      (ffDRPLoadBank g f n (-(b * ffDRPLoadPower (ffRecordSelfAmplitude g f) n)) [])
+but is expected to have type
+  ffDRPRun p g f (s n) (ffDRPTrain p g o (ffDRPLoadMouth g f b n :: ffDRPLoadTrain g f b n)) =
+    ffDRPState p g f 𝟘
+      (b * (𝟙 + -(ffDRPLoadPower (ffRecordSelfAmplitude g f) (s n) * ffDRPLoadPower (ffRecordSelfAmplitude g f) n))) []
+      (ffDRPLoadBank g f n (-(b * ffDRPLoadPower (ffRecordSelfAmplitude g f) n)) [])
+'LocalStar.Rootless.w4_inlet' depends on axioms: [propext, sorryAx, Quot.sound]

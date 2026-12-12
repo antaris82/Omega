@@ -1,0 +1,112 @@
+{
+  "comparison": "Phase 3.0141 plus verified host patch; actual scoped 3.0141 graph and premise exports",
+  "original_zip_sha256": "7687d29b9cc6a1e8ed69039206777fae0ebee35c9724b142fa418e3062373350",
+  "host_patch_sha256": "8caafd9daad63ac93cb13db81b4e436eec0b4ff63e5277b0cfc8322fb72c6f99",
+  "baseline_sha256": "dad01ccd6b2d7848c1b2dbee8c372f62ad1766dca8e668196e2d0d1749072049",
+  "added": {
+    "PHASE_III/Phase3_0142/CANDIDATE_INDEX.tsv": "8efdd195c326b31844ebd08a7619acc8b22b9725d2b1c34337c6926775eaa7b3",
+    "PHASE_III/Phase3_0142/CorrectedOutput.lean": "e0963e15ba61955cb692795e76f5f6d64ca623a5d46c2648ed99137c09702a3a",
+    "PHASE_III/Phase3_0142/DEPENDENCY_COMPARISON.json": "37d36531ae80d511e167f4cee280a87bdf05c189bebfc322ffaa383dd8d29627",
+    "PHASE_III/Phase3_0142/DOT_REVIEW/CNNA_3.0141_Detached_ReturnFree_Review.zip": "f1a66011ba72804b4d18145783dbc136b96c4fc1a234053e6b13864805d4dd3f",
+    "PHASE_III/Phase3_0142/EXACT_CHECK.log": "91b2334afac93ac56c53d4c8e1fce010ce7e7e99712f343aafc6c91881cf5e2a",
+    "PHASE_III/Phase3_0142/EXACT_CHECK.py": "8e5a9cd896bc703f113e8e4b57b17320fa52715edf1111ab54f3cb84fa794f94",
+    "PHASE_III/Phase3_0142/FrontShadow.lean": "a621a907f1edeb046ec6fb772e818df0f972dcfb45bcd7aac4823ffbb8dff3bc",
+    "PHASE_III/Phase3_0142/HOST_EVIDENCE/CLAUDE_TO_CHATGPT_PHASE3_0141_RETURN_FREE_READOUT_REVIEW.md": "154b4e209eba093408aff8ae61bca1fb244ca022318de4e952c4b9aa26c9d812",
+    "PHASE_III/Phase3_0142/HOST_EVIDENCE/CNNA_3_0141_ReturnFreeReadout_countercheck.ipynb": "069894bdca3da2bc7ebdca3dfae809fe1ee325961b1f4f91f5f27bec87e9e1e0",
+    "PHASE_III/Phase3_0142/HOST_EVIDENCE/HOST_BASELINE_3.0141.json": "dad01ccd6b2d7848c1b2dbee8c372f62ad1766dca8e668196e2d0d1749072049",
+    "PHASE_III/Phase3_0142/HOST_EVIDENCE/HOST_PASS.txt": "b5d09cdea5207988ec443075fdbd23035377180962e862bad32c1cda0c25cd0b",
+    "PHASE_III/Phase3_0142/HOST_EVIDENCE/HOST_STATUS_3.0141.tsv": "efcaec5d8962acae64e2c509f715d26d96fe02e448bb42eba1707ffcef1f59c5",
+    "PHASE_III/Phase3_0142/HOST_EVIDENCE/INTEGRATION_PLAN.json": "f3e24b2aa758cc43710a82d406ec332d431dfa16f607cebc5347bb5a5c111847",
+    "PHASE_III/Phase3_0142/HOST_EVIDENCE/ISOLATED_CANDIDATE_INDEX_3.0141.tsv": "3a6f286e71149551760ea41a180d7bce4c5ec7c112d3881033140ff57d04165c",
+    "PHASE_III/Phase3_0142/HOST_EVIDENCE/KNOWLEDGE_MERGE.json": "1330d4d59c9a064e707e65b928d08598b05e73d29f87f2a5421c01782ea007f1",
+    "PHASE_III/Phase3_0142/HOST_EVIDENCE/Phase3_0141_HOSTLOGS.zip": "8a20b847e6afce10359fcf8d406ea6c964ed8a25c276966e98d34dd3aa66d173",
+    "PHASE_III/Phase3_0142/HOST_EVIDENCE/Phase3_0141_HOSTLOGS_UNPATCHED.zip": "047d38f8634ac0dbcaa15e5a76d359507087d5f2992c0f2f20b52c6333255b07",
+    "PHASE_III/Phase3_0142/HOST_EVIDENCE/Phase3_0141_HOSTPATCH.diff": "cc8403351d21f08cd162a30cb7198030ab4df6a96225db11d6c245976546379c",
+    "PHASE_III/Phase3_0142/HOST_EVIDENCE/Phase3_0141_HOSTPATCH.zip": "8caafd9daad63ac93cb13db81b4e436eec0b4ff63e5277b0cfc8322fb72c6f99",
+    "PHASE_III/Phase3_0142/HOST_EVIDENCE/delta_premises.log": "13bcece01ac753d2a2f72fe26c51f30a3715de4b44555df25493f153726b4752",
+    "PHASE_III/Phase3_0142/HOST_EVIDENCE/graph.tsv": "ba3f31f117b2ff1cedb83369fcb6b824a952d86b25249ed3a9ac0a3bc9145e26",
+    "PHASE_III/Phase3_0142/RESEARCH_FINDINGS.md": "bcb672715da8932f99b7c694521bc14ac0a512276794ed3e4fbfc22c882bec4d",
+    "PHASE_III/Phase3_0142/STAGING.json": "b1d1a3b24173ad93c9a58d7407e29442cb719e136ce4b41ce82017da288e4cea",
+    "tools/host/integrate_0142.sh": "d865a08cb5465e405221a573c2ff4c63f6adc6f558c9907c70b86f980827582d",
+    "tools/host/prepare_0142.py": "7ac26f47218a93424381f3a9c34f98bedb6989016e022bcb6649b4494b182837"
+  },
+  "changed": {
+    "CONTINUUM_RESEARCH/MAIN_THREAD.json": {
+      "old": "115ce4e5ba6843f0c5116949c70717eba4a68c15931752788cf3abf4a6a86181",
+      "new": "2db868c3de266acee801fcae220dac8decfa3412901754ef913833040a07ac72"
+    },
+    "CONTINUUM_RESEARCH/SOURCE_ANCHORS.tsv": {
+      "old": "df98ef55acae4b2a533b9ea3d315638d7c74dc093a542802fa8eb4d90a30d439",
+      "new": "db96083adee362c42e36bf285463ee77965f123655545f3a94e447279d431a4b"
+    },
+    "CONTINUUM_RESEARCH/STRUCTURE_INDEX.tsv": {
+      "old": "3e9ad7b68997887526e19027fa056a6129715d822bd1932335b75ec626d0348d",
+      "new": "46fcb55394e7ba838067a5ff798d5889a90f616dd2978c1b730aec17de32555e"
+    },
+    "CONTINUUM_RESEARCH/UNIFIED_THREAD.json": {
+      "old": "9f88ce0ee04ed2edc03b458d4c3e7ce24cc02f838adc0f7e633ae49315b496b9",
+      "new": "01d5a2f521c97e81a3e97ff8067368270ddd1aeaea81ceb6607cf3db1e7bebaf"
+    },
+    "PHASE_II/HAUPTFADEN_HILBERT_R79/CURRENT_KERNEL/PROVENANCE.json": {
+      "old": "e3c55d37185c77da7d47a9d7f807060536ab850a9fb3698bae9a33615c6c7cf2",
+      "new": "7742a2ff59c000ac4f8847a1d967b1c0fbc0776d2a1644fdfb2541309c21f0d3"
+    },
+    "PHASE_II/HAUPTFADEN_HILBERT_R79/CURRENT_KERNEL/graph.tsv": {
+      "old": "0d7f109d47d613aae5bfaba7744d7c365054b46ae7e112b4ac48d89ed04e3188",
+      "new": "21ceec8b66138090611ed01c1f8871c2b499a43597ab7470235e456d05f75f45"
+    },
+    "PHASE_II/HAUPTFADEN_HILBERT_R79/HAUPTFADEN_HILBERT.json": {
+      "old": "917cb6dd5a56452c6a8b66fe5d4d50e0ba769463d54eb77750348cdd4ac03c25",
+      "new": "f38892dd90b284d44da60d9ede3f40436aa3e502f68360cf64b0fdd5f9b01bfe"
+    },
+    "PHASE_II/KNOWLEDGE_BASE_REV43/GENERATED/KNOWLEDGE_PROJECTION.json": {
+      "old": "c765ed7381aebd6a59bceb19b3540f45710175ec2b268209dcba6da6c9ba8eb4",
+      "new": "8fae94b85b905775133a795114778c7cb0a7ee500c29663ab2bd7e3d27f2ed24"
+    },
+    "PHASE_II/KNOWLEDGE_BASE_REV43/GENERATED/VALIDATION_REPORT.json": {
+      "old": "23252662f7dfe860e962cf4e95e1a586ceb3b717188c9614671d218f7d558645",
+      "new": "5da4e997e0fad4866264c8be650e0e92f40170dc3233f94e27feba9bdcda8bdd"
+    },
+    "PHASE_II/KNOWLEDGE_CHAIN_ARCHIVES.json": {
+      "old": "0f677c2bb25c487b4fdb2d2b869336a063cfdba555a498d8373fde2d1a25ac72",
+      "new": "791b4a1f76c2a45e18102eaa7fcceca952ca7c52bc70ad24013f1c6d6bc01c56"
+    },
+    "PHASE_III/Phase3_0125/ENDPOINT_POLICY.json": {
+      "old": "997f0fdcae259034938b7731409b41fbc7ac5ed0ead4419f3eae8416e098f3f3",
+      "new": "d1cf8fa4943836df05da26b8e80b89971c99c788d5f9c1f1aa4fc29992be8684"
+    },
+    "RESEARCH_REGISTRY.json": {
+      "old": "024e3dfbf0ed4528283d6647d4a7a0d92c85d001802c9904a71c9c30db39c1e7",
+      "new": "ae6080fb2c02dca2c0b8786c412d1045d81d9de9a8c212b2ea7bba489709427a"
+    },
+    "lakefile.toml": {
+      "old": "7b1bc66bdb6444b2046c989c973957be393aa1f72f94173d1dac30137f03a44d",
+      "new": "c7694d9b66653c8ee372c66e9b51138aa6419324fa2ac996f76f66253efafc73"
+    },
+    "tools/export/ExportDeps_All.lean": {
+      "old": "899c393a27cd82bea9cb0935ab185e516165e080129f9752d371d18396783f1f",
+      "new": "ba34f990cdc9cf5d54b742aa2cc7fc08d46c9c270f3ba31180da8dc78837b8ef"
+    },
+    "tools/export/PROJECT_MODULES.tsv": {
+      "old": "2eb514a9a469400bcdfbd99d3f425caf228b8c34656f60f3b47dabe1e44f674d",
+      "new": "33e06b219f0015e8ab42e092b836ea485ad456107d3c2e28468af8b2b09bae58"
+    },
+    "tools/fadenkarte/FAEDEN_KONFIG.json": {
+      "old": "ac466def5debea6efd9f72e8519013c613118c6135d4d89dae8ee4e3a0fab889",
+      "new": "829b382641f714417382db53adc35bb088dec0889e408c0e95ad5a6c92e02117"
+    },
+    "tools/host/check_staged.py": {
+      "old": "996b106a6b707926a0430b301df042c9a90bf31a7b5dcbcd0069c6bd77abed1a",
+      "new": "a7c6ec5b6cd075940db4c35a87167ea370534321646af8508e36cd92d52043b0"
+    },
+    "tools/host/test_staged_gate.py": {
+      "old": "b53ed7de59b422ca52a6630b0d78ae2279a4b731fcbbb891e01ae70118d0802e",
+      "new": "7902b725aa2b6c98ca91eefd10151fdbf2a4e4ff350fe1273af8a11b1a13664d"
+    }
+  },
+  "removed": {},
+  "excludes": [
+    "CLEAN_MANIFEST.tsv",
+    "PHASE_III/Phase3_0142/DELIVERY_DELTA.json"
+  ]
+}

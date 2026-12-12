@@ -1,0 +1,22 @@
+/tmp/p3gc_mut/W2.lean:48:67: error: unsolved goals
+p : N
+x : H p
+he : B p (ffOutletReduced p x) (e p) = ffOutsideDecay * B p x (e p)
+hx : B p (P p ((fun p => r249Base p o) p) x) (e p) = B p x (e p)
+hp : P p ((fun p => r249Base p o) p) (ffOutletReduced p x) = ffOutletReduced p x
+⊢ ffOutsideDecay * (r249CK o [p3daBinaryChild, p3daBinaryChild] * B p x (e p)) =
+    r249CK o [p3daBinaryChild, p3daBinaryChild] * B p x (e p)
+/tmp/p3gc_mut/W2.lean:102:4: error: Type mismatch
+  congrArg (fun t => ffOutsideDecay * t) ih
+has type
+  ffOutsideDecay *
+      ffOutsideInput p (I p (fun v => P p ((fun p => r249Base p o) p) (U p v)) n (P p ((fun p => r249Base p o) p) x)) =
+    ffOutsideDecay *
+      ffOutsideInput p (I p (fun v => P p ((fun p => r249Base p o) p) (U p v)) n (P p ((fun p => r249Base p o) p) y))
+but is expected to have type
+  ffOutsideInput p v = ffOutsideInput p w
+'LocalStar.Rootless.ff_outlet_reduced_selfAdjoint' depends on axioms: [propext, Quot.sound]
+'LocalStar.Rootless.ff_outlet_reduced_eta' depends on axioms: [propext, Quot.sound]
+'LocalStar.Rootless.ff_outlet_input_reduced' depends on axioms: [propext, sorryAx, Quot.sound]
+'LocalStar.Rootless.ff_outlet_same_input_all_emissions' depends on axioms: [propext, sorryAx, Quot.sound]
+'LocalStar.Rootless.ff_outlet_same_input_no_distinct_records' depends on axioms: [propext, sorryAx, Quot.sound]

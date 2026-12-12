@@ -1,0 +1,13 @@
+{
+  "reference": "R67 full green, R68/R69 incremental green",
+  "source_host_log_sha256": "61d183e9a329b48e52a5ae00495b2d5c790680696fabacd25e2c1e27dbd142fc",
+  "new_module_count": 2,
+  "total_modules": 1542,
+  "total_libs": 247,
+  "target": "R204_R70UniqueChoice",
+  "candidate": "HaarLimitNamedSup",
+  "new_axiom_check_count": 11,
+  "new_R70_kernel": "NOT_RUN",
+  "full_release": "NOT_RUN",
+  "editorial_gate": "NOT_READY"
+}

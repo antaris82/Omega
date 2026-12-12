@@ -1,0 +1,4 @@
+163a164,166
+> theorem c1_probe (q : Prop) : q ∨ ¬q := Classical.em q
+> #print axioms c1_probe
+> 

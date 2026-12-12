@@ -1,0 +1,2899 @@
+{
+  "kind": "LEXICAL_ONLY",
+  "lean_files": 1882,
+  "md_files": 335,
+  "hits": [
+    {
+      "path": "FUTURE_RESEARCH/DEPENDENCY_MAP.md",
+      "lines": [
+        10
+      ]
+    },
+    {
+      "path": "FUTURE_RESEARCH/TRANSFER_BRIEF.md",
+      "lines": [
+        11
+      ]
+    },
+    {
+      "path": "FUTURE_RESEARCH/cards/FR-LOG-002_LPO_LIFTING.md",
+      "lines": [
+        11,
+        30,
+        32
+      ]
+    },
+    {
+      "path": "FUTURE_RESEARCH/cards/FR-LOG-004_COMPARISON_CHOICE.md",
+      "lines": [
+        36
+      ]
+    },
+    {
+      "path": "FUTURE_RESEARCH/cards/FR-META-005_SEPARATION.md",
+      "lines": [
+        19
+      ]
+    },
+    {
+      "path": "Foundation/Completions/TreeAnalysis/CauchyOps.lean",
+      "lines": [
+        10,
+        58,
+        60,
+        71,
+        78,
+        81,
+        87,
+        94,
+        98,
+        105,
+        119,
+        123,
+        124,
+        129,
+        133,
+        134,
+        143,
+        144,
+        153,
+        154,
+        155,
+        189,
+        195,
+        198,
+        206,
+        220,
+        222,
+        225,
+        237,
+        238,
+        260,
+        264,
+        265
+      ]
+    },
+    {
+      "path": "Foundation/Completions/TreeAnalysis/CompletionCharacterization.lean",
+      "lines": [
+        43,
+        46,
+        47,
+        56,
+        60,
+        67,
+        71
+      ]
+    },
+    {
+      "path": "Foundation/Completions/TreeAnalysis/SeqOrder.lean",
+      "lines": [
+        29,
+        31,
+        33,
+        62,
+        86,
+        87,
+        111,
+        120,
+        173,
+        177
+      ]
+    },
+    {
+      "path": "Foundation/Completions/TreeAnalysis/SupremumScope.lean",
+      "lines": [
+        93,
+        103,
+        142,
+        147,
+        152,
+        213,
+        361
+      ]
+    },
+    {
+      "path": "Foundation/Completions/TreeAnalysis/CauchyData.lean",
+      "lines": [
+        14,
+        19,
+        23,
+        25,
+        40,
+        47,
+        50,
+        53,
+        59,
+        65,
+        66,
+        70,
+        75,
+        89,
+        127,
+        130,
+        144,
+        151,
+        155,
+        158,
+        162,
+        163,
+        169,
+        173,
+        174,
+        177,
+        178,
+        181,
+        182,
+        190,
+        191,
+        194,
+        195,
+        208,
+        214,
+        215,
+        216,
+        217
+      ]
+    },
+    {
+      "path": "Foundation/Completions/TreeAnalysis/ArityCompletionTransfer.lean",
+      "lines": [
+        79,
+        85,
+        86,
+        120,
+        127,
+        132,
+        136,
+        166
+      ]
+    },
+    {
+      "path": "Foundation/Completions/TreeAnalysis/RealOrderApartness.lean",
+      "lines": [
+        51,
+        54,
+        56,
+        58,
+        62,
+        64,
+        149,
+        312,
+        400,
+        413,
+        427,
+        465,
+        486,
+        530,
+        531,
+        547,
+        548
+      ]
+    },
+    {
+      "path": "Foundation/Completions/TreeAnalysis/DyadicPrecision.lean",
+      "lines": [
+        94,
+        118,
+        123,
+        127,
+        138,
+        173,
+        194
+      ]
+    },
+    {
+      "path": "Foundation/Completions/TreeAnalysis/RealQuotient.lean",
+      "lines": [
+        10,
+        14,
+        35,
+        51,
+        53,
+        59,
+        60,
+        61,
+        64,
+        66,
+        70,
+        71,
+        75,
+        81,
+        85,
+        86,
+        87,
+        89,
+        92,
+        110,
+        111,
+        112,
+        119,
+        125,
+        129,
+        133,
+        138,
+        144,
+        148,
+        152,
+        158,
+        179,
+        180,
+        181
+      ]
+    },
+    {
+      "path": "Foundation/Completions/TreeAnalysis/CompletenessScope.lean",
+      "lines": [
+        76,
+        101,
+        108,
+        136,
+        144,
+        179,
+        183,
+        196,
+        224,
+        251,
+        291,
+        355,
+        361,
+        367,
+        374
+      ]
+    },
+    {
+      "path": "Foundation/Completions/TreeAnalysis/CompletenessStrength.lean",
+      "lines": [
+        10,
+        13,
+        37,
+        39,
+        41,
+        42,
+        52,
+        53,
+        59,
+        66,
+        68,
+        69,
+        76,
+        81,
+        82,
+        87,
+        88,
+        108,
+        113,
+        117,
+        121,
+        135,
+        152,
+        153,
+        155,
+        158,
+        159,
+        160,
+        169,
+        177,
+        183,
+        184,
+        202,
+        204,
+        205,
+        210,
+        214,
+        215,
+        230,
+        231,
+        237,
+        238,
+        239,
+        240,
+        245,
+        247,
+        251,
+        256,
+        265,
+        269,
+        270,
+        276,
+        278,
+        284,
+        286,
+        290,
+        291,
+        298,
+        300,
+        301,
+        302,
+        313,
+        314,
+        318
+      ]
+    },
+    {
+      "path": "Foundation/Completions/TreeAnalysis/ApartnessStrength.lean",
+      "lines": [
+        141,
+        145,
+        159,
+        161,
+        165,
+        177,
+        234,
+        242,
+        281,
+        300
+      ]
+    },
+    {
+      "path": "Foundation/Completions/TreeAnalysis/LiftingPrinciples.lean",
+      "lines": [
+        54,
+        58,
+        71,
+        118,
+        119,
+        145,
+        210,
+        225,
+        226,
+        240
+      ]
+    },
+    {
+      "path": "Verification/Tests/LocalStar/Task30Tests.lean",
+      "lines": [
+        138,
+        140
+      ]
+    },
+    {
+      "path": "Verification/Tests/LocalStar/Task31Tests.lean",
+      "lines": [
+        99
+      ]
+    },
+    {
+      "path": "Verification/Tests/LocalStar/Task32ATests.lean",
+      "lines": [
+        155
+      ]
+    },
+    {
+      "path": "Verification/Audit/Audit/AxiomAuditTask02.lean",
+      "lines": [
+        19,
+        20,
+        28,
+        29
+      ]
+    },
+    {
+      "path": "Verification/Audit/Audit/AxiomAuditTask03.lean",
+      "lines": [
+        7,
+        8,
+        9,
+        11,
+        12,
+        20,
+        21,
+        23,
+        26,
+        30,
+        38
+      ]
+    },
+    {
+      "path": "Verification/Audit/Audit/AxiomAuditTask04.lean",
+      "lines": [
+        97,
+        98,
+        99,
+        100,
+        101,
+        102,
+        103,
+        107,
+        112,
+        117,
+        121,
+        125,
+        308,
+        319,
+        320,
+        321,
+        394
+      ]
+    },
+    {
+      "path": "Verification/Audit/ResearchAudit/Run.lean",
+      "lines": [
+        1858,
+        1859,
+        1869,
+        1879,
+        1880,
+        1956,
+        1960,
+        1961,
+        2791,
+        2792,
+        2793,
+        2795,
+        3851,
+        3852,
+        4807
+      ]
+    },
+    {
+      "path": "Verification/Audit/LocalStarAudit/Run.lean",
+      "lines": [
+        178,
+        180,
+        182,
+        257,
+        427,
+        428,
+        432,
+        437,
+        442,
+        538,
+        543,
+        2045,
+        2052,
+        2053,
+        2191,
+        2273,
+        2413,
+        3707,
+        4124,
+        4165
+      ]
+    },
+    {
+      "path": "PHASE_II/RESEARCH_R237_GENESIS_DYNAMICS/R237_HalfStep.lean",
+      "lines": [
+        37
+      ]
+    },
+    {
+      "path": "PHASE_II/RESEARCH_R85_SQRT_NORM/FORSCHUNGSSTATUS.md",
+      "lines": [
+        8
+      ]
+    },
+    {
+      "path": "PHASE_II/RESEARCH_R54/RESEARCH_DERIVATIONS.md",
+      "lines": [
+        13
+      ]
+    },
+    {
+      "path": "PHASE_II/RESEARCH_R234_RESPONSE_STEP/R234_ResponseStepCore.lean",
+      "lines": [
+        414
+      ]
+    },
+    {
+      "path": "PHASE_II/RESEARCH_R228_P55_CLASSIFICATION/R228_ParametricCorrection.lean",
+      "lines": [
+        147,
+        148
+      ]
+    },
+    {
+      "path": "PHASE_II/RESEARCH_R250_PERIOD_CLASSIFICATION/R250_ExceptionArithmetic.lean",
+      "lines": [
+        132
+      ]
+    },
+    {
+      "path": "PHASE_II/RESEARCH_R94_P55_TERNARY_STAGE/P55_R94_TernaryTrunc.lean",
+      "lines": [
+        102,
+        104
+      ]
+    },
+    {
+      "path": "PHASE_II/RESEARCH_R243_CONCRETE_MODES/R243_ConcreteModes.lean",
+      "lines": [
+        117,
+        119,
+        129,
+        138,
+        140,
+        150,
+        159
+      ]
+    },
+    {
+      "path": "PHASE_II/RESEARCH_R60/FORSCHUNGSBERICHT.md",
+      "lines": [
+        28
+      ]
+    },
+    {
+      "path": "PHASE_II/RESEARCH_R244_BINARY_Q/R244C_FamilyNull.lean",
+      "lines": [
+        86,
+        88,
+        98
+      ]
+    },
+    {
+      "path": "PHASE_II/PREMISE_ATTACK_REV45/G772PremiseConcreteWitnesses.lean",
+      "lines": [
+        99
+      ]
+    },
+    {
+      "path": "PHASE_II/RESEARCH_R241_Q_STAGE_BRIDGE/R241C_QFormTail.lean",
+      "lines": [
+        53,
+        219,
+        274
+      ]
+    },
+    {
+      "path": "PHASE_II/REV35/PRUEFAUFTRAG_CLAUDE.md",
+      "lines": [
+        5
+      ]
+    },
+    {
+      "path": "PHASE_II/REV35/FORSCHUNG.md",
+      "lines": [
+        27
+      ]
+    },
+    {
+      "path": "PHASE_II/RESEARCH_R242_BINARY_RETURN/R242C_QLift.lean",
+      "lines": [
+        65,
+        553,
+        634
+      ]
+    },
+    {
+      "path": "PHASE_II/RESEARCH_R242_BINARY_RETURN/R242_ReturnProfiles.lean",
+      "lines": [
+        67,
+        69
+      ]
+    },
+    {
+      "path": "PHASE_II/RESEARCH_R242_BINARY_RETURN/R242_QLiftBridge.lean",
+      "lines": [
+        108
+      ]
+    },
+    {
+      "path": "PHASE_II/RESEARCH_R81_SQRT/R81_BAUPLAN_STATUS.md",
+      "lines": [
+        22,
+        28,
+        30,
+        31
+      ]
+    },
+    {
+      "path": "PHASE_II/RESEARCH_R55/HAAR_COMPLETENESS_ANALYSIS.md",
+      "lines": [
+        9
+      ]
+    },
+    {
+      "path": "PHASE_II/FADENKLASSIFIKATION_REV40/FADENKATALOG.md",
+      "lines": [
+        39,
+        47,
+        127,
+        283
+      ]
+    },
+    {
+      "path": "PHASE_II/RESEARCH_R235_RESPONSE_NONPERIODIC/R235_ResponseNonperiodic.lean",
+      "lines": [
+        114,
+        116
+      ]
+    },
+    {
+      "path": "PHASE_II/RESEARCH_R248_GENERAL_ARITY/R248_ProfileTruncation.lean",
+      "lines": [
+        110,
+        111
+      ]
+    },
+    {
+      "path": "PHASE_II/RESEARCH_R248_GENERAL_ARITY/R248C_FormTailLift.lean",
+      "lines": [
+        425,
+        495,
+        1333
+      ]
+    },
+    {
+      "path": "PHASE_II/RESEARCH_R246_ANCESTOR_MATRIX/R246_AncestorMatrix.lean",
+      "lines": [
+        251
+      ]
+    },
+    {
+      "path": "PHASE_II/RESEARCH_R81_SQRT/CANDIDATES/R81D_RationalSqrtApprox.lean",
+      "lines": [
+        114,
+        115,
+        117,
+        121,
+        122,
+        131
+      ]
+    },
+    {
+      "path": "PHASE_II/PREMISE_ATTACK_REV45/STAGED_G773/REVIEW_REV46_CLAUDE_ORIGINAL.md",
+      "lines": [
+        51
+      ]
+    },
+    {
+      "path": "PHASE_II/PREMISE_ATTACK_REV45/PROJECT_CARDS/FP-TOPO-03.md",
+      "lines": [
+        9
+      ]
+    },
+    {
+      "path": "PHASE_II/RESEARCH_R54/STAGED/R54PinnedCompletionOfChoice.lean",
+      "lines": [
+        33,
+        35,
+        40,
+        51
+      ]
+    },
+    {
+      "path": "PHASE_II/RESEARCH_R85_SQRT_NORM/CANDIDATES/R85D_SqrtLawsHaarNorm.lean",
+      "lines": [
+        41
+      ]
+    },
+    {
+      "path": "Interfaces/LocalGlobalBridge/ConsolidatedR82/SqrtOnTreeR.lean",
+      "lines": [
+        114,
+        115,
+        117,
+        121,
+        122,
+        131,
+        169,
+        175,
+        193,
+        211,
+        214,
+        215,
+        217,
+        218,
+        219,
+        220,
+        226,
+        229,
+        230,
+        241,
+        243,
+        246,
+        248,
+        249,
+        252,
+        253
+      ]
+    },
+    {
+      "path": "Interfaces/LocalGlobalBridge/ConsolidatedR87/MetricComplexRoot.lean",
+      "lines": [
+        178
+      ]
+    },
+    {
+      "path": "Interfaces/LocalGlobalBridge/ConsolidatedRun2/Run2CMarkovBridge.lean",
+      "lines": [
+        68
+      ]
+    },
+    {
+      "path": "Interfaces/LocalGlobalBridge/ConsolidatedR95/P55TernaryLift.lean",
+      "lines": [
+        103,
+        105,
+        446,
+        621,
+        622
+      ]
+    },
+    {
+      "path": "Interfaces/LocalGlobalBridge/ConsolidatedR85/HaarEnergyNorm.lean",
+      "lines": [
+        41
+      ]
+    },
+    {
+      "path": "Interfaces/LocalGlobalBridge/ConsolidatedRun3/B05PositiveEnergyEdgeIff.lean",
+      "lines": [
+        22
+      ]
+    },
+    {
+      "path": "Interfaces/LocalGlobalBridge/ConsolidatedR54/PinnedCompletionOfChoice.lean",
+      "lines": [
+        33,
+        35,
+        40,
+        51
+      ]
+    },
+    {
+      "path": "Interfaces/LocalGlobalBridge/ConsolidatedR84/SqrtTotal.lean",
+      "lines": [
+        127,
+        176,
+        178,
+        185,
+        221,
+        223,
+        236,
+        280
+      ]
+    },
+    {
+      "path": "Interfaces/LocalGlobalBridge/ConsolidatedR89/MetricConvergenceJBridge.lean",
+      "lines": [
+        70,
+        80
+      ]
+    },
+    {
+      "path": "Interfaces/LocalGlobalBridge/Rootless_Global/G772PremiseConcreteWitnesses.lean",
+      "lines": [
+        99
+      ]
+    },
+    {
+      "path": "Interfaces/LocalGlobalBridge/Rootless_Global/G382ClosedVariationCapacity.lean",
+      "lines": [
+        70,
+        106
+      ]
+    },
+    {
+      "path": "Interfaces/LocalGlobalBridge/Rootless_Global/G373RealSelectedSoftThreshold.lean",
+      "lines": [
+        127,
+        196,
+        204,
+        215,
+        225,
+        230,
+        238,
+        241,
+        250,
+        253,
+        255
+      ]
+    },
+    {
+      "path": "Interfaces/LocalGlobalBridge/Rootless_Global/G0j30EnergyCauchyCriterion.lean",
+      "lines": [
+        71,
+        73,
+        114,
+        116,
+        118,
+        125,
+        126,
+        127
+      ]
+    },
+    {
+      "path": "Interfaces/LocalGlobalBridge/Rootless_Global/G422NamedEdgeCodeBridge.lean",
+      "lines": [
+        10
+      ]
+    },
+    {
+      "path": "Interfaces/LocalGlobalBridge/Rootless_Global/G492RealSectorFluxLimit.lean",
+      "lines": [
+        22,
+        119
+      ]
+    },
+    {
+      "path": "Interfaces/LocalGlobalBridge/Rootless_Global/G0j58ExplicitRationalEdgeClosure.lean",
+      "lines": [
+        13,
+        85,
+        89,
+        112
+      ]
+    },
+    {
+      "path": "Interfaces/LocalGlobalBridge/Rootless_Global/G322TrackedAddition.lean",
+      "lines": [
+        12
+      ]
+    },
+    {
+      "path": "Interfaces/LocalGlobalBridge/Rootless_Global/G350SectorDtNLimitOperator.lean",
+      "lines": [
+        50
+      ]
+    },
+    {
+      "path": "Interfaces/LocalGlobalBridge/Rootless_Global/G763MinimalRealTailContracts.lean",
+      "lines": [
+        12
+      ]
+    },
+    {
+      "path": "Interfaces/LocalGlobalBridge/Rootless_Global/G394SectorSingleRayObstruction.lean",
+      "lines": [
+        46
+      ]
+    },
+    {
+      "path": "Interfaces/LocalGlobalBridge/Rootless_Global/G397RealCylinderNull.lean",
+      "lines": [
+        56,
+        75
+      ]
+    },
+    {
+      "path": "Interfaces/LocalGlobalBridge/Rootless_Global/G375RealSelectedEnergyDensity.lean",
+      "lines": [
+        20,
+        30,
+        35,
+        43,
+        46,
+        63,
+        66,
+        68,
+        91,
+        102,
+        107,
+        120,
+        159,
+        167,
+        183
+      ]
+    },
+    {
+      "path": "Interfaces/LocalGlobalBridge/Rootless_Global/G469HaarOrthogonalBalance.lean",
+      "lines": [
+        63,
+        65
+      ]
+    },
+    {
+      "path": "Interfaces/LocalGlobalBridge/Rootless_Global/G364BinaryCylinderWindow.lean",
+      "lines": [
+        28
+      ]
+    },
+    {
+      "path": "Interfaces/LocalGlobalBridge/Rootless_Global/G0j50UniformFiniteCoreCriterion.lean",
+      "lines": [
+        26
+      ]
+    },
+    {
+      "path": "Interfaces/LocalGlobalBridge/Rootless_Global/G229ExplicitCofinalEnergyProbes.lean",
+      "lines": [
+        32
+      ]
+    },
+    {
+      "path": "Interfaces/LocalGlobalBridge/Rootless_Global/G545HaarNamedLimitTruncation.lean",
+      "lines": [
+        10,
+        67,
+        101
+      ]
+    },
+    {
+      "path": "Interfaces/LocalGlobalBridge/Rootless_Global/G553HaarCompletionRealScaling.lean",
+      "lines": [
+        11,
+        14,
+        17,
+        40,
+        43,
+        64,
+        79,
+        82,
+        86,
+        94
+      ]
+    },
+    {
+      "path": "Interfaces/LocalGlobalBridge/Rootless_Global/G744HaarCompletionRangePrinciples.lean",
+      "lines": [
+        49
+      ]
+    },
+    {
+      "path": "Interfaces/LocalGlobalBridge/Rootless_Global/G514LocatedEnergyPrimitiveTrace.lean",
+      "lines": [
+        10,
+        14,
+        26,
+        38,
+        43,
+        45,
+        46,
+        61,
+        80
+      ]
+    },
+    {
+      "path": "Interfaces/LocalGlobalBridge/Rootless_Global/G442ActualHaarModeTrace.lean",
+      "lines": [
+        101
+      ]
+    },
+    {
+      "path": "Interfaces/LocalGlobalBridge/Rootless_Global/G742RayCutDecisionBridge.lean",
+      "lines": [
+        12,
+        27
+      ]
+    },
+    {
+      "path": "Interfaces/LocalGlobalBridge/Rootless_Global/G388CylinderSectorMask.lean",
+      "lines": [
+        113
+      ]
+    },
+    {
+      "path": "Interfaces/LocalGlobalBridge/Rootless_Global/G288SqrtFiveEnergyCauchy.lean",
+      "lines": [
+        23
+      ]
+    },
+    {
+      "path": "Interfaces/LocalGlobalBridge/Rootless_Global/G534HaarConeEnergyApproximation.lean",
+      "lines": [
+        153
+      ]
+    },
+    {
+      "path": "Interfaces/LocalGlobalBridge/Rootless_Global/G0j47StrongEnergyLimitUniqueness.lean",
+      "lines": [
+        32,
+        33
+      ]
+    },
+    {
+      "path": "Interfaces/LocalGlobalBridge/Rootless_Global/G0j49FiniteEdgeEnergyConvergence.lean",
+      "lines": [
+        13
+      ]
+    },
+    {
+      "path": "Interfaces/LocalGlobalBridge/Rootless_Global/G378RealSelectedIntrinsicClosure.lean",
+      "lines": [
+        20,
+        24,
+        25,
+        34,
+        42,
+        46,
+        70,
+        76,
+        77,
+        78,
+        79,
+        87,
+        92,
+        94,
+        148,
+        165,
+        166,
+        167,
+        170,
+        171
+      ]
+    },
+    {
+      "path": "Interfaces/LocalGlobalBridge/Rootless_Global/G466HaarRelativeAdjoint.lean",
+      "lines": [
+        28,
+        33,
+        48
+      ]
+    },
+    {
+      "path": "Interfaces/LocalGlobalBridge/Rootless_Global/G586TernaryCorrectionLayers.lean",
+      "lines": [
+        86,
+        120
+      ]
+    },
+    {
+      "path": "Interfaces/LocalGlobalBridge/Rootless_Global/G221CofinalFirstHitInterface.lean",
+      "lines": [
+        75
+      ]
+    },
+    {
+      "path": "Interfaces/LocalGlobalBridge/Rootless_Global/G598HaarHalfAnglePlane.lean",
+      "lines": [
+        32
+      ]
+    },
+    {
+      "path": "Interfaces/LocalGlobalBridge/Rootless_Global/G222CofinalFirstHitEncoding.lean",
+      "lines": [
+        244
+      ]
+    },
+    {
+      "path": "Interfaces/LocalGlobalBridge/Rootless_Global/G209CofinalExactEnergy.lean",
+      "lines": [
+        17,
+        26,
+        67,
+        68
+      ]
+    },
+    {
+      "path": "Interfaces/LocalGlobalBridge/Rootless_Global/G473HaarDepthCutConvergence.lean",
+      "lines": [
+        59,
+        61
+      ]
+    },
+    {
+      "path": "Interfaces/LocalGlobalBridge/Rootless_Global/G561HaarBinaryTernaryWitness.lean",
+      "lines": [
+        128,
+        130,
+        159
+      ]
+    },
+    {
+      "path": "Interfaces/LocalGlobalBridge/Rootless_Global/G748LocatedEnergyRange.lean",
+      "lines": [
+        28,
+        41,
+        55,
+        85
+      ]
+    },
+    {
+      "path": "Interfaces/LocalGlobalBridge/Rootless_Global/G515HaarLiftNames.lean",
+      "lines": [
+        17,
+        18,
+        26,
+        27,
+        29,
+        40,
+        41,
+        52,
+        65
+      ]
+    },
+    {
+      "path": "Interfaces/LocalGlobalBridge/Rootless_Global/G406RealFiniteNames.lean",
+      "lines": [
+        10,
+        15
+      ]
+    },
+    {
+      "path": "Interfaces/LocalGlobalBridge/Rootless_Global/G747UnrestrictedRealGradientIntegration.lean",
+      "lines": [
+        28
+      ]
+    },
+    {
+      "path": "Interfaces/LocalGlobalBridge/Rootless_Global/G745HaarTailStrength.lean",
+      "lines": [
+        54,
+        60
+      ]
+    },
+    {
+      "path": "Interfaces/LocalGlobalBridge/Rootless_Global/G287SqrtFiveRationalApproximation.lean",
+      "lines": [
+        31
+      ]
+    },
+    {
+      "path": "Interfaces/LocalGlobalBridge/Rootless_Global/G0j32GradientPathIntegration.lean",
+      "lines": [
+        9,
+        13,
+        16,
+        17,
+        19,
+        20,
+        22,
+        27,
+        38,
+        42,
+        43,
+        52,
+        63,
+        64,
+        65,
+        77,
+        78,
+        79,
+        91,
+        92,
+        153,
+        154,
+        157,
+        183,
+        185,
+        188
+      ]
+    },
+    {
+      "path": "Interfaces/LocalGlobalBridge/Rootless_Global/G471HaarFormDepthProjection.lean",
+      "lines": [
+        105,
+        106
+      ]
+    },
+    {
+      "path": "Interfaces/LocalGlobalBridge/Rootless_Global/G400SectorMaskRatio.lean",
+      "lines": [
+        77,
+        118
+      ]
+    },
+    {
+      "path": "Interfaces/LocalGlobalBridge/Rootless_Global/G283ConstructiveSqrtFive.lean",
+      "lines": [
+        33,
+        121,
+        231,
+        288,
+        289,
+        292,
+        297,
+        329
+      ]
+    },
+    {
+      "path": "Interfaces/LocalGlobalBridge/Rootless_Global/G408RealSharpNullCapacity.lean",
+      "lines": [
+        9
+      ]
+    },
+    {
+      "path": "Interfaces/LocalGlobalBridge/Rootless_Global/G458HaarGraphFormInclusion.lean",
+      "lines": [
+        45
+      ]
+    },
+    {
+      "path": "Interfaces/LocalGlobalBridge/Rootless_Global/G366SelectedVariationCompletion.lean",
+      "lines": [
+        67,
+        82,
+        100,
+        117,
+        150,
+        167
+      ]
+    },
+    {
+      "path": "Interfaces/LocalGlobalBridge/Rootless_Global/G461HaarFormOperatorRepresentation.lean",
+      "lines": [
+        44
+      ]
+    },
+    {
+      "path": "Interfaces/LocalGlobalBridge/Rootless_Global/G459HaarGraphWeakCharacterization.lean",
+      "lines": [
+        132,
+        144
+      ]
+    },
+    {
+      "path": "Interfaces/LocalGlobalBridge/Rootless_Global/G210EnergyUpperCertificates.lean",
+      "lines": [
+        12,
+        13,
+        24,
+        39,
+        83,
+        88,
+        93,
+        99,
+        100,
+        127
+      ]
+    },
+    {
+      "path": "Interfaces/LocalGlobalBridge/Rootless_Global/G0j59CofinalRationalChartClosure.lean",
+      "lines": [
+        19,
+        35,
+        37,
+        91,
+        138
+      ]
+    },
+    {
+      "path": "Interfaces/LocalGlobalBridge/Rootless_Global/G432RadialCapacitySharpness.lean",
+      "lines": [
+        151
+      ]
+    },
+    {
+      "path": "Interfaces/LocalGlobalBridge/Rootless_Global/G548HaarCompletionDiagonal.lean",
+      "lines": [
+        51,
+        55,
+        60,
+        86
+      ]
+    },
+    {
+      "path": "Interfaces/LocalGlobalBridge/Rootless_Global/G508PrimitiveTraceFiniteSupport.lean",
+      "lines": [
+        13
+      ]
+    },
+    {
+      "path": "Interfaces/LocalGlobalBridge/Rootless_Global/G513PrimitiveEnergyCertificateEquivalence.lean",
+      "lines": [
+        16,
+        19,
+        77
+      ]
+    },
+    {
+      "path": "Interfaces/LocalGlobalBridge/Rootless_Global/G592HaarEdgeCoordinatePair.lean",
+      "lines": [
+        35,
+        37
+      ]
+    },
+    {
+      "path": "Interfaces/LocalGlobalBridge/Rootless_Global/G0j60SchurChainCompletionIdentification.lean",
+      "lines": [
+        62,
+        65
+      ]
+    },
+    {
+      "path": "Interfaces/LocalGlobalBridge/Rootless_Global/G668HaarSectorFiniteSupportObstruction.lean",
+      "lines": [
+        63,
+        66
+      ]
+    },
+    {
+      "path": "Interfaces/LocalGlobalBridge/Rootless_Global/G0j33LimitGradientEnergyBound.lean",
+      "lines": [
+        44
+      ]
+    },
+    {
+      "path": "Interfaces/LocalGlobalBridge/Rootless_Global/G452HaarLevelMultiplier.lean",
+      "lines": [
+        142,
+        143,
+        145
+      ]
+    },
+    {
+      "path": "Interfaces/LocalGlobalBridge/Rootless_Global/G506RationalPrimitiveTruncation.lean",
+      "lines": [
+        77,
+        105,
+        114,
+        120
+      ]
+    },
+    {
+      "path": "Interfaces/LocalGlobalBridge/Rootless_Global/G542HaarGlobalNamedEnergyLimit.lean",
+      "lines": [
+        20,
+        63
+      ]
+    },
+    {
+      "path": "Interfaces/LocalGlobalBridge/Rootless_Global/G411NamedEdgeLifting.lean",
+      "lines": [
+        84,
+        88,
+        112
+      ]
+    },
+    {
+      "path": "Interfaces/LocalGlobalBridge/Rootless_Global/G381RealEnergyPerturbation.lean",
+      "lines": [
+        64,
+        92,
+        103,
+        107,
+        122
+      ]
+    },
+    {
+      "path": "Interfaces/LocalGlobalBridge/Rootless_Global/G371SelectedSoftThreshold.lean",
+      "lines": [
+        160,
+        164,
+        194
+      ]
+    },
+    {
+      "path": "Interfaces/LocalGlobalBridge/Rootless_Global/G349RationalStrongLiftCriterion.lean",
+      "lines": [
+        45,
+        47,
+        89,
+        174
+      ]
+    },
+    {
+      "path": "Interfaces/LocalGlobalBridge/Rootless_Global/G483HaarRealLiftCutLimit.lean",
+      "lines": [
+        31,
+        43,
+        49,
+        52,
+        53,
+        56,
+        57,
+        61,
+        90,
+        93
+      ]
+    },
+    {
+      "path": "Interfaces/LocalGlobalBridge/Rootless_Global/G289OneEdgeCompletion.lean",
+      "lines": [
+        8,
+        9,
+        12,
+        13,
+        14,
+        18,
+        19,
+        20,
+        32,
+        33,
+        47,
+        48,
+        49,
+        51,
+        52,
+        54,
+        55,
+        57,
+        58,
+        64,
+        65,
+        79,
+        80,
+        81,
+        83,
+        90,
+        91,
+        92,
+        93,
+        100,
+        101,
+        103,
+        105,
+        106,
+        116,
+        117,
+        118,
+        120,
+        121,
+        123,
+        124,
+        125
+      ]
+    },
+    {
+      "path": "Interfaces/LocalGlobalBridge/Rootless_Global/G750PerPrecisionRealRange.lean",
+      "lines": [
+        10,
+        14
+      ]
+    },
+    {
+      "path": "Interfaces/LocalGlobalBridge/Rootless_Global/G460HaarGraphClosedness.lean",
+      "lines": [
+        18,
+        20
+      ]
+    },
+    {
+      "path": "Interfaces/LocalGlobalBridge/Rootless_Global/G476HaarRealHarmonicLift.lean",
+      "lines": [
+        26,
+        27,
+        28,
+        31,
+        33,
+        46,
+        49,
+        66,
+        69,
+        72
+      ]
+    },
+    {
+      "path": "Interfaces/LocalGlobalBridge/Rootless_Global/G380ClosedVariationProbeGap.lean",
+      "lines": [
+        86,
+        128
+      ]
+    },
+    {
+      "path": "Interfaces/LocalGlobalBridge/Rootless_Global/G512PrimitiveSupDataTrace.lean",
+      "lines": [
+        11,
+        19,
+        30,
+        32,
+        47
+      ]
+    },
+    {
+      "path": "Interfaces/LocalGlobalBridge/Rootless_Global/G223ExplicitCofinalSchedule.lean",
+      "lines": [
+        182
+      ]
+    },
+    {
+      "path": "Interfaces/LocalGlobalBridge/Rootless_Global/G426TrackedCylinderTrace.lean",
+      "lines": [
+        125
+      ]
+    },
+    {
+      "path": "Interfaces/LocalGlobalBridge/Rootless_Global/G211CofinalEnergyError.lean",
+      "lines": [
+        29,
+        50,
+        84,
+        96,
+        101,
+        118
+      ]
+    },
+    {
+      "path": "Interfaces/LocalGlobalBridge/Rootless_Global/G192FiniteGradientChainStabilization.lean",
+      "lines": [
+        44
+      ]
+    },
+    {
+      "path": "Interfaces/LocalGlobalBridge/Rootless_Global/G316ScalarTrackedLifting.lean",
+      "lines": [
+        11,
+        14,
+        19,
+        56,
+        65,
+        88
+      ]
+    },
+    {
+      "path": "Interfaces/LocalGlobalBridge/Rootless_Global/G374SelectedIntrinsicClosure.lean",
+      "lines": [
+        55,
+        56,
+        58,
+        72,
+        74,
+        142
+      ]
+    },
+    {
+      "path": "Interfaces/LocalGlobalBridge/Rootless_Global/G414RealCylinderTransfer.lean",
+      "lines": [
+        10
+      ]
+    },
+    {
+      "path": "Interfaces/LocalGlobalBridge/Rootless_Global/G507PrimitiveTruncationRecovery.lean",
+      "lines": [
+        63,
+        65
+      ]
+    },
+    {
+      "path": "Interfaces/LocalGlobalBridge/Rootless_Global/G462HaarProjectedOperatorBudget.lean",
+      "lines": [
+        15,
+        16
+      ]
+    },
+    {
+      "path": "Interfaces/LocalGlobalBridge/Rootless_Global/G0j31EdgewiseGradientLimit.lean",
+      "lines": [
+        71,
+        95,
+        98,
+        106,
+        115
+      ]
+    },
+    {
+      "path": "Interfaces/LocalGlobalBridge/Rootless_Global/G341ForwardRayRigidity.lean",
+      "lines": [
+        188,
+        242
+      ]
+    },
+    {
+      "path": "Interfaces/LocalGlobalBridge/Rootless_Global/G464HaarSeriesFormWitness.lean",
+      "lines": [
+        85,
+        147
+      ]
+    },
+    {
+      "path": "Interfaces/LocalGlobalBridge/Rootless_Global/G587ConstructiveSqrtSeven.lean",
+      "lines": [
+        85,
+        169,
+        212,
+        213,
+        215,
+        219,
+        251,
+        254
+      ]
+    },
+    {
+      "path": "Interfaces/LocalGlobalBridge/Rootless_Global/G377CanonicalVariationSequence.lean",
+      "lines": [
+        37,
+        50,
+        67
+      ]
+    },
+    {
+      "path": "Interfaces/LocalGlobalBridge/Rootless_Global/G632HaarPositiveRationalSquareRoot.lean",
+      "lines": [
+        118,
+        119,
+        141,
+        142,
+        151,
+        152,
+        154,
+        162,
+        166
+      ]
+    },
+    {
+      "path": "Interfaces/LocalGlobalBridge/Rootless_Global/G384CofinalProbeUpper.lean",
+      "lines": [
+        99
+      ]
+    },
+    {
+      "path": "Interfaces/LocalGlobalBridge/Rootless_Global/G760SigmaOneComprehension.lean",
+      "lines": [
+        97,
+        117,
+        118,
+        120,
+        136
+      ]
+    },
+    {
+      "path": "Interfaces/LocalGlobalBridge/Rootless_Global/G478HaarRealLiftExactEnergy.lean",
+      "lines": [
+        29,
+        98
+      ]
+    },
+    {
+      "path": "Interfaces/LocalGlobalBridge/Rootless_Global/G472StrictHaarFormDomain.lean",
+      "lines": [
+        32,
+        87
+      ]
+    },
+    {
+      "path": "Interfaces/LocalGlobalBridge/Rootless_Global/G511NamedExhaustionSearch.lean",
+      "lines": [
+        11,
+        12,
+        17,
+        27,
+        32,
+        34,
+        40,
+        45,
+        55,
+        59,
+        71,
+        76,
+        85,
+        91
+      ]
+    },
+    {
+      "path": "Interfaces/LocalGlobalBridge/Rootless_Global/G379RealFiniteProbePolarization.lean",
+      "lines": [
+        87
+      ]
+    },
+    {
+      "path": "Interfaces/LocalGlobalBridge/Rootless_Global/G214FiniteGradientCofinalCertificates.lean",
+      "lines": [
+        19
+      ]
+    },
+    {
+      "path": "Interfaces/LocalGlobalBridge/Rootless_Global/G187SolverCompletionBridge.lean",
+      "lines": [
+        36,
+        50,
+        69,
+        75,
+        79,
+        114,
+        137,
+        189
+      ]
+    },
+    {
+      "path": "Interfaces/LocalGlobalBridge/Rootless_Global/G369BinaryCylinderCauchy.lean",
+      "lines": [
+        48,
+        190
+      ]
+    },
+    {
+      "path": "Interfaces/LocalGlobalBridge/Rootless_Global/G427TrackedTraceKernel.lean",
+      "lines": [
+        32,
+        38,
+        45,
+        50,
+        51
+      ]
+    },
+    {
+      "path": "Interfaces/LocalGlobalBridge/Rootless_Global/G300CertifiedCutSupremum.lean",
+      "lines": [
+        122
+      ]
+    },
+    {
+      "path": "Interfaces/LocalGlobalBridge/Rootless_Global/G762NamedLocalEnergy.lean",
+      "lines": [
+        12,
+        18,
+        26,
+        49
+      ]
+    },
+    {
+      "path": "Interfaces/LocalGlobalBridge/Rootless_Global/G206MonotoneModulusScope.lean",
+      "lines": [
+        14,
+        137,
+        168,
+        179,
+        203,
+        213,
+        228
+      ]
+    },
+    {
+      "path": "Interfaces/LocalGlobalBridge/Rootless_Global/G468ClosedBalancedHaarBoundary.lean",
+      "lines": [
+        86,
+        87
+      ]
+    },
+    {
+      "path": "Interfaces/LocalGlobalBridge/Rootless_Global/G306TightEnergySuprema.lean",
+      "lines": [
+        141
+      ]
+    },
+    {
+      "path": "Interfaces/LocalGlobalBridge/Rootless_Global/G455HaarFormDomain.lean",
+      "lines": [
+        99,
+        100,
+        102
+      ]
+    },
+    {
+      "path": "Interfaces/LocalGlobalBridge/Rootless_Global/G409RealNullClosure.lean",
+      "lines": [
+        33
+      ]
+    },
+    {
+      "path": "Interfaces/LocalGlobalBridge/Rootless_Global/G479HaarRealLiftCylinderControl.lean",
+      "lines": [
+        92,
+        95
+      ]
+    },
+    {
+      "path": "Interfaces/LocalGlobalBridge/Rootless_Global/G522NestedNullTrace.lean",
+      "lines": [
+        71
+      ]
+    },
+    {
+      "path": "Interfaces/LocalGlobalBridge/Rootless_Global/G0j37GeneralEnergyCauchyPotential.lean",
+      "lines": [
+        62,
+        68,
+        71,
+        79,
+        88,
+        102,
+        106,
+        109,
+        110,
+        112,
+        113,
+        115,
+        120,
+        131,
+        135,
+        136,
+        145,
+        156,
+        157,
+        158,
+        170,
+        171,
+        231,
+        232,
+        235
+      ]
+    },
+    {
+      "path": "Interfaces/LocalGlobalBridge/Rootless_Global/G609HaarHalfPlaneCrossGram.lean",
+      "lines": [
+        74
+      ]
+    },
+    {
+      "path": "Interfaces/LocalGlobalBridge/Rootless_Global/G201CofinalTraceCompletion.lean",
+      "lines": [
+        17,
+        47,
+        89,
+        113,
+        137,
+        138,
+        156
+      ]
+    },
+    {
+      "path": "Interfaces/LocalGlobalBridge/Rootless_Global/G454TrackedHaarOperatorGraph.lean",
+      "lines": [
+        87
+      ]
+    },
+    {
+      "path": "Interfaces/LocalGlobalBridge/Rootless_Global/G544HaarTruncationSequentialDensity.lean",
+      "lines": [
+        67,
+        70,
+        84
+      ]
+    },
+    {
+      "path": "Interfaces/LocalGlobalBridge/Rootless_Global/G332NestedRealStrongIntegration.lean",
+      "lines": [
+        24
+      ]
+    },
+    {
+      "path": "Interfaces/LocalGlobalBridge/Rootless_Global/G0j54EdgeCauchyApproximationScope.lean",
+      "lines": [
+        145
+      ]
+    },
+    {
+      "path": "Interfaces/LocalGlobalBridge/ConsolidatedR96/P55Closed.lean",
+      "lines": [
+        153,
+        218,
+        261,
+        348,
+        437,
+        484,
+        491,
+        641,
+        702,
+        711,
+        719,
+        730
+      ]
+    },
+    {
+      "path": "Research/Alternative/BoundaryTopology/BinaryEncoding.lean",
+      "lines": [
+        77,
+        92,
+        100,
+        172,
+        186
+      ]
+    },
+    {
+      "path": "Research/Alternative/BoundaryTopology/RealLineManifold.lean",
+      "lines": [
+        32
+      ]
+    },
+    {
+      "path": "Research/Alternative/BoundaryTopology/ManifoldConditions.lean",
+      "lines": [
+        23,
+        165,
+        208,
+        211,
+        212,
+        224,
+        228
+      ]
+    },
+    {
+      "path": "Research/Integration/TreeAnalysis/RayEncodingSymmetry.lean",
+      "lines": [
+        23
+      ]
+    },
+    {
+      "path": "Research/Integration/TreeAnalysis/Task04Summary.lean",
+      "lines": [
+        192,
+        204
+      ]
+    },
+    {
+      "path": "Research/Integration/TreeAnalysis/ApproxClosure.lean",
+      "lines": [
+        16,
+        17,
+        25,
+        66,
+        71,
+        72,
+        73,
+        91,
+        92,
+        93,
+        94,
+        96,
+        108,
+        109,
+        115,
+        119,
+        124,
+        125,
+        137,
+        149,
+        151,
+        155,
+        156,
+        157,
+        159,
+        160,
+        162,
+        176,
+        183,
+        184,
+        185,
+        201,
+        202,
+        209,
+        218,
+        219,
+        228,
+        229,
+        231,
+        234,
+        235,
+        237,
+        257,
+        260,
+        272,
+        277,
+        280,
+        282,
+        283,
+        284,
+        289,
+        294,
+        295,
+        298,
+        299,
+        303,
+        305,
+        312,
+        314,
+        315,
+        317,
+        326,
+        328,
+        330,
+        332,
+        336,
+        338,
+        341,
+        346,
+        350,
+        359,
+        360,
+        361,
+        362,
+        365,
+        366,
+        367,
+        369,
+        371,
+        372,
+        374,
+        381,
+        382,
+        388,
+        393,
+        396,
+        399,
+        405,
+        407
+      ]
+    },
+    {
+      "path": "Research/Integration/TreeAnalysis/PrimitiveDataScope.lean",
+      "lines": [
+        116,
+        119,
+        128
+      ]
+    },
+    {
+      "path": "Research/Integration/TreeAnalysis/FoundationsClosure.lean",
+      "lines": [
+        139
+      ]
+    },
+    {
+      "path": "Interdisciplinary/B10_B14/LocalStar/WiredLimit.lean",
+      "lines": [
+        12,
+        13,
+        18,
+        19,
+        56,
+        57,
+        58,
+        61,
+        62,
+        64,
+        65,
+        67,
+        68,
+        70,
+        71,
+        72,
+        75,
+        76,
+        77,
+        81,
+        82,
+        107,
+        109,
+        110,
+        115,
+        135,
+        137,
+        138,
+        142,
+        184,
+        185,
+        187,
+        188,
+        189,
+        193
+      ]
+    },
+    {
+      "path": "Interdisciplinary/B10_B14/LocalStar/GroundedLimit.lean",
+      "lines": [
+        111,
+        113,
+        114,
+        121,
+        260
+      ]
+    },
+    {
+      "path": "PHASE_III/Phase3_0008/PairSpace.lean",
+      "lines": [
+        10,
+        13,
+        15,
+        31,
+        34,
+        58,
+        69
+      ]
+    },
+    {
+      "path": "PHASE_III/Phase3_0008/PairedAlgebra.lean",
+      "lines": [
+        81,
+        83,
+        91,
+        110,
+        114
+      ]
+    },
+    {
+      "path": "PHASE_III/Phase3_0022/SignedResponse.lean",
+      "lines": [
+        113,
+        150
+      ]
+    },
+    {
+      "path": "PHASE_III/Phase3_0006/CLAUDE_DELTA.md",
+      "lines": [
+        6
+      ]
+    },
+    {
+      "path": "PHASE_III/Phase3_0006/ChainHilbert.lean",
+      "lines": [
+        113,
+        116
+      ]
+    },
+    {
+      "path": "PHASE_III/Phase3_0006/NamedSeries.lean",
+      "lines": [
+        11,
+        17,
+        29
+      ]
+    },
+    {
+      "path": "PHASE_III/Phase3_0006/FORSCHUNGSBEFUND.md",
+      "lines": [
+        19
+      ]
+    },
+    {
+      "path": "PHASE_III/Phase3_0024/AUSZEICHNUNG_OHNE_AUSSCHLUSS.md",
+      "lines": [
+        65
+      ]
+    },
+    {
+      "path": "PHASE_III/Phase3_0024/SignCompleteness.lean",
+      "lines": [
+        24,
+        29,
+        33,
+        37,
+        44,
+        52,
+        53
+      ]
+    },
+    {
+      "path": "PHASE_III/Phase3_0024/UnitSign.lean",
+      "lines": [
+        78,
+        81
+      ]
+    },
+    {
+      "path": "PHASE_III/Phase3_0009/PairMasks.lean",
+      "lines": [
+        52
+      ]
+    },
+    {
+      "path": "PHASE_III/Phase3_0027/AUSZEICHNUNG_OHNE_AUSSCHLUSS.md",
+      "lines": [
+        11,
+        16
+      ]
+    },
+    {
+      "path": "PHASE_III/Phase3_0026/AUSZEICHNUNG_OHNE_AUSSCHLUSS.md",
+      "lines": [
+        11,
+        16
+      ]
+    },
+    {
+      "path": "PHASE_III/Phase3_0030/AUSZEICHNUNG_OHNE_AUSSCHLUSS.md",
+      "lines": [
+        11,
+        16
+      ]
+    },
+    {
+      "path": "PHASE_III/Phase3_0030/HostControls.lean",
+      "lines": [
+        14,
+        31
+      ]
+    },
+    {
+      "path": "PHASE_III/Phase3_0030/ParallelPath.lean",
+      "lines": [
+        32,
+        33
+      ]
+    },
+    {
+      "path": "PHASE_III/Phase3_0030/RealRotation.lean",
+      "lines": [
+        108
+      ]
+    },
+    {
+      "path": "PHASE_III/Phase3_0017/RationalApproximation.lean",
+      "lines": [
+        9,
+        23,
+        43,
+        72,
+        80,
+        82,
+        93,
+        102
+      ]
+    },
+    {
+      "path": "PHASE_III/Phase3_0017/FORSCHUNGSBEFUND.md",
+      "lines": [
+        11
+      ]
+    },
+    {
+      "path": "PHASE_III/Phase3_0017/ConditionalOptimality.lean",
+      "lines": [
+        129
+      ]
+    },
+    {
+      "path": "PHASE_III/Phase3_0018/OddBoundClosure.lean",
+      "lines": [
+        31
+      ]
+    },
+    {
+      "path": "PHASE_III/Phase3_0018/FORSCHUNGSBEFUND.md",
+      "lines": [
+        14,
+        16
+      ]
+    },
+    {
+      "path": "PHASE_III/Phase3_0018/ApproximateKernel.lean",
+      "lines": [
+        10,
+        35,
+        42,
+        89,
+        109
+      ]
+    },
+    {
+      "path": "PHASE_III/Phase3_0028/AUSZEICHNUNG_OHNE_AUSSCHLUSS.md",
+      "lines": [
+        11,
+        16
+      ]
+    },
+    {
+      "path": "PHASE_III/Phase3_0028/CircleParameter.lean",
+      "lines": [
+        9,
+        11,
+        19,
+        21
+      ]
+    },
+    {
+      "path": "PHASE_III/Phase3_0028/FORSCHUNGSBEFUND.md",
+      "lines": [
+        9
+      ]
+    },
+    {
+      "path": "PHASE_III/Phase3_0025/SignGeometry.lean",
+      "lines": [
+        166
+      ]
+    },
+    {
+      "path": "PHASE_III/Phase3_0025/AUSZEICHNUNG_OHNE_AUSSCHLUSS.md",
+      "lines": [
+        13,
+        18,
+        66
+      ]
+    },
+    {
+      "path": "PHASE_III/Phase3_0025/FORSCHUNGSBEFUND.md",
+      "lines": [
+        11
+      ]
+    },
+    {
+      "path": "PHASE_III/Phase3_0029/ShiftedRotation.lean",
+      "lines": [
+        12,
+        42,
+        51,
+        59,
+        67,
+        75
+      ]
+    },
+    {
+      "path": "PHASE_III/Phase3_0029/AUSZEICHNUNG_OHNE_AUSSCHLUSS.md",
+      "lines": [
+        11,
+        16
+      ]
+    },
+    {
+      "path": "PHASE_III/Phase3_0029/ShiftedStreams.lean",
+      "lines": [
+        9,
+        21,
+        24,
+        32,
+        49,
+        70,
+        92,
+        112
+      ]
+    },
+    {
+      "path": "PHASE_III/Phase3_0029/FORSCHUNGSBEFUND.md",
+      "lines": [
+        11
+      ]
+    },
+    {
+      "path": "PHASE_III/Phase3_0031/AUSZEICHNUNG_OHNE_AUSSCHLUSS.md",
+      "lines": [
+        11,
+        16
+      ]
+    },
+    {
+      "path": "PHASE_III/Phase3_0031/FORSCHUNGSBEFUND.md",
+      "lines": [
+        13,
+        14,
+        27
+      ]
+    },
+    {
+      "path": "PHASE_III/Phase3_0031/DiscretePaths.lean",
+      "lines": [
+        19,
+        23,
+        36,
+        56,
+        68
+      ]
+    },
+    {
+      "path": "PHASE_III/Phase3_0019/LimitRigidity.lean",
+      "lines": [
+        26
+      ]
+    },
+    {
+      "path": "PHASE_III/Phase3_0012/Compression.lean",
+      "lines": [
+        166
+      ]
+    },
+    {
+      "path": "PHASE_III/Phase3_0002/Approximation.lean",
+      "lines": [
+        73
+      ]
+    },
+    {
+      "path": "PHASE_III/Phase3_0007/ChainCoordinates.lean",
+      "lines": [
+        9,
+        12,
+        17,
+        25,
+        35
+      ]
+    },
+    {
+      "path": "PHASE_III/Phase3_0007/PairedSeries.lean",
+      "lines": [
+        47,
+        48,
+        50
+      ]
+    },
+    {
+      "path": "PHASE_III/Phase3_0007/SquareSeries.lean",
+      "lines": [
+        73
+      ]
+    },
+    {
+      "path": "PHASE_III/Phase3_0023/AUSZEICHNUNG_OHNE_AUSSCHLUSS.md",
+      "lines": [
+        65
+      ]
+    },
+    {
+      "path": "PHASE_III/Phase3_0023/HOST_EVIDENCE/CLAUDE_AN_CHATGPT_PHASE3_0022_HOSTPRUEFUNG.md",
+      "lines": [
+        97
+      ]
+    },
+    {
+      "path": "PHASE_III/Phase3_0007/HOST_EVIDENCE/CLAUDE_AN_CHATGPT_PHASE3_0006_HOSTPRUEFUNG.md",
+      "lines": [
+        52
+      ]
+    },
+    {
+      "path": "PHASE_III/Phase3_0019/HOST_EVIDENCE/CLAUDE_AN_CHATGPT_PHASE3_0018_HOSTPRUEFUNG.md",
+      "lines": [
+        104,
+        127
+      ]
+    },
+    {
+      "path": "PHASE_III/Phase3_0025/HOST_EVIDENCE/CLAUDE_AN_CHATGPT_PHASE3_0024_HOSTPRUEFUNG.md",
+      "lines": [
+        11,
+        57
+      ]
+    },
+    {
+      "path": "PHASE_III/Phase3_0018/HOST_EVIDENCE/CLAUDE_AN_CHATGPT_PHASE3_0017_HOSTPRUEFUNG.md",
+      "lines": [
+        64,
+        140
+      ]
+    },
+    {
+      "path": "PHASE_III/Phase3_0030/HOST_EVIDENCE/CLAUDE_AN_CHATGPT_PHASE3_0029_HOSTPRUEFUNG.md",
+      "lines": [
+        25,
+        93,
+        98
+      ]
+    },
+    {
+      "path": "PHASE_III/Phase3_0024/HOST_EVIDENCE/CLAUDE_AN_CHATGPT_PHASE3_0023_HOSTPRUEFUNG.md",
+      "lines": [
+        41
+      ]
+    },
+    {
+      "path": "PHASE_III/Phase3_0020/HOST_EVIDENCE/CLAUDE_AN_CHATGPT_PHASE3_0019_HOSTPRUEFUNG.md",
+      "lines": [
+        88
+      ]
+    },
+    {
+      "path": "LocalStars/Core/LocalStar.lean",
+      "lines": [
+        396,
+        717,
+        730,
+        755
+      ]
+    },
+    {
+      "path": "LocalStars/History/LocalStar/LocalHistory.lean",
+      "lines": [
+        28,
+        32,
+        55,
+        86,
+        92,
+        145,
+        146,
+        331,
+        332,
+        337
+      ]
+    },
+    {
+      "path": "LocalStars/History/LocalStar/HistoryOrders.lean",
+      "lines": [
+        595
+      ]
+    },
+    {
+      "path": "LocalStars/History/LocalStar/HistoryDuality.lean",
+      "lines": [
+        29
+      ]
+    },
+    {
+      "path": "LocalStars/History/LocalStar/HistoryCore.lean",
+      "lines": [
+        19,
+        20,
+        21,
+        70,
+        72,
+        92,
+        93,
+        95,
+        135,
+        136,
+        138
+      ]
+    },
+    {
+      "path": "LocalStars/Completions/LocalStar/BarycentricCompletion.lean",
+      "lines": [
+        13,
+        15,
+        96,
+        102,
+        106,
+        110,
+        115,
+        120,
+        126,
+        130,
+        159,
+        164,
+        168,
+        169,
+        174,
+        183,
+        189,
+        193,
+        198,
+        210,
+        217,
+        236,
+        239,
+        259,
+        266,
+        298,
+        304,
+        338,
+        348,
+        354,
+        374,
+        394,
+        395,
+        408,
+        411,
+        414,
+        426,
+        464,
+        488,
+        571,
+        577
+      ]
+    },
+    {
+      "path": "LocalStars/Completions/LocalStar/BarycentricInfiniteSupport.lean",
+      "lines": [
+        256,
+        274,
+        277,
+        349,
+        506
+      ]
+    },
+    {
+      "path": "LocalStars/Completions/LocalStar/BarycentricRealFlow.lean",
+      "lines": [
+        63,
+        85,
+        93,
+        112,
+        170,
+        719,
+        755,
+        935,
+        937,
+        940,
+        944,
+        947,
+        955,
+        976,
+        980,
+        984,
+        993,
+        997,
+        1002,
+        1100
+      ]
+    },
+    {
+      "path": "LocalStars/Completions/LocalStar/BarycentricCompletionProperness.lean",
+      "lines": [
+        75,
+        114
+      ]
+    },
+    {
+      "path": "LocalStars/Completions/LocalStar/L2Match.lean",
+      "lines": [
+        144,
+        200,
+        206,
+        307
+      ]
+    },
+    {
+      "path": "LocalStars/Completions/LocalStar/BarycentricFlowFinite.lean",
+      "lines": [
+        581,
+        588
+      ]
+    },
+    {
+      "path": "LocalStars/Completions/LocalStar/ModCompletion.lean",
+      "lines": [
+        30,
+        136,
+        199,
+        419,
+        422,
+        436,
+        439,
+        447,
+        458,
+        460,
+        474,
+        481,
+        486,
+        490,
+        499,
+        506,
+        528,
+        541,
+        563,
+        568,
+        586,
+        615,
+        624
+      ]
+    },
+    {
+      "path": "LocalStars/Completions/LocalStar/BarycentricFlowCauchy.lean",
+      "lines": [
+        22,
+        54,
+        131,
+        138,
+        149,
+        193,
+        201,
+        241,
+        245,
+        253,
+        414,
+        454,
+        560,
+        659,
+        843,
+        968,
+        969,
+        977,
+        985,
+        997,
+        1008,
+        1017,
+        1034,
+        1072,
+        1094,
+        1095,
+        1480,
+        1629,
+        1630,
+        2078,
+        2361
+      ]
+    },
+    {
+      "path": "LocalStars/Completions/LocalStar/BarycentricLocalObstructions.lean",
+      "lines": [
+        169,
+        268,
+        294,
+        311,
+        591
+      ]
+    },
+    {
+      "path": "LocalStars/Completions/LocalStar/BarycentricMetric.lean",
+      "lines": [
+        410,
+        411,
+        469,
+        491,
+        495,
+        496,
+        659,
+        716,
+        779,
+        789
+      ]
+    },
+    {
+      "path": "LocalStars/Completions/LocalStar/EnergySpace.lean",
+      "lines": [
+        158,
+        161,
+        162,
+        167,
+        174,
+        177,
+        182
+      ]
+    },
+    {
+      "path": "LocalStars/Completions/LocalStar/CompletionLifting.lean",
+      "lines": [
+        55,
+        92,
+        96,
+        105,
+        108,
+        120,
+        157,
+        158,
+        172,
+        181
+      ]
+    },
+    {
+      "path": "LocalStars/Core/LocalStar/CompCompleteness.lean",
+      "lines": [
+        68,
+        79,
+        89,
+        98,
+        103,
+        106
+      ]
+    },
+    {
+      "path": "LocalStars/Core/LocalStar/SpaceAtlasManifold.lean",
+      "lines": [
+        24,
+        72
+      ]
+    },
+    {
+      "path": "LocalStars/Core/LocalStar/MetricTopology.lean",
+      "lines": [
+        59,
+        95,
+        110,
+        125,
+        130
+      ]
+    },
+    {
+      "path": "LocalStars/Core/LocalStar/RealTopologyBridge.lean",
+      "lines": [
+        24,
+        25,
+        26,
+        175,
+        209,
+        216,
+        226,
+        239,
+        241,
+        242
+      ]
+    },
+    {
+      "path": "LocalStars/Core/LocalStar/SpaceAtlasCompleteness.lean",
+      "lines": [
+        10,
+        12,
+        21,
+        50,
+        52,
+        53,
+        58,
+        62,
+        65,
+        72,
+        74,
+        75,
+        78,
+        83,
+        84,
+        85,
+        86,
+        89,
+        94,
+        95,
+        96,
+        97,
+        98,
+        102,
+        108,
+        121,
+        122,
+        124,
+        127,
+        128,
+        132,
+        133,
+        134,
+        137,
+        142,
+        149,
+        191,
+        216
+      ]
+    },
+    {
+      "path": "LocalStars/NumberBridges/LocalStar/ScalarApprox.lean",
+      "lines": [
+        31,
+        111,
+        113,
+        119,
+        120,
+        121,
+        127,
+        199,
+        226,
+        238,
+        275,
+        276,
+        281,
+        283,
+        285,
+        287,
+        288,
+        289,
+        292,
+        293,
+        303,
+        319,
+        326
+      ]
+    },
+    {
+      "path": "LocalStars/NumberBridges/LocalStar/ScalarStrength.lean",
+      "lines": [
+        26,
+        29,
+        32,
+        34,
+        164,
+        168,
+        169,
+        177,
+        257,
+        274,
+        288,
+        326,
+        334,
+        342,
+        355,
+        357,
+        358,
+        363,
+        366,
+        374,
+        376,
+        382,
+        390,
+        396,
+        408,
+        411,
+        452,
+        455,
+        458,
+        462,
+        464,
+        467,
+        470,
+        487,
+        495,
+        587,
+        588,
+        590,
+        592
+      ]
+    },
+    {
+      "path": "LocalStars/Information/LocalStar/RayRealInformation.lean",
+      "lines": [
+        20,
+        21,
+        119,
+        123,
+        131,
+        138,
+        149,
+        150
+      ]
+    },
+    {
+      "path": "LocalStars/Response/LocalStar/TreeRBounds.lean",
+      "lines": [
+        29,
+        39,
+        49,
+        59,
+        75,
+        99
+      ]
+    },
+    {
+      "path": "LocalStars/Green/LocalStar/GreenIdentify.lean",
+      "lines": [
+        269,
+        292,
+        295,
+        349,
+        350
+      ]
+    }
+  ]
+}

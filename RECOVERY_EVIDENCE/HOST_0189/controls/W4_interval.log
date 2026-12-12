@@ -1,0 +1,9 @@
+/home/claude/p3gr/controls/W4_interval.lean:11:49: error: Application type mismatch: The argument
+  hgap
+has type
+  e + b < t
+but is expected to have type
+  e + b + d < t
+in the application
+  ff_foil_separated_interval x y b t e d hx hy hgap
+'LocalStar.Rootless.w4_interval' depends on axioms: [propext, sorryAx, Quot.sound]

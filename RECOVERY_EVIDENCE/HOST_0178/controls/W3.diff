@@ -1,0 +1,4 @@
+109c109
+<       Q p a (U p a d (Q p a (U p a d x))) := by
+---
+>       Q p a (U p a d (P p a (U p a d (P p a x)))) := by

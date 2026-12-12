@@ -1,0 +1,7 @@
+{
+  "status": "resource configuration, not mathematical premises",
+  "Phase3_0193.GenesisDRPRecordPullback": {
+    "maxHeartbeats": 1500000,
+    "scope": "file-wide"
+  }
+}

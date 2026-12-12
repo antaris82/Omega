@@ -1,0 +1,6 @@
+/home/claude/p3gz/controls/W2_first_hit_cut_without_dn.lean:7:2: error: Type mismatch
+  ff_foil_logical_first_hit_dense p
+has type
+  ¬¬Nonempty (OmegaCertifiedCut (omegaFirstHitData p))
+but is expected to have type
+  Nonempty (OmegaCertifiedCut (omegaFirstHitData p))

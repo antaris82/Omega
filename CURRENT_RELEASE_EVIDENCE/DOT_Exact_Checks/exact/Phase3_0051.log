@@ -1,0 +1,9 @@
+limit exit 1280 PASS
+partial fraction sum 224 PASS
+pivot coefficient recovery 1280 PASS
+pivot nonzero 1280 PASS
+pure limit 1280 PASS
+root probe 3840 PASS
+tail bound 672 PASS
+whole lower branch omitted 7040 PASS
+16896 PASS (exact finite transcription/model checks; not Lean semantics or universal proof)

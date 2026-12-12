@@ -1,0 +1,42 @@
+{
+  "phase": "3.0078",
+  "source_inventory_lean_files": 1971,
+  "inventory_scope": "Lexical inventory and targeted interfaces, not exhaustive semantic review.",
+  "reused": [
+    "G0j48",
+    "G338",
+    "G342",
+    "G348",
+    "G399",
+    "G429",
+    "G430",
+    "G432",
+    "G548",
+    "G550",
+    "G554",
+    "G556",
+    "G557",
+    "G558",
+    "G559",
+    "G592",
+    "G593",
+    "G596",
+    "Phase3_0002.Independence",
+    "Phase3_0006.ChainHilbert",
+    "Phase3_0006.ProfileLimit",
+    "Phase3_0014.ResidualNorm",
+    "Phase3_0074.FixedMarking",
+    "Phase3_0076.RadialLimit",
+    "Phase3_0077.RadialCapacity"
+  ],
+  "new_candidates": 15,
+  "local_kernel": false,
+  "baseline_modules": 1888,
+  "host_log_hashes": 90,
+  "host_profiles": 9,
+  "graph": {
+    "N": 31012,
+    "T": 327105,
+    "V": 691052
+  }
+}

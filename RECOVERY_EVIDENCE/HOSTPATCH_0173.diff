@@ -1,0 +1,112 @@
+--- a/PHASE_III/Phase3_0173/GenesisLateralCaptureLaws.lean
++++ b/PHASE_III/Phase3_0173/GenesisLateralCaptureLaws.lean
+@@ -62,7 +62,7 @@
+       rw [omegaHaarCompletion_reminimize_difference]
+       change D p (P p (ffBufferRead g.node g.arity g.out) (X p g o))
+         (P p (ffBufferRead g.node g.arity g.out) (X p g (TreeN.succ l))) = _
+-      rw [ff_buffer_read_same,ff_buffer_read_same]
++      exact congr (congrArg (D p) (ff_buffer_read_same p g.node g.arity g.out o)) (ff_buffer_read_same p g.node g.arity g.out (TreeN.succ l))
+     rw [omegaHaarCompletion_reminimize_difference,omegaHaarCompletion_reminimize_scale,hd,ih]
+ 
+ private theorem ff_capture_inlet_star_pass (p : N) (g : FFLateralSite) (l : TreeN) (x : H p)
+@@ -78,7 +78,7 @@
+     change B p (Y p g j) x = 𝟘
+     rw [← hx,← omegaHaarCompletion_reminimize_selfAdjoint]
+     change B p (P p (ffBufferRead g.node g.arity g.out) (Y p g j)) x = 𝟘
+-    rw [ff_buffer_read_cross p g.node g.arity g.out g.inlet g.separate j,omegaHaarCompletion_pair_zero_left]
++    rw [show P p (ffBufferRead g.node g.arity g.out) (Y p g j) = Z p from ff_buffer_read_cross p g.node g.arity g.out g.inlet g.separate j,omegaHaarCompletion_pair_zero_left]
+   apply omegaHaarCompletion_pair_ext p
+   intro y
+   rw [← r181ResponseStar_pair]
+@@ -120,7 +120,7 @@
+   have hi : B p (Y p g l) v = 𝟘 := by
+     rw [← hf,← omegaHaarCompletion_reminimize_selfAdjoint]
+     change B p (P p (ffBufferRead g.node g.arity g.out) (Y p g l)) v = 𝟘
+-    rw [ff_buffer_read_cross p g.node g.arity g.out g.inlet g.separate l,omegaHaarCompletion_pair_zero_left]
++    rw [show P p (ffBufferRead g.node g.arity g.out) (Y p g l) = Z p from ff_buffer_read_cross p g.node g.arity g.out g.inlet g.separate l,omegaHaarCompletion_pair_zero_left]
+   have ho : P p (C g) (X p g o) = X p g o := ff_buffer_read_same p g.node g.arity g.out o
+   have hd : P p (C g) (Y p g l) = Z p := ff_buffer_read_cross p g.node g.arity g.out g.inlet g.separate l
+   have he : E p (ffWindowDirection p g false l) x =
+@@ -155,7 +155,7 @@
+     rw [p3gp_difference_zero_right]
+     change En p (D p (E p (ffWindowDirection p g false l) x) (P p (C g) (E p (ffWindowDirection p g false l) x))) ≤ _
+     rw [ff_lateral_window_outgoing_leak p g l x hx,omegaHaarCompletion_energy_scale,
+-      ← omegaHaarCompletion_pair_self p (Y p g l),(ff_buffer_arm_gram p g.node g.arity g.inlet).1 l,mul_one]
++      ← omegaHaarCompletion_pair_self p (Y p g l),show B p (Y p g l) (Y p g l) = 𝟙 from (ff_buffer_arm_gram p g.node g.arity g.inlet).1 l,mul_one]
+     let a := ffTailArm g.node g.arity g.out l
+     have ha : P p a (X p g l) = X p g l := ff_window_front_contains p g.node g.arity g.out l l (TreeN.le_refl l)
+     have hp : B p (X p g l) x = B p (X p g l) (P p a x) := by
+--- a/CONTINUUM_RESEARCH/MAIN_THREAD.json
++++ b/CONTINUUM_RESEARCH/MAIN_THREAD.json
+@@ -8,8 +8,8 @@
+     "sha256": "dea2ea00adb37fdf1f35de2cba77dd5bede363e645d7916a3ede576ac66e24fa",
+     "lean_files": 2152,
+     "lean_lines": 321524,
+-    "registry_sha256": "61b0bda867b92ce13fbd960f30579137fad1eb3db26519c83f598860a1641704",
+-    "registry_rebound_note": "Current registry binding refreshed after exact 3.0169 integration. Historical selected graph and source anchors retain their scope.",
++    "registry_sha256": "9796a35a67643a97fedc36ce64b0e41c5aa30de9afe8948a2c82eb16994c29b9",
++    "registry_rebound_note": "Current registry binding refreshed after exact 3.0170 integration. Historical selected graph and source anchors retain their scope.",
+     "graph_path": "PHASE_II/HAUPTFADEN_HILBERT_R79/CURRENT_KERNEL/graph.tsv",
+     "graph_sha256": "4e9443775b034a31ffe7ec515191744bb6f87b1428c10496e445bc8094fe4239",
+     "host_graph_through": "3.0149 actual scoped integration; 3.0149 isolated evidence",
+--- a/PHASE_III/Phase3_0173/CANDIDATE_INDEX.tsv
++++ b/PHASE_III/Phase3_0173/CANDIDATE_INDEX.tsv
+@@ -6,13 +6,13 @@
+ GenesisComplexCutObstruction.lean	165	LocalStar.Rootless.ff_complex_no_cut_finite_window	kandidat	70feeb2ff6690ff8b5fadf84a8eeb856f9601fb871d7425e1afc64f892309e21
+ GenesisComplexCutObstruction.lean	176	LocalStar.Rootless.ff_complex_cut_forces_commutator_gap	kandidat	70feeb2ff6690ff8b5fadf84a8eeb856f9601fb871d7425e1afc64f892309e21
+ GenesisComplexCutObstruction.lean	213	LocalStar.Rootless.ff_complex_no_edge_complements	kandidat	70feeb2ff6690ff8b5fadf84a8eeb856f9601fb871d7425e1afc64f892309e21
+-GenesisLateralCaptureLaws.lean	24	LocalStar.Rootless.ff_lateral_limit_pair	kandidat	72a91506fcae8f700fd90b14a63b5f0472643c60c517dc3e3836e4e7d172613a
+-GenesisLateralCaptureLaws.lean	29	LocalStar.Rootless.ff_lateral_limit_off_bank	kandidat	72a91506fcae8f700fd90b14a63b5f0472643c60c517dc3e3836e4e7d172613a
+-GenesisLateralCaptureLaws.lean	47	LocalStar.Rootless.ff_lateral_limit_entry_pullback	kandidat	72a91506fcae8f700fd90b14a63b5f0472643c60c517dc3e3836e4e7d172613a
+-GenesisLateralCaptureLaws.lean	100	LocalStar.Rootless.ff_lateral_window_outgoing_leak	kandidat	72a91506fcae8f700fd90b14a63b5f0472643c60c517dc3e3836e4e7d172613a
+-GenesisLateralCaptureLaws.lean	141	LocalStar.Rootless.ff_lateral_limit_outgoing	kandidat	72a91506fcae8f700fd90b14a63b5f0472643c60c517dc3e3836e4e7d172613a
+-GenesisLateralCaptureLaws.lean	182	LocalStar.Rootless.ff_lateral_limit_cut_capture	kandidat	72a91506fcae8f700fd90b14a63b5f0472643c60c517dc3e3836e4e7d172613a
+-GenesisLateralCaptureLaws.lean	203	LocalStar.Rootless.ff_lateral_limit_capture_energy	kandidat	72a91506fcae8f700fd90b14a63b5f0472643c60c517dc3e3836e4e7d172613a
++GenesisLateralCaptureLaws.lean	24	LocalStar.Rootless.ff_lateral_limit_pair	kandidat	766ec17f8cb22cd4794c205f509cbbb3882de72071d1213f8786c057fbc79925
++GenesisLateralCaptureLaws.lean	29	LocalStar.Rootless.ff_lateral_limit_off_bank	kandidat	766ec17f8cb22cd4794c205f509cbbb3882de72071d1213f8786c057fbc79925
++GenesisLateralCaptureLaws.lean	47	LocalStar.Rootless.ff_lateral_limit_entry_pullback	kandidat	766ec17f8cb22cd4794c205f509cbbb3882de72071d1213f8786c057fbc79925
++GenesisLateralCaptureLaws.lean	100	LocalStar.Rootless.ff_lateral_window_outgoing_leak	kandidat	766ec17f8cb22cd4794c205f509cbbb3882de72071d1213f8786c057fbc79925
++GenesisLateralCaptureLaws.lean	141	LocalStar.Rootless.ff_lateral_limit_outgoing	kandidat	766ec17f8cb22cd4794c205f509cbbb3882de72071d1213f8786c057fbc79925
++GenesisLateralCaptureLaws.lean	182	LocalStar.Rootless.ff_lateral_limit_cut_capture	kandidat	766ec17f8cb22cd4794c205f509cbbb3882de72071d1213f8786c057fbc79925
++GenesisLateralCaptureLaws.lean	203	LocalStar.Rootless.ff_lateral_limit_capture_energy	kandidat	766ec17f8cb22cd4794c205f509cbbb3882de72071d1213f8786c057fbc79925
+ GenesisParallelChannels.lean	36	LocalStar.Rootless.ff_lateral_foreign_cut	kandidat	4462f8e3bc8ceb0e6cc8119d9b1b1ff42feabf1fa270a69e4cb037d0c0197453
+ GenesisParallelChannels.lean	79	LocalStar.Rootless.ff_parallel_entry	kandidat	4462f8e3bc8ceb0e6cc8119d9b1b1ff42feabf1fa270a69e4cb037d0c0197453
+ GenesisParallelChannels.lean	89	LocalStar.Rootless.ff_parallel_output	kandidat	4462f8e3bc8ceb0e6cc8119d9b1b1ff42feabf1fa270a69e4cb037d0c0197453
+--- a/PHASE_III/Phase3_0173/SOURCE_PROVENANCE.json
++++ b/PHASE_III/Phase3_0173/SOURCE_PROVENANCE.json
+@@ -2,7 +2,7 @@
+   "baseline_archive_sha256": "38823b59fe872fa95c4cdd5c51e1f97e7b7f7fb0f0386e4eb707a9db707e38ae",
+   "native": {
+     "GenesisComplexCutObstruction.lean": "70feeb2ff6690ff8b5fadf84a8eeb856f9601fb871d7425e1afc64f892309e21",
+-    "GenesisLateralCaptureLaws.lean": "72a91506fcae8f700fd90b14a63b5f0472643c60c517dc3e3836e4e7d172613a",
++    "GenesisLateralCaptureLaws.lean": "766ec17f8cb22cd4794c205f509cbbb3882de72071d1213f8786c057fbc79925",
+     "GenesisParallelChannels.lean": "4462f8e3bc8ceb0e6cc8119d9b1b1ff42feabf1fa270a69e4cb037d0c0197453"
+   },
+   "upstream": {
+--- a/CLEAN_MANIFEST.tsv
++++ b/CLEAN_MANIFEST.tsv
+@@ -12,7 +12,7 @@
+ CONTINUUM_RESEARCH/EXACT_CHECK.log	7c510e2e1d03a5817c477017902026b36f2121cfbdf016a0bdca806dd2f27381
+ CONTINUUM_RESEARCH/EXACT_CHECK.py	327eb989942b84f1666f96ffc03ec6802b25c9c8bed3ad6b2a6a3adcb8b4be10
+ CONTINUUM_RESEARCH/FR_ARI_007_V2_SOURCE.md	59c59a2f93da899e6305dd7710579da497bef05da35762e5d479bd4cb08ac44a
+-CONTINUUM_RESEARCH/MAIN_THREAD.json	187dc3aff8d2def3dbb8f6fe128fc35a61a3536965efc9416bf7b729aeb62e69
++CONTINUUM_RESEARCH/MAIN_THREAD.json	e420979adbecb437e05990bf6a5b5657fd9259a885fac7352e702f231a88d77e
+ CONTINUUM_RESEARCH/MATHLIB_BRIDGE/BRIDGE_CONTRACT.md	52ff17fb3380c221ccf999b9133d4208943ee8506133a250470b2c13a1553182
+ CONTINUUM_RESEARCH/MATHLIB_BRIDGE/BUILD_POLICY.md	a49a5cc7997975a84bf4140a644c83343ea492b543bdcd2c99f5fe6d528c3e1c
+ CONTINUUM_RESEARCH/MATHLIB_BRIDGE/BUILD_VERDICT.md	a0ae196bae1660d5d01c67a38d01cc97d3b61d2ec37d7c5abf6a4f70eae369a9
+@@ -5627,12 +5627,12 @@
+ PHASE_III/Phase3_0173/ANALYTIC_EVIDENCE/GenesisComplexCutObstruction.lean.upstream.txt	64e128716869574ea0cb09b1f715afebbc50228607be08496fafdb800c239353
+ PHASE_III/Phase3_0173/ANALYTIC_EVIDENCE/GenesisComplexCutObstruction_LeanAudit.log	5c38ddc6bfe6823242a2c998d89e42d6c61e5e2b730ccd21ce39daaf05874874
+ PHASE_III/Phase3_0173/ANALYTIC_EVIDENCE/HOST_MERGE.log	a8fcdbe9be94626cb3e3b5b7d35b34ef98f6c036555ff52cef834318e34f3857
+-PHASE_III/Phase3_0173/CANDIDATE_INDEX.tsv	a15badee21c6343ca4350b691f36c9bef44ddc73a26913471b197de6f56bfbf9
++PHASE_III/Phase3_0173/CANDIDATE_INDEX.tsv	c637fa960be02a24cb5e06e5456901a4d1e37dbb2e93b764b765e5e16ec9fbad
+ PHASE_III/Phase3_0173/GenesisComplexCutObstruction.lean	70feeb2ff6690ff8b5fadf84a8eeb856f9601fb871d7425e1afc64f892309e21
+-PHASE_III/Phase3_0173/GenesisLateralCaptureLaws.lean	72a91506fcae8f700fd90b14a63b5f0472643c60c517dc3e3836e4e7d172613a
++PHASE_III/Phase3_0173/GenesisLateralCaptureLaws.lean	766ec17f8cb22cd4794c205f509cbbb3882de72071d1213f8786c057fbc79925
+ PHASE_III/Phase3_0173/GenesisParallelChannels.lean	4462f8e3bc8ceb0e6cc8119d9b1b1ff42feabf1fa270a69e4cb037d0c0197453
+ PHASE_III/Phase3_0173/RESEARCH_FINDINGS.md	994732eeaf236a27578886cb75296bb9bcd5a8a9982428d9c6e4747ad462f336
+-PHASE_III/Phase3_0173/SOURCE_PROVENANCE.json	50f20d9e5b525640c175d8fe266c6b5c3c9f33b36b0550c71f483eba2248e8d0
++PHASE_III/Phase3_0173/SOURCE_PROVENANCE.json	1370bf554c5838f83a567ff753ec7194c896abcd9b3c4651a6372aa78918baf3
+ PHASE_III/Phase3_0173/STAGING.json	b1ff7d19485f2821249c7a276d196100efb04980580f9f53922c265062b1efeb
+ PHASE_III/Phase3_0173/THREAD_DEPENDENCIES.tsv	576578e756b6c2426a7a74675b10e9476eea55b25ee18ac1b2524f89f1f72ddc
+ PROVENANCE_VERSION.md	f093cc6c33f50bd29884f7c3fe9903e645ed58070b2a5041c8c3527d1c0324bb

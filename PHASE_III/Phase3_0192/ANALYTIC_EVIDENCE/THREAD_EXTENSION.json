@@ -1,0 +1,31 @@
+{
+  "status": "semantic extension, not kernel edges for new candidates",
+  "actual_host_graph": {
+    "V": 880198,
+    "T": 408323,
+    "N": 36870
+  },
+  "extends": [
+    "Phase3_0159.GenesisEntryObstruction.ff_additive_preparation_cannot_force_exclusive",
+    "Phase3_0159.GenesisEntryObstruction.ff_first_entry_add",
+    "Phase3_0190.GenesisFoilResidualRace",
+    "Phase3_0191.GenesisFoilAffineSegment"
+  ],
+  "native_reuse": [
+    "Phase3_0176.GenesisPhaseStationarity.ff_stationarity_capture_step",
+    "Phase3_0176.GenesisPhaseStationarity.ff_stationarity_inlet_pullback",
+    "Phase3_0174.GenesisPairedLateralEntry.ff_lateral_other_cut_fixed",
+    "Phase3_0002.Independence.p3b_orthogonal_coefficient",
+    "Phase3_0007.ChainCoordinates.p3gPrefix"
+  ],
+  "analytic": [
+    "visible point spectrum or vanishing mean visible energy",
+    "preloaded ratio history countercontrol",
+    "conditional spanning-tree irrational rotation closure"
+  ],
+  "open": [
+    "single autonomous mixing-to-race transition",
+    "measure origin",
+    "derived threshold comparison and exclusive feedback"
+  ]
+}

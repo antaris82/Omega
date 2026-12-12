@@ -1,0 +1,18 @@
+Detached targeted kernel validation against CNNA Phase 3.0171
+Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)
+00695e1de0fc4d7c3bf63457b09052523cb1e38abf2b6753ac00bef18c5b9311  CNNA_Phase_3.0171_LocalInlet_FullProject.zip
+96802ddda26f7c69f47c55f3c8c6f8163e68b231266db6eb0e86a89b2ac5ce82  GenesisLateralCycle.lean
+9fc6b4f61fdc612119e4b4ccee413cce956ad5a598acc5306890db8186df7d0b  GenesisBilateralBuffer.lean
+f31e087ffff636c365f690f88b7f8ad9abd5aaa14466d10b50356506b0b0942c  GenesisLateralNormObstruction.lean
+71970072dcb0556a69103e962e63159e24054806f3a16b699c6dd56d1d021231  GenesisLateralTailModulus.lean
+0fcdad2960a100b75e4b245355b0e21dabd9ab6f7ff73de98535a7b5c4f4652e  GenesisLateralWindow.lean
+3fbdd0813395f9bd4ed4289aaea3d66dbc4ace9e2e27c177455040254b831e3e  GenesisLateralNamed.lean
+64e128716869574ea0cb09b1f715afebbc50228607be08496fafdb800c239353  GenesisComplexCutObstruction.lean
+'LocalStar.Rootless.ff_complex_window_dark_transfer' depends on axioms: [propext, Quot.sound]
+'LocalStar.Rootless.ff_complex_dark_transfer' depends on axioms: [propext, Quot.sound]
+'LocalStar.Rootless.ff_complex_cut_rank_one' depends on axioms: [propext, Quot.sound]
+'LocalStar.Rootless.ff_complex_no_cut_transport' depends on axioms: [propext, Quot.sound]
+'LocalStar.Rootless.ff_complex_no_cut_finite_window' depends on axioms: [propext, Quot.sound]
+'LocalStar.Rootless.ff_complex_cut_forces_commutator_gap' depends on axioms: [propext, Quot.sound]
+'LocalStar.Rootless.ff_complex_no_edge_complements' depends on axioms: [propext, Quot.sound]
+PASS: targeted build completed. No canonical project-wide build claimed.

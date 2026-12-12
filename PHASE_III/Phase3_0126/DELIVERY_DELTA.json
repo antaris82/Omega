@@ -1,0 +1,25 @@
+{
+  "input_zip_sha256": "137eca0ae27bce2131c9ff27598d6ef0ac7b44db51ed9599868d946c1560fb2e",
+  "last_core_host_baseline_sha256": "953724fa5a8399d6c272c7ec81084921a927492ce5bbc7fc38989a6b685e3e75",
+  "changed_existing_sources": [],
+  "removed_existing_sources": [],
+  "added_paths": [
+    "CONTINUUM_RESEARCH/STAGED_INTEGRATION_3.0126.md",
+    "PHASE_III/Phase3_0126/BRIDGE_HOST_EVIDENCE/BRIDGE_HOSTLOGS.zip",
+    "PHASE_III/Phase3_0126/BRIDGE_HOST_EVIDENCE/CLAUDE_BRIDGE_HOST_REVIEW.md",
+    "PHASE_III/Phase3_0126/BRIDGE_HOST_EVIDENCE/RECONCILIATION.json",
+    "PHASE_III/Phase3_0126/CANDIDATE_INDEX.tsv",
+    "PHASE_III/Phase3_0126/CLAUDE_DELTA.md",
+    "PHASE_III/Phase3_0126/EXACT_CHECK.log",
+    "PHASE_III/Phase3_0126/EXACT_CHECK.py",
+    "PHASE_III/Phase3_0126/MarkedAlgebras.lean",
+    "PHASE_III/Phase3_0126/RESEARCH_FINDINGS.md",
+    "PHASE_III/Phase3_0126/RESEARCH_MAP.json",
+    "PHASE_III/Phase3_0126/SpinAction.lean",
+    "PHASE_III/Phase3_0126/SpinHamilton.lean",
+    "PHASE_III/Phase3_0126/WanderingIncrement.lean",
+    "tools/host/staged_0126.sh"
+  ],
+  "generated_manifest": "CLEAN_MANIFEST.tsv regenerated; excluded from its own hash set",
+  "candidate_status": "DETACHED; no new local kernel run"
+}

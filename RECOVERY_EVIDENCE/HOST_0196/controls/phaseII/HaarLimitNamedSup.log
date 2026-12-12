@@ -1,0 +1,3 @@
+'LocalStar.Rootless.r70_truncationData_iff_namedSup' depends on axioms: [propext, Quot.sound]
+'LocalStar.Rootless.r70_haarComplete_of_scalar_uniqueChoice_namedSup' depends on axioms: [propext, Quot.sound]
+'LocalStar.Rootless.r70_haarComplete_requires_namedSup' depends on axioms: [propext, Quot.sound]

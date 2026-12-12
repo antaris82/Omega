@@ -1,0 +1,3 @@
+ActionContinuant.lean: 4 + 6 = 10 expanded monomials
+ActionContinuant.lean: 6 + 2 = 8 expanded monomials
+PASS: 2 certificates in 1 files within threshold 512

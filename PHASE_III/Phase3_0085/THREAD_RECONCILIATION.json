@@ -1,0 +1,19 @@
+{
+  "graph": {
+    "N": 31099,
+    "T": 328696,
+    "V": 695236
+  },
+  "actual_delta": {
+    "N": 26,
+    "T": 366,
+    "V": 949
+  },
+  "order_endpoints": 446,
+  "hilbert_endpoints": 505,
+  "note": "Actual T/V only, no candidate edges.",
+  "open": [
+    "New proofs not locally kernel checked.",
+    "Exact rational Galerkin witnesses on finite charts only; arbitrary named real source needs represented approximation. Frontier Haar lift, rational normal density, sector kernel decomposition, cross pairing, bilateral/global T19, Rev48, N6 literal k=0, B4, Sigma1, SequenceLifting and Fan remain open."
+  ]
+}

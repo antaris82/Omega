@@ -1,0 +1,174 @@
+{
+  "anticipated_library_count": 247,
+  "anticipated_module_count": 1542,
+  "audit_declaration_count": 35,
+  "audit_declarations": [
+    {
+      "kind": "def",
+      "name": "r67C_X0"
+    },
+    {
+      "kind": "def",
+      "name": "r67C_X1"
+    },
+    {
+      "kind": "def",
+      "name": "r67C_X2"
+    },
+    {
+      "kind": "def",
+      "name": "r67C_X3"
+    },
+    {
+      "kind": "def",
+      "name": "r67C_X4"
+    },
+    {
+      "kind": "theorem",
+      "name": "r67C_c1"
+    },
+    {
+      "kind": "theorem",
+      "name": "r67C_c2"
+    },
+    {
+      "kind": "theorem",
+      "name": "r67C_c3"
+    },
+    {
+      "kind": "theorem",
+      "name": "r67C_c4"
+    },
+    {
+      "kind": "theorem",
+      "name": "r67C_c5"
+    },
+    {
+      "kind": "theorem",
+      "name": "r67C_c6"
+    },
+    {
+      "kind": "theorem",
+      "name": "r67C_c7"
+    },
+    {
+      "kind": "theorem",
+      "name": "r67C_id1"
+    },
+    {
+      "kind": "theorem",
+      "name": "r67C_id2"
+    },
+    {
+      "kind": "theorem",
+      "name": "r67C_id3"
+    },
+    {
+      "kind": "theorem",
+      "name": "r67C_id4"
+    },
+    {
+      "kind": "theorem",
+      "name": "r67C_id5"
+    },
+    {
+      "kind": "theorem",
+      "name": "r67C_id6"
+    },
+    {
+      "kind": "theorem",
+      "name": "r67C_id7"
+    },
+    {
+      "kind": "theorem",
+      "name": "r67C_sq_le_of_abs_le"
+    },
+    {
+      "kind": "theorem",
+      "name": "r67C_le_of_sq_le"
+    },
+    {
+      "kind": "theorem",
+      "name": "r67C_abs_le_of_sq_le"
+    },
+    {
+      "kind": "theorem",
+      "name": "r67C_nodup_single"
+    },
+    {
+      "kind": "def",
+      "name": "r67C_edge"
+    },
+    {
+      "kind": "def",
+      "name": "r67C_g"
+    },
+    {
+      "kind": "theorem",
+      "name": "r67C_g_energy_le"
+    },
+    {
+      "kind": "theorem",
+      "name": "r67C_g_squareBound"
+    },
+    {
+      "kind": "def",
+      "name": "r67C_U0"
+    },
+    {
+      "kind": "theorem",
+      "name": "r67C_U0_drop"
+    },
+    {
+      "kind": "theorem",
+      "name": "r67C_U0_energy_le"
+    },
+    {
+      "kind": "theorem",
+      "name": "r67C_U0_haarRep"
+    },
+    {
+      "kind": "def",
+      "name": "r67C_HaarClassComplete"
+    },
+    {
+      "kind": "theorem",
+      "name": "r67C_haarClassComplete_of_choice"
+    },
+    {
+      "kind": "theorem",
+      "name": "r67C_unrestrictedCompleteness_of_haarClassComplete"
+    },
+    {
+      "kind": "theorem",
+      "name": "r67C_haarClassComplete_sandwich"
+    }
+  ],
+  "audit_definition_count": 9,
+  "audit_scope": "Only 35 declarations in changed R67C mathematical source; no four old Audit libraries",
+  "audit_theorem_count": 26,
+  "changed_math_source": "Interfaces/LocalGlobalBridge/ConsolidatedR67/HaarCompletenessSandwich.lean",
+  "changed_math_source_sha256": "888058a61e63e80f23b0b499214c483d29ed65adb8dc46676adbcc020383f730",
+  "editorial_gate": "NOT_READY (must not be promoted by export)",
+  "host_delta_logs_sha256": "27c3a029721114a5b8e4a4473f314ced401f6b0927d707f6d9ddcb972594ebc2",
+  "kernel_reference_last_full": "R67",
+  "last_delta_check": "R72_TARGET_AND_DEPENDENTS_CONFIRMED",
+  "lean_version_expected": "4.35.0",
+  "project_reference": "CNNA_R188_R72_G282_REFACTOR_VOLLPROJEKT.zip",
+  "project_reference_sha256": "484792bf835ec823b4cb45bfa11eee6226ae7402f5067054f0743cc3c4d25760",
+  "release_check_status": "NOT_RUN",
+  "release_steps": [
+    "CLEAN_VERIFY and R72 verification",
+    "lake build once (all defaultTargets)",
+    "lake check once",
+    "single source-scoped #print axioms Lean invocation",
+    "entire 1542-module environment export and validator",
+    "Fadenkarte regeneration from host .olean",
+    "deterministic knowledge and Rev44 regression",
+    "CLEAN_VERIFY after regeneration",
+    "FAIL_CLOSED artifact hashes"
+  ],
+  "schema": "cnna.r72.single_audit_release_plan.v1",
+  "source_changes_from_R72_release_plan": 0,
+  "unchanged_signature_count": 35
+}

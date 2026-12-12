@@ -1,0 +1,29 @@
+{
+  "status": "nine new native candidates; guarded check pending",
+  "host_base_anchor": "bb8b432b14cc279f739824af0687044dad92f02fbd92424ad071a1ad6a791664",
+  "modules": {
+    "GenesisFoilExteriorBudget": {
+      "candidate_sha256": "7399f406c7f76b78a3f1afa04d35f4b29f4654850690febc356b68788d794d33",
+      "targets": [
+        "LocalStar.Rootless.ff_foil_fresh_prefix_balance",
+        "LocalStar.Rootless.ff_foil_fresh_prefix_budget",
+        "LocalStar.Rootless.ff_foil_fresh_total_bound",
+        "LocalStar.Rootless.ff_foil_lateral_sample_read",
+        "LocalStar.Rootless.ff_foil_inlet_prefix_realization",
+        "LocalStar.Rootless.ff_foil_race_cell_cut_fixed",
+        "LocalStar.Rootless.ff_foil_race_cell_frozen",
+        "LocalStar.Rootless.ff_foil_race_cell_fresh_orthogonal",
+        "LocalStar.Rootless.ff_foil_race_cell_fresh_energy"
+      ],
+      "status": "new native candidate; no local kernel check"
+    }
+  },
+  "host_inputs": {
+    "CNNA_Phase_3.0191_ResidualCellMixing_FullProject.zip": "b93dd3e7985ff303b7527409793fb45233a9f8ced56620400eaa01e7147f97cd",
+    "Phase3_0191_HOSTLOGS.zip": "2b28cde9e6d388911d38d3f1c13a5f8823b12b02bf417d4cf46763b69c091f71",
+    "Phase3_0191_HOSTPATCH.zip": "22033402141f4ba6e3cd9b1dfed062588b0066aea8f518085da38da6516d8d9a",
+    "Phase3_0191_HOSTPATCH.diff": "5ea86b1dc2234136462bd02aee3ac7c513171e78a2483611771b1cbaaad36b95",
+    "CNNA_3_0191_CellMixing_countercheck.ipynb": "eb4c9423ac699da789febf77baccf9de764f299787272fc05dc9c7cd25ebb42e",
+    "CLAUDE_TO_CHATGPT_PHASE3_0191_CELL_MIXING_HOST_REVIEW.md": "b59a431a8a61b63426e0302028e293429d21a1316ac3910768b1c1e4253eadee"
+  }
+}

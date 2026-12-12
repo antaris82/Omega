@@ -1,0 +1,14 @@
+Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)
+3426aadcaa7ffdc94b3a8e3bb1450f014a921145ac3fc4b8178f85e60aa90640  GenesisDRPMatchedLoading.lean
+df52240352e26175ff23902cd195cefff90646a29c3a6dbcf3ce83f49d612595  CNNA_Phase_3.0177_OutletGeometry_FullProject.zip
+'LocalStar.Rootless.ff_drp_load_one' depends on axioms: [propext, Quot.sound]
+'LocalStar.Rootless.ff_drp_load_run' depends on axioms: [propext, Quot.sound]
+'LocalStar.Rootless.ff_drp_load_empty' depends on axioms: [propext, Quot.sound]
+'LocalStar.Rootless.ff_drp_load_inlet_budget' depends on axioms: [propext, Quot.sound]
+'LocalStar.Rootless.ff_drp_load_bank_budget' depends on axioms: [propext, Quot.sound]
+'LocalStar.Rootless.ff_drp_load_reflection_fraction' depends on axioms: [propext, Quot.sound]
+'LocalStar.Rootless.ff_drp_load_inlet_realization' depends on axioms: [propext, Quot.sound]
+'LocalStar.Rootless.ff_drp_load_incident_energy' depends on axioms: [propext, Quot.sound]
+'LocalStar.Rootless.ff_drp_load_bank_energy' depends on axioms: [propext, Quot.sound]
+'LocalStar.Rootless.ff_drp_load_native_reflection_fraction' depends on axioms: [propext, Quot.sound]
+'LocalStar.Rootless.ff_drp_load_native_store_fraction' depends on axioms: [propext, Quot.sound]

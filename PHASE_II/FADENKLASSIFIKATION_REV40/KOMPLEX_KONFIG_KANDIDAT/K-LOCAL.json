@@ -1,0 +1,55 @@
+{
+  "hinweis": "REDAKTIONELLER KANDIDAT – KEINE ASTRA FREIGABE. Die Ziele sind Environment-bestätigt, aber noch nicht semantisch freigegeben.",
+  "ausgeschlossene_schichten": [
+    "Verification",
+    "Pending"
+  ],
+  "basisschichten": [
+    "Foundation"
+  ],
+  "kantenschwelle": 50,
+  "hauptfaeden": [
+    {
+      "id": "T12",
+      "name": "Endliche Dimension, longitudinal/transversal",
+      "ziele": [
+        "LocalStar.ttS_PP_zero_iff_class",
+        "ChildModule.inS_iff_projL_eq_zero",
+        "ChildModule.inL_iff_projS_eq_zero",
+        "ChildModule.inS_iff_projS_eq"
+      ]
+    },
+    {
+      "id": "T13",
+      "name": "Lokaler Response, R/P und Schur",
+      "ziele": [
+        "LocalStar.same_distances_different_operators",
+        "LocalStar.Rootless.omegaFiniteTerminalFlux_unique",
+        "LocalStar.Rootless.omegaFiniteDtNEntry_unique",
+        "LocalStar.nested_respR_noncommute"
+      ]
+    },
+    {
+      "id": "T14",
+      "name": "Geometrie, Distanz und lokale Symmetrie",
+      "ziele": [
+        "LocalStar.EdgeL1.l1dist_eq_zero_iff",
+        "LocalStar.permOp_intertwine",
+        "MetricTop.mopen_iff_radius",
+        "LocalStar.permEquiv_trans"
+      ]
+    }
+  ],
+  "komplex": "K-LOCAL",
+  "nebenfaeden_als_kontext": [
+    {
+      "id": "T11",
+      "rolle": "neben"
+    },
+    {
+      "id": "T19",
+      "rolle": "neben"
+    }
+  ],
+  "binderexport": "binders.tsv"
+}

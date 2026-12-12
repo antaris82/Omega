@@ -1,0 +1,69 @@
+{
+  "schema": "cnna.r51.parallel.v1",
+  "baseline": "R50_HOSTCHECKED_CLAUDE_2026-11-21",
+  "productive_source_count": 1508,
+  "new_productive_source_count": 0,
+  "staged_kernel_check_status": "HOST_CHECKED_4_OF_4_AFTER_TECHNICAL_PATCH_2026_11_21",
+  "claims": [
+    {
+      "id": "A1",
+      "title": "Cyclic group law and distinct Clifford lifts",
+      "file": "PHASE_II/RESEARCH_R51/STAGED/CyclicCliffordActionFiber.lean",
+      "status": "host_kernel_checked_staged",
+      "open": "Actual generated subgroup map, kernel and section remain unformalized; power addition and equal shell action kernelchecked.",
+      "sha256": "aa54e79e8975c05b59c2cd30d133a49824d39bc80c5d426e31a8944d24f49ab6",
+      "productive_lake_status": "R52_INTEGRATION_CANDIDATE_NOT_YET_BUILT"
+    },
+    {
+      "id": "B1",
+      "title": "Constructed TreeR half phase and norm",
+      "file": "PHASE_II/RESEARCH_R51/STAGED/ConstructiveHalfPhase.lean",
+      "status": "host_kernel_checked_staged",
+      "open": "Concrete half-phase closed: r51_half_phase_square_target proves 5*h^2=(3,4); no chosen inverse/positive sign needed. No claim for all phases.",
+      "sha256": "a2600a7a9462a2f774fde442783adf7fc0fbc5b31994206b386877d708aac3da",
+      "productive_lake_status": "R52_INTEGRATION_CANDIDATE_NOT_YET_BUILT",
+      "closes": "Run2 B03-3, explicit constructed real half-phase; rational half-phase obstruction still valid"
+    },
+    {
+      "id": "C1",
+      "title": "Signed coordinate five-cycle Gram isometry",
+      "file": "PHASE_II/RESEARCH_R51/STAGED/SignedFiveCycle.lean",
+      "status": "host_kernel_checked_staged",
+      "open": "Only finite signed cycle isometry and fifth power checked; Haar operator/lift and intertwining remain open.",
+      "sha256": "15277dcf5b4e8dc9fca5fc4b19e93c491299df8f92c7f7c52d63070e96612bba",
+      "productive_lake_status": "R52_INTEGRATION_CANDIDATE_NOT_YET_BUILT"
+    },
+    {
+      "id": "D1",
+      "title": "Pinned global strong completeness implies scalar completeness",
+      "file": "PHASE_II/RESEARCH_R51/STAGED/PinnedCompletenessNecessary.lean",
+      "status": "host_kernel_checked_staged",
+      "open": "Only necessary scalar prerequisites checked; general Hilbert completeness/representative lifting remain open.",
+      "sha256": "0a7d54443e3d2818b9d5b4bdc3a713268c7dfe033f1d863b56d3375f923af7cf",
+      "productive_lake_status": "R52_INTEGRATION_CANDIDATE_NOT_YET_BUILT"
+    }
+  ],
+  "independent_tests": {
+    "file": "TESTS/exact_models.py",
+    "result": "EXACT_FINITE_TEST_RESULTS.json",
+    "scope": "concrete rational finite-model sanity, not Lean proof"
+  },
+  "prohibited_conclusions": [
+    "global Hilbert completeness",
+    "real-time unitary evolution",
+    "full Spin orthogonal covering",
+    "canonical marked Haar Coxeter action"
+  ],
+  "host_evidence": {
+    "path": "PHASE_II/RESEARCH_R51/EVIDENCE/CLEAN_HOST_LOGS_R51_CLAUDE.zip",
+    "sha256": "2ca1136ff7e914995d7ccf29151345dbb3f6b0f529cdb8e99698ec60dbda6d5c",
+    "passed_files": 4,
+    "first_attempt_passed": 2,
+    "axioms_allowed": [
+      "propext",
+      "Quot.sound"
+    ],
+    "separate_module_checks": true,
+    "R52_combined_build": "PENDING_HOST"
+  }
+}

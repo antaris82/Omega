@@ -1,0 +1,24 @@
+PHASE_III/Phase3_0154/ExteriorPhaseCorrection.lean:98:20: error: Expected type must not contain free variables
+  (countL (ffOptionalPhase o (ffExampleTarget false) false)).PathLE TreeN.two
+
+Hint: Use the `+revert` option to automatically clean up and revert free variables
+PHASE_III/Phase3_0154/ExteriorPhaseCorrection.lean:98:20: error: Expected type must not contain free variables
+  (countL (ffOptionalPhase o (ffExampleTarget false) true)).PathLE TreeN.two
+
+Hint: Use the `+revert` option to automatically clean up and revert free variables
+PHASE_III/Phase3_0154/ExteriorPhaseCorrection.lean:100:20: error: Expected type must not contain free variables
+  (countL (ffOptionalPhase o (ffExampleTarget true) false)).PathLE TreeN.two
+
+Hint: Use the `+revert` option to automatically clean up and revert free variables
+PHASE_III/Phase3_0154/ExteriorPhaseCorrection.lean:100:20: error: Expected type must not contain free variables
+  (countL (ffOptionalPhase o (ffExampleTarget true) true)).PathLE TreeN.two
+
+Hint: Use the `+revert` option to automatically clean up and revert free variables
+PHASE_III/Phase3_0154/ExteriorPhaseCorrection.lean:102:9: error: maximum recursion depth has been reached
+use `set_option maxRecDepth <num>` to increase limit
+use `set_option diagnostics true` to get diagnostic information
+'LocalStar.Rootless.ff_example_packet_exact' depends on axioms: [propext, sorryAx, Quot.sound]
+'LocalStar.Rootless.ff_optional_at' depends on axioms: [propext, Quot.sound]
+'LocalStar.Rootless.ff_optional_away' depends on axioms: [propext, Quot.sound]
+'LocalStar.Rootless.ff_phase_at' depends on axioms: [propext, Quot.sound]
+'LocalStar.Rootless.ff_phase_away' depends on axioms: [propext, Quot.sound]

@@ -1,0 +1,11 @@
+--- /tmp/p3gm_ctl/P2.lean	2026-12-09 17:21:31.963394902 +0100
++++ /tmp/p3gm_ctl/W1.lean	2026-12-09 17:21:31.995398714 +0100
+@@ -35,7 +35,7 @@
+     (hadd : ∀ x y, T (A p x y) = A p (T x) (T y))
+     (hpair : ∀ x y, B p (T x) (T y) = B p x y)
+     (r u : H p) (ho : B p r u = 𝟘) (hr : P p a (T r) = T r) :
+-    E p (P p a (T r)) ≤ E p (P p a (T (A p r u))) := by
++    E p (P p a (T (A p r u))) ≤ E p (P p a (T r)) := by
+   rw [hr,ff_drp_reservoir_confined_orthogonal_balance p a T hadd hpair r u ho hr]
+   have he := TreeR.add_le_add_right (E p (T r)) (omegaHaarCompletion_energy_nonneg p (P p a (T u)))
+   rw [zero_add,add_comm (E p (P p a (T u))) (E p (T r))] at he

@@ -1,0 +1,8 @@
+'LocalStar.Rootless.ffDRPUnitDrain' depends on axioms: [Quot.sound]
+'LocalStar.Rootless.ff_drp_unit_drain_spec' depends on axioms: [propext, Quot.sound]
+'LocalStar.Rootless.ffDRPUnitCount' depends on axioms: [Quot.sound]
+'LocalStar.Rootless.ff_drp_unit_count_spec' depends on axioms: [propext, Quot.sound]
+'LocalStar.Rootless.ffDRPCountInputSum' depends on axioms: [Quot.sound]
+'LocalStar.Rootless.ffDRPCountTrain' depends on axioms: [Quot.sound]
+'LocalStar.Rootless.ff_drp_count_train_balance' depends on axioms: [propext, Quot.sound]
+'LocalStar.Rootless.ff_drp_count_train_bracket' depends on axioms: [propext, Quot.sound]

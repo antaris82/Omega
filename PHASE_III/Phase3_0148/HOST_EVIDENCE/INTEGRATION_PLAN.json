@@ -1,0 +1,28 @@
+{
+  "baseline": "incremental:68c179fe35e94eaf",
+  "last_full_release": "3.0004",
+  "changed": [
+    "Phase3_0146.ActualSparseInlet",
+    "Phase3_0146.AuxiliaryLabels",
+    "Phase3_0146.OutputRecord",
+    "Phase3_0146.ProvenanceMoments"
+  ],
+  "affected": [
+    "Phase3_0146.ActualSparseInlet",
+    "Phase3_0146.AuxiliaryLabels",
+    "Phase3_0146.OutputRecord",
+    "Phase3_0146.ProvenanceMoments"
+  ],
+  "optional_libraries": [],
+  "math_audit": [
+    "Phase3_0146.ActualSparseInlet",
+    "Phase3_0146.AuxiliaryLabels",
+    "Phase3_0146.OutputRecord",
+    "Phase3_0146.ProvenanceMoments"
+  ],
+  "technical_audits": [],
+  "scope": "source delta plus reverse import closure; no fresh global premise/T/V export",
+  "baseline_sha256": "1260d9311f016adadcf347882bbb8309bea44068fec088a1c739fe2b887afb54",
+  "premise_export_requested": true,
+  "graph_export_requested": true
+}

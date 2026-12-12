@@ -1,0 +1,14 @@
+trie 153
+prec components built
+visible first basis pair [[Fraction(2, 3), Fraction(0, 1), Fraction(-44449, 196830), Fraction(0, 1)], [Fraction(0, 1), Fraction(2, 3), Fraction(98993, 393660), Fraction(0, 1)], [Fraction(0, 1), Fraction(0, 1), Fraction(-23, 6561), Fraction(0, 1)], [Fraction(0, 1), Fraction(0, 1), Fraction(-10784, 32805), Fraction(0, 1)]]
+cut (0, 0, 0, 0, 0) [[Fraction(4, 9), Fraction(0, 1), Fraction(-44449, 295245), Fraction(0, 1)], [Fraction(0, 1), Fraction(0, 1), Fraction(0, 1), Fraction(0, 1)], [Fraction(-44449, 295245), Fraction(0, 1), Fraction(6162797317, 38742048900), Fraction(0, 1)], [Fraction(0, 1), Fraction(0, 1), Fraction(0, 1), Fraction(0, 1)]]
+cut (0, 0, 0, 0, 1) [[Fraction(0, 1), Fraction(0, 1), Fraction(0, 1), Fraction(0, 1)], [Fraction(0, 1), Fraction(4, 9), Fraction(98993, 590490), Fraction(0, 1)], [Fraction(0, 1), Fraction(98993, 590490), Fraction(9799614049, 154968195600), Fraction(0, 1)], [Fraction(0, 1), Fraction(0, 1), Fraction(0, 1), Fraction(0, 1)]]
+dark G [[Fraction(5, 9), Fraction(0, 1), Fraction(44449, 295245), Fraction(0, 1)], [Fraction(0, 1), Fraction(5, 9), Fraction(-98993, 590490), Fraction(0, 1)], [Fraction(44449, 295245), Fraction(-98993, 590490), Fraction(120517392283, 154968195600), Fraction(0, 1)], [Fraction(0, 1), Fraction(0, 1), Fraction(0, 1), Fraction(1, 1)]]
+LDL pivot 0 5/9
+LDL pivot 1 5/9
+LDL pivot 2 19695447689/28697814000
+LDL pivot 3 1
+bank cut energy (0, 0, 0, 0, 0) [Fraction(1, 1), Fraction(0, 1), Fraction(1, 1), Fraction(0, 1), Fraction(1, 1), Fraction(0, 1)]
+bank visible overlaps [[Fraction(0, 1), Fraction(0, 1), Fraction(0, 1), Fraction(0, 1), Fraction(0, 1), Fraction(0, 1)], [Fraction(0, 1), Fraction(0, 1), Fraction(0, 1), Fraction(0, 1), Fraction(0, 1), Fraction(0, 1)], [Fraction(0, 1), Fraction(0, 1), Fraction(0, 1), Fraction(0, 1), Fraction(0, 1), Fraction(0, 1)], [Fraction(0, 1), Fraction(0, 1), Fraction(0, 1), Fraction(0, 1), Fraction(0, 1), Fraction(0, 1)]]
+bank cut energy (0, 0, 0, 0, 1) [Fraction(0, 1), Fraction(0, 1), Fraction(0, 1), Fraction(0, 1), Fraction(0, 1), Fraction(0, 1)]
+bank visible overlaps [[Fraction(0, 1), Fraction(0, 1), Fraction(0, 1), Fraction(0, 1), Fraction(0, 1), Fraction(0, 1)], [Fraction(0, 1), Fraction(0, 1), Fraction(0, 1), Fraction(0, 1), Fraction(0, 1), Fraction(0, 1)], [Fraction(0, 1), Fraction(0, 1), Fraction(0, 1), Fraction(0, 1), Fraction(0, 1), Fraction(0, 1)], [Fraction(0, 1), Fraction(0, 1), Fraction(0, 1), Fraction(0, 1), Fraction(0, 1), Fraction(0, 1)]]

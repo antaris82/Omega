@@ -1,0 +1,24 @@
+{
+  "Run2": {
+    "B01-1": "kernelchecked in patched B01; not before patch",
+    "B01-2": "kernelchecked in patched B01; not before patch",
+    "B03-1": "informal, partial sublemmas kernelchecked; full group cover open",
+    "B03-2": "full hermitian projector phase now kernelchecked in Run3 C; original Run2 partial only",
+    "B03-3": "informal, rational half phase obstruction kernelchecked; positive scalar extension still open",
+    "B04-1": "kernelchecked weaker statement only (forward injectivity); transported holonomy membership open",
+    "B05-2": "kernelchecked counterexample for replacement parameter 2; arbitrary replacement parameter exclusion informal",
+    "B05-3": "kernelchecked weak nondegeneracy plus strictly positive apart witness in Run3; not Ne=>pos without Markov",
+    "B06-1": "kernelchecked for selected word metric; no conclusion for ray boundary metrics",
+    "B06-3": "normalizer kernelchecked, 12-root bracket countercheck informal",
+    "B08-1": "stronger equal-energy witness kernelchecked in Run2C",
+    "CO-MP": "kernelchecked in Run2C; exact formula limited to delayed-ray family"
+  },
+  "Run3": {
+    "Q1-H": "limited lifting completeness, not universal Hilbert completeness",
+    "Q2-J": "only represented finite response algebra, not all operators",
+    "Q2-P": "stricter apartness witness and Markov calibration externally kernelchecked",
+    "Q3-P": "projector phase hermitian adjoint and pair preservation externally kernelchecked",
+    "Q3-C": "Coxeter Haar lift informal",
+    "Q4": "no spectral resolution derived"
+  }
+}

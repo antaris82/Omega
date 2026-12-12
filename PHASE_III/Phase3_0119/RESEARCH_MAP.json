@@ -1,0 +1,915 @@
+{
+  "phase": "3.0119",
+  "reuse_anchors": [
+    {
+      "path": "Interfaces/LocalGlobalBridge/ConsolidatedR53/FiveEdgeOperatorLaws.lean",
+      "line": 89,
+      "head": "theorem cd_unit_self (e : OmegaOrientedEdge TreeN.zero) : cd (r163EdgeUnit p e) e = 𝟙 :=",
+      "sha256": "6c64d0ed774c12269aee4b19513d82d6766c20937db862c22fc7f6133a6bc36b"
+    },
+    {
+      "path": "Interfaces/LocalGlobalBridge/Rootless_Global/G549HaarCompletionEnergyAlgebra.lean",
+      "line": 136,
+      "head": "theorem omegaHaarCompletion_energy_exact (p : OmegaNode TreeN.zero) (A : OmegaHaarNamedEnergyCompletion p) :",
+      "sha256": "31e2d5601adcda73f5ff1e9cfe13bb1f9e967a7bda79c47ce07995af516e4782"
+    },
+    {
+      "path": "Interfaces/LocalGlobalBridge/Rootless_Global/G550HaarCompletionBilinearEnergy.lean",
+      "line": 41,
+      "head": "theorem omegaHaarCompletion_pair_converges (p : OmegaNode TreeN.zero) (A B : OmegaHaarNamedEnergyCompletion p) :",
+      "sha256": "42a275621f48ba0730a019287e2fc6d69ffc0eaa896f5e36be106432373c962a"
+    },
+    {
+      "path": "Interfaces/LocalGlobalBridge/Rootless_Global/G555HaarCompletionExactOrthogonality.lean",
+      "line": 21,
+      "head": "theorem omegaHaarCompletion_energy_exact_of_drops (p : OmegaNode TreeN.zero) (A : OmegaHaarNamedEnergyCompletion p)",
+      "sha256": "d5e4f02a2c634858abb88f5c5185d42e218cb2a7ef8b34f99e27e3ee3ae166c6"
+    },
+    {
+      "path": "Interfaces/LocalGlobalBridge/Rootless_Global/G592HaarEdgeCoordinatePair.lean",
+      "line": 56,
+      "head": "def r163EdgeUnit (p : OmegaNode TreeN.zero) (e : OmegaOrientedEdge TreeN.zero) : OmegaHaarNamedEnergyCompletion p :=",
+      "sha256": "88c7fb4ccb13dc00e6957af26028dd7910f8c14864e27287df3a9b03caf70610"
+    },
+    {
+      "path": "Interfaces/LocalGlobalBridge/Rootless_Global/G592HaarEdgeCoordinatePair.lean",
+      "line": 59,
+      "head": "theorem r163EdgeUnit_drop_self (p : OmegaNode TreeN.zero) (e : OmegaOrientedEdge TreeN.zero) :",
+      "sha256": "88c7fb4ccb13dc00e6957af26028dd7910f8c14864e27287df3a9b03caf70610"
+    },
+    {
+      "path": "Interfaces/LocalGlobalBridge/Rootless_Global/G592HaarEdgeCoordinatePair.lean",
+      "line": 64,
+      "head": "theorem r163EdgeUnit_drop_other (p : OmegaNode TreeN.zero) (e f : OmegaOrientedEdge TreeN.zero) (hf : f ≠ e) :",
+      "sha256": "88c7fb4ccb13dc00e6957af26028dd7910f8c14864e27287df3a9b03caf70610"
+    },
+    {
+      "path": "Interfaces/LocalGlobalBridge/Rootless_Global/G592HaarEdgeCoordinatePair.lean",
+      "line": 74,
+      "head": "theorem r163EdgeUnit_pair (p : OmegaNode TreeN.zero) (U : OmegaHaarNamedEnergyCompletion p) (e : OmegaOrientedEdge TreeN.zero) :",
+      "sha256": "88c7fb4ccb13dc00e6957af26028dd7910f8c14864e27287df3a9b03caf70610"
+    },
+    {
+      "path": "Interfaces/LocalGlobalBridge/Rootless_Global/G592HaarEdgeCoordinatePair.lean",
+      "line": 78,
+      "head": "theorem r163EdgeUnit_pair_self (p : OmegaNode TreeN.zero) (e : OmegaOrientedEdge TreeN.zero) :",
+      "sha256": "88c7fb4ccb13dc00e6957af26028dd7910f8c14864e27287df3a9b03caf70610"
+    },
+    {
+      "path": "Interfaces/LocalGlobalBridge/Rootless_Global/G592HaarEdgeCoordinatePair.lean",
+      "line": 82,
+      "head": "theorem r163EdgeUnit_pair_distinct (p : OmegaNode TreeN.zero) (e f : OmegaOrientedEdge TreeN.zero) (hf : f ≠ e) :",
+      "sha256": "88c7fb4ccb13dc00e6957af26028dd7910f8c14864e27287df3a9b03caf70610"
+    },
+    {
+      "path": "Interfaces/LocalGlobalBridge/Rootless_Global/G593HaarFiniteEdgeProjection.lean",
+      "line": 12,
+      "head": "def r164EdgeCoord (p : OmegaNode TreeN.zero) (U : OmegaHaarNamedEnergyCompletion p) (e : OmegaOrientedEdge TreeN.zero) : TreeR QStar :=",
+      "sha256": "5ad6db28ffba03b1c124ff7692c5fdb9c9cea136dbe5167d1eadb4e774817d2d"
+    },
+    {
+      "path": "Interfaces/LocalGlobalBridge/Rootless_Global/G593HaarFiniteEdgeProjection.lean",
+      "line": 15,
+      "head": "theorem r164EdgeCoord_drop (p : OmegaNode TreeN.zero) (U : OmegaHaarNamedEnergyCompletion p) (e : OmegaOrientedEdge TreeN.zero) :",
+      "sha256": "5ad6db28ffba03b1c124ff7692c5fdb9c9cea136dbe5167d1eadb4e774817d2d"
+    },
+    {
+      "path": "Interfaces/LocalGlobalBridge/Rootless_Global/G593HaarFiniteEdgeProjection.lean",
+      "line": 80,
+      "head": "theorem r164EdgeCoord_ext (p : OmegaNode TreeN.zero) (U V : OmegaHaarNamedEnergyCompletion p)",
+      "sha256": "5ad6db28ffba03b1c124ff7692c5fdb9c9cea136dbe5167d1eadb4e774817d2d"
+    },
+    {
+      "path": "PHASE_II/RESEARCH_R237_GENESIS_DYNAMICS/R237_Translation.lean",
+      "line": 43,
+      "head": "theorem r237_translate_selected (t : TreeZ) (v : OmegaNode TreeN.zero) (b : TreeN) (w : Word (Child b)) :",
+      "sha256": "17f4d7f99178e9c841a02b9069cb3872e4e1673c1878fc93184951ec11aa615e"
+    },
+    {
+      "path": "PHASE_II/RESEARCH_R237_GENESIS_DYNAMICS/R237_Translation.lean",
+      "line": 48,
+      "head": "theorem r237_translate_reach_iff (t : TreeZ) (v u : OmegaNode TreeN.zero) (b : TreeN) :",
+      "sha256": "17f4d7f99178e9c841a02b9069cb3872e4e1673c1878fc93184951ec11aa615e"
+    },
+    {
+      "path": "PHASE_II/RESEARCH_R237_GENESIS_DYNAMICS/R237_Translation.lean",
+      "line": 64,
+      "head": "theorem r237_translate_anchor_order (t : TreeZ) (a d : OmegaHaarAnchorIndex) :",
+      "sha256": "17f4d7f99178e9c841a02b9069cb3872e4e1673c1878fc93184951ec11aa615e"
+    },
+    {
+      "path": "PHASE_II/RESEARCH_R237_GENESIS_DYNAMICS/R237_Translation.lean",
+      "line": 72,
+      "head": "theorem r237_translate_cone (t : TreeZ) (v u : OmegaNode TreeN.zero) :",
+      "sha256": "17f4d7f99178e9c841a02b9069cb3872e4e1673c1878fc93184951ec11aa615e"
+    },
+    {
+      "path": "PHASE_II/RESEARCH_R237_GENESIS_DYNAMICS/R237_Translation.lean",
+      "line": 82,
+      "head": "theorem r237_translate_shifted_mode (t : TreeZ) (b : TreeN) (v u : OmegaNode TreeN.zero) (A : TreeN → QStar) :",
+      "sha256": "17f4d7f99178e9c841a02b9069cb3872e4e1673c1878fc93184951ec11aa615e"
+    },
+    {
+      "path": "PHASE_II/RESEARCH_R237_GENESIS_DYNAMICS/R237_Translation.lean",
+      "line": 94,
+      "head": "theorem r237_translate_edge_injective (t : TreeZ) : Function.Injective (r237TranslateEdge t) := by",
+      "sha256": "17f4d7f99178e9c841a02b9069cb3872e4e1673c1878fc93184951ec11aa615e"
+    },
+    {
+      "path": "PHASE_II/RESEARCH_R237_GENESIS_DYNAMICS/R237_Translation.lean",
+      "line": 100,
+      "head": "theorem r237_translate_cut_member (t : TreeZ) (v : OmegaNode TreeN.zero) (b n : TreeN) (e : OmegaOrientedEdge TreeN.zero) :",
+      "sha256": "17f4d7f99178e9c841a02b9069cb3872e4e1673c1878fc93184951ec11aa615e"
+    },
+    {
+      "path": "PHASE_II/RESEARCH_R237_GENESIS_DYNAMICS/R237_Translation.lean",
+      "line": 118,
+      "head": "theorem r237_translate_finiteLift (t : TreeZ) (b : TreeN) (v u : OmegaNode TreeN.zero)",
+      "sha256": "17f4d7f99178e9c841a02b9069cb3872e4e1673c1878fc93184951ec11aa615e"
+    },
+    {
+      "path": "PHASE_II/RESEARCH_R237_GENESIS_DYNAMICS/R237_Translation.lean",
+      "line": 129,
+      "head": "theorem r237_translate_realLift (t : TreeZ) (b : TreeN) (v u : OmegaNode TreeN.zero)",
+      "sha256": "17f4d7f99178e9c841a02b9069cb3872e4e1673c1878fc93184951ec11aa615e"
+    },
+    {
+      "path": "PHASE_III/Phase3_0051/RootProbes.lean",
+      "line": 44,
+      "head": "theorem p3ba_root_stage_read (n j : TreeN) : r164EdgeCoord o (Y j) (t,q n) =",
+      "sha256": "8f7cb9667f4bcaa200c984cdedf0e748961e02789f513c7c77b34fa0388de945"
+    },
+    {
+      "path": "PHASE_III/Phase3_0053/FiniteDensity.lean",
+      "line": 43,
+      "head": "theorem p3bc_finite_density (X : H) (k : TreeN) :",
+      "sha256": "78f5b972da314808fe261ae4edd7b05a322021cc6ff16a3e65d841580c209247"
+    },
+    {
+      "path": "PHASE_III/Phase3_0055/ShellCoupling.lean",
+      "line": 25,
+      "head": "theorem p3be_singleton_shell_pair (X : H) (hz : r164EdgeCoord o X e = 𝟘) :",
+      "sha256": "ae9886b625ff09cef2eca68c2653b744ce289ac59b2aa3580f2ca12b688426a2"
+    },
+    {
+      "path": "PHASE_III/Phase3_0092/WaveCore.lean",
+      "line": 10,
+      "head": "def cnnaWaveGenerator (q : TreeN) (u : R186DiracCore q) : R186DiracCore q :=",
+      "sha256": "a8a9ad9b4fadf59c643268eec444a6e0e18775992bc9f92be32465e9204b591c"
+    },
+    {
+      "path": "PHASE_III/Phase3_0092/WaveCore.lean",
+      "line": 13,
+      "head": "theorem cnnaWaveGenerator_skew (q : TreeN) (u v : R186DiracCore q) :",
+      "sha256": "a8a9ad9b4fadf59c643268eec444a6e0e18775992bc9f92be32465e9204b591c"
+    },
+    {
+      "path": "PHASE_III/Phase3_0092/WaveCore.lean",
+      "line": 30,
+      "head": "theorem cnnaWaveGenerator_square (q : TreeN) (u : R186DiracCore q) :",
+      "sha256": "a8a9ad9b4fadf59c643268eec444a6e0e18775992bc9f92be32465e9204b591c"
+    },
+    {
+      "path": "PHASE_III/Phase3_0100/GlobalCommutant.lean",
+      "line": 140,
+      "head": "theorem p3cx_global_real_commutant_scalar (U : H) : T U = S (p3cxAnchorScalar p T ⟨p,TreeN.zero⟩) U := by",
+      "sha256": "7f62f3dc49ac5025c82056effecf46fdd71d7deaa83a121a4c6b45fa3ff2e400"
+    },
+    {
+      "path": "PHASE_III/Phase3_0119/CovariantUnique.lean",
+      "line": 17,
+      "head": "theorem p3dt_covariant_implementation_scalar (σ : OmegaHaarAnchorIndex → OmegaHaarAnchorIndex)",
+      "sha256": "c2ae6d3314dcd8b25198aa3b07e8a82d8eeb759545e9dcc5054c12d129a16ca7"
+    },
+    {
+      "path": "PHASE_III/Phase3_0119/CovariantUnique.lean",
+      "line": 34,
+      "head": "theorem p3dt_translation_implementation_scalar (t : TreeZ) (A V : H → H)",
+      "sha256": "c2ae6d3314dcd8b25198aa3b07e8a82d8eeb759545e9dcc5054c12d129a16ca7"
+    },
+    {
+      "path": "PHASE_III/Phase3_0119/EdgeTransport.lean",
+      "line": 21,
+      "head": "theorem p3dq_edge_translate_inverse (t : TreeZ) (e : E) :",
+      "sha256": "0b28eade392fe48a986d0274e09112f6f96e53a577d503c03fa8c0680d33c26a"
+    },
+    {
+      "path": "PHASE_III/Phase3_0119/EdgeTransport.lean",
+      "line": 27,
+      "head": "theorem p3dq_transport_coord (t : TreeZ) (X : H) (e : E) :",
+      "sha256": "0b28eade392fe48a986d0274e09112f6f96e53a577d503c03fa8c0680d33c26a"
+    },
+    {
+      "path": "PHASE_III/Phase3_0119/EdgeTransport.lean",
+      "line": 36,
+      "head": "theorem p3dq_transport_edge_unit (t : TreeZ) (e : E) :",
+      "sha256": "0b28eade392fe48a986d0274e09112f6f96e53a577d503c03fa8c0680d33c26a"
+    },
+    {
+      "path": "PHASE_III/Phase3_0119/EdgeTransport.lean",
+      "line": 50,
+      "head": "theorem p3dq_transport_side_fixed_read_zero (t : TreeZ) (r : OmegaHaarAnchorIndex) (X : H)",
+      "sha256": "0b28eade392fe48a986d0274e09112f6f96e53a577d503c03fa8c0680d33c26a"
+    },
+    {
+      "path": "PHASE_III/Phase3_0119/HOST_EVIDENCE/Phase3_0118_HOSTTEST_CovariantUnique.lean",
+      "line": 20,
+      "head": "theorem p3dt_covariant_implementation_scalar (σ : OmegaHaarAnchorIndex → OmegaHaarAnchorIndex)",
+      "sha256": "0fc2645602843e31dee6fc6b0e2674a702763c4eef7c36ec758ae9c617c01da9"
+    },
+    {
+      "path": "PHASE_III/Phase3_0119/HOST_EVIDENCE/Phase3_0118_HOSTTEST_CovariantUnique.lean",
+      "line": 37,
+      "head": "theorem p3dt_translation_implementation_scalar (t : TreeZ) (A V : H → H)",
+      "sha256": "0fc2645602843e31dee6fc6b0e2674a702763c4eef7c36ec758ae9c617c01da9"
+    },
+    {
+      "path": "PHASE_III/Phase3_0119/SelectionGeometry.lean",
+      "line": 21,
+      "head": "def p3selLabelMap (f : O → O) : Prop := ∀ v c, f (S v c) = S (f v) c",
+      "sha256": "891670f3b63308b0dc6606aa9a5f25d06a3243307ecdd8c20f12a55f7514a88c"
+    },
+    {
+      "path": "PHASE_III/Phase3_0119/SelectionGeometry.lean",
+      "line": 23,
+      "head": "theorem p3sel_label_parent (f : O → O) (hf : p3selLabelMap f) (v : O) :",
+      "sha256": "891670f3b63308b0dc6606aa9a5f25d06a3243307ecdd8c20f12a55f7514a88c"
+    },
+    {
+      "path": "PHASE_III/Phase3_0119/SelectionGeometry.lean",
+      "line": 31,
+      "head": "theorem p3sel_label_incoming (f : O → O) (hf : p3selLabelMap f) (v : O) :",
+      "sha256": "891670f3b63308b0dc6606aa9a5f25d06a3243307ecdd8c20f12a55f7514a88c"
+    },
+    {
+      "path": "PHASE_III/Phase3_0119/SelectionGeometry.lean",
+      "line": 39,
+      "head": "theorem p3sel_label_parent_iter (f : O → O) (hf : p3selLabelMap f) (v : O) (n : TreeN) :",
+      "sha256": "891670f3b63308b0dc6606aa9a5f25d06a3243307ecdd8c20f12a55f7514a88c"
+    },
+    {
+      "path": "PHASE_III/Phase3_0119/SelectionGeometry.lean",
+      "line": 48,
+      "head": "theorem p3sel_side_depth_parent (z : TreeZ) (c : TreeN) (hc : c ≠ TreeN.zero) (w : Word TreeN) :",
+      "sha256": "891670f3b63308b0dc6606aa9a5f25d06a3243307ecdd8c20f12a55f7514a88c"
+    },
+    {
+      "path": "PHASE_III/Phase3_0119/SelectionGeometry.lean",
+      "line": 57,
+      "head": "theorem p3sel_spine_past_incoming (z : TreeZ) (n : TreeN) :",
+      "sha256": "891670f3b63308b0dc6606aa9a5f25d06a3243307ecdd8c20f12a55f7514a88c"
+    },
+    {
+      "path": "PHASE_III/Phase3_0119/SelectionGeometry.lean",
+      "line": 73,
+      "head": "theorem p3sel_spine_of_zero_past (v : O) (h : ∀ n : TreeN, inc (pit v n) = TreeN.zero) :",
+      "sha256": "891670f3b63308b0dc6606aa9a5f25d06a3243307ecdd8c20f12a55f7514a88c"
+    },
+    {
+      "path": "PHASE_III/Phase3_0119/SelectionGeometry.lean",
+      "line": 82,
+      "head": "theorem p3sel_label_map_determined (f g : O → O) (hf : p3selLabelMap f) (hg : p3selLabelMap g)",
+      "sha256": "891670f3b63308b0dc6606aa9a5f25d06a3243307ecdd8c20f12a55f7514a88c"
+    },
+    {
+      "path": "PHASE_III/Phase3_0119/SelectionGeometry.lean",
+      "line": 100,
+      "head": "theorem p3sel_label_map_classification (f : O → O) (hf : p3selLabelMap f) :",
+      "sha256": "891670f3b63308b0dc6606aa9a5f25d06a3243307ecdd8c20f12a55f7514a88c"
+    },
+    {
+      "path": "PHASE_III/Phase3_0119/SelectionGeometry.lean",
+      "line": 109,
+      "head": "theorem p3sel_side_descend_base (z : TreeZ) (c : TreeN) (hc : c ≠ TreeN.zero) (u w : Word TreeN) :",
+      "sha256": "891670f3b63308b0dc6606aa9a5f25d06a3243307ecdd8c20f12a55f7514a88c"
+    },
+    {
+      "path": "PHASE_III/Phase3_0119/SelectionGeometry.lean",
+      "line": 118,
+      "head": "theorem p3sel_side_cone_base (z z' : TreeZ) (c d : TreeN)",
+      "sha256": "891670f3b63308b0dc6606aa9a5f25d06a3243307ecdd8c20f12a55f7514a88c"
+    },
+    {
+      "path": "PHASE_III/Phase3_0119/SelectionGeometry.lean",
+      "line": 126,
+      "head": "theorem p3sel_shift_side_not_forward (t z : TreeZ) (c : TreeN)",
+      "sha256": "891670f3b63308b0dc6606aa9a5f25d06a3243307ecdd8c20f12a55f7514a88c"
+    },
+    {
+      "path": "PHASE_III/Phase3_0119/SelectionGeometry.lean",
+      "line": 133,
+      "head": "theorem p3sel_forward_label_map_identity (f : O → O) (hf : p3selLabelMap f)",
+      "sha256": "891670f3b63308b0dc6606aa9a5f25d06a3243307ecdd8c20f12a55f7514a88c"
+    },
+    {
+      "path": "PHASE_III/Phase3_0119/SelectionGeometry.lean",
+      "line": 153,
+      "head": "theorem p3sel_word_common_upper (w : List OmegaHaarAnchorIndex) :",
+      "sha256": "891670f3b63308b0dc6606aa9a5f25d06a3243307ecdd8c20f12a55f7514a88c"
+    },
+    {
+      "path": "PHASE_III/Phase3_0119/SelectionGeometry.lean",
+      "line": 165,
+      "head": "theorem p3sel_aux_has_side_root (s : OmegaHaarAnchorIndex) :",
+      "sha256": "891670f3b63308b0dc6606aa9a5f25d06a3243307ecdd8c20f12a55f7514a88c"
+    },
+    {
+      "path": "PHASE_III/Phase3_0119/SelectionGeometry.lean",
+      "line": 177,
+      "head": "theorem p3sel_shift_side_disjoint (t : TreeZ) (r : OmegaHaarAnchorIndex)",
+      "sha256": "891670f3b63308b0dc6606aa9a5f25d06a3243307ecdd8c20f12a55f7514a88c"
+    },
+    {
+      "path": "PHASE_III/Phase3_0119/SelectionGeometry.lean",
+      "line": 206,
+      "head": "theorem p3sel_word_leaves_disjoint_sector (r : OmegaHaarAnchorIndex) (w : List OmegaHaarAnchorIndex)",
+      "sha256": "891670f3b63308b0dc6606aa9a5f25d06a3243307ecdd8c20f12a55f7514a88c"
+    },
+    {
+      "path": "PHASE_III/Phase3_0119/SelectionGeometry.lean",
+      "line": 222,
+      "head": "theorem p3sel_no_primitive_translation (t : TreeZ) (ht : t ≠ TreeZ.zeroZ)",
+      "sha256": "891670f3b63308b0dc6606aa9a5f25d06a3243307ecdd8c20f12a55f7514a88c"
+    },
+    {
+      "path": "PHASE_III/Phase3_0119/SelectionTransport.lean",
+      "line": 22,
+      "head": "theorem p3sel_real_energy_pull (t : TreeZ) (U : O → TreeR QStar) (F : List E) :",
+      "sha256": "37f54708a1dd8ed2558b5c726ed12eacbbb2f841022e2d2cf08c3ba9a2f16fa4"
+    },
+    {
+      "path": "PHASE_III/Phase3_0119/SelectionTransport.lean",
+      "line": 41,
+      "head": "def p3selPullPinned (t : TreeZ) (p : O) (X : pin p) : pin (tau (-t) p) where",
+      "sha256": "37f54708a1dd8ed2558b5c726ed12eacbbb2f841022e2d2cf08c3ba9a2f16fa4"
+    },
+    {
+      "path": "PHASE_III/Phase3_0119/SelectionTransport.lean",
+      "line": 51,
+      "head": "def p3selPullNamedStage (t : TreeZ) (a : OmegaHaarNamedStage) : OmegaHaarNamedStage :=",
+      "sha256": "37f54708a1dd8ed2558b5c726ed12eacbbb2f841022e2d2cf08c3ba9a2f16fa4"
+    },
+    {
+      "path": "PHASE_III/Phase3_0119/SelectionTransport.lean",
+      "line": 54,
+      "head": "theorem p3sel_stage_potential_pull (t : TreeZ) (a : OmegaHaarAnchorIndex)",
+      "sha256": "37f54708a1dd8ed2558b5c726ed12eacbbb2f841022e2d2cf08c3ba9a2f16fa4"
+    },
+    {
+      "path": "PHASE_III/Phase3_0119/SelectionTransport.lean",
+      "line": 63,
+      "head": "theorem p3sel_stage_pinned_pull_at (t : TreeZ) (p : O) (a : OmegaHaarNamedStage) (v : O) :",
+      "sha256": "37f54708a1dd8ed2558b5c726ed12eacbbb2f841022e2d2cf08c3ba9a2f16fa4"
+    },
+    {
+      "path": "PHASE_III/Phase3_0119/SelectionTransport.lean",
+      "line": 72,
+      "head": "def p3selPullCauchy (t : TreeZ) (p : O) (A : C p) : C (tau (-t) p) where",
+      "sha256": "37f54708a1dd8ed2558b5c726ed12eacbbb2f841022e2d2cf08c3ba9a2f16fa4"
+    },
+    {
+      "path": "PHASE_III/Phase3_0119/SelectionTransport.lean",
+      "line": 84,
+      "head": "theorem p3sel_cauchy_equiv_pull (t : TreeZ) (p : O) (A B : C p)",
+      "sha256": "37f54708a1dd8ed2558b5c726ed12eacbbb2f841022e2d2cf08c3ba9a2f16fa4"
+    },
+    {
+      "path": "PHASE_III/Phase3_0119/SelectionTransport.lean",
+      "line": 98,
+      "head": "def p3selPullCompletion (t : TreeZ) (p : O) : H p → H (tau (-t) p) :=",
+      "sha256": "37f54708a1dd8ed2558b5c726ed12eacbbb2f841022e2d2cf08c3ba9a2f16fa4"
+    },
+    {
+      "path": "PHASE_III/Phase3_0119/SelectionTransport.lean",
+      "line": 102,
+      "head": "theorem p3sel_limit_pull (t : TreeZ) (p : O) (A : C p) :",
+      "sha256": "37f54708a1dd8ed2558b5c726ed12eacbbb2f841022e2d2cf08c3ba9a2f16fa4"
+    },
+    {
+      "path": "PHASE_III/Phase3_0119/SelectionTransport.lean",
+      "line": 117,
+      "head": "theorem p3sel_completion_pull_pinned (t : TreeZ) (p : O) (A : H p) :",
+      "sha256": "37f54708a1dd8ed2558b5c726ed12eacbbb2f841022e2d2cf08c3ba9a2f16fa4"
+    },
+    {
+      "path": "PHASE_III/Phase3_0119/SelectionTransport.lean",
+      "line": 122,
+      "head": "theorem p3sel_pull_rebase_at (t : TreeZ) (p a v : O) (X : pin p) :",
+      "sha256": "37f54708a1dd8ed2558b5c726ed12eacbbb2f841022e2d2cf08c3ba9a2f16fa4"
+    },
+    {
+      "path": "PHASE_III/Phase3_0119/SelectionTransport.lean",
+      "line": 129,
+      "head": "theorem p3sel_sector_trace_pull (t : TreeZ) (p : O) (a : OmegaHaarAnchorIndex) (X : pin p)",
+      "sha256": "37f54708a1dd8ed2558b5c726ed12eacbbb2f841022e2d2cf08c3ba9a2f16fa4"
+    },
+    {
+      "path": "PHASE_III/Phase3_0119/SelectionTransport.lean",
+      "line": 148,
+      "head": "theorem p3sel_projection_pull_covariant (t : TreeZ) (p : O) (a : OmegaHaarAnchorIndex) (A : H p) :",
+      "sha256": "37f54708a1dd8ed2558b5c726ed12eacbbb2f841022e2d2cf08c3ba9a2f16fa4"
+    },
+    {
+      "path": "PHASE_III/Phase3_0119/SelectionTransport.lean",
+      "line": 175,
+      "head": "theorem p3sel_edge_list_pull_inverse (t : TreeZ) (F : List E) :",
+      "sha256": "37f54708a1dd8ed2558b5c726ed12eacbbb2f841022e2d2cf08c3ba9a2f16fa4"
+    },
+    {
+      "path": "PHASE_III/Phase3_0119/SelectionTransport.lean",
+      "line": 186,
+      "head": "theorem p3sel_pull_sample_set (t : TreeZ) (U : O → TreeR QStar) :",
+      "sha256": "37f54708a1dd8ed2558b5c726ed12eacbbb2f841022e2d2cf08c3ba9a2f16fa4"
+    },
+    {
+      "path": "PHASE_III/Phase3_0119/SelectionTransport.lean",
+      "line": 201,
+      "head": "theorem p3sel_pull_energy (t : TreeZ) (p : O) (A : H p) :",
+      "sha256": "37f54708a1dd8ed2558b5c726ed12eacbbb2f841022e2d2cf08c3ba9a2f16fa4"
+    },
+    {
+      "path": "PHASE_III/Phase3_0119/SelectionTransport.lean",
+      "line": 210,
+      "head": "theorem p3sel_pull_add (t : TreeZ) (p : O) (A B : H p) :",
+      "sha256": "37f54708a1dd8ed2558b5c726ed12eacbbb2f841022e2d2cf08c3ba9a2f16fa4"
+    },
+    {
+      "path": "PHASE_III/Phase3_0119/SelectionTransport.lean",
+      "line": 220,
+      "head": "theorem p3sel_pull_scale (t : TreeZ) (p : O) (s : TreeR QStar) (A : H p) :",
+      "sha256": "37f54708a1dd8ed2558b5c726ed12eacbbb2f841022e2d2cf08c3ba9a2f16fa4"
+    },
+    {
+      "path": "PHASE_III/Phase3_0119/SelectionTransport.lean",
+      "line": 230,
+      "head": "theorem p3sel_pull_pair (t : TreeZ) (p : O) (A B : H p) :",
+      "sha256": "37f54708a1dd8ed2558b5c726ed12eacbbb2f841022e2d2cf08c3ba9a2f16fa4"
+    },
+    {
+      "path": "PHASE_III/Phase3_0119/SelectionTransport.lean",
+      "line": 236,
+      "head": "def p3selTransport (t : TreeZ) (p : O) (A : H p) : H p :=",
+      "sha256": "37f54708a1dd8ed2558b5c726ed12eacbbb2f841022e2d2cf08c3ba9a2f16fa4"
+    },
+    {
+      "path": "PHASE_III/Phase3_0119/SelectionTransport.lean",
+      "line": 239,
+      "head": "theorem p3sel_transport_at (t : TreeZ) (p v : O) (A : H p) :",
+      "sha256": "37f54708a1dd8ed2558b5c726ed12eacbbb2f841022e2d2cf08c3ba9a2f16fa4"
+    },
+    {
+      "path": "PHASE_III/Phase3_0119/SelectionTransport.lean",
+      "line": 246,
+      "head": "theorem p3sel_transport_inverse (t : TreeZ) (p : O) (A : H p) :",
+      "sha256": "37f54708a1dd8ed2558b5c726ed12eacbbb2f841022e2d2cf08c3ba9a2f16fa4"
+    },
+    {
+      "path": "PHASE_III/Phase3_0119/SelectionTransport.lean",
+      "line": 255,
+      "head": "theorem p3sel_transport_pair (t : TreeZ) (p : O) (A B : H p) :",
+      "sha256": "37f54708a1dd8ed2558b5c726ed12eacbbb2f841022e2d2cf08c3ba9a2f16fa4"
+    },
+    {
+      "path": "PHASE_III/Phase3_0119/SelectionTransport.lean",
+      "line": 261,
+      "head": "theorem p3sel_transport_covariant (t : TreeZ) (p : O) (a : OmegaHaarAnchorIndex) (A : H p) :",
+      "sha256": "37f54708a1dd8ed2558b5c726ed12eacbbb2f841022e2d2cf08c3ba9a2f16fa4"
+    },
+    {
+      "path": "PHASE_III/Phase3_0119/SelectionTransport.lean",
+      "line": 267,
+      "head": "theorem p3sel_translate_composition (s t : TreeZ) (v : O) :",
+      "sha256": "37f54708a1dd8ed2558b5c726ed12eacbbb2f841022e2d2cf08c3ba9a2f16fa4"
+    },
+    {
+      "path": "PHASE_III/Phase3_0119/SelectionTransport.lean",
+      "line": 277,
+      "head": "theorem p3sel_transport_composition (s t : TreeZ) (p : O) (A : H p) :",
+      "sha256": "37f54708a1dd8ed2558b5c726ed12eacbbb2f841022e2d2cf08c3ba9a2f16fa4"
+    },
+    {
+      "path": "PHASE_III/Phase3_0119/SelectionTransport.lean",
+      "line": 285,
+      "head": "theorem p3sel_transport_right_inverse (t : TreeZ) (p : O) (A : H p) :",
+      "sha256": "37f54708a1dd8ed2558b5c726ed12eacbbb2f841022e2d2cf08c3ba9a2f16fa4"
+    },
+    {
+      "path": "PHASE_III/Phase3_0119/SelectionTransport.lean",
+      "line": 291,
+      "head": "theorem p3sel_transport_add (t : TreeZ) (p : O) (A B : H p) :",
+      "sha256": "37f54708a1dd8ed2558b5c726ed12eacbbb2f841022e2d2cf08c3ba9a2f16fa4"
+    },
+    {
+      "path": "PHASE_III/Phase3_0119/SelectionTransport.lean",
+      "line": 297,
+      "head": "theorem p3sel_transport_scale (t : TreeZ) (p : O) (s : TreeR QStar) (A : H p) :",
+      "sha256": "37f54708a1dd8ed2558b5c726ed12eacbbb2f841022e2d2cf08c3ba9a2f16fa4"
+    },
+    {
+      "path": "PHASE_III/Phase3_0119/SelectionTransport.lean",
+      "line": 303,
+      "head": "theorem p3sel_covariant_unique_scalar (t : TreeZ) (p : O) (F : H p → H p)",
+      "sha256": "37f54708a1dd8ed2558b5c726ed12eacbbb2f841022e2d2cf08c3ba9a2f16fa4"
+    },
+    {
+      "path": "PHASE_III/Phase3_0119/SelectionTransport.lean",
+      "line": 345,
+      "head": "theorem p3sel_transport_moving_read (t : TreeZ) (p : O) (r : OmegaHaarAnchorIndex) (X : H p) :",
+      "sha256": "37f54708a1dd8ed2558b5c726ed12eacbbb2f841022e2d2cf08c3ba9a2f16fa4"
+    }
+  ],
+  "new_candidates": [
+    {
+      "file": "CovariantUnique.lean",
+      "line": 17,
+      "declaration": "LocalStar.Rootless.p3dt_covariant_implementation_scalar",
+      "status": "kandidat",
+      "sha256": "c2ae6d3314dcd8b25198aa3b07e8a82d8eeb759545e9dcc5054c12d129a16ca7"
+    },
+    {
+      "file": "CovariantUnique.lean",
+      "line": 34,
+      "declaration": "LocalStar.Rootless.p3dt_translation_implementation_scalar",
+      "status": "kandidat",
+      "sha256": "c2ae6d3314dcd8b25198aa3b07e8a82d8eeb759545e9dcc5054c12d129a16ca7"
+    },
+    {
+      "file": "EdgeTransport.lean",
+      "line": 21,
+      "declaration": "LocalStar.Rootless.p3dq_edge_translate_inverse",
+      "status": "kandidat",
+      "sha256": "0b28eade392fe48a986d0274e09112f6f96e53a577d503c03fa8c0680d33c26a"
+    },
+    {
+      "file": "EdgeTransport.lean",
+      "line": 27,
+      "declaration": "LocalStar.Rootless.p3dq_transport_coord",
+      "status": "kandidat",
+      "sha256": "0b28eade392fe48a986d0274e09112f6f96e53a577d503c03fa8c0680d33c26a"
+    },
+    {
+      "file": "EdgeTransport.lean",
+      "line": 36,
+      "declaration": "LocalStar.Rootless.p3dq_transport_edge_unit",
+      "status": "kandidat",
+      "sha256": "0b28eade392fe48a986d0274e09112f6f96e53a577d503c03fa8c0680d33c26a"
+    },
+    {
+      "file": "EdgeTransport.lean",
+      "line": 50,
+      "declaration": "LocalStar.Rootless.p3dq_transport_side_fixed_read_zero",
+      "status": "kandidat",
+      "sha256": "0b28eade392fe48a986d0274e09112f6f96e53a577d503c03fa8c0680d33c26a"
+    },
+    {
+      "file": "SelectionGeometry.lean",
+      "line": 23,
+      "declaration": "LocalStar.Rootless.p3sel_label_parent",
+      "status": "kandidat",
+      "sha256": "891670f3b63308b0dc6606aa9a5f25d06a3243307ecdd8c20f12a55f7514a88c"
+    },
+    {
+      "file": "SelectionGeometry.lean",
+      "line": 31,
+      "declaration": "LocalStar.Rootless.p3sel_label_incoming",
+      "status": "kandidat",
+      "sha256": "891670f3b63308b0dc6606aa9a5f25d06a3243307ecdd8c20f12a55f7514a88c"
+    },
+    {
+      "file": "SelectionGeometry.lean",
+      "line": 39,
+      "declaration": "LocalStar.Rootless.p3sel_label_parent_iter",
+      "status": "kandidat",
+      "sha256": "891670f3b63308b0dc6606aa9a5f25d06a3243307ecdd8c20f12a55f7514a88c"
+    },
+    {
+      "file": "SelectionGeometry.lean",
+      "line": 48,
+      "declaration": "LocalStar.Rootless.p3sel_side_depth_parent",
+      "status": "kandidat",
+      "sha256": "891670f3b63308b0dc6606aa9a5f25d06a3243307ecdd8c20f12a55f7514a88c"
+    },
+    {
+      "file": "SelectionGeometry.lean",
+      "line": 57,
+      "declaration": "LocalStar.Rootless.p3sel_spine_past_incoming",
+      "status": "kandidat",
+      "sha256": "891670f3b63308b0dc6606aa9a5f25d06a3243307ecdd8c20f12a55f7514a88c"
+    },
+    {
+      "file": "SelectionGeometry.lean",
+      "line": 73,
+      "declaration": "LocalStar.Rootless.p3sel_spine_of_zero_past",
+      "status": "kandidat",
+      "sha256": "891670f3b63308b0dc6606aa9a5f25d06a3243307ecdd8c20f12a55f7514a88c"
+    },
+    {
+      "file": "SelectionGeometry.lean",
+      "line": 82,
+      "declaration": "LocalStar.Rootless.p3sel_label_map_determined",
+      "status": "kandidat",
+      "sha256": "891670f3b63308b0dc6606aa9a5f25d06a3243307ecdd8c20f12a55f7514a88c"
+    },
+    {
+      "file": "SelectionGeometry.lean",
+      "line": 100,
+      "declaration": "LocalStar.Rootless.p3sel_label_map_classification",
+      "status": "kandidat",
+      "sha256": "891670f3b63308b0dc6606aa9a5f25d06a3243307ecdd8c20f12a55f7514a88c"
+    },
+    {
+      "file": "SelectionGeometry.lean",
+      "line": 109,
+      "declaration": "LocalStar.Rootless.p3sel_side_descend_base",
+      "status": "kandidat",
+      "sha256": "891670f3b63308b0dc6606aa9a5f25d06a3243307ecdd8c20f12a55f7514a88c"
+    },
+    {
+      "file": "SelectionGeometry.lean",
+      "line": 118,
+      "declaration": "LocalStar.Rootless.p3sel_side_cone_base",
+      "status": "kandidat",
+      "sha256": "891670f3b63308b0dc6606aa9a5f25d06a3243307ecdd8c20f12a55f7514a88c"
+    },
+    {
+      "file": "SelectionGeometry.lean",
+      "line": 126,
+      "declaration": "LocalStar.Rootless.p3sel_shift_side_not_forward",
+      "status": "kandidat",
+      "sha256": "891670f3b63308b0dc6606aa9a5f25d06a3243307ecdd8c20f12a55f7514a88c"
+    },
+    {
+      "file": "SelectionGeometry.lean",
+      "line": 133,
+      "declaration": "LocalStar.Rootless.p3sel_forward_label_map_identity",
+      "status": "kandidat",
+      "sha256": "891670f3b63308b0dc6606aa9a5f25d06a3243307ecdd8c20f12a55f7514a88c"
+    },
+    {
+      "file": "SelectionGeometry.lean",
+      "line": 153,
+      "declaration": "LocalStar.Rootless.p3sel_word_common_upper",
+      "status": "kandidat",
+      "sha256": "891670f3b63308b0dc6606aa9a5f25d06a3243307ecdd8c20f12a55f7514a88c"
+    },
+    {
+      "file": "SelectionGeometry.lean",
+      "line": 165,
+      "declaration": "LocalStar.Rootless.p3sel_aux_has_side_root",
+      "status": "kandidat",
+      "sha256": "891670f3b63308b0dc6606aa9a5f25d06a3243307ecdd8c20f12a55f7514a88c"
+    },
+    {
+      "file": "SelectionGeometry.lean",
+      "line": 177,
+      "declaration": "LocalStar.Rootless.p3sel_shift_side_disjoint",
+      "status": "kandidat",
+      "sha256": "891670f3b63308b0dc6606aa9a5f25d06a3243307ecdd8c20f12a55f7514a88c"
+    },
+    {
+      "file": "SelectionGeometry.lean",
+      "line": 206,
+      "declaration": "LocalStar.Rootless.p3sel_word_leaves_disjoint_sector",
+      "status": "kandidat",
+      "sha256": "891670f3b63308b0dc6606aa9a5f25d06a3243307ecdd8c20f12a55f7514a88c"
+    },
+    {
+      "file": "SelectionGeometry.lean",
+      "line": 222,
+      "declaration": "LocalStar.Rootless.p3sel_no_primitive_translation",
+      "status": "kandidat",
+      "sha256": "891670f3b63308b0dc6606aa9a5f25d06a3243307ecdd8c20f12a55f7514a88c"
+    },
+    {
+      "file": "SelectionGeometry.lean",
+      "line": 21,
+      "declaration": "LocalStar.Rootless.p3selLabelMap",
+      "status": "kandidat",
+      "sha256": "891670f3b63308b0dc6606aa9a5f25d06a3243307ecdd8c20f12a55f7514a88c"
+    },
+    {
+      "file": "SelectionTransport.lean",
+      "line": 22,
+      "declaration": "LocalStar.Rootless.p3sel_real_energy_pull",
+      "status": "kandidat",
+      "sha256": "37f54708a1dd8ed2558b5c726ed12eacbbb2f841022e2d2cf08c3ba9a2f16fa4"
+    },
+    {
+      "file": "SelectionTransport.lean",
+      "line": 54,
+      "declaration": "LocalStar.Rootless.p3sel_stage_potential_pull",
+      "status": "kandidat",
+      "sha256": "37f54708a1dd8ed2558b5c726ed12eacbbb2f841022e2d2cf08c3ba9a2f16fa4"
+    },
+    {
+      "file": "SelectionTransport.lean",
+      "line": 63,
+      "declaration": "LocalStar.Rootless.p3sel_stage_pinned_pull_at",
+      "status": "kandidat",
+      "sha256": "37f54708a1dd8ed2558b5c726ed12eacbbb2f841022e2d2cf08c3ba9a2f16fa4"
+    },
+    {
+      "file": "SelectionTransport.lean",
+      "line": 84,
+      "declaration": "LocalStar.Rootless.p3sel_cauchy_equiv_pull",
+      "status": "kandidat",
+      "sha256": "37f54708a1dd8ed2558b5c726ed12eacbbb2f841022e2d2cf08c3ba9a2f16fa4"
+    },
+    {
+      "file": "SelectionTransport.lean",
+      "line": 102,
+      "declaration": "LocalStar.Rootless.p3sel_limit_pull",
+      "status": "kandidat",
+      "sha256": "37f54708a1dd8ed2558b5c726ed12eacbbb2f841022e2d2cf08c3ba9a2f16fa4"
+    },
+    {
+      "file": "SelectionTransport.lean",
+      "line": 117,
+      "declaration": "LocalStar.Rootless.p3sel_completion_pull_pinned",
+      "status": "kandidat",
+      "sha256": "37f54708a1dd8ed2558b5c726ed12eacbbb2f841022e2d2cf08c3ba9a2f16fa4"
+    },
+    {
+      "file": "SelectionTransport.lean",
+      "line": 122,
+      "declaration": "LocalStar.Rootless.p3sel_pull_rebase_at",
+      "status": "kandidat",
+      "sha256": "37f54708a1dd8ed2558b5c726ed12eacbbb2f841022e2d2cf08c3ba9a2f16fa4"
+    },
+    {
+      "file": "SelectionTransport.lean",
+      "line": 129,
+      "declaration": "LocalStar.Rootless.p3sel_sector_trace_pull",
+      "status": "kandidat",
+      "sha256": "37f54708a1dd8ed2558b5c726ed12eacbbb2f841022e2d2cf08c3ba9a2f16fa4"
+    },
+    {
+      "file": "SelectionTransport.lean",
+      "line": 148,
+      "declaration": "LocalStar.Rootless.p3sel_projection_pull_covariant",
+      "status": "kandidat",
+      "sha256": "37f54708a1dd8ed2558b5c726ed12eacbbb2f841022e2d2cf08c3ba9a2f16fa4"
+    },
+    {
+      "file": "SelectionTransport.lean",
+      "line": 175,
+      "declaration": "LocalStar.Rootless.p3sel_edge_list_pull_inverse",
+      "status": "kandidat",
+      "sha256": "37f54708a1dd8ed2558b5c726ed12eacbbb2f841022e2d2cf08c3ba9a2f16fa4"
+    },
+    {
+      "file": "SelectionTransport.lean",
+      "line": 186,
+      "declaration": "LocalStar.Rootless.p3sel_pull_sample_set",
+      "status": "kandidat",
+      "sha256": "37f54708a1dd8ed2558b5c726ed12eacbbb2f841022e2d2cf08c3ba9a2f16fa4"
+    },
+    {
+      "file": "SelectionTransport.lean",
+      "line": 201,
+      "declaration": "LocalStar.Rootless.p3sel_pull_energy",
+      "status": "kandidat",
+      "sha256": "37f54708a1dd8ed2558b5c726ed12eacbbb2f841022e2d2cf08c3ba9a2f16fa4"
+    },
+    {
+      "file": "SelectionTransport.lean",
+      "line": 210,
+      "declaration": "LocalStar.Rootless.p3sel_pull_add",
+      "status": "kandidat",
+      "sha256": "37f54708a1dd8ed2558b5c726ed12eacbbb2f841022e2d2cf08c3ba9a2f16fa4"
+    },
+    {
+      "file": "SelectionTransport.lean",
+      "line": 220,
+      "declaration": "LocalStar.Rootless.p3sel_pull_scale",
+      "status": "kandidat",
+      "sha256": "37f54708a1dd8ed2558b5c726ed12eacbbb2f841022e2d2cf08c3ba9a2f16fa4"
+    },
+    {
+      "file": "SelectionTransport.lean",
+      "line": 230,
+      "declaration": "LocalStar.Rootless.p3sel_pull_pair",
+      "status": "kandidat",
+      "sha256": "37f54708a1dd8ed2558b5c726ed12eacbbb2f841022e2d2cf08c3ba9a2f16fa4"
+    },
+    {
+      "file": "SelectionTransport.lean",
+      "line": 239,
+      "declaration": "LocalStar.Rootless.p3sel_transport_at",
+      "status": "kandidat",
+      "sha256": "37f54708a1dd8ed2558b5c726ed12eacbbb2f841022e2d2cf08c3ba9a2f16fa4"
+    },
+    {
+      "file": "SelectionTransport.lean",
+      "line": 246,
+      "declaration": "LocalStar.Rootless.p3sel_transport_inverse",
+      "status": "kandidat",
+      "sha256": "37f54708a1dd8ed2558b5c726ed12eacbbb2f841022e2d2cf08c3ba9a2f16fa4"
+    },
+    {
+      "file": "SelectionTransport.lean",
+      "line": 255,
+      "declaration": "LocalStar.Rootless.p3sel_transport_pair",
+      "status": "kandidat",
+      "sha256": "37f54708a1dd8ed2558b5c726ed12eacbbb2f841022e2d2cf08c3ba9a2f16fa4"
+    },
+    {
+      "file": "SelectionTransport.lean",
+      "line": 261,
+      "declaration": "LocalStar.Rootless.p3sel_transport_covariant",
+      "status": "kandidat",
+      "sha256": "37f54708a1dd8ed2558b5c726ed12eacbbb2f841022e2d2cf08c3ba9a2f16fa4"
+    },
+    {
+      "file": "SelectionTransport.lean",
+      "line": 267,
+      "declaration": "LocalStar.Rootless.p3sel_translate_composition",
+      "status": "kandidat",
+      "sha256": "37f54708a1dd8ed2558b5c726ed12eacbbb2f841022e2d2cf08c3ba9a2f16fa4"
+    },
+    {
+      "file": "SelectionTransport.lean",
+      "line": 277,
+      "declaration": "LocalStar.Rootless.p3sel_transport_composition",
+      "status": "kandidat",
+      "sha256": "37f54708a1dd8ed2558b5c726ed12eacbbb2f841022e2d2cf08c3ba9a2f16fa4"
+    },
+    {
+      "file": "SelectionTransport.lean",
+      "line": 285,
+      "declaration": "LocalStar.Rootless.p3sel_transport_right_inverse",
+      "status": "kandidat",
+      "sha256": "37f54708a1dd8ed2558b5c726ed12eacbbb2f841022e2d2cf08c3ba9a2f16fa4"
+    },
+    {
+      "file": "SelectionTransport.lean",
+      "line": 291,
+      "declaration": "LocalStar.Rootless.p3sel_transport_add",
+      "status": "kandidat",
+      "sha256": "37f54708a1dd8ed2558b5c726ed12eacbbb2f841022e2d2cf08c3ba9a2f16fa4"
+    },
+    {
+      "file": "SelectionTransport.lean",
+      "line": 297,
+      "declaration": "LocalStar.Rootless.p3sel_transport_scale",
+      "status": "kandidat",
+      "sha256": "37f54708a1dd8ed2558b5c726ed12eacbbb2f841022e2d2cf08c3ba9a2f16fa4"
+    },
+    {
+      "file": "SelectionTransport.lean",
+      "line": 303,
+      "declaration": "LocalStar.Rootless.p3sel_covariant_unique_scalar",
+      "status": "kandidat",
+      "sha256": "37f54708a1dd8ed2558b5c726ed12eacbbb2f841022e2d2cf08c3ba9a2f16fa4"
+    },
+    {
+      "file": "SelectionTransport.lean",
+      "line": 345,
+      "declaration": "LocalStar.Rootless.p3sel_transport_moving_read",
+      "status": "kandidat",
+      "sha256": "37f54708a1dd8ed2558b5c726ed12eacbbb2f841022e2d2cf08c3ba9a2f16fa4"
+    },
+    {
+      "file": "SelectionTransport.lean",
+      "line": 41,
+      "declaration": "LocalStar.Rootless.p3selPullPinned",
+      "status": "kandidat",
+      "sha256": "37f54708a1dd8ed2558b5c726ed12eacbbb2f841022e2d2cf08c3ba9a2f16fa4"
+    },
+    {
+      "file": "SelectionTransport.lean",
+      "line": 51,
+      "declaration": "LocalStar.Rootless.p3selPullNamedStage",
+      "status": "kandidat",
+      "sha256": "37f54708a1dd8ed2558b5c726ed12eacbbb2f841022e2d2cf08c3ba9a2f16fa4"
+    },
+    {
+      "file": "SelectionTransport.lean",
+      "line": 72,
+      "declaration": "LocalStar.Rootless.p3selPullCauchy",
+      "status": "kandidat",
+      "sha256": "37f54708a1dd8ed2558b5c726ed12eacbbb2f841022e2d2cf08c3ba9a2f16fa4"
+    },
+    {
+      "file": "SelectionTransport.lean",
+      "line": 98,
+      "declaration": "LocalStar.Rootless.p3selPullCompletion",
+      "status": "kandidat",
+      "sha256": "37f54708a1dd8ed2558b5c726ed12eacbbb2f841022e2d2cf08c3ba9a2f16fa4"
+    },
+    {
+      "file": "SelectionTransport.lean",
+      "line": 236,
+      "declaration": "LocalStar.Rootless.p3selTransport",
+      "status": "kandidat",
+      "sha256": "37f54708a1dd8ed2558b5c726ed12eacbbb2f841022e2d2cf08c3ba9a2f16fa4"
+    }
+  ],
+  "analytic_results": [
+    "Exact geometric lift and labeled map classification",
+    "Full edge Hilbert realization and bilateral-shift spectrum",
+    "Strong versus uniform covariance and rank costs",
+    "Finite-window and local response comparison"
+  ],
+  "limits": "No new kernel graph edges; analytic results not formalized."
+}

@@ -1,0 +1,50 @@
+files 8626 unique 8040 duplicate groups 338 redundant bytes 23118676
+   2.21 MB x4  RECOVERY_EVIDENCE/HOST_0195/run/integration/SOURCE_BEFORE.json  |  RECOVERY_EVIDENCE/HOST_0195/run/integration/SOURCE_SNAPSHOT.json
+   2.20 MB x4  RECOVERY_EVIDENCE/HOST_0194/run/integration/SOURCE_BEFORE.json  |  RECOVERY_EVIDENCE/HOST_0194/run/integration/SOURCE_SNAPSHOT.json
+   2.20 MB x4  RECOVERY_EVIDENCE/HOST_0191/run/integration/SOURCE_BEFORE.json  |  RECOVERY_EVIDENCE/HOST_0191/run/integration/SOURCE_SNAPSHOT.json
+   0.74 MB x2  RECOVERY_EVIDENCE/HOST_0195/run/integration/HOST_BASELINE.json  |  RECOVERY_EVIDENCE/HOST_0195/attempt1/integration/HOST_BASELINE.json
+   0.73 MB x2  RECOVERY_EVIDENCE/HOST_0194/run/integration/HOST_BASELINE.json  |  RECOVERY_EVIDENCE/HOST_0194/attempt1/integration/HOST_BASELINE.json
+   0.73 MB x2  RECOVERY_EVIDENCE/HOST_0193/run/integration/SOURCE_BEFORE.json  |  RECOVERY_EVIDENCE/HOST_0193/run/integration/SOURCE_SNAPSHOT.json
+   0.73 MB x2  RECOVERY_EVIDENCE/HOST_0192/run/integration/SOURCE_BEFORE.json  |  RECOVERY_EVIDENCE/HOST_0192/run/integration/SOURCE_SNAPSHOT.json
+   0.73 MB x2  RECOVERY_EVIDENCE/HOST_0191/run/integration/HOST_BASELINE.json  |  RECOVERY_EVIDENCE/HOST_0191/first_attempt/CNNA_0191_HOSTLOGS/integration/HOST_BASELINE.json
+   0.73 MB x2  RECOVERY_EVIDENCE/HOST_0190/run/integration/SOURCE_BEFORE.json  |  RECOVERY_EVIDENCE/HOST_0190/run/integration/SOURCE_SNAPSHOT.json
+   0.73 MB x2  RECOVERY_EVIDENCE/HOST_0189/run/integration/SOURCE_BEFORE.json  |  RECOVERY_EVIDENCE/HOST_0189/run/integration/SOURCE_SNAPSHOT.json
+   0.73 MB x2  RECOVERY_EVIDENCE/HOST_0188/run/integration/SOURCE_BEFORE.json  |  RECOVERY_EVIDENCE/HOST_0188/run/integration/SOURCE_SNAPSHOT.json
+   0.73 MB x2  RECOVERY_EVIDENCE/HOST_0187/run/integration/SOURCE_BEFORE.json  |  RECOVERY_EVIDENCE/HOST_0187/run/integration/SOURCE_SNAPSHOT.json
+   0.72 MB x2  RECOVERY_EVIDENCE/HOST_0186/run/integration/SOURCE_BEFORE.json  |  RECOVERY_EVIDENCE/HOST_0186/run/integration/SOURCE_SNAPSHOT.json
+   0.72 MB x2  RECOVERY_EVIDENCE/HOST_0186/first_attempt/CNNA_0186_HOSTLOGS/integration/SOURCE_BEFORE.json  |  RECOVERY_EVIDENCE/HOST_0186/first_attempt/CNNA_0186_HOSTLOGS/integration/SOURCE_SNAPSHOT.json
+   0.72 MB x2  RECOVERY_EVIDENCE/HOST_0184/integration/SOURCE_BEFORE.json  |  RECOVERY_EVIDENCE/HOST_0184/integration/SOURCE_SNAPSHOT.json
+
+per-phase artefact families (count, total MB):
+   6   18.70 MB  CURRENT_HOST_DECLARATIONS.tsv
+   1    5.04 MB  PENDING_HOST_GRAPH_DELTA_0175_0194.tsv
+   1    4.97 MB  PENDING_HOST_GRAPH_DELTA_0175_0193.tsv
+   1    4.88 MB  PENDING_HOST_GRAPH_DELTA_0175_0192.tsv
+   1    4.84 MB  PENDING_HOST_GRAPH_DELTA_0175_0191.tsv
+   1    4.75 MB  PENDING_HOST_GRAPH_DELTA_0175_0190.tsv
+   1    4.63 MB  PENDING_HOST_GRAPH_DELTA_0175_0189.tsv
+   1    4.44 MB  PENDING_HOST_GRAPH_DELTA_0175_0188.tsv
+   1    4.15 MB  PENDING_HOST_GRAPH_DELTA_0175_0187.tsv
+   1    3.99 MB  PENDING_HOST_GRAPH_DELTA_0175_0186.tsv
+   1    2.86 MB  PENDING_HOST_GRAPH_DELTA_0175_0185.tsv
+   1    1.71 MB  PENDING_HOST_GRAPH_DELTA_0175_0183.tsv
+
+failed-attempt evidence dirs: 9 ['RECOVERY_EVIDENCE/HOST_0176/first_attempt_unpatched', 'RECOVERY_EVIDENCE/HOST_0177/first_attempt_unpatched', 'RECOVERY_EVIDENCE/HOST_0186/first_attempt', 'RECOVERY_EVIDENCE/HOST_0183/first_attempt_unpatched', 'RECOVERY_EVIDENCE/HOST_0179/first_attempt_unpatched', 'RECOVERY_EVIDENCE/HOST_0194/attempt1', 'RECOVERY_EVIDENCE/HOST_0195/attempt1', 'RECOVERY_EVIDENCE/HOST_0191/first_attempt'] 16.86 MB
+MATHLIB_BRIDGE MB 6.26
+
+per-phase families normalized (count, MB, latest kept):
+  17   52.64 MB  redundant-if-only-latest  47.60 MB  PENDING_HOST_GRAPH_DELTA_XXXX_XXXX.tsv   latest=Phase3_0196
+   6   18.70 MB  redundant-if-only-latest  15.22 MB  CURRENT_HOST_DECLARATIONS.tsv   latest=Phase3_0196
+  17    0.16 MB  redundant-if-only-latest   0.15 MB  RESEARCH_FINDINGS.md   latest=Phase3_0196
+   8    0.11 MB  redundant-if-only-latest   0.10 MB  HOST_INTEGRATED_XXXX.tsv   latest=Phase3_0195
+   6    0.08 MB  redundant-if-only-latest   0.07 MB  DELTA_VS_HOST_XXXX.tsv   latest=Phase3_0194
+   4    0.07 MB  redundant-if-only-latest   0.06 MB  DELTA_VS_HOST_PATCHED_XXXX.tsv   latest=Phase3_0196
+   1    0.07 MB  redundant-if-only-latest   0.00 MB  same_path_full_commutator.csv   latest=Phase3_0163
+  17    0.07 MB  redundant-if-only-latest   0.06 MB  STAGED_HOST_GRAPH_MERGE.json   latest=Phase3_0196
+   1    0.06 MB  redundant-if-only-latest   0.00 MB  HOST_INTEGRATED_XXXX_XXXX.tsv   latest=Phase3_0187
+   1    0.05 MB  redundant-if-only-latest   0.00 MB  overlap_H5.csv   latest=Phase3_0163
+   1    0.05 MB  redundant-if-only-latest   0.00 MB  overlap_H4.csv   latest=Phase3_0163
+   1    0.05 MB  redundant-if-only-latest   0.00 MB  GenesisDRPProtectedBridge.host_prefix.lean.txt   latest=Phase3_0185
+   1    0.05 MB  redundant-if-only-latest   0.00 MB  overlap_H3.csv   latest=Phase3_0163
+   1    0.05 MB  redundant-if-only-latest   0.00 MB  full_interaction.csv   latest=Phase3_0163
+sum redundant (top families): 63.2 MB

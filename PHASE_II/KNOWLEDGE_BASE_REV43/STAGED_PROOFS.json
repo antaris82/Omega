@@ -1,0 +1,23 @@
+{
+  "graph_snapshot_status": "stale_after_productive_integration; do not reuse earlier snapshot",
+  "schema": "cnna.staged-proofs.v1",
+  "staged": [
+    {
+      "name": "G769",
+      "path": "PHASE_II/FADENKLASSIFIKATION_REV41/CLAUDE_ORIGINAL/G769PCarrierZornDerivations.lean",
+      "status": "externally_kernel_tested_pending_productive_integration"
+    },
+    {
+      "name": "G770",
+      "path": "PHASE_II/PUBLICATION_PREP_REV42/STAGED_PROOFS/G770ConformalTransportLieGeneration.lean",
+      "status": "externally_kernel_tested_pending_productive_integration"
+    },
+    {
+      "name": "G771",
+      "path": "PHASE_II/KNOWLEDGE_BASE_REV43/INPUTS/G771AngleModeZeroWitness.lean",
+      "scope": "zero eigenmode only; P55 nonzero mode not resolved",
+      "sha256": "af0248221d032debb55a0ac96d7a7fb7fa257981b78bf87b8b3603fbc6bb0a3e",
+      "status": "externally_kernel_tested_pending_productive_integration"
+    }
+  ]
+}

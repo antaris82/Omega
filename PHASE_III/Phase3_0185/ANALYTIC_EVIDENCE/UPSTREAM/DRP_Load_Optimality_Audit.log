@@ -1,0 +1,16 @@
+Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)
+7bfa448c58ea2c0140b99d17573a2fe82329978ef973cbd8a071b5887d9c1ad4  GenesisDRPLoadOptimality.lean
+3426aadcaa7ffdc94b3a8e3bb1450f014a921145ac3fc4b8178f85e60aa90640  GenesisDRPMatchedLoading.lean
+df52240352e26175ff23902cd195cefff90646a29c3a6dbcf3ce83f49d612595  CNNA_Phase_3.0177_OutletGeometry_FullProject.zip
+'LocalStar.Rootless.ff_drp_memory_moment' depends on axioms: [propext, Quot.sound]
+'LocalStar.Rootless.ff_drp_input_moment_pair' depends on axioms: [propext, Quot.sound]
+'LocalStar.Rootless.ff_drp_load_kernel_budget' depends on axioms: [propext, Quot.sound]
+'LocalStar.Rootless.ff_drp_load_kernel_energy' depends on axioms: [propext, Quot.sound]
+'LocalStar.Rootless.ff_drp_load_optimal_bound' depends on axioms: [propext, Quot.sound]
+'LocalStar.Rootless.ff_drp_memory_terminal' depends on axioms: [propext, Quot.sound]
+'LocalStar.Rootless.ff_drp_arbitrary_train_terminal' depends on axioms: [propext, Quot.sound]
+'LocalStar.Rootless.ff_drp_arbitrary_train_pad_energy' depends on axioms: [propext, Quot.sound]
+'LocalStar.Rootless.ff_drp_empty_inlet_reserve' depends on axioms: [propext, Quot.sound]
+'LocalStar.Rootless.ff_drp_load_actual_optimal_bound' depends on axioms: [propext, Quot.sound]
+'LocalStar.Rootless.ff_drp_load_actual_optimal_attained' depends on axioms: [propext, Quot.sound]
+'LocalStar.Rootless.ff_drp_unavoidable_emission' depends on axioms: [propext, Quot.sound]

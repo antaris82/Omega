@@ -1,0 +1,28 @@
+{
+  "baseline": "incremental:18ef531377193ad3",
+  "last_full_release": "3.0004",
+  "changed": [
+    "Phase3_0147.ActualWander",
+    "Phase3_0147.LaneGeometry",
+    "Phase3_0147.PreparationRule",
+    "Phase3_0147.SideSeed"
+  ],
+  "affected": [
+    "Phase3_0147.ActualWander",
+    "Phase3_0147.LaneGeometry",
+    "Phase3_0147.PreparationRule",
+    "Phase3_0147.SideSeed"
+  ],
+  "optional_libraries": [],
+  "math_audit": [
+    "Phase3_0147.ActualWander",
+    "Phase3_0147.LaneGeometry",
+    "Phase3_0147.PreparationRule",
+    "Phase3_0147.SideSeed"
+  ],
+  "technical_audits": [],
+  "scope": "source delta plus reverse import closure; no fresh global premise/T/V export",
+  "baseline_sha256": "f00778e1ec2f625df345867ece76e1bb465e48e218749624dccd93cc95ede89c",
+  "premise_export_requested": true,
+  "graph_export_requested": true
+}

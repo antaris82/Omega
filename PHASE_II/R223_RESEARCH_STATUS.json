@@ -1,0 +1,13 @@
+{
+  "r222_host_19_source_sha256": "1b03bb782f83b597fcfde438718c8b2d8edde024dd80981f46ec3c3805db95a0",
+  "r222_host_evidence_external_sha256": "95f84f9a4812ef9fcf6af677ae69a9b3a7e566a8172d5b4d53422593664bc5b0",
+  "r222_status": "R222 19/19 HOST_KERNEL_CHECKED_ISOLATED, NOT_PRODUCTIVE; patch applied, no new build on this runtime",
+  "r223_status": "FOUR_NEW_LEAN_CANDIDATES_STATIC_ONLY; exact matrix/group tests PASS; formal L2/L3 OPEN",
+  "R223_CANDIDATES": [
+    "LocalStar.r223_no_unoriented_historical_J",
+    "LocalStar.r223_history_orientation_cancel",
+    "LocalStar.Rootless.r223_history_hermitian_invariance",
+    "LocalStar.Rootless.r223_hermitian_diagonal_imag_zero"
+  ],
+  "provenance": "Actual R220 current kernel T/V graph; source files read; no appended kernel export; external logs not duplicated."
+}

@@ -1,0 +1,35 @@
+{
+  "actions": [
+    {
+      "kind": "attempt_global_derivation",
+      "premise_head": "TreeR.LPO",
+      "source_declaration": "TreeR.LPO"
+    },
+    {
+      "kind": "explore_relation",
+      "premise_head": "TreeR.ChoiceNN",
+      "source_declaration": "TreeR.ChoiceNN"
+    },
+    {
+      "kind": "attempt_local_discharge",
+      "local_scope": "One named finite-energy real sequence with a chosen modulus and representatives.",
+      "premise_head": "TreeR.LPO",
+      "replacement_inputs": [
+        "supplied rational representative sequence",
+        "concrete modulus certificate"
+      ],
+      "result_claim": "weaker_assumptions_only",
+      "review_status": "requires_semantic_review",
+      "source_declaration": "TreeR.LPO",
+      "target_declaration": "LocalStar.Rootless.r27NamedRealNear_of_lpo"
+    },
+    {
+      "candidate_dossier": "FP-TOPO-03",
+      "decision_reason": "The known one-child result does not settle the stated general fan principle.",
+      "kind": "recommend_defer_future",
+      "premise_head": "RayUniform.FanPrinciple",
+      "source_declaration": "RayUniform.FanPrinciple"
+    }
+  ],
+  "schema": "cnna.astra-actions.v3"
+}

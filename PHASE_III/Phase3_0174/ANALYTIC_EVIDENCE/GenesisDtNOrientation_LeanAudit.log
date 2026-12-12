@@ -1,0 +1,18 @@
+Detached targeted kernel validation against CNNA Phase 3.0172
+Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)
+38823b59fe872fa95c4cdd5c51e1f97e7b7f7fb0f0386e4eb707a9db707e38ae  CNNA_Phase_3.0172_LateralCapture_FullProject.zip
+cbf82e6c063c32a2098d2868bf238823527a5e06c3d704e7e8f0219321c66720  GenesisDtNOrientation.lean
+'LocalStar.Rootless.ff_dtn_genesis_pair' depends on axioms: [propext, Quot.sound]
+'LocalStar.Rootless.ff_dtn_genesis_reverse' depends on axioms: [propext, Quot.sound]
+'LocalStar.Rootless.ff_dtn_genesis_square' depends on axioms: [propext, Quot.sound]
+'LocalStar.Rootless.ff_dtn_genesis_arrows' depends on axioms: [propext, Quot.sound]
+'LocalStar.Rootless.ff_dtn_genesis_overlap_obstruction' depends on axioms: [propext, Quot.sound]
+'LocalStar.Rootless.ff_dtn_schur_unequal_but_commuting' depends on axioms: [Quot.sound]
+'LocalStar.Rootless.ff_dtn_history_is_edge_wedge' depends on axioms: [Quot.sound]
+'LocalStar.Rootless.ff_dtn_history_realized' depends on axioms: [propext, Quot.sound]
+'LocalStar.Rootless.ff_dtn_edge_rebase' depends on axioms: [propext, Quot.sound]
+'LocalStar.Rootless.ff_dtn_genesis_rebase' depends on axioms: [propext, Quot.sound]
+'LocalStar.Rootless.ff_dtn_marked_current_exact' depends on axioms: [propext, Quot.sound]
+'LocalStar.Rootless.ff_dtn_executable_stages' depends on axioms: [propext, Quot.sound]
+'LocalStar.Rootless.ff_dtn_order_retained_by_history' depends on axioms: [propext, Quot.sound]
+PASS: targeted build completed. No canonical project-wide build claimed.

@@ -1,0 +1,207 @@
+{
+  "python": "3.12.14",
+  "art": "Eigene Ausführung der fünf mitgelieferten Programme, getrennt vom Rev10-Hostlauf.",
+  "programme": {
+    "woerter.py": {
+      "sha256": "1d5171d04d846ecbaa3abb918ef85679b3fc6567ab57d7ea7609405d117a442d",
+      "exit": 0,
+      "stdout_json": {
+        "fixed_letters": {
+          "by_fixed_letters": {
+            "0": 56,
+            "1": 56,
+            "2": 27,
+            "3": 11,
+            "4": 1,
+            "5": 1
+          },
+          "permutations": 152,
+          "scope": "Wortlängen bis 2, leeres drittes Wort, feste Nullfaser."
+        },
+        "unary": {
+          "explicit_witnesses": 564,
+          "raw_fraction_tests": 588,
+          "valid_depth_triples": 6900
+        }
+      }
+    },
+    "cuts.py": {
+      "sha256": "38d1ebb541971d590c56193b0ea0e38e43b0bc458fcf00458d3521893cf316de",
+      "exit": 0,
+      "stdout_json": {
+        "vertices": 4,
+        "edges": 3,
+        "anchors": 4,
+        "lists": 40,
+        "potentials": 81,
+        "edge_formula_equalities": 38880,
+        "list_idempotence_profiles": 160,
+        "operator_equality_profiles": 6400,
+        "commutation_probes": 19200,
+        "orthogonality_profiles": 6400,
+        "all_assertions": true
+      }
+    },
+    "green.py": {
+      "sha256": "205ea00fae3383bf515a9de94d07e10d58a510a4f757fc1d363a524eb3e0577e",
+      "exit": 0,
+      "stdout_json": {
+        "counterexamples": {
+          "signed_opposite_charges_on_siblings": [
+            "0",
+            "0",
+            "1",
+            "-1"
+          ],
+          "triangle_single_edge_effective_resistance": "2/3"
+        },
+        "exact": {
+          "double_differences": 10614,
+          "first_differences": 13326,
+          "grounded_inverse_matrices": 700,
+          "hull_edges_and_counts": 41612,
+          "kirchhoff_residuals": 52164,
+          "labelled_trees": 145,
+          "pointed_terminal_sets": 10552
+        }
+      }
+    },
+    "dtn.py": {
+      "sha256": "49251dcd524ad9a90229bb233386eed1bca911040f1d3607d978699fbf1e0420",
+      "exit": 0,
+      "stdout_json": {
+        "counterexamples": {
+          "duplicated_terminal_minor_singular": true,
+          "two_unit_edges_and_one_weighted_edge": [
+            [
+              "1/2",
+              "-1/2"
+            ],
+            [
+              "-1/2",
+              "1/2"
+            ]
+          ],
+          "unchanged_after_adding_pendant": true
+        },
+        "exact": {
+          "address_pairs": 572144,
+          "labelled_trees": 145,
+          "pointed_singletons_separate": 700,
+          "pointed_terminal_sets_at_least_two": 9852,
+          "quotient_adjacencies_checked": 56967
+        }
+      }
+    },
+    "zorn.py": {
+      "sha256": "2c1b9935bee2e86558aeae0315d801d3f8511b12a573ab32151e96c58df64271",
+      "exit": 0,
+      "stdout_json": {
+        "sympy": "1.14.0",
+        "assoziator": {
+          "links": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1
+          ],
+          "rechts": [
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "assoziator": [
+            -1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1
+          ],
+          "quadrat": [
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1
+          ],
+          "norm": -1,
+          "norm_additiv_auf_den_zwei_diagonaleinheiten": false
+        },
+        "skalierungen": {
+          "pruefungen": {
+            "produkt": 8,
+            "norm": 1,
+            "inverse": 8,
+            "eins": 8
+          },
+          "anzahl_symbolischer_identitaeten": 25,
+          "feste_koordinaten_l3_standard_und_skaliert": [
+            1,
+            2
+          ]
+        },
+        "aussenquadrat": {
+          "gewoehnliches_ziel": [
+            {
+              "b": 1,
+              "permutationen": 1,
+              "charaktersumme": 0
+            },
+            {
+              "b": 2,
+              "permutationen": 2,
+              "charaktersumme": 0
+            },
+            {
+              "b": 3,
+              "permutationen": 6,
+              "charaktersumme": 0
+            },
+            {
+              "b": 4,
+              "permutationen": 24,
+              "charaktersumme": 0
+            },
+            {
+              "b": 5,
+              "permutationen": 120,
+              "charaktersumme": 0
+            },
+            {
+              "b": 6,
+              "permutationen": 720,
+              "charaktersumme": 0
+            },
+            {
+              "b": 7,
+              "permutationen": 5040,
+              "charaktersumme": 0
+            },
+            {
+              "b": 8,
+              "permutationen": 40320,
+              "charaktersumme": 0
+            }
+          ],
+          "permutationen_insgesamt": 46233,
+          "signiertes_ziel_b4_dimension": 1
+        }
+      }
+    }
+  }
+}

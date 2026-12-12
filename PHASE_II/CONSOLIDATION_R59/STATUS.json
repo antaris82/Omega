@@ -1,0 +1,40 @@
+{
+  "schema": "cnna.r59.documentation.v1",
+  "basis": "R58",
+  "basis_sha256": "65a6a9685de68c7a230f9b203cb2579668514b07eb21b0ff476cd2f9bf4545d4",
+  "host_logs_expected_sha256": "85898e50915258d02933e72026fc55f689cb728817a72d8c44766ca0f03c4ba4",
+  "host_logs_verified_in_current_session": false,
+  "r58_host_status": "HOST_CONFIRMED_FROM_HANDOFF",
+  "r59_environment_export": "BLOCKED_NO_LEAN_NO_OLEANS",
+  "r59_binder_dag": "BLOCKED_NO_LEAN_NO_OLEANS",
+  "r59_fadenkarte": "BLOCKED_MISSING_OLEANS",
+  "historical_rev38_satzindex": "UNCHANGED_HISTORICAL",
+  "editorial_review": "NOT_READY",
+  "math_source_changes": 0,
+  "refusal_of_unproved_inferences": [
+    "No unrestricted Haar Hilbert completeness",
+    "No primitive Omega cycles from effective DtN matrix",
+    "No L-functions from G690 counts",
+    "No globalizing L2C/FD/HE"
+  ],
+  "open_obligations": [
+    "R58-02: actual 1521-module environment",
+    "R58-03: effective 3-child triangle",
+    "R58-04: unconditional completeness",
+    "R58-05: Haar inner product/Cauchy bridge",
+    "R58-06: general Omega/FTree equivalence"
+  ],
+  "review_counts": {
+    "threads": 70,
+    "subthreads": 61,
+    "memberships_historical": 1481,
+    "editorially_approved_endgoals": 0
+  },
+  "r59_static_clean": "PASS_2163_BEFORE_EVIDENCE_LOG_PACKAGING",
+  "r59_knowledge_projection": "PASS_DETERMINISTIC_NOT_READY",
+  "r59_rev44_regressions": "PASS",
+  "r59_fadenkarte_synthetic": "PASS_ONLY_SYNTHETIC",
+  "r59_fadenkarte_rev41_fail_closed": "PASS",
+  "r59_source_review_entries": 11,
+  "environment_raw_export_files": 0
+}

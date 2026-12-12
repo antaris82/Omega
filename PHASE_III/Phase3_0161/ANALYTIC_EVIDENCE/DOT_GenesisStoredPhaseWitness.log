@@ -1,0 +1,4 @@
+'LocalStar.Rootless.ff_stored_converted_cut_pair' depends on axioms: [propext, Quot.sound]
+'LocalStar.Rootless.ff_stored_phase_own_read' depends on axioms: [propext, Quot.sound]
+'LocalStar.Rootless.ff_stored_phase_cross_read' depends on axioms: [propext, Quot.sound]
+'LocalStar.Rootless.ff_stored_phase_named_reads' depends on axioms: [propext, Quot.sound]

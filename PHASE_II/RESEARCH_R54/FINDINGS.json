@@ -1,0 +1,111 @@
+{
+  "schema": "cnna.r54.findings.v1",
+  "items": [
+    {
+      "id": "R54-CH-01",
+      "group": "pinned_complete_of_choice",
+      "kind": "partial_convergence",
+      "precise_claim": "Extern hostchecked theorem: TreeR.ChoiceNN implies strong completeness of OmegaPinnedRealEnergyCarrier p. No claim for the named Haar quotient.",
+      "scope_limits": "ChoiceNN is an additional noncanonical global principle. The different named Haar quotient completion is not proved complete.",
+      "threads": [
+        "T01",
+        "T66"
+      ],
+      "relevant_declarations": [
+        "TreeR.ChoiceNN",
+        "LocalStar.Rootless.r54_edgeApproxData_of_choice",
+        "LocalStar.Rootless.r54_global_pinned_complete_of_choice"
+      ],
+      "source": "PHASE_II/RESEARCH_R54/STAGED/R54PinnedCompletionOfChoice.lean",
+      "source_sha256": "c359980268ad5c79201af73a0456edd61510300b89f89e76fb6041560c8c1756",
+      "kernel_status": "HOST_KERNEL_CONFIRMED_CONCRETE_ChoiceNN_IMPLIES_PINNED_COMPLETENESS",
+      "editorial_approved": false,
+      "publication_status": "research_in_progress"
+    },
+    {
+      "id": "R54-GR-01",
+      "group": "generated_clifford_group_cover",
+      "kind": "partial_convergence",
+      "precise_claim": "Actual generated-power quotient groups; multiplicative surjective cover with multiplicative section; two distinct kernel elements [1] and [u^5].",
+      "scope_limits": "Exact generated Clifford power subgroups only; no full orthogonal Spin covering. C10/C5 abstract-order identification is supplementary.",
+      "threads": [
+        "T16",
+        "T39"
+      ],
+      "relevant_declarations": [
+        "LocalStar.Cliff.r54CliffordGeneratedGroup",
+        "LocalStar.Cliff.r54GeneratedCover_mul",
+        "LocalStar.Cliff.r54GeneratedCoverSection_mul",
+        "LocalStar.Cliff.r54GeneratedCoverSection_right_inverse"
+      ],
+      "source": "PHASE_II/RESEARCH_R54/STAGED/R54CliffordGeneratedMonoid.lean",
+      "source_sha256": "e911e4a959e22f366c0fe1db3867f273bc8dc79cfe2117b5c10fa0ab91ea1657",
+      "kernel_status": "R54C_HOST_KERNEL_CONFIRMED_COVER_GROUP_KERNEL_TWO_ELEMENTS",
+      "editorial_approved": false,
+      "publication_status": "research_in_progress"
+    },
+    {
+      "id": "R54-HR-01",
+      "group": "marked_coxeter_order",
+      "kind": "partial_convergence",
+      "precise_claim": "For any given FiveEdgeMark, the hostchecked global Haar operator T has T^5=identity and is a paired isometry, intertwines marked shell Coxeter; the new candidate adds explicit nontrivial witness and exact order five.",
+      "scope_limits": "The marking M is explicit data; no canonical naturality, physical spin, time flow, or rooted tree automorphism follows.",
+      "threads": [
+        "T39",
+        "T41"
+      ],
+      "relevant_declarations": [
+        "LocalStar.Rootless.R53.ambientSignedCycle_fifth",
+        "LocalStar.Rootless.R53.ambientSignedCycle_isometry",
+        "LocalStar.Rootless.R53.ambient_markedShellChart",
+        "LocalStar.Rootless.R53.r54_ambient_nontrivial"
+      ],
+      "source": "PHASE_II/RESEARCH_R54/STAGED/R54MarkedCoxeterNontrivial.lean",
+      "source_sha256": "7ea701d4e0653d8037e3480fd83940740df988007d1096274a4d3a1c81f915e0",
+      "kernel_status": "HOST_KERNEL_CONFIRMED_MARKED_NONTRIVIAL",
+      "editorial_approved": false,
+      "publication_status": "research_in_progress"
+    },
+    {
+      "id": "R54-HR-02",
+      "group": "marked_coxeter_complete",
+      "kind": "convergence",
+      "precise_claim": "The R53C concrete marked Haar lift T is globally defined, T^5=id, isometric for the energy pair, and intertwines the local shell Coxeter transformation for every given five-edge mark.",
+      "scope_limits": "Cannot remove the five-edge marking without a genuine naturality theorem or explicit canonical construction.",
+      "threads": [
+        "T39",
+        "T41"
+      ],
+      "relevant_declarations": [
+        "LocalStar.Rootless.R53.ambientSignedCycle_fifth",
+        "LocalStar.Rootless.R53.ambientSignedCycle_isometry",
+        "LocalStar.Rootless.R53.ambient_markedShellChart"
+      ],
+      "source": "PHASE_II/RESEARCH_R54/R53C_FiveEdgeOperatorLaws_HOST_ORIGINAL.lean",
+      "source_sha256": "6c64d0ed774c12269aee4b19513d82d6766c20937db862c22fc7f6133a6bc36b",
+      "kernel_status": "HOST_KERNEL_AND_R54_INTEGRATION_CONFIRMED",
+      "editorial_approved": false,
+      "publication_status": "research_in_progress"
+    },
+    {
+      "id": "R54-CO-02",
+      "group": "named_haar_completeness",
+      "kind": "obstruction",
+      "precise_claim": "The existing Choicenn-to-pinned-completeness candidate does not establish sequential completeness of OmegaHaarNamedEnergyCompletion, whose elements are quotients of named stage-data and require common representatives.",
+      "scope_limits": "This is a known missing bridge, not a proof of logical nonderivability. No canonical global selection or LPO is assumed.",
+      "threads": [
+        "T01",
+        "T66"
+      ],
+      "relevant_declarations": [
+        "LocalStar.Rootless.r26HaarRepresentable",
+        "LocalStar.Rootless.r28AllHaarRepresentable_implies_lpo"
+      ],
+      "source": "PHASE_II/RESEARCH_R54/STAGED/R54PinnedCompletionOfChoice.lean",
+      "source_sha256": "c359980268ad5c79201af73a0456edd61510300b89f89e76fb6041560c8c1756",
+      "kernel_status": "RESEARCH_GAP",
+      "editorial_approved": false,
+      "publication_status": "research_in_progress"
+    }
+  ]
+}

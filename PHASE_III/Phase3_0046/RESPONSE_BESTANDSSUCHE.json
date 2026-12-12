@@ -1,0 +1,2151 @@
+{
+  "method": "All Lean archive members; lexical declaration names; registry theorem index and thread headings. Not semantic completeness. Patched 0045 source separately validated.",
+  "input_archive_sha256": "d713ffab49720bbea8517ff470e274391923ac636099026f034077e895ccec51",
+  "lean_sources_scanned": 1909,
+  "matches": [
+    {
+      "path": "GlobalOmega/FreeResponse/Rootless_Global/G155ResponseScaling.lean",
+      "sha256_input": "076e2152f7e12b211524899cfcfd8d5575a3ed84af5e0317f0368e7aaf14f5ff",
+      "declarations": [
+        {
+          "line": 70,
+          "name": "omegaIndependentDiagonalBoost_nonconstant"
+        }
+      ]
+    },
+    {
+      "path": "GlobalOmega/FreeResponse/Rootless_Global/G205RelativeDualBoostObstruction.lean",
+      "sha256_input": "f7ece8ba55a2ad985b6d9b142e72b03f3998dfae3cd5ba31e46420263c8c1c1a",
+      "declarations": [
+        {
+          "line": 49,
+          "name": "omegaRelativeResponseFunctional_inverse_boost_graph_iff"
+        }
+      ]
+    },
+    {
+      "path": "Interdisciplinary/B11_B12/LocalStar/ResponseGenesisActualCliffordCoordinates.lean",
+      "sha256_input": "ddfde26d04044db83c6b3f74798e634b0133d0001e077e127d8bd49c5b85beb9",
+      "declarations": [
+        {
+          "line": 74,
+          "name": "b22e_cliff_boost"
+        }
+      ]
+    },
+    {
+      "path": "Interdisciplinary/B11_B12/LocalStar/ResponseGenesisLorentzBivector.lean",
+      "sha256_input": "9b9f9d40d6aa275f191c5615fabc516d7240fb8cfdf1fdded2fc7b8daa02ee67",
+      "declarations": [
+        {
+          "line": 12,
+          "name": "b21LorentzD1"
+        },
+        {
+          "line": 14,
+          "name": "b21LorentzD2"
+        },
+        {
+          "line": 15,
+          "name": "b21LorentzD3"
+        },
+        {
+          "line": 16,
+          "name": "b21LorentzD4"
+        },
+        {
+          "line": 17,
+          "name": "b21LorentzBivAction"
+        },
+        {
+          "line": 20,
+          "name": "b21_lorentz_biv_skew"
+        },
+        {
+          "line": 25,
+          "name": "b21_lorentz_biv_bijective"
+        },
+        {
+          "line": 38,
+          "name": "b21_lorentz_biv_bracket"
+        }
+      ]
+    },
+    {
+      "path": "Interdisciplinary/B11_B12/LocalStar/ResponseGenesisLorentzCliffordVolume.lean",
+      "sha256_input": "77781147dc5d0c3f3bfcca6923bb70e8e72845d288c12ebc9f050311393e2aad",
+      "declarations": [
+        {
+          "line": 14,
+          "name": "b21LorentzCliff"
+        },
+        {
+          "line": 17,
+          "name": "b21LorentzTop"
+        },
+        {
+          "line": 44,
+          "name": "b21_lorentz_top_scalar"
+        },
+        {
+          "line": 55,
+          "name": "b21_lorentz_top_sq"
+        }
+      ]
+    },
+    {
+      "path": "Interdisciplinary/B11_B12/LocalStar/ResponseGenesisShellLorentzBridge.lean",
+      "sha256_input": "e28bf8955e0828c7c522245927fc20951229df318b599c59650388a3e77b8f52",
+      "declarations": [
+        {
+          "line": 52,
+          "name": "b21_shell_lorentz_bridge"
+        }
+      ]
+    },
+    {
+      "path": "Interdisciplinary/B11_B12/LocalStar/ResponseGenesisZornSignComparison.lean",
+      "sha256_input": "aa375efdbb1b109612fb4b34f6530ac0a4baa7072b959fbf3e5288656e18563d",
+      "declarations": [
+        {
+          "line": 36,
+          "name": "b21ZornLorentzPlus"
+        },
+        {
+          "line": 39,
+          "name": "b21ZornLorentzMinus"
+        },
+        {
+          "line": 42,
+          "name": "b21LorentzQuadratic"
+        }
+      ]
+    },
+    {
+      "path": "Interdisciplinary/B11_B12/LocalStar/ResponseLorentzB13GenesisHistoryZorn.lean",
+      "sha256_input": "0ea4502b100b3dece2688af9b9d8a8563f0cf594679d63f5891a374ecdf00595",
+      "declarations": [
+        {
+          "line": 45,
+          "name": "b20_first_complex_eq_histJ"
+        },
+        {
+          "line": 68,
+          "name": "b20_canonical_history_lorentz"
+        }
+      ]
+    },
+    {
+      "path": "Interdisciplinary/B11_B12/LocalStar/ResponseLorentzB13GenesisLorentz.lean",
+      "sha256_input": "5eeef655484637da4690a308bf330003e1bf1d0a035258f4b1dc10a603b18aee",
+      "declarations": [
+        {
+          "line": 64,
+          "name": "b17_last_transition_lorentz_entry"
+        },
+        {
+          "line": 86,
+          "name": "b17_last_transition_lorentz"
+        }
+      ]
+    },
+    {
+      "path": "Interfaces/LocalGlobalBridge/ConsolidatedR76/ProjectiveImage.lean",
+      "sha256_input": "8fb1d5ad84d1d60a5c3563308f6ee5c78c5d5b6e4f781b73912d1d9b2bfb8d79",
+      "declarations": [
+        {
+          "line": 56,
+          "name": "r75D_globalToProjective"
+        },
+        {
+          "line": 61,
+          "name": "r75D_globalToProjective_injective"
+        }
+      ]
+    },
+    {
+      "path": "Interfaces/LocalGlobalBridge/ConsolidatedRun2/B04MarkedHolonomy.lean",
+      "sha256_input": "d0ca2e818e04687c27f774e1404a7d541850c5852ee05deb1569611d1a2863d6",
+      "declarations": [
+        {
+          "line": 7,
+          "name": "run2B04_every_marking_has_moving_holonomy"
+        }
+      ]
+    },
+    {
+      "path": "Interfaces/LocalGlobalBridge/Rootless_Global/G0j60SchurChainCompletionIdentification.lean",
+      "sha256_input": "9266d9ed91b8d8a95139ac7a22e88224da4e9257fb5dc3a5eec8a22911e6794b",
+      "declarations": [
+        {
+          "line": 66,
+          "name": "omegaChain_trackedLimit_eq_pathIntegral"
+        },
+        {
+          "line": 119,
+          "name": "omegaChain_genericLimit_eq_pathIntegral"
+        }
+      ]
+    },
+    {
+      "path": "Interfaces/LocalGlobalBridge/Rootless_Global/G125PassiveHistoryLocalObstruction.lean",
+      "sha256_input": "5f5411355a48e119ba50237ad3f39a14b7d14fdc274c1afabc135f15278e282b",
+      "declarations": [
+        {
+          "line": 8,
+          "name": "omegaPassiveDiamond_not_localHistJ_factor"
+        }
+      ]
+    },
+    {
+      "path": "Interfaces/LocalGlobalBridge/Rootless_Global/G132ActiveHistoryNoFinalOrientation.lean",
+      "sha256_input": "22ed0791150dcde2ca0b1eb83d8e36f627008edf732d3c556402c241c14b8b99",
+      "declarations": [
+        {
+          "line": 8,
+          "name": "omegaActiveHistory_not_localHistJ_factor"
+        }
+      ]
+    },
+    {
+      "path": "Interfaces/LocalGlobalBridge/Rootless_Global/G187SolverCompletionBridge.lean",
+      "sha256_input": "32365857d555850129dcc15b9587df1cfdbb29fd2351672975f72b9a8124c5c7",
+      "declarations": [
+        {
+          "line": 60,
+          "name": "omegaSolvedTerminalTrackedLimit_eq_pathIntegral"
+        }
+      ]
+    },
+    {
+      "path": "Interfaces/LocalGlobalBridge/Rootless_Global/G204HistoryDtNOrderObstruction.lean",
+      "sha256_input": "c9f3bd470948dded4b81a4f94ce5d910027e5c29f0f58a6e93d4c766e24fbb49",
+      "declarations": [
+        {
+          "line": 63,
+          "name": "omegaActiveHistory_not_DtN_histJ_factor"
+        },
+        {
+          "line": 81,
+          "name": "omegaActiveHistory_not_response_energy_DtN_histJ_factor"
+        }
+      ]
+    },
+    {
+      "path": "Interfaces/LocalGlobalBridge/Rootless_Global/G232FiniteEdgeIntegral.lean",
+      "sha256_input": "0ea1e66d1dad78f10e30c2a6d3c7c61269d200030a8618a60b236880fbdec9fa",
+      "declarations": [
+        {
+          "line": 27,
+          "name": "omegaFiniteEdgeIntegral"
+        },
+        {
+          "line": 34,
+          "name": "omegaFiniteEdgeIntegral_anchor"
+        },
+        {
+          "line": 47,
+          "name": "omegaFiniteEdgeIntegral_drop_inside"
+        },
+        {
+          "line": 62,
+          "name": "omegaFiniteEdgeIntegral_drop_outside"
+        },
+        {
+          "line": 74,
+          "name": "omegaFiniteEdgeIntegral_drops"
+        },
+        {
+          "line": 87,
+          "name": "omegaFiniteEdgeIntegral_unique"
+        },
+        {
+          "line": 101,
+          "name": "omegaFiniteEdgeIntegral_energy"
+        },
+        {
+          "line": 113,
+          "name": "omegaFiniteEdgeIntegral_energyBound"
+        },
+        {
+          "line": 131,
+          "name": "omegaFiniteEdgeIntegral_freeResponse"
+        },
+        {
+          "line": 140,
+          "name": "omegaFiniteEdgeIntegral_support_independent"
+        },
+        {
+          "line": 153,
+          "name": "omegaFiniteEdgeIntegral_linear"
+        },
+        {
+          "line": 174,
+          "name": "omegaFiniteEdgeIntegral_exactEnergy"
+        }
+      ]
+    },
+    {
+      "path": "Interfaces/LocalGlobalBridge/Rootless_Global/G241FiniteEdgeIntegralGaugeTransport.lean",
+      "sha256_input": "6c2b5aed5f213c5f0fde227598f396bb58d46122c44d627d6c3724cde6337393",
+      "declarations": [
+        {
+          "line": 9,
+          "name": "omegaFiniteEdgeIntegral_change_anchor"
+        },
+        {
+          "line": 32,
+          "name": "omegaFiniteEdgeIntegral_change_anchor_point"
+        },
+        {
+          "line": 42,
+          "name": "omegaFiniteEdgeIntegral_energy_anchor_independent"
+        }
+      ]
+    },
+    {
+      "path": "Interfaces/LocalGlobalBridge/Rootless_Global/G308CylinderRefinement.lean",
+      "sha256_input": "561a40e8811e2d385dc0363c5adb8933d11a8abd0df6ff8dcb6a2269f1fa2930",
+      "declarations": [
+        {
+          "line": 7,
+          "name": "OmegaProjectiveCylinderCurrent"
+        },
+        {
+          "line": 10,
+          "name": "omegaProjectiveCylinderCurrent_descendants"
+        },
+        {
+          "line": 41,
+          "name": "omegaProjectiveCylinderCurrent_refinement"
+        },
+        {
+          "line": 64,
+          "name": "omegaBalancedCylinderCharge_projective"
+        }
+      ]
+    },
+    {
+      "path": "Interfaces/LocalGlobalBridge/Rootless_Global/G324FiniteRealEdgeIntegration.lean",
+      "sha256_input": "f54c7112c233c382c89c89f7f7769c755f76cb89ba4433e3701578542c7b4122",
+      "declarations": [
+        {
+          "line": 21,
+          "name": "omegaFiniteRealEdgeIntegral"
+        },
+        {
+          "line": 29,
+          "name": "omegaFiniteRealEdgeIntegral_outside"
+        },
+        {
+          "line": 47,
+          "name": "omegaFiniteRealEdgeIntegral_on"
+        }
+      ]
+    },
+    {
+      "path": "Interfaces/LocalGlobalBridge/Rootless_Global/G325FiniteRealEdgeSurjectivity.lean",
+      "sha256_input": "3adc085d728c032a2403ac61802aa664527874b3dbccb8c46a911aca88a8c7a8",
+      "declarations": [
+        {
+          "line": 17,
+          "name": "omegaFiniteRealEdgeIntegral_span"
+        },
+        {
+          "line": 27,
+          "name": "omegaFiniteRealEdgeIntegral_tracked"
+        },
+        {
+          "line": 65,
+          "name": "omegaFiniteRealEdgeIntegral_energy_isLUB"
+        },
+        {
+          "line": 73,
+          "name": "omegaFiniteRealEdgeIntegral_energy_exact"
+        }
+      ]
+    },
+    {
+      "path": "Interfaces/LocalGlobalBridge/Rootless_Global/G355ProjectiveDtNCylinderCurrent.lean",
+      "sha256_input": "34605eb7ca3e609b741bdd1f415ae4f297bc7faf140804eae4741832441be7f9",
+      "declarations": [
+        {
+          "line": 15,
+          "name": "omegaSectorLimitCylinderCharge_projective"
+        }
+      ]
+    },
+    {
+      "path": "Interfaces/LocalGlobalBridge/Rootless_Global/G359ProjectiveCylinderPairing.lean",
+      "sha256_input": "3a0d96efc95a4630414e7b598e3ea36b51aaed8cbd1545feb5e3832af184c966",
+      "declarations": [
+        {
+          "line": 32,
+          "name": "omegaProjectiveCylinder_pairing_uniform"
+        },
+        {
+          "line": 46,
+          "name": "omegaProjectiveCylinder_pairing_refinement"
+        }
+      ]
+    },
+    {
+      "path": "Interfaces/LocalGlobalBridge/Rootless_Global/G411NamedEdgeLifting.lean",
+      "sha256_input": "11ab9427999e4b5980e2e85dcd083cf38a9e840ae6171306b326d661d0055e9b",
+      "declarations": [
+        {
+          "line": 19,
+          "name": "omegaRationalEdgeIntegral"
+        },
+        {
+          "line": 23,
+          "name": "omegaRationalEdgeIntegral_on"
+        },
+        {
+          "line": 33,
+          "name": "omegaRationalEdgeIntegral_outside"
+        },
+        {
+          "line": 41,
+          "name": "omegaRationalEdgeIntegral_bounded"
+        },
+        {
+          "line": 46,
+          "name": "omegaFiniteEdgeIntegral_error_bound"
+        }
+      ]
+    },
+    {
+      "path": "Interfaces/LocalGlobalBridge/Rootless_Global/G579HistoricalCliffordRelations.lean",
+      "sha256_input": "2b14c099353744897791b9e5d95803f1f16708711bbdbead76f994648210c682",
+      "declarations": [
+        {
+          "line": 81,
+          "name": "r160Local_mixed_lorentz_not_longLie"
+        }
+      ]
+    },
+    {
+      "path": "Interfaces/LocalGlobalBridge/Rootless_Global/G581HaarReflectionTwistedPair.lean",
+      "sha256_input": "8aeb40e96ccc3b93fcc4e3af33643ca465a74ef61596ee5ffafa839a4abf5cbc",
+      "declarations": [
+        {
+          "line": 10,
+          "name": "r161TwistedPair"
+        },
+        {
+          "line": 18,
+          "name": "r161TwistedPair_comm"
+        },
+        {
+          "line": 24,
+          "name": "r161TwistedPair_add_right"
+        },
+        {
+          "line": 34,
+          "name": "r161TwistedPair_scale_right"
+        },
+        {
+          "line": 41,
+          "name": "r161TwistedPair_nondegenerate"
+        },
+        {
+          "line": 53,
+          "name": "r161TwistedPair_image"
+        },
+        {
+          "line": 60,
+          "name": "r161TwistedPair_kernel"
+        },
+        {
+          "line": 67,
+          "name": "r161TwistedPair_commutator_selfAdjoint"
+        },
+        {
+          "line": 75,
+          "name": "r161Mixed_twistedSkew"
+        }
+      ]
+    },
+    {
+      "path": "Interfaces/LocalGlobalBridge/Rootless_Global/G584TwistedSkewLieClosure.lean",
+      "sha256_input": "abb7ee521d2bfe68a2b5a7b0572dd1b2f552d251bcea44d93a7854d59f7db427",
+      "declarations": [
+        {
+          "line": 9,
+          "name": "r162TwistedPair_diagonal_decompose"
+        },
+        {
+          "line": 23,
+          "name": "r162TwistedPair_ext"
+        },
+        {
+          "line": 33,
+          "name": "r162TwistedPair_neg_right"
+        },
+        {
+          "line": 40,
+          "name": "r162TwistedPair_difference_right"
+        },
+        {
+          "line": 47,
+          "name": "r162TwistedPair_difference_left"
+        },
+        {
+          "line": 54,
+          "name": "R162TwistedSkew"
+        },
+        {
+          "line": 58,
+          "name": "r162TwistedSkew_pair_right"
+        },
+        {
+          "line": 64,
+          "name": "r162TwistedSkew_additive"
+        },
+        {
+          "line": 74,
+          "name": "r162TwistedSkew_scale"
+        },
+        {
+          "line": 84,
+          "name": "r162TwistedSkew_difference"
+        },
+        {
+          "line": 94,
+          "name": "r162TwistedSkew_bracket"
+        },
+        {
+          "line": 104,
+          "name": "r162TwistedSkew_linearCombination"
+        },
+        {
+          "line": 149,
+          "name": "r162TwistedSkew_mixed"
+        },
+        {
+          "line": 152,
+          "name": "r162TwistedSkew_mixed_bracket"
+        }
+      ]
+    },
+    {
+      "path": "Interfaces/LocalGlobalBridge/Rootless_Global/G636HaarBasedMarkingHolonomy.lean",
+      "sha256_input": "f06dcda25f6aec6dec2ac5bc7a7ee5d57ebab19ff853984eb8d4486b8485d77c",
+      "declarations": [
+        {
+          "line": 26,
+          "name": "r173Holonomy"
+        },
+        {
+          "line": 31,
+          "name": "r173Holonomy_id"
+        },
+        {
+          "line": 35,
+          "name": "r173Holonomy_member"
+        },
+        {
+          "line": 43,
+          "name": "r173Holonomy_pair"
+        },
+        {
+          "line": 52,
+          "name": "r173Holonomy_comp"
+        },
+        {
+          "line": 63,
+          "name": "r173Holonomy_inverse"
+        },
+        {
+          "line": 75,
+          "name": "r173Holonomy_congr"
+        },
+        {
+          "line": 82,
+          "name": "r173MarkedRectangle_holonomy_exists"
+        }
+      ]
+    },
+    {
+      "path": "Interfaces/LocalGlobalBridge/Rootless_Global/G638HaarMarkingOrientation.lean",
+      "sha256_input": "62b904d34352b2c0ca74109488df3b5ee592639f1c193fe5e10867f60970b552",
+      "declarations": [
+        {
+          "line": 186,
+          "name": "r173Holonomy_orientation"
+        }
+      ]
+    },
+    {
+      "path": "Interfaces/LocalGlobalBridge/Rootless_Global/G643HaarRotationFrameCovariance.lean",
+      "sha256_input": "92ae08b7ffa43eb37de805b2154bd31a9e81e653fa9b15ede4645b6e77211ba6",
+      "declarations": [
+        {
+          "line": 31,
+          "name": "r174Holonomy_positiveFrame_rotation"
+        }
+      ]
+    },
+    {
+      "path": "Interfaces/LocalGlobalBridge/Rootless_Global/G654HaarTwistedSkewComparison.lean",
+      "sha256_input": "7c2d39bf39e167a1117200435a7024a074a19df5af4b7d274c149710b649d3cb",
+      "declarations": [
+        {
+          "line": 9,
+          "name": "r176TwistedPair"
+        },
+        {
+          "line": 12,
+          "name": "r176TwistedSkew"
+        },
+        {
+          "line": 15,
+          "name": "r176TwistedSkew_iff_commute"
+        }
+      ]
+    },
+    {
+      "path": "Interfaces/LocalGlobalBridge/Rootless_Global/G656HaarMarkedHolonomyFrame.lean",
+      "sha256_input": "c8e748df813e3da0878a8d93d10030e363a7075bda331ff96e1c1b23ce80b3c5",
+      "declarations": [
+        {
+          "line": 91,
+          "name": "r176Marked_holonomy_rotation"
+        }
+      ]
+    },
+    {
+      "path": "Interfaces/LocalGlobalBridge/Rootless_Global/G660HaarSignedLieGeneration.lean",
+      "sha256_input": "84cbb4ea427a177b4a3d72a580c92b252e6c00a32c7dd22750159ed7b8f4ac30",
+      "declarations": [
+        {
+          "line": 9,
+          "name": "r177LorentzSigns"
+        },
+        {
+          "line": 12,
+          "name": "r177LorentzPESigns"
+        }
+      ]
+    },
+    {
+      "path": "Interfaces/LocalGlobalBridge/Rootless_Global/G661HaarLorentzLieGeneration.lean",
+      "sha256_input": "6c0da3e95efe96cae87262ada4bef329dacb82a8dc1cf5b9fab6decb4306c148",
+      "declarations": [
+        {
+          "line": 9,
+          "name": "r177Lorentz_mixed_cert"
+        },
+        {
+          "line": 13,
+          "name": "r177Lorentz_mixed"
+        },
+        {
+          "line": 27,
+          "name": "r177Lorentz_MinusExtract_cert"
+        },
+        {
+          "line": 31,
+          "name": "r177Lorentz_MinusExtract"
+        },
+        {
+          "line": 36,
+          "name": "r177Lorentz_PlusExtract_cert"
+        },
+        {
+          "line": 40,
+          "name": "r177Lorentz_PlusExtract"
+        },
+        {
+          "line": 45,
+          "name": "r177Lorentz_mixedProduct_cert"
+        },
+        {
+          "line": 49,
+          "name": "r177Lorentz_mixedProduct"
+        },
+        {
+          "line": 53,
+          "name": "r177Lorentz_sumAxes_cert"
+        },
+        {
+          "line": 57,
+          "name": "r177Lorentz_sumAxes"
+        },
+        {
+          "line": 62,
+          "name": "r177Lorentz_E23_cert"
+        },
+        {
+          "line": 66,
+          "name": "r177Lorentz_E23"
+        },
+        {
+          "line": 71,
+          "name": "r177Lorentz_E14_cert"
+        },
+        {
+          "line": 75,
+          "name": "r177Lorentz_E14"
+        },
+        {
+          "line": 80,
+          "name": "r177Lorentz_E24_cert"
+        },
+        {
+          "line": 84,
+          "name": "r177Lorentz_E24"
+        },
+        {
+          "line": 89,
+          "name": "r177Lorentz_mixedInverses"
+        },
+        {
+          "line": 111,
+          "name": "r177Lorentz_sixGenerators"
+        },
+        {
+          "line": 156,
+          "name": "r177Lorentz_rotatedDet_cert"
+        },
+        {
+          "line": 160,
+          "name": "r177Lorentz_rotatedDet"
+        },
+        {
+          "line": 164,
+          "name": "r177Lorentz_rotatedDet_positive"
+        },
+        {
+          "line": 171,
+          "name": "r177Lorentz_signFirst_cert"
+        },
+        {
+          "line": 175,
+          "name": "r177Lorentz_signFirst"
+        },
+        {
+          "line": 180,
+          "name": "r177Lorentz_signSecond_cert"
+        },
+        {
+          "line": 184,
+          "name": "r177Lorentz_signSecond"
+        },
+        {
+          "line": 189,
+          "name": "r177Lorentz_twistedPair_generates"
+        }
+      ]
+    },
+    {
+      "path": "Interfaces/LocalGlobalBridge/Rootless_Global/G662HaarSplitLieGeneration.lean",
+      "sha256_input": "cd73ad10e173070561604e74c480a19d0a842f10f0d9f78b2821498b5b399f9e",
+      "declarations": [
+        {
+          "line": 236,
+          "name": "r177Split_twistedPair_classification"
+        }
+      ]
+    },
+    {
+      "path": "Interfaces/LocalGlobalBridge/Rootless_Global/G663HaarSignedFrameReflection.lean",
+      "sha256_input": "5e6028a7c17d269ed8a1d23ed9172c3001a07f2f60d648dcdcfe9f0fe7b4ca7d",
+      "declarations": [
+        {
+          "line": 47,
+          "name": "r177Lorentz_frame_diagonal"
+        },
+        {
+          "line": 77,
+          "name": "r177Lorentz_action_eq"
+        }
+      ]
+    },
+    {
+      "path": "Interfaces/LocalGlobalBridge/Rootless_Global/G665HaarLorentzFrameAdaptation.lean",
+      "sha256_input": "41d866e64b7ebf2cd66a10fccdf85fb214ef5d751fe4b9452b38305253243944",
+      "declarations": [
+        {
+          "line": 103,
+          "name": "r177Lorentz_adapted_frame_classification"
+        }
+      ]
+    },
+    {
+      "path": "Interfaces/LocalGlobalBridge/Rootless_Global/G666HaarMarkedLorentzLieClassification.lean",
+      "sha256_input": "6a0427616d871b9e0fdd236585d9cc3b450980228db1b065127b3b380581e34b",
+      "declarations": [
+        {
+          "line": 111,
+          "name": "r177MarkedLeftLorentz_classification"
+        }
+      ]
+    },
+    {
+      "path": "Interfaces/LocalGlobalBridge/Rootless_Global/G678HaarDegenerateFormLie.lean",
+      "sha256_input": "7810dea5e0a1a1a188e374010b46eb7832fa3df9e204ab1aeefada4687171319",
+      "declarations": [
+        {
+          "line": 34,
+          "name": "r180TwistedSkew_bracket"
+        }
+      ]
+    },
+    {
+      "path": "Interfaces/LocalGlobalBridge/Rootless_Global/G689HaarHolonomyEndpoint.lean",
+      "sha256_input": "3d5f0064bd02670d7294b01b7f12e94cb00d8042402826dac15ae128683b646c",
+      "declarations": [
+        {
+          "line": 10,
+          "name": "r181Holonomy_inverse_adjoint"
+        },
+        {
+          "line": 24,
+          "name": "r181Holonomy_not_unique_endpoint"
+        }
+      ]
+    },
+    {
+      "path": "LocalStars/Algebra/LocalStar/QuaternionLie.lean",
+      "sha256_input": "8a3bc96f83afc004c421898f617d6128b23d9c71da024fa766fc7ea1b9d3393f",
+      "declarations": [
+        {
+          "line": 789,
+          "name": "histJ_ttT_mem_adQ"
+        }
+      ]
+    },
+    {
+      "path": "LocalStars/Algebra/LocalStar/ResponseFullLieTransport.lean",
+      "sha256_input": "9ebf2416cf57e2636a437e55470f358f5b61252c8bac9488a035419563a47a15",
+      "declarations": [
+        {
+          "line": 449,
+          "name": "histJ_starComm"
+        }
+      ]
+    },
+    {
+      "path": "LocalStars/Algebra/LocalStar/ResponseLorentzB13Core.lean",
+      "sha256_input": "a5aa950b5da8ce63d6bb64aeaafa68edaa20f77df1cc475f54a414ba787fa320",
+      "declarations": [
+        {
+          "line": 74,
+          "name": "b13_boost_J_anticomm"
+        },
+        {
+          "line": 81,
+          "name": "b13_boost_comm_skew"
+        }
+      ]
+    },
+    {
+      "path": "LocalStars/Algebra/LocalStar/ResponseLorentzB13MetricPair.lean",
+      "sha256_input": "397c44d8cbce0e9cb3dce3d64bd866a1655089a5d4cb9b7322aeeafd155533ea",
+      "declarations": [
+        {
+          "line": 14,
+          "name": "b13mGram"
+        }
+      ]
+    },
+    {
+      "path": "LocalStars/Algebra/LocalStar/ZornSkewAction.lean",
+      "sha256_input": "af8c4711bfb9752ae2abbe41864e7d7680321dde3a8c3794b12097f1a387db0a",
+      "declarations": [
+        {
+          "line": 251,
+          "name": "histJ_skew"
+        }
+      ]
+    },
+    {
+      "path": "LocalStars/Completions/LocalStar/LimitDuality.lean",
+      "sha256_input": "7a70ac7b05e7196b1acbae022a05a8bb8a86d969c61638212144bf3214b61c5c",
+      "declarations": [
+        {
+          "line": 110,
+          "name": "klim_dual_inverse_projective"
+        }
+      ]
+    },
+    {
+      "path": "LocalStars/Core/LocalStar/RealTopologyBridge.lean",
+      "sha256_input": "c2e960b89a52561ab3e10dd12fc30f05724b57870a47e3a38056e373f55114ce",
+      "declarations": [
+        {
+          "line": 241,
+          "name": "intervalsConnected_iff_origin"
+        }
+      ]
+    },
+    {
+      "path": "LocalStars/Green/LocalStar/GreenExamples.lean",
+      "sha256_input": "2fe8178be761aef5abdd3bc893c66a43e1aa22e7cd05769756b8aab7980180df",
+      "declarations": [
+        {
+          "line": 98,
+          "name": "two_projective_regression"
+        }
+      ]
+    },
+    {
+      "path": "LocalStars/Green/LocalStar/GreenProjective.lean",
+      "sha256_input": "397a43a90dc0bdfd4a0b8fe2da84fdc2607042746f824e9febe30d9e8fc69aca",
+      "declarations": [
+        {
+          "line": 131,
+          "name": "Ginv_projective"
+        }
+      ]
+    },
+    {
+      "path": "LocalStars/History/LocalStar/HistoryDuality.lean",
+      "sha256_input": "4c1cdfac9832d595407d4a8b4e3da0b0aa6ca5792d2d44923453b22ee669d22d",
+      "declarations": [
+        {
+          "line": 40,
+          "name": "histJ"
+        },
+        {
+          "line": 43,
+          "name": "histJ_eq_last"
+        },
+        {
+          "line": 47,
+          "name": "histJ_sq_ij"
+        },
+        {
+          "line": 53,
+          "name": "histJ_sq_ji"
+        },
+        {
+          "line": 59,
+          "name": "histJ_opposite"
+        },
+        {
+          "line": 69,
+          "name": "histJ_orient"
+        },
+        {
+          "line": 79,
+          "name": "histJ_orient_rev"
+        },
+        {
+          "line": 83,
+          "name": "histJ_ne"
+        },
+        {
+          "line": 89,
+          "name": "histJ_conj"
+        }
+      ]
+    },
+    {
+      "path": "LocalStars/History/LocalStar/HistoryInterface.lean",
+      "sha256_input": "4fca37c36a0076d3acd5d636f76a827cec8aa8c1cdcf08bac44f91aa01500c84",
+      "declarations": [
+        {
+          "line": 456,
+          "name": "transported_histJ_sq"
+        },
+        {
+          "line": 489,
+          "name": "histJ_interface_no_descent"
+        }
+      ]
+    },
+    {
+      "path": "LocalStars/History/LocalStar/ResponseGenesisCanonicalBirthLieNormalForm.lean",
+      "sha256_input": "55c45e96c39aadad4d3f9f74a949dc19b9f9339d652da78c6abefd30bfc0757d",
+      "declarations": [
+        {
+          "line": 32,
+          "name": "b22r_lorentz_unique_six"
+        },
+        {
+          "line": 40,
+          "name": "b22r_canonical_last_birth_lorentz"
+        }
+      ]
+    },
+    {
+      "path": "LocalStars/History/LocalStar/ResponseGenesisFivepointLieCharacterization.lean",
+      "sha256_input": "83575c44173de061845655ce891738a0d672366e9600b0b9a9154c5a5c518e80",
+      "declarations": [
+        {
+          "line": 15,
+          "name": "b22pLorentzDZ"
+        },
+        {
+          "line": 137,
+          "name": "b22p_liegen_lorentz"
+        },
+        {
+          "line": 145,
+          "name": "b22p_lorentz_liegen"
+        },
+        {
+          "line": 155,
+          "name": "b22p_liegen_iff_lorentz"
+        }
+      ]
+    },
+    {
+      "path": "LocalStars/History/LocalStar/ResponseGenesisLieBasisReconstruction.lean",
+      "sha256_input": "9ca0093d161ae4544b0d67588a9da5450c7d6b2f41567edd4eefddaf6924172c",
+      "declarations": [
+        {
+          "line": 16,
+          "name": "b22hBoostFormula"
+        },
+        {
+          "line": 34,
+          "name": "b22h_boost_cert"
+        },
+        {
+          "line": 50,
+          "name": "b22hBoostSum"
+        },
+        {
+          "line": 64,
+          "name": "b22h_boost_scaled"
+        },
+        {
+          "line": 114,
+          "name": "b22h_boost_reconstructed"
+        }
+      ]
+    },
+    {
+      "path": "LocalStars/History/LocalStar/ResponseGenesisLieBivectorAlgebra.lean",
+      "sha256_input": "0aaca82afdd95846741a68b5bac2941246c849752f4dde8e5a6ff25ef287bad0",
+      "declarations": [
+        {
+          "line": 11,
+          "name": "b22IsBoost"
+        },
+        {
+          "line": 17,
+          "name": "b22_boost1"
+        },
+        {
+          "line": 19,
+          "name": "b22_boost2"
+        },
+        {
+          "line": 20,
+          "name": "b22_boost3"
+        },
+        {
+          "line": 21,
+          "name": "b22_boost4"
+        },
+        {
+          "line": 22,
+          "name": "b22_boost_bracket_rotation"
+        }
+      ]
+    },
+    {
+      "path": "LocalStars/Information/LocalStar/HistProjection.lean",
+      "sha256_input": "88b74fc13a604c6b908e052ed04e7e20ea61e83656c4b9196b967c09d6a998ef",
+      "declarations": [
+        {
+          "line": 352,
+          "name": "histJ_comp_lieGen"
+        }
+      ]
+    },
+    {
+      "path": "LocalStars/Information/LocalStar/HistTransverse.lean",
+      "sha256_input": "1b0c0a5941646307d16a2ca34349bf712402003fbf305e5d4018847ecd9458ef",
+      "declarations": [
+        {
+          "line": 55,
+          "name": "histJ_cwedge"
+        },
+        {
+          "line": 270,
+          "name": "histJ_self"
+        }
+      ]
+    },
+    {
+      "path": "PHASE_II/RESEARCH_R222_HISTORY_LORENTZ/R222_HistoricalLorentzBridge.lean",
+      "sha256_input": "2b5c16e19fd7566a89aa3b218519d068535a29cf076cceeeffb72356d0ca4255",
+      "declarations": [
+        {
+          "line": 16,
+          "name": "r222HistoricalLorentzPair"
+        },
+        {
+          "line": 99,
+          "name": "r222_historical_lorentz_pair_bridge"
+        }
+      ]
+    },
+    {
+      "path": "PHASE_II/RESEARCH_R223_UNITARY_CONTEXT/R223_HistoryOrientation.lean",
+      "sha256_input": "0af204b05bdf83e1a4199e20f5602a2e77fb7a290d3a0f3f566e04710586c8a3",
+      "declarations": [
+        {
+          "line": 11,
+          "name": "r223_histJ_not_swap_invariant"
+        }
+      ]
+    },
+    {
+      "path": "PHASE_II/RESEARCH_R237_GENESIS_DYNAMICS/R237_SplitMotion.lean",
+      "sha256_input": "100654a7efdc42a9c26ab583463f4c609627415fa7da81d67981161c4661b35f",
+      "declarations": [
+        {
+          "line": 12,
+          "name": "r237_cert_boost_pair"
+        },
+        {
+          "line": 14,
+          "name": "r237_alg_boost_pair"
+        },
+        {
+          "line": 16,
+          "name": "r237_cert_boost_comp_x"
+        },
+        {
+          "line": 18,
+          "name": "r237_alg_boost_comp_x"
+        },
+        {
+          "line": 20,
+          "name": "r237_cert_boost_comp_y"
+        },
+        {
+          "line": 22,
+          "name": "r237_alg_boost_comp_y"
+        },
+        {
+          "line": 24,
+          "name": "r237_cert_boost_reverse_x"
+        },
+        {
+          "line": 26,
+          "name": "r237_alg_boost_reverse_x"
+        },
+        {
+          "line": 28,
+          "name": "r237_cert_boost_reverse_y"
+        },
+        {
+          "line": 30,
+          "name": "r237_alg_boost_reverse_y"
+        },
+        {
+          "line": 72,
+          "name": "r237Boost"
+        },
+        {
+          "line": 75,
+          "name": "r237_boost_plane"
+        },
+        {
+          "line": 80,
+          "name": "r237_boost_preserves_twisted"
+        },
+        {
+          "line": 87,
+          "name": "r237_boost_comp"
+        },
+        {
+          "line": 92,
+          "name": "r237_boost_inverse"
+        }
+      ]
+    },
+    {
+      "path": "PHASE_II/RESEARCH_R252_GENERAL_COMPLEX_SUPPORT/R252_SplitGeometry.lean",
+      "sha256_input": "ccb57b0a11caa1d682db8a5948b32a55534ef1837846a1d211cf15d74fd16906",
+      "declarations": [
+        {
+          "line": 31,
+          "name": "r252_boost_pair"
+        }
+      ]
+    },
+    {
+      "path": "PHASE_II/RESEARCH_R75_PROJECTIVE/CANDIDATES/R75D_ProjectiveProjectionSystem.lean",
+      "sha256_input": "77fedb17c76ac803bf6fd9e8e071f2be4ca0bdda46ea92bb2fa756da48866121",
+      "declarations": [
+        {
+          "line": 55,
+          "name": "r75D_globalToProjective"
+        },
+        {
+          "line": 60,
+          "name": "r75D_globalToProjective_injective"
+        }
+      ]
+    },
+    {
+      "path": "PHASE_III/Phase3_0044/ProjectiveDistance.lean",
+      "sha256_input": "1f8949184a0ccb8de1ed4cde8fd06bd4dbdec1aa6b2be26e29dbc36cfb409806",
+      "declarations": [
+        {
+          "line": 122,
+          "name": "p3atProjectiveSpace"
+        },
+        {
+          "line": 128,
+          "name": "p3atProjectiveDistance"
+        },
+        {
+          "line": 141,
+          "name": "p3at_projective_nonempty"
+        },
+        {
+          "line": 181,
+          "name": "p3at_projective_on_reps"
+        },
+        {
+          "line": 183,
+          "name": "p3at_projective_nonneg"
+        },
+        {
+          "line": 189,
+          "name": "p3at_projective_symm"
+        },
+        {
+          "line": 203,
+          "name": "p3at_projective_zero_iff"
+        },
+        {
+          "line": 209,
+          "name": "p3at_projective_triangle"
+        }
+      ]
+    },
+    {
+      "path": "Research/Alternative/BoundaryTopology/ManifoldConditions.lean",
+      "sha256_input": "4ecadc5d8d57e2226d90323ad9c2317e9d078cf64033339878dfd76951521afd",
+      "declarations": [
+        {
+          "line": 208,
+          "name": "IntervalsConnected"
+        }
+      ]
+    },
+    {
+      "path": "Verification/Tests/LocalStar/GreenTests.lean",
+      "sha256_input": "d75b4271faf493f2212786f67a15caff4925ba4a2d5684323c368fcd1533caed",
+      "declarations": [
+        {
+          "line": 104,
+          "name": "test4_projective"
+        }
+      ]
+    },
+    {
+      "path": "Verification/Tests/LocalStar/Task13Tests.lean",
+      "sha256_input": "715824fce0fe299467e0fa01658a3a5f32c3da0c498096001ad75691435e5781",
+      "declarations": [
+        {
+          "line": 112,
+          "name": "b4_histJ_no_descent"
+        }
+      ]
+    }
+  ],
+  "registry_matches": {
+    "_private.RESEARCH_R237_GENESIS_DYNAMICS.R237_SplitMotion.0.LocalStar.Rootless.r237_alg_boost_reverse_x": {
+      "module": "RESEARCH_R237_GENESIS_DYNAMICS.R237_SplitMotion",
+      "type": "∀ (a b x y : TreeR QStar), a * (a * x + b * y) + -b * (b * x + a * y) = (a * a + -(b * b)) * x"
+    },
+    "_private.LocalStar.ResponseLorentzB13Parity.0.LocalStar.PLie.b13p_conjugate_cert._proof_1_1": {
+      "module": "LocalStar.ResponseLorentzB13Parity",
+      "type": "LocalStar.PolyId.polyCheck (-LocalStar.Zorn.vv LocalStar.Zorn.i0 + -LocalStar.Zorn.vv LocalStar.Zorn.i1)     (-LocalStar.PolyId.PE.one * (LocalStar.Zorn.vv LocalStar.Zorn.i1 + LocalStar.Zorn.vv LocalStar.Zorn.i0)) =   Bool.true"
+    },
+    "LocalStar.Rootless.r161TwistedPair_comm": {
+      "module": "Rootless_Global.G581HaarReflectionTwistedPair",
+      "type": "∀ (p : LocalStar.Rootless.OmegaNode TreeN.zero) (a : LocalStar.Rootless.OmegaHaarAnchorIndex)   (A B : LocalStar.Rootless.OmegaHaarNamedEnergyCompletion p),   LocalStar.Rootless.r161TwistedPair p a A B = LocalStar.Rootless.r161TwistedPair p a B A"
+    },
+    "LocalStar.Rootless.r173Holonomy_id": {
+      "module": "Rootless_Global.G636HaarBasedMarkingHolonomy",
+      "type": "∀ (p v : LocalStar.Rootless.OmegaNode TreeN.zero) (c : TreeN) (M : LocalStar.Rootless.r173Marking c),   LocalStar.Rootless.r173Holonomy p v c M id"
+    },
+    "LocalStar.Rootless.r177Lorentz_signFirst": {
+      "module": "Rootless_Global.G661HaarLorentzLieGeneration",
+      "type": "LocalStar.Rootless.r177SignBiv LocalStar.Rootless.r177LorentzSigns LocalStar.Rootless.r175E12 =   LocalStar.Cliff.negB LocalStar.Rootless.r175E12"
+    },
+    "_private.LocalStar.ResponseLorentzDefect.0.LocalStar.PLie.qInc_leaf_cert._proof_1_1": {
+      "module": "LocalStar.ResponseLorentzDefect",
+      "type": "LocalStar.PolyId.polyCheck     (LocalStar.Zorn.vv LocalStar.Zorn.i0 + -LocalStar.Zorn.vv LocalStar.Zorn.i1 +         -(LocalStar.Zorn.vv LocalStar.Zorn.i0 + -LocalStar.Zorn.vv LocalStar.Zorn.i2) +       - -LocalStar.Zorn.vv LocalStar.Zorn.i1)     (LocalStar.Zorn.vv LocalStar.Zorn.i2) =   Bool.true"
+    },
+    "LocalStar.Rootless.r161TwistedPair_kernel": {
+      "module": "Rootless_Global.G581HaarReflectionTwistedPair",
+      "type": "∀ (p : LocalStar.Rootless.OmegaNode TreeN.zero) (a : LocalStar.Rootless.OmegaHaarAnchorIndex)   (A : LocalStar.Rootless.OmegaHaarNamedEnergyCompletion p),   LocalStar.Rootless.omegaHaarCompletion_reminimize p a A = LocalStar.Rootless.omegaHaarCompletion_zero p →     LocalStar.Rootless.r161TwistedPair p a A A = -LocalStar.Rootless.omegaHaarCompletion_energy p A"
+    },
+    "LocalStar.Rootless.omegaFiniteEdgeIntegral_linear": {
+      "module": "Rootless_Global.G232FiniteEdgeIntegral",
+      "type": "∀ (a : LocalStar.Rootless.OmegaNode TreeN.zero) (F : List (LocalStar.Rootless.OmegaOrientedEdge TreeN.zero)),   ListOps.NodupL F →     ∀ (c d : LocalStar.Rootless.OmegaOrientedEdge TreeN.zero → QStar) (s : QStar),       (∀ (e : LocalStar.Rootless.OmegaOrientedEdge TreeN.zero), ¬ListOps.InL e F → c e = 𝟘) →         (∀ (e : LocalStar.Rootless.OmegaOrientedEdge TreeN.zero), ¬ListOps.InL e F → d e = 𝟘) →           (LocalStar.Rootless.omegaFiniteEdgeIntegral a F fun e => c e + s * d e) = fun x =>             LocalStar.Rootless.omegaFiniteEdgeIntegral a F c x + s * LocalStar.Rootless.omegaFiniteEdgeIntegral a F d x"
+    },
+    "LocalStar.PLie.b22h_boost_scaled": {
+      "module": "LocalStar.ResponseGenesisLieBasisReconstruction",
+      "type": "∀ (B : LocalStar.Cliff.Biv QStar),   LocalStar.PLie.b22hBoostSum B =     { b12 := (LocalStar.PLie.hf + LocalStar.PLie.hf) * B.b12, b13 := (LocalStar.PLie.hf + LocalStar.PLie.hf) * B.b13,       b23 := 𝟘, b14 := (LocalStar.PLie.hf + LocalStar.PLie.hf) * B.b14, b24 := 𝟘, b34 := 𝟘 }"
+    },
+    "LocalStar.Rootless.r177MarkedLeftLorentz_classification": {
+      "module": "Rootless_Global.G666HaarMarkedLorentzLieClassification",
+      "type": "∀ (p v : LocalStar.Rootless.OmegaNode TreeN.zero) (c d : TreeN) (cs ds es : List TreeN),   ListOps.NodupL cs →     ListOps.NodupL ds →       ListOps.NodupL es →         ListOps.InL c cs →           ListOps.InL d ds →             TreeN.zero.PathLT (LocalStar.countL cs) →               TreeN.zero.PathLT (LocalStar.countL ds) →                 TreeN.zero.PathLT (LocalStar.countL es) →                   TreeN.one.PathLT (LocalStar.countL ds) →                     have w := LocalStar.Rootless.omegaStep TreeN.zero v c;                     have P := LocalStar.Rootless.r164MarkedShellProjector p v cs;                     have S := LocalStar.Rootless.r165ProjectorReflection p P;                     have A := LocalStar.Rootless.r165ShellMode p v c cs;                     have B :=                       LocalStar.Rootless.r164MarkedShellProjector p w ds (LocalStar.Rootless.r163EdgeUnit p (v, c));                     have C := LocalStar.Rootless.r165ShellMode p w d ds;                     have X :=                       LocalStar.Rootless.r168Residual p A B (𝟙 + -LocalStar.Rootless.r164MarkedShellReciprocal cs);                     have Y :=                       LocalStar.Rootless.r168Residual p                         (LocalStar.Rootless.r164MarkedShellProjector p (LocalStar.Rootless.omegaStep TreeN.zero w d) es                           (LocalStar.Rootless.r163EdgeUnit p (w, d)))                         C (𝟙 + -LocalStar.Rootless.r164MarkedShellReciprocal es);                     ∃ r s t G j k l n u v',                       have L :=                         LocalStar.Rootless.r177SignBiv LocalStar.Rootless.r177LorentzSigns LocalStar.Rootless.r175E12;                       have M :=                         LocalStar.Rootless.r177SignBiv LocalStar.Rootless.r177LorentzSigns                           (LocalStar.Rootless.r175Wedge { y1 := u * j, y2 := -(v' * j), y3 := l, y4 := 𝟘 }                             { y1 := v' * k, y2 := u * k, y3 := 𝟘, y4 := n });                       (∀ (U : LocalStar.Rootless.R174Vector p),                           LocalStar.Rootless.r177SignedAction p G LocalStar.Rootless.r177LorentzSigns L U =                             S                               (LocalStar.Rootless.r175SimpleAction p                                 (LocalStar.Rootless.omegaHaarCompletion_scale p r B)                                 (LocalStar.Rootless.omegaHaarCompletion_scale p s X) U)) ∧                         (∀ (U : LocalStar.Rootless.R174Vector p),                             LocalStar.Rootless.r177SignedAction p G LocalStar.Rootless.r177LorentzSigns M U =                               S                                 (LocalStar.Rootless.r175SimpleAction p                                   (LocalStar.Rootless.omegaHaarCompletion_scale p r C)                                   (LocalStar.Rootless.omegaHaarCompletion_neg p                                     (LocalStar.Rootless.omegaHaarCompletion_scale p t Y))                                   U)) ∧                           ∀ (T : LocalStar.Rootless.r175Biv),                             LocalStar.Rootless.r177Generated LocalStar.Rootless.r177LorentzSigns L M T"
+    },
+    "_private.LocalStar.ResponseLorentzB13TransverseGram.0.LocalStar.PLie.b13w_pair_cert_11._proof_1_1": {
+      "module": "LocalStar.ResponseLorentzB13TransverseGram",
+      "type": "LocalStar.PolyId.polyCheck     (LocalStar.PolyId.PE.zero + LocalStar.Zorn.vv LocalStar.Zorn.i0 * LocalStar.Zorn.vv LocalStar.Zorn.i0 +           LocalStar.Zorn.vv LocalStar.Zorn.i0 * LocalStar.Zorn.vv LocalStar.Zorn.i0 +         -LocalStar.Zorn.vv LocalStar.Zorn.i0 * -LocalStar.Zorn.vv LocalStar.Zorn.i0 +       -LocalStar.Zorn.vv LocalStar.Zorn.i0 * -LocalStar.Zorn.vv LocalStar.Zorn.i0)     ((LocalStar.PolyId.PE.one + LocalStar.PolyId.PE.one) * LocalStar.Zorn.vv LocalStar.Zorn.i0 *       ((LocalStar.PolyId.PE.one + LocalStar.PolyId.PE.one) * LocalStar.Zorn.vv LocalStar.Zorn.i0)) =   Bool.true"
+    },
+    "LocalStar.Rootless.r161TwistedPair_nondegenerate": {
+      "module": "Rootless_Global.G581HaarReflectionTwistedPair",
+      "type": "∀ (p : LocalStar.Rootless.OmegaNode TreeN.zero) (a : LocalStar.Rootless.OmegaHaarAnchorIndex)   (A : LocalStar.Rootless.OmegaHaarNamedEnergyCompletion p),   (∀ (B : LocalStar.Rootless.OmegaHaarNamedEnergyCompletion p), LocalStar.Rootless.r161TwistedPair p a B A = 𝟘) →     A = LocalStar.Rootless.omegaHaarCompletion_zero p"
+    },
+    "LocalStar.Rootless.omegaFiniteRealEdgeIntegral_outside": {
+      "module": "Rootless_Global.G324FiniteRealEdgeIntegration",
+      "type": "∀ (a : LocalStar.Rootless.OmegaNode TreeN.zero) (F : List (LocalStar.Rootless.OmegaOrientedEdge TreeN.zero))   (f : LocalStar.Rootless.OmegaOrientedEdge TreeN.zero → TreeR QStar)   (e : LocalStar.Rootless.OmegaOrientedEdge TreeN.zero),   ¬ListOps.InL e F →     LocalStar.Rootless.omegaRealEdgeDrop (LocalStar.Rootless.omegaFiniteRealEdgeIntegral a F f).potential e = 𝟘"
+    },
+    "LocalStar.Rootless.r177Lorentz_frame_diagonal": {
+      "module": "Rootless_Global.G663HaarSignedFrameReflection",
+      "type": "∀ (p : LocalStar.Rootless.OmegaNode TreeN.zero) (F : LocalStar.Rootless.R175Frame p)   (P : LocalStar.Rootless.R165Endo p),   LocalStar.Rootless.R165SelfAdjoint p P →     P F.a = F.a →       P F.b = LocalStar.Rootless.omegaHaarCompletion_zero p →         P F.c = LocalStar.Rootless.omegaHaarCompletion_zero p →           P F.d = LocalStar.Rootless.omegaHaarCompletion_zero p →             ∀ (x : LocalStar.Rootless.R175Coordinates),               LocalStar.Rootless.r165ProjectorReflection p P (LocalStar.Rootless.r175Embed p F x) =                 LocalStar.Rootless.r175Embed p F                   (LocalStar.Rootless.r177SignVector LocalStar.Rootless.r177LorentzSigns x)"
+    },
+    "LocalStar.Rootless.r162TwistedSkew_difference": {
+      "module": "Rootless_Global.G584TwistedSkewLieClosure",
+      "type": "∀ (p : LocalStar.Rootless.OmegaNode TreeN.zero) (a : LocalStar.Rootless.OmegaHaarAnchorIndex)   (F : LocalStar.Rootless.OmegaHaarNamedEnergyCompletion p → LocalStar.Rootless.OmegaHaarNamedEnergyCompletion p),   LocalStar.Rootless.R162TwistedSkew p a F →     ∀ (A B : LocalStar.Rootless.OmegaHaarNamedEnergyCompletion p),       F (LocalStar.Rootless.omegaHaarCompletion_difference p A B) =         LocalStar.Rootless.omegaHaarCompletion_difference p (F A) (F B)"
+    },
+    "LocalStar.histJ_eq_last": {
+      "module": "LocalStar.HistoryDuality",
+      "type": "∀ {b : TreeN} (v : Word (Child b)) (i j l m : Child b),   LocalStar.histJ i j l m = (LocalStar.twoHist v i j).lastComm (LocalStar.LV.leaf l) (LocalStar.LV.leaf m)"
+    },
+    "_private.RESEARCH_R237_GENESIS_DYNAMICS.R237_SplitMotion.0.LocalStar.Rootless.r237_cert_boost_pair._proof_1_1": {
+      "module": "RESEARCH_R237_GENESIS_DYNAMICS.R237_SplitMotion",
+      "type": "LocalStar.PolyId.polyCheck     ((LocalStar.PolyId.PE.var TreeN.zero * LocalStar.PolyId.PE.var TreeN.zero.succ.succ +           LocalStar.PolyId.PE.var TreeN.zero.succ * LocalStar.PolyId.PE.var TreeN.zero.succ.succ.succ) *         (LocalStar.PolyId.PE.var TreeN.zero * LocalStar.PolyId.PE.var TreeN.zero.succ.succ.succ.succ +           LocalStar.PolyId.PE.var TreeN.zero.succ * LocalStar.PolyId.PE.var TreeN.zero.succ.succ.succ.succ.succ) +       -((LocalStar.PolyId.PE.var TreeN.zero.succ * LocalStar.PolyId.PE.var TreeN.zero.succ.succ +             LocalStar.PolyId.PE.var TreeN.zero * LocalStar.PolyId.PE.var TreeN.zero.succ.succ.succ) *           (LocalStar.PolyId.PE.var TreeN.zero.succ * LocalStar.PolyId.PE.var TreeN.zero.succ.succ.succ.succ +             LocalStar.PolyId.PE.var TreeN.zero * LocalStar.PolyId.PE.var TreeN.zero.succ.succ.succ.succ.succ)))     ((LocalStar.PolyId.PE.var TreeN.zero * LocalStar.PolyId.PE.var TreeN.zero +         -(LocalStar.PolyId.PE.var TreeN.zero.succ * LocalStar.PolyId.PE.var TreeN.zero.succ)) *       (LocalStar.PolyId.PE.var TreeN.zero.succ.succ * LocalStar.PolyId.PE.var TreeN.zero.succ.succ.succ.succ +         -(LocalStar.PolyId.PE.var TreeN.zero.succ.succ.succ *             LocalStar.PolyId.PE.var TreeN.zero.succ.succ.succ.succ.succ))) =   Bool.true"
+    },
+    "LocalStar.PLie.b22p_lorentz_liegen": {
+      "module": "LocalStar.ResponseGenesisFivepointLieCharacterization",
+      "type": "∀ {X : LocalStar.Op LocalStar.four}, LocalStar.PLie.b22pLorentzDZ X → LocalStar.LieGen LocalStar.PLie.b22mMixedFam X"
+    },
+    "_private.RESEARCH_R237_GENESIS_DYNAMICS.R237_SplitMotion.0.LocalStar.Rootless.r237_cert_boost_comp_y._proof_1_1": {
+      "module": "RESEARCH_R237_GENESIS_DYNAMICS.R237_SplitMotion",
+      "type": "LocalStar.PolyId.polyCheck     (LocalStar.PolyId.PE.var TreeN.zero.succ *         (LocalStar.PolyId.PE.var TreeN.zero.succ.succ * LocalStar.PolyId.PE.var TreeN.zero.succ.succ.succ.succ +           LocalStar.PolyId.PE.var TreeN.zero.succ.succ.succ *             LocalStar.PolyId.PE.var TreeN.zero.succ.succ.succ.succ.succ) +       LocalStar.PolyId.PE.var TreeN.zero *         (LocalStar.PolyId.PE.var TreeN.zero.succ.succ.succ * LocalStar.PolyId.PE.var TreeN.zero.succ.succ.succ.succ +           LocalStar.PolyId.PE.var TreeN.zero.succ.succ * LocalStar.PolyId.PE.var TreeN.zero.succ.succ.succ.succ.succ))     ((LocalStar.PolyId.PE.var TreeN.zero * LocalStar.PolyId.PE.var TreeN.zero.succ.succ.succ +           LocalStar.PolyId.PE.var TreeN.zero.succ * LocalStar.PolyId.PE.var TreeN.zero.succ.succ) *         LocalStar.PolyId.PE.var TreeN.zero.succ.succ.succ.succ +       (LocalStar.PolyId.PE.var TreeN.zero * LocalStar.PolyId.PE.var TreeN.zero.succ.succ +           LocalStar.PolyId.PE.var TreeN.zero.succ * LocalStar.PolyId.PE.var TreeN.zero.succ.succ.succ) *         LocalStar.PolyId.PE.var TreeN.zero.succ.succ.succ.succ.succ) =   Bool.true"
+    },
+    "LocalStar.Rootless.r162TwistedSkew_mixed_bracket": {
+      "module": "Rootless_Global.G584TwistedSkewLieClosure",
+      "type": "∀ (p : LocalStar.Rootless.OmegaNode TreeN.zero) (a d e : LocalStar.Rootless.OmegaHaarAnchorIndex),   LocalStar.Rootless.R162TwistedSkew p a     (LocalStar.Rootless.omegaHaarOperatorBracket p (LocalStar.Rootless.r161Mixed p a d)       (LocalStar.Rootless.r161Mixed p a e))"
+    },
+    "_private.RESEARCH_R237_GENESIS_DYNAMICS.R237_SplitMotion.0.LocalStar.Rootless.r237_cert_boost_pair": {
+      "module": "RESEARCH_R237_GENESIS_DYNAMICS.R237_SplitMotion",
+      "type": "LocalStar.PolyId.polyCheck     ((LocalStar.PolyId.PE.var TreeN.zero * LocalStar.PolyId.PE.var TreeN.zero.succ.succ +           LocalStar.PolyId.PE.var TreeN.zero.succ * LocalStar.PolyId.PE.var TreeN.zero.succ.succ.succ) *         (LocalStar.PolyId.PE.var TreeN.zero * LocalStar.PolyId.PE.var TreeN.zero.succ.succ.succ.succ +           LocalStar.PolyId.PE.var TreeN.zero.succ * LocalStar.PolyId.PE.var TreeN.zero.succ.succ.succ.succ.succ) +       -((LocalStar.PolyId.PE.var TreeN.zero.succ * LocalStar.PolyId.PE.var TreeN.zero.succ.succ +             LocalStar.PolyId.PE.var TreeN.zero * LocalStar.PolyId.PE.var TreeN.zero.succ.succ.succ) *           (LocalStar.PolyId.PE.var TreeN.zero.succ * LocalStar.PolyId.PE.var TreeN.zero.succ.succ.succ.succ +             LocalStar.PolyId.PE.var TreeN.zero * LocalStar.PolyId.PE.var TreeN.zero.succ.succ.succ.succ.succ)))     ((LocalStar.PolyId.PE.var TreeN.zero * LocalStar.PolyId.PE.var TreeN.zero +         -(LocalStar.PolyId.PE.var TreeN.zero.succ * LocalStar.PolyId.PE.var TreeN.zero.succ)) *       (LocalStar.PolyId.PE.var TreeN.zero.succ.succ * LocalStar.PolyId.PE.var TreeN.zero.succ.succ.succ.succ +         -(LocalStar.PolyId.PE.var TreeN.zero.succ.succ.succ *             LocalStar.PolyId.PE.var TreeN.zero.succ.succ.succ.succ.succ))) =   Bool.true"
+    },
+    "LocalStar.Rootless.r177Lorentz_rotatedDet": {
+      "module": "Rootless_Global.G661HaarLorentzLieGeneration",
+      "type": "∀ (b c u v : LocalStar.Rootless.R175Scalar), c * v * -(b * v) + -(-(c * u) * -(b * u)) = -(b * c) * (u * u + v * v)"
+    },
+    "LocalStar.Rootless.omegaRationalEdgeIntegral_on": {
+      "module": "Rootless_Global.G411NamedEdgeLifting",
+      "type": "∀ (F : List (LocalStar.Rootless.OmegaOrientedEdge TreeN.zero)),   ListOps.NodupL F →     ∀ (f : LocalStar.Rootless.OmegaOrientedEdge TreeN.zero → QStar)       (e : LocalStar.Rootless.OmegaOrientedEdge TreeN.zero),       ListOps.InL e F →         LocalStar.Rootless.omegaEdgeDrop TreeN.zero (LocalStar.Rootless.omegaRationalEdgeIntegral F f) e = f e"
+    },
+    "LocalStar.Rootless.r177Lorentz_signSecond_cert._proof_1_1": {
+      "module": "Rootless_Global.G661HaarLorentzLieGeneration",
+      "type": "LocalStar.Cliff.checkB     (LocalStar.Rootless.r177SignBiv LocalStar.Rootless.r177LorentzPESigns       (LocalStar.Rootless.r175Wedge         { y1 := LocalStar.Zorn.vv LocalStar.Zorn.i4 * LocalStar.Zorn.vv LocalStar.Zorn.i0,           y2 := -(LocalStar.Zorn.vv LocalStar.Zorn.i5 * LocalStar.Zorn.vv LocalStar.Zorn.i0),           y3 := LocalStar.Zorn.vv LocalStar.Zorn.i2, y4 := LocalStar.PolyId.PE.zero }         { y1 := LocalStar.Zorn.vv LocalStar.Zorn.i5 * LocalStar.Zorn.vv LocalStar.Zorn.i1,           y2 := LocalStar.Zorn.vv LocalStar.Zorn.i4 * LocalStar.Zorn.vv LocalStar.Zorn.i1,           y3 := LocalStar.PolyId.PE.zero, y4 := LocalStar.Zorn.vv LocalStar.Zorn.i3 }))     (LocalStar.Rootless.r177Full       (-(LocalStar.Zorn.vv LocalStar.Zorn.i0 * LocalStar.Zorn.vv LocalStar.Zorn.i1 *           (LocalStar.Zorn.vv LocalStar.Zorn.i4 * LocalStar.Zorn.vv LocalStar.Zorn.i4 +             LocalStar.Zorn.vv LocalStar.Zorn.i5 * LocalStar.Zorn.vv LocalStar.Zorn.i5)))       (LocalStar.Zorn.vv LocalStar.Zorn.i2 * LocalStar.Zorn.vv LocalStar.Zorn.i1 * LocalStar.Zorn.vv LocalStar.Zorn.i5)       (-(LocalStar.Zorn.vv LocalStar.Zorn.i2 * LocalStar.Zorn.vv LocalStar.Zorn.i1 *           LocalStar.Zorn.vv LocalStar.Zorn.i4))       (-(LocalStar.Zorn.vv LocalStar.Zorn.i0 * LocalStar.Zorn.vv LocalStar.Zorn.i3 *           LocalStar.Zorn.vv LocalStar.Zorn.i4))       (-(LocalStar.Zorn.vv LocalStar.Zorn.i0 * LocalStar.Zorn.vv LocalStar.Zorn.i3 *           LocalStar.Zorn.vv LocalStar.Zorn.i5))       (LocalStar.Zorn.vv LocalStar.Zorn.i2 * LocalStar.Zorn.vv LocalStar.Zorn.i3)) =   Bool.true"
+    },
+    "LocalStar.Rootless.r173MarkedRectangle_holonomy_exists": {
+      "module": "Rootless_Global.G636HaarBasedMarkingHolonomy",
+      "type": "∀ (p v : LocalStar.Rootless.OmegaNode TreeN.zero) (c : TreeN) (cs es ds fs : List TreeN) (hc : ListOps.NodupL cs),   ListOps.NodupL es →     ∀ (hd : ListOps.NodupL ds),       ListOps.NodupL fs →         ∀ (hv : ListOps.InL c cs),           (∀ (j : TreeN), ListOps.InL j cs → ListOps.InL j es) →             (∀ (j : TreeN), ListOps.InL j ds → ListOps.InL j fs) →               LocalStar.countL cs ≠ LocalStar.countL es →                 LocalStar.countL ds ≠ LocalStar.countL fs →                   ∀ (ha : TreeN.zero.PathLT (LocalStar.countL cs)),                     TreeN.zero.PathLT (LocalStar.countL es) →                       ∀ (hm : TreeN.zero.PathLT (LocalStar.countL ds)),                         TreeN.zero.PathLT (LocalStar.countL fs) →                           have M :=                             { left := cs, right := ds, left_nodup := hc, right_nodup := hd, marked := hv,                               left_pos := ha, right_pos := hm };                           ∃ H,                             LocalStar.Rootless.r173Holonomy p v c M H ∧                               H (LocalStar.Rootless.r173MarkingA p v c M) ≠ LocalStar.Rootless.r173MarkingA p v c M"
+    },
+    "LocalStar.Rootless.r173Holonomy_comp": {
+      "module": "Rootless_Global.G636HaarBasedMarkingHolonomy",
+      "type": "∀ (p v : LocalStar.Rootless.OmegaNode TreeN.zero) (c : TreeN) (M : LocalStar.Rootless.r173Marking c)   (H K : LocalStar.Rootless.OmegaHaarNamedEnergyCompletion p → LocalStar.Rootless.OmegaHaarNamedEnergyCompletion p),   LocalStar.Rootless.r173Holonomy p v c M H →     LocalStar.Rootless.r173Holonomy p v c M K → LocalStar.Rootless.r173Holonomy p v c M fun U => K (H U)"
+    },
+    "LocalStar.Rootless.r252_boost_pair": {
+      "module": "RESEARCH_R252_GENERAL_COMPLEX_SUPPORT.R252_SplitGeometry",
+      "type": "∀ {o : LocalStar.Rootless.OmegaNode TreeN.zero} {a d : LocalStar.Rootless.OmegaHaarAnchorIndex}   (D : LocalStar.Rootless.R252RankData o a d) (c s x y u v : TreeR QStar),   c * c + -(s * s) = 𝟙 →     LocalStar.Rootless.r161TwistedPair o a (LocalStar.Rootless.r252Plane D (c * x + s * y) (s * x + c * y))         (LocalStar.Rootless.r252Plane D (c * u + s * v) (s * u + c * v)) =       LocalStar.Rootless.r161TwistedPair o a (LocalStar.Rootless.r252Plane D x y) (LocalStar.Rootless.r252Plane D u v)"
+    },
+    "LocalStar.Rootless.r173Holonomy_inverse": {
+      "module": "Rootless_Global.G636HaarBasedMarkingHolonomy",
+      "type": "∀ (p v : LocalStar.Rootless.OmegaNode TreeN.zero) (c : TreeN) (M : LocalStar.Rootless.r173Marking c)   (H : LocalStar.Rootless.OmegaHaarNamedEnergyCompletion p → LocalStar.Rootless.OmegaHaarNamedEnergyCompletion p),   LocalStar.Rootless.r173Holonomy p v c M H →     ∃ K,       LocalStar.Rootless.r173Holonomy p v c M K ∧         ∀ (U : LocalStar.Rootless.OmegaHaarNamedEnergyCompletion p),           LocalStar.Rootless.r173MarkingMember p v c M U → K (H U) = U ∧ H (K U) = U"
+    },
+    "LocalStar.Rootless.omegaRationalEdgeIntegral_bounded": {
+      "module": "Rootless_Global.G411NamedEdgeLifting",
+      "type": "∀ (F : List (LocalStar.Rootless.OmegaOrientedEdge TreeN.zero))   (f : LocalStar.Rootless.OmegaOrientedEdge TreeN.zero → QStar),   LocalStar.Rootless.omegaBoundedEnergy TreeN.zero (LocalStar.Rootless.omegaRationalEdgeIntegral F f)"
+    },
+    "LocalStar.HistLie.histJ_self": {
+      "module": "LocalStar.HistTransverse",
+      "type": "∀ (i l m : Child LocalStar.four), LocalStar.histJ i i l m = 𝟘"
+    },
+    "LocalStar.Rootless.omegaRationalEdgeIntegral_outside": {
+      "module": "Rootless_Global.G411NamedEdgeLifting",
+      "type": "∀ (F : List (LocalStar.Rootless.OmegaOrientedEdge TreeN.zero))   (f : LocalStar.Rootless.OmegaOrientedEdge TreeN.zero → QStar) (e : LocalStar.Rootless.OmegaOrientedEdge TreeN.zero),   ¬ListOps.InL e F →     LocalStar.Rootless.omegaEdgeDrop TreeN.zero (LocalStar.Rootless.omegaRationalEdgeIntegral F f) e = 𝟘"
+    },
+    "LocalStar.PLie.b21_lorentz_biv_bracket": {
+      "module": "LocalStar.ResponseGenesisLorentzBivector",
+      "type": "∀ (B C : LocalStar.Cliff.Biv QStar) (v : LocalStar.Cliff.V4 QStar),   LocalStar.Cliff.actG LocalStar.PLie.b21LorentzD1 LocalStar.PLie.b21LorentzD2 LocalStar.PLie.b21LorentzD3       LocalStar.PLie.b21LorentzD4       (LocalStar.Cliff.bbrG LocalStar.PLie.b21LorentzD1 LocalStar.PLie.b21LorentzD2 LocalStar.PLie.b21LorentzD3         LocalStar.PLie.b21LorentzD4 B C)       v =     LocalStar.Cliff.addV4       (LocalStar.Cliff.actG LocalStar.PLie.b21LorentzD1 LocalStar.PLie.b21LorentzD2 LocalStar.PLie.b21LorentzD3         LocalStar.PLie.b21LorentzD4 B         (LocalStar.Cliff.actG LocalStar.PLie.b21LorentzD1 LocalStar.PLie.b21LorentzD2 LocalStar.PLie.b21LorentzD3           LocalStar.PLie.b21LorentzD4 C v))       (LocalStar.Cliff.negV4         (LocalStar.Cliff.actG LocalStar.PLie.b21LorentzD1 LocalStar.PLie.b21LorentzD2 LocalStar.PLie.b21LorentzD3           LocalStar.PLie.b21LorentzD4 C           (LocalStar.Cliff.actG LocalStar.PLie.b21LorentzD1 LocalStar.PLie.b21LorentzD2 LocalStar.PLie.b21LorentzD3             LocalStar.PLie.b21LorentzD4 B v)))"
+    },
+    "LocalStar.Rootless.r177Lorentz_signSecond": {
+      "module": "Rootless_Global.G661HaarLorentzLieGeneration",
+      "type": "∀ (r t s w u v : LocalStar.Rootless.R175Scalar),   LocalStar.Rootless.r177SignBiv LocalStar.Rootless.r177LorentzSigns       (LocalStar.Rootless.r175Wedge { y1 := u * r, y2 := -(v * r), y3 := s, y4 := 𝟘 }         { y1 := v * t, y2 := u * t, y3 := 𝟘, y4 := w }) =     LocalStar.Rootless.r177Full (-(r * t * (u * u + v * v))) (s * t * v) (-(s * t * u)) (-(r * w * u)) (-(r * w * v))       (s * w)"
+    },
+    "LocalStar.Rootless.omegaFiniteEdgeIntegral_support_independent": {
+      "module": "Rootless_Global.G232FiniteEdgeIntegral",
+      "type": "∀ (a : LocalStar.Rootless.OmegaNode TreeN.zero) (F G : List (LocalStar.Rootless.OmegaOrientedEdge TreeN.zero)),   ListOps.NodupL F →     ListOps.NodupL G →       ∀ (c : LocalStar.Rootless.OmegaOrientedEdge TreeN.zero → QStar),         (∀ (e : LocalStar.Rootless.OmegaOrientedEdge TreeN.zero), ¬ListOps.InL e F → c e = 𝟘) →           (∀ (e : LocalStar.Rootless.OmegaOrientedEdge TreeN.zero), ¬ListOps.InL e G → c e = 𝟘) →             LocalStar.Rootless.omegaFiniteEdgeIntegral a F c = LocalStar.Rootless.omegaFiniteEdgeIntegral a G c"
+    },
+    "LocalStar.Rootless.r174Holonomy_positiveFrame_rotation": {
+      "module": "Rootless_Global.G643HaarRotationFrameCovariance",
+      "type": "∀ (p v : LocalStar.Rootless.OmegaNode TreeN.zero) (c : TreeN) (M : LocalStar.Rootless.r173Marking c)   (A B : LocalStar.Rootless.R174Vector p),   LocalStar.Rootless.r170OrthonormalFrame p A B →     (∀ (U : LocalStar.Rootless.OmegaHaarNamedEnergyCompletion p),         LocalStar.Rootless.r171FrameMember p A B U ↔ LocalStar.Rootless.r173MarkingMember p v c M U) →       (∀ (x y s t : TreeR QStar),           LocalStar.Rootless.r173PositiveArea p v c M (LocalStar.Rootless.r169Frame p A B x y)               (LocalStar.Rootless.r169Frame p A B s t) ↔             𝟘 < x * t + -(y * s)) →         ∀ (H : LocalStar.Rootless.R174Vector p → LocalStar.Rootless.R174Vector p),           LocalStar.Rootless.r173Holonomy p v c M H →             ∃ q,               LocalStar.Rootless.r173RotationUnit q ∧                 ∀ (x y : TreeR QStar),                   H (LocalStar.Rootless.r169Frame p A B x y) =                     LocalStar.Rootless.r173RotationAction p A B q (LocalStar.Rootless.r169Frame p A B x y)"
+    },
+    "LocalStar.histJ_interface_no_descent": {
+      "module": "LocalStar.HistoryInterface",
+      "type": "∀ {b : TreeN} {c j : Child b},   c ≠ j →     (∀ (x : LocalStar.CV b),         (∀ (l : Child b), l ≠ c → l ≠ j → x l = 𝟘) →           ∀ (l : Child b), LocalStar.cact (LocalStar.histJ c j) (LocalStar.cact (LocalStar.histJ c j) x) l = -x l) ∧       LocalStar.histJ c j c c = 𝟘 ∧         ¬∀ (l : Child b),             LocalStar.cact (LocalStar.dropC c (LocalStar.histJ c j))                 (LocalStar.cact (LocalStar.dropC c (LocalStar.histJ c j)) (FinSum.delta c 𝟙)) l =               -FinSum.delta c 𝟙 l"
+    },
+    "_private.LocalStar.ResponseGenesisLorentzCliffordVolume.0.LocalStar.PLie.b21_neg_scalar_cert._proof_1_1": {
+      "module": "LocalStar.ResponseGenesisLorentzCliffordVolume",
+      "type": "LocalStar.PolyId.polyCheck     ((LocalStar.PolyId.PE.one + LocalStar.PolyId.PE.one) * (LocalStar.PolyId.PE.one + LocalStar.PolyId.PE.one) *       ((LocalStar.PolyId.PE.one + LocalStar.Zorn.vv LocalStar.Zorn.i0) * -LocalStar.PolyId.PE.one *           -LocalStar.PolyId.PE.one *         -LocalStar.PolyId.PE.one))     (-((LocalStar.PolyId.PE.one + LocalStar.PolyId.PE.one) * (LocalStar.PolyId.PE.one + LocalStar.PolyId.PE.one) *         (LocalStar.PolyId.PE.one + LocalStar.Zorn.vv LocalStar.Zorn.i0))) =   Bool.true"
+    },
+    "LocalStar.histJ_sq_ji": {
+      "module": "LocalStar.HistoryDuality",
+      "type": "∀ {b : TreeN} {i j : Child b},   i ≠ j →     ∀ (x : LocalStar.CV b),       (∀ (l : Child b), l ≠ i → l ≠ j → x l = 𝟘) →         ∀ (l : Child b), LocalStar.cact (LocalStar.histJ j i) (LocalStar.cact (LocalStar.histJ j i) x) l = -x l"
+    },
+    "LocalStar.Zorn.histJ_skew": {
+      "module": "LocalStar.ZornSkewAction",
+      "type": "∀ (i j : Child LocalStar.four), LocalStar.IsSkewC (LocalStar.histJ i j)"
+    },
+    "LocalStar.Rootless.r177Lorentz_signSecond_cert": {
+      "module": "Rootless_Global.G661HaarLorentzLieGeneration",
+      "type": "LocalStar.Cliff.checkB     (LocalStar.Rootless.r177SignBiv LocalStar.Rootless.r177LorentzPESigns       (LocalStar.Rootless.r175Wedge         { y1 := LocalStar.Zorn.vv LocalStar.Zorn.i4 * LocalStar.Zorn.vv LocalStar.Zorn.i0,           y2 := -(LocalStar.Zorn.vv LocalStar.Zorn.i5 * LocalStar.Zorn.vv LocalStar.Zorn.i0),           y3 := LocalStar.Zorn.vv LocalStar.Zorn.i2, y4 := LocalStar.PolyId.PE.zero }         { y1 := LocalStar.Zorn.vv LocalStar.Zorn.i5 * LocalStar.Zorn.vv LocalStar.Zorn.i1,           y2 := LocalStar.Zorn.vv LocalStar.Zorn.i4 * LocalStar.Zorn.vv LocalStar.Zorn.i1,           y3 := LocalStar.PolyId.PE.zero, y4 := LocalStar.Zorn.vv LocalStar.Zorn.i3 }))     (LocalStar.Rootless.r177Full       (-(LocalStar.Zorn.vv LocalStar.Zorn.i0 * LocalStar.Zorn.vv LocalStar.Zorn.i1 *           (LocalStar.Zorn.vv LocalStar.Zorn.i4 * LocalStar.Zorn.vv LocalStar.Zorn.i4 +             LocalStar.Zorn.vv LocalStar.Zorn.i5 * LocalStar.Zorn.vv LocalStar.Zorn.i5)))       (LocalStar.Zorn.vv LocalStar.Zorn.i2 * LocalStar.Zorn.vv LocalStar.Zorn.i1 * LocalStar.Zorn.vv LocalStar.Zorn.i5)       (-(LocalStar.Zorn.vv LocalStar.Zorn.i2 * LocalStar.Zorn.vv LocalStar.Zorn.i1 *           LocalStar.Zorn.vv LocalStar.Zorn.i4))       (-(LocalStar.Zorn.vv LocalStar.Zorn.i0 * LocalStar.Zorn.vv LocalStar.Zorn.i3 *           LocalStar.Zorn.vv LocalStar.Zorn.i4))       (-(LocalStar.Zorn.vv LocalStar.Zorn.i0 * LocalStar.Zorn.vv LocalStar.Zorn.i3 *           LocalStar.Zorn.vv LocalStar.Zorn.i5))       (LocalStar.Zorn.vv LocalStar.Zorn.i2 * LocalStar.Zorn.vv LocalStar.Zorn.i3)) =   Bool.true"
+    },
+    "LocalStar.PLie.b17_last_transition_lorentz": {
+      "module": "LocalStar.ResponseLorentzB13GenesisLorentz",
+      "type": "LocalStar.opMul LocalStar.PLie.b15LastTransition LocalStar.PLie.b12RawForm =   LocalStar.opSmul LocalStar.PLie.b12gFour (LocalStar.PLie.singletonMixed LocalStar.q4)"
+    },
+    "LocalStar.Rootless.r177Lorentz_E14_cert": {
+      "module": "Rootless_Global.G661HaarLorentzLieGeneration",
+      "type": "LocalStar.Cliff.checkB (LocalStar.Rootless.r177LPEBracket LocalStar.Rootless.r175PEE34 LocalStar.Rootless.r175PEE13)     LocalStar.Rootless.r175PEE14 =   Bool.true"
+    },
+    "LocalStar.PLie.b21_shell_lorentz_bridge": {
+      "module": "LocalStar.ResponseGenesisShellLorentzBridge",
+      "type": "∀ (a b : Child LocalStar.four → QStar),   LocalStar.PLie.b13mGram (LocalStar.PLie.b21ShellLift a) (LocalStar.PLie.b21ShellLift b) =     LocalStar.Shell.gramQuad a (LocalStar.PLie.b21JLeaves b)"
+    },
+    "TreeR.intervalsConnected_iff_origin": {
+      "module": "LocalStar.RealTopologyBridge",
+      "type": "∀ {K : Type} [inst : TOField K], TreeR.IntervalsConnected K ↔ ∀ (k : TreeN), (TreeR.realTopology K).Connected (𝟘.Ball k)"
+    },
+    "_private.RESEARCH_R237_GENESIS_DYNAMICS.R237_SplitMotion.0.LocalStar.Rootless.r237_cert_boost_reverse_x._proof_1_1": {
+      "module": "RESEARCH_R237_GENESIS_DYNAMICS.R237_SplitMotion",
+      "type": "LocalStar.PolyId.polyCheck     (LocalStar.PolyId.PE.var TreeN.zero *         (LocalStar.PolyId.PE.var TreeN.zero * LocalStar.PolyId.PE.var TreeN.zero.succ.succ +           LocalStar.PolyId.PE.var TreeN.zero.succ * LocalStar.PolyId.PE.var TreeN.zero.succ.succ.succ) +       -LocalStar.PolyId.PE.var TreeN.zero.succ *         (LocalStar.PolyId.PE.var TreeN.zero.succ * LocalStar.PolyId.PE.var TreeN.zero.succ.succ +           LocalStar.PolyId.PE.var TreeN.zero * LocalStar.PolyId.PE.var TreeN.zero.succ.succ.succ))     ((LocalStar.PolyId.PE.var TreeN.zero * LocalStar.PolyId.PE.var TreeN.zero +         -(LocalStar.PolyId.PE.var TreeN.zero.succ * LocalStar.PolyId.PE.var TreeN.zero.succ)) *       LocalStar.PolyId.PE.var TreeN.zero.succ.succ) =   Bool.true"
+    },
+    "LocalStar.Rootless.omegaActiveHistory_not_DtN_histJ_factor": {
+      "module": "Rootless_Global.G204HistoryDtNOrderObstruction",
+      "type": "∀ {b : TreeN} {i j : Child b},   i ≠ j →     ∀ (anchor : LocalStar.Rootless.OmegaNode TreeN.zero) (vs : List (LocalStar.Rootless.OmegaNode TreeN.zero))       (ha : ListOps.InL anchor vs) (c d : LocalStar.Rootless.OmegaNode TreeN.zero),       ¬∃ read,           read (LocalStar.Rootless.omegaFiniteDtNMatrix anchor (d :: c :: vs) ⋯) = LocalStar.histJ i j ∧             read (LocalStar.Rootless.omegaFiniteDtNMatrix anchor (c :: d :: vs) ⋯) = LocalStar.histJ j i"
+    },
+    "LocalStar.Rootless.r162TwistedPair_neg_right": {
+      "module": "Rootless_Global.G584TwistedSkewLieClosure",
+      "type": "∀ (p : LocalStar.Rootless.OmegaNode TreeN.zero) (a : LocalStar.Rootless.OmegaHaarAnchorIndex)   (A B : LocalStar.Rootless.OmegaHaarNamedEnergyCompletion p),   LocalStar.Rootless.r161TwistedPair p a A (LocalStar.Rootless.omegaHaarCompletion_neg p B) =     -LocalStar.Rootless.r161TwistedPair p a A B"
+    },
+    "LocalStar.Rootless.r177Lorentz_MinusExtract": {
+      "module": "Rootless_Global.G661HaarLorentzLieGeneration",
+      "type": "∀ (b c d e : LocalStar.Rootless.R175Scalar),   LocalStar.Cliff.addB       (LocalStar.Cliff.smulB (b + -c)         (LocalStar.Cliff.addB (LocalStar.Rootless.r177Mixed 𝟘 b c d e)           (LocalStar.Rootless.r177LBracket LocalStar.Rootless.r175E12 (LocalStar.Rootless.r177Mixed 𝟘 b c d e))))       (LocalStar.Cliff.negB         (LocalStar.Cliff.smulB (d + -e)           (LocalStar.Rootless.r177LBracket LocalStar.Rootless.r175E34             (LocalStar.Cliff.addB (LocalStar.Rootless.r177Mixed 𝟘 b c d e)               (LocalStar.Rootless.r177LBracket LocalStar.Rootless.r175E12                 (LocalStar.Rootless.r177Mixed 𝟘 b c d e)))))) =     LocalStar.Cliff.smulB ((b + -c) * (b + -c) + (d + -e) * (d + -e))       (LocalStar.Cliff.addB LocalStar.Rootless.r175E13 (LocalStar.Cliff.negB LocalStar.Rootless.r175E23))"
+    },
+    "LocalStar.Rootless.r160Local_mixed_lorentz_not_longLie": {
+      "module": "Rootless_Global.G579HistoricalCliffordRelations",
+      "type": "LocalStar.LieGen LocalStar.PLie.b22mMixedFam (LocalStar.PLie.singletonMixed LocalStar.q1) ∧   ¬LocalStar.LieGen LocalStar.PLie.b23aj20LongFam (LocalStar.PLie.singletonMixed LocalStar.q1)"
+    },
+    "LocalStar.Rootless.r75D_globalToProjective_injective": {
+      "module": "ConsolidatedR76.ProjectiveImage",
+      "type": "∀ (p : LocalStar.Rootless.OmegaNode TreeN.zero), Function.Injective (LocalStar.Rootless.r75D_globalToProjective p)"
+    },
+    "LocalStar.Rootless.r181Holonomy_inverse_adjoint": {
+      "module": "Rootless_Global.G689HaarHolonomyEndpoint",
+      "type": "∀ (p v : LocalStar.Rootless.OmegaNode TreeN.zero) (c : TreeN) (M : LocalStar.Rootless.r173Marking c)   (H : LocalStar.Rootless.OmegaHaarNamedEnergyCompletion p → LocalStar.Rootless.OmegaHaarNamedEnergyCompletion p),   LocalStar.Rootless.r173Holonomy p v c M H →     ∃ K,       LocalStar.Rootless.r173Holonomy p v c M K ∧         ∀ (U V : LocalStar.Rootless.OmegaHaarNamedEnergyCompletion p),           LocalStar.Rootless.r173MarkingMember p v c M U →             LocalStar.Rootless.r173MarkingMember p v c M V →               LocalStar.Rootless.omegaHaarCompletion_pair p (H U) V =                 LocalStar.Rootless.omegaHaarCompletion_pair p U (K V)"
+    },
+    "LocalStar.Rootless.r162TwistedPair_ext": {
+      "module": "Rootless_Global.G584TwistedSkewLieClosure",
+      "type": "∀ (p : LocalStar.Rootless.OmegaNode TreeN.zero) (a : LocalStar.Rootless.OmegaHaarAnchorIndex)   (A B : LocalStar.Rootless.OmegaHaarNamedEnergyCompletion p),   (∀ (C : LocalStar.Rootless.OmegaHaarNamedEnergyCompletion p),       LocalStar.Rootless.r161TwistedPair p a C A = LocalStar.Rootless.r161TwistedPair p a C B) →     A = B"
+    },
+    "LocalStar.Rootless.omegaFiniteEdgeIntegral_exactEnergy": {
+      "module": "Rootless_Global.G232FiniteEdgeIntegral",
+      "type": "∀ (a : LocalStar.Rootless.OmegaNode TreeN.zero) (F : List (LocalStar.Rootless.OmegaOrientedEdge TreeN.zero)),   ListOps.NodupL F →     ∀ (c : LocalStar.Rootless.OmegaOrientedEdge TreeN.zero → QStar),       LocalStar.Rootless.OmegaExactPrimitiveEnergy TreeN.zero (LocalStar.Rootless.omegaFiniteEdgeIntegral a F c)         (LocalStar.sumL F fun e => c e * c e)"
+    },
+    "LocalStar.Rootless.omegaFiniteRealEdgeIntegral_on": {
+      "module": "Rootless_Global.G324FiniteRealEdgeIntegration",
+      "type": "∀ (a : LocalStar.Rootless.OmegaNode TreeN.zero) (F : List (LocalStar.Rootless.OmegaOrientedEdge TreeN.zero)),   ListOps.NodupL F →     ∀ (f : LocalStar.Rootless.OmegaOrientedEdge TreeN.zero → TreeR QStar)       (e : LocalStar.Rootless.OmegaOrientedEdge TreeN.zero),       ListOps.InL e F →         LocalStar.Rootless.omegaRealEdgeDrop (LocalStar.Rootless.omegaFiniteRealEdgeIntegral a F f).potential e = f e"
+    },
+    "LocalStar.Rootless.r177Lorentz_mixedProduct_cert._proof_1_1": {
+      "module": "Rootless_Global.G661HaarLorentzLieGeneration",
+      "type": "LocalStar.PolyId.polyCheck     (((LocalStar.Zorn.vv LocalStar.Zorn.i0 + LocalStar.Zorn.vv LocalStar.Zorn.i1) *           (LocalStar.Zorn.vv LocalStar.Zorn.i0 + LocalStar.Zorn.vv LocalStar.Zorn.i1) +         (LocalStar.Zorn.vv LocalStar.Zorn.i2 + LocalStar.Zorn.vv LocalStar.Zorn.i3) *           (LocalStar.Zorn.vv LocalStar.Zorn.i2 + LocalStar.Zorn.vv LocalStar.Zorn.i3)) *       ((LocalStar.Zorn.vv LocalStar.Zorn.i0 + -LocalStar.Zorn.vv LocalStar.Zorn.i1) *           (LocalStar.Zorn.vv LocalStar.Zorn.i0 + -LocalStar.Zorn.vv LocalStar.Zorn.i1) +         (LocalStar.Zorn.vv LocalStar.Zorn.i2 + -LocalStar.Zorn.vv LocalStar.Zorn.i3) *           (LocalStar.Zorn.vv LocalStar.Zorn.i2 + -LocalStar.Zorn.vv LocalStar.Zorn.i3)))     ((LocalStar.Zorn.vv LocalStar.Zorn.i0 * LocalStar.Zorn.vv LocalStar.Zorn.i0 +             LocalStar.Zorn.vv LocalStar.Zorn.i2 * LocalStar.Zorn.vv LocalStar.Zorn.i2 +           -(LocalStar.Zorn.vv LocalStar.Zorn.i1 * LocalStar.Zorn.vv LocalStar.Zorn.i1 +               LocalStar.Zorn.vv LocalStar.Zorn.i3 * LocalStar.Zorn.vv LocalStar.Zorn.i3)) *         (LocalStar.Zorn.vv LocalStar.Zorn.i0 * LocalStar.Zorn.vv LocalStar.Zorn.i0 +             LocalStar.Zorn.vv LocalStar.Zorn.i2 * LocalStar.Zorn.vv LocalStar.Zorn.i2 +           -(LocalStar.Zorn.vv LocalStar.Zorn.i1 * LocalStar.Zorn.vv LocalStar.Zorn.i1 +               LocalStar.Zorn.vv LocalStar.Zorn.i3 * LocalStar.Zorn.vv LocalStar.Zorn.i3)) +       ((LocalStar.Zorn.vv LocalStar.Zorn.i0 * LocalStar.Zorn.vv LocalStar.Zorn.i3 +               -(LocalStar.Zorn.vv LocalStar.Zorn.i1 * LocalStar.Zorn.vv LocalStar.Zorn.i2)) *             (LocalStar.Zorn.vv LocalStar.Zorn.i0 * LocalStar.Zorn.vv LocalStar.Zorn.i3 +               -(LocalStar.Zorn.vv LocalStar.Zorn.i1 * LocalStar.Zorn.vv LocalStar.Zorn.i2)) +           (LocalStar.Zorn.vv LocalStar.Zorn.i0 * LocalStar.Zorn.vv LocalStar.Zorn.i3 +               -(LocalStar.Zorn.vv LocalStar.Zorn.i1 * LocalStar.Zorn.vv LocalStar.Zorn.i2)) *             (LocalStar.Zorn.vv LocalStar.Zorn.i0 * LocalStar.Zorn.vv LocalStar.Zorn.i3 +               -(LocalStar.Zorn.vv LocalStar.Zorn.i1 * LocalStar.Zorn.vv LocalStar.Zorn.i2)) +         ((LocalStar.Zorn.vv LocalStar.Zorn.i0 * LocalStar.Zorn.vv LocalStar.Zorn.i3 +               -(LocalStar.Zorn.vv LocalStar.Zorn.i1 * LocalStar.Zorn.vv LocalStar.Zorn.i2)) *             (LocalStar.Zorn.vv LocalStar.Zorn.i0 * LocalStar.Zorn.vv LocalStar.Zorn.i3 +               -(LocalStar.Zorn.vv LocalStar.Zorn.i1 * LocalStar.Zorn.vv LocalStar.Zorn.i2)) +           (LocalStar.Zorn.vv LocalStar.Zorn.i0 * LocalStar.Zorn.vv LocalStar.Zorn.i3 +               -(LocalStar.Zorn.vv LocalStar.Zorn.i1 * LocalStar.Zorn.vv LocalStar.Zorn.i2)) *             (LocalStar.Zorn.vv LocalStar.Zorn.i0 * LocalStar.Zorn.vv LocalStar.Zorn.i3 +               -(LocalStar.Zorn.vv LocalStar.Zorn.i1 * LocalStar.Zorn.vv LocalStar.Zorn.i2))))) =   Bool.true"
+    },
+    "LocalStar.PLie.b22h_boost_cert": {
+      "module": "LocalStar.ResponseGenesisLieBasisReconstruction",
+      "type": "LocalStar.Cliff.checkB     (LocalStar.PLie.b22hBoostFormula LocalStar.PolyId.PE.zero LocalStar.PLie.b22hSymH LocalStar.Cliff.sB)     { b12 := (LocalStar.PLie.b22hSymH + LocalStar.PLie.b22hSymH) * LocalStar.Cliff.sB.b12,       b13 := (LocalStar.PLie.b22hSymH + LocalStar.PLie.b22hSymH) * LocalStar.Cliff.sB.b13,       b23 := LocalStar.PolyId.PE.zero,       b14 := (LocalStar.PLie.b22hSymH + LocalStar.PLie.b22hSymH) * LocalStar.Cliff.sB.b14,       b24 := LocalStar.PolyId.PE.zero, b34 := LocalStar.PolyId.PE.zero } =   Bool.true"
+    },
+    "LocalStar.transported_histJ_sq": {
+      "module": "LocalStar.HistoryInterface",
+      "type": "∀ {b : TreeN} {i j : Child b},   i ≠ j →     ∀ (x : LocalStar.CV b),       (∀ (l : Child b), l ≠ i → l ≠ j → x l = 𝟘) →         ∀ (l : Child b),           LocalStar.cact               (LocalStar.comp                 (LocalStar.compF                   (LocalStar.tr                     (LocalStar.comm (LocalStar.respR (LocalStar.pairSel i j)) (LocalStar.respR (LocalStar.single i))))))               (LocalStar.cact                 (LocalStar.comp                   (LocalStar.compF                     (LocalStar.tr                       (LocalStar.comm (LocalStar.respR (LocalStar.pairSel i j))                         (LocalStar.respR (LocalStar.single i))))))                 x)               l =             -x l"
+    },
+    "LocalStar.Rootless.omegaProjectiveCylinder_pairing_refinement": {
+      "module": "Rootless_Global.G359ProjectiveCylinderPairing",
+      "type": "∀ (b : TreeN) (J : Word (Child b) → QStar),   LocalStar.Rootless.OmegaProjectiveCylinderCurrent b J →     ∀ {w : Word (Child b)} {T S : LocalStar.Rootless.OmegaCylinderDatum b w},       LocalStar.Rootless.OmegaCylinderDatumRefines T S →         LocalStar.Rootless.omegaCylinderDatumPairing J T = LocalStar.Rootless.omegaCylinderDatumPairing J S"
+    },
+    "LocalStar.Rootless.r177Lorentz_mixed_cert._proof_1_1": {
+      "module": "Rootless_Global.G661HaarLorentzLieGeneration",
+      "type": "LocalStar.Cliff.checkB     (LocalStar.Rootless.r177LPEBracket LocalStar.Rootless.r175PEE12       (LocalStar.Rootless.r177LPEBracket LocalStar.Rootless.r175PEE12         (LocalStar.Rootless.r177Full (LocalStar.Zorn.vv LocalStar.Zorn.i0) (LocalStar.Zorn.vv LocalStar.Zorn.i1)           (LocalStar.Zorn.vv LocalStar.Zorn.i2) (LocalStar.Zorn.vv LocalStar.Zorn.i3)           (LocalStar.Zorn.vv LocalStar.Zorn.i4) (LocalStar.Zorn.vv LocalStar.Zorn.i5))))     (LocalStar.Rootless.r177Mixed LocalStar.PolyId.PE.zero (LocalStar.Zorn.vv LocalStar.Zorn.i1)       (LocalStar.Zorn.vv LocalStar.Zorn.i2) (LocalStar.Zorn.vv LocalStar.Zorn.i3)       (LocalStar.Zorn.vv LocalStar.Zorn.i4)) =   Bool.true"
+    },
+    "LocalStar.r223_histJ_not_swap_invariant": {
+      "module": "RESEARCH_R223_UNITARY_CONTEXT.R223_HistoryOrientation",
+      "type": "∀ {b : TreeN} {i j : Child b},   i ≠ j →     ¬∀ (l m : Child b), LocalStar.histJ i j (LocalStar.swapC i j l) (LocalStar.swapC i j m) = LocalStar.histJ i j l m"
+    },
+    "LocalStar.Rootless.r177Lorentz_PlusExtract_cert._proof_1_1": {
+      "module": "Rootless_Global.G661HaarLorentzLieGeneration",
+      "type": "LocalStar.Cliff.checkB     (LocalStar.Cliff.addB       (LocalStar.Cliff.smulB (LocalStar.Zorn.vv LocalStar.Zorn.i0 + LocalStar.Zorn.vv LocalStar.Zorn.i1)         (LocalStar.Cliff.addB           (LocalStar.Rootless.r177Mixed LocalStar.PolyId.PE.zero (LocalStar.Zorn.vv LocalStar.Zorn.i0)             (LocalStar.Zorn.vv LocalStar.Zorn.i1) (LocalStar.Zorn.vv LocalStar.Zorn.i2)             (LocalStar.Zorn.vv LocalStar.Zorn.i3))           (LocalStar.Cliff.negB             (LocalStar.Rootless.r177LPEBracket LocalStar.Rootless.r175PEE12               (LocalStar.Rootless.r177Mixed LocalStar.PolyId.PE.zero (LocalStar.Zorn.vv LocalStar.Zorn.i0)                 (LocalStar.Zorn.vv LocalStar.Zorn.i1) (LocalStar.Zorn.vv LocalStar.Zorn.i2)                 (LocalStar.Zorn.vv LocalStar.Zorn.i3))))))       (LocalStar.Cliff.negB         (LocalStar.Cliff.smulB (LocalStar.Zorn.vv LocalStar.Zorn.i2 + LocalStar.Zorn.vv LocalStar.Zorn.i3)           (LocalStar.Rootless.r177LPEBracket LocalStar.Rootless.r175PEE34             (LocalStar.Cliff.addB               (LocalStar.Rootless.r177Mixed LocalStar.PolyId.PE.zero (LocalStar.Zorn.vv LocalStar.Zorn.i0)                 (LocalStar.Zorn.vv LocalStar.Zorn.i1) (LocalStar.Zorn.vv LocalStar.Zorn.i2)                 (LocalStar.Zorn.vv LocalStar.Zorn.i3))               (LocalStar.Cliff.negB                 (LocalStar.Rootless.r177LPEBracket LocalStar.Rootless.r175PEE12                   (LocalStar.Rootless.r177Mixed LocalStar.PolyId.PE.zero (LocalStar.Zorn.vv LocalStar.Zorn.i0)                     (LocalStar.Zorn.vv LocalStar.Zorn.i1) (LocalStar.Zorn.vv LocalStar.Zorn.i2)                     (LocalStar.Zorn.vv LocalStar.Zorn.i3)))))))))     (LocalStar.Cliff.smulB       ((LocalStar.Zorn.vv LocalStar.Zorn.i0 + LocalStar.Zorn.vv LocalStar.Zorn.i1) *           (LocalStar.Zorn.vv LocalStar.Zorn.i0 + LocalStar.Zorn.vv LocalStar.Zorn.i1) +         (LocalStar.Zorn.vv LocalStar.Zorn.i2 + LocalStar.Zorn.vv LocalStar.Zorn.i3) *           (LocalStar.Zorn.vv LocalStar.Zorn.i2 + LocalStar.Zorn.vv LocalStar.Zorn.i3))       (LocalStar.Cliff.addB LocalStar.Rootless.r175PEE13 LocalStar.Rootless.r175PEE23)) =   Bool.true"
+    },
+    "LocalStar.Rootless.r177Lorentz_E24": {
+      "module": "Rootless_Global.G661HaarLorentzLieGeneration",
+      "type": "LocalStar.Rootless.r177LBracket LocalStar.Rootless.r175E34 LocalStar.Rootless.r175E23 = LocalStar.Rootless.r175E24"
+    },
+    "LocalStar.Rootless.r162TwistedSkew_pair_right": {
+      "module": "Rootless_Global.G584TwistedSkewLieClosure",
+      "type": "∀ (p : LocalStar.Rootless.OmegaNode TreeN.zero) (a : LocalStar.Rootless.OmegaHaarAnchorIndex)   (F : LocalStar.Rootless.OmegaHaarNamedEnergyCompletion p → LocalStar.Rootless.OmegaHaarNamedEnergyCompletion p),   LocalStar.Rootless.R162TwistedSkew p a F →     ∀ (A B : LocalStar.Rootless.OmegaHaarNamedEnergyCompletion p),       LocalStar.Rootless.r161TwistedPair p a A (F B) = -LocalStar.Rootless.r161TwistedPair p a (F A) B"
+    },
+    "_private.LocalStar.ResponseLorentzDiagonalCore.0.LocalStar.PLie.b12d_cert_offdiagonal._proof_1_1": {
+      "module": "LocalStar.ResponseLorentzDiagonalCore",
+      "type": "LocalStar.PolyId.polyCheck     (LocalStar.PLie.b12dTenP * LocalStar.Zorn.vv LocalStar.Zorn.i1 +       -(LocalStar.PLie.b12dThreeP * (LocalStar.Zorn.vv LocalStar.Zorn.i1 + -LocalStar.Zorn.vv LocalStar.Zorn.i0)))     (LocalStar.PLie.b12dThreeP * LocalStar.Zorn.vv LocalStar.Zorn.i0 +       LocalStar.PLie.b12dSevenP * LocalStar.Zorn.vv LocalStar.Zorn.i1) =   Bool.true"
+    },
+    "LocalStar.Rootless.r162TwistedSkew_scale": {
+      "module": "Rootless_Global.G584TwistedSkewLieClosure",
+      "type": "∀ (p : LocalStar.Rootless.OmegaNode TreeN.zero) (a : LocalStar.Rootless.OmegaHaarAnchorIndex)   (F : LocalStar.Rootless.OmegaHaarNamedEnergyCompletion p → LocalStar.Rootless.OmegaHaarNamedEnergyCompletion p),   LocalStar.Rootless.R162TwistedSkew p a F →     ∀ (A : LocalStar.Rootless.OmegaHaarNamedEnergyCompletion p) (r : TreeR QStar),       F (LocalStar.Rootless.omegaHaarCompletion_scale p r A) = LocalStar.Rootless.omegaHaarCompletion_scale p r (F A)"
+    },
+    "LocalStar.Rootless.r177Lorentz_mixedProduct_cert": {
+      "module": "Rootless_Global.G661HaarLorentzLieGeneration",
+      "type": "LocalStar.PolyId.polyCheck     (((LocalStar.Zorn.vv LocalStar.Zorn.i0 + LocalStar.Zorn.vv LocalStar.Zorn.i1) *           (LocalStar.Zorn.vv LocalStar.Zorn.i0 + LocalStar.Zorn.vv LocalStar.Zorn.i1) +         (LocalStar.Zorn.vv LocalStar.Zorn.i2 + LocalStar.Zorn.vv LocalStar.Zorn.i3) *           (LocalStar.Zorn.vv LocalStar.Zorn.i2 + LocalStar.Zorn.vv LocalStar.Zorn.i3)) *       ((LocalStar.Zorn.vv LocalStar.Zorn.i0 + -LocalStar.Zorn.vv LocalStar.Zorn.i1) *           (LocalStar.Zorn.vv LocalStar.Zorn.i0 + -LocalStar.Zorn.vv LocalStar.Zorn.i1) +         (LocalStar.Zorn.vv LocalStar.Zorn.i2 + -LocalStar.Zorn.vv LocalStar.Zorn.i3) *           (LocalStar.Zorn.vv LocalStar.Zorn.i2 + -LocalStar.Zorn.vv LocalStar.Zorn.i3)))     ((LocalStar.Zorn.vv LocalStar.Zorn.i0 * LocalStar.Zorn.vv LocalStar.Zorn.i0 +             LocalStar.Zorn.vv LocalStar.Zorn.i2 * LocalStar.Zorn.vv LocalStar.Zorn.i2 +           -(LocalStar.Zorn.vv LocalStar.Zorn.i1 * LocalStar.Zorn.vv LocalStar.Zorn.i1 +               LocalStar.Zorn.vv LocalStar.Zorn.i3 * LocalStar.Zorn.vv LocalStar.Zorn.i3)) *         (LocalStar.Zorn.vv LocalStar.Zorn.i0 * LocalStar.Zorn.vv LocalStar.Zorn.i0 +             LocalStar.Zorn.vv LocalStar.Zorn.i2 * LocalStar.Zorn.vv LocalStar.Zorn.i2 +           -(LocalStar.Zorn.vv LocalStar.Zorn.i1 * LocalStar.Zorn.vv LocalStar.Zorn.i1 +               LocalStar.Zorn.vv LocalStar.Zorn.i3 * LocalStar.Zorn.vv LocalStar.Zorn.i3)) +       ((LocalStar.Zorn.vv LocalStar.Zorn.i0 * LocalStar.Zorn.vv LocalStar.Zorn.i3 +               -(LocalStar.Zorn.vv LocalStar.Zorn.i1 * LocalStar.Zorn.vv LocalStar.Zorn.i2)) *             (LocalStar.Zorn.vv LocalStar.Zorn.i0 * LocalStar.Zorn.vv LocalStar.Zorn.i3 +               -(LocalStar.Zorn.vv LocalStar.Zorn.i1 * LocalStar.Zorn.vv LocalStar.Zorn.i2)) +           (LocalStar.Zorn.vv LocalStar.Zorn.i0 * LocalStar.Zorn.vv LocalStar.Zorn.i3 +               -(LocalStar.Zorn.vv LocalStar.Zorn.i1 * LocalStar.Zorn.vv LocalStar.Zorn.i2)) *             (LocalStar.Zorn.vv LocalStar.Zorn.i0 * LocalStar.Zorn.vv LocalStar.Zorn.i3 +               -(LocalStar.Zorn.vv LocalStar.Zorn.i1 * LocalStar.Zorn.vv LocalStar.Zorn.i2)) +         ((LocalStar.Zorn.vv LocalStar.Zorn.i0 * LocalStar.Zorn.vv LocalStar.Zorn.i3 +               -(LocalStar.Zorn.vv LocalStar.Zorn.i1 * LocalStar.Zorn.vv LocalStar.Zorn.i2)) *             (LocalStar.Zorn.vv LocalStar.Zorn.i0 * LocalStar.Zorn.vv LocalStar.Zorn.i3 +               -(LocalStar.Zorn.vv LocalStar.Zorn.i1 * LocalStar.Zorn.vv LocalStar.Zorn.i2)) +           (LocalStar.Zorn.vv LocalStar.Zorn.i0 * LocalStar.Zorn.vv LocalStar.Zorn.i3 +               -(LocalStar.Zorn.vv LocalStar.Zorn.i1 * LocalStar.Zorn.vv LocalStar.Zorn.i2)) *             (LocalStar.Zorn.vv LocalStar.Zorn.i0 * LocalStar.Zorn.vv LocalStar.Zorn.i3 +               -(LocalStar.Zorn.vv LocalStar.Zorn.i1 * LocalStar.Zorn.vv LocalStar.Zorn.i2))))) =   Bool.true"
+    },
+    "LocalStar.Rootless.r161TwistedPair_scale_right": {
+      "module": "Rootless_Global.G581HaarReflectionTwistedPair",
+      "type": "∀ (p : LocalStar.Rootless.OmegaNode TreeN.zero) (a : LocalStar.Rootless.OmegaHaarAnchorIndex)   (A B : LocalStar.Rootless.OmegaHaarNamedEnergyCompletion p) (r : TreeR QStar),   LocalStar.Rootless.r161TwistedPair p a A (LocalStar.Rootless.omegaHaarCompletion_scale p r B) =     r * LocalStar.Rootless.r161TwistedPair p a A B"
+    },
+    "_private.LocalStar.GreenProjective.0.LocalStar.Green.dropL.match_3.eq_2": {
+      "module": "LocalStar.GreenProjective",
+      "type": "∀ {α : Type} (motive : List α → Sort u_1) (a : α) (l : List α) (h_1 : Unit → motive [])   (h_2 : (a : α) → (l : List α) → motive (a :: l)),   (match a :: l with     | [] => h_1 ()     | a :: l => h_2 a l) =     h_2 a l"
+    },
+    "LocalStar.Rootless.r162TwistedSkew_mixed": {
+      "module": "Rootless_Global.G584TwistedSkewLieClosure",
+      "type": "∀ (p : LocalStar.Rootless.OmegaNode TreeN.zero) (a d : LocalStar.Rootless.OmegaHaarAnchorIndex),   LocalStar.Rootless.R162TwistedSkew p a (LocalStar.Rootless.r161Mixed p a d)"
+    },
+    "_private.RESEARCH_R237_GENESIS_DYNAMICS.R237_SplitMotion.0.LocalStar.Rootless.r237_cert_boost_comp_x._proof_1_1": {
+      "module": "RESEARCH_R237_GENESIS_DYNAMICS.R237_SplitMotion",
+      "type": "LocalStar.PolyId.polyCheck     (LocalStar.PolyId.PE.var TreeN.zero *         (LocalStar.PolyId.PE.var TreeN.zero.succ.succ * LocalStar.PolyId.PE.var TreeN.zero.succ.succ.succ.succ +           LocalStar.PolyId.PE.var TreeN.zero.succ.succ.succ *             LocalStar.PolyId.PE.var TreeN.zero.succ.succ.succ.succ.succ) +       LocalStar.PolyId.PE.var TreeN.zero.succ *         (LocalStar.PolyId.PE.var TreeN.zero.succ.succ.succ * LocalStar.PolyId.PE.var TreeN.zero.succ.succ.succ.succ +           LocalStar.PolyId.PE.var TreeN.zero.succ.succ * LocalStar.PolyId.PE.var TreeN.zero.succ.succ.succ.succ.succ))     ((LocalStar.PolyId.PE.var TreeN.zero * LocalStar.PolyId.PE.var TreeN.zero.succ.succ +           LocalStar.PolyId.PE.var TreeN.zero.succ * LocalStar.PolyId.PE.var TreeN.zero.succ.succ.succ) *         LocalStar.PolyId.PE.var TreeN.zero.succ.succ.succ.succ +       (LocalStar.PolyId.PE.var TreeN.zero * LocalStar.PolyId.PE.var TreeN.zero.succ.succ.succ +           LocalStar.PolyId.PE.var TreeN.zero.succ * LocalStar.PolyId.PE.var TreeN.zero.succ.succ) *         LocalStar.PolyId.PE.var TreeN.zero.succ.succ.succ.succ.succ) =   Bool.true"
+    },
+    "LocalStar.Rootless.r177Split_twistedPair_classification": {
+      "module": "Rootless_Global.G662HaarSplitLieGeneration",
+      "type": "∀ (r t s w : LocalStar.Rootless.R175Scalar),   𝟘 < r →     𝟘 < t →       𝟘 < s →         𝟘 < w →           s * s = 𝟙 + -(r * r) →             w * w = 𝟙 + -(t * t) →               ∀ (B : LocalStar.Rootless.r175Biv),                 have M := LocalStar.Rootless.r175Second (r * t) (r * w) (-(s * t)) (s * w);                 have L' := LocalStar.Rootless.r177SignBiv LocalStar.Rootless.r177SplitSigns LocalStar.Rootless.r175E12;                 have M' := LocalStar.Rootless.r177SignBiv LocalStar.Rootless.r177SplitSigns M;                 (r * r = t * t →                     (LocalStar.Rootless.r177Generated LocalStar.Rootless.r177SplitSigns L' M' B ↔                       LocalStar.Rootless.r177SplitMember B)) ∧                   (TreeR.RApart (r * r + -(t * t)) 𝟘 →                     LocalStar.Rootless.r177Generated LocalStar.Rootless.r177SplitSigns L' M' B)"
+    },
+    "LocalStar.Rootless.omegaFiniteEdgeIntegral_drops": {
+      "module": "Rootless_Global.G232FiniteEdgeIntegral",
+      "type": "∀ (a : LocalStar.Rootless.OmegaNode TreeN.zero) (F : List (LocalStar.Rootless.OmegaOrientedEdge TreeN.zero)),   ListOps.NodupL F →     ∀ (c : LocalStar.Rootless.OmegaOrientedEdge TreeN.zero → QStar),       (∀ (e : LocalStar.Rootless.OmegaOrientedEdge TreeN.zero), ¬ListOps.InL e F → c e = 𝟘) →         ∀ (e : LocalStar.Rootless.OmegaOrientedEdge TreeN.zero),           LocalStar.Rootless.omegaEdgeDrop TreeN.zero (LocalStar.Rootless.omegaFiniteEdgeIntegral a F c) e = c e"
+    },
+    "LocalStar.Green.klim_dual_inverse_projective": {
+      "module": "LocalStar.LimitDuality",
+      "type": "∀ {b : TreeN},   TreeN.one.PathLT b →     ∀ {B C : LocalStar.Ground.Terminals b},       (∀ (z : Word (Child b)), ListOps.InL z B.list → ListOps.InL z C.list) →         ∀ (j : Word (Child b) → QStar),           (∀ (z : Word (Child b)), ListOps.InL z C.list → ¬ListOps.InL z B.list → j z = 𝟘) →             ∀ {x : Word (Child b)},               ListOps.InL x B.list →                 (LocalStar.sumL C.list fun z => LocalStar.Green.Ginv C x z * j z) =                   LocalStar.sumL B.list fun z => LocalStar.Green.Ginv B x z * j z"
+    },
+    "LocalStar.Rootless.r177Lorentz_signFirst_cert._proof_1_1": {
+      "module": "Rootless_Global.G661HaarLorentzLieGeneration",
+      "type": "LocalStar.Cliff.checkB     (LocalStar.Rootless.r177SignBiv LocalStar.Rootless.r177LorentzPESigns LocalStar.Rootless.r175PEE12)     (LocalStar.Cliff.negB LocalStar.Rootless.r175PEE12) =   Bool.true"
+    },
+    "LocalStar.Rootless.r177Lorentz_E23": {
+      "module": "Rootless_Global.G661HaarLorentzLieGeneration",
+      "type": "LocalStar.Rootless.r177LBracket LocalStar.Rootless.r175E12 LocalStar.Rootless.r175E13 =   LocalStar.Cliff.negB LocalStar.Rootless.r175E23"
+    },
+    "_private.LocalStar.GreenProjective.0.LocalStar.Green.dropL.match_1.eq_2": {
+      "module": "LocalStar.GreenProjective",
+      "type": "∀ (motive : Bool → Sort u_1) (h_1 : Unit → motive Bool.true) (h_2 : Unit → motive Bool.false),   (match Bool.false with     | Bool.true => h_1 ()     | Bool.false => h_2 ()) =     h_2 ()"
+    },
+    "LocalStar.Rootless.r181Holonomy_not_unique_endpoint": {
+      "module": "Rootless_Global.G689HaarHolonomyEndpoint",
+      "type": "∀ (p v : LocalStar.Rootless.OmegaNode TreeN.zero) (c : TreeN) (M : LocalStar.Rootless.r173Marking c)   (H : LocalStar.Rootless.OmegaHaarNamedEnergyCompletion p → LocalStar.Rootless.OmegaHaarNamedEnergyCompletion p),   LocalStar.Rootless.r173Holonomy p v c M H →     ∀ (U : LocalStar.Rootless.OmegaHaarNamedEnergyCompletion p),       H U ≠ U →         ¬∃ endpoint,             ∀               (K :                 LocalStar.Rootless.OmegaHaarNamedEnergyCompletion p →                   LocalStar.Rootless.OmegaHaarNamedEnergyCompletion p),               LocalStar.Rootless.r173Holonomy p v c M K → K U = endpoint"
+    },
+    "LocalStar.PLie.b22h_boost_reconstructed": {
+      "module": "LocalStar.ResponseGenesisLieBasisReconstruction",
+      "type": "∀ (B : LocalStar.Cliff.Biv QStar),   LocalStar.PLie.b22hBoostSum B = { b12 := B.b12, b13 := B.b13, b23 := 𝟘, b14 := B.b14, b24 := 𝟘, b34 := 𝟘 }"
+    },
+    "_private.LocalStar.ResponseLorentzB13GenesisWedge.0.LocalStar.PLie.b16_wedge_cert._proof_1_1": {
+      "module": "LocalStar.ResponseLorentzB13GenesisWedge",
+      "type": "LocalStar.PolyId.polyCheck     (LocalStar.Zorn.vv LocalStar.Zorn.i0 *         (LocalStar.Zorn.vv LocalStar.Zorn.i4 * LocalStar.Zorn.vv LocalStar.Zorn.i3 +           -LocalStar.Zorn.vv LocalStar.Zorn.i2) +       -((LocalStar.Zorn.vv LocalStar.Zorn.i4 * LocalStar.Zorn.vv LocalStar.Zorn.i1 +             -LocalStar.Zorn.vv LocalStar.Zorn.i0) *           LocalStar.Zorn.vv LocalStar.Zorn.i2))     (LocalStar.Zorn.vv LocalStar.Zorn.i4 *       (LocalStar.Zorn.vv LocalStar.Zorn.i0 * LocalStar.Zorn.vv LocalStar.Zorn.i3 +         -(LocalStar.Zorn.vv LocalStar.Zorn.i1 * LocalStar.Zorn.vv LocalStar.Zorn.i2))) =   Bool.true"
+    },
+    "LocalStar.Rootless.omegaSolvedTerminalTrackedLimit_eq_pathIntegral": {
+      "module": "Rootless_Global.G187SolverCompletionBridge",
+      "type": "∀ (anchor : LocalStar.Rootless.OmegaNode TreeN.zero)   (terminals : TreeN → List (LocalStar.Rootless.OmegaNode TreeN.zero))   (ha : ∀ (n : TreeN), ListOps.InL anchor (terminals n))   (hnested :     ∀ (n m : TreeN),       n.PathLE m →         ∀ (v : LocalStar.Rootless.OmegaNode TreeN.zero), ListOps.InL v (terminals n) → ListOps.InL v (terminals m))   (g : LocalStar.Rootless.OmegaNode TreeN.zero → QStar) (μ : TreeN → TreeN)   (hE : TOField.IsModulus (LocalStar.Rootless.omegaSolvedTerminalChain anchor terminals ha hnested g).energy μ)   (pin v : LocalStar.Rootless.OmegaNode TreeN.zero),   (LocalStar.Rootless.omegaTrackedRationalLimit           (LocalStar.Rootless.omegaSolvedTerminalTrackedData anchor terminals ha hnested g μ hE) pin).potential       v =     LocalStar.Rootless.omegaChainLimitPotential       (LocalStar.Rootless.omegaSolvedTerminalChain anchor terminals ha hnested g) μ ⋯ pin v"
+    },
+    "LocalStar.PLie.b22p_liegen_lorentz": {
+      "module": "LocalStar.ResponseGenesisFivepointLieCharacterization",
+      "type": "∀ {X : LocalStar.Op LocalStar.four}, LocalStar.LieGen LocalStar.PLie.b22mMixedFam X → LocalStar.PLie.b22pLorentzDZ X"
+    },
+    "LocalStar.Rootless.omegaProjectiveCylinderCurrent_descendants": {
+      "module": "Rootless_Global.G308CylinderRefinement",
+      "type": "∀ (b : TreeN) (J : Word (Child b) → QStar),   LocalStar.Rootless.OmegaProjectiveCylinderCurrent b J →     ∀ (n : TreeN) (w : Word (Child b)), (LocalStar.Rootless.omegaWordLevelSum b n fun u => J (ListOps.appL u w)) = J w"
+    },
+    "_private.LocalStar.ResponseGenesisLieBasisReconstruction.0.LocalStar.PLie.b22h_boost_cert._proof_1_1": {
+      "module": "LocalStar.ResponseGenesisLieBasisReconstruction",
+      "type": "LocalStar.Cliff.checkB     (LocalStar.PLie.b22hBoostFormula LocalStar.PolyId.PE.zero LocalStar.PLie.b22hSymH LocalStar.Cliff.sB)     { b12 := (LocalStar.PLie.b22hSymH + LocalStar.PLie.b22hSymH) * LocalStar.Cliff.sB.b12,       b13 := (LocalStar.PLie.b22hSymH + LocalStar.PLie.b22hSymH) * LocalStar.Cliff.sB.b13,       b23 := LocalStar.PolyId.PE.zero,       b14 := (LocalStar.PLie.b22hSymH + LocalStar.PLie.b22hSymH) * LocalStar.Cliff.sB.b14,       b24 := LocalStar.PolyId.PE.zero, b34 := LocalStar.PolyId.PE.zero } =   Bool.true"
+    },
+    "LocalStar.Rootless.r177Lorentz_rotatedDet_cert": {
+      "module": "Rootless_Global.G661HaarLorentzLieGeneration",
+      "type": "LocalStar.PolyId.polyCheck     (LocalStar.Zorn.vv LocalStar.Zorn.i1 * LocalStar.Zorn.vv LocalStar.Zorn.i3 *         -(LocalStar.Zorn.vv LocalStar.Zorn.i0 * LocalStar.Zorn.vv LocalStar.Zorn.i3) +       -(-(LocalStar.Zorn.vv LocalStar.Zorn.i1 * LocalStar.Zorn.vv LocalStar.Zorn.i2) *           -(LocalStar.Zorn.vv LocalStar.Zorn.i0 * LocalStar.Zorn.vv LocalStar.Zorn.i2)))     (-(LocalStar.Zorn.vv LocalStar.Zorn.i0 * LocalStar.Zorn.vv LocalStar.Zorn.i1) *       (LocalStar.Zorn.vv LocalStar.Zorn.i2 * LocalStar.Zorn.vv LocalStar.Zorn.i2 +         LocalStar.Zorn.vv LocalStar.Zorn.i3 * LocalStar.Zorn.vv LocalStar.Zorn.i3)) =   Bool.true"
+    },
+    "LocalStar.Rootless.r177Lorentz_E14_cert._proof_1_1": {
+      "module": "Rootless_Global.G661HaarLorentzLieGeneration",
+      "type": "LocalStar.Cliff.checkB (LocalStar.Rootless.r177LPEBracket LocalStar.Rootless.r175PEE34 LocalStar.Rootless.r175PEE13)     LocalStar.Rootless.r175PEE14 =   Bool.true"
+    },
+    "LocalStar.Rootless.r162TwistedSkew_linearCombination": {
+      "module": "Rootless_Global.G584TwistedSkewLieClosure",
+      "type": "∀ (p : LocalStar.Rootless.OmegaNode TreeN.zero) (a : LocalStar.Rootless.OmegaHaarAnchorIndex)   (F G : LocalStar.Rootless.OmegaHaarNamedEnergyCompletion p → LocalStar.Rootless.OmegaHaarNamedEnergyCompletion p),   LocalStar.Rootless.R162TwistedSkew p a F →     LocalStar.Rootless.R162TwistedSkew p a G →       ∀ (r s : TreeR QStar),         LocalStar.Rootless.R162TwistedSkew p a fun A =>           LocalStar.Rootless.omegaHaarCompletion_add p (LocalStar.Rootless.omegaHaarCompletion_scale p r (F A))             (LocalStar.Rootless.omegaHaarCompletion_scale p s (G A))"
+    },
+    "LocalStar.Rootless.r173Holonomy_congr": {
+      "module": "Rootless_Global.G636HaarBasedMarkingHolonomy",
+      "type": "∀ (p v : LocalStar.Rootless.OmegaNode TreeN.zero) (c : TreeN) (M : LocalStar.Rootless.r173Marking c)   (H K : LocalStar.Rootless.OmegaHaarNamedEnergyCompletion p → LocalStar.Rootless.OmegaHaarNamedEnergyCompletion p),   LocalStar.Rootless.r173Holonomy p v c M H →     (∀ (U : LocalStar.Rootless.OmegaHaarNamedEnergyCompletion p),         LocalStar.Rootless.r173MarkingMember p v c M U → K U = H U) →       LocalStar.Rootless.r173Holonomy p v c M K"
+    },
+    "LocalStar.PLie.b21_lorentz_biv_skew": {
+      "module": "LocalStar.ResponseGenesisLorentzBivector",
+      "type": "∀ (B : LocalStar.Cliff.Biv QStar),   LocalStar.Cliff.SkewV LocalStar.PLie.b21LorentzD1 LocalStar.PLie.b21LorentzD2 LocalStar.PLie.b21LorentzD3     LocalStar.PLie.b21LorentzD4 (LocalStar.PLie.b21LorentzBivAction B)"
+    },
+    "LocalStar.PLie.b21_lorentz_top_sq": {
+      "module": "LocalStar.ResponseGenesisLorentzCliffordVolume",
+      "type": "LocalStar.PLie.b21LorentzCliff.mul LocalStar.PLie.b21LorentzTop LocalStar.PLie.b21LorentzTop =   LocalStar.PLie.b21LorentzCliff.scal (-LocalStar.Cliff.fiveG 𝟙)"
+    },
+    "LocalStar.Quat.histJ_ttT_mem_adQ": {
+      "module": "LocalStar.QuaternionLie",
+      "type": "∀ {σ : QStar},   σ * σ = 𝟙 →     ∀ (i j : Child LocalStar.four),       LocalStar.Quat.adQ σ (LocalStar.Quat.vecOf σ (LocalStar.Zorn.ttT (LocalStar.histJ i j))) =         LocalStar.Zorn.ttT (LocalStar.histJ i j)"
+    },
+    "LocalStar.Rootless.omegaChain_genericLimit_eq_pathIntegral": {
+      "module": "Rootless_Global.G0j60SchurChainCompletionIdentification",
+      "type": "∀ (C : LocalStar.Rootless.OmegaFreeTerminalChain) (μ : TreeN → TreeN)   (hμ : LocalStar.Rootless.OmegaChainPrimitiveTailMod C μ) (anchor v : LocalStar.Rootless.OmegaNode TreeN.zero),   (LocalStar.Rootless.omegaChainGenericCauchyLimit C μ hμ anchor).potential v =     LocalStar.Rootless.omegaChainLimitPotential C μ hμ anchor v"
+    },
+    "LocalStar.Green.Ginv_projective": {
+      "module": "LocalStar.GreenProjective",
+      "type": "∀ {b : TreeN},   TreeN.one.PathLT b →     ∀ {B C : LocalStar.Ground.Terminals b},       (∀ (z : Word (Child b)), ListOps.InL z B.list → ListOps.InL z C.list) →         ∀ {x y : Word (Child b)},           ListOps.InL x B.list → ListOps.InL y B.list → LocalStar.Green.Ginv C x y = LocalStar.Green.Ginv B x y"
+    },
+    "LocalStar.Rootless.omegaFiniteRealEdgeIntegral_energy_isLUB": {
+      "module": "Rootless_Global.G325FiniteRealEdgeSurjectivity",
+      "type": "∀ (a : LocalStar.Rootless.OmegaNode TreeN.zero) (F : List (LocalStar.Rootless.OmegaOrientedEdge TreeN.zero)),   ListOps.NodupL F →     ∀ (f : LocalStar.Rootless.OmegaOrientedEdge TreeN.zero → TreeR QStar),       TreeR.IsLUB         (LocalStar.Rootless.OmegaRealSampleEnergySet (LocalStar.Rootless.omegaFiniteRealEdgeIntegral a F f).potential)         (LocalStar.Rootless.omegaRealEnergyOn (LocalStar.Rootless.omegaFiniteRealEdgeIntegral a F f).potential F)"
+    },
+    "_private.LocalStar.ResponseLorentzB13TransverseGram.0.LocalStar.PLie.b13w_pair_cert_12._proof_1_1": {
+      "module": "LocalStar.ResponseLorentzB13TransverseGram",
+      "type": "LocalStar.PolyId.polyCheck     (LocalStar.PolyId.PE.zero + LocalStar.Zorn.vv LocalStar.Zorn.i0 * LocalStar.Zorn.vv LocalStar.Zorn.i0 +           LocalStar.Zorn.vv LocalStar.Zorn.i0 * -LocalStar.Zorn.vv LocalStar.Zorn.i0 +         -LocalStar.Zorn.vv LocalStar.Zorn.i0 * LocalStar.Zorn.vv LocalStar.Zorn.i0 +       -LocalStar.Zorn.vv LocalStar.Zorn.i0 * -LocalStar.Zorn.vv LocalStar.Zorn.i0)     LocalStar.PolyId.PE.zero =   Bool.true"
+    },
+    "LocalStar.Rootless.r237_alg_boost_pair": {
+      "module": "RESEARCH_R237_GENESIS_DYNAMICS.R237_SplitMotion",
+      "type": "∀ (a b x y u v : TreeR QStar),   (a * x + b * y) * (a * u + b * v) + -((b * x + a * y) * (b * u + a * v)) = (a * a + -(b * b)) * (x * u + -(y * v))"
+    },
+    "LocalStar.PLie.b22_boost4": {
+      "module": "LocalStar.ResponseGenesisLieBivectorAlgebra",
+      "type": "LocalStar.PLie.b22IsBoost LocalStar.PLie.b22Biv4"
+    },
+    "_private.LocalStar.ResponseLorentzDefect.0.LocalStar.PLie.b11_cancel_cert._proof_1_1": {
+      "module": "LocalStar.ResponseLorentzDefect",
+      "type": "LocalStar.PolyId.polyCheck     (LocalStar.Zorn.vv LocalStar.Zorn.i0 + LocalStar.Zorn.vv LocalStar.Zorn.i1 +       -(LocalStar.Zorn.vv LocalStar.Zorn.i2 + LocalStar.Zorn.vv LocalStar.Zorn.i1))     (LocalStar.Zorn.vv LocalStar.Zorn.i0 + -LocalStar.Zorn.vv LocalStar.Zorn.i2) =   Bool.true"
+    },
+    "LocalStar.Rootless.omegaProjectiveCylinderCurrent_refinement": {
+      "module": "Rootless_Global.G308CylinderRefinement",
+      "type": "∀ (b : TreeN) (J : Word (Child b) → QStar),   LocalStar.Rootless.OmegaProjectiveCylinderCurrent b J →     ∀ {w : Word (Child b)} (T : LocalStar.Rootless.OmegaCylinderRefinement b w),       LocalStar.Rootless.omegaCylinderRefinementSum J T = J w"
+    },
+    "LocalStar.Rootless.r177Lorentz_E24_cert._proof_1_1": {
+      "module": "Rootless_Global.G661HaarLorentzLieGeneration",
+      "type": "LocalStar.Cliff.checkB (LocalStar.Rootless.r177LPEBracket LocalStar.Rootless.r175PEE34 LocalStar.Rootless.r175PEE23)     LocalStar.Rootless.r175PEE24 =   Bool.true"
+    },
+    "LocalStar.PLie.b20_canonical_history_lorentz": {
+      "module": "LocalStar.ResponseLorentzB13GenesisHistoryZorn",
+      "type": "∀ (v : Word (Child LocalStar.four)),   LocalStar.opMul       (LocalStar.comm (LocalStar.ordHist v LocalStar.Zorn.ordId).finalResp         (LocalStar.respR (LocalStar.ordSel [LocalStar.q3, LocalStar.q2, LocalStar.q1])))       LocalStar.PLie.b12RawForm =     LocalStar.opSmul LocalStar.PLie.b12gFour (LocalStar.PLie.singletonMixed LocalStar.q4)"
+    },
+    "LocalStar.Task13Tests.b4_histJ_no_descent": {
+      "module": "LocalStar.Task13Tests",
+      "type": "LocalStar.histJ LocalStar.Tests.c4a LocalStar.Tests.c4b LocalStar.Tests.c4a LocalStar.Tests.c4a = 𝟘 ∧   ¬∀ (l : Child LocalStar.four),       LocalStar.cact (LocalStar.dropC LocalStar.Tests.c4a (LocalStar.histJ LocalStar.Tests.c4a LocalStar.Tests.c4b))           (LocalStar.cact             (LocalStar.dropC LocalStar.Tests.c4a (LocalStar.histJ LocalStar.Tests.c4a LocalStar.Tests.c4b))             (FinSum.delta LocalStar.Tests.c4a 𝟙))           l =         -FinSum.delta LocalStar.Tests.c4a 𝟙 l"
+    },
+    "LocalStar.PLie.b22_boost1": {
+      "module": "LocalStar.ResponseGenesisLieBivectorAlgebra",
+      "type": "LocalStar.PLie.b22IsBoost LocalStar.PLie.b22Biv1"
+    },
+    "LocalStar.Rootless.r237_boost_plane": {
+      "module": "RESEARCH_R237_GENESIS_DYNAMICS.R237_SplitMotion",
+      "type": "∀ (o : LocalStar.Rootless.OmegaNode TreeN.zero) (a b x y : TreeR QStar),   LocalStar.Rootless.r237Boost o a b (LocalStar.Rootless.r230Plane o x y) =     LocalStar.Rootless.r230Plane o (a * x + b * y) (b * x + a * y)"
+    },
+    "_private.RESEARCH_R237_GENESIS_DYNAMICS.R237_SplitMotion.0.LocalStar.Rootless.r237_cert_boost_reverse_y._proof_1_1": {
+      "module": "RESEARCH_R237_GENESIS_DYNAMICS.R237_SplitMotion",
+      "type": "LocalStar.PolyId.polyCheck     (-LocalStar.PolyId.PE.var TreeN.zero.succ *         (LocalStar.PolyId.PE.var TreeN.zero * LocalStar.PolyId.PE.var TreeN.zero.succ.succ +           LocalStar.PolyId.PE.var TreeN.zero.succ * LocalStar.PolyId.PE.var TreeN.zero.succ.succ.succ) +       LocalStar.PolyId.PE.var TreeN.zero *         (LocalStar.PolyId.PE.var TreeN.zero.succ * LocalStar.PolyId.PE.var TreeN.zero.succ.succ +           LocalStar.PolyId.PE.var TreeN.zero * LocalStar.PolyId.PE.var TreeN.zero.succ.succ.succ))     ((LocalStar.PolyId.PE.var TreeN.zero * LocalStar.PolyId.PE.var TreeN.zero +         -(LocalStar.PolyId.PE.var TreeN.zero.succ * LocalStar.PolyId.PE.var TreeN.zero.succ)) *       LocalStar.PolyId.PE.var TreeN.zero.succ.succ.succ) =   Bool.true"
+    },
+    "LocalStar.Green.two_projective_regression": {
+      "module": "LocalStar.GreenExamples",
+      "type": "∀ {b : TreeN},   TreeN.one.PathLT b →     ∀ (c : Child b),       LocalStar.Ground.Klim (LocalStar.Ground.twoTerm c) [] [] ≠           LocalStar.Ground.Klim (LocalStar.Ground.rootTerm b) [] [] ∧         LocalStar.Green.Ginv (LocalStar.Ground.twoTerm c) [] [] =             LocalStar.Green.Ginv (LocalStar.Ground.rootTerm b) [] [] ∧           LocalStar.Green.Ginv (LocalStar.Ground.rootTerm b) [] [] = TField.inv (LocalStar.Wired.Ginf b)"
+    },
+    "LocalStar.Rootless.omegaRelativeResponseFunctional_inverse_boost_graph_iff": {
+      "module": "Rootless_Global.G205RelativeDualBoostObstruction",
+      "type": "∀ (anchor : LocalStar.Rootless.OmegaNode TreeN.zero) (vs : List (LocalStar.Rootless.OmegaNode TreeN.zero))   (ha : ListOps.InL anchor vs) (x : LocalStar.Rootless.OmegaRelativeBoundary vs),   x ≠ LocalStar.Rootless.omegaRelativeZero vs →     ∀ (s : QStar),       s ≠ 𝟘 →         ((∀ (z : LocalStar.Rootless.OmegaRelativeBoundary vs),             LocalStar.Rootless.omegaRelativeResponseFunctional anchor vs ha                 (LocalStar.Rootless.omegaRelativeScale vs s x) z =               TField.inv s * LocalStar.Rootless.omegaRelativeResponseFunctional anchor vs ha x z) ↔           s * s = 𝟙)"
+    },
+    "LocalStar.Rootless.r177Lorentz_rotatedDet_positive": {
+      "module": "Rootless_Global.G661HaarLorentzLieGeneration",
+      "type": "∀ (b c u v : LocalStar.Rootless.R175Scalar),   𝟘 < b →     𝟘 < c →       u * u + v * v = 𝟙 → 𝟘 < (c * v * -(b * v) + -(-(c * u) * -(b * u))) * (c * v * -(b * v) + -(-(c * u) * -(b * u)))"
+    },
+    "LocalStar.Rootless.omegaBalancedCylinderCharge_projective": {
+      "module": "Rootless_Global.G308CylinderRefinement",
+      "type": "∀ (b : TreeN) (z : TreeZ) (label : TreeN) (hl : label ≠ TreeN.zero) (amplitude : TreeN → QStar),   LocalStar.Rootless.OmegaProjectiveCylinderCurrent b.succ     (LocalStar.Rootless.omegaBalancedCylinderCharge b z label hl amplitude)"
+    },
+    "LocalStar.PLie.b22_boost_bracket_rotation": {
+      "module": "LocalStar.ResponseGenesisLieBivectorAlgebra",
+      "type": "∀ (B C : LocalStar.Cliff.Biv QStar),   LocalStar.PLie.b22IsBoost B →     LocalStar.PLie.b22IsBoost C →       LocalStar.PLie.b22IsRotation         (LocalStar.Cliff.bbrG LocalStar.PLie.b21LorentzD1 LocalStar.PLie.b21LorentzD2 LocalStar.PLie.b21LorentzD3           LocalStar.PLie.b21LorentzD4 B C)"
+    },
+    "LocalStar.Rootless.r237_boost_comp": {
+      "module": "RESEARCH_R237_GENESIS_DYNAMICS.R237_SplitMotion",
+      "type": "∀ (o : LocalStar.Rootless.OmegaNode TreeN.zero) (a b c d x y : TreeR QStar),   LocalStar.Rootless.r237Boost o a b (LocalStar.Rootless.r237Boost o c d (LocalStar.Rootless.r230Plane o x y)) =     LocalStar.Rootless.r237Boost o (a * c + b * d) (a * d + b * c) (LocalStar.Rootless.r230Plane o x y)"
+    },
+    "LocalStar.Rootless.r177Lorentz_mixed_cert": {
+      "module": "Rootless_Global.G661HaarLorentzLieGeneration",
+      "type": "LocalStar.Cliff.checkB     (LocalStar.Rootless.r177LPEBracket LocalStar.Rootless.r175PEE12       (LocalStar.Rootless.r177LPEBracket LocalStar.Rootless.r175PEE12         (LocalStar.Rootless.r177Full (LocalStar.Zorn.vv LocalStar.Zorn.i0) (LocalStar.Zorn.vv LocalStar.Zorn.i1)           (LocalStar.Zorn.vv LocalStar.Zorn.i2) (LocalStar.Zorn.vv LocalStar.Zorn.i3)           (LocalStar.Zorn.vv LocalStar.Zorn.i4) (LocalStar.Zorn.vv LocalStar.Zorn.i5))))     (LocalStar.Rootless.r177Mixed LocalStar.PolyId.PE.zero (LocalStar.Zorn.vv LocalStar.Zorn.i1)       (LocalStar.Zorn.vv LocalStar.Zorn.i2) (LocalStar.Zorn.vv LocalStar.Zorn.i3)       (LocalStar.Zorn.vv LocalStar.Zorn.i4)) =   Bool.true"
+    },
+    "LocalStar.PLie.b22p_liegen_iff_lorentz": {
+      "module": "LocalStar.ResponseGenesisFivepointLieCharacterization",
+      "type": "∀ (X : LocalStar.Op LocalStar.four), LocalStar.LieGen LocalStar.PLie.b22mMixedFam X ↔ LocalStar.PLie.b22pLorentzDZ X"
+    },
+    "LocalStar.histJ_sq_ij": {
+      "module": "LocalStar.HistoryDuality",
+      "type": "∀ {b : TreeN} {i j : Child b},   i ≠ j →     ∀ (x : LocalStar.CV b),       (∀ (l : Child b), l ≠ i → l ≠ j → x l = 𝟘) →         ∀ (l : Child b), LocalStar.cact (LocalStar.histJ i j) (LocalStar.cact (LocalStar.histJ i j) x) l = -x l"
+    },
+    "LocalStar.Rootless.r173Holonomy_member": {
+      "module": "Rootless_Global.G636HaarBasedMarkingHolonomy",
+      "type": "∀ (p v : LocalStar.Rootless.OmegaNode TreeN.zero) (c : TreeN) (M : LocalStar.Rootless.r173Marking c)   (H : LocalStar.Rootless.OmegaHaarNamedEnergyCompletion p → LocalStar.Rootless.OmegaHaarNamedEnergyCompletion p),   LocalStar.Rootless.r173Holonomy p v c M H →     ∀ (U : LocalStar.Rootless.OmegaHaarNamedEnergyCompletion p),       LocalStar.Rootless.r173MarkingMember p v c M U → LocalStar.Rootless.r173MarkingMember p v c M (H U)"
+    },
+    "LocalStar.Rootless.run2B04_every_marking_has_moving_holonomy": {
+      "module": "ConsolidatedRun2.B04MarkedHolonomy",
+      "type": "∀ (p v : LocalStar.Rootless.OmegaNode TreeN.zero) (c : TreeN) (M : LocalStar.Rootless.r173Marking c),   ∃ H,     LocalStar.Rootless.r173Holonomy p v c M H ∧       H (LocalStar.Rootless.r173MarkingA p v c M) ≠ LocalStar.Rootless.r173MarkingA p v c M"
+    },
+    "LocalStar.Rootless.omegaPassiveDiamond_not_localHistJ_factor": {
+      "module": "Rootless_Global.G125PassiveHistoryLocalObstruction",
+      "type": "∀ {b : TreeN} {i j : Child b},   i ≠ j →     ∀ (anchor : LocalStar.Rootless.OmegaNode TreeN.zero) (vs : List (LocalStar.Rootless.OmegaNode TreeN.zero)),       ListOps.InL anchor vs →         ∀ (c d : LocalStar.Rootless.OmegaNode TreeN.zero)           (g U Uc Ud Ucd Udc : LocalStar.Rootless.OmegaNode TreeN.zero → QStar) (E Ec Ed Ecd Edc : QStar),           LocalStar.Rootless.OmegaFiniteFreeResponse vs g U E →             LocalStar.Rootless.OmegaFiniteFreeResponse (c :: vs) U Uc Ec →               LocalStar.Rootless.OmegaFiniteFreeResponse (d :: vs) U Ud Ed →                 LocalStar.Rootless.OmegaFiniteFreeResponse (d :: c :: vs) Uc Ucd Ecd →                   LocalStar.Rootless.OmegaFiniteFreeResponse (c :: d :: vs) Ud Udc Edc →                     ¬∃ read, read Ucd = LocalStar.histJ i j ∧ read Udc = LocalStar.histJ j i"
+    },
+    "_private.LocalStar.ResponseLorentzB13TransverseGram.0.LocalStar.PLie.b13w_pair_cert_33._proof_1_1": {
+      "module": "LocalStar.ResponseLorentzB13TransverseGram",
+      "type": "LocalStar.PolyId.polyCheck     (LocalStar.PolyId.PE.zero + LocalStar.Zorn.vv LocalStar.Zorn.i0 * LocalStar.Zorn.vv LocalStar.Zorn.i0 +           -LocalStar.Zorn.vv LocalStar.Zorn.i0 * -LocalStar.Zorn.vv LocalStar.Zorn.i0 +         -LocalStar.Zorn.vv LocalStar.Zorn.i0 * -LocalStar.Zorn.vv LocalStar.Zorn.i0 +       LocalStar.Zorn.vv LocalStar.Zorn.i0 * LocalStar.Zorn.vv LocalStar.Zorn.i0)     ((LocalStar.PolyId.PE.one + LocalStar.PolyId.PE.one) * LocalStar.Zorn.vv LocalStar.Zorn.i0 *       ((LocalStar.PolyId.PE.one + LocalStar.PolyId.PE.one) * LocalStar.Zorn.vv LocalStar.Zorn.i0)) =   Bool.true"
+    },
+    "_private.LocalStar.ResponseLorentzLeafEntries.0.LocalStar.PLie.b12f_sum_term_cert._proof_1_1": {
+      "module": "LocalStar.ResponseLorentzLeafEntries",
+      "type": "LocalStar.PolyId.polyCheck     (((LocalStar.Zorn.vv LocalStar.Zorn.i0 + -LocalStar.Zorn.vv LocalStar.Zorn.i2) *           LocalStar.Zorn.vv LocalStar.Zorn.i2 +         LocalStar.Zorn.vv LocalStar.Zorn.i2 *           (LocalStar.Zorn.vv LocalStar.Zorn.i1 + -LocalStar.Zorn.vv LocalStar.Zorn.i2)) *       LocalStar.Zorn.vv LocalStar.Zorn.i3)     ((LocalStar.Zorn.vv LocalStar.Zorn.i0 * LocalStar.Zorn.vv LocalStar.Zorn.i2 +           -(LocalStar.Zorn.vv LocalStar.Zorn.i2 * LocalStar.Zorn.vv LocalStar.Zorn.i2 +               LocalStar.Zorn.vv LocalStar.Zorn.i2 * LocalStar.Zorn.vv LocalStar.Zorn.i2)) *         LocalStar.Zorn.vv LocalStar.Zorn.i3 +       LocalStar.Zorn.vv LocalStar.Zorn.i2 *         (LocalStar.Zorn.vv LocalStar.Zorn.i1 * LocalStar.Zorn.vv LocalStar.Zorn.i3)) =   Bool.true"
+    },
+    "LocalStar.PLie.b17_last_transition_lorentz_entry": {
+      "module": "LocalStar.ResponseLorentzB13GenesisLorentz",
+      "type": "∀ (u w : LocalStar.LV LocalStar.four),   LocalStar.opMul LocalStar.PLie.b15LastTransition LocalStar.PLie.b12RawForm u w =     LocalStar.PLie.b12gFour * LocalStar.PLie.singletonMixed LocalStar.q4 u w"
+    },
+    "LocalStar.Rootless.r162TwistedSkew_bracket": {
+      "module": "Rootless_Global.G584TwistedSkewLieClosure",
+      "type": "∀ (p : LocalStar.Rootless.OmegaNode TreeN.zero) (a : LocalStar.Rootless.OmegaHaarAnchorIndex)   (F G : LocalStar.Rootless.OmegaHaarNamedEnergyCompletion p → LocalStar.Rootless.OmegaHaarNamedEnergyCompletion p),   LocalStar.Rootless.R162TwistedSkew p a F →     LocalStar.Rootless.R162TwistedSkew p a G →       LocalStar.Rootless.R162TwistedSkew p a (LocalStar.Rootless.omegaHaarOperatorBracket p F G)"
+    },
+    "_private.LocalStar.ResponseLorentzB13SpanReconstruction.0.LocalStar.PLie.b13s_cert_3._proof_1_1": {
+      "module": "LocalStar.ResponseLorentzB13SpanReconstruction",
+      "type": "LocalStar.PolyId.polyCheck (LocalStar.PLie.b13sPoly Bool.false Bool.true Bool.false)     (LocalStar.PLie.b13sTarget LocalStar.PLie.b13sC) =   Bool.true"
+    },
+    "LocalStar.Rootless.r161TwistedPair_commutator_selfAdjoint": {
+      "module": "Rootless_Global.G581HaarReflectionTwistedPair",
+      "type": "∀ (p : LocalStar.Rootless.OmegaNode TreeN.zero) (a d : LocalStar.Rootless.OmegaHaarAnchorIndex)   (A B : LocalStar.Rootless.OmegaHaarNamedEnergyCompletion p),   LocalStar.Rootless.r161TwistedPair p a (LocalStar.Rootless.omegaHaarCompletion_commutator p a d A) B =     LocalStar.Rootless.r161TwistedPair p a A (LocalStar.Rootless.omegaHaarCompletion_commutator p a d B)"
+    },
+    "LocalStar.PLie.r222_historical_lorentz_pair_bridge": {
+      "module": "RESEARCH_R222_HISTORY_LORENTZ.R222_HistoricalLorentzBridge",
+      "type": "∀ (x y : LocalStar.CV LocalStar.four),   LocalStar.PLie.r222HistoricalLorentzPair x y = LocalStar.Shell.gramQuad x (LocalStar.PLie.b21JLeaves y)"
+    },
+    "_private.RESEARCH_R237_GENESIS_DYNAMICS.R237_SplitMotion.0.LocalStar.Rootless.r237_cert_boost_reverse_x": {
+      "module": "RESEARCH_R237_GENESIS_DYNAMICS.R237_SplitMotion",
+      "type": "LocalStar.PolyId.polyCheck     (LocalStar.PolyId.PE.var TreeN.zero *         (LocalStar.PolyId.PE.var TreeN.zero * LocalStar.PolyId.PE.var TreeN.zero.succ.succ +           LocalStar.PolyId.PE.var TreeN.zero.succ * LocalStar.PolyId.PE.var TreeN.zero.succ.succ.succ) +       -LocalStar.PolyId.PE.var TreeN.zero.succ *         (LocalStar.PolyId.PE.var TreeN.zero.succ * LocalStar.PolyId.PE.var TreeN.zero.succ.succ +           LocalStar.PolyId.PE.var TreeN.zero * LocalStar.PolyId.PE.var TreeN.zero.succ.succ.succ))     ((LocalStar.PolyId.PE.var TreeN.zero * LocalStar.PolyId.PE.var TreeN.zero +         -(LocalStar.PolyId.PE.var TreeN.zero.succ * LocalStar.PolyId.PE.var TreeN.zero.succ)) *       LocalStar.PolyId.PE.var TreeN.zero.succ.succ) =   Bool.true"
+    },
+    "_private.RESEARCH_R237_GENESIS_DYNAMICS.R237_SplitMotion.0.LocalStar.Rootless.r237_alg_boost_comp_y": {
+      "module": "RESEARCH_R237_GENESIS_DYNAMICS.R237_SplitMotion",
+      "type": "∀ (a b c d x y : TreeR QStar), b * (c * x + d * y) + a * (d * x + c * y) = (a * d + b * c) * x + (a * c + b * d) * y"
+    },
+    "LocalStar.histJ_conj": {
+      "module": "LocalStar.HistoryDuality",
+      "type": "∀ {b : TreeN} {i j : Child b},   i ≠ j →     ∀ (l m : Child b), LocalStar.histJ j i (LocalStar.swapC i j l) (LocalStar.swapC i j m) = LocalStar.histJ i j l m"
+    },
+    "LocalStar.Rootless.r177Lorentz_signFirst_cert": {
+      "module": "Rootless_Global.G661HaarLorentzLieGeneration",
+      "type": "LocalStar.Cliff.checkB     (LocalStar.Rootless.r177SignBiv LocalStar.Rootless.r177LorentzPESigns LocalStar.Rootless.r175PEE12)     (LocalStar.Cliff.negB LocalStar.Rootless.r175PEE12) =   Bool.true"
+    },
+    "_private.LocalStar.ResponseLorentzB13TransverseGram.0.LocalStar.PLie.b13w_pair_cert_22._proof_1_1": {
+      "module": "LocalStar.ResponseLorentzB13TransverseGram",
+      "type": "LocalStar.PolyId.polyCheck     (LocalStar.PolyId.PE.zero + LocalStar.Zorn.vv LocalStar.Zorn.i0 * LocalStar.Zorn.vv LocalStar.Zorn.i0 +           -LocalStar.Zorn.vv LocalStar.Zorn.i0 * -LocalStar.Zorn.vv LocalStar.Zorn.i0 +         LocalStar.Zorn.vv LocalStar.Zorn.i0 * LocalStar.Zorn.vv LocalStar.Zorn.i0 +       -LocalStar.Zorn.vv LocalStar.Zorn.i0 * -LocalStar.Zorn.vv LocalStar.Zorn.i0)     ((LocalStar.PolyId.PE.one + LocalStar.PolyId.PE.one) * LocalStar.Zorn.vv LocalStar.Zorn.i0 *       ((LocalStar.PolyId.PE.one + LocalStar.PolyId.PE.one) * LocalStar.Zorn.vv LocalStar.Zorn.i0)) =   Bool.true"
+    },
+    "LocalStar.Rootless.r177Lorentz_adapted_frame_classification": {
+      "module": "Rootless_Global.G665HaarLorentzFrameAdaptation",
+      "type": "∀ (p : LocalStar.Rootless.OmegaNode TreeN.zero) (F : LocalStar.Rootless.R175Frame p)   (P : LocalStar.Rootless.R165Endo p),   LocalStar.Rootless.R165SelfAdjoint p P →     ∀ (u v r t s w : LocalStar.Rootless.R175Scalar) (hu : u * u + v * v = 𝟙),       𝟘 < r →         𝟘 < t →           𝟘 < s →             𝟘 < w →               P (LocalStar.Rootless.r169Frame p F.a F.b u v) = LocalStar.Rootless.r169Frame p F.a F.b u v →                 P (LocalStar.Rootless.r169Frame p F.a F.b (-v) u) = LocalStar.Rootless.omegaHaarCompletion_zero p →                   P F.c = LocalStar.Rootless.omegaHaarCompletion_zero p →                     P F.d = LocalStar.Rootless.omegaHaarCompletion_zero p →                       have G := LocalStar.Rootless.r177RotateFrame p F u v hu;                       have L :=                         LocalStar.Rootless.r177SignBiv LocalStar.Rootless.r177LorentzSigns LocalStar.Rootless.r175E12;                       have M :=                         LocalStar.Rootless.r177SignBiv LocalStar.Rootless.r177LorentzSigns                           (LocalStar.Rootless.r175Wedge { y1 := u * r, y2 := -(v * r), y3 := s, y4 := 𝟘 }                             { y1 := v * t, y2 := u * t, y3 := 𝟘, y4 := w });                       (∀ (U : LocalStar.Rootless.R174Vector p),                           LocalStar.Rootless.r177SignedAction p G LocalStar.Rootless.r177LorentzSigns L U =                             LocalStar.Rootless.r165ProjectorReflection p P                               (LocalStar.Rootless.r175BivAction p F LocalStar.Rootless.r175E12 U)) ∧                         (∀ (U : LocalStar.Rootless.R174Vector p),                             LocalStar.Rootless.r177SignedAction p G LocalStar.Rootless.r177LorentzSigns M U =                               LocalStar.Rootless.r165ProjectorReflection p P                                 (LocalStar.Rootless.r175BivAction p F                                   (LocalStar.Rootless.r175Second (r * t) (r * w) (-(s * t)) (s * w)) U)) ∧                           ∀ (B : LocalStar.Rootless.r175Biv),                             LocalStar.Rootless.r177Generated LocalStar.Rootless.r177LorentzSigns L M B"
+    },
+    "LocalStar.Rootless.omegaFiniteEdgeIntegral_change_anchor_point": {
+      "module": "Rootless_Global.G241FiniteEdgeIntegralGaugeTransport",
+      "type": "∀ (a b x : LocalStar.Rootless.OmegaNode TreeN.zero) (F : List (LocalStar.Rootless.OmegaOrientedEdge TreeN.zero)),   ListOps.NodupL F →     ∀ (c : LocalStar.Rootless.OmegaOrientedEdge TreeN.zero → QStar),       LocalStar.Rootless.omegaFiniteEdgeIntegral a F c x =         LocalStar.Rootless.omegaFiniteEdgeIntegral b F c x + LocalStar.Rootless.omegaFiniteEdgeIntegral a F c b"
+    },
+    "LocalStar.HistLie.histJ_comp_lieGen": {
+      "module": "LocalStar.HistProjection",
+      "type": "∀ (i j : Child LocalStar.four), ∃ X, LocalStar.LieGen LocalStar.RespFam X ∧ LocalStar.histJ i j = LocalStar.comp X"
+    },
+    "LocalStar.Rootless.omegaFiniteEdgeIntegral_energy_anchor_independent": {
+      "module": "Rootless_Global.G241FiniteEdgeIntegralGaugeTransport",
+      "type": "∀ (a b : LocalStar.Rootless.OmegaNode TreeN.zero) (F : List (LocalStar.Rootless.OmegaOrientedEdge TreeN.zero)),   ListOps.NodupL F →     ∀ (c : LocalStar.Rootless.OmegaOrientedEdge TreeN.zero → QStar),       LocalStar.Rootless.omegaEnergyOn TreeN.zero (LocalStar.Rootless.omegaFiniteEdgeIntegral a F c) F =         LocalStar.Rootless.omegaEnergyOn TreeN.zero (LocalStar.Rootless.omegaFiniteEdgeIntegral b F c) F"
+    },
+    "LocalStar.FullLie.histJ_starComm": {
+      "module": "LocalStar.ResponseFullLieTransport",
+      "type": "∀ {b : TreeN} (i j : Child b),   LocalStar.histJ i j =     LocalStar.FullLie.starComm (LocalStar.comp (LocalStar.respR (LocalStar.pairSel i j)))       (LocalStar.comp (LocalStar.respR (LocalStar.single i)))"
+    },
+    "LocalStar.histJ_orient_rev": {
+      "module": "LocalStar.HistoryDuality",
+      "type": "∀ {b : TreeN} {i j : Child b}, i ≠ j → LocalStar.histJ j i j i = -𝟙"
+    },
+    "LocalStar.Rootless.omegaFiniteRealEdgeIntegral_tracked": {
+      "module": "Rootless_Global.G325FiniteRealEdgeSurjectivity",
+      "type": "∀ (a : LocalStar.Rootless.OmegaNode TreeN.zero) (F : List (LocalStar.Rootless.OmegaOrientedEdge TreeN.zero))   (f : LocalStar.Rootless.OmegaOrientedEdge TreeN.zero → TreeR QStar),   ∃ x, LocalStar.Rootless.omegaTrackedEnergyQuotientLimit a x = LocalStar.Rootless.omegaFiniteRealEdgeIntegral a F f"
+    },
+    "_private.RESEARCH_R237_GENESIS_DYNAMICS.R237_SplitMotion.0.LocalStar.Rootless.r237_cert_boost_reverse_y": {
+      "module": "RESEARCH_R237_GENESIS_DYNAMICS.R237_SplitMotion",
+      "type": "LocalStar.PolyId.polyCheck     (-LocalStar.PolyId.PE.var TreeN.zero.succ *         (LocalStar.PolyId.PE.var TreeN.zero * LocalStar.PolyId.PE.var TreeN.zero.succ.succ +           LocalStar.PolyId.PE.var TreeN.zero.succ * LocalStar.PolyId.PE.var TreeN.zero.succ.succ.succ) +       LocalStar.PolyId.PE.var TreeN.zero *         (LocalStar.PolyId.PE.var TreeN.zero.succ * LocalStar.PolyId.PE.var TreeN.zero.succ.succ +           LocalStar.PolyId.PE.var TreeN.zero * LocalStar.PolyId.PE.var TreeN.zero.succ.succ.succ))     ((LocalStar.PolyId.PE.var TreeN.zero * LocalStar.PolyId.PE.var TreeN.zero +         -(LocalStar.PolyId.PE.var TreeN.zero.succ * LocalStar.PolyId.PE.var TreeN.zero.succ)) *       LocalStar.PolyId.PE.var TreeN.zero.succ.succ.succ) =   Bool.true"
+    },
+    "LocalStar.Rootless.omegaFiniteEdgeIntegral_energy": {
+      "module": "Rootless_Global.G232FiniteEdgeIntegral",
+      "type": "∀ (a : LocalStar.Rootless.OmegaNode TreeN.zero) (F : List (LocalStar.Rootless.OmegaOrientedEdge TreeN.zero)),   ListOps.NodupL F →     ∀ (c : LocalStar.Rootless.OmegaOrientedEdge TreeN.zero → QStar),       LocalStar.Rootless.omegaEnergyOn TreeN.zero (LocalStar.Rootless.omegaFiniteEdgeIntegral a F c) F =         LocalStar.sumL F fun e => c e * c e"
+    },
+    "LocalStar.Rootless.r180TwistedSkew_bracket": {
+      "module": "Rootless_Global.G678HaarDegenerateFormLie",
+      "type": "∀ (p : LocalStar.Rootless.OmegaNode TreeN.zero) (T L M : LocalStar.Rootless.R165Endo p),   LocalStar.Rootless.R165SelfAdjoint p T →     LocalStar.Rootless.r176TwistedSkew p T L →       LocalStar.Rootless.r176TwistedSkew p T M →         LocalStar.Rootless.r176TwistedSkew p T (LocalStar.Rootless.omegaHaarOperatorBracket p L M)"
+    },
+    "LocalStar.Rootless.omegaFiniteEdgeIntegral_anchor": {
+      "module": "Rootless_Global.G232FiniteEdgeIntegral",
+      "type": "∀ (a : LocalStar.Rootless.OmegaNode TreeN.zero) (F : List (LocalStar.Rootless.OmegaOrientedEdge TreeN.zero))   (c : LocalStar.Rootless.OmegaOrientedEdge TreeN.zero → QStar), LocalStar.Rootless.omegaFiniteEdgeIntegral a F c a = 𝟘"
+    },
+    "_private.LocalStar.ResponseLorentzB13SpanReconstruction.0.LocalStar.PLie.b13s_cert_1._proof_1_1": {
+      "module": "LocalStar.ResponseLorentzB13SpanReconstruction",
+      "type": "LocalStar.PolyId.polyCheck (LocalStar.PLie.b13sPoly Bool.true Bool.true Bool.true)     (LocalStar.PLie.b13sTarget LocalStar.PLie.b13sA) =   Bool.true"
+    },
+    "LocalStar.Rootless.omegaFiniteEdgeIntegral_energyBound": {
+      "module": "Rootless_Global.G232FiniteEdgeIntegral",
+      "type": "∀ (a : LocalStar.Rootless.OmegaNode TreeN.zero) (F : List (LocalStar.Rootless.OmegaOrientedEdge TreeN.zero)),   ListOps.NodupL F →     ∀ (c : LocalStar.Rootless.OmegaOrientedEdge TreeN.zero → QStar),       LocalStar.Rootless.omegaEnergyBound TreeN.zero (LocalStar.Rootless.omegaFiniteEdgeIntegral a F c)         (LocalStar.sumL F fun e => c e * c e)"
+    },
+    "LocalStar.histJ_ne": {
+      "module": "LocalStar.HistoryDuality",
+      "type": "∀ {b : TreeN} {i j : Child b}, i ≠ j → LocalStar.histJ j i ≠ LocalStar.histJ i j"
+    },
+    "LocalStar.PLie.b21_lorentz_top_scalar": {
+      "module": "LocalStar.ResponseGenesisLorentzCliffordVolume",
+      "type": "(𝟙 + 𝟙) * (𝟙 + 𝟙) * ((𝟙 + LocalStar.PLie.a3Quarter) * -𝟙 * -𝟙 * -𝟙) = -LocalStar.Cliff.fiveG 𝟙"
+    },
+    "LocalStar.Rootless.r177Lorentz_sumAxes": {
+      "module": "Rootless_Global.G661HaarLorentzLieGeneration",
+      "type": "LocalStar.Cliff.addB (LocalStar.Cliff.addB LocalStar.Rootless.r175E13 LocalStar.Rootless.r175E23)     (LocalStar.Cliff.addB LocalStar.Rootless.r175E13 (LocalStar.Cliff.negB LocalStar.Rootless.r175E23)) =   LocalStar.Cliff.smulB (𝟙 + 𝟙) LocalStar.Rootless.r175E13"
+    },
+    "LocalStar.Rootless.r177Lorentz_MinusExtract_cert": {
+      "module": "Rootless_Global.G661HaarLorentzLieGeneration",
+      "type": "LocalStar.Cliff.checkB     (LocalStar.Cliff.addB       (LocalStar.Cliff.smulB (LocalStar.Zorn.vv LocalStar.Zorn.i0 + -LocalStar.Zorn.vv LocalStar.Zorn.i1)         (LocalStar.Cliff.addB           (LocalStar.Rootless.r177Mixed LocalStar.PolyId.PE.zero (LocalStar.Zorn.vv LocalStar.Zorn.i0)             (LocalStar.Zorn.vv LocalStar.Zorn.i1) (LocalStar.Zorn.vv LocalStar.Zorn.i2)             (LocalStar.Zorn.vv LocalStar.Zorn.i3))           (LocalStar.Rootless.r177LPEBracket LocalStar.Rootless.r175PEE12             (LocalStar.Rootless.r177Mixed LocalStar.PolyId.PE.zero (LocalStar.Zorn.vv LocalStar.Zorn.i0)               (LocalStar.Zorn.vv LocalStar.Zorn.i1) (LocalStar.Zorn.vv LocalStar.Zorn.i2)               (LocalStar.Zorn.vv LocalStar.Zorn.i3)))))       (LocalStar.Cliff.negB         (LocalStar.Cliff.smulB (LocalStar.Zorn.vv LocalStar.Zorn.i2 + -LocalStar.Zorn.vv LocalStar.Zorn.i3)           (LocalStar.Rootless.r177LPEBracket LocalStar.Rootless.r175PEE34             (LocalStar.Cliff.addB               (LocalStar.Rootless.r177Mixed LocalStar.PolyId.PE.zero (LocalStar.Zorn.vv LocalStar.Zorn.i0)                 (LocalStar.Zorn.vv LocalStar.Zorn.i1) (LocalStar.Zorn.vv LocalStar.Zorn.i2)                 (LocalStar.Zorn.vv LocalStar.Zorn.i3))               (LocalStar.Rootless.r177LPEBracket LocalStar.Rootless.r175PEE12                 (LocalStar.Rootless.r177Mixed LocalStar.PolyId.PE.zero (LocalStar.Zorn.vv LocalStar.Zorn.i0)                   (LocalStar.Zorn.vv LocalStar.Zorn.i1) (LocalStar.Zorn.vv LocalStar.Zorn.i2)                   (LocalStar.Zorn.vv LocalStar.Zorn.i3))))))))     (LocalStar.Cliff.smulB       ((LocalStar.Zorn.vv LocalStar.Zorn.i0 + -LocalStar.Zorn.vv LocalStar.Zorn.i1) *           (LocalStar.Zorn.vv LocalStar.Zorn.i0 + -LocalStar.Zorn.vv LocalStar.Zorn.i1) +         (LocalStar.Zorn.vv LocalStar.Zorn.i2 + -LocalStar.Zorn.vv LocalStar.Zorn.i3) *           (LocalStar.Zorn.vv LocalStar.Zorn.i2 + -LocalStar.Zorn.vv LocalStar.Zorn.i3))       (LocalStar.Cliff.addB LocalStar.Rootless.r175PEE13 (LocalStar.Cliff.negB LocalStar.Rootless.r175PEE23))) =   Bool.true"
+    },
+    "_private.RESEARCH_R237_GENESIS_DYNAMICS.R237_SplitMotion.0.LocalStar.Rootless.r237_alg_boost_comp_x": {
+      "module": "RESEARCH_R237_GENESIS_DYNAMICS.R237_SplitMotion",
+      "type": "∀ (a b c d x y : TreeR QStar), a * (c * x + d * y) + b * (d * x + c * y) = (a * c + b * d) * x + (a * d + b * c) * y"
+    },
+    "LocalStar.Rootless.r177Lorentz_twistedPair_generates": {
+      "module": "Rootless_Global.G661HaarLorentzLieGeneration",
+      "type": "∀ (r t s w u v : LocalStar.Rootless.R175Scalar),   𝟘 < r →     𝟘 < t →       𝟘 < s →         𝟘 < w →           u * u + v * v = 𝟙 →             ∀ (B : LocalStar.Rootless.r175Biv),               LocalStar.Rootless.r177Generated LocalStar.Rootless.r177LorentzSigns                 (LocalStar.Rootless.r177SignBiv LocalStar.Rootless.r177LorentzSigns LocalStar.Rootless.r175E12)                 (LocalStar.Rootless.r177SignBiv LocalStar.Rootless.r177LorentzSigns                   (LocalStar.Rootless.r175Wedge { y1 := u * r, y2 := -(v * r), y3 := s, y4 := 𝟘 }                     { y1 := v * t, y2 := u * t, y3 := 𝟘, y4 := w }))                 B"
+    },
+    "LocalStar.Rootless.omegaActiveHistory_not_response_energy_DtN_histJ_factor": {
+      "module": "Rootless_Global.G204HistoryDtNOrderObstruction",
+      "type": "∀ {b : TreeN} {i j : Child b},   i ≠ j →     ∀ (anchor : LocalStar.Rootless.OmegaNode TreeN.zero) (vs : List (LocalStar.Rootless.OmegaNode TreeN.zero))       (ha : ListOps.InL anchor vs) (c d : LocalStar.Rootless.OmegaNode TreeN.zero)       (g Ucd Udc : LocalStar.Rootless.OmegaNode TreeN.zero → QStar) (Ecd Edc : QStar),       LocalStar.Rootless.OmegaFiniteFreeResponse (d :: c :: vs) g Ucd Ecd →         LocalStar.Rootless.OmegaFiniteFreeResponse (c :: d :: vs) g Udc Edc →           ¬∃ read,               read Ucd Ecd (LocalStar.Rootless.omegaFiniteDtNMatrix anchor (d :: c :: vs) ⋯) = LocalStar.histJ i j ∧                 read Udc Edc (LocalStar.Rootless.omegaFiniteDtNMatrix anchor (c :: d :: vs) ⋯) = LocalStar.histJ j i"
+    },
+    "LocalStar.PLie.b20_first_complex_eq_histJ": {
+      "module": "LocalStar.ResponseLorentzB13GenesisHistoryZorn",
+      "type": "LocalStar.PLie.b20FirstComplex = LocalStar.histJ LocalStar.q1 LocalStar.q2"
+    },
+    "_private.LocalStar.ResponseLorentzNormalization.0.LocalStar.PLie.b12g_coeff_cert._proof_1_1": {
+      "module": "LocalStar.ResponseLorentzNormalization",
+      "type": "LocalStar.PolyId.polyCheck     (LocalStar.PLie.b12gEightP *       ((LocalStar.PolyId.PE.one + LocalStar.Zorn.vv LocalStar.Zorn.i1) * LocalStar.Zorn.vv LocalStar.Zorn.i0 +         -(LocalStar.Zorn.vv LocalStar.Zorn.i1 +             LocalStar.PLie.b12dTwoP * (LocalStar.Zorn.vv LocalStar.Zorn.i1 * LocalStar.Zorn.vv LocalStar.Zorn.i1))))     (LocalStar.PLie.b12dTenP * LocalStar.Zorn.vv LocalStar.Zorn.i0 + -LocalStar.PLie.b12dThreeP +       (LocalStar.PLie.b12gFourP * LocalStar.Zorn.vv LocalStar.Zorn.i1 + -LocalStar.PolyId.PE.one) *         (LocalStar.PLie.b12dTwoP * LocalStar.Zorn.vv LocalStar.Zorn.i0 +             -(LocalStar.PLie.b12gFourP * LocalStar.Zorn.vv LocalStar.Zorn.i1) +           -LocalStar.PLie.b12dThreeP)) =   Bool.true"
+    },
+    "_private.LocalStar.ResponseLorentzDiagonalCore.0.LocalStar.PLie.b12d_cert_diagonal._proof_1_1": {
+      "module": "LocalStar.ResponseLorentzDiagonalCore",
+      "type": "LocalStar.PolyId.polyCheck     (LocalStar.PLie.b12dTenP * LocalStar.Zorn.vv LocalStar.Zorn.i0 +       LocalStar.PLie.b12dSevenP * (LocalStar.Zorn.vv LocalStar.Zorn.i1 + -LocalStar.Zorn.vv LocalStar.Zorn.i0))     (LocalStar.PLie.b12dThreeP * LocalStar.Zorn.vv LocalStar.Zorn.i0 +       LocalStar.PLie.b12dSevenP * LocalStar.Zorn.vv LocalStar.Zorn.i1) =   Bool.true"
+    },
+    "LocalStar.Rootless.omegaFiniteRealEdgeIntegral_span": {
+      "module": "Rootless_Global.G325FiniteRealEdgeSurjectivity",
+      "type": "∀ (a : LocalStar.Rootless.OmegaNode TreeN.zero) (F : List (LocalStar.Rootless.OmegaOrientedEdge TreeN.zero))   (f : LocalStar.Rootless.OmegaOrientedEdge TreeN.zero → TreeR QStar),   LocalStar.Rootless.OmegaFiniteEdgeRealSpan a (LocalStar.Rootless.omegaFiniteRealEdgeIntegral a F f)"
+    },
+    "LocalStar.Rootless.r161TwistedPair_image": {
+      "module": "Rootless_Global.G581HaarReflectionTwistedPair",
+      "type": "∀ (p : LocalStar.Rootless.OmegaNode TreeN.zero) (a : LocalStar.Rootless.OmegaHaarAnchorIndex)   (A : LocalStar.Rootless.OmegaHaarNamedEnergyCompletion p),   LocalStar.Rootless.omegaHaarCompletion_reminimize p a A = A →     LocalStar.Rootless.r161TwistedPair p a A A = LocalStar.Rootless.omegaHaarCompletion_energy p A"
+    },
+    "LocalStar.Rootless.omegaFiniteRealEdgeIntegral_energy_exact": {
+      "module": "Rootless_Global.G325FiniteRealEdgeSurjectivity",
+      "type": "∀ (a : LocalStar.Rootless.OmegaNode TreeN.zero) (F : List (LocalStar.Rootless.OmegaOrientedEdge TreeN.zero)),   ListOps.NodupL F →     ∀ (f : LocalStar.Rootless.OmegaOrientedEdge TreeN.zero → TreeR QStar),       LocalStar.Rootless.omegaRealEnergyOn (LocalStar.Rootless.omegaFiniteRealEdgeIntegral a F f).potential F =         LocalStar.SComplex.sumRL F fun e => f e * f e"
+    },
+    "_private.LocalStar.ResponseLorentzB13OddExtraction.0.LocalStar.PLie.b13o_odd_cert._proof_1_1": {
+      "module": "LocalStar.ResponseLorentzB13OddExtraction",
+      "type": "LocalStar.PolyId.polyCheck     (LocalStar.Zorn.vv LocalStar.Zorn.i0 + LocalStar.Zorn.vv LocalStar.Zorn.i1 +         (LocalStar.Zorn.vv LocalStar.Zorn.i2 + LocalStar.Zorn.vv LocalStar.Zorn.i3) +       -(LocalStar.Zorn.vv LocalStar.Zorn.i3 + -LocalStar.Zorn.vv LocalStar.Zorn.i2 +           -(LocalStar.Zorn.vv LocalStar.Zorn.i1 + -LocalStar.Zorn.vv LocalStar.Zorn.i0)))     (LocalStar.Zorn.vv LocalStar.Zorn.i1 + LocalStar.Zorn.vv LocalStar.Zorn.i2 +       (LocalStar.Zorn.vv LocalStar.Zorn.i1 + LocalStar.Zorn.vv LocalStar.Zorn.i2)) =   Bool.true"
+    },
+    "_private.LocalStar.ResponseLorentzUniqueness.0.LocalStar.PLie.b12h_raw_norm_cert._proof_1_1": {
+      "module": "LocalStar.ResponseLorentzUniqueness",
+      "type": "LocalStar.PolyId.polyCheck     (-LocalStar.Zorn.vv LocalStar.Zorn.i0 + - -LocalStar.Zorn.vv LocalStar.Zorn.i1 +         - -LocalStar.Zorn.vv LocalStar.Zorn.i1 +       -(LocalStar.PolyId.PE.one + -LocalStar.Zorn.vv LocalStar.Zorn.i0 +             -(LocalStar.PolyId.PE.one + -LocalStar.Zorn.vv LocalStar.Zorn.i1) +           -(LocalStar.PolyId.PE.one + -LocalStar.Zorn.vv LocalStar.Zorn.i1)))     LocalStar.PolyId.PE.one =   Bool.true"
+    },
+    "LocalStar.Rootless.r177Lorentz_mixedInverses": {
+      "module": "Rootless_Global.G661HaarLorentzLieGeneration",
+      "type": "∀ (b c d e : LocalStar.Rootless.R175Scalar),   𝟘 < (b * e + -(c * d)) * (b * e + -(c * d)) →     ∃ i j, i * ((b + c) * (b + c) + (d + e) * (d + e)) = 𝟙 ∧ j * ((b + -c) * (b + -c) + (d + -e) * (d + -e)) = 𝟙"
+    },
+    "LocalStar.Rootless.r177Lorentz_mixed": {
+      "module": "Rootless_Global.G661HaarLorentzLieGeneration",
+      "type": "∀ (a b c d e f : LocalStar.Rootless.R175Scalar),   LocalStar.Rootless.r177LBracket LocalStar.Rootless.r175E12       (LocalStar.Rootless.r177LBracket LocalStar.Rootless.r175E12 (LocalStar.Rootless.r177Full a b c d e f)) =     LocalStar.Rootless.r177Mixed 𝟘 b c d e"
+    },
+    "LocalStar.Rootless.r177Lorentz_sumAxes_cert": {
+      "module": "Rootless_Global.G661HaarLorentzLieGeneration",
+      "type": "LocalStar.Cliff.checkB     (LocalStar.Cliff.addB (LocalStar.Cliff.addB LocalStar.Rootless.r175PEE13 LocalStar.Rootless.r175PEE23)       (LocalStar.Cliff.addB LocalStar.Rootless.r175PEE13 (LocalStar.Cliff.negB LocalStar.Rootless.r175PEE23)))     (LocalStar.Cliff.smulB (LocalStar.PolyId.PE.one + LocalStar.PolyId.PE.one) LocalStar.Rootless.r175PEE13) =   Bool.true"
+    },
+    "LocalStar.Rootless.r162TwistedPair_difference_right": {
+      "module": "Rootless_Global.G584TwistedSkewLieClosure",
+      "type": "∀ (p : LocalStar.Rootless.OmegaNode TreeN.zero) (a : LocalStar.Rootless.OmegaHaarAnchorIndex)   (A B C : LocalStar.Rootless.OmegaHaarNamedEnergyCompletion p),   LocalStar.Rootless.r161TwistedPair p a A (LocalStar.Rootless.omegaHaarCompletion_difference p B C) =     LocalStar.Rootless.r161TwistedPair p a A B + -LocalStar.Rootless.r161TwistedPair p a A C"
+    },
+    "_private.LocalStar.ResponseLorentzB13MetricLongitudinal.0.LocalStar.PLie.b13n_natCast_four._proof_1_1": {
+      "module": "LocalStar.ResponseLorentzB13MetricLongitudinal",
+      "type": "LocalStar.four = TreeN.two * TreeN.two"
+    },
+    "LocalStar.Rootless.r162TwistedPair_diagonal_decompose": {
+      "module": "Rootless_Global.G584TwistedSkewLieClosure",
+      "type": "∀ (p : LocalStar.Rootless.OmegaNode TreeN.zero) (a : LocalStar.Rootless.OmegaHaarAnchorIndex)   (A : LocalStar.Rootless.OmegaHaarNamedEnergyCompletion p),   LocalStar.Rootless.r161TwistedPair p a A A =     LocalStar.Rootless.omegaHaarCompletion_energy p (LocalStar.Rootless.omegaHaarCompletion_reminimize p a A) +       -LocalStar.Rootless.omegaHaarCompletion_energy p (LocalStar.Rootless.omegaHaarCompletion_residual p a A)"
+    },
+    "LocalStar.PLie.b22_boost3": {
+      "module": "LocalStar.ResponseGenesisLieBivectorAlgebra",
+      "type": "LocalStar.PLie.b22IsBoost LocalStar.PLie.b22Biv3"
+    },
+    "_private.LocalStar.GreenProjective.0.LocalStar.Green.dropL.match_3.eq_1": {
+      "module": "LocalStar.GreenProjective",
+      "type": "∀ {α : Type} (motive : List α → Sort u_1) (h_1 : Unit → motive []) (h_2 : (a : α) → (l : List α) → motive (a :: l)),   (match [] with     | [] => h_1 ()     | a :: l => h_2 a l) =     h_1 ()"
+    },
+    "LocalStar.PLie.b22_boost2": {
+      "module": "LocalStar.ResponseGenesisLieBivectorAlgebra",
+      "type": "LocalStar.PLie.b22IsBoost LocalStar.PLie.b22Biv2"
+    },
+    "LocalStar.Rootless.omegaFiniteEdgeIntegral_freeResponse": {
+      "module": "Rootless_Global.G232FiniteEdgeIntegral",
+      "type": "∀ (a : LocalStar.Rootless.OmegaNode TreeN.zero) (F : List (LocalStar.Rootless.OmegaOrientedEdge TreeN.zero))   (c : LocalStar.Rootless.OmegaOrientedEdge TreeN.zero → QStar),   ∃ vs E,     ListOps.InL a vs ∧       LocalStar.Rootless.OmegaFiniteFreeResponse vs (LocalStar.Rootless.omegaFiniteEdgeIntegral a F c)         (LocalStar.Rootless.omegaFiniteEdgeIntegral a F c) E"
+    },
+    "LocalStar.Rootless.r162TwistedSkew_additive": {
+      "module": "Rootless_Global.G584TwistedSkewLieClosure",
+      "type": "∀ (p : LocalStar.Rootless.OmegaNode TreeN.zero) (a : LocalStar.Rootless.OmegaHaarAnchorIndex)   (F : LocalStar.Rootless.OmegaHaarNamedEnergyCompletion p → LocalStar.Rootless.OmegaHaarNamedEnergyCompletion p),   LocalStar.Rootless.R162TwistedSkew p a F →     ∀ (A B : LocalStar.Rootless.OmegaHaarNamedEnergyCompletion p),       F (LocalStar.Rootless.omegaHaarCompletion_add p A B) = LocalStar.Rootless.omegaHaarCompletion_add p (F A) (F B)"
+    },
+    "LocalStar.Rootless.omegaFiniteEdgeIntegral_drop_outside": {
+      "module": "Rootless_Global.G232FiniteEdgeIntegral",
+      "type": "∀ (a : LocalStar.Rootless.OmegaNode TreeN.zero) (F : List (LocalStar.Rootless.OmegaOrientedEdge TreeN.zero))   (c : LocalStar.Rootless.OmegaOrientedEdge TreeN.zero → QStar) (e : LocalStar.Rootless.OmegaOrientedEdge TreeN.zero),   ¬ListOps.InL e F →     LocalStar.Rootless.omegaEdgeDrop TreeN.zero (LocalStar.Rootless.omegaFiniteEdgeIntegral a F c) e = 𝟘"
+    },
+    "LocalStar.PLie.b13_boost_comm_skew": {
+      "module": "LocalStar.ResponseLorentzB13Core",
+      "type": "∀ (i j : Child LocalStar.four),   LocalStar.IsSkew (LocalStar.comm (LocalStar.PLie.singletonMixed i) (LocalStar.PLie.singletonMixed j))"
+    },
+    "LocalStar.Rootless.omegaFiniteEdgeIntegral_unique": {
+      "module": "Rootless_Global.G232FiniteEdgeIntegral",
+      "type": "∀ (a : LocalStar.Rootless.OmegaNode TreeN.zero) (F : List (LocalStar.Rootless.OmegaOrientedEdge TreeN.zero)),   ListOps.NodupL F →     ∀ (c : LocalStar.Rootless.OmegaOrientedEdge TreeN.zero → QStar),       (∀ (e : LocalStar.Rootless.OmegaOrientedEdge TreeN.zero), ¬ListOps.InL e F → c e = 𝟘) →         ∀ (U : LocalStar.Rootless.OmegaNode TreeN.zero → QStar),           U a = 𝟘 →             (∀ (e : LocalStar.Rootless.OmegaOrientedEdge TreeN.zero),                 LocalStar.Rootless.omegaEdgeDrop TreeN.zero U e = c e) →               U = LocalStar.Rootless.omegaFiniteEdgeIntegral a F c"
+    },
+    "_private.RESEARCH_R237_GENESIS_DYNAMICS.R237_SplitMotion.0.LocalStar.Rootless.r237_cert_boost_comp_x": {
+      "module": "RESEARCH_R237_GENESIS_DYNAMICS.R237_SplitMotion",
+      "type": "LocalStar.PolyId.polyCheck     (LocalStar.PolyId.PE.var TreeN.zero *         (LocalStar.PolyId.PE.var TreeN.zero.succ.succ * LocalStar.PolyId.PE.var TreeN.zero.succ.succ.succ.succ +           LocalStar.PolyId.PE.var TreeN.zero.succ.succ.succ *             LocalStar.PolyId.PE.var TreeN.zero.succ.succ.succ.succ.succ) +       LocalStar.PolyId.PE.var TreeN.zero.succ *         (LocalStar.PolyId.PE.var TreeN.zero.succ.succ.succ * LocalStar.PolyId.PE.var TreeN.zero.succ.succ.succ.succ +           LocalStar.PolyId.PE.var TreeN.zero.succ.succ * LocalStar.PolyId.PE.var TreeN.zero.succ.succ.succ.succ.succ))     ((LocalStar.PolyId.PE.var TreeN.zero * LocalStar.PolyId.PE.var TreeN.zero.succ.succ +           LocalStar.PolyId.PE.var TreeN.zero.succ * LocalStar.PolyId.PE.var TreeN.zero.succ.succ.succ) *         LocalStar.PolyId.PE.var TreeN.zero.succ.succ.succ.succ +       (LocalStar.PolyId.PE.var TreeN.zero * LocalStar.PolyId.PE.var TreeN.zero.succ.succ.succ +           LocalStar.PolyId.PE.var TreeN.zero.succ * LocalStar.PolyId.PE.var TreeN.zero.succ.succ) *         LocalStar.PolyId.PE.var TreeN.zero.succ.succ.succ.succ.succ) =   Bool.true"
+    },
+    "LocalStar.Rootless.r237_boost_inverse": {
+      "module": "RESEARCH_R237_GENESIS_DYNAMICS.R237_SplitMotion",
+      "type": "∀ (o : LocalStar.Rootless.OmegaNode TreeN.zero) (a b x y : TreeR QStar),   a * a + -(b * b) = 𝟙 →     LocalStar.Rootless.r237Boost o a (-b) (LocalStar.Rootless.r237Boost o a b (LocalStar.Rootless.r230Plane o x y)) =       LocalStar.Rootless.r230Plane o x y"
+    },
+    "LocalStar.Rootless.r173Holonomy_orientation": {
+      "module": "Rootless_Global.G638HaarMarkingOrientation",
+      "type": "∀ (p v : LocalStar.Rootless.OmegaNode TreeN.zero) (c : TreeN) (M : LocalStar.Rootless.r173Marking c)   (H : LocalStar.Rootless.OmegaHaarNamedEnergyCompletion p → LocalStar.Rootless.OmegaHaarNamedEnergyCompletion p),   LocalStar.Rootless.r173Holonomy p v c M H →     ∀ (U V : LocalStar.Rootless.OmegaHaarNamedEnergyCompletion p),       LocalStar.Rootless.r173MarkingMember p v c M U →         LocalStar.Rootless.r173MarkingMember p v c M V →           (LocalStar.Rootless.r173PositiveArea p v c M U V ↔ LocalStar.Rootless.r173PositiveArea p v c M (H U) (H V))"
+    },
+    "LocalStar.Rootless.r177Lorentz_E24_cert": {
+      "module": "Rootless_Global.G661HaarLorentzLieGeneration",
+      "type": "LocalStar.Cliff.checkB (LocalStar.Rootless.r177LPEBracket LocalStar.Rootless.r175PEE34 LocalStar.Rootless.r175PEE23)     LocalStar.Rootless.r175PEE24 =   Bool.true"
+    },
+    "_private.RESEARCH_R237_GENESIS_DYNAMICS.R237_SplitMotion.0.LocalStar.Rootless.r237_alg_boost_reverse_y": {
+      "module": "RESEARCH_R237_GENESIS_DYNAMICS.R237_SplitMotion",
+      "type": "∀ (a b x y : TreeR QStar), -b * (a * x + b * y) + a * (b * x + a * y) = (a * a + -(b * b)) * y"
+    },
+    "LocalStar.PLie.b13_boost_J_anticomm": {
+      "module": "LocalStar.ResponseLorentzB13Core",
+      "type": "∀ (i : Child LocalStar.four),   LocalStar.opAdd (LocalStar.opMul (LocalStar.PLie.singletonMixed i) LocalStar.PLie.b12RawForm)       (LocalStar.opMul LocalStar.PLie.b12RawForm (LocalStar.PLie.singletonMixed i)) =     LocalStar.opZero"
+    },
+    "LocalStar.histJ_orient": {
+      "module": "LocalStar.HistoryDuality",
+      "type": "∀ {b : TreeN} {i j : Child b}, i ≠ j → LocalStar.histJ i j j i = 𝟙"
+    },
+    "LocalStar.Rootless.r177Lorentz_E23_cert._proof_1_1": {
+      "module": "Rootless_Global.G661HaarLorentzLieGeneration",
+      "type": "LocalStar.Cliff.checkB (LocalStar.Rootless.r177LPEBracket LocalStar.Rootless.r175PEE12 LocalStar.Rootless.r175PEE13)     (LocalStar.Cliff.negB LocalStar.Rootless.r175PEE23) =   Bool.true"
+    },
+    "LocalStar.PLie.b22r_canonical_last_birth_lorentz": {
+      "module": "LocalStar.ResponseGenesisCanonicalBirthLieNormalForm",
+      "type": "∀ (v : Word (Child LocalStar.four)), LocalStar.PLie.b22pLorentzDZ (LocalStar.PLie.b22rCanonicalLastBirth v)"
+    },
+    "LocalStar.PLie.b21_lorentz_biv_bijective": {
+      "module": "LocalStar.ResponseGenesisLorentzBivector",
+      "type": "(∀ (B : LocalStar.Cliff.Biv QStar),     LocalStar.Cliff.SkewV LocalStar.PLie.b21LorentzD1 LocalStar.PLie.b21LorentzD2 LocalStar.PLie.b21LorentzD3       LocalStar.PLie.b21LorentzD4 (LocalStar.PLie.b21LorentzBivAction B)) ∧   (∀ (B C : LocalStar.Cliff.Biv QStar),       LocalStar.PLie.b21LorentzBivAction B = LocalStar.PLie.b21LorentzBivAction C → B = C) ∧     ∀ (N : LocalStar.Cliff.LinV),       LocalStar.Cliff.SkewV LocalStar.PLie.b21LorentzD1 LocalStar.PLie.b21LorentzD2 LocalStar.PLie.b21LorentzD3           LocalStar.PLie.b21LorentzD4 N →         ∃ B, LocalStar.PLie.b21LorentzBivAction B = N"
+    },
+    "LocalStar.Rootless.r173Holonomy_pair": {
+      "module": "Rootless_Global.G636HaarBasedMarkingHolonomy",
+      "type": "∀ (p v : LocalStar.Rootless.OmegaNode TreeN.zero) (c : TreeN) (M : LocalStar.Rootless.r173Marking c)   (H : LocalStar.Rootless.OmegaHaarNamedEnergyCompletion p → LocalStar.Rootless.OmegaHaarNamedEnergyCompletion p),   LocalStar.Rootless.r173Holonomy p v c M H →     ∀ (U V : LocalStar.Rootless.OmegaHaarNamedEnergyCompletion p),       LocalStar.Rootless.r173MarkingMember p v c M U →         LocalStar.Rootless.r173MarkingMember p v c M V →           LocalStar.Rootless.omegaHaarCompletion_pair p (H U) (H V) = LocalStar.Rootless.omegaHaarCompletion_pair p U V"
+    },
+    "LocalStar.histJ_opposite": {
+      "module": "LocalStar.HistoryDuality",
+      "type": "∀ {b : TreeN} {i j : Child b}, i ≠ j → ∀ (l m : Child b), LocalStar.histJ j i l m = -LocalStar.histJ i j l m"
+    },
+    "LocalStar.Rootless.r177Lorentz_PlusExtract": {
+      "module": "Rootless_Global.G661HaarLorentzLieGeneration",
+      "type": "∀ (b c d e : LocalStar.Rootless.R175Scalar),   LocalStar.Cliff.addB       (LocalStar.Cliff.smulB (b + c)         (LocalStar.Cliff.addB (LocalStar.Rootless.r177Mixed 𝟘 b c d e)           (LocalStar.Cliff.negB             (LocalStar.Rootless.r177LBracket LocalStar.Rootless.r175E12 (LocalStar.Rootless.r177Mixed 𝟘 b c d e)))))       (LocalStar.Cliff.negB         (LocalStar.Cliff.smulB (d + e)           (LocalStar.Rootless.r177LBracket LocalStar.Rootless.r175E34             (LocalStar.Cliff.addB (LocalStar.Rootless.r177Mixed 𝟘 b c d e)               (LocalStar.Cliff.negB                 (LocalStar.Rootless.r177LBracket LocalStar.Rootless.r175E12                   (LocalStar.Rootless.r177Mixed 𝟘 b c d e))))))) =     LocalStar.Cliff.smulB ((b + c) * (b + c) + (d + e) * (d + e))       (LocalStar.Cliff.addB LocalStar.Rootless.r175E13 LocalStar.Rootless.r175E23)"
+    },
+    "LocalStar.Rootless.omegaFiniteEdgeIntegral_change_anchor": {
+      "module": "Rootless_Global.G241FiniteEdgeIntegralGaugeTransport",
+      "type": "∀ (a b : LocalStar.Rootless.OmegaNode TreeN.zero) (F : List (LocalStar.Rootless.OmegaOrientedEdge TreeN.zero)),   ListOps.NodupL F →     ∀ (c : LocalStar.Rootless.OmegaOrientedEdge TreeN.zero → QStar),       LocalStar.Rootless.omegaFiniteEdgeIntegral a F c =         LocalStar.Rootless.omegaAddConstant TreeN.zero (LocalStar.Rootless.omegaFiniteEdgeIntegral b F c)           (LocalStar.Rootless.omegaFiniteEdgeIntegral a F c b)"
+    },
+    "_private.LocalStar.ResponseLorentzB13GenesisHistoryZorn.0.LocalStar.PLie.b20_canonical_zorn_product._proof_1_1": {
+      "module": "LocalStar.ResponseLorentzB13GenesisHistoryZorn",
+      "type": "LocalStar.Zorn.histEven LocalStar.Zorn.ordId = Bool.true"
+    },
+    "LocalStar.Rootless.omegaProjectiveCylinder_pairing_uniform": {
+      "module": "Rootless_Global.G359ProjectiveCylinderPairing",
+      "type": "∀ (b : TreeN) (J : Word (Child b) → QStar),   LocalStar.Rootless.OmegaProjectiveCylinderCurrent b J →     ∀ (w : Word (Child b)) (a : QStar), J w * a = FinSum.sumC b fun c => J (c :: w) * a"
+    },
+    "LocalStar.GreenTests.test4_projective": {
+      "module": "LocalStar.GreenTests",
+      "type": "LocalStar.Ground.Klim (LocalStar.Ground.rootTerm LocalStar.four) [] [] = TField.natCast LocalStar.three ∧   TField.natCast LocalStar.three * LocalStar.Green.Ginv (LocalStar.Ground.rootTerm LocalStar.four) [] [] = 𝟙 ∧     LocalStar.Green.Ginv (LocalStar.Ground.twoTerm LocalStar.GroundedTests.c4) [] [] =         LocalStar.Green.Ginv (LocalStar.Ground.rootTerm LocalStar.four) [] [] ∧       LocalStar.Ground.Klim (LocalStar.Ground.twoTerm LocalStar.GroundedTests.c4) [] [] ≠         LocalStar.Ground.Klim (LocalStar.Ground.rootTerm LocalStar.four) [] []"
+    },
+    "LocalStar.Rootless.r177Lorentz_E14": {
+      "module": "Rootless_Global.G661HaarLorentzLieGeneration",
+      "type": "LocalStar.Rootless.r177LBracket LocalStar.Rootless.r175E34 LocalStar.Rootless.r175E13 = LocalStar.Rootless.r175E14"
+    },
+    "LocalStar.HistLie.histJ_cwedge": {
+      "module": "LocalStar.HistTransverse",
+      "type": "∀ (i j : Child LocalStar.four),   LocalStar.histJ i j = LocalStar.cwedge (LocalStar.ind1 (LocalStar.pairSel i j)) (LocalStar.ind1 (LocalStar.single i))"
+    },
+    "_private.RESEARCH_R237_GENESIS_DYNAMICS.R237_SplitMotion.0.LocalStar.Rootless.r237_cert_boost_comp_y": {
+      "module": "RESEARCH_R237_GENESIS_DYNAMICS.R237_SplitMotion",
+      "type": "LocalStar.PolyId.polyCheck     (LocalStar.PolyId.PE.var TreeN.zero.succ *         (LocalStar.PolyId.PE.var TreeN.zero.succ.succ * LocalStar.PolyId.PE.var TreeN.zero.succ.succ.succ.succ +           LocalStar.PolyId.PE.var TreeN.zero.succ.succ.succ *             LocalStar.PolyId.PE.var TreeN.zero.succ.succ.succ.succ.succ) +       LocalStar.PolyId.PE.var TreeN.zero *         (LocalStar.PolyId.PE.var TreeN.zero.succ.succ.succ * LocalStar.PolyId.PE.var TreeN.zero.succ.succ.succ.succ +           LocalStar.PolyId.PE.var TreeN.zero.succ.succ * LocalStar.PolyId.PE.var TreeN.zero.succ.succ.succ.succ.succ))     ((LocalStar.PolyId.PE.var TreeN.zero * LocalStar.PolyId.PE.var TreeN.zero.succ.succ.succ +           LocalStar.PolyId.PE.var TreeN.zero.succ * LocalStar.PolyId.PE.var TreeN.zero.succ.succ) *         LocalStar.PolyId.PE.var TreeN.zero.succ.succ.succ.succ +       (LocalStar.PolyId.PE.var TreeN.zero * LocalStar.PolyId.PE.var TreeN.zero.succ.succ +           LocalStar.PolyId.PE.var TreeN.zero.succ * LocalStar.PolyId.PE.var TreeN.zero.succ.succ.succ) *         LocalStar.PolyId.PE.var TreeN.zero.succ.succ.succ.succ.succ) =   Bool.true"
+    },
+    "LocalStar.Rootless.r176TwistedSkew_iff_commute": {
+      "module": "Rootless_Global.G654HaarTwistedSkewComparison",
+      "type": "∀ (p : LocalStar.Rootless.OmegaNode TreeN.zero) (S F : LocalStar.Rootless.R165Endo p),   LocalStar.Rootless.OmegaHaarSkewOperator p F →     (LocalStar.Rootless.r176TwistedSkew p S F ↔       ∀ (V : LocalStar.Rootless.OmegaHaarNamedEnergyCompletion p), F (S V) = S (F V))"
+    },
+    "LocalStar.Rootless.omegaFiniteEdgeIntegral_drop_inside": {
+      "module": "Rootless_Global.G232FiniteEdgeIntegral",
+      "type": "∀ (a : LocalStar.Rootless.OmegaNode TreeN.zero) (F : List (LocalStar.Rootless.OmegaOrientedEdge TreeN.zero)),   ListOps.NodupL F →     ∀ (c : LocalStar.Rootless.OmegaOrientedEdge TreeN.zero → QStar)       (e : LocalStar.Rootless.OmegaOrientedEdge TreeN.zero),       ListOps.InL e F →         LocalStar.Rootless.omegaEdgeDrop TreeN.zero (LocalStar.Rootless.omegaFiniteEdgeIntegral a F c) e = c e"
+    },
+    "_private.LocalStar.ResponseLorentzB13TransverseGram.0.LocalStar.PLie.b13w_pair_cert_13._proof_1_1": {
+      "module": "LocalStar.ResponseLorentzB13TransverseGram",
+      "type": "LocalStar.PolyId.polyCheck     (LocalStar.PolyId.PE.zero + LocalStar.Zorn.vv LocalStar.Zorn.i0 * LocalStar.Zorn.vv LocalStar.Zorn.i0 +           LocalStar.Zorn.vv LocalStar.Zorn.i0 * -LocalStar.Zorn.vv LocalStar.Zorn.i0 +         -LocalStar.Zorn.vv LocalStar.Zorn.i0 * -LocalStar.Zorn.vv LocalStar.Zorn.i0 +       -LocalStar.Zorn.vv LocalStar.Zorn.i0 * LocalStar.Zorn.vv LocalStar.Zorn.i0)     LocalStar.PolyId.PE.zero =   Bool.true"
+    },
+    "_private.LocalStar.ResponseLorentzDefect.0.LocalStar.PLie.qInc_center_cert._proof_1_1": {
+      "module": "LocalStar.ResponseLorentzDefect",
+      "type": "LocalStar.PolyId.polyCheck     (-LocalStar.Zorn.vv LocalStar.Zorn.i0 + -(LocalStar.PolyId.PE.one + -LocalStar.Zorn.vv LocalStar.Zorn.i0))     (-LocalStar.PolyId.PE.one) =   Bool.true"
+    },
+    "_private.LocalStar.GreenProjective.0.LocalStar.Green.dropL.match_1.eq_1": {
+      "module": "LocalStar.GreenProjective",
+      "type": "∀ (motive : Bool → Sort u_1) (h_1 : Unit → motive Bool.true) (h_2 : Unit → motive Bool.false),   (match Bool.true with     | Bool.true => h_1 ()     | Bool.false => h_2 ()) =     h_1 ()"
+    },
+    "LocalStar.PLie.b22r_lorentz_unique_six": {
+      "module": "LocalStar.ResponseGenesisCanonicalBirthLieNormalForm",
+      "type": "∀ (X : LocalStar.Op LocalStar.four),   LocalStar.PLie.b22pLorentzDZ X →     ∃ c,       LocalStar.PLie.b22mActualSixSum c = X ∧         ∀ (d : LocalStar.Cliff.Biv QStar), LocalStar.PLie.b22mActualSixSum d = X → d = c"
+    },
+    "_private.LocalStar.ResponseLorentzB13TransverseGram.0.LocalStar.PLie.b13w_pair_cert_23._proof_1_1": {
+      "module": "LocalStar.ResponseLorentzB13TransverseGram",
+      "type": "LocalStar.PolyId.polyCheck     (LocalStar.PolyId.PE.zero + LocalStar.Zorn.vv LocalStar.Zorn.i0 * LocalStar.Zorn.vv LocalStar.Zorn.i0 +           -LocalStar.Zorn.vv LocalStar.Zorn.i0 * -LocalStar.Zorn.vv LocalStar.Zorn.i0 +         LocalStar.Zorn.vv LocalStar.Zorn.i0 * -LocalStar.Zorn.vv LocalStar.Zorn.i0 +       -LocalStar.Zorn.vv LocalStar.Zorn.i0 * LocalStar.Zorn.vv LocalStar.Zorn.i0)     LocalStar.PolyId.PE.zero =   Bool.true"
+    },
+    "LocalStar.Rootless.omegaIndependentDiagonalBoost_nonconstant": {
+      "module": "Rootless_Global.G155ResponseScaling",
+      "type": "∀ (anchor : LocalStar.Rootless.OmegaNode TreeN.zero) (vs : List (LocalStar.Rootless.OmegaNode TreeN.zero)),   ListOps.InL anchor vs →     ∀ (g : LocalStar.Rootless.OmegaNode TreeN.zero → QStar) (s B : QStar),       s ≠ 𝟘 →         (∃ v, ListOps.InL v vs ∧ g v ≠ g anchor) →           LocalStar.Rootless.OmegaIndependentBoundaryFlux anchor vs g g B →             LocalStar.Rootless.OmegaIndependentBoundaryFlux anchor vs (fun v => s * g v) g (TField.inv s * B) →               s * s = 𝟙"
+    },
+    "LocalStar.Rootless.r161TwistedPair_add_right": {
+      "module": "Rootless_Global.G581HaarReflectionTwistedPair",
+      "type": "∀ (p : LocalStar.Rootless.OmegaNode TreeN.zero) (a : LocalStar.Rootless.OmegaHaarAnchorIndex)   (A B C : LocalStar.Rootless.OmegaHaarNamedEnergyCompletion p),   LocalStar.Rootless.r161TwistedPair p a A (LocalStar.Rootless.omegaHaarCompletion_add p B C) =     LocalStar.Rootless.r161TwistedPair p a A B + LocalStar.Rootless.r161TwistedPair p a A C"
+    },
+    "LocalStar.Rootless.r177Lorentz_mixedProduct": {
+      "module": "Rootless_Global.G661HaarLorentzLieGeneration",
+      "type": "∀ (b c d e : LocalStar.Rootless.R175Scalar),   ((b + c) * (b + c) + (d + e) * (d + e)) * ((b + -c) * (b + -c) + (d + -e) * (d + -e)) =     (b * b + d * d + -(c * c + e * e)) * (b * b + d * d + -(c * c + e * e)) +       ((b * e + -(c * d)) * (b * e + -(c * d)) + (b * e + -(c * d)) * (b * e + -(c * d)) +         ((b * e + -(c * d)) * (b * e + -(c * d)) + (b * e + -(c * d)) * (b * e + -(c * d))))"
+    },
+    "_private.LocalStar.ResponseLorentzLeafEntries.0.LocalStar.PLie.b12f_collect_cert._proof_1_1": {
+      "module": "LocalStar.ResponseLorentzLeafEntries",
+      "type": "LocalStar.PolyId.polyCheck     (((LocalStar.Zorn.vv LocalStar.Zorn.i0 + -LocalStar.Zorn.vv LocalStar.Zorn.i1) * -LocalStar.PolyId.PE.one +           LocalStar.Zorn.vv LocalStar.Zorn.i1 * LocalStar.PolyId.PE.zero) *         -LocalStar.Zorn.vv LocalStar.Zorn.i3 +       ((LocalStar.Zorn.vv LocalStar.Zorn.i0 * LocalStar.Zorn.vv LocalStar.Zorn.i1 +             -(LocalStar.Zorn.vv LocalStar.Zorn.i1 * LocalStar.Zorn.vv LocalStar.Zorn.i1 +                 LocalStar.Zorn.vv LocalStar.Zorn.i1 * LocalStar.Zorn.vv LocalStar.Zorn.i1)) *           LocalStar.Zorn.vv LocalStar.Zorn.i3 +         LocalStar.Zorn.vv LocalStar.Zorn.i1 * LocalStar.Zorn.vv LocalStar.Zorn.i2))     (LocalStar.Zorn.vv LocalStar.Zorn.i1 * LocalStar.Zorn.vv LocalStar.Zorn.i2 +       ((LocalStar.PolyId.PE.one + LocalStar.Zorn.vv LocalStar.Zorn.i1) * LocalStar.Zorn.vv LocalStar.Zorn.i0 +           -(LocalStar.Zorn.vv LocalStar.Zorn.i1 +               (LocalStar.PolyId.PE.one + LocalStar.PolyId.PE.one) *                 (LocalStar.Zorn.vv LocalStar.Zorn.i1 * LocalStar.Zorn.vv LocalStar.Zorn.i1))) *         LocalStar.Zorn.vv LocalStar.Zorn.i3) =   Bool.true"
+    },
+    "LocalStar.Rootless.r177Lorentz_PlusExtract_cert": {
+      "module": "Rootless_Global.G661HaarLorentzLieGeneration",
+      "type": "LocalStar.Cliff.checkB     (LocalStar.Cliff.addB       (LocalStar.Cliff.smulB (LocalStar.Zorn.vv LocalStar.Zorn.i0 + LocalStar.Zorn.vv LocalStar.Zorn.i1)         (LocalStar.Cliff.addB           (LocalStar.Rootless.r177Mixed LocalStar.PolyId.PE.zero (LocalStar.Zorn.vv LocalStar.Zorn.i0)             (LocalStar.Zorn.vv LocalStar.Zorn.i1) (LocalStar.Zorn.vv LocalStar.Zorn.i2)             (LocalStar.Zorn.vv LocalStar.Zorn.i3))           (LocalStar.Cliff.negB             (LocalStar.Rootless.r177LPEBracket LocalStar.Rootless.r175PEE12               (LocalStar.Rootless.r177Mixed LocalStar.PolyId.PE.zero (LocalStar.Zorn.vv LocalStar.Zorn.i0)                 (LocalStar.Zorn.vv LocalStar.Zorn.i1) (LocalStar.Zorn.vv LocalStar.Zorn.i2)                 (LocalStar.Zorn.vv LocalStar.Zorn.i3))))))       (LocalStar.Cliff.negB         (LocalStar.Cliff.smulB (LocalStar.Zorn.vv LocalStar.Zorn.i2 + LocalStar.Zorn.vv LocalStar.Zorn.i3)           (LocalStar.Rootless.r177LPEBracket LocalStar.Rootless.r175PEE34             (LocalStar.Cliff.addB               (LocalStar.Rootless.r177Mixed LocalStar.PolyId.PE.zero (LocalStar.Zorn.vv LocalStar.Zorn.i0)                 (LocalStar.Zorn.vv LocalStar.Zorn.i1) (LocalStar.Zorn.vv LocalStar.Zorn.i2)                 (LocalStar.Zorn.vv LocalStar.Zorn.i3))               (LocalStar.Cliff.negB                 (LocalStar.Rootless.r177LPEBracket LocalStar.Rootless.r175PEE12                   (LocalStar.Rootless.r177Mixed LocalStar.PolyId.PE.zero (LocalStar.Zorn.vv LocalStar.Zorn.i0)                     (LocalStar.Zorn.vv LocalStar.Zorn.i1) (LocalStar.Zorn.vv LocalStar.Zorn.i2)                     (LocalStar.Zorn.vv LocalStar.Zorn.i3)))))))))     (LocalStar.Cliff.smulB       ((LocalStar.Zorn.vv LocalStar.Zorn.i0 + LocalStar.Zorn.vv LocalStar.Zorn.i1) *           (LocalStar.Zorn.vv LocalStar.Zorn.i0 + LocalStar.Zorn.vv LocalStar.Zorn.i1) +         (LocalStar.Zorn.vv LocalStar.Zorn.i2 + LocalStar.Zorn.vv LocalStar.Zorn.i3) *           (LocalStar.Zorn.vv LocalStar.Zorn.i2 + LocalStar.Zorn.vv LocalStar.Zorn.i3))       (LocalStar.Cliff.addB LocalStar.Rootless.r175PEE13 LocalStar.Rootless.r175PEE23)) =   Bool.true"
+    },
+    "_private.LocalStar.ResponseGenesisLorentzCliffordVolume.0.LocalStar.PLie.b21_five_cert._proof_1_1": {
+      "module": "LocalStar.ResponseGenesisLorentzCliffordVolume",
+      "type": "LocalStar.PolyId.polyCheck     ((LocalStar.PolyId.PE.one + LocalStar.PolyId.PE.one) * (LocalStar.PolyId.PE.one + LocalStar.PolyId.PE.one) +       LocalStar.PolyId.PE.one)     (LocalStar.Cliff.fiveG LocalStar.PolyId.PE.one) =   Bool.true"
+    },
+    "LocalStar.Rootless.r177Lorentz_rotatedDet_cert._proof_1_1": {
+      "module": "Rootless_Global.G661HaarLorentzLieGeneration",
+      "type": "LocalStar.PolyId.polyCheck     (LocalStar.Zorn.vv LocalStar.Zorn.i1 * LocalStar.Zorn.vv LocalStar.Zorn.i3 *         -(LocalStar.Zorn.vv LocalStar.Zorn.i0 * LocalStar.Zorn.vv LocalStar.Zorn.i3) +       -(-(LocalStar.Zorn.vv LocalStar.Zorn.i1 * LocalStar.Zorn.vv LocalStar.Zorn.i2) *           -(LocalStar.Zorn.vv LocalStar.Zorn.i0 * LocalStar.Zorn.vv LocalStar.Zorn.i2)))     (-(LocalStar.Zorn.vv LocalStar.Zorn.i0 * LocalStar.Zorn.vv LocalStar.Zorn.i1) *       (LocalStar.Zorn.vv LocalStar.Zorn.i2 * LocalStar.Zorn.vv LocalStar.Zorn.i2 +         LocalStar.Zorn.vv LocalStar.Zorn.i3 * LocalStar.Zorn.vv LocalStar.Zorn.i3)) =   Bool.true"
+    },
+    "LocalStar.Rootless.omegaSectorLimitCylinderCharge_projective": {
+      "module": "Rootless_Global.G355ProjectiveDtNCylinderCurrent",
+      "type": "∀ (b : TreeN) (z : TreeZ) (label : TreeN) (hl : label ≠ TreeN.zero)   (B : LocalStar.Rootless.OmegaFiniteSectorAmplitude b),   LocalStar.Rootless.OmegaProjectiveCylinderCurrent b.succ.succ     (LocalStar.Rootless.omegaSectorLimitCylinderCharge b z label hl B)"
+    },
+    "LocalStar.PLie.b22e_cliff_boost": {
+      "module": "LocalStar.ResponseGenesisActualCliffordCoordinates",
+      "type": "∀ (a b c d : QStar) (v : LocalStar.Cliff.V4 QStar),   LocalStar.Cliff.actG d (-𝟙) (-𝟙) (-𝟙) { b12 := -a, b13 := -b, b23 := 𝟘, b14 := -c, b24 := 𝟘, b34 := 𝟘 } v =     { y1 := v.y2 * a + v.y3 * b + v.y4 * c, y2 := v.y1 * d * a, y3 := v.y1 * d * b, y4 := v.y1 * d * c }"
+    },
+    "LocalStar.Rootless.r162TwistedPair_difference_left": {
+      "module": "Rootless_Global.G584TwistedSkewLieClosure",
+      "type": "∀ (p : LocalStar.Rootless.OmegaNode TreeN.zero) (a : LocalStar.Rootless.OmegaHaarAnchorIndex)   (A B C : LocalStar.Rootless.OmegaHaarNamedEnergyCompletion p),   LocalStar.Rootless.r161TwistedPair p a (LocalStar.Rootless.omegaHaarCompletion_difference p A B) C =     LocalStar.Rootless.r161TwistedPair p a A C + -LocalStar.Rootless.r161TwistedPair p a B C"
+    },
+    "LocalStar.Rootless.r177Lorentz_E23_cert": {
+      "module": "Rootless_Global.G661HaarLorentzLieGeneration",
+      "type": "LocalStar.Cliff.checkB (LocalStar.Rootless.r177LPEBracket LocalStar.Rootless.r175PEE12 LocalStar.Rootless.r175PEE13)     (LocalStar.Cliff.negB LocalStar.Rootless.r175PEE23) =   Bool.true"
+    },
+    "LocalStar.Rootless.r161Mixed_twistedSkew": {
+      "module": "Rootless_Global.G581HaarReflectionTwistedPair",
+      "type": "∀ (p : LocalStar.Rootless.OmegaNode TreeN.zero) (a d : LocalStar.Rootless.OmegaHaarAnchorIndex)   (A B : LocalStar.Rootless.OmegaHaarNamedEnergyCompletion p),   LocalStar.Rootless.r161TwistedPair p a (LocalStar.Rootless.r161Mixed p a d A) B =     -LocalStar.Rootless.r161TwistedPair p a A (LocalStar.Rootless.r161Mixed p a d B)"
+    },
+    "_private.LocalStar.ResponseLorentzB13SpanReconstruction.0.LocalStar.PLie.b13s_cert_2._proof_1_1": {
+      "module": "LocalStar.ResponseLorentzB13SpanReconstruction",
+      "type": "LocalStar.PolyId.polyCheck (LocalStar.PLie.b13sPoly Bool.true Bool.false Bool.false)     (LocalStar.PLie.b13sTarget LocalStar.PLie.b13sB) =   Bool.true"
+    },
+    "LocalStar.Rootless.omegaActiveHistory_not_localHistJ_factor": {
+      "module": "Rootless_Global.G132ActiveHistoryNoFinalOrientation",
+      "type": "∀ {b : TreeN} {i j : Child b},   i ≠ j →     ∀ (anchor : LocalStar.Rootless.OmegaNode TreeN.zero) (vs : List (LocalStar.Rootless.OmegaNode TreeN.zero)),       ListOps.InL anchor vs →         ∀ (c d : LocalStar.Rootless.OmegaNode TreeN.zero) (g Ucd Udc : LocalStar.Rootless.OmegaNode TreeN.zero → QStar)           (Ecd Edc : QStar),           LocalStar.Rootless.OmegaFiniteFreeResponse (d :: c :: vs) g Ucd Ecd →             LocalStar.Rootless.OmegaFiniteFreeResponse (c :: d :: vs) g Udc Edc →               ¬∃ read, read Ucd = LocalStar.histJ i j ∧ read Udc = LocalStar.histJ j i"
+    },
+    "LocalStar.Rootless.r237_boost_preserves_twisted": {
+      "module": "RESEARCH_R237_GENESIS_DYNAMICS.R237_SplitMotion",
+      "type": "∀ (o : LocalStar.Rootless.OmegaNode TreeN.zero) (a b x y u v : TreeR QStar),   a * a + -(b * b) = 𝟙 →     LocalStar.Rootless.r237g o (LocalStar.Rootless.r237Boost o a b (LocalStar.Rootless.r230Plane o x y))         (LocalStar.Rootless.r237Boost o a b (LocalStar.Rootless.r230Plane o u v)) =       LocalStar.Rootless.r237g o (LocalStar.Rootless.r230Plane o x y) (LocalStar.Rootless.r230Plane o u v)"
+    },
+    "LocalStar.Rootless.omegaFiniteEdgeIntegral_error_bound": {
+      "module": "Rootless_Global.G411NamedEdgeLifting",
+      "type": "∀ (a : LocalStar.Rootless.OmegaNode TreeN.zero) (F : List (LocalStar.Rootless.OmegaOrientedEdge TreeN.zero)),   ListOps.NodupL F →     ∀ (f : LocalStar.Rootless.OmegaOrientedEdge TreeN.zero → TreeR QStar)       (g : LocalStar.Rootless.OmegaOrientedEdge TreeN.zero → QStar) (r : QStar),       (∀ (e : LocalStar.Rootless.OmegaOrientedEdge TreeN.zero),           ListOps.InL e F → (f e + -TreeR.ofQ (g e)) * (f e + -TreeR.ofQ (g e)) ≤ TreeR.ofQ r) →         ∀ (G : List (LocalStar.Rootless.OmegaOrientedEdge TreeN.zero)),           ListOps.NodupL G →             LocalStar.Rootless.omegaRealEnergyOn                 (fun x =>                   (LocalStar.Rootless.omegaFiniteRealEdgeIntegral a F f).potential x +                     -(LocalStar.Rootless.omegaPinnedRationalPotential a                             (LocalStar.Rootless.omegaRationalEdgeIntegral F g) ⋯).potential                         x)                 G ≤               TreeR.ofQ (TField.natCast (LocalStar.countL F) * r)"
+    },
+    "LocalStar.Rootless.r177Lorentz_sumAxes_cert._proof_1_1": {
+      "module": "Rootless_Global.G661HaarLorentzLieGeneration",
+      "type": "LocalStar.Cliff.checkB     (LocalStar.Cliff.addB (LocalStar.Cliff.addB LocalStar.Rootless.r175PEE13 LocalStar.Rootless.r175PEE23)       (LocalStar.Cliff.addB LocalStar.Rootless.r175PEE13 (LocalStar.Cliff.negB LocalStar.Rootless.r175PEE23)))     (LocalStar.Cliff.smulB (LocalStar.PolyId.PE.one + LocalStar.PolyId.PE.one) LocalStar.Rootless.r175PEE13) =   Bool.true"
+    },
+    "LocalStar.Rootless.r177Lorentz_action_eq": {
+      "module": "Rootless_Global.G663HaarSignedFrameReflection",
+      "type": "∀ (p : LocalStar.Rootless.OmegaNode TreeN.zero) (F : LocalStar.Rootless.R175Frame p)   (P : LocalStar.Rootless.R165Endo p),   LocalStar.Rootless.R165SelfAdjoint p P →     P F.a = F.a →       P F.b = LocalStar.Rootless.omegaHaarCompletion_zero p →         P F.c = LocalStar.Rootless.omegaHaarCompletion_zero p →           P F.d = LocalStar.Rootless.omegaHaarCompletion_zero p →             ∀ (B : LocalStar.Rootless.r175Biv) (U : LocalStar.Rootless.R174Vector p),               LocalStar.Rootless.r177SignedAction p F LocalStar.Rootless.r177LorentzSigns                   (LocalStar.Rootless.r177SignBiv LocalStar.Rootless.r177LorentzSigns B) U =                 LocalStar.Rootless.r165ProjectorReflection p P (LocalStar.Rootless.r175BivAction p F B U)"
+    },
+    "LocalStar.Rootless.r177Lorentz_MinusExtract_cert._proof_1_1": {
+      "module": "Rootless_Global.G661HaarLorentzLieGeneration",
+      "type": "LocalStar.Cliff.checkB     (LocalStar.Cliff.addB       (LocalStar.Cliff.smulB (LocalStar.Zorn.vv LocalStar.Zorn.i0 + -LocalStar.Zorn.vv LocalStar.Zorn.i1)         (LocalStar.Cliff.addB           (LocalStar.Rootless.r177Mixed LocalStar.PolyId.PE.zero (LocalStar.Zorn.vv LocalStar.Zorn.i0)             (LocalStar.Zorn.vv LocalStar.Zorn.i1) (LocalStar.Zorn.vv LocalStar.Zorn.i2)             (LocalStar.Zorn.vv LocalStar.Zorn.i3))           (LocalStar.Rootless.r177LPEBracket LocalStar.Rootless.r175PEE12             (LocalStar.Rootless.r177Mixed LocalStar.PolyId.PE.zero (LocalStar.Zorn.vv LocalStar.Zorn.i0)               (LocalStar.Zorn.vv LocalStar.Zorn.i1) (LocalStar.Zorn.vv LocalStar.Zorn.i2)               (LocalStar.Zorn.vv LocalStar.Zorn.i3)))))       (LocalStar.Cliff.negB         (LocalStar.Cliff.smulB (LocalStar.Zorn.vv LocalStar.Zorn.i2 + -LocalStar.Zorn.vv LocalStar.Zorn.i3)           (LocalStar.Rootless.r177LPEBracket LocalStar.Rootless.r175PEE34             (LocalStar.Cliff.addB               (LocalStar.Rootless.r177Mixed LocalStar.PolyId.PE.zero (LocalStar.Zorn.vv LocalStar.Zorn.i0)                 (LocalStar.Zorn.vv LocalStar.Zorn.i1) (LocalStar.Zorn.vv LocalStar.Zorn.i2)                 (LocalStar.Zorn.vv LocalStar.Zorn.i3))               (LocalStar.Rootless.r177LPEBracket LocalStar.Rootless.r175PEE12                 (LocalStar.Rootless.r177Mixed LocalStar.PolyId.PE.zero (LocalStar.Zorn.vv LocalStar.Zorn.i0)                   (LocalStar.Zorn.vv LocalStar.Zorn.i1) (LocalStar.Zorn.vv LocalStar.Zorn.i2)                   (LocalStar.Zorn.vv LocalStar.Zorn.i3))))))))     (LocalStar.Cliff.smulB       ((LocalStar.Zorn.vv LocalStar.Zorn.i0 + -LocalStar.Zorn.vv LocalStar.Zorn.i1) *           (LocalStar.Zorn.vv LocalStar.Zorn.i0 + -LocalStar.Zorn.vv LocalStar.Zorn.i1) +         (LocalStar.Zorn.vv LocalStar.Zorn.i2 + -LocalStar.Zorn.vv LocalStar.Zorn.i3) *           (LocalStar.Zorn.vv LocalStar.Zorn.i2 + -LocalStar.Zorn.vv LocalStar.Zorn.i3))       (LocalStar.Cliff.addB LocalStar.Rootless.r175PEE13 (LocalStar.Cliff.negB LocalStar.Rootless.r175PEE23))) =   Bool.true"
+    },
+    "_private.LocalStar.ResponseLorentzB13SpanReconstruction.0.LocalStar.PLie.b13s_cert_4._proof_1_1": {
+      "module": "LocalStar.ResponseLorentzB13SpanReconstruction",
+      "type": "LocalStar.PolyId.polyCheck (LocalStar.PLie.b13sPoly Bool.false Bool.false Bool.true)     (LocalStar.PLie.b13sTarget LocalStar.PLie.b13sD) =   Bool.true"
+    },
+    "LocalStar.Rootless.r176Marked_holonomy_rotation": {
+      "module": "Rootless_Global.G656HaarMarkedHolonomyFrame",
+      "type": "∀ (p v : LocalStar.Rootless.OmegaNode TreeN.zero) (c : TreeN) (M : LocalStar.Rootless.r173Marking c),   ∃ A B,     LocalStar.Rootless.r170OrthonormalFrame p A B ∧       (∀ (U : LocalStar.Rootless.OmegaHaarNamedEnergyCompletion p),           LocalStar.Rootless.r171FrameMember p A B U ↔ LocalStar.Rootless.r173MarkingMember p v c M U) ∧         ∀ (H : LocalStar.Rootless.R165Endo p),           LocalStar.Rootless.r173Holonomy p v c M H →             ∃ q,               LocalStar.Rootless.r173RotationUnit q ∧                 ∀ (x y : LocalStar.Rootless.R175Scalar),                   H (LocalStar.Rootless.r169Frame p A B x y) =                     LocalStar.Rootless.r173RotationAction p A B q (LocalStar.Rootless.r169Frame p A B x y)"
+    },
+    "LocalStar.Rootless.omegaChain_trackedLimit_eq_pathIntegral": {
+      "module": "Rootless_Global.G0j60SchurChainCompletionIdentification",
+      "type": "∀ (C : LocalStar.Rootless.OmegaFreeTerminalChain) (μ : TreeN → TreeN)   (hμ : LocalStar.Rootless.OmegaChainPrimitiveTailMod C μ) (anchor v : LocalStar.Rootless.OmegaNode TreeN.zero),   (LocalStar.Rootless.omegaTrackedRationalLimit (LocalStar.Rootless.omegaChainTrackedRationalData C μ hμ)           anchor).potential       v =     LocalStar.Rootless.omegaChainLimitPotential C μ hμ anchor v"
+    },
+    "LocalStar.Rootless.r177Lorentz_sixGenerators": {
+      "module": "Rootless_Global.G661HaarLorentzLieGeneration",
+      "type": "∀ (S : LocalStar.Rootless.r175Biv → Prop),   LocalStar.Rootless.r177Closed LocalStar.Rootless.r177LorentzSigns S →     ∀ (a b c d e f : LocalStar.Rootless.R175Scalar),       𝟘 < f →         𝟘 < (b * e + -(c * d)) * (b * e + -(c * d)) →           S LocalStar.Rootless.r175E12 →             S (LocalStar.Rootless.r177Full a b c d e f) → ∀ (B : LocalStar.Rootless.r175Biv), S B"
+    }
+  },
+  "threads": [
+    {
+      "id": "T17",
+      "title": "Lorentz, Signatur und Normierungswahl"
+    },
+    {
+      "id": "T42",
+      "title": "Twist, Lorentz, Split und Signatur"
+    }
+  ]
+}

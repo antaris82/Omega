@@ -1,0 +1,9 @@
+/home/claude/p3gs/controls/W4_same_child.lean:19:44: error: Application type mismatch: The argument
+  rfl
+has type
+  ?m.9 = ?m.9
+but is expected to have type
+  c ≠ c
+in the application
+  ff_foil_race_cells_orthogonal p v b c c rfl
+'LocalStar.Rootless.w4_same_child' depends on axioms: [propext, sorryAx, Quot.sound]

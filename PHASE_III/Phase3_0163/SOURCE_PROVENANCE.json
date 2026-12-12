@@ -1,0 +1,20 @@
+{
+  "upstream": {
+    "GenesisMassTransport.lean": "e1937ba5877fe673e4fff5d6cdf981447677294465ad6d7fa5fb032b599f5218",
+    "GenesisMassBoostCriterion.lean": "086a1abbd47adb5a69f59a2f3dc0011cf4c79f06d7e64e4ec450959f920e389a",
+    "GenesisResponseGapSelection.lean": "52615de1cb79be99be80980a5fedcd8f29369bd82ac842cc6a405f509b924820",
+    "GenesisResponseTransportGap.lean": "663b4c51c1dd1bb03f58d74a36e41550bdc4382e655962beba3ae9ccde77b800"
+  },
+  "geometry_archive": "acaa7c2e5517c1e4596b0dd582c6874e912f4656b8f97109931c7ba8cf0cb572",
+  "native": {
+    "GenesisSignedLaws.lean": "3f5377d4d8d2735d1e77126ebbd42b93f55514b0aabb8ca75a0370012d0dec29",
+    "GenesisComplementEnergy.lean": "6567e887c72ea21a287e43c97cdba46f8bbc80710dad4ea12651c0321e565fae",
+    "GenesisResponseGapSelection.lean": "52615de1cb79be99be80980a5fedcd8f29369bd82ac842cc6a405f509b924820",
+    "ComplementInteraction.lean": "f2de4b0f8a6eadb3e009a3454c6f85dabee43eef7ff2eb66ec62d4a6d48e0886",
+    "GenesisMassTransport.lean": "e1937ba5877fe673e4fff5d6cdf981447677294465ad6d7fa5fb032b599f5218",
+    "GenesisStoredSuperselection.lean": "709f812d6038db760ba4dd4ff948cc5f5ff92b47319ff0f9dee94a51fa0c8a8e",
+    "GenesisResponseTransportGap.lean": "1c77bbf059d5ea5b9c841b5e7e2f786ad6d4fdbe2af894fe875fcfeb53e495d9",
+    "GenesisMassBoostCriterion.lean": "086a1abbd47adb5a69f59a2f3dc0011cf4c79f06d7e64e4ec450959f920e389a"
+  },
+  "status": "Dot reports isolated checking of original 37 audit targets; three source modules unchanged and transport-gap ported from standard Nat to TreeN. Geometry review candidates never elaborated. New native candidates unelaborated; no full build or promotion claimed."
+}

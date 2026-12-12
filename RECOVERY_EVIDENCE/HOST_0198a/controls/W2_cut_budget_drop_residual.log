@@ -1,0 +1,9 @@
+/home/claude/p3hb/controls/W2_cut_budget_drop_residual.lean:13:2: error: Type mismatch
+  ff_phase_cut_distance_budget p a T x y hi
+has type
+  omegaHaarCompletion_energy p (omegaHaarCompletion_difference p x y) =
+    omegaHaarCompletion_energy p (omegaHaarCompletion_reminimize p a (omegaHaarCompletion_difference p (T x) (T y))) +
+      omegaHaarCompletion_energy p (omegaHaarCompletion_residual p a (omegaHaarCompletion_difference p (T x) (T y)))
+but is expected to have type
+  omegaHaarCompletion_energy p (omegaHaarCompletion_difference p x y) =
+    omegaHaarCompletion_energy p (omegaHaarCompletion_reminimize p a (omegaHaarCompletion_difference p (T x) (T y)))

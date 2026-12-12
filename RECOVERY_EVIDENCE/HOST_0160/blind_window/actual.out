@@ -1,0 +1,3 @@
+PASS 30 exact rational stacked-matrix regressions (abstract comparison models)
+PASS actual rational response evaluator, three-round rank/nullity: 2
+EXIT 0

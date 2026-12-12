@@ -1,0 +1,1 @@
+PASS recovery delta; canonical registry and original release checks not run.

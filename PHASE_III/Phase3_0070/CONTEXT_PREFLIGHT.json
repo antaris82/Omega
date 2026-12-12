@@ -1,0 +1,102 @@
+{
+  "scope": "Lexical search of full preceding 1942 Lean source files and registry; direct source inspection of selected interfaces; not full semantic re-review.",
+  "lean_files": 1942,
+  "hits": [
+    {
+      "path": "GlobalOmega/FreeResponse/Rootless_Global/G71AffineFiniteResponse.lean",
+      "matches": [
+        [
+          48,
+          "theorem omegaFiniteFreeResponse_affine_of_orthogonal"
+        ]
+      ]
+    },
+    {
+      "path": "GlobalOmega/FreeResponse/Rootless_Global/G76AffineResponse.lean",
+      "matches": [
+        [
+          10,
+          "theorem omegaFiniteFreeResponse_affine_computedHull_of_orthogonal"
+        ]
+      ]
+    },
+    {
+      "path": "GlobalOmega/FreeResponse/Rootless_Global/G73MinimalOrthogonality.lean",
+      "matches": [
+        [
+          118,
+          "theorem omegaFiniteFreeResponse_computedHull_orthogonal"
+        ]
+      ]
+    },
+    {
+      "path": "Interfaces/LocalGlobalBridge/Rootless_Global/G272BalancedAmplitudeBounds.lean",
+      "matches": [
+        [
+          68,
+          "theorem omegaBalancedSide_family_harmonic_energy"
+        ]
+      ]
+    },
+    {
+      "path": "Interfaces/LocalGlobalBridge/Rootless_Global/G299DerivedBalancedCompletion.lean",
+      "matches": [
+        [
+          62,
+          "theorem omegaBalancedSide_derived_harmonic_energy"
+        ]
+      ]
+    },
+    {
+      "path": "Interfaces/LocalGlobalBridge/Rootless_Global/G270BalancedEnergy.lean",
+      "matches": [
+        [
+          126,
+          "theorem omegaSectorDipole_global_harmonic_finite_energy (b : TreeN) (z : TreeZ)"
+        ]
+      ]
+    },
+    {
+      "path": "Interfaces/LocalGlobalBridge/Rootless_Global/G420IntrinsicShiftedHaarMode.lean",
+      "matches": [
+        [
+          119,
+          "theorem omegaShiftedHaarMode_global_kirchhoff (b : TreeN) (root : OmegaNode TreeN.zero) (A : TreeN → QStar)"
+        ]
+      ]
+    },
+    {
+      "path": "Interfaces/LocalGlobalBridge/LocalGlobalBridge/FiniteDirichletTransport.lean",
+      "matches": [
+        [
+          60,
+          "theorem finiteOmega_harmonic_energy_dtn (axis : Child b)"
+        ],
+        [
+          83,
+          "theorem glueChain_finiteOmega_harmonic_energy_reassembly (axis : Child b)"
+        ]
+      ]
+    }
+  ],
+  "inspected": [
+    "Phase3_0069.SingleDepthShift",
+    "Phase3_0069.NamedEdgeModulus",
+    "Phase3_0069.RegularizedGreen",
+    "Phase3_0059.ShiftDefect",
+    "Phase3_0008.PairSpaceLaws",
+    "Phase3_0010.MaskGeometry",
+    "Phase3_0036.OrbitGeometry",
+    "Phase3_0066.RelativeMoments",
+    "Phase3_0068.GreenRelativeMoments",
+    "DimensionFoundation.FiniteChildModule",
+    "LocalStar.ResponseFullLieTransport",
+    "Foundation.Algebra",
+    "G270",
+    "G420",
+    "G559",
+    "G686",
+    "G725",
+    "DyadicPrecision"
+  ]
+}

@@ -1,0 +1,2 @@
+id	exact_target	verified_dependencies_or_constructions	missing_proof_steps	current_status
+RUN3-Q3-C	Sign-corrected Coxeter C5 lift on named Haar energy completion H_p	LocalStar.Cliff.coxF; Rootless_Global.G603MarkedShellSpinAction; Rootless_Global.G593HaarFiniteEdgeProjection	Discharged for explicitly given nodup five-edge marking by ambientSignedCycle_fifth, ambientSignedCycle_isometry, ambient_markedShellChart. Canonical marking separate and open.	CLOSED_FOR_GIVEN_FiveEdgeMark_BY_R53C_HOST_KERNEL

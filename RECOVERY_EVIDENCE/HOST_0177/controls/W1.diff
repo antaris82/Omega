@@ -1,0 +1,4 @@
+115c115
+<     ffBlockSlide p g (X p g j) = X p g (s (s (s (s j)))) := by
+---
+>     ffBlockSlide p g (X p g j) = X p g (s (s (s j))) := by

@@ -1,0 +1,70 @@
+{
+  "kind": "LEXICAL_SOURCE_AND_REGISTERED_TYPE_SEARCH_NOT_KERNEL_CHECK",
+  "registry_sha256": "213de865bcbf402b7b519fc3cab327eea39a69f5c80f55eaf71eb468ed8c27fd",
+  "modules_scanned": 2340,
+  "terms": {
+    "ff_.*(capture_energy|phase_effect|tail_scalar|history_adjacent|outlet_step)": 1,
+    "p3bc_named_density": 1,
+    "p3cx_global_real_commutant_scalar": 1
+  },
+  "hits": [
+    {
+      "module": "Phase3_0053.FiniteDensity",
+      "source": "PHASE_III/Phase3_0053/FiniteDensity.lean",
+      "line": 49,
+      "name": "p3bc_named_density",
+      "kind": "theorem",
+      "scope": "D",
+      "module_status": "PRODUCTIVE_HOST_CONFIRMED",
+      "sha256": "78f5b972da314808fe261ae4edd7b05a322021cc6ff16a3e65d841580c209247",
+      "registered_names": [
+        "LocalStar.Rootless.p3bc_named_density"
+      ],
+      "registered_types": [
+        "∀ (o : LocalStar.Rootless.OmegaNode TreeN.zero) (X : LocalStar.Rootless.OmegaHaarNamedEnergyCauchy o) (k : TreeN),   LocalStar.Rootless.r73HaarSqDist o (LocalStar.Rootless.omegaHaarNamedEnergy_class o X)       (LocalStar.Rootless.r164EdgeProjection o ((LocalStar.Rootless.omegaHaarNamedEnergyLimit_truncation o X).cuts k)         (LocalStar.Rootless.omegaHaarNamedEnergy_class o X)) ≤     TreeR.ofQ (TOField.eps (k + k).succ)"
+      ],
+      "matched_terms": [
+        "p3bc_named_density"
+      ]
+    },
+    {
+      "module": "Phase3_0100.GlobalCommutant",
+      "source": "PHASE_III/Phase3_0100/GlobalCommutant.lean",
+      "line": 140,
+      "name": "p3cx_global_real_commutant_scalar",
+      "kind": "theorem",
+      "scope": "D",
+      "module_status": "kernelgeprueft",
+      "sha256": "7f62f3dc49ac5025c82056effecf46fdd71d7deaa83a121a4c6b45fa3ff2e400",
+      "registered_names": [
+        "LocalStar.Rootless.p3cx_global_real_commutant_scalar"
+      ],
+      "registered_types": [
+        "∀ (p : LocalStar.Rootless.OmegaNode TreeN.zero) (T : LocalStar.Rootless.R165Endo p),   LocalStar.Rootless.R181SectorCommutant p T →     (∀ (U U' : LocalStar.Rootless.OmegaHaarNamedEnergyCompletion p),         T (LocalStar.Rootless.omegaHaarCompletion_add p U U') =           LocalStar.Rootless.omegaHaarCompletion_add p (T U) (T U')) →       (∀ (r : TreeR QStar) (U : LocalStar.Rootless.OmegaHaarNamedEnergyCompletion p),           T (LocalStar.Rootless.omegaHaarCompletion_scale p r U) =             LocalStar.Rootless.omegaHaarCompletion_scale p r (T U)) →         ∀ (U : LocalStar.Rootless.R174Vector p),           T U =             LocalStar.Rootless.omegaHaarCompletion_scale p               (LocalStar.Rootless.p3cxAnchorScalar p T { root := p, b := TreeN.zero }) U"
+      ],
+      "matched_terms": [
+        "p3cx_global_real_commutant_scalar"
+      ]
+    },
+    {
+      "module": "Phase3_0173.GenesisLateralCaptureLaws",
+      "source": "PHASE_III/Phase3_0173/GenesisLateralCaptureLaws.lean",
+      "line": 203,
+      "name": "ff_lateral_limit_capture_energy",
+      "kind": "theorem",
+      "scope": "D",
+      "module_status": "HOST_CONFIRMED_PRODUCTIVE",
+      "sha256": "766ec17f8cb22cd4794c205f509cbbb3882de72071d1213f8786c057fbc79925",
+      "registered_names": [
+        "LocalStar.Rootless.ff_lateral_limit_capture_energy"
+      ],
+      "registered_types": [
+        "∀ (p : LocalStar.Rootless.OmegaNode TreeN.zero) (g : LocalStar.Rootless.FFLateralSite)   (x : LocalStar.Rootless.OmegaHaarNamedEnergyCompletion p),   LocalStar.Rootless.omegaHaarCompletion_energy p       (LocalStar.Rootless.omegaHaarCompletion_reminimize p (LocalStar.Rootless.ffComplexCut g)         (LocalStar.Rootless.ffLateralLimit p g Bool.false x)) =     LocalStar.Rootless.omegaHaarCompletion_energy p         (LocalStar.Rootless.omegaHaarCompletion_reminimize p (LocalStar.Rootless.ffComplexCut g) x) +       LocalStar.Rootless.omegaHaarCompletion_pair p (LocalStar.Rootless.ffLateralIn p g TreeN.zero) x *         LocalStar.Rootless.omegaHaarCompletion_pair p (LocalStar.Rootless.ffLateralIn p g TreeN.zero) x"
+      ],
+      "matched_terms": [
+        "ff_.*(capture_energy|phase_effect|tail_scalar|history_adjacent|outlet_step)"
+      ]
+    }
+  ],
+  "limitations": "No match is not proof of absence. Scope/status is copied from registry, not independently established. Read actual definitions and graph separately. Includes only registered modules."
+}

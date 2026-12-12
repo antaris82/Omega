@@ -1,0 +1,4 @@
+46c46
+<     B v (e v w) (P v (Q v w) (e v w)) = h*(h*k) ∧
+---
+>     B v (e v w) (P v (Q v w) (e v w)) = h*k ∧

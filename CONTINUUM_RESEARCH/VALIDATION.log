@@ -1,0 +1,2 @@
+PASS H-CONTINUUM: 178 source anchors; 124 productive graph references; 1128 actual selected transitive relationships; 51 selected structural endpoints
+PASS isolated/candidate evidence, source hash bindings, index, exact finite model reproduction. No new Lean test.

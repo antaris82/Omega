@@ -1,0 +1,19 @@
+/home/claude/p3fh/xp/CNNA_Phase_3.0156/PHASE_III/Phase3_0154/SharedRecordCore.lean:109:8: error: Tactic `rewrite` failed: Did not find an occurrence of the pattern
+  (𝟙 + 𝟙 + 𝟙) * (𝟙 + 𝟙) * (TreeQ.ofZ (TreeZ.ofN (TreeN.two * (TreeN.two * TreeN.two)).succ) * q)
+in the target expression
+  (𝟙 + 𝟙 + 𝟙) * (𝟙 + 𝟙) * (TreeQ.ofZ (TreeZ.ofN TreeN.two.succ.succ.succ.succ.succ.succ.succ) * q) =
+    (𝟙 + 𝟙 + 𝟙) * (𝟙 + 𝟙) * (TreeQ.ofZ (TreeZ.ofN TreeN.two.succ.succ.succ.succ.succ.succ.succ) * 𝟘)
+
+q : QStar
+h : (𝟙 + 𝟙 + 𝟙) * (𝟙 + 𝟙) * (TreeQ.ofZ (TreeZ.ofN (TreeN.two * (TreeN.two * TreeN.two)).succ) * q) = 𝟘
+⊢ (𝟙 + 𝟙 + 𝟙) * (𝟙 + 𝟙) * (TreeQ.ofZ (TreeZ.ofN TreeN.two.succ.succ.succ.succ.succ.succ.succ) * q) =
+    (𝟙 + 𝟙 + 𝟙) * (𝟙 + 𝟙) * (TreeQ.ofZ (TreeZ.ofN TreeN.two.succ.succ.succ.succ.succ.succ.succ) * 𝟘)
+'LocalStar.Rootless.ff_shared_scalar_native' depends on axioms: [propext, Quot.sound]
+'LocalStar.Rootless.ff_shared_projection' depends on axioms: [propext, Quot.sound]
+'LocalStar.Rootless.ff_shared_k_inv' depends on axioms: [Quot.sound]
+'LocalStar.Rootless.ff_shared_scale_read' depends on axioms: [Quot.sound]
+'LocalStar.Rootless.ff_shared_integer_cast' depends on axioms: [propext, Quot.sound]
+'LocalStar.Rootless.ff_shared_read_scaled' depends on axioms: [propext, Quot.sound]
+'LocalStar.Rootless.ff_shared_den_ne_zero' depends on axioms: [Quot.sound]
+'LocalStar.Rootless.ff_shared_unscale' depends on axioms: [Quot.sound]
+'LocalStar.Rootless.ff_shared_unscale_zero' depends on axioms: [sorryAx, Quot.sound]

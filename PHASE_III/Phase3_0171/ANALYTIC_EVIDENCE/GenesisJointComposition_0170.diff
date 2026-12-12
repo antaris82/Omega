@@ -1,0 +1,92 @@
+--- a/PHASE_III/Phase3_0170/GenesisJointComposition.lean
++++ b/PHASE_III/Phase3_0170/GenesisJointComposition.lean
+@@ -104,7 +104,7 @@
+   unfold ffJointGate
+   apply ff_joint_swap_left
+   · rw [ff_joint_defect_gram,ite_eq_left (rfl : false=false),ite_eq_left (rfl : n=n)]
+-  · rw [ff_joint_defect_gram]
++  · rw [ff_joint_defect_gram,ite_eq_right (by decide : true ≠ false)]
+ 
+ theorem ff_joint_gate_pass (p : N) (z : TreeZ) (b n m : TreeN) (h : n≠m) (i : Bool) :
+     ffJointGate p z b n (ffJointDefect p z b i m) = ffJointDefect p z b i m := by
+@@ -112,9 +112,9 @@
+   apply ff_joint_swap_pass
+   · cases i
+     · rw [ff_joint_defect_gram,ite_eq_left (rfl : false=false),ite_eq_right h]
+-    · rw [ff_joint_defect_gram]
++    · rw [ff_joint_defect_gram,ite_eq_right (by decide : false ≠ true)]
+   · cases i
+-    · rw [ff_joint_defect_gram]
++    · rw [ff_joint_defect_gram,ite_eq_right (by decide : true ≠ false)]
+     · rw [ff_joint_defect_gram,ite_eq_left (rfl : true=true),ite_eq_right h]
+ 
+ theorem ff_joint_gate_pair (p : N) (z : TreeZ) (b n : TreeN) (x y : H p) :
+@@ -122,8 +122,7 @@
+   unfold ffJointGate
+   apply ff_joint_swap_pair
+   simp only [omegaHaarCompletion_pair_difference_left,omegaHaarCompletion_pair_difference_right,
+-    ff_joint_defect_gram,ite_eq_left (rfl : false=false),ite_eq_left (rfl : true=true),
+-    ite_eq_left (rfl : n=n),Bool.false_eq_true,Bool.true_eq_false,ite_false,
++    ff_joint_defect_gram,Bool.false_eq_true,Bool.true_eq_false,ite_true,ite_false,
+     neg_zero,add_zero,zero_add,neg_neg]
+ 
+ theorem ff_joint_pointer_dark (p : N) (z : TreeZ) (b n : TreeN) :
+@@ -144,6 +143,50 @@
+     rw [ff_joint_gate_select,ff_joint_pointer_fixed,ite_eq_left rfl]
+   · rw [ff_joint_gate_pass p z b n m h false,ff_joint_pointer_dark,ite_eq_right h]
+ 
++theorem ff_joint_swap_selfAdjoint (p : N) (d x y : H p) :
++    B p x (ffJointSwap p d y) = B p (ffJointSwap p d x) y := by
++  unfold ffJointSwap p3jrDyad
++  rw [omegaHaarCompletion_pair_difference_right,omegaHaarCompletion_pair_difference_left,
++    omegaHaarCompletion_pair_scale_right,omegaHaarCompletion_pair_scale_left,
++    omegaHaarCompletion_pair_comm p x d,mul_comm (B p d y) (B p d x)]
++
++theorem ff_joint_gate_involutive (p : N) (z : TreeZ) (b n : TreeN) (x : H p) :
++    ffJointGate p z b n (ffJointGate p z b n x) = x := by
++  apply omegaHaarCompletion_pair_ext p
++  intro y
++  let d := D p (ffJointDefect p z b false n) (ffJointDefect p z b true n)
++  change B p y (ffJointSwap p d (ffJointGate p z b n x)) = B p y x
++  rw [ff_joint_swap_selfAdjoint]
++  exact ff_joint_gate_pair p z b n y x
++
++theorem ff_joint_gate_repeat_dark (p : N) (z : TreeZ) (b n : TreeN) :
++    let V := ffJointGate p z b n
++    let x := ffJointDefect p z b false n
++    K p (z+TreeZ.oneZ) b (V (V x)) = Z p := by
++  dsimp only
++  rw [ff_joint_gate_involutive,ff_joint_pointer_dark]
++
++theorem ff_joint_double_gate_pointer (p : N) (z : TreeZ) (b n m i : TreeN) :
++    K p (z+TreeZ.oneZ) b
++        (ffJointGate p z b m (ffJointGate p z b n (ffJointDefect p z b false i))) =
++      if n=i ∧ m=i then Z p else
++        if n=i ∨ m=i then ffJointDefect p z b true i else Z p := by
++  by_cases hn : n=i
++  · subst n
++    rw [ff_joint_gate_select]
++    by_cases hm : m=i
++    · subst m
++      have hh := ff_joint_gate_involutive p z b i (ffJointDefect p z b false i)
++      rw [ff_joint_gate_select] at hh
++      rw [hh,ff_joint_pointer_dark,ite_eq_left ⟨rfl,rfl⟩]
++    · rw [ff_joint_gate_pass p z b m i hm true,ff_joint_pointer_fixed,
++        ite_eq_right (show ¬(i=i ∧ m=i) from fun h => hm h.2),ite_eq_left (Or.inl rfl)]
++  · rw [ff_joint_gate_pass p z b n i hn false,ff_joint_gate_pointer,
++      ite_eq_right (show ¬(n=i ∧ m=i) from fun h => hn h.1)]
++    by_cases hm : m=i
++    · rw [ite_eq_left hm,ite_eq_left (Or.inr hm)]
++    · rw [ite_eq_right hm,ite_eq_right (fun h => h.elim hn hm)]
++
+ end LocalStar.Rootless
+ 
+ #print axioms LocalStar.Rootless.ff_joint_layer_pair
+@@ -158,3 +201,7 @@
+ #print axioms LocalStar.Rootless.ff_joint_pointer_dark
+ #print axioms LocalStar.Rootless.ff_joint_pointer_fixed
+ #print axioms LocalStar.Rootless.ff_joint_gate_pointer
++#print axioms LocalStar.Rootless.ff_joint_swap_selfAdjoint
++#print axioms LocalStar.Rootless.ff_joint_gate_involutive
++#print axioms LocalStar.Rootless.ff_joint_gate_repeat_dark
++#print axioms LocalStar.Rootless.ff_joint_double_gate_pointer

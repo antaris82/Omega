@@ -1,0 +1,8 @@
+{
+  "historical_path": "PHASE_II/RESEARCH_R55/STAGED/R55PB04CylinderEntourages.lean",
+  "historical_sha256": "f38212f12299bbe6fa4297e273656bbb1c6edb741108f08f59fbffd8956097c5",
+  "migrated_path": "PHASE_III/Phase3_0197/R55PB04CylinderEntourages.lean",
+  "migrated_sha256": "42b0537dbd36ef3aaaa7ec6ad779e88768f808d458ae44faf67ff388322292f4",
+  "status": "isolated host guard PASS; registration prepared; historical source not active",
+  "historical_bytes": "PHASE_II/RESEARCH_R55/STAGED/R55PB04CylinderEntourages.lean.historical.txt"
+}

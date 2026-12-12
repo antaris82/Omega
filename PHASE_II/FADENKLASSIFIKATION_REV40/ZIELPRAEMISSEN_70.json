@@ -1,0 +1,584 @@
+[
+  {
+    "faden": "T01",
+    "zielkandidaten": 4,
+    "als_offen_markierte_Klassen_in_vorgeschlagenen_Zielen": {
+      "LocalStar.Rootless.r29UniqueBinaryChoice": [
+        "LocalStar.Rootless.r31BMC_iff_lpo_of_uniqueBinary",
+        "LocalStar.Rootless.r31ComparisonChoice_of_lpo_uniqueBinary",
+        "LocalStar.Rootless.r31EnergySupData_of_lpo_uniqueBinary",
+        "LocalStar.Rootless.r31ModulusSelection_of_lpo_uniqueBinary"
+      ]
+    },
+    "bewertung": "Vorläufige Satz-Binderprüfung; keine transitive Axiomabhängigkeit und kein Endziel-Review"
+  },
+  {
+    "faden": "T02",
+    "zielkandidaten": 4,
+    "als_offen_markierte_Klassen_in_vorgeschlagenen_Zielen": {},
+    "bewertung": "Vorläufige Satz-Binderprüfung; keine transitive Axiomabhängigkeit und kein Endziel-Review"
+  },
+  {
+    "faden": "T03",
+    "zielkandidaten": 4,
+    "als_offen_markierte_Klassen_in_vorgeschlagenen_Zielen": {},
+    "bewertung": "Vorläufige Satz-Binderprüfung; keine transitive Axiomabhängigkeit und kein Endziel-Review"
+  },
+  {
+    "faden": "T04",
+    "zielkandidaten": 4,
+    "als_offen_markierte_Klassen_in_vorgeschlagenen_Zielen": {},
+    "bewertung": "Vorläufige Satz-Binderprüfung; keine transitive Axiomabhängigkeit und kein Endziel-Review"
+  },
+  {
+    "faden": "T05",
+    "zielkandidaten": 4,
+    "als_offen_markierte_Klassen_in_vorgeschlagenen_Zielen": {},
+    "bewertung": "Vorläufige Satz-Binderprüfung; keine transitive Axiomabhängigkeit und kein Endziel-Review"
+  },
+  {
+    "faden": "T06",
+    "zielkandidaten": 4,
+    "als_offen_markierte_Klassen_in_vorgeschlagenen_Zielen": {
+      "LocalStar.Rootless.r29UniqueBinaryChoice": [
+        "LocalStar.Rootless.r31BMC_iff_lpo_of_uniqueBinary",
+        "LocalStar.Rootless.r31ModulusSelection_of_lpo_uniqueBinary"
+      ]
+    },
+    "bewertung": "Vorläufige Satz-Binderprüfung; keine transitive Axiomabhängigkeit und kein Endziel-Review"
+  },
+  {
+    "faden": "T07",
+    "zielkandidaten": 4,
+    "als_offen_markierte_Klassen_in_vorgeschlagenen_Zielen": {
+      "TreeR.ChoiceNN": [
+        "LocalStar.SComplex.realFlow_exists_unique_of_choiceNN",
+        "LocalStar.SComplex.realFlow_image_iff_tail_of_choiceNN",
+        "LocalStar.SComplex.summableFlow_dist_iff_of_choiceNN"
+      ]
+    },
+    "bewertung": "Vorläufige Satz-Binderprüfung; keine transitive Axiomabhängigkeit und kein Endziel-Review"
+  },
+  {
+    "faden": "T08",
+    "zielkandidaten": 4,
+    "als_offen_markierte_Klassen_in_vorgeschlagenen_Zielen": {},
+    "bewertung": "Vorläufige Satz-Binderprüfung; keine transitive Axiomabhängigkeit und kein Endziel-Review"
+  },
+  {
+    "faden": "T09",
+    "zielkandidaten": 4,
+    "als_offen_markierte_Klassen_in_vorgeschlagenen_Zielen": {},
+    "bewertung": "Vorläufige Satz-Binderprüfung; keine transitive Axiomabhängigkeit und kein Endziel-Review"
+  },
+  {
+    "faden": "T10",
+    "zielkandidaten": 4,
+    "als_offen_markierte_Klassen_in_vorgeschlagenen_Zielen": {},
+    "bewertung": "Vorläufige Satz-Binderprüfung; keine transitive Axiomabhängigkeit und kein Endziel-Review"
+  },
+  {
+    "faden": "T11",
+    "zielkandidaten": 4,
+    "als_offen_markierte_Klassen_in_vorgeschlagenen_Zielen": {},
+    "bewertung": "Vorläufige Satz-Binderprüfung; keine transitive Axiomabhängigkeit und kein Endziel-Review"
+  },
+  {
+    "faden": "T12",
+    "zielkandidaten": 4,
+    "als_offen_markierte_Klassen_in_vorgeschlagenen_Zielen": {},
+    "bewertung": "Vorläufige Satz-Binderprüfung; keine transitive Axiomabhängigkeit und kein Endziel-Review"
+  },
+  {
+    "faden": "T13",
+    "zielkandidaten": 4,
+    "als_offen_markierte_Klassen_in_vorgeschlagenen_Zielen": {},
+    "bewertung": "Vorläufige Satz-Binderprüfung; keine transitive Axiomabhängigkeit und kein Endziel-Review"
+  },
+  {
+    "faden": "T14",
+    "zielkandidaten": 4,
+    "als_offen_markierte_Klassen_in_vorgeschlagenen_Zielen": {},
+    "bewertung": "Vorläufige Satz-Binderprüfung; keine transitive Axiomabhängigkeit und kein Endziel-Review"
+  },
+  {
+    "faden": "T15",
+    "zielkandidaten": 4,
+    "als_offen_markierte_Klassen_in_vorgeschlagenen_Zielen": {},
+    "bewertung": "Vorläufige Satz-Binderprüfung; keine transitive Axiomabhängigkeit und kein Endziel-Review"
+  },
+  {
+    "faden": "T16",
+    "zielkandidaten": 4,
+    "als_offen_markierte_Klassen_in_vorgeschlagenen_Zielen": {},
+    "bewertung": "Vorläufige Satz-Binderprüfung; keine transitive Axiomabhängigkeit und kein Endziel-Review"
+  },
+  {
+    "faden": "T17",
+    "zielkandidaten": 4,
+    "als_offen_markierte_Klassen_in_vorgeschlagenen_Zielen": {},
+    "bewertung": "Vorläufige Satz-Binderprüfung; keine transitive Axiomabhängigkeit und kein Endziel-Review"
+  },
+  {
+    "faden": "T18",
+    "zielkandidaten": 4,
+    "als_offen_markierte_Klassen_in_vorgeschlagenen_Zielen": {},
+    "bewertung": "Vorläufige Satz-Binderprüfung; keine transitive Axiomabhängigkeit und kein Endziel-Review"
+  },
+  {
+    "faden": "T19",
+    "zielkandidaten": 4,
+    "als_offen_markierte_Klassen_in_vorgeschlagenen_Zielen": {},
+    "bewertung": "Vorläufige Satz-Binderprüfung; keine transitive Axiomabhängigkeit und kein Endziel-Review"
+  },
+  {
+    "faden": "T20",
+    "zielkandidaten": 4,
+    "als_offen_markierte_Klassen_in_vorgeschlagenen_Zielen": {},
+    "bewertung": "Vorläufige Satz-Binderprüfung; keine transitive Axiomabhängigkeit und kein Endziel-Review"
+  },
+  {
+    "faden": "T21",
+    "zielkandidaten": 4,
+    "als_offen_markierte_Klassen_in_vorgeschlagenen_Zielen": {
+      "Not": [
+        "LocalStar.Rootless.omegaComputedHullVertex_two_nonempty_branch_hulls"
+      ]
+    },
+    "bewertung": "Vorläufige Satz-Binderprüfung; keine transitive Axiomabhängigkeit und kein Endziel-Review"
+  },
+  {
+    "faden": "T22",
+    "zielkandidaten": 4,
+    "als_offen_markierte_Klassen_in_vorgeschlagenen_Zielen": {},
+    "bewertung": "Vorläufige Satz-Binderprüfung; keine transitive Axiomabhängigkeit und kein Endziel-Review"
+  },
+  {
+    "faden": "T23",
+    "zielkandidaten": 4,
+    "als_offen_markierte_Klassen_in_vorgeschlagenen_Zielen": {
+      "TreeR.ChoiceNN": [
+        "LocalStar.Rootless.r27NestedBoundedResponseModulus_iff_lpo_of_choice"
+      ],
+      "LE.le": [
+        "LocalStar.Rootless.omegaHaarRealLift_crossSector_mutualTrace_iff"
+      ],
+      "LT.lt": [
+        "LocalStar.Rootless.omegaHaarRealLift_crossSector_mutualTrace_iff"
+      ]
+    },
+    "bewertung": "Vorläufige Satz-Binderprüfung; keine transitive Axiomabhängigkeit und kein Endziel-Review"
+  },
+  {
+    "faden": "T24",
+    "zielkandidaten": 4,
+    "als_offen_markierte_Klassen_in_vorgeschlagenen_Zielen": {
+      "data:LocalStar.Rootless.OmegaRepresentedResponseDual": [
+        "LocalStar.Rootless.omegaRepresentedResponse_split_fixed_iff_current"
+      ],
+      "Not": [
+        "LocalStar.Rootless.omegaRelativeBoundary_positive_if_nontrivial"
+      ]
+    },
+    "bewertung": "Vorläufige Satz-Binderprüfung; keine transitive Axiomabhängigkeit und kein Endziel-Review"
+  },
+  {
+    "faden": "T25",
+    "zielkandidaten": 4,
+    "als_offen_markierte_Klassen_in_vorgeschlagenen_Zielen": {},
+    "bewertung": "Vorläufige Satz-Binderprüfung; keine transitive Axiomabhängigkeit und kein Endziel-Review"
+  },
+  {
+    "faden": "T26",
+    "zielkandidaten": 4,
+    "als_offen_markierte_Klassen_in_vorgeschlagenen_Zielen": {
+      "LocalStar.Rootless.r29UniqueBinaryChoice": [
+        "LocalStar.Rootless.r31BMC_iff_lpo_of_uniqueBinary"
+      ]
+    },
+    "bewertung": "Vorläufige Satz-Binderprüfung; keine transitive Axiomabhängigkeit und kein Endziel-Review"
+  },
+  {
+    "faden": "T27",
+    "zielkandidaten": 4,
+    "als_offen_markierte_Klassen_in_vorgeschlagenen_Zielen": {
+      "LocalStar.Rootless.r29UniqueBinaryChoice": [
+        "LocalStar.Rootless.r31BMC_iff_lpo_of_uniqueBinary"
+      ]
+    },
+    "bewertung": "Vorläufige Satz-Binderprüfung; keine transitive Axiomabhängigkeit und kein Endziel-Review"
+  },
+  {
+    "faden": "T28",
+    "zielkandidaten": 4,
+    "als_offen_markierte_Klassen_in_vorgeschlagenen_Zielen": {
+      "LE.le": [
+        "LocalStar.Rootless.omegaFiniteCofiniteSibling_unique_mean"
+      ]
+    },
+    "bewertung": "Vorläufige Satz-Binderprüfung; keine transitive Axiomabhängigkeit und kein Endziel-Review"
+  },
+  {
+    "faden": "T29",
+    "zielkandidaten": 4,
+    "als_offen_markierte_Klassen_in_vorgeschlagenen_Zielen": {
+      "LT.lt": [
+        "LocalStar.Rootless.omegaBranchingSingleSector_restriction_obstruction"
+      ]
+    },
+    "bewertung": "Vorläufige Satz-Binderprüfung; keine transitive Axiomabhängigkeit und kein Endziel-Review"
+  },
+  {
+    "faden": "T30",
+    "zielkandidaten": 4,
+    "als_offen_markierte_Klassen_in_vorgeschlagenen_Zielen": {
+      "LocalStar.Rootless.r29UniqueBinaryChoice": [
+        "LocalStar.Rootless.r31BMC_iff_lpo_of_uniqueBinary",
+        "LocalStar.Rootless.r31ModulusSelection_of_lpo_uniqueBinary"
+      ],
+      "LE.le": [
+        "LocalStar.Rootless.omegaHaarRealTrace_formDomain_hasUniqueMinimum"
+      ],
+      "LT.lt": [
+        "LocalStar.Rootless.omegaHaarRealTrace_formDomain_hasUniqueMinimum"
+      ]
+    },
+    "bewertung": "Vorläufige Satz-Binderprüfung; keine transitive Axiomabhängigkeit und kein Endziel-Review"
+  },
+  {
+    "faden": "T31",
+    "zielkandidaten": 4,
+    "als_offen_markierte_Klassen_in_vorgeschlagenen_Zielen": {
+      "LocalStar.Rootless.r29UniqueBinaryChoice": [
+        "LocalStar.Rootless.r31BMC_iff_lpo_of_uniqueBinary"
+      ],
+      "LE.le": [
+        "LocalStar.Rootless.omegaHaarRealLift_sameTrace_unique_nearProbes",
+        "LocalStar.Rootless.omegaHaarTrackedGraph_resolvent_param_unique"
+      ],
+      "LT.lt": [
+        "LocalStar.Rootless.omegaHaarRealLift_sameTrace_unique_nearProbes",
+        "LocalStar.Rootless.omegaHaarTrackedGraph_resolvent_param_unique"
+      ]
+    },
+    "bewertung": "Vorläufige Satz-Binderprüfung; keine transitive Axiomabhängigkeit und kein Endziel-Review"
+  },
+  {
+    "faden": "T32",
+    "zielkandidaten": 4,
+    "als_offen_markierte_Klassen_in_vorgeschlagenen_Zielen": {
+      "LE.le": [
+        "LocalStar.Rootless.omegaHaarRealLift_boundaryFlux_form_converges",
+        "LocalStar.Rootless.omegaHaarRealLift_boundaryFlux_operator_converges",
+        "LocalStar.Rootless.omegaHaarRealLift_boundaryFlux_sameTrace_operator"
+      ],
+      "LT.lt": [
+        "LocalStar.Rootless.omegaHaarRealLift_boundaryFlux_form_converges",
+        "LocalStar.Rootless.omegaHaarRealLift_boundaryFlux_operator_converges",
+        "LocalStar.Rootless.omegaHaarRealLift_boundaryFlux_sameTrace_operator"
+      ]
+    },
+    "bewertung": "Vorläufige Satz-Binderprüfung; keine transitive Axiomabhängigkeit und kein Endziel-Review"
+  },
+  {
+    "faden": "T33",
+    "zielkandidaten": 4,
+    "als_offen_markierte_Klassen_in_vorgeschlagenen_Zielen": {},
+    "bewertung": "Vorläufige Satz-Binderprüfung; keine transitive Axiomabhängigkeit und kein Endziel-Review"
+  },
+  {
+    "faden": "T34",
+    "zielkandidaten": 4,
+    "als_offen_markierte_Klassen_in_vorgeschlagenen_Zielen": {},
+    "bewertung": "Vorläufige Satz-Binderprüfung; keine transitive Axiomabhängigkeit und kein Endziel-Review"
+  },
+  {
+    "faden": "T35",
+    "zielkandidaten": 4,
+    "als_offen_markierte_Klassen_in_vorgeschlagenen_Zielen": {},
+    "bewertung": "Vorläufige Satz-Binderprüfung; keine transitive Axiomabhängigkeit und kein Endziel-Review"
+  },
+  {
+    "faden": "T36",
+    "zielkandidaten": 4,
+    "als_offen_markierte_Klassen_in_vorgeschlagenen_Zielen": {},
+    "bewertung": "Vorläufige Satz-Binderprüfung; keine transitive Axiomabhängigkeit und kein Endziel-Review"
+  },
+  {
+    "faden": "T37",
+    "zielkandidaten": 4,
+    "als_offen_markierte_Klassen_in_vorgeschlagenen_Zielen": {},
+    "bewertung": "Vorläufige Satz-Binderprüfung; keine transitive Axiomabhängigkeit und kein Endziel-Review"
+  },
+  {
+    "faden": "T38",
+    "zielkandidaten": 4,
+    "als_offen_markierte_Klassen_in_vorgeschlagenen_Zielen": {},
+    "bewertung": "Vorläufige Satz-Binderprüfung; keine transitive Axiomabhängigkeit und kein Endziel-Review"
+  },
+  {
+    "faden": "T39",
+    "zielkandidaten": 4,
+    "als_offen_markierte_Klassen_in_vorgeschlagenen_Zielen": {},
+    "bewertung": "Vorläufige Satz-Binderprüfung; keine transitive Axiomabhängigkeit und kein Endziel-Review"
+  },
+  {
+    "faden": "T40",
+    "zielkandidaten": 4,
+    "als_offen_markierte_Klassen_in_vorgeschlagenen_Zielen": {},
+    "bewertung": "Vorläufige Satz-Binderprüfung; keine transitive Axiomabhängigkeit und kein Endziel-Review"
+  },
+  {
+    "faden": "T41",
+    "zielkandidaten": 4,
+    "als_offen_markierte_Klassen_in_vorgeschlagenen_Zielen": {
+      "LT.lt": [
+        "LocalStar.Rootless.r171IntersectionIsometry_iff"
+      ]
+    },
+    "bewertung": "Vorläufige Satz-Binderprüfung; keine transitive Axiomabhängigkeit und kein Endziel-Review"
+  },
+  {
+    "faden": "T42",
+    "zielkandidaten": 4,
+    "als_offen_markierte_Klassen_in_vorgeschlagenen_Zielen": {
+      "data:LocalStar.Rootless.OmegaRepresentedResponseDual": [
+        "LocalStar.Rootless.omegaRepresentedResponse_split_fixed_iff_current"
+      ],
+      "LT.lt": [
+        "LocalStar.Rootless.r171IntersectionIsometry_iff"
+      ]
+    },
+    "bewertung": "Vorläufige Satz-Binderprüfung; keine transitive Axiomabhängigkeit und kein Endziel-Review"
+  },
+  {
+    "faden": "T43",
+    "zielkandidaten": 4,
+    "als_offen_markierte_Klassen_in_vorgeschlagenen_Zielen": {
+      "data:LocalStar.Rootless.OmegaRepresentedResponseDual": [
+        "LocalStar.Rootless.omegaRepresentedResponse_split_fixed_iff_current"
+      ]
+    },
+    "bewertung": "Vorläufige Satz-Binderprüfung; keine transitive Axiomabhängigkeit und kein Endziel-Review"
+  },
+  {
+    "faden": "T44",
+    "zielkandidaten": 4,
+    "als_offen_markierte_Klassen_in_vorgeschlagenen_Zielen": {},
+    "bewertung": "Vorläufige Satz-Binderprüfung; keine transitive Axiomabhängigkeit und kein Endziel-Review"
+  },
+  {
+    "faden": "T45",
+    "zielkandidaten": 4,
+    "als_offen_markierte_Klassen_in_vorgeschlagenen_Zielen": {},
+    "bewertung": "Vorläufige Satz-Binderprüfung; keine transitive Axiomabhängigkeit und kein Endziel-Review"
+  },
+  {
+    "faden": "T46",
+    "zielkandidaten": 4,
+    "als_offen_markierte_Klassen_in_vorgeschlagenen_Zielen": {},
+    "bewertung": "Vorläufige Satz-Binderprüfung; keine transitive Axiomabhängigkeit und kein Endziel-Review"
+  },
+  {
+    "faden": "T47",
+    "zielkandidaten": 4,
+    "als_offen_markierte_Klassen_in_vorgeschlagenen_Zielen": {},
+    "bewertung": "Vorläufige Satz-Binderprüfung; keine transitive Axiomabhängigkeit und kein Endziel-Review"
+  },
+  {
+    "faden": "T48",
+    "zielkandidaten": 4,
+    "als_offen_markierte_Klassen_in_vorgeschlagenen_Zielen": {},
+    "bewertung": "Vorläufige Satz-Binderprüfung; keine transitive Axiomabhängigkeit und kein Endziel-Review"
+  },
+  {
+    "faden": "T49",
+    "zielkandidaten": 4,
+    "als_offen_markierte_Klassen_in_vorgeschlagenen_Zielen": {
+      "LT.lt": [
+        "LocalStar.Rootless.omegaShiftedHaarMode_energy_trace_rate",
+        "LocalStar.Rootless.r166CylinderOperatorEntry_offDiagonal"
+      ]
+    },
+    "bewertung": "Vorläufige Satz-Binderprüfung; keine transitive Axiomabhängigkeit und kein Endziel-Review"
+  },
+  {
+    "faden": "T50",
+    "zielkandidaten": 4,
+    "als_offen_markierte_Klassen_in_vorgeschlagenen_Zielen": {
+      "LT.lt": [
+        "LocalStar.Rootless.omegaHaarBlockEmbedded_orthogonal",
+        "LocalStar.Rootless.omegaShiftedHaarMode_energy_trace_rate",
+        "LocalStar.Rootless.r181CylinderDistance_strong_triangle"
+      ]
+    },
+    "bewertung": "Vorläufige Satz-Binderprüfung; keine transitive Axiomabhängigkeit und kein Endziel-Review"
+  },
+  {
+    "faden": "T51",
+    "zielkandidaten": 4,
+    "als_offen_markierte_Klassen_in_vorgeschlagenen_Zielen": {
+      "LT.lt": [
+        "LocalStar.Rootless.r184PointCylinder_variational"
+      ]
+    },
+    "bewertung": "Vorläufige Satz-Binderprüfung; keine transitive Axiomabhängigkeit und kein Endziel-Review"
+  },
+  {
+    "faden": "T52",
+    "zielkandidaten": 4,
+    "als_offen_markierte_Klassen_in_vorgeschlagenen_Zielen": {
+      "LE.le": [
+        "LocalStar.Rootless.omegaHaarFormEquation_unique",
+        "LocalStar.Rootless.omegaHaarTrackedGraph_domain_iff_range",
+        "LocalStar.Rootless.omegaHaarTrackedGraph_iff_form_pair"
+      ],
+      "LT.lt": [
+        "LocalStar.Rootless.omegaHaarFormEquation_unique",
+        "LocalStar.Rootless.omegaHaarTrackedGraph_domain_iff_range",
+        "LocalStar.Rootless.omegaHaarTrackedGraph_iff_form_pair"
+      ]
+    },
+    "bewertung": "Vorläufige Satz-Binderprüfung; keine transitive Axiomabhängigkeit und kein Endziel-Review"
+  },
+  {
+    "faden": "T53",
+    "zielkandidaten": 4,
+    "als_offen_markierte_Klassen_in_vorgeschlagenen_Zielen": {
+      "Not": [
+        "Ray.exists_diff_of_separated"
+      ]
+    },
+    "bewertung": "Vorläufige Satz-Binderprüfung; keine transitive Axiomabhängigkeit und kein Endziel-Review"
+  },
+  {
+    "faden": "T54",
+    "zielkandidaten": 4,
+    "als_offen_markierte_Klassen_in_vorgeschlagenen_Zielen": {
+      "LE.le": [
+        "LocalStar.Rootless.omegaHaarResolvent_inverse_finite"
+      ],
+      "LT.lt": [
+        "LocalStar.Rootless.omegaHaarFiniteLift_energy_pair",
+        "LocalStar.Rootless.omegaHaarResolvent_inverse_finite"
+      ]
+    },
+    "bewertung": "Vorläufige Satz-Binderprüfung; keine transitive Axiomabhängigkeit und kein Endziel-Review"
+  },
+  {
+    "faden": "T55",
+    "zielkandidaten": 4,
+    "als_offen_markierte_Klassen_in_vorgeschlagenen_Zielen": {
+      "LT.lt": [
+        "LocalStar.Rootless.omegaCylinderSectorMask_missingRestriction"
+      ]
+    },
+    "bewertung": "Vorläufige Satz-Binderprüfung; keine transitive Axiomabhängigkeit und kein Endziel-Review"
+  },
+  {
+    "faden": "T56",
+    "zielkandidaten": 4,
+    "als_offen_markierte_Klassen_in_vorgeschlagenen_Zielen": {
+      "LT.lt": [
+        "LocalStar.Rootless.omegaRealSectorBoundary_converges_zero"
+      ]
+    },
+    "bewertung": "Vorläufige Satz-Binderprüfung; keine transitive Axiomabhängigkeit und kein Endziel-Review"
+  },
+  {
+    "faden": "T57",
+    "zielkandidaten": 4,
+    "als_offen_markierte_Klassen_in_vorgeschlagenen_Zielen": {},
+    "bewertung": "Vorläufige Satz-Binderprüfung; keine transitive Axiomabhängigkeit und kein Endziel-Review"
+  },
+  {
+    "faden": "T58",
+    "zielkandidaten": 4,
+    "als_offen_markierte_Klassen_in_vorgeschlagenen_Zielen": {},
+    "bewertung": "Vorläufige Satz-Binderprüfung; keine transitive Axiomabhängigkeit und kein Endziel-Review"
+  },
+  {
+    "faden": "T59",
+    "zielkandidaten": 4,
+    "als_offen_markierte_Klassen_in_vorgeschlagenen_Zielen": {},
+    "bewertung": "Vorläufige Satz-Binderprüfung; keine transitive Axiomabhängigkeit und kein Endziel-Review"
+  },
+  {
+    "faden": "T60",
+    "zielkandidaten": 4,
+    "als_offen_markierte_Klassen_in_vorgeschlagenen_Zielen": {},
+    "bewertung": "Vorläufige Satz-Binderprüfung; keine transitive Axiomabhängigkeit und kein Endziel-Review"
+  },
+  {
+    "faden": "T61",
+    "zielkandidaten": 4,
+    "als_offen_markierte_Klassen_in_vorgeschlagenen_Zielen": {},
+    "bewertung": "Vorläufige Satz-Binderprüfung; keine transitive Axiomabhängigkeit und kein Endziel-Review"
+  },
+  {
+    "faden": "T62",
+    "zielkandidaten": 4,
+    "als_offen_markierte_Klassen_in_vorgeschlagenen_Zielen": {},
+    "bewertung": "Vorläufige Satz-Binderprüfung; keine transitive Axiomabhängigkeit und kein Endziel-Review"
+  },
+  {
+    "faden": "T63",
+    "zielkandidaten": 4,
+    "als_offen_markierte_Klassen_in_vorgeschlagenen_Zielen": {},
+    "bewertung": "Vorläufige Satz-Binderprüfung; keine transitive Axiomabhängigkeit und kein Endziel-Review"
+  },
+  {
+    "faden": "T64",
+    "zielkandidaten": 4,
+    "als_offen_markierte_Klassen_in_vorgeschlagenen_Zielen": {},
+    "bewertung": "Vorläufige Satz-Binderprüfung; keine transitive Axiomabhängigkeit und kein Endziel-Review"
+  },
+  {
+    "faden": "T65",
+    "zielkandidaten": 4,
+    "als_offen_markierte_Klassen_in_vorgeschlagenen_Zielen": {
+      "LT.lt": [
+        "LocalStar.Rootless.r187CriticalShell_sum_lower"
+      ]
+    },
+    "bewertung": "Vorläufige Satz-Binderprüfung; keine transitive Axiomabhängigkeit und kein Endziel-Review"
+  },
+  {
+    "faden": "T66",
+    "zielkandidaten": 4,
+    "als_offen_markierte_Klassen_in_vorgeschlagenen_Zielen": {
+      "LT.lt": [
+        "LocalStar.Rootless.omegaPotentialCylinderPair_difference"
+      ]
+    },
+    "bewertung": "Vorläufige Satz-Binderprüfung; keine transitive Axiomabhängigkeit und kein Endziel-Review"
+  },
+  {
+    "faden": "T67",
+    "zielkandidaten": 4,
+    "als_offen_markierte_Klassen_in_vorgeschlagenen_Zielen": {
+      "data:LocalStar.Rootless.OmegaPinnedRealCofinalExactRationalPotentialCharts": [
+        "LocalStar.Rootless.omegaPinnedRealEnergyCauchy_strongExists_of_cofinalExactPotentials"
+      ]
+    },
+    "bewertung": "Vorläufige Satz-Binderprüfung; keine transitive Axiomabhängigkeit und kein Endziel-Review"
+  },
+  {
+    "faden": "T68",
+    "zielkandidaten": 4,
+    "als_offen_markierte_Klassen_in_vorgeschlagenen_Zielen": {},
+    "bewertung": "Vorläufige Satz-Binderprüfung; keine transitive Axiomabhängigkeit und kein Endziel-Review"
+  },
+  {
+    "faden": "T69",
+    "zielkandidaten": 4,
+    "als_offen_markierte_Klassen_in_vorgeschlagenen_Zielen": {},
+    "bewertung": "Vorläufige Satz-Binderprüfung; keine transitive Axiomabhängigkeit und kein Endziel-Review"
+  },
+  {
+    "faden": "T70",
+    "zielkandidaten": 4,
+    "als_offen_markierte_Klassen_in_vorgeschlagenen_Zielen": {},
+    "bewertung": "Vorläufige Satz-Binderprüfung; keine transitive Axiomabhängigkeit und kein Endziel-Review"
+  }
+]

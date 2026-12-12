@@ -1,0 +1,28 @@
+{
+  "host_manifest_anchor": "4642238088b0e183a36948c223c0978ef4348c2bb43bd763b212ddafa5be877f",
+  "native": {
+    "GenesisCofinalComplements.lean": "ee388c7de01e0a6b8fb265dfc19b4fc3c579200c2b0a2cca7ef8007249e2e4ab",
+    "GenesisPrimitiveEndpointCapacity.lean": "2de54aefda674f8f962023068709a19fae18052253e378704d46f0890580154c",
+    "GenesisPrimitiveHistoryCapacity.lean": "87892246ebe1f2c7628bf818cf946c6c2e3c48a6125cc7bfb39c78f076bae52e",
+    "GenesisR249DarkReflection.lean": "a52e03d9102f548bc6a5c7c8b9dd9a81ab3b94843c23273ac5d496eceec7c428"
+  },
+  "changes": {
+    "GenesisCofinalComplements.lean": "Dot audited against SHA-verified 0177 import closure; byte-identical source",
+    "GenesisPrimitiveEndpointCapacity.lean": "New unelaborated candidate; stock primitive evaluator, totality and polynomial projector reused",
+    "GenesisPrimitiveHistoryCapacity.lean": "Dot audited against SHA-verified 0177 import closure; byte-identical source",
+    "GenesisR249DarkReflection.lean": "New unelaborated candidate; stock primitive evaluator, totality and polynomial projector reused"
+  },
+  "upstream": {
+    "GenesisCofinalComplements.lean": {
+      "source_sha256": "ee388c7de01e0a6b8fb265dfc19b4fc3c579200c2b0a2cca7ef8007249e2e4ab",
+      "findings_sha256": "a8072824650384353b9228ab10dcce9a8dac4c516af54a5d90a3e4599ddc1983",
+      "audit_sha256": "e95e4656193a5f71fd612bfbb93765501aed65cf045c02a98beec5b85f2df7d3"
+    },
+    "GenesisPrimitiveHistoryCapacity.lean": {
+      "source_sha256": "87892246ebe1f2c7628bf818cf946c6c2e3c48a6125cc7bfb39c78f076bae52e",
+      "findings_sha256": "fe7d831d599486c61223e1ff45ff4f0e1996a890c052a620bb22b2572bccdbf5",
+      "audit_sha256": "d63e5aee7854c674ced70fc7b6c61dd99ff198b8f7e866ca4b737987ff74a476"
+    }
+  },
+  "status": "No new local kernel check; detached upstream checks are not a combined build."
+}

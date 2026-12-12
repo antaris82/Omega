@@ -1,0 +1,19 @@
+/tmp/p3gb_mut/W2.lean:79:61: error: unsolved goals
+p : N
+T : H p → H p
+c : R
+u w : H p
+a b : OmegaHaarAnchorIndex
+ha : ∀ (x y : H p), T (A p x y) = A p (T x) (T y)
+hs : ∀ (t : R) (x : H p), T (S p t x) = S p t (T x)
+he : T u = A p (S p c u) w
+hu : P p a u = u
+hw : P p b w = w
+hi : ∀ (x : H p), P p b x = x → P p b (T x) = T x
+hd : ∀ (x : H p), P p b x = x → P p a x = Z p
+n : TreeN
+⊢ ffOutletPower c n * ffOutletPower c n * En p u = ffOutletPower c n * En p u
+'LocalStar.Rootless.ff_outlet_iteration_decompose' depends on axioms: [propext, Quot.sound]
+'LocalStar.Rootless.ff_outlet_iteration_tail_fixed' depends on axioms: [propext, Quot.sound]
+'LocalStar.Rootless.ff_outlet_iteration_projected' depends on axioms: [propext, Quot.sound]
+'LocalStar.Rootless.ff_outlet_iteration_energy' depends on axioms: [propext, sorryAx, Quot.sound]

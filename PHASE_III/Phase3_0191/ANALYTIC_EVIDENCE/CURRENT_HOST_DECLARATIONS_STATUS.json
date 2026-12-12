@@ -1,0 +1,14 @@
+{
+  "status": "actual-host registry supplement; frozen release registry not promoted",
+  "rows": 1919,
+  "unique_names": 1919,
+  "current_source_matches": 1919,
+  "historical_observations": 0,
+  "actual_graph_counts": {
+    "V": 878984,
+    "T": 407732,
+    "N": 36832
+  },
+  "sha256": "5e3760459e2faccca7fcf04a872ad6e84690df5c1d26cb9d018e299b230662d0",
+  "coverage": "all pending graph nodes and exported premise declarations through integrated 0189"
+}

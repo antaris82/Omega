@@ -1,0 +1,7 @@
+/home/claude/p3gq/controls/W4_budget_half.lean:35:4: error: Type mismatch
+  ff_drp_two_value_error_budget qq z ε h0 h1
+has type
+  qq ≤ ε + ε
+but is expected to have type
+  qq ≤ ε
+'LocalStar.Rootless.w4_budget_half' depends on axioms: [sorryAx, Quot.sound]

@@ -1,0 +1,52 @@
+{
+  "phase": "3.0085",
+  "source_inventory_lean_files": 1983,
+  "matching_source_heads": 48,
+  "inventory_scope": "Full lexical inventory; targeted signature review; not exhaustive semantic equivalence.",
+  "reused": [
+    "FTree.actT_eq",
+    "Energy.sumL_edges_star",
+    "FTree.sumL_edges",
+    "Ground.Tfull_mem",
+    "Ground.present_Tfull",
+    "Ground.present_Tfull_level",
+    "Shunt.levelShunt_at/off",
+    "Energy.zext",
+    "Phase3_0084.FinitePotentialBridge",
+    "Phase3_0084.RootGroundedGreen",
+    "G348",
+    "G429",
+    "G556",
+    "Phase3_0071.NormalGalerkin",
+    "Phase3_0072.NestedGalerkin",
+    "Ground.actT_local",
+    "Ground.upT_Tfull",
+    "Ground.depth_cons"
+  ],
+  "new_candidates": [
+    "LocalStar.Rootless.p3ciGalerkinPotential",
+    "LocalStar.Rootless.p3ci_galerkin_potential_vanish",
+    "LocalStar.Rootless.p3ci_galerkin_potential_depth",
+    "LocalStar.Rootless.p3ci_galerkin_potential_solve",
+    "LocalStar.Rootless.p3ciSectorNormal",
+    "LocalStar.Rootless.p3ci_finite_normal_sum",
+    "LocalStar.Rootless.p3ciRationalNormalSource",
+    "LocalStar.Rootless.p3ci_rational_normal_source",
+    "LocalStar.Rootless.p3ciGalerkinVector",
+    "LocalStar.Rootless.p3ci_galerkin_pair",
+    "LocalStar.Rootless.p3ci_galerkin_vector_sum",
+    "LocalStar.Rootless.p3ci_galerkin_equation",
+    "LocalStar.Rootless.p3ci_galerkin_moves_equation",
+    "LocalStar.Rootless.p3ci_galerkin_residual_span",
+    "LocalStar.Rootless.p3ciIncomingCurrent",
+    "LocalStar.Rootless.p3ciOutgoingCurrent",
+    "LocalStar.Rootless.p3ci_full_current_row",
+    "LocalStar.Rootless.p3ci_outgoing_shunt",
+    "LocalStar.Rootless.p3ci_ground_action_row",
+    "LocalStar.Rootless.p3ci_normal_ground_action"
+  ],
+  "open": [
+    "New proofs not locally kernel checked.",
+    "Exact rational Galerkin witnesses on finite charts only; arbitrary named real source needs represented approximation. Frontier Haar lift, rational normal density, sector kernel decomposition, cross pairing, bilateral/global T19, Rev48, N6 literal k=0, B4, Sigma1, SequenceLifting and Fan remain open."
+  ]
+}

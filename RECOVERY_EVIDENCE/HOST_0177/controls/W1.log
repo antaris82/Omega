@@ -1,0 +1,24 @@
+/tmp/p3gc_mut/W1.lean:115:56: error: unsolved goals
+p : N
+g : FFLateralSite
+j : TreeN
+⊢ X p g (s (s (s (s j)))) = X p g (s (s (s j)))
+/tmp/p3gc_mut/W1.lean:133:54: error: (deterministic) timeout at `whnf`, maximum number of heartbeats (200000) has been reached
+
+Note: Use `set_option maxHeartbeats <num>` to set the limit.
+
+Hint: Additional diagnostic information may be available using the `set_option diagnostics true` command.
+'LocalStar.Rootless.ff_block_exterior_root' depends on axioms: [propext]
+'LocalStar.Rootless.ff_block_exterior_disjoint' depends on axioms: [propext]
+'LocalStar.Rootless.ff_block_slide_add' depends on axioms: [propext, Quot.sound]
+'LocalStar.Rootless.ff_block_slide_scale' depends on axioms: [propext, Quot.sound]
+'LocalStar.Rootless.ff_block_slide_pair' depends on axioms: [propext, Quot.sound]
+'LocalStar.Rootless.ff_block_slide_mouth' depends on axioms: [propext, Quot.sound]
+'LocalStar.Rootless.ff_block_slide_output' depends on axioms: [propext, sorryAx, Quot.sound]
+'LocalStar.Rootless.ff_block_inlet_norm' depends on axioms: [propext, Quot.sound]
+'LocalStar.Rootless.ffBlockExteriorGeometry' depends on axioms: [propext, sorryAx, Quot.sound]
+'LocalStar.Rootless.ff_block_exterior_isometric' depends on axioms: [propext, sorryAx, Quot.sound]
+'LocalStar.Rootless.ff_block_hidden_reciprocal' depends on axioms: [propext, Quot.sound]
+'LocalStar.Rootless.ffBlockExplicitGeometry' depends on axioms: [propext, sorryAx, Quot.sound]
+'LocalStar.Rootless.ff_block_explicit_pair' depends on axioms: [propext, sorryAx, Quot.sound]
+'LocalStar.Rootless.ff_block_explicit_energy_split' depends on axioms: [propext, sorryAx, Quot.sound]

@@ -1,0 +1,11 @@
+--- /tmp/p3gf_ctl/P2.lean	2026-12-09 13:33:17.768128140 +0100
++++ /tmp/p3gf_ctl/W2.lean	2026-12-09 13:33:17.784870988 +0100
+@@ -47,7 +47,7 @@
+ theorem ff_atlas_two_step_visible_energy (p : N) (b d : OmegaHaarAnchorIndex) (x : H p) :
+     omegaHaarCompletion_energy p x =
+       (omegaHaarCompletion_energy p (P p d (P p b x)) +
+-        omegaHaarCompletion_energy p (omegaHaarCompletion_residual p d (P p b x))) +
++        omegaHaarCompletion_energy p (omegaHaarCompletion_residual p d x)) +
+         omegaHaarCompletion_energy p (omegaHaarCompletion_residual p b x) := by
+   calc
+     _ = omegaHaarCompletion_energy p (P p b x) +

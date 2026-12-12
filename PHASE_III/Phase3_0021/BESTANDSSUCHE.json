@@ -1,0 +1,4094 @@
+{
+  "scope": "All registry source paths scanned lexically; selected original definitions read; not semantic completeness",
+  "modules_scanned": 1736,
+  "matches": [
+    {
+      "module": "Finite_Sign.S1BirthWedge",
+      "source": "Interdisciplinary/B11_B15/Finite_Sign/S1BirthWedge.lean",
+      "anchors": [
+        [
+          10,
+          "structure BirthData (A B : Child b → Bool) (n : Child b) : Prop where"
+        ],
+        [
+          14,
+          "theorem BirthData.new_absent {A B : Child b → Bool} {n : Child b}"
+        ],
+        [
+          30,
+          "theorem birth_comm_full {A B : Child b → Bool} {n : Child b}"
+        ],
+        [
+          36,
+          "theorem birth_comm_child {A B : Child b → Bool} {n : Child b}"
+        ],
+        [
+          44,
+          "theorem birth_gram_det (A : Child b → Bool) (n : Child b)"
+        ],
+        [
+          64,
+          "theorem birth_gram_pos {A B : Child b → Bool} {n : Child b}"
+        ],
+        [
+          70,
+          "theorem birth_comm_sq_plane {A B : Child b → Bool} {n : Child b}"
+        ],
+        [
+          83,
+          "theorem birth_comm_skew {A B : Child b → Bool} {n : Child b}"
+        ]
+      ],
+      "status": "kernelgeprueft",
+      "threads": [
+        "T63"
+      ]
+    },
+    {
+      "module": "Finite_Sign.S2BirthOperator",
+      "source": "Interdisciplinary/B11_B15/Finite_Sign/S2BirthOperator.lean",
+      "anchors": [
+        [
+          9,
+          "def birthOp (A B : Child b → Bool) : COp b :="
+        ],
+        [
+          12,
+          "theorem birthOp_eq_wedge {A B : Child b → Bool} {n : Child b}"
+        ],
+        [
+          18,
+          "theorem birthOp_range {A B : Child b → Bool} {n : Child b}"
+        ],
+        [
+          26,
+          "theorem birthOp_annihilates_orthogonal {A B : Child b → Bool} {n : Child b}"
+        ],
+        [
+          45,
+          "theorem birthOp_cube {A B : Child b → Bool} {n : Child b}"
+        ],
+        [
+          53,
+          "theorem birthOp_orientation {A B : Child b → Bool} {n old : Child b}"
+        ],
+        [
+          63,
+          "theorem birthOp_nonzero {A B : Child b → Bool} {n old : Child b}"
+        ],
+        [
+          71,
+          "theorem birthOp_skew {A B : Child b → Bool} {n : Child b}"
+        ]
+      ],
+      "status": "kernelgeprueft",
+      "threads": [
+        "T63"
+      ]
+    },
+    {
+      "module": "Finite_Sign.S3BirthBrackets",
+      "source": "Interdisciplinary/B11_B15/Finite_Sign/S3BirthBrackets.lean",
+      "anchors": [
+        [
+          10,
+          "def birthFull (A B : Child b → Bool) : Op b :="
+        ],
+        [
+          13,
+          "theorem birthFull_comp (A B : Child b → Bool) :"
+        ],
+        [
+          16,
+          "theorem birthFull_doubleZero (A B : Child b → Bool) :"
+        ],
+        [
+          21,
+          "theorem birthFull_skew (A B : Child b → Bool) :"
+        ],
+        [
+          25,
+          "theorem skew_comm_of_skew {X Y : Op b}"
+        ],
+        [
+          42,
+          "theorem birthFull_pair_bracket_doubleZero (A B C D : Child b → Bool) :"
+        ],
+        [
+          47,
+          "theorem birthFull_pair_bracket_skew (A B C D : Child b → Bool) :"
+        ],
+        [
+          51,
+          "theorem birthOp_star_bracket (A B C D : Child b → Bool) :"
+        ],
+        [
+          57,
+          "theorem birthOp_star_bracket_skew (A B C D : Child b → Bool) :"
+        ],
+        [
+          62,
+          "theorem birthFull_pair_bracket_lieGen (A B C D : Child b → Bool) :"
+        ]
+      ],
+      "status": "kernelgeprueft",
+      "threads": [
+        "T63"
+      ]
+    },
+    {
+      "module": "Finite_Sign.S4aElementaryBirths",
+      "source": "Interdisciplinary/B11_B15/Finite_Sign/S4aElementaryBirths.lean",
+      "anchors": [
+        [
+          9,
+          "theorem pairBirthData {i j : Child b} (hij : i ≠ j) :"
+        ],
+        [
+          16,
+          "def pairBirthOp (i j : Child b) : COp b :="
+        ],
+        [
+          19,
+          "def pairBirthFull (i j : Child b) : Op b :="
+        ],
+        [
+          22,
+          "theorem pairBirthOp_eq_wedge {i j : Child b} (hij : i ≠ j) :"
+        ],
+        [
+          26,
+          "theorem pairBirthOp_entry {i j : Child b} (hij : i ≠ j)"
+        ],
+        [
+          36,
+          "theorem pairBirthOp_skew {i j : Child b} (hij : i ≠ j) :"
+        ],
+        [
+          40,
+          "theorem pairBirthOp_new_old {i j : Child b} (hij : i ≠ j) :"
+        ],
+        [
+          44,
+          "theorem pairBirthOp_nonzero {i j : Child b} (hij : i ≠ j) :"
+        ],
+        [
+          48,
+          "theorem pairBirthFull_comp (i j : Child b) :"
+        ],
+        [
+          52,
+          "theorem pairBirthFull_doubleZero (i j : Child b) :"
+        ],
+        [
+          56,
+          "theorem pairBirthFull_skew (i j : Child b) :"
+        ],
+        [
+          60,
+          "theorem pairBirthOp_star_bracket (i j k l : Child b) :"
+        ],
+        [
+          65,
+          "theorem pairBirthFull_pair_bracket_lieGen (i j k l : Child b) :"
+        ]
+      ],
+      "status": "kernelgeprueft",
+      "threads": []
+    },
+    {
+      "module": "Finite_Sign.S4bBirthSpan",
+      "source": "Interdisciplinary/B11_B15/Finite_Sign/S4bBirthSpan.lean",
+      "anchors": [
+        [
+          11,
+          "def skewUnit (i j : Child b) : COp b := fun k l =>"
+        ],
+        [
+          14,
+          "theorem skewUnit_skew (i j : Child b) : IsSkewC (skewUnit i j) := by"
+        ],
+        [
+          22,
+          "theorem skewUnit_self (i : Child b) : skewUnit i i = zeroCO := by"
+        ],
+        [
+          27,
+          "theorem skewUnit_eq_pairBirth {i j : Child b} (hij : i ≠ j) :"
+        ],
+        [
+          69,
+          "def skewReconstruct (M : COp b) : COp b :="
+        ],
+        [
+          73,
+          "theorem skewReconstruct_eq (M : COp b) (hM : IsSkewC M) :"
+        ],
+        [
+          110,
+          "inductive PairBirthSpan {b : TreeN} : COp b → Prop where"
+        ],
+        [
+          116,
+          "theorem skewUnit_mem (i j : Child b) : PairBirthSpan (skewUnit i j) := by"
+        ],
+        [
+          157,
+          "theorem skewReconstruct_mem (M : COp b) :"
+        ],
+        [
+          167,
+          "theorem pairBirthSpan_skew {M : COp b} (h : PairBirthSpan M) : IsSkewC M := by"
+        ],
+        [
+          182,
+          "theorem pairBirthSpan_iff_skew (M : COp b) :"
+        ]
+      ],
+      "status": "kernelgeprueft",
+      "threads": [
+        "T63"
+      ]
+    },
+    {
+      "module": "Finite_Sign.S5BirthLieClosure",
+      "source": "Interdisciplinary/B11_B15/Finite_Sign/S5BirthLieClosure.lean",
+      "anchors": [
+        [
+          11,
+          "theorem skew_mulC_swap {K L : COp b}"
+        ],
+        [
+          20,
+          "theorem skew_rowS_neg_colS {K : COp b}"
+        ],
+        [
+          32,
+          "theorem skew_starC_swap {K L : COp b}"
+        ],
+        [
+          46,
+          "theorem starComm_skew {K L : COp b}"
+        ],
+        [
+          56,
+          "theorem pairBirthSpan_starComm {K L : COp b}"
+        ],
+        [
+          62,
+          "inductive BirthLieGen {b : TreeN} : COp b → Prop where"
+        ],
+        [
+          72,
+          "theorem birthLieGen_pairSpan {M : COp b} (h : BirthLieGen M) :"
+        ],
+        [
+          82,
+          "theorem pairSpan_birthLieGen {M : COp b} (h : PairBirthSpan M) :"
+        ],
+        [
+          90,
+          "theorem birthLieGen_iff_pairBirthSpan (M : COp b) :"
+        ],
+        [
+          94,
+          "theorem birthLieGen_iff_skew (M : COp b) :"
+        ]
+      ],
+      "status": "kernelgeprueft",
+      "threads": [
+        "T63"
+      ]
+    },
+    {
+      "module": "LocalStar.BarycentricFlowCauchy",
+      "source": "LocalStars/Completions/LocalStar/BarycentricFlowCauchy.lean",
+      "anchors": [
+        [
+          2298,
+          "structure TrackedApproxData (b : TreeN) where"
+        ],
+        [
+          2304,
+          "def TrackedApproxData.point (T : TrackedApproxData b) : BaryComplete b :="
+        ],
+        [
+          2307,
+          "theorem TrackedApproxData.coordC_point (T : TrackedApproxData b) (e : Word (Child b)) :"
+        ],
+        [
+          2320,
+          "theorem TrackedApproxData.point_congr {T U : TrackedApproxData b} (h : TrackedApproxEqv T U) :"
+        ],
+        [
+          2361,
+          "def TrackedApproxData.ofRep (p : BaryCSeq b) : TrackedApproxData b :="
+        ],
+        [
+          2445,
+          "def TrackedSummableFlow.toApproxData (T : TrackedSummableFlow b) : TrackedApproxData b :="
+        ]
+      ],
+      "status": "kernelgeprueft",
+      "threads": []
+    },
+    {
+      "module": "LocalStar.CliffordBivectorLie",
+      "source": "LocalStars/Algebra/LocalStar/CliffordBivectorLie.lean",
+      "anchors": [
+        [
+          179,
+          "theorem c_act_skew : polyCheck (qdV pd1 pd2 pd3 pd4 (actG pd1 pd2 pd3 pd4 sB sYv) sZv)"
+        ],
+        [
+          349,
+          "theorem actG_skew (B : Biv K) (y z : V4 K) :"
+        ],
+        [
+          387,
+          "def SkewV (d1 d2 d3 d4 : QStar) (N : LinV) : Prop :="
+        ],
+        [
+          398,
+          "theorem actL_skew (B : Biv QStar) : SkewV d1 d2 d3 d4 (actL d1 d2 d3 d4 B) := actG_skew d1 d2 d3 d4 B"
+        ],
+        [
+          818,
+          "theorem actS_skew (B : Biv QStar) (a b : Child four → QStar) :"
+        ],
+        [
+          915,
+          "def SkewS (N : LinS) : Prop := ∀ a b, gramQuad (N.fn a) b = -gramQuad a (N.fn b)"
+        ],
+        [
+          928,
+          "theorem toFrame_skew {N : LinS} (hN : SkewS N) : SkewV dS1 dS1 dS3 dS4 (toFrame N) := by"
+        ]
+      ],
+      "status": "kernelgeprueft",
+      "threads": [
+        "T16"
+      ]
+    },
+    {
+      "module": "LocalStar.Commutators",
+      "source": "LocalStars/Core/LocalStar/Commutators.lean",
+      "anchors": [
+        [
+          36,
+          "theorem comm_respR_respR_skew (A B : Child b → Bool) : IsSkew (comm (respR A) (respR B)) :="
+        ],
+        [
+          39,
+          "theorem comm_respP_respP_skew (A B : Child b → Bool) : IsSkew (comm (respP A) (respP B)) :="
+        ],
+        [
+          42,
+          "theorem comm_respR_respP_skew (A B : Child b → Bool) : IsSkew (comm (respR A) (respP B)) :="
+        ]
+      ],
+      "status": "kernelgeprueft",
+      "threads": [
+        "T13"
+      ]
+    },
+    {
+      "module": "LocalStar.CompCompleteness",
+      "source": "LocalStars/Core/LocalStar/CompCompleteness.lean",
+      "anchors": [
+        [
+          211,
+          "def CompApproxData {Q : PosForm b} (f : TreeN → Comp Q) (u : TreeN → FinPot b) (M : TreeN → TreeN) :"
+        ],
+        [
+          324,
+          "theorem converges_of_approxData {f : TreeN → Comp Q} {ν : TreeN → TreeN} (hc : CompCauchyMod Q f ν)"
+        ],
+        [
+          364,
+          "theorem approxData_of_lift {f : TreeN → Comp Q} {r : TreeN → MC Q} (hr : ∀ i, cls (r i) = f i) :"
+        ]
+      ],
+      "status": "kernelgeprueft",
+      "threads": []
+    },
+    {
+      "module": "LocalStar.ComplexStructure",
+      "source": "LocalStars/Core/LocalStar/ComplexStructure.lean",
+      "anchors": [
+        [
+          170,
+          "theorem skew_sq_neg_isometry {M : COp b} (hM : IsSkewC M) {x y : CV b}"
+        ]
+      ],
+      "status": "kernelgeprueft",
+      "threads": [
+        "T15",
+        "T37"
+      ]
+    },
+    {
+      "module": "LocalStar.CompositionTransport",
+      "source": "LocalStars/Core/LocalStar/CompositionTransport.lean",
+      "anchors": [
+        [
+          159,
+          "theorem tr_skew {X : Op b} (h : IsSkew X) : UIsSkew (tr X) := fun x y => by"
+        ]
+      ],
+      "status": "kernelgeprueft",
+      "threads": []
+    },
+    {
+      "module": "LocalStar.Duality",
+      "source": "LocalStars/Core/LocalStar/Duality.lean",
+      "anchors": [
+        [
+          525,
+          "def skewForm (C : Op b) (u v : LV b → QStar) : QStar := pair u (act C v)"
+        ],
+        [
+          527,
+          "theorem pair_act_skew {C : Op b} (hC : IsSkew C) (u v : LV b → QStar) :"
+        ],
+        [
+          544,
+          "theorem skewForm_alt {C : Op b} (hC : IsSkew C) (u v : LV b → QStar) :"
+        ],
+        [
+          561,
+          "theorem skewForm_gauge_right {C : Op b} (hr : ∀ u, sumV b (fun w => C u w) = 𝟘) (u v : LV b → QStar)"
+        ],
+        [
+          575,
+          "theorem skewForm_gauge_left {C : Op b} (hC : IsSkew C) (hr : ∀ u, sumV b (fun w => C u w) = 𝟘)"
+        ],
+        [
+          584,
+          "theorem skewForm_wedge (u v x y : LV b → QStar) :"
+        ],
+        [
+          592,
+          "theorem skewForm_RR (A B : Child b → Bool) (x y : LV b → QStar) :"
+        ],
+        [
+          601,
+          "theorem skewForm_kernel {C : Op b} (hC : IsSkew C) (u : LV b → QStar) :"
+        ]
+      ],
+      "status": "kernelgeprueft",
+      "threads": [
+        "T24"
+      ]
+    },
+    {
+      "module": "LocalStar.GenericPrefixPresentation",
+      "source": "LocalStars/Prefixes/LocalStar/GenericPrefixPresentation.lean",
+      "anchors": [
+        [
+          530,
+          "theorem history_noninjective (x : α) :"
+        ]
+      ],
+      "status": "kernelgeprueft",
+      "threads": []
+    },
+    {
+      "module": "LocalStar.GlobalComparison",
+      "source": "LocalStars/Comparisons/LocalStar/GlobalComparison.lean",
+      "anchors": [
+        [
+          95,
+          "theorem generator_history_recovered {u v : Word (Child b)}"
+        ],
+        [
+          101,
+          "theorem history_order_retained {c d : Child b} (h : c ≠ d) :"
+        ],
+        [
+          114,
+          "theorem static_response_history_obstruction {W : Type} (v : Word (Child b)) {i j : Child b}"
+        ]
+      ],
+      "status": "kernelgeprueft",
+      "threads": [
+        "T60"
+      ]
+    },
+    {
+      "module": "LocalStar.GlobalHistory",
+      "source": "LocalStars/History/LocalStar/GlobalHistory.lean",
+      "anchors": [
+        [
+          81,
+          "structure GlobalHistory (b : TreeN) where"
+        ],
+        [
+          91,
+          "def GlobalHistory.inducedLocal (H : GlobalHistory b) (v : Word (Child b)) : LocalHistory b :="
+        ]
+      ],
+      "status": "kernelgeprueft",
+      "threads": []
+    },
+    {
+      "module": "LocalStar.HistProjection",
+      "source": "LocalStars/Information/LocalStar/HistProjection.lean",
+      "anchors": [
+        [
+          72,
+          "theorem cmulC_skew_swap {M N : COp four} (hM : IsSkewC M) (hN : IsSkewC N) (i j : Child four) :"
+        ],
+        [
+          76,
+          "theorem ccommC_skew {M N : COp four} (hM : IsSkewC M) (hN : IsSkewC N) : IsSkewC (ccommC M N) := by"
+        ],
+        [
+          132,
+          "theorem blockLT_skew {M N : COp four} (hM : IsSkewC M) (hN : IsSkewC N) (x : TT) :"
+        ],
+        [
+          146,
+          "theorem defect_skew {M N : COp four} (hM : IsSkewC M) (hN : IsSkewC N) :"
+        ],
+        [
+          163,
+          "theorem defect_skew_adQ {M N : COp four} (hM : IsSkewC M) (hN : IsSkewC N) :"
+        ],
+        [
+          298,
+          "theorem cLieGen_skew {M : COp four} (h : CLieGen M) : IsSkewC M := by"
+        ]
+      ],
+      "status": "kernelgeprueft",
+      "threads": [
+        "T15"
+      ]
+    },
+    {
+      "module": "LocalStar.HistTransverse",
+      "source": "LocalStars/Information/LocalStar/HistTransverse.lean",
+      "anchors": [
+        [
+          52,
+          "theorem histT_skew (i j : Child four) : SkewT (histT i j) := ttT_skew (histJ_skew i j)"
+        ],
+        [
+          435,
+          "theorem hcomb_skew (a b c : QStar) : SkewT (hcomb a b c) := by"
+        ],
+        [
+          471,
+          "theorem skewT_zeroL : SkewT zeroL := fun x y => by"
+        ],
+        [
+          475,
+          "theorem skewT_addL {S U : LinT} (hS : SkewT S) (hU : SkewT U) : SkewT (addL S U) := fun x y => by"
+        ],
+        [
+          479,
+          "theorem skewT_smulL (c : QStar) {S : LinT} (hS : SkewT S) : SkewT (smulL c S) := fun x y => by"
+        ],
+        [
+          483,
+          "theorem histSpan_skew {S : LinT} (h : HistSpan S) : SkewT S := by"
+        ]
+      ],
+      "status": "kernelgeprueft",
+      "threads": [
+        "T15"
+      ]
+    },
+    {
+      "module": "LocalStar.HistoryBoundary",
+      "source": "LocalStars/History/LocalStar/HistoryBoundary.lean",
+      "anchors": [
+        [
+          82,
+          "theorem cofinal (H H' : IHist b) (n : TreeN) : ∃ m, Sub (H.stage n) (H'.stage m) := by"
+        ],
+        [
+          89,
+          "def CofinalEq (H H' : IHist b) : Prop :="
+        ],
+        [
+          93,
+          "theorem cofinalEq_all (H H' : IHist b) : CofinalEq H H' := ⟨H.cofinal H', H'.cofinal H⟩"
+        ],
+        [
+          291,
+          "theorem stabilized_observable_history_dependent {c d : Child b} (hcd : d ≠ c) :"
+        ]
+      ],
+      "status": "kernelgeprueft",
+      "threads": []
+    },
+    {
+      "module": "LocalStar.HistoryDuality",
+      "source": "LocalStars/History/LocalStar/HistoryDuality.lean",
+      "anchors": [
+        [
+          95,
+          "theorem skewForm_neg_op {C C' : Op b} (h : ∀ u w, C' u w = -C u w) (u v : LV b → QStar) :"
+        ],
+        [
+          106,
+          "theorem hist_skewForm_opposite (v : Word (Child b)) {i j : Child b} (hij : i ≠ j) (x y : LV b → QStar) :"
+        ],
+        [
+          110,
+          "theorem skewForm_dV (C : Op b) (u w : LV b) : skewForm C (dV u) (dV w) = C u w := by"
+        ],
+        [
+          115,
+          "theorem hist_skewForm_ne (v : Word (Child b)) {i j : Child b} (hij : i ≠ j) :"
+        ],
+        [
+          132,
+          "theorem hist_skewForm_degenerate (v : Word (Child b)) (i j : Child b) (y : LV b → QStar) :"
+        ]
+      ],
+      "status": "kernelgeprueft",
+      "threads": [
+        "T15"
+      ]
+    },
+    {
+      "module": "LocalStar.HistoryIncrements",
+      "source": "LocalStars/History/LocalStar/HistoryIncrements.lean",
+      "anchors": [
+        [
+          182,
+          "theorem sigmaC_skew {α : Type} (resp : α → Op b) : (x : α) → (l : List α) →"
+        ],
+        [
+          192,
+          "theorem omega_skew {α : Type} (resp : α → Op b) (x : α) (l : List α)"
+        ],
+        [
+          241,
+          "theorem omega_split_history {α : Type} (resp : α → Op b) (x : α) (p q : List α) (u w : LV b) :"
+        ]
+      ],
+      "status": "kernelgeprueft",
+      "threads": [
+        "T70"
+      ]
+    },
+    {
+      "module": "LocalStar.HistoryInformation",
+      "source": "LocalStars/History/LocalStar/HistoryInformation.lean",
+      "anchors": [
+        [
+          88,
+          "theorem history_not_from_response (v : Word (Child b)) {i j : Child b} (hij : i ≠ j) :"
+        ]
+      ],
+      "status": "kernelgeprueft",
+      "threads": [
+        "T15"
+      ]
+    },
+    {
+      "module": "LocalStar.HistoryInterface",
+      "source": "LocalStars/History/LocalStar/HistoryInterface.lean",
+      "anchors": [
+        [
+          207,
+          "theorem skew_diag_zero {C : UOp b} (h : UIsSkew C) (x : UV b) : C x x = 𝟘 :="
+        ]
+      ],
+      "status": "kernelgeprueft",
+      "threads": []
+    },
+    {
+      "module": "LocalStar.HistoryStarComposition",
+      "source": "LocalStars/History/LocalStar/HistoryStarComposition.lean",
+      "anchors": [
+        [
+          203,
+          "theorem uSigma_skew : (x : UOp b) → (l : List (UOp b)) → UIsSymm x →"
+        ]
+      ],
+      "status": "kernelgeprueft",
+      "threads": []
+    },
+    {
+      "module": "LocalStar.InformationDescent",
+      "source": "LocalStars/Information/LocalStar/InformationDescent.lean",
+      "anchors": [
+        [
+          68,
+          "theorem history_source_finer (v : Word (Child b)) {i j : Child b} (hij : i ≠ j)"
+        ]
+      ],
+      "status": "kernelgeprueft",
+      "threads": [
+        "T61"
+      ]
+    },
+    {
+      "module": "LocalStar.LocalHistory",
+      "source": "LocalStars/History/LocalStar/LocalHistory.lean",
+      "anchors": [
+        [
+          66,
+          "structure LocalHistory (b : TreeN) where"
+        ],
+        [
+          112,
+          "def LocalHistory.Admissible (H : LocalHistory b) : Prop := Nested H.final H.earlier"
+        ],
+        [
+          451,
+          "def LocalHistory.lastComm (H : LocalHistory b) : Op b :="
+        ]
+      ],
+      "status": "kernelgeprueft",
+      "threads": [
+        "T15",
+        "T70"
+      ]
+    },
+    {
+      "module": "LocalStar.LongTrans",
+      "source": "LocalStars/Core/LocalStar/LongTrans.lean",
+      "anchors": [
+        [
+          62,
+          "def IsSkewC (M : COp b) : Prop := ∀ i j, M i j = -M j i"
+        ],
+        [
+          84,
+          "theorem comp_skew {X : Op b} (h : IsSkew X) : IsSkewC (comp X) := fun _ _ => h _ _"
+        ],
+        [
+          86,
+          "theorem cwedge_skew (p q : CV b) : IsSkewC (cwedge p q) := by"
+        ],
+        [
+          150,
+          "theorem dot_cact_skew {M : COp b} (hM : IsSkewC M) (x y : CV b) :"
+        ],
+        [
+          222,
+          "theorem ttS_skew (hb : TreeN.PathLT TreeN.zero b) {M : COp b} (hM : IsSkewC M) (x y : CV b) :"
+        ]
+      ],
+      "status": "kernelgeprueft",
+      "threads": [
+        "T12",
+        "T69"
+      ]
+    },
+    {
+      "module": "LocalStar.Operators",
+      "source": "LocalStars/Core/LocalStar/Operators.lean",
+      "anchors": [
+        [
+          57,
+          "def IsSkew (X : Op b) : Prop := ∀ u w, X u w = -X w u"
+        ],
+        [
+          69,
+          "theorem comm_skew {X Y : Op b} (hX : IsSymm X) (hY : IsSymm Y) : IsSkew (comm X Y) := by"
+        ]
+      ],
+      "status": "kernelgeprueft",
+      "threads": [
+        "T13"
+      ]
+    },
+    {
+      "module": "LocalStar.PrefixTreeIsomorphisms",
+      "source": "LocalStars/Response/LocalStar/PrefixTreeIsomorphisms.lean",
+      "anchors": [
+        [
+          461,
+          "theorem fwd_history_recorded (u v : Word (Child b)) (h : evalSym (fwdHist u) = evalSym (fwdHist v)) :"
+        ],
+        [
+          468,
+          "theorem mixed_history_lost (c : Child b) :"
+        ],
+        [
+          477,
+          "theorem history_leaves_fd (c : Child b) : ¬ FullDomain (evalSym [GenSym.bwd c]) := by"
+        ]
+      ],
+      "status": "kernelgeprueft",
+      "threads": []
+    },
+    {
+      "module": "LocalStar.PresentedPrefixEquivalence",
+      "source": "LocalStars/Prefixes/LocalStar/PresentedPrefixEquivalence.lean",
+      "anchors": [
+        [
+          523,
+          "theorem history_collapse (c : Child b) :"
+        ]
+      ],
+      "status": "kernelgeprueft",
+      "threads": []
+    },
+    {
+      "module": "LocalStar.PresentedPrefixTests",
+      "source": "Verification/Tests/LocalStar/PresentedPrefixTests.lean",
+      "anchors": [
+        [
+          78,
+          "theorem test_b2_history : mul (bwd d0) (fwd d0) ≠ one ∧ mk (mul (bwd d0) (fwd d0)) = (oneQ : PresentedPrefix TreeN.two) :="
+        ]
+      ],
+      "status": null,
+      "threads": []
+    },
+    {
+      "module": "LocalStar.QuaternionLie",
+      "source": "LocalStars/Algebra/LocalStar/QuaternionLie.lean",
+      "anchors": [
+        [
+          522,
+          "theorem c_skew : polyCheck (dot3 (crV vS vX1 vX2 vX3 vY1 vY2 vY3).x1 (crV vS vX1 vX2 vX3 vY1 vY2 vY3).x2"
+        ],
+        [
+          528,
+          "theorem adQ_skew (σ : QStar) (x : TT) : SkewT (adQ σ x) := fun y z => by"
+        ],
+        [
+          602,
+          "theorem skew_swap {S : LinT} (hS : SkewT S) (a b : TT) : gT (S.fn a) b = -gT (S.fn b) a := by"
+        ],
+        [
+          606,
+          "theorem skew_diag {S : LinT} (hS : SkewT S) (a : TT) : gT (S.fn a) a = 𝟘 :="
+        ],
+        [
+          744,
+          "theorem skewT_commL {S U : LinT} (hS : SkewT S) (hU : SkewT U) : SkewT (commL S U) := by"
+        ],
+        [
+          748,
+          "theorem skewT_traceZero {S : LinT} (hS : SkewT S) : TraceZero S := trace_zero_of_skew hS"
+        ],
+        [
+          761,
+          "theorem sOf_not_skew : TraceZero (sOf (fT t3a) (mkD 𝟙 𝟘 𝟘)) ∧ ¬ SkewT (sOf (fT t3a) (mkD 𝟙 𝟘 𝟘)) := by"
+        ],
+        [
+          778,
+          "theorem traceZero_ne_skew : (∀ S : LinT, SkewT S → TraceZero S) ∧ ∃ S : LinT, TraceZero S ∧ ¬ SkewT S :="
+        ],
+        [
+          888,
+          "theorem liftC_skew (σ : QStar) (y : TT) : IsSkewC (liftC σ y) := fun i j => by"
+        ],
+        [
+          940,
+          "theorem ttT_surjective_skew {σ : QStar} (hσ : σ * σ = 𝟙) {S : LinT} (hS : SkewT S) :"
+        ],
+        [
+          945,
+          "theorem ttT_image_eq_skew (S : LinT) : SkewT S ↔ ∃ M : COp four, IsSkewC M ∧ ttT M = S :="
+        ]
+      ],
+      "status": "kernelgeprueft",
+      "threads": []
+    },
+    {
+      "module": "LocalStar.ResponseGenesisBirthHistoryStages",
+      "source": "LocalStars/History/LocalStar/ResponseGenesisBirthHistoryStages.lean",
+      "anchors": [
+        [
+          54,
+          "theorem b23x_stage12_birth :"
+        ],
+        [
+          59,
+          "theorem b23x_stage23_birth :"
+        ]
+      ],
+      "status": "kernelgeprueft",
+      "threads": []
+    },
+    {
+      "module": "LocalStar.ResponseGenesisBirthInnovationBridge",
+      "source": "LocalStars/History/LocalStar/ResponseGenesisBirthInnovationBridge.lean",
+      "anchors": [
+        [
+          16,
+          "def b23tBirthInnovation : LV four → QStar"
+        ],
+        [
+          24,
+          "theorem b23t_shared_birth_operator :"
+        ]
+      ],
+      "status": "kernelgeprueft",
+      "threads": []
+    },
+    {
+      "module": "LocalStar.ResponseGenesisBirthInnovationProjection",
+      "source": "LocalStars/History/LocalStar/ResponseGenesisBirthInnovationProjection.lean",
+      "anchors": [
+        [
+          48,
+          "theorem b23w_projected_birth (u : LV four) :"
+        ]
+      ],
+      "status": "kernelgeprueft",
+      "threads": [
+        "T63"
+      ]
+    },
+    {
+      "module": "LocalStar.ResponseGenesisBirthInnovationTriple",
+      "source": "LocalStars/History/LocalStar/ResponseGenesisBirthInnovationTriple.lean",
+      "anchors": [
+        [
+          11,
+          "theorem b23w_shared_birth_triplet :"
+        ]
+      ],
+      "status": "kernelgeprueft",
+      "threads": [
+        "T63"
+      ]
+    },
+    {
+      "module": "LocalStar.ResponseGenesisCanonicalBirthLieNormalForm",
+      "source": "LocalStars/History/LocalStar/ResponseGenesisCanonicalBirthLieNormalForm.lean",
+      "anchors": [
+        [
+          11,
+          "def b22rCanonicalLastBirth (v : Word (Child four)) : Op four :="
+        ],
+        [
+          17,
+          "theorem b22r_canonical_last_birth_eq (v : Word (Child four)) :"
+        ],
+        [
+          23,
+          "theorem b22r_raw_last_birth_liegen :"
+        ],
+        [
+          28,
+          "theorem b22r_canonical_last_birth_liegen (v : Word (Child four)) :"
+        ],
+        [
+          41,
+          "theorem b22r_canonical_last_birth_lorentz (v : Word (Child four)) :"
+        ],
+        [
+          45,
+          "theorem b22r_canonical_last_birth_unique_six (v : Word (Child four)) :"
+        ],
+        [
+          52,
+          "theorem b22r_canonical_last_birth_word_independent"
+        ]
+      ],
+      "status": "kernelgeprueft",
+      "threads": [
+        "T16"
+      ]
+    },
+    {
+      "module": "LocalStar.ResponseGenesisEffectiveUpdateReduction",
+      "source": "LocalStars/History/LocalStar/ResponseGenesisEffectiveUpdateReduction.lean",
+      "anchors": [
+        [
+          28,
+          "theorem b23u_birth_new_unit : b23tBirthInnovation (LV.leaf q4) = 𝟙 := by"
+        ]
+      ],
+      "status": "kernelgeprueft",
+      "threads": []
+    },
+    {
+      "module": "LocalStar.ResponseGenesisFivepointSixSurjectivity",
+      "source": "LocalStars/History/LocalStar/ResponseGenesisFivepointSixSurjectivity.lean",
+      "anchors": [
+        [
+          76,
+          "theorem b22o_skew_frame_surjective (N : Cliff.LinV)"
+        ]
+      ],
+      "status": "kernelgeprueft",
+      "threads": []
+    },
+    {
+      "module": "LocalStar.ResponseGenesisHistoryTransport",
+      "source": "LocalStars/History/LocalStar/ResponseGenesisHistoryTransport.lean",
+      "anchors": [
+        [
+          14,
+          "def b21HistoryLift (x : Child four → QStar) : LV four → QStar :="
+        ],
+        [
+          17,
+          "theorem b21_history_lift_zeroSum (x : Child four → QStar) :"
+        ],
+        [
+          21,
+          "theorem b21_history_first_complex_sq (x : CV four)"
+        ],
+        [
+          26,
+          "theorem b21_history_opposite (i j : Child four) :"
+        ]
+      ],
+      "status": "kernelgeprueft",
+      "threads": [
+        "T15",
+        "T37"
+      ]
+    },
+    {
+      "module": "LocalStar.ResponseGenesisLastBirthExplicitSix",
+      "source": "LocalStars/History/LocalStar/ResponseGenesisLastBirthExplicitSix.lean",
+      "anchors": [
+        [
+          10,
+          "def b23LastBirthBiv : Cliff.Biv QStar :="
+        ],
+        [
+          13,
+          "def b23LastBirthCoefficients : Cliff.Biv QStar :="
+        ],
+        [
+          16,
+          "theorem b23_last_birth_explicit_six (v : Word (Child four)) :"
+        ],
+        [
+          44,
+          "theorem b23_last_birth_explicit_unique (v : Word (Child four))"
+        ],
+        [
+          50,
+          "theorem b23_last_birth_normal_form (v : Word (Child four)) :"
+        ]
+      ],
+      "status": "kernelgeprueft",
+      "threads": []
+    },
+    {
+      "module": "LocalStar.ResponseGenesisLieBasisReconstruction",
+      "source": "LocalStars/History/LocalStar/ResponseGenesisLieBasisReconstruction.lean",
+      "anchors": [
+        [
+          163,
+          "theorem b22h_skew_reconstruct (N : Cliff.LinV)"
+        ]
+      ],
+      "status": "kernelgeprueft",
+      "threads": []
+    },
+    {
+      "module": "LocalStar.ResponseGenesisLieBivectorAlgebra",
+      "source": "LocalStars/History/LocalStar/ResponseGenesisLieBivectorAlgebra.lean",
+      "anchors": [
+        [
+          67,
+          "theorem b22_candidate_skew (i : Child four) :"
+        ]
+      ],
+      "status": "kernelgeprueft",
+      "threads": []
+    },
+    {
+      "module": "LocalStar.ResponseGenesisLongitudinalBirthCommutator",
+      "source": "LocalStars/History/LocalStar/ResponseGenesisLongitudinalBirthCommutator.lean",
+      "anchors": [
+        [
+          20,
+          "theorem b23ah_birth_scalar (A B : Child four → Bool)"
+        ]
+      ],
+      "status": "kernelgeprueft",
+      "threads": []
+    },
+    {
+      "module": "LocalStar.ResponseGenesisLongitudinalBirthNonzero",
+      "source": "LocalStars/History/LocalStar/ResponseGenesisLongitudinalBirthNonzero.lean",
+      "anchors": [
+        [
+          95,
+          "theorem b23ai_birth_contrast (A B : Child four → Bool)"
+        ],
+        [
+          109,
+          "theorem b23ai_birth_contrast_stage12 :"
+        ],
+        [
+          116,
+          "theorem b23ai_birth_contrast_stage23 :"
+        ],
+        [
+          123,
+          "theorem b23ai_birth_contrast_stage34 :"
+        ]
+      ],
+      "status": "kernelgeprueft",
+      "threads": []
+    },
+    {
+      "module": "LocalStar.ResponseGenesisLongitudinalBracketSupport",
+      "source": "LocalStars/History/LocalStar/ResponseGenesisLongitudinalBracketSupport.lean",
+      "anchors": [
+        [
+          33,
+          "theorem b23aj9_birth_equal_old_rows (A B : Child four → Bool)"
+        ]
+      ],
+      "status": "kernelgeprueft",
+      "threads": []
+    },
+    {
+      "module": "LocalStar.ResponseGenesisLongitudinalCenterKernel",
+      "source": "LocalStars/History/LocalStar/ResponseGenesisLongitudinalCenterKernel.lean",
+      "anchors": [
+        [
+          13,
+          "theorem b23aj15_colZero_of_skewGauge {X : Op four}"
+        ]
+      ],
+      "status": "kernelgeprueft",
+      "threads": []
+    },
+    {
+      "module": "LocalStar.ResponseGenesisLongitudinalLieGeneration",
+      "source": "LocalStars/History/LocalStar/ResponseGenesisLongitudinalLieGeneration.lean",
+      "anchors": [
+        [
+          87,
+          "theorem b23aj20_lieGen_iff_skewGauge (X : Op four) :"
+        ]
+      ],
+      "status": "kernelgeprueft",
+      "threads": []
+    },
+    {
+      "module": "LocalStar.ResponseGenesisLongitudinalNormalization",
+      "source": "LocalStars/History/LocalStar/ResponseGenesisLongitudinalNormalization.lean",
+      "anchors": [
+        [
+          76,
+          "theorem b23ag_pair_birth (A B : Child four → Bool)"
+        ]
+      ],
+      "status": "kernelgeprueft",
+      "threads": []
+    },
+    {
+      "module": "LocalStar.ResponseGenesisLongitudinalSixCarrier",
+      "source": "LocalStars/History/LocalStar/ResponseGenesisLongitudinalSixCarrier.lean",
+      "anchors": [
+        [
+          16,
+          "def b23aj2SkewGauge (X : Op four) : Prop := IsSkew X ∧ RowZero X"
+        ],
+        [
+          18,
+          "theorem b23aj2_skew_comm_skew {X Y : Op four}"
+        ]
+      ],
+      "status": "kernelgeprueft",
+      "threads": []
+    },
+    {
+      "module": "LocalStar.ResponseGenesisLongitudinalSixCoordinates",
+      "source": "LocalStars/History/LocalStar/ResponseGenesisLongitudinalSixCoordinates.lean",
+      "anchors": [
+        [
+          12,
+          "theorem b23aj3_skew_diagonal_zero {X : Op four}"
+        ],
+        [
+          17,
+          "theorem b23aj3_skew_reverse_zero {X : Op four}"
+        ]
+      ],
+      "status": "kernelgeprueft",
+      "threads": []
+    },
+    {
+      "module": "LocalStar.ResponseGenesisLorentzBivector",
+      "source": "Interdisciplinary/B11_B12/LocalStar/ResponseGenesisLorentzBivector.lean",
+      "anchors": [
+        [
+          21,
+          "theorem b21_lorentz_biv_skew (B : Cliff.Biv QStar) :"
+        ]
+      ],
+      "status": "kernelgeprueft",
+      "threads": []
+    },
+    {
+      "module": "LocalStar.ResponseGenesisStageRelativeMixing",
+      "source": "LocalStars/History/LocalStar/ResponseGenesisStageRelativeMixing.lean",
+      "anchors": [
+        [
+          33,
+          "theorem b23z_projected_birth_general"
+        ]
+      ],
+      "status": "kernelgeprueft",
+      "threads": []
+    },
+    {
+      "module": "LocalStar.ResponseGenesisTransverseBirthIncrement",
+      "source": "LocalStars/History/LocalStar/ResponseGenesisTransverseBirthIncrement.lean",
+      "anchors": [
+        [
+          69,
+          "def b23afTransverseBirthGoal (A B : Child four → Bool) : Prop :="
+        ]
+      ],
+      "status": "kernelgeprueft",
+      "threads": []
+    },
+    {
+      "module": "LocalStar.ResponseLie",
+      "source": "LocalStars/Algebra/LocalStar/ResponseLie.lean",
+      "anchors": [
+        [
+          112,
+          "theorem symm_skew_zero {X : Op b} (h1 : IsSymm X) (h2 : IsSkew X) : IsZeroOp X := fun u w => by"
+        ],
+        [
+          174,
+          "theorem firstComm_skew {S : Op b → Prop} (hS : ∀ X, S X → IsSymm X) {X : Op b} (h : FirstComm S X) :"
+        ]
+      ],
+      "status": "kernelgeprueft",
+      "threads": []
+    },
+    {
+      "module": "LocalStar.ResponseLorentzB13Core",
+      "source": "LocalStars/Algebra/LocalStar/ResponseLorentzB13Core.lean",
+      "anchors": [
+        [
+          81,
+          "theorem b13_boost_comm_skew (i j : Child four) :"
+        ]
+      ],
+      "status": "kernelgeprueft",
+      "threads": []
+    },
+    {
+      "module": "LocalStar.ResponseLorentzB13GenesisBridge",
+      "source": "Interdisciplinary/B11_B12/LocalStar/ResponseLorentzB13GenesisBridge.lean",
+      "anchors": [
+        [
+          29,
+          "theorem b15_last_birth :"
+        ]
+      ],
+      "status": "kernelgeprueft",
+      "threads": []
+    },
+    {
+      "module": "LocalStar.ResponseLorentzB13GenesisHistoryZorn",
+      "source": "Interdisciplinary/B11_B12/LocalStar/ResponseLorentzB13GenesisHistoryZorn.lean",
+      "anchors": [
+        [
+          30,
+          "theorem b20_canonical_history_stages (v : Word (Child four)) :"
+        ],
+        [
+          69,
+          "theorem b20_canonical_history_lorentz (v : Word (Child four)) :"
+        ]
+      ],
+      "status": "kernelgeprueft",
+      "threads": [
+        "T17"
+      ]
+    },
+    {
+      "module": "LocalStar.ResponseLorentzB13GenesisNormalization",
+      "source": "Interdisciplinary/B11_B12/LocalStar/ResponseLorentzB13GenesisNormalization.lean",
+      "anchors": [
+        [
+          12,
+          "theorem b18_history_unit_entry :"
+        ],
+        [
+          38,
+          "def b18HistoryCompatibility (G : Op four) : Prop :="
+        ],
+        [
+          42,
+          "theorem b18_raw_history_compatible :"
+        ],
+        [
+          46,
+          "theorem b18_history_compatible_unique (G : Op four)"
+        ],
+        [
+          62,
+          "theorem b18_history_compatible_iff (G : Op four) :"
+        ]
+      ],
+      "status": "kernelgeprueft",
+      "threads": []
+    },
+    {
+      "module": "LocalStar.ResponseLorentzB13GenesisNormalizationLimits",
+      "source": "Interdisciplinary/B11_B12/LocalStar/ResponseLorentzB13GenesisNormalizationLimits.lean",
+      "anchors": [
+        [
+          40,
+          "theorem b19_opposite_not_history_compatible :"
+        ],
+        [
+          46,
+          "theorem b19_admissibility_does_not_force_history_compatibility :"
+        ]
+      ],
+      "status": "kernelgeprueft",
+      "threads": [
+        "T17"
+      ]
+    },
+    {
+      "module": "LocalStar.ResponsePLieBasis",
+      "source": "LocalStars/Algebra/LocalStar/ResponsePLieBasis.lean",
+      "anchors": [
+        [
+          849,
+          "theorem skew_recon {X : Op four} (hX : PCarrier X) (hk : IsSkew X) :"
+        ],
+        [
+          868,
+          "theorem cFam_skew {X : Op four} (h : CFam X) : IsSkew X := by"
+        ],
+        [
+          871,
+          "theorem linSpan_skew {S : Op four → Prop} (hS : ∀ X, S X → IsSkew X) {X : Op four} (h : LinSpan S X) :"
+        ],
+        [
+          916,
+          "def skewPart (X : Op b) : Op b := opSmul hf (opSub X (trOp X))"
+        ],
+        [
+          921,
+          "theorem sym_skew_decomp (X : Op b) : opAdd (symPart X) (skewPart X) = X := by"
+        ],
+        [
+          931,
+          "theorem skewPart_skew (X : Op b) : IsSkew (skewPart X) := fun u w => by"
+        ],
+        [
+          950,
+          "theorem skewPart_pCarrier {X : Op b} (hX : PCarrier X) : PCarrier (skewPart X) :="
+        ]
+      ],
+      "status": "kernelgeprueft",
+      "threads": []
+    },
+    {
+      "module": "LocalStar.ResponsePLieTransport",
+      "source": "LocalStars/Algebra/LocalStar/ResponsePLieTransport.lean",
+      "anchors": [
+        [
+          309,
+          "theorem opOfLin_skew {S : LinT} (hS : SkewT S) : IsSkew (opOfLin S) := by"
+        ],
+        [
+          322,
+          "theorem skew_iff_skewT {X : Op four} (hX : PCarrier X) : IsSkew X ↔ SkewT (PhiT X) :="
+        ],
+        [
+          330,
+          "theorem skew_iff_histLieGenT {X : Op four} (hX : PCarrier X) : IsSkew X ↔ HistLieGenT (PhiT X) :="
+        ],
+        [
+          334,
+          "theorem skewT_image (S : LinT) : SkewT S ↔ ∃ X : Op four, PCarrier X ∧ IsSkew X ∧ PhiT X = S :="
+        ],
+        [
+          343,
+          "theorem P12_not_skewT : ¬ SkewT (PhiT P12) := fun h => by"
+        ]
+      ],
+      "status": "kernelgeprueft",
+      "threads": []
+    },
+    {
+      "module": "LocalStar.ScalarStrength",
+      "source": "LocalStars/NumberBridges/LocalStar/ScalarStrength.lean",
+      "anchors": [
+        [
+          444,
+          "theorem approxData_of_same_limit {f g : TreeN → TreeR K} {ν μ : TreeN → TreeN}"
+        ],
+        [
+          462,
+          "theorem approxData_encSeq_trivial (x : TreeN → TreeR K) (p r : TreeN → K)"
+        ]
+      ],
+      "status": "kernelgeprueft",
+      "threads": [
+        "T06"
+      ]
+    },
+    {
+      "module": "LocalStar.StaticHistoryComparison",
+      "source": "LocalStars/History/LocalStar/StaticHistoryComparison.lean",
+      "anchors": [
+        [
+          75,
+          "theorem two_history_independence (H₁ H₂ : IHist b) (B : Terminals b) :"
+        ]
+      ],
+      "status": "kernelgeprueft",
+      "threads": [
+        "T15"
+      ]
+    },
+    {
+      "module": "LocalStar.Task13Tests",
+      "source": "Verification/Tests/LocalStar/Task13Tests.lean",
+      "anchors": [
+        [
+          106,
+          "theorem b4_form_history : uform (uOmega (uIncs (K1 c4a) (starHistL c4a))) (indR c4a) indL = 𝟙 ∧"
+        ]
+      ],
+      "status": null,
+      "threads": []
+    },
+    {
+      "module": "LocalStar.Task14Tests",
+      "source": "Verification/Tests/LocalStar/Task14Tests.lean",
+      "anchors": [
+        [
+          35,
+          "theorem history_orientations : histVol ordId = 𝟙 ∧ histVol ordSw = -𝟙 :="
+        ],
+        [
+          57,
+          "theorem interface_identity_history :"
+        ]
+      ],
+      "status": null,
+      "threads": []
+    },
+    {
+      "module": "LocalStar.Task15Tests",
+      "source": "Verification/Tests/LocalStar/Task15Tests.lean",
+      "anchors": [
+        [
+          94,
+          "theorem history_control :"
+        ]
+      ],
+      "status": null,
+      "threads": []
+    },
+    {
+      "module": "LocalStar.Task17Tests",
+      "source": "Verification/Tests/LocalStar/Task17Tests.lean",
+      "anchors": [
+        [
+          178,
+          "theorem b4_weak_history :"
+        ]
+      ],
+      "status": null,
+      "threads": []
+    },
+    {
+      "module": "LocalStar.Task23Tests",
+      "source": "Verification/Tests/LocalStar/Task23Tests.lean",
+      "anchors": [
+        [
+          89,
+          "theorem test_history_b2 :"
+        ]
+      ],
+      "status": null,
+      "threads": []
+    },
+    {
+      "module": "LocalStar.Task24Tests",
+      "source": "Verification/Tests/LocalStar/Task24Tests.lean",
+      "anchors": [
+        [
+          92,
+          "theorem test_b2_history : ¬ Eqv (histProd [shiftGen d0, shiftGen d1]) (histProd [shiftGen d1, shiftGen d0]) :="
+        ]
+      ],
+      "status": null,
+      "threads": []
+    },
+    {
+      "module": "LocalStar.Task26Tests",
+      "source": "Verification/Tests/LocalStar/Task26Tests.lean",
+      "anchors": [
+        [
+          62,
+          "theorem test_b1_history (l : Word (GenSym TreeN.one)) : evalSym l ≠ PrefixPartial.zero :="
+        ],
+        [
+          65,
+          "theorem test_b1_history_loss :"
+        ]
+      ],
+      "status": null,
+      "threads": []
+    },
+    {
+      "module": "LocalStar.Task27Tests",
+      "source": "Verification/Tests/LocalStar/Task27Tests.lean",
+      "anchors": [
+        [
+          187,
+          "theorem test_b4_history : evalSym [GenSym.bwd h2, GenSym.fwd h2] = evalSym ([] : Word (GenSym four)) :="
+        ]
+      ],
+      "status": null,
+      "threads": []
+    },
+    {
+      "module": "LocalStar.Task29Tests",
+      "source": "Verification/Tests/LocalStar/Task29Tests.lean",
+      "anchors": [
+        [
+          85,
+          "theorem test_b2_history : ¬ (∀ t u : RawTermOn (Child TreeN.two), mk t = mk u → t = u) :="
+        ]
+      ],
+      "status": null,
+      "threads": []
+    },
+    {
+      "module": "LocalStar.Task40Tests",
+      "source": "Verification/Tests/LocalStar/Task40Tests.lean",
+      "anchors": [
+        [
+          38,
+          "theorem first_commutator :"
+        ],
+        [
+          44,
+          "theorem three_commutators_independent (d1 d2 d3 : QStar)"
+        ],
+        [
+          87,
+          "theorem skew_image_proper : ¬ SkewT (PhiT P12) := P12_not_skewT"
+        ]
+      ],
+      "status": null,
+      "threads": []
+    },
+    {
+      "module": "LocalStar.TwoStarComm",
+      "source": "LocalStars/Response/LocalStar/TwoStarComm.lean",
+      "anchors": [
+        [
+          39,
+          "theorem C10_skew (c : Child b) : UIsSkew (C10 c) := ucomm_skew (K1_symm c) K0_symm"
+        ],
+        [
+          40,
+          "theorem C20_skew (c : Child b) : UIsSkew (C20 c) := ucomm_skew (K2_symm c) K0_symm"
+        ],
+        [
+          41,
+          "theorem C12_skew (c : Child b) : UIsSkew (C12 c) := ucomm_skew (K1_symm c) (K2_symm c)"
+        ]
+      ],
+      "status": "kernelgeprueft",
+      "threads": []
+    },
+    {
+      "module": "LocalStar.TwoStarLaplacian",
+      "source": "LocalStars/Response/LocalStar/TwoStarLaplacian.lean",
+      "anchors": [
+        [
+          90,
+          "def UIsSkew (X : UOp b) : Prop := ∀ x y, X x y = -X y x"
+        ],
+        [
+          102,
+          "theorem ucomm_skew {X Y : UOp b} (hX : UIsSymm X) (hY : UIsSymm Y) : UIsSkew (ucomm X Y) := by"
+        ]
+      ],
+      "status": "kernelgeprueft",
+      "threads": []
+    },
+    {
+      "module": "LocalStar.Wedge",
+      "source": "LocalStars/Core/LocalStar/Wedge.lean",
+      "anchors": [
+        [
+          45,
+          "theorem wedge_skew (u v : LV b → QStar) : IsSkew (wedge u v) := by"
+        ],
+        [
+          96,
+          "theorem delta_symm_comm_skew {K₂ K₁ : Op b} (h₂ : IsSymm K₂) (h₁ : IsSymm K₁) :"
+        ]
+      ],
+      "status": "kernelgeprueft",
+      "threads": []
+    },
+    {
+      "module": "LocalStar.ZornSkewAction",
+      "source": "LocalStars/Algebra/LocalStar/ZornSkewAction.lean",
+      "anchors": [
+        [
+          170,
+          "def SkewT (S : LinT) : Prop := ∀ x y : TT, dot (S.fn x).1 y.1 = -dot x.1 (S.fn y).1"
+        ],
+        [
+          187,
+          "theorem c_skew_trace : polyCheck ((PE.one + PE.one) * ((PE.one + PE.one) * (PE.one + PE.one)) * tr3 (symM []))"
+        ],
+        [
+          204,
+          "theorem trace_zero_of_skew {S : LinT} (hS : SkewT S) : trT S = 𝟘 := by"
+        ],
+        [
+          242,
+          "theorem ttT_skew {M : COp four} (hM : IsSkewC M) : SkewT (ttT M) := fun x y => by"
+        ],
+        [
+          252,
+          "theorem histJ_skew (i j : Child four) : IsSkewC (histJ i j) :="
+        ]
+      ],
+      "status": "kernelgeprueft",
+      "threads": []
+    },
+    {
+      "module": "Rootless_Ends.H1e6aUndirectedRayDirection",
+      "source": "GlobalOmega/Ends/Rootless_Ends/H1e6aUndirectedRayDirection.lean",
+      "anchors": [
+        [
+          68,
+          "structure OmegaUndirectedSimpleRay (axis : TreeN) : Type where"
+        ],
+        [
+          74,
+          "def omegaUndirectedBackwardRay (axis : TreeN) (v : OmegaNode axis) :"
+        ],
+        [
+          84,
+          "def omegaUndirectedForwardRay {axis : TreeN} (x : OmegaForwardRay axis) :"
+        ],
+        [
+          105,
+          "theorem omegaUndirectedRay_forward_successor {axis : TreeN}"
+        ],
+        [
+          117,
+          "theorem omegaUndirectedRay_forward_tail {axis : TreeN}"
+        ],
+        [
+          153,
+          "theorem omegaUndirectedRay_backward_of_no_forward {axis : TreeN}"
+        ]
+      ],
+      "status": "kernelgeprueft",
+      "threads": [
+        "T09"
+      ]
+    },
+    {
+      "module": "Rootless_Ends.H1e6bUndirectedRayTailRepresentation",
+      "source": "GlobalOmega/Ends/Rootless_Ends/H1e6bUndirectedRayTailRepresentation.lean",
+      "anchors": [
+        [
+          6,
+          "def omegaUndirectedRay_forwardLabels {axis : TreeN}"
+        ],
+        [
+          10,
+          "def omegaUndirectedRay_forwardAsRay {axis : TreeN}"
+        ],
+        [
+          14,
+          "theorem omegaUndirectedRay_forward_step {axis : TreeN}"
+        ],
+        [
+          38,
+          "theorem omegaUndirectedRay_forward_vertices {axis : TreeN}"
+        ],
+        [
+          71,
+          "theorem omegaUndirectedRay_forward_representation {axis : TreeN}"
+        ],
+        [
+          80,
+          "theorem omegaUndirectedRay_forward_labels_unique {axis : TreeN}"
+        ],
+        [
+          96,
+          "theorem omegaUndirectedRay_backward_vertices {axis : TreeN}"
+        ]
+      ],
+      "status": "kernelgeprueft",
+      "threads": [
+        "T09"
+      ]
+    },
+    {
+      "module": "Rootless_Ends.H1e6cUndirectedCutTails",
+      "source": "GlobalOmega/Ends/Rootless_Ends/H1e6cUndirectedCutTails.lean",
+      "anchors": [
+        [
+          6,
+          "theorem omegaUndirectedRay_forward_cut_avoids {axis : TreeN}"
+        ],
+        [
+          19,
+          "theorem omegaUndirectedRay_forward_cut_connected {axis : TreeN}"
+        ],
+        [
+          36,
+          "theorem omegaUndirectedRay_backward_cut_avoids {axis : TreeN}"
+        ],
+        [
+          50,
+          "theorem omegaUndirectedRay_backward_cut_connected {axis : TreeN}"
+        ],
+        [
+          67,
+          "theorem omegaUndirectedRay_forward_end_independent {axis : TreeN}"
+        ],
+        [
+          87,
+          "theorem omegaUndirectedRay_backward_forward_cut_separate"
+        ]
+      ],
+      "status": "kernelgeprueft",
+      "threads": [
+        "T09"
+      ]
+    },
+    {
+      "module": "Rootless_Ends.H1e7aUndirectedTailAdmissibility",
+      "source": "GlobalOmega/Ends/Rootless_Ends/H1e7aUndirectedTailAdmissibility.lean",
+      "anchors": [
+        [
+          6,
+          "def OmegaUndirectedTailAdmissible {axis : TreeN}"
+        ],
+        [
+          16,
+          "theorem omegaUndirectedRay_forward_admissible {axis : TreeN}"
+        ],
+        [
+          40,
+          "theorem omegaUndirectedRay_backward_admissible {axis : TreeN}"
+        ],
+        [
+          53,
+          "theorem omegaUndirectedRay_admissible_of_orientation {axis : TreeN}"
+        ],
+        [
+          67,
+          "theorem omegaUndirectedRay_admissible_not_not {axis : TreeN}"
+        ]
+      ],
+      "status": "kernelgeprueft",
+      "threads": [
+        "T09"
+      ]
+    },
+    {
+      "module": "Rootless_Ends.H1e7bAdmissibleCutEnds",
+      "source": "GlobalOmega/Ends/Rootless_Ends/H1e7bAdmissibleCutEnds.lean",
+      "anchors": [
+        [
+          6,
+          "structure OmegaCertifiedUndirectedRay (axis : TreeN) : Type where"
+        ]
+      ],
+      "status": "kernelgeprueft",
+      "threads": [
+        "T09"
+      ]
+    },
+    {
+      "module": "Rootless_Global.G0j54EdgeCauchyApproximationScope",
+      "source": "Interfaces/LocalGlobalBridge/Rootless_Global/G0j54EdgeCauchyApproximationScope.lean",
+      "anchors": [
+        [
+          47,
+          "structure OmegaPinnedRealEdgeApproxData"
+        ],
+        [
+          109,
+          "theorem omegaPinnedRealEnergyCauchy_gradientLimit_of_approxData"
+        ],
+        [
+          134,
+          "def omegaPinnedRealEdgeApproxData_rebase"
+        ]
+      ],
+      "status": "kernelgeprueft",
+      "threads": []
+    },
+    {
+      "module": "Rootless_Global.G0j58ExplicitRationalEdgeClosure",
+      "source": "Interfaces/LocalGlobalBridge/Rootless_Global/G0j58ExplicitRationalEdgeClosure.lean",
+      "anchors": [
+        [
+          16,
+          "def omegaPinnedRealPointwiseEdgeApproxData"
+        ]
+      ],
+      "status": "kernelgeprueft",
+      "threads": []
+    },
+    {
+      "module": "Rootless_Global.G0j59CofinalRationalChartClosure",
+      "source": "Interfaces/LocalGlobalBridge/Rootless_Global/G0j59CofinalRationalChartClosure.lean",
+      "anchors": [
+        [
+          8,
+          "structure OmegaPinnedRealCofinalRationalEdgeCharts"
+        ],
+        [
+          22,
+          "def omegaPinnedRealCofinalRationalEdgeCharts_approxData"
+        ],
+        [
+          39,
+          "theorem omegaPinnedRealEnergyCauchy_gradientExists_of_cofinalCharts"
+        ],
+        [
+          49,
+          "theorem omegaPinnedRealEnergyCauchy_strongExists_of_cofinalCharts"
+        ],
+        [
+          62,
+          "theorem omegaPinnedRealEnergyCauchy_strongFiniteExists_of_cofinalCharts"
+        ],
+        [
+          77,
+          "def omegaPinnedRealCofinalRationalEdgeCharts_rebase"
+        ],
+        [
+          97,
+          "theorem omegaPinnedRealEnergyCauchy_strongExists_rebase_of_cofinalCharts"
+        ],
+        [
+          112,
+          "structure OmegaPinnedRealCofinalExactRationalEdgeCharts"
+        ],
+        [
+          125,
+          "def omegaPinnedRealCofinalExactRationalEdgeCharts_asApprox"
+        ],
+        [
+          140,
+          "theorem omegaPinnedRealEnergyCauchy_strongExists_of_cofinalExactEdges"
+        ],
+        [
+          151,
+          "structure OmegaPinnedRealCofinalExactRationalPotentialCharts"
+        ],
+        [
+          165,
+          "def omegaPinnedRealCofinalExactRationalPotentialCharts_asEdge"
+        ],
+        [
+          177,
+          "theorem omegaPinnedRealEnergyCauchy_strongExists_of_cofinalExactPotentials"
+        ],
+        [
+          188,
+          "theorem omegaPinnedRealCofinalRationalEdgeCharts_limit_independent"
+        ]
+      ],
+      "status": "kernelgeprueft",
+      "threads": [
+        "T67"
+      ]
+    },
+    {
+      "module": "Rootless_Global.G124PassiveHistoryDiamond",
+      "source": "GlobalOmega/FreeResponse/Rootless_Global/G124PassiveHistoryDiamond.lean",
+      "anchors": [
+        [
+          8,
+          "theorem omegaPassiveHistory_diamond"
+        ],
+        [
+          32,
+          "theorem omegaPassiveHistory_dual_diamond"
+        ]
+      ],
+      "status": "kernelgeprueft",
+      "threads": []
+    },
+    {
+      "module": "Rootless_Global.G131ActiveHistoryFinalConfluence",
+      "source": "GlobalOmega/FreeResponse/Rootless_Global/G131ActiveHistoryFinalConfluence.lean",
+      "anchors": [
+        [
+          41,
+          "theorem omegaActiveHistory_finalConfluence"
+        ],
+        [
+          59,
+          "theorem omegaActiveHistory_flux_confluence"
+        ],
+        [
+          79,
+          "theorem omegaActiveHistory_flux_order_iff"
+        ]
+      ],
+      "status": "kernelgeprueft",
+      "threads": []
+    },
+    {
+      "module": "Rootless_Global.G132ActiveHistoryNoFinalOrientation",
+      "source": "Interfaces/LocalGlobalBridge/Rootless_Global/G132ActiveHistoryNoFinalOrientation.lean",
+      "anchors": [
+        [
+          9,
+          "theorem omegaActiveHistory_not_localHistJ_factor"
+        ]
+      ],
+      "status": "kernelgeprueft",
+      "threads": []
+    },
+    {
+      "module": "Rootless_Global.G137OmegaSchurHistoryBridge",
+      "source": "Interfaces/LocalGlobalBridge/Rootless_Global/G137OmegaSchurHistoryBridge.lean",
+      "anchors": [
+        [
+          30,
+          "theorem omegaMarkedR_history_vs_schur {b : TreeN}"
+        ]
+      ],
+      "status": "kernelgeprueft",
+      "threads": []
+    },
+    {
+      "module": "Rootless_Global.G138OmegaFiniteHistoryFlags",
+      "source": "GlobalOmega/FreeResponse/Rootless_Global/G138OmegaFiniteHistoryFlags.lean",
+      "anchors": [
+        [
+          10,
+          "def omegaHistoryScalarIncrement (a b : QStar) : QStar := b + -a"
+        ],
+        [
+          13,
+          "theorem omegaHistoryScalarIncrement_telescope (a b c : QStar) :"
+        ],
+        [
+          52,
+          "theorem omegaMarkedStarScalarHistory_confluent"
+        ]
+      ],
+      "status": "kernelgeprueft",
+      "threads": [
+        "T35",
+        "T61"
+      ]
+    },
+    {
+      "module": "Rootless_Global.G141OmegaHistoricalDualSchurGate",
+      "source": "Interfaces/LocalGlobalBridge/Rootless_Global/G141OmegaHistoricalDualSchurGate.lean",
+      "anchors": [
+        [
+          14,
+          "theorem omegaMarkedHistory_R_nonzero_P_zero {b : TreeN}"
+        ],
+        [
+          25,
+          "theorem omegaMarkedHistory_orientation_and_schurLoss {b : TreeN}"
+        ]
+      ],
+      "status": "kernelgeprueft",
+      "threads": []
+    },
+    {
+      "module": "Rootless_Global.G142OmegaHistoricalSkewChart",
+      "source": "Interfaces/LocalGlobalBridge/Rootless_Global/G142OmegaHistoricalSkewChart.lean",
+      "anchors": [
+        [
+          13,
+          "def omegaHistoryChartSkew {b : TreeN}"
+        ],
+        [
+          21,
+          "theorem omegaHistoryChartSkew_antisymm {b : TreeN}"
+        ],
+        [
+          33,
+          "theorem omegaHistoryChartSkew_reverse {b : TreeN}"
+        ]
+      ],
+      "status": "kernelgeprueft",
+      "threads": []
+    },
+    {
+      "module": "Rootless_Global.G149OmegaHaarHistoricalChart",
+      "source": "Interfaces/LocalGlobalBridge/Rootless_Global/G149OmegaHaarHistoricalChart.lean",
+      "anchors": [
+        [
+          39,
+          "theorem omegaHaarHistoricalSkew_agrees {b : TreeN}"
+        ],
+        [
+          65,
+          "theorem omegaHaarHistoricalSkew_reverse {b : TreeN}"
+        ]
+      ],
+      "status": "kernelgeprueft",
+      "threads": [
+        "T15",
+        "T35",
+        "T39"
+      ]
+    },
+    {
+      "module": "Rootless_Global.G154HistoryHaarProgress",
+      "source": "Interfaces/LocalGlobalBridge/Rootless_Global/G154HistoryHaarProgress.lean",
+      "anchors": [
+        [
+          33,
+          "theorem omegaHistoryChartSkew_cut_witness {b : TreeN}"
+        ],
+        [
+          46,
+          "theorem omegaHistoryChartSkew_cut_witness_reverse {b : TreeN}"
+        ],
+        [
+          56,
+          "theorem omegaHistoryChartSkew_cut_witness_finiteGradient {b : TreeN}"
+        ],
+        [
+          69,
+          "theorem omegaHistoryChartSkew_globalResponses_witness {b : TreeN}"
+        ]
+      ],
+      "status": "kernelgeprueft",
+      "threads": [
+        "T35"
+      ]
+    },
+    {
+      "module": "Rootless_Global.G165HistoryHaarFiniteCoverBridge",
+      "source": "Interfaces/LocalGlobalBridge/Rootless_Global/G165HistoryHaarFiniteCoverBridge.lean",
+      "anchors": [
+        [
+          14,
+          "theorem omegaHistorySkew_globalResponses_have_haar_covers {b : TreeN}"
+        ]
+      ],
+      "status": "kernelgeprueft",
+      "threads": [
+        "T35"
+      ]
+    },
+    {
+      "module": "Rootless_Global.G187SolverCompletionBridge",
+      "source": "Interfaces/LocalGlobalBridge/Rootless_Global/G187SolverCompletionBridge.lean",
+      "anchors": [
+        [
+          154,
+          "theorem omegaNestedCofinalTerminals_coverFinite"
+        ]
+      ],
+      "status": "kernelgeprueft",
+      "threads": []
+    },
+    {
+      "module": "Rootless_Global.G201CofinalTraceCompletion",
+      "source": "Interfaces/LocalGlobalBridge/Rootless_Global/G201CofinalTraceCompletion.lean",
+      "anchors": [
+        [
+          8,
+          "theorem omegaSolvedTerminalTrackedLimit_cofinalTrace"
+        ],
+        [
+          80,
+          "theorem omegaSolvedTerminalTrackedLimit_cofinalRealEnergy"
+        ],
+        [
+          103,
+          "theorem omegaSolvedTerminalTrackedLimit_cofinal_eq_data"
+        ],
+        [
+          125,
+          "theorem omegaSolvedTerminalTrackedLimit_cofinal_independent"
+        ],
+        [
+          147,
+          "theorem omegaSolvedTerminalTrackedLimit_cofinalRationalEnergy"
+        ]
+      ],
+      "status": "kernelgeprueft",
+      "threads": [
+        "T26"
+      ]
+    },
+    {
+      "module": "Rootless_Global.G204HistoryDtNOrderObstruction",
+      "source": "Interfaces/LocalGlobalBridge/Rootless_Global/G204HistoryDtNOrderObstruction.lean",
+      "anchors": [
+        [
+          39,
+          "theorem omegaActiveHistory_currentValue_order"
+        ],
+        [
+          54,
+          "theorem omegaActiveHistory_DtN_order"
+        ],
+        [
+          64,
+          "theorem omegaActiveHistory_not_DtN_histJ_factor"
+        ],
+        [
+          82,
+          "theorem omegaActiveHistory_not_response_energy_DtN_histJ_factor"
+        ]
+      ],
+      "status": "kernelgeprueft",
+      "threads": [
+        "T35",
+        "T58",
+        "T61"
+      ]
+    },
+    {
+      "module": "Rootless_Global.G207FiniteTerminalNoncofinal",
+      "source": "Interfaces/LocalGlobalBridge/Rootless_Global/G207FiniteTerminalNoncofinal.lean",
+      "anchors": [
+        [
+          28,
+          "theorem omegaTwoVertexTerminalFamily_not_cofinal"
+        ],
+        [
+          41,
+          "theorem omegaDelayedTerminals_not_cofinal"
+        ]
+      ],
+      "status": "kernelgeprueft",
+      "threads": [
+        "T26"
+      ]
+    },
+    {
+      "module": "Rootless_Global.G209CofinalExactEnergy",
+      "source": "Interfaces/LocalGlobalBridge/Rootless_Global/G209CofinalExactEnergy.lean",
+      "anchors": [
+        [
+          8,
+          "theorem omegaSolvedCofinal_energy_limit_exact"
+        ],
+        [
+          56,
+          "theorem omegaSolvedCofinal_energy_limits_independent"
+        ]
+      ],
+      "status": "kernelgeprueft",
+      "threads": [
+        "T26"
+      ]
+    },
+    {
+      "module": "Rootless_Global.G210EnergyUpperCertificates",
+      "source": "Interfaces/LocalGlobalBridge/Rootless_Global/G210EnergyUpperCertificates.lean",
+      "anchors": [
+        [
+          129,
+          "theorem omegaSolvedTerminalUpperFuelLimit_cofinalTrace"
+        ]
+      ],
+      "status": "kernelgeprueft",
+      "threads": [
+        "T26"
+      ]
+    },
+    {
+      "module": "Rootless_Global.G211CofinalEnergyError",
+      "source": "Interfaces/LocalGlobalBridge/Rootless_Global/G211CofinalEnergyError.lean",
+      "anchors": [
+        [
+          9,
+          "def OmegaCofinalEnergyError"
+        ]
+      ],
+      "status": "kernelgeprueft",
+      "threads": []
+    },
+    {
+      "module": "Rootless_Global.G214FiniteGradientCofinalCertificates",
+      "source": "Interfaces/LocalGlobalBridge/Rootless_Global/G214FiniteGradientCofinalCertificates.lean",
+      "anchors": [
+        [
+          9,
+          "theorem omegaFiniteGradient_cofinal_both_moduli"
+        ],
+        [
+          42,
+          "theorem omegaFiniteGradient_cofinal_error_exists"
+        ]
+      ],
+      "status": "kernelgeprueft",
+      "threads": [
+        "T26"
+      ]
+    },
+    {
+      "module": "Rootless_Global.G221CofinalFirstHitInterface",
+      "source": "Interfaces/LocalGlobalBridge/Rootless_Global/G221CofinalFirstHitInterface.lean",
+      "anchors": [
+        [
+          12,
+          "theorem omegaCofinalResponse_eventually_dominates_edge"
+        ],
+        [
+          51,
+          "structure OmegaCofinalFirstHitEncoding"
+        ],
+        [
+          66,
+          "theorem omegaCofinalModuli_imply_LPO_of_firstHitEncoding"
+        ]
+      ],
+      "status": "kernelgeprueft",
+      "threads": []
+    },
+    {
+      "module": "Rootless_Global.G222CofinalFirstHitEncoding",
+      "source": "Interfaces/LocalGlobalBridge/Rootless_Global/G222CofinalFirstHitEncoding.lean",
+      "anchors": [
+        [
+          217,
+          "def omegaCofinalFirstHitEncoding"
+        ],
+        [
+          236,
+          "theorem omegaCofinalModuli_imply_LPO"
+        ]
+      ],
+      "status": "kernelgeprueft",
+      "threads": []
+    },
+    {
+      "module": "Rootless_Global.G223ExplicitCofinalSchedule",
+      "source": "Interfaces/LocalGlobalBridge/Rootless_Global/G223ExplicitCofinalSchedule.lean",
+      "anchors": [
+        [
+          135,
+          "def omegaCofinalSchedule (anchor : OmegaNode TreeN.zero) :"
+        ],
+        [
+          140,
+          "theorem omegaCofinalSchedule_anchor (anchor : OmegaNode TreeN.zero) :"
+        ],
+        [
+          145,
+          "theorem omegaCofinalSchedule_stage (anchor : OmegaNode TreeN.zero)"
+        ],
+        [
+          151,
+          "theorem omegaCofinalSchedule_nested (anchor : OmegaNode TreeN.zero) :"
+        ],
+        [
+          169,
+          "theorem omegaCofinalSchedule_cofinal (anchor : OmegaNode TreeN.zero)"
+        ],
+        [
+          179,
+          "theorem omegaExplicitCofinalModuli_imply_LPO"
+        ]
+      ],
+      "status": "kernelgeprueft",
+      "threads": [
+        "T26"
+      ]
+    },
+    {
+      "module": "Rootless_Global.G229ExplicitCofinalEnergyProbes",
+      "source": "Interfaces/LocalGlobalBridge/Rootless_Global/G229ExplicitCofinalEnergyProbes.lean",
+      "anchors": [
+        [
+          11,
+          "theorem omegaExplicitCofinalResponse_eventually_dominates_edge"
+        ],
+        [
+          28,
+          "theorem omegaExplicitCofinalModuli_refuted_of_not_LPO"
+        ]
+      ],
+      "status": "kernelgeprueft",
+      "threads": [
+        "T26"
+      ]
+    },
+    {
+      "module": "Rootless_Global.G251TwoContextProjectionAlgebra",
+      "source": "GlobalOmega/FreeResponse/Rootless_Global/G251TwoContextProjectionAlgebra.lean",
+      "anchors": [
+        [
+          44,
+          "def omegaTwoContextCommutator (x : QStar × QStar) : QStar × QStar :="
+        ],
+        [
+          50,
+          "theorem omegaTwoContextCommutator_formula (x : QStar × QStar) :"
+        ]
+      ],
+      "status": "kernelgeprueft",
+      "threads": []
+    },
+    {
+      "module": "Rootless_Global.G252ObservationHistoryInformationLoss",
+      "source": "GlobalOmega/FreeResponse/Rootless_Global/G252ObservationHistoryInformationLoss.lean",
+      "anchors": [
+        [
+          25,
+          "theorem omegaTwoContext_history_order_witness :"
+        ]
+      ],
+      "status": "kernelgeprueft",
+      "threads": [
+        "T61"
+      ]
+    },
+    {
+      "module": "Rootless_Global.G433CofinalHaarEnergyOrthogonality",
+      "source": "Interfaces/LocalGlobalBridge/Rootless_Global/G433CofinalHaarEnergyOrthogonality.lean",
+      "anchors": [
+        [
+          9,
+          "def OmegaCofinalCrossZero (U V : OmegaNode TreeN.zero → QStar) : Prop :="
+        ],
+        [
+          13,
+          "theorem omegaShiftedHaarMode_nested_cofinal_cross_zero (b : TreeN) (root : OmegaNode TreeN.zero)"
+        ],
+        [
+          46,
+          "theorem omegaShiftedHaarMode_disjoint_cofinal_cross_zero (b : TreeN) (root v : OmegaNode TreeN.zero)"
+        ],
+        [
+          54,
+          "theorem omegaCofinalCrossZero_symm (U V : OmegaNode TreeN.zero → QStar)"
+        ],
+        [
+          80,
+          "theorem omegaCofinalCrossZero_energy_exact (U V : OmegaNode TreeN.zero → QStar) (E M : QStar)"
+        ]
+      ],
+      "status": "kernelgeprueft",
+      "threads": []
+    },
+    {
+      "module": "Rootless_Global.G438FiniteHaarFamilies",
+      "source": "Interfaces/LocalGlobalBridge/Rootless_Global/G438FiniteHaarFamilies.lean",
+      "anchors": [
+        [
+          13,
+          "def OmegaFamilyJointCofinal {α : Type} (U : α → OmegaNode TreeN.zero → QStar) (L : List α) : Prop :="
+        ],
+        [
+          36,
+          "theorem omegaFamilyJointCofinal_energy_exact {α : Type} (U : α → OmegaNode TreeN.zero → QStar)"
+        ],
+        [
+          146,
+          "theorem omegaHaarFamily_joint_cofinal {α : Type} (b : TreeN) (root : OmegaNode TreeN.zero)"
+        ]
+      ],
+      "status": "kernelgeprueft",
+      "threads": [
+        "T30"
+      ]
+    },
+    {
+      "module": "Rootless_Global.G448HarmonicLiftDirichlet",
+      "source": "Interfaces/LocalGlobalBridge/Rootless_Global/G448HarmonicLiftDirichlet.lean",
+      "anchors": [
+        [
+          11,
+          "theorem omegaFiniteSelectedVariation_cofinal_cross_zero (root : OmegaNode TreeN.zero)"
+        ]
+      ],
+      "status": "kernelgeprueft",
+      "threads": []
+    },
+    {
+      "module": "Rootless_Global.G527HaarDirectedUnion",
+      "source": "Interfaces/LocalGlobalBridge/Rootless_Global/G527HaarDirectedUnion.lean",
+      "anchors": [
+        [
+          14,
+          "def OmegaHaarDirectedUnion (root : OmegaNode TreeN.zero) : Type := Quotient (omegaHaarStageSetoid root)"
+        ],
+        [
+          16,
+          "def omegaHaarDirectedUnion_include (root : OmegaNode TreeN.zero) (b : TreeN) (x : OmegaHaarBalancedStage b) :"
+        ],
+        [
+          19,
+          "def omegaHaarDirectedUnion_potential (root : OmegaNode TreeN.zero) : OmegaHaarDirectedUnion root →"
+        ],
+        [
+          23,
+          "theorem omegaHaarDirectedUnion_potential_injective (root : OmegaNode TreeN.zero) :"
+        ],
+        [
+          34,
+          "theorem omegaHaarDirectedUnion_include_compatible (root : OmegaNode TreeN.zero) (b d : TreeN)"
+        ],
+        [
+          41,
+          "theorem omegaHaarDirectedUnion_include_injective (root : OmegaNode TreeN.zero) (b : TreeN) :"
+        ],
+        [
+          47,
+          "theorem omegaHaarDirectedUnion_range (root : OmegaNode TreeN.zero) (U : OmegaNode TreeN.zero → TreeR QStar) :"
+        ],
+        [
+          59,
+          "def omegaHaarDirectedUnion_descend (root : OmegaNode TreeN.zero) {A : Type}"
+        ],
+        [
+          68,
+          "theorem omegaHaarDirectedUnion_descend_include (root : OmegaNode TreeN.zero) {A : Type}"
+        ],
+        [
+          74,
+          "theorem omegaHaarDirectedUnion_descend_unique (root : OmegaNode TreeN.zero) {A : Type}"
+        ]
+      ],
+      "status": "kernelgeprueft",
+      "threads": [
+        "T33"
+      ]
+    },
+    {
+      "module": "Rootless_Global.G528HaarDirectedEnergy",
+      "source": "Interfaces/LocalGlobalBridge/Rootless_Global/G528HaarDirectedEnergy.lean",
+      "anchors": [
+        [
+          30,
+          "def omegaHaarDirectedUnion_energy (root : OmegaNode TreeN.zero) : OmegaHaarDirectedUnion root → TreeR QStar :="
+        ],
+        [
+          33,
+          "theorem omegaHaarDirectedUnion_energy_include (root : OmegaNode TreeN.zero) (b : TreeN) (x : OmegaHaarBalancedStage b) :"
+        ],
+        [
+          36,
+          "theorem omegaHaarDirectedUnion_energy_exact (root : OmegaNode TreeN.zero) (a : OmegaHaarDirectedUnion root) :"
+        ]
+      ],
+      "status": "kernelgeprueft",
+      "threads": []
+    },
+    {
+      "module": "Rootless_Global.G530HaarUnionSupportObstruction",
+      "source": "Interfaces/LocalGlobalBridge/Rootless_Global/G530HaarUnionSupportObstruction.lean",
+      "anchors": [
+        [
+          35,
+          "theorem omegaHaarDirectedUnion_incoming_zero (root : OmegaNode TreeN.zero) (a : OmegaHaarDirectedUnion root) :"
+        ],
+        [
+          40,
+          "theorem omegaHaarDirectedUnion_outsideCone_zero (root : OmegaNode TreeN.zero) (a : OmegaHaarDirectedUnion root)"
+        ]
+      ],
+      "status": "kernelgeprueft",
+      "threads": [
+        "T28",
+        "T33"
+      ]
+    },
+    {
+      "module": "Rootless_Global.G535HaarConeClosureCharacterization",
+      "source": "Interfaces/LocalGlobalBridge/Rootless_Global/G535HaarConeClosureCharacterization.lean",
+      "anchors": [
+        [
+          49,
+          "theorem omegaHaarDirectedUnion_coneTailTight (root : OmegaNode TreeN.zero) (a : OmegaHaarDirectedUnion root) :"
+        ]
+      ],
+      "status": "kernelgeprueft",
+      "threads": [
+        "T33"
+      ]
+    },
+    {
+      "module": "Rootless_Global.G539HaarGlobalDirectedUnion",
+      "source": "Interfaces/LocalGlobalBridge/Rootless_Global/G539HaarGlobalDirectedUnion.lean",
+      "anchors": [
+        [
+          35,
+          "def OmegaHaarGlobalDirectedUnion : Type := Quotient omegaHaarGlobalStageSetoid"
+        ]
+      ],
+      "status": "kernelgeprueft",
+      "threads": [
+        "T33"
+      ]
+    },
+    {
+      "module": "Rootless_Global.G542HaarGlobalNamedEnergyLimit",
+      "source": "Interfaces/LocalGlobalBridge/Rootless_Global/G542HaarGlobalNamedEnergyLimit.lean",
+      "anchors": [
+        [
+          67,
+          "def omegaHaarNamedEnergyApproxData (p : OmegaNode TreeN.zero) (A : OmegaHaarNamedEnergyCauchy p) :"
+        ]
+      ],
+      "status": "kernelgeprueft",
+      "threads": [
+        "T33"
+      ]
+    },
+    {
+      "module": "Rootless_Global.G558HaarCompletionCommutator",
+      "source": "Interfaces/LocalGlobalBridge/Rootless_Global/G558HaarCompletionCommutator.lean",
+      "anchors": [
+        [
+          10,
+          "def omegaHaarCompletion_commutator (p : OmegaNode TreeN.zero) (a d : OmegaHaarAnchorIndex)"
+        ],
+        [
+          35,
+          "theorem omegaHaarCompletion_commutator_nested_zero (p : OmegaNode TreeN.zero) (a d : OmegaHaarAnchorIndex)"
+        ],
+        [
+          42,
+          "theorem omegaHaarCompletion_commutator_nonzero_of_edge (p : OmegaNode TreeN.zero) (a d : OmegaHaarAnchorIndex)"
+        ]
+      ],
+      "status": "kernelgeprueft",
+      "threads": [
+        "T34"
+      ]
+    },
+    {
+      "module": "Rootless_Global.G559HaarCommutatorSkew",
+      "source": "Interfaces/LocalGlobalBridge/Rootless_Global/G559HaarCommutatorSkew.lean",
+      "anchors": [
+        [
+          53,
+          "theorem omegaHaarCompletion_commutator_skew (p : OmegaNode TreeN.zero) (a d : OmegaHaarAnchorIndex)"
+        ],
+        [
+          63,
+          "theorem omegaHaarCompletion_commutator_diagonal_zero (p : OmegaNode TreeN.zero) (a d : OmegaHaarAnchorIndex)"
+        ],
+        [
+          70,
+          "theorem omegaHaarCompletion_commutator_square_energy (p : OmegaNode TreeN.zero) (a d : OmegaHaarAnchorIndex)"
+        ],
+        [
+          77,
+          "theorem omegaHaarCompletion_commutator_square_zero_iff (p : OmegaNode TreeN.zero) (a d : OmegaHaarAnchorIndex)"
+        ]
+      ],
+      "status": "kernelgeprueft",
+      "threads": [
+        "T34"
+      ]
+    },
+    {
+      "module": "Rootless_Global.G562HaarConcreteNoncommutativity",
+      "source": "Interfaces/LocalGlobalBridge/Rootless_Global/G562HaarConcreteNoncommutativity.lean",
+      "anchors": [
+        [
+          10,
+          "def omegaHaarTernaryCommutatorWitness (o : OmegaNode TreeN.zero) : OmegaHaarNamedEnergyCompletion o :="
+        ],
+        [
+          18,
+          "theorem omegaHaarTernaryCommutatorWitness_potential (o : OmegaNode TreeN.zero) :"
+        ],
+        [
+          26,
+          "theorem omegaHaarTernaryCommutatorWitness_fixed (o : OmegaNode TreeN.zero) :"
+        ],
+        [
+          31,
+          "theorem omegaHaarTernaryCommutatorWitness_binaryStage (o : OmegaNode TreeN.zero) :"
+        ],
+        [
+          92,
+          "theorem omegaHaarTernaryCommutatorWitness_binaryDrop (o : OmegaNode TreeN.zero) :"
+        ],
+        [
+          98,
+          "theorem omegaHaarCompletion_binaryTernary_commutator_nonzero (o : OmegaNode TreeN.zero) :"
+        ]
+      ],
+      "status": "kernelgeprueft",
+      "threads": [
+        "T11",
+        "T34"
+      ]
+    },
+    {
+      "module": "Rootless_Global.G564HaarReversibleResponseStep",
+      "source": "Interfaces/LocalGlobalBridge/Rootless_Global/G564HaarReversibleResponseStep.lean",
+      "anchors": [
+        [
+          110,
+          "theorem omegaHaarCompletion_responseStep_ne_self_of_commutator (p : OmegaNode TreeN.zero) (a d : OmegaHaarAnchorIndex)"
+        ]
+      ],
+      "status": "kernelgeprueft",
+      "threads": [
+        "T35"
+      ]
+    },
+    {
+      "module": "Rootless_Global.G566HaarCommutatorEnergyBound",
+      "source": "Interfaces/LocalGlobalBridge/Rootless_Global/G566HaarCommutatorEnergyBound.lean",
+      "anchors": [
+        [
+          52,
+          "theorem omegaHaarCompletion_commutator_scaled_energy_le (p : OmegaNode TreeN.zero) (a d : OmegaHaarAnchorIndex)"
+        ]
+      ],
+      "status": "kernelgeprueft",
+      "threads": [
+        "T34"
+      ]
+    },
+    {
+      "module": "Rootless_Global.G567HaarSkewOperatorBracket",
+      "source": "Interfaces/LocalGlobalBridge/Rootless_Global/G567HaarSkewOperatorBracket.lean",
+      "anchors": [
+        [
+          10,
+          "def OmegaHaarSkewOperator (p : OmegaNode TreeN.zero)"
+        ],
+        [
+          19,
+          "theorem omegaHaarSkewOperator_pair_right (p : OmegaNode TreeN.zero)"
+        ],
+        [
+          25,
+          "theorem omegaHaarSkewOperator_add (p : OmegaNode TreeN.zero)"
+        ],
+        [
+          35,
+          "theorem omegaHaarSkewOperator_difference (p : OmegaNode TreeN.zero)"
+        ],
+        [
+          45,
+          "theorem omegaHaarSkewOperator_scale (p : OmegaNode TreeN.zero)"
+        ],
+        [
+          55,
+          "theorem omegaHaarSkewOperator_commutator (p : OmegaNode TreeN.zero) (a d : OmegaHaarAnchorIndex) :"
+        ],
+        [
+          59,
+          "theorem omegaHaarSkewOperator_bracket (p : OmegaNode TreeN.zero)"
+        ]
+      ],
+      "status": "kernelgeprueft",
+      "threads": []
+    },
+    {
+      "module": "Rootless_Global.G568HaarResponseCovariance",
+      "source": "Interfaces/LocalGlobalBridge/Rootless_Global/G568HaarResponseCovariance.lean",
+      "anchors": [
+        [
+          64,
+          "theorem omegaHaarCompletion_commutator_disjoint_zero (p : OmegaNode TreeN.zero) (a d : OmegaHaarAnchorIndex)"
+        ]
+      ],
+      "status": "kernelgeprueft",
+      "threads": [
+        "T11",
+        "T34"
+      ]
+    },
+    {
+      "module": "Rootless_Global.G570HaarAngleEigenplane",
+      "source": "Interfaces/LocalGlobalBridge/Rootless_Global/G570HaarAngleEigenplane.lean",
+      "anchors": [
+        [
+          61,
+          "theorem omegaHaarAngleMode_commutator (p : OmegaNode TreeN.zero) (a d : OmegaHaarAnchorIndex)"
+        ],
+        [
+          71,
+          "theorem omegaHaarAngleTransverse_commutator (p : OmegaNode TreeN.zero) (a d : OmegaHaarAnchorIndex)"
+        ],
+        [
+          83,
+          "theorem omegaHaarAngleMode_commutator_square (p : OmegaNode TreeN.zero) (a d : OmegaHaarAnchorIndex)"
+        ]
+      ],
+      "status": "kernelgeprueft",
+      "threads": [
+        "T37"
+      ]
+    },
+    {
+      "module": "Rootless_Global.G571HaarComplexSpectralFiber",
+      "source": "Interfaces/LocalGlobalBridge/Rootless_Global/G571HaarComplexSpectralFiber.lean",
+      "anchors": [
+        [
+          14,
+          "theorem omegaHaarSpectralComplex_skew (p : OmegaNode TreeN.zero) (a d : OmegaHaarAnchorIndex)"
+        ]
+      ],
+      "status": "kernelgeprueft",
+      "threads": [
+        "T37",
+        "T39"
+      ]
+    },
+    {
+      "module": "Rootless_Global.G573HaarAngleSpectralDefect",
+      "source": "Interfaces/LocalGlobalBridge/Rootless_Global/G573HaarAngleSpectralDefect.lean",
+      "anchors": [
+        [
+          11,
+          "theorem omegaHaarAngle_commutator_square_fixed (p : OmegaNode TreeN.zero) (a d : OmegaHaarAnchorIndex)"
+        ]
+      ],
+      "status": "kernelgeprueft",
+      "threads": [
+        "T37"
+      ]
+    },
+    {
+      "module": "Rootless_Global.G577HistoricalMixedReflection",
+      "source": "Interfaces/LocalGlobalBridge/Rootless_Global/G577HistoricalMixedReflection.lean",
+      "anchors": [
+        [
+          61,
+          "theorem r160_wedge_birth_shift_cert :"
+        ]
+      ],
+      "status": "kernelgeprueft",
+      "threads": [
+        "T39"
+      ]
+    },
+    {
+      "module": "Rootless_Global.G581HaarReflectionTwistedPair",
+      "source": "Interfaces/LocalGlobalBridge/Rootless_Global/G581HaarReflectionTwistedPair.lean",
+      "anchors": [
+        [
+          68,
+          "theorem r161TwistedPair_commutator_selfAdjoint (p : OmegaNode TreeN.zero) (a d : OmegaHaarAnchorIndex)"
+        ],
+        [
+          76,
+          "theorem r161Mixed_twistedSkew (p : OmegaNode TreeN.zero) (a d : OmegaHaarAnchorIndex)"
+        ],
+        [
+          87,
+          "theorem r161Reflection_commutator_conj (p : OmegaNode TreeN.zero) (a d : OmegaHaarAnchorIndex)"
+        ],
+        [
+          102,
+          "theorem r161Commutator_neg (p : OmegaNode TreeN.zero) (a d : OmegaHaarAnchorIndex)"
+        ]
+      ],
+      "status": "kernelgeprueft",
+      "threads": [
+        "T42",
+        "T58"
+      ]
+    },
+    {
+      "module": "Rootless_Global.G583HaarProjectorDefectAlgebra",
+      "source": "Interfaces/LocalGlobalBridge/Rootless_Global/G583HaarProjectorDefectAlgebra.lean",
+      "anchors": [
+        [
+          129,
+          "theorem omegaHaarProjector_commutator_square_factor (p : OmegaNode TreeN.zero) (a d : OmegaHaarAnchorIndex)"
+        ]
+      ],
+      "status": "kernelgeprueft",
+      "threads": [
+        "T39"
+      ]
+    },
+    {
+      "module": "Rootless_Global.G584TwistedSkewLieClosure",
+      "source": "Interfaces/LocalGlobalBridge/Rootless_Global/G584TwistedSkewLieClosure.lean",
+      "anchors": [
+        [
+          55,
+          "def R162TwistedSkew (p : OmegaNode TreeN.zero) (a : OmegaHaarAnchorIndex)"
+        ],
+        [
+          59,
+          "theorem r162TwistedSkew_pair_right (p : OmegaNode TreeN.zero) (a : OmegaHaarAnchorIndex)"
+        ],
+        [
+          65,
+          "theorem r162TwistedSkew_additive (p : OmegaNode TreeN.zero) (a : OmegaHaarAnchorIndex)"
+        ],
+        [
+          75,
+          "theorem r162TwistedSkew_scale (p : OmegaNode TreeN.zero) (a : OmegaHaarAnchorIndex)"
+        ],
+        [
+          85,
+          "theorem r162TwistedSkew_difference (p : OmegaNode TreeN.zero) (a : OmegaHaarAnchorIndex)"
+        ],
+        [
+          95,
+          "theorem r162TwistedSkew_bracket (p : OmegaNode TreeN.zero) (a : OmegaHaarAnchorIndex)"
+        ],
+        [
+          105,
+          "theorem r162TwistedSkew_linearCombination (p : OmegaNode TreeN.zero) (a : OmegaHaarAnchorIndex)"
+        ],
+        [
+          150,
+          "theorem r162TwistedSkew_mixed (p : OmegaNode TreeN.zero) (a d : OmegaHaarAnchorIndex) :"
+        ],
+        [
+          153,
+          "theorem r162TwistedSkew_mixed_bracket (p : OmegaNode TreeN.zero) (a d e : OmegaHaarAnchorIndex) :"
+        ]
+      ],
+      "status": "kernelgeprueft",
+      "threads": [
+        "T42"
+      ]
+    },
+    {
+      "module": "Rootless_Global.G598HaarHalfAnglePlane",
+      "source": "Interfaces/LocalGlobalBridge/Rootless_Global/G598HaarHalfAnglePlane.lean",
+      "anchors": [
+        [
+          46,
+          "theorem r165ProjectorComplex_skew (p : OmegaNode TreeN.zero) (P Q : R165Endo p)"
+        ]
+      ],
+      "status": "kernelgeprueft",
+      "threads": [
+        "T39"
+      ]
+    },
+    {
+      "module": "Rootless_Global.G645HaarSimpleRotationBivectors",
+      "source": "Interfaces/LocalGlobalBridge/Rootless_Global/G645HaarSimpleRotationBivectors.lean",
+      "anchors": [
+        [
+          20,
+          "theorem r175SimpleSkew_cert :"
+        ],
+        [
+          23,
+          "theorem r175SimpleAction_skew (p : OmegaNode TreeN.zero) (A B : R174Vector p) :"
+        ],
+        [
+          98,
+          "theorem r175BivAction_skew (p : OmegaNode TreeN.zero) (F : R175Frame p) (B : Cliff.Biv R175Scalar) :"
+        ]
+      ],
+      "status": "kernelgeprueft",
+      "threads": [
+        "T41"
+      ]
+    },
+    {
+      "module": "Rootless_Global.G646HaarBivectorLieGeneration",
+      "source": "Interfaces/LocalGlobalBridge/Rootless_Global/G646HaarBivectorLieGeneration.lean",
+      "anchors": [
+        [
+          70,
+          "theorem r175ComplexCommutator_cert : Cliff.checkB (r175PEBracket (Cliff.addB r175PEE12 r175PEE34) (r175PESecond (vv i0) (vv i1) (vv i2) (vv i3))) (Cliff.smulB ((vv i1)+(vv i2)) (Cliff.addB r175PEE13 (Cliff.negB r175PEE24)))=true := by decide +kernel"
+        ],
+        [
+          71,
+          "theorem r175ComplexCommutator (a b c d : R175Scalar) : r175Bracket (Cliff.addB r175E12 r175E34) (r175Second a b c d) = Cliff.smulB (b+c) (Cliff.addB r175E13 (Cliff.negB r175E24)) :="
+        ]
+      ],
+      "status": "kernelgeprueft",
+      "threads": [
+        "T41"
+      ]
+    },
+    {
+      "module": "Rootless_Global.G654HaarTwistedSkewComparison",
+      "source": "Interfaces/LocalGlobalBridge/Rootless_Global/G654HaarTwistedSkewComparison.lean",
+      "anchors": [
+        [
+          13,
+          "def r176TwistedSkew (p : OmegaNode TreeN.zero) (S F : R165Endo p) : Prop :="
+        ],
+        [
+          16,
+          "theorem r176TwistedSkew_iff_commute (p : OmegaNode TreeN.zero) (S F : R165Endo p)"
+        ],
+        [
+          79,
+          "theorem r176TwistedSimple_not_skew (p : OmegaNode TreeN.zero) (P : R165Endo p)"
+        ]
+      ],
+      "status": "kernelgeprueft",
+      "threads": [
+        "T42"
+      ]
+    },
+    {
+      "module": "Rootless_Global.G659HaarTwistedLieBridge",
+      "source": "Interfaces/LocalGlobalBridge/Rootless_Global/G659HaarTwistedLieBridge.lean",
+      "anchors": [
+        [
+          41,
+          "theorem r177Twist_skew_iff (p : OmegaNode TreeN.zero) (S L : R165Endo p)"
+        ],
+        [
+          55,
+          "theorem r177MarkedTwist_skew_iff (p v : OmegaNode TreeN.zero) (cs : List TreeN)"
+        ],
+        [
+          129,
+          "theorem r177MarkedTwist_simple_skew (p v : OmegaNode TreeN.zero) (cs : List TreeN) (hc : NodupL cs)"
+        ]
+      ],
+      "status": "kernelgeprueft",
+      "threads": [
+        "T42"
+      ]
+    },
+    {
+      "module": "Rootless_Global.G675HaarMixtureDilationAndSymmetry",
+      "source": "Interfaces/LocalGlobalBridge/Rootless_Global/G675HaarMixtureDilationAndSymmetry.lean",
+      "anchors": [
+        [
+          48,
+          "theorem r179Mix_common_skew (p : OmegaNode TreeN.zero) (t : R175Scalar) (P Q L : R165Endo p)"
+        ]
+      ],
+      "status": "kernelgeprueft",
+      "threads": [
+        "T43"
+      ]
+    },
+    {
+      "module": "Rootless_Global.G676HaarResponseFormPencil",
+      "source": "Interfaces/LocalGlobalBridge/Rootless_Global/G676HaarResponseFormPencil.lean",
+      "anchors": [
+        [
+          31,
+          "theorem r179Pencil_common_skew (p : OmegaNode TreeN.zero) (P Q R L : R165Endo p)"
+        ]
+      ],
+      "status": "kernelgeprueft",
+      "threads": [
+        "T43"
+      ]
+    },
+    {
+      "module": "Rootless_Global.G678HaarDegenerateFormLie",
+      "source": "Interfaces/LocalGlobalBridge/Rootless_Global/G678HaarDegenerateFormLie.lean",
+      "anchors": [
+        [
+          35,
+          "theorem r180TwistedSkew_bracket (p : OmegaNode TreeN.zero) (T L M : R165Endo p)"
+        ]
+      ],
+      "status": "kernelgeprueft",
+      "threads": [
+        "T43"
+      ]
+    },
+    {
+      "module": "Rootless_Global.G679HaarCommonPencilSymmetry",
+      "source": "Interfaces/LocalGlobalBridge/Rootless_Global/G679HaarCommonPencilSymmetry.lean",
+      "anchors": [
+        [
+          10,
+          "theorem r180Skew_diagonal_zero (p : OmegaNode TreeN.zero) (L : R165Endo p)"
+        ],
+        [
+          24,
+          "theorem r180Skew_line_zero (p : OmegaNode TreeN.zero) (L : R165Endo p)"
+        ],
+        [
+          32,
+          "theorem r180Skew_frame (p : OmegaNode TreeN.zero) (L : R165Endo p) (hL : OmegaHaarSkewOperator p L)"
+        ],
+        [
+          37,
+          "theorem r180Skew_fourMode (p : OmegaNode TreeN.zero) (L : R165Endo p) (hL : OmegaHaarSkewOperator p L)"
+        ],
+        [
+          43,
+          "theorem r180Skew_zero (p : OmegaNode TreeN.zero) (L : R165Endo p) (hL : OmegaHaarSkewOperator p L) :"
+        ],
+        [
+          55,
+          "theorem r180Common_skew_modes (p : OmegaNode TreeN.zero) (P Q R L : R165Endo p)"
+        ],
+        [
+          124,
+          "theorem r180Marked_common_skew_zero (p v : OmegaNode TreeN.zero) (c d : TreeN) (cs ds es : List TreeN)"
+        ]
+      ],
+      "status": "kernelgeprueft",
+      "threads": [
+        "T43"
+      ]
+    },
+    {
+      "module": "Rootless_Global.G688HaarHistoricalAdjoint",
+      "source": "Interfaces/LocalGlobalBridge/Rootless_Global/G688HaarHistoricalAdjoint.lean",
+      "anchors": [
+        [
+          12,
+          "def r181ResponseHistory : List OmegaHaarAnchorIndex → R181ResponseExpr"
+        ],
+        [
+          16,
+          "def r181HistorySupport (H K : List OmegaHaarAnchorIndex) : Prop :="
+        ],
+        [
+          19,
+          "theorem r181HistorySupport_swap (a b : OmegaHaarAnchorIndex) :"
+        ],
+        [
+          38,
+          "theorem r181History_two_adjoint (p : OmegaNode TreeN.zero) (a b : OmegaHaarAnchorIndex)"
+        ],
+        [
+          46,
+          "theorem r181History_sameSupport_distinct (p : OmegaNode TreeN.zero) :"
+        ],
+        [
+          56,
+          "theorem r181History_not_support_factor (p : OmegaNode TreeN.zero) :"
+        ],
+        [
+          65,
+          "theorem r181History_Zorn_not_terminalFactor {i j : Child four} (hij : i ≠ j)"
+        ]
+      ],
+      "status": "kernelgeprueft",
+      "threads": [
+        "T18",
+        "T61"
+      ]
+    },
+    {
+      "module": "Rootless_Global.G707HaarDirectedResponseConvergence",
+      "source": "Interfaces/LocalGlobalBridge/Rootless_Global/G707HaarDirectedResponseConvergence.lean",
+      "anchors": [
+        [
+          49,
+          "theorem r185Directed_response_energy (p : OmegaNode TreeN.zero) (U : OmegaHaarNamedEnergyCompletion p) (k : TreeN) :"
+        ],
+        [
+          65,
+          "theorem r185Directed_response_pair (p : OmegaNode TreeN.zero) (U : OmegaHaarNamedEnergyCompletion p) (k : TreeN) :"
+        ]
+      ],
+      "status": "kernelgeprueft",
+      "threads": [
+        "T33"
+      ]
+    },
+    {
+      "module": "Rootless_Global.G716HaarResponseHistories",
+      "source": "Interfaces/LocalGlobalBridge/Rootless_Global/G716HaarResponseHistories.lean",
+      "anchors": [
+        [
+          23,
+          "def r186HistoryExpr : List (OmegaHaarAnchorIndex × OmegaHaarAnchorIndex) → R181ResponseExpr"
+        ],
+        [
+          27,
+          "def r186HistoryAllowed (R : R185Region) (L : List (OmegaHaarAnchorIndex × OmegaHaarAnchorIndex)) : Prop :="
+        ],
+        [
+          30,
+          "theorem r186HistoryExpr_local (R : R185Region) (L : List (OmegaHaarAnchorIndex × OmegaHaarAnchorIndex))"
+        ],
+        [
+          38,
+          "theorem r186History_pair (p : OmegaNode TreeN.zero) (L : List (OmegaHaarAnchorIndex × OmegaHaarAnchorIndex))"
+        ],
+        [
+          49,
+          "theorem r186History_energy (p : OmegaNode TreeN.zero) (L : List (OmegaHaarAnchorIndex × OmegaHaarAnchorIndex))"
+        ],
+        [
+          54,
+          "theorem r186History_star_left (p : OmegaNode TreeN.zero) (L : List (OmegaHaarAnchorIndex × OmegaHaarAnchorIndex))"
+        ],
+        [
+          84,
+          "theorem r186History_commonKernel_fixed (p : OmegaNode TreeN.zero) (R : R185Region) (L : List (OmegaHaarAnchorIndex × OmegaHaarAnchorIndex))"
+        ]
+      ],
+      "status": "kernelgeprueft",
+      "threads": [
+        "T35"
+      ]
+    },
+    {
+      "module": "Rootless_Global.G717HaarRegionalDynamics",
+      "source": "Interfaces/LocalGlobalBridge/Rootless_Global/G717HaarRegionalDynamics.lean",
+      "anchors": [
+        [
+          11,
+          "def r186HistoryAlgebra (p : OmegaNode TreeN.zero) (L : List (OmegaHaarAnchorIndex × OmegaHaarAnchorIndex)) : R181ResponseAlgebra p :="
+        ],
+        [
+          14,
+          "theorem r186HistoryAlgebra_local (p : OmegaNode TreeN.zero) (R : R185Region) (L : List (OmegaHaarAnchorIndex × OmegaHaarAnchorIndex))"
+        ],
+        [
+          18,
+          "theorem r186History_commutes (p : OmegaNode TreeN.zero) (R : R185Region) (L : List (OmegaHaarAnchorIndex × OmegaHaarAnchorIndex))"
+        ],
+        [
+          26,
+          "theorem r186History_state_conserved (p : OmegaNode TreeN.zero) (R : R185Region) (L : List (OmegaHaarAnchorIndex × OmegaHaarAnchorIndex))"
+        ],
+        [
+          32,
+          "theorem r186History_disjoint_state (p : OmegaNode TreeN.zero) (R : R185Region) (L : List (OmegaHaarAnchorIndex × OmegaHaarAnchorIndex))"
+        ],
+        [
+          37,
+          "theorem r186History_cone_energy (p : OmegaNode TreeN.zero) (a : OmegaHaarAnchorIndex) (L : List (OmegaHaarAnchorIndex × OmegaHaarAnchorIndex))"
+        ],
+        [
+          46,
+          "theorem r186History_omitted_fixed (p : OmegaNode TreeN.zero) (R : R185Region) (L : List (OmegaHaarAnchorIndex × OmegaHaarAnchorIndex))"
+        ],
+        [
+          51,
+          "theorem r186History_omitted_coordinate (p : OmegaNode TreeN.zero) (R : R185Region) (L : List (OmegaHaarAnchorIndex × OmegaHaarAnchorIndex))"
+        ],
+        [
+          59,
+          "theorem r186History_cone_incoming_coordinate (p : OmegaNode TreeN.zero) (a : OmegaHaarAnchorIndex) (L : List (OmegaHaarAnchorIndex × OmegaHaarAnchorIndex))"
+        ],
+        [
+          65,
+          "def r186HistoryHeisenberg (p : OmegaNode TreeN.zero) (L : List (OmegaHaarAnchorIndex × OmegaHaarAnchorIndex))"
+        ],
+        [
+          69,
+          "theorem r186History_state_covariance (p : OmegaNode TreeN.zero) (L : List (OmegaHaarAnchorIndex × OmegaHaarAnchorIndex))"
+        ],
+        [
+          75,
+          "theorem r186HistoryHeisenberg_local (p : OmegaNode TreeN.zero) (R : R185Region) (L : List (OmegaHaarAnchorIndex × OmegaHaarAnchorIndex))"
+        ]
+      ],
+      "status": "kernelgeprueft",
+      "threads": [
+        "T35",
+        "T48",
+        "T57"
+      ]
+    },
+    {
+      "module": "Rootless_Global.G720HaarStateDistanceObstruction",
+      "source": "Interfaces/LocalGlobalBridge/Rootless_Global/G720HaarStateDistanceObstruction.lean",
+      "anchors": [
+        [
+          10,
+          "def r186ZeroCommutator (p : OmegaNode TreeN.zero) (D : R165Endo p) (A : R181ResponseAlgebra p) : Prop :="
+        ],
+        [
+          13,
+          "theorem r186ZeroCommutator_scale (p : OmegaNode TreeN.zero) (D : R165Endo p)"
+        ]
+      ],
+      "status": "kernelgeprueft",
+      "threads": [
+        "T47",
+        "T53",
+        "T57"
+      ]
+    },
+    {
+      "module": "Rootless_Global.G723HaarJumpGradientGeometry",
+      "source": "Interfaces/LocalGlobalBridge/Rootless_Global/G723HaarJumpGradientGeometry.lean",
+      "anchors": [
+        [
+          36,
+          "theorem r186JumpGrad_skew {α : Type} (f : α → QStar) (x y : α) : r186JumpGrad f x y = -r186JumpGrad f y x := by"
+        ],
+        [
+          40,
+          "theorem r186JumpGrad_commutator {α : Type} (f g : α → QStar) (x y : α) :"
+        ]
+      ],
+      "status": "kernelgeprueft",
+      "threads": [
+        "T52",
+        "T53",
+        "T54",
+        "T56"
+      ]
+    },
+    {
+      "module": "Rootless_Global.G726HaarComplexSupport",
+      "source": "Interfaces/LocalGlobalBridge/Rootless_Global/G726HaarComplexSupport.lean",
+      "anchors": [
+        [
+          10,
+          "theorem r187Commutator_common_kernel (p : OmegaNode TreeN.zero) (a d : OmegaHaarAnchorIndex)"
+        ]
+      ],
+      "status": "kernelgeprueft",
+      "threads": [
+        "T37"
+      ]
+    },
+    {
+      "module": "Rootless_Global.G728HaarTwoPlaneFactor",
+      "source": "Interfaces/LocalGlobalBridge/Rootless_Global/G728HaarTwoPlaneFactor.lean",
+      "anchors": [
+        [
+          11,
+          "def r187OuterSkew (p : OmegaNode TreeN.zero) (u v : OmegaHaarNamedEnergyCompletion p) : R165Endo p :="
+        ],
+        [
+          14,
+          "theorem r187OuterSkew_range (p : OmegaNode TreeN.zero) (u v x : OmegaHaarNamedEnergyCompletion p) :"
+        ],
+        [
+          24,
+          "theorem r187OuterSkew_skew (p : OmegaNode TreeN.zero) (u v x y : OmegaHaarNamedEnergyCompletion p) :"
+        ],
+        [
+          30,
+          "theorem r187Commutator_outer_factor (p : OmegaNode TreeN.zero) (a d c : OmegaHaarAnchorIndex)"
+        ]
+      ],
+      "status": "kernelgeprueft",
+      "threads": [
+        "T34",
+        "T37"
+      ]
+    },
+    {
+      "module": "Rootless_Global.G730HaarWordRotationObstruction",
+      "source": "Interfaces/LocalGlobalBridge/Rootless_Global/G730HaarWordRotationObstruction.lean",
+      "anchors": [
+        [
+          38,
+          "theorem r188TipWitness_commutator_zero (p o : OmegaNode TreeN.zero) (c : TreeN) (hc : c ≠ TreeN.zero)"
+        ],
+        [
+          45,
+          "theorem r188TipWitness_history_order_lost (p o : OmegaNode TreeN.zero) (c : TreeN) (hc : c ≠ TreeN.zero)"
+        ],
+        [
+          72,
+          "theorem r188TipWitness_original_history_distinct (o : OmegaNode TreeN.zero) :"
+        ]
+      ],
+      "status": "kernelgeprueft",
+      "threads": [
+        "T11",
+        "T48"
+      ]
+    },
+    {
+      "module": "Rootless_Global.G731HaarRotationIntertwining",
+      "source": "Interfaces/LocalGlobalBridge/Rootless_Global/G731HaarRotationIntertwining.lean",
+      "anchors": [
+        [
+          11,
+          "theorem r188Commutator_rebase (p t : OmegaNode TreeN.zero) (a d : OmegaHaarAnchorIndex)"
+        ]
+      ],
+      "status": "kernelgeprueft",
+      "threads": [
+        "T11",
+        "T37",
+        "T65"
+      ]
+    },
+    {
+      "module": "TreeAnalysis.CompletenessStrength",
+      "source": "Foundation/Completions/TreeAnalysis/CompletenessStrength.lean",
+      "anchors": [
+        [
+          264,
+          "def ApproxData (f : TreeN → TreeR K) (q : TreeN → K) (M : TreeN → TreeN) : Prop :="
+        ],
+        [
+          268,
+          "theorem approxData_of_pointwise {f : TreeN → TreeR K} {q : TreeN → K}"
+        ]
+      ],
+      "status": "kernelgeprueft",
+      "threads": [
+        "T06"
+      ]
+    },
+    {
+      "module": "LocalStar.ResponseGenesisBirthPremiseReduction",
+      "source": "LocalStars/History/LocalStar/ResponseGenesisBirthPremiseReduction.lean",
+      "anchors": [
+        [
+          12,
+          "theorem r194Birth_card {b : TreeN} (A B : Child b → Bool) (n : Child b)"
+        ],
+        [
+          23,
+          "theorem r194Birth_subset {b : TreeN} (A B : Child b → Bool) (n : Child b)"
+        ],
+        [
+          28,
+          "theorem r194Birth_difference {b : TreeN} (A B : Child b → Bool) (n : Child b)"
+        ],
+        [
+          37,
+          "theorem r194Birth_effective_noCard (A B : Child four → Bool) (n old : Child four)"
+        ],
+        [
+          42,
+          "theorem r194Birth_triplet_minimal (A B : Child four → Bool) (n old : Child four)"
+        ]
+      ],
+      "status": "integriert",
+      "threads": [
+        "T15",
+        "T37",
+        "T63"
+      ]
+    },
+    {
+      "module": "LocalStar.TransverseAlternatingObstruction",
+      "source": "LocalStars/Core/LocalStar/TransverseAlternatingObstruction.lean",
+      "anchors": [
+        [
+          108,
+          "theorem r205Alternating_skew (B : AlternatingBilinear b) (x y : Transverse b) (h : Child b) :"
+        ]
+      ],
+      "status": "kernelgeprueft",
+      "threads": [
+        "T42",
+        "T44",
+        "T60"
+      ]
+    },
+    {
+      "module": "Rootless_Global.G772PremiseConcreteWitnesses",
+      "source": "Interfaces/LocalGlobalBridge/Rootless_Global/G772PremiseConcreteWitnesses.lean",
+      "anchors": [
+        [
+          60,
+          "theorem r45ExactPotentialCharts_no_cofinal_irrational_edge"
+        ]
+      ],
+      "status": "kandidat",
+      "threads": []
+    },
+    {
+      "module": "ConsolidatedR54.PinnedCompletionOfChoice",
+      "source": "Interfaces/LocalGlobalBridge/ConsolidatedR54/PinnedCompletionOfChoice.lean",
+      "anchors": [
+        [
+          42,
+          "theorem r54_edgeApproxData_of_choice"
+        ]
+      ],
+      "status": "R54_STANDALONE_KERNEL_HOSTCHECKED",
+      "threads": []
+    },
+    {
+      "module": "ConsolidatedR76.ProjectiveImage",
+      "source": "Interfaces/LocalGlobalBridge/ConsolidatedR76/ProjectiveImage.lean",
+      "anchors": [
+        [
+          82,
+          "theorem r75D_cofinal_traces_separate (p : OmegaNode TreeN.zero)"
+        ]
+      ],
+      "status": "ISOLATED_HOST_KERNEL_PASS_R75D_R76C_NOT_JOINT_R207",
+      "threads": []
+    },
+    {
+      "module": "ConsolidatedR78.BishopProjectiveClosure",
+      "source": "Interfaces/LocalGlobalBridge/ConsolidatedR78/BishopProjectiveClosure.lean",
+      "anchors": [
+        [
+          62,
+          "structure R77CofinalSchedule where"
+        ]
+      ],
+      "status": "TARGETED_HOST_BUILD_R208_PASS; R77D_R77C_R78C_AXIOM_PROFILES_HOST_CONFIRMED",
+      "threads": []
+    },
+    {
+      "module": "RESEARCH_R222_HISTORY_LORENTZ.R222_HistoricalLorentzBridge",
+      "source": "PHASE_II/RESEARCH_R222_HISTORY_LORENTZ/R222_HistoricalLorentzBridge.lean",
+      "anchors": [
+        [
+          45,
+          "theorem r222_history_double_lift (x : CV four)"
+        ]
+      ],
+      "status": "HOST_CHECKED_PRODUCTIVE_MODULE",
+      "threads": []
+    },
+    {
+      "module": "RESEARCH_R223_UNITARY_CONTEXT.R223_HermitianHistory",
+      "source": "PHASE_II/RESEARCH_R223_UNITARY_CONTEXT/R223_HermitianHistory.lean",
+      "anchors": [
+        [
+          11,
+          "def r223HistoryDiagonal (p : OmegaNode TreeN.zero)"
+        ],
+        [
+          19,
+          "theorem r223_history_hermitian_unitary (p : OmegaNode TreeN.zero)"
+        ],
+        [
+          28,
+          "theorem r223_history_complex_linear (p : OmegaNode TreeN.zero)"
+        ],
+        [
+          41,
+          "def r223HistoryStarDiagonal (p : OmegaNode TreeN.zero)"
+        ],
+        [
+          47,
+          "theorem r223_history_star_left (p : OmegaNode TreeN.zero)"
+        ]
+      ],
+      "status": "HOST_CHECKED_PRODUCTIVE_MODULE",
+      "threads": []
+    },
+    {
+      "module": "RESEARCH_R227_ANGLE_CLASSIFICATION.R227_AngleEndpoints",
+      "source": "PHASE_II/RESEARCH_R227_ANGLE_CLASSIFICATION/R227_AngleEndpoints.lean",
+      "anchors": [
+        [
+          148,
+          "theorem r227_endpoint_one_commutator_zero (o : OmegaNode TreeN.zero) :"
+        ],
+        [
+          155,
+          "theorem r227_endpoint_zero_commutator_zero (o : OmegaNode TreeN.zero) :"
+        ]
+      ],
+      "status": "HOST_CHECKED_PRODUCTIVE_MODULE",
+      "threads": []
+    },
+    {
+      "module": "RESEARCH_R230_P55_COMMUTATOR.R230_CommutatorSupport",
+      "source": "PHASE_II/RESEARCH_R230_P55_COMMUTATOR/R230_CommutatorSupport.lean",
+      "anchors": [
+        [
+          22,
+          "theorem r230_J_skew (o : OmegaNode TreeN.zero) : OmegaHaarSkewOperator o (r230J o) :="
+        ]
+      ],
+      "status": "HOST_CHECKED_PRODUCTIVE_MODULE",
+      "threads": []
+    },
+    {
+      "module": "RESEARCH_R252_GENERAL_COMPLEX_SUPPORT.R252_RebaseSupport",
+      "source": "PHASE_II/RESEARCH_R252_GENERAL_COMPLEX_SUPPORT/R252_RebaseSupport.lean",
+      "anchors": [
+        [
+          39,
+          "theorem r252_rebase_commutator (p t : OmegaNode TreeN.zero) (a d : OmegaHaarAnchorIndex) (X : R174Vector p) :"
+        ]
+      ],
+      "status": "HOST_CHECKED_PRODUCTIVE_MODULE",
+      "threads": []
+    },
+    {
+      "module": "Phase3_0002.Lie",
+      "source": "PHASE_III/Phase3_0002/Lie.lean",
+      "anchors": [
+        [
+          19,
+          "theorem p3b_outer_skew_pair (p : OmegaNode TreeN.zero) (u v C X : OmegaHaarNamedEnergyCompletion p) :"
+        ]
+      ],
+      "status": "HOST_KERNEL_CHECKED_PRODUCTIVE",
+      "threads": []
+    },
+    {
+      "module": "Phase3_0007.OuterNorm",
+      "source": "PHASE_III/Phase3_0007/OuterNorm.lean",
+      "anchors": [
+        [
+          19,
+          "theorem p3g_outer_skew_adjoint (p : OmegaNode TreeN.zero) (A U X Y : R174Vector p) :"
+        ]
+      ],
+      "status": "HOST_KERNEL_CHECKED_PRODUCTIVE",
+      "threads": []
+    },
+    {
+      "module": "Phase3_0008.PairSpace",
+      "source": "PHASE_III/Phase3_0008/PairSpace.lean",
+      "anchors": [
+        [
+          90,
+          "theorem p3h_block_J_skew (D F : P3gBlockData) : omegaHaarCompletion_pair o (ℒ (p3gBlockJ D)) (ℒ F) = -omegaHaarCompletion_pair o (ℒ D) (ℒ (p3gBlockJ F)) := by"
+        ],
+        [
+          250,
+          "theorem p3h_pair_J_skew (A B : P3hPairSpace o b x ρ) : p3hPairE o b x ρ (p3hPairJ o b x ρ A) B = -p3hPairE o b x ρ A (p3hPairJ o b x ρ B) := by"
+        ]
+      ],
+      "status": "HOST_KERNEL_CHECKED_PRODUCTIVE",
+      "threads": []
+    },
+    {
+      "module": "Phase3_0009.PairDynamics",
+      "source": "PHASE_III/Phase3_0009/PairDynamics.lean",
+      "anchors": [
+        [
+          76,
+          "theorem p3i_pair_reflection_coeff (n : TreeN) (A : H) (i : TreeN) : c (p3iPairReflection o b x ρ n A) i = p3iSign (p3iCutMask n i) * c A i := by"
+        ],
+        [
+          90,
+          "theorem p3i_pair_response_coeff (n m : TreeN) (A : H) (i : TreeN) : c (p3iPairResponse o b x ρ n m A) i = p3iSign (p3iResponseBit n m i) * c A i := by"
+        ],
+        [
+          102,
+          "def p3iPairCommutator (n m : TreeN) (A : H) : H := A₊ (J (p3iPairResponse o b x ρ n m A)) (A₋ (p3iPairResponse o b x ρ n m (J A)))"
+        ],
+        [
+          104,
+          "theorem p3i_pair_commutator_mask (n m : TreeN) (A : H) : p3iPairCommutator o b x ρ n m A ="
+        ],
+        [
+          123,
+          "theorem p3i_pair_commutator_energy (n m : TreeN) (A : H) : E (p3iPairCommutator o b x ρ n m A) (p3iPairCommutator o b x ρ n m A) ="
+        ],
+        [
+          183,
+          "theorem p3i_pair_commutator_witness (n m i : TreeN) (hs : p3iCrossMask n m i = true) :"
+        ]
+      ],
+      "status": "HOST_KERNEL_CHECKED_PRODUCTIVE",
+      "threads": []
+    },
+    {
+      "module": "Phase3_0010.MaskGeometry",
+      "source": "PHASE_III/Phase3_0010/MaskGeometry.lean",
+      "anchors": [
+        [
+          59,
+          "theorem p3j_commutator_upper (n m : TreeN) (A : H) :"
+        ]
+      ],
+      "status": "HOST_KERNEL_CHECKED_PRODUCTIVE",
+      "threads": []
+    },
+    {
+      "module": "Phase3_0010.CutParity",
+      "source": "PHASE_III/Phase3_0010/CutParity.lean",
+      "anchors": [
+        [
+          100,
+          "theorem p3j_commutator_zero_iff_parity (n m : TreeN) : (∀ A : H, J (T n m A) = T n m (J A)) ↔"
+        ]
+      ],
+      "status": "HOST_KERNEL_CHECKED_PRODUCTIVE",
+      "threads": []
+    },
+    {
+      "module": "Phase3_0011.ResponseCoupling",
+      "source": "PHASE_III/Phase3_0011/ResponseCoupling.lean",
+      "anchors": [
+        [
+          55,
+          "def p3kBirthProjection (n : TreeN) (X : H) : H := Δ (Q (TreeN.succ n) X) (Q n X)"
+        ],
+        [
+          57,
+          "theorem p3k_birth_on_ancestor (n : TreeN) : p3kBirthProjection o b x ρ n U = D n := rfl"
+        ],
+        [
+          59,
+          "theorem p3k_birth_scale (n : TreeN) (r : TreeR QStar) (X : H) :"
+        ],
+        [
+          90,
+          "theorem p3k_birth_on_realized (n : TreeN) (A : V) : p3kBirthProjection o b x ρ n (R A) = S (E (e n) (R A)) (e n) := by"
+        ]
+      ],
+      "status": "HOST_KERNEL_CHECKED_PRODUCTIVE",
+      "threads": []
+    },
+    {
+      "module": "Phase3_0011.MatrixUnits",
+      "source": "PHASE_III/Phase3_0011/MatrixUnits.lean",
+      "anchors": [
+        [
+          72,
+          "def p3kPairSkew (j i : TreeN) (A : H) : H := A₊ (p3kPairMatrixUnit o b x ρ j i A) (A₋ (p3kPairMatrixUnit o b x ρ i j A))"
+        ],
+        [
+          74,
+          "theorem p3k_pair_skew_adjoint (j i : TreeN) (A B : H) : E (p3kPairSkew o b x ρ j i A) B = -E A (p3kPairSkew o b x ρ j i B) := by"
+        ]
+      ],
+      "status": "HOST_KERNEL_CHECKED_PRODUCTIVE",
+      "threads": []
+    },
+    {
+      "module": "Phase3_0011.ResponseExpressions",
+      "source": "PHASE_III/Phase3_0011/ResponseExpressions.lean",
+      "anchors": [
+        [
+          49,
+          "def p3kBirthExpr (n : TreeN) : R181ResponseExpr :="
+        ],
+        [
+          52,
+          "theorem p3k_eval_birth (n : TreeN) (X : H) : eval (p3kBirthExpr o b x ρ n) X = p3kBirthProjection o b x ρ n X := by"
+        ],
+        [
+          77,
+          "theorem p3k_skew_outer (j i : TreeN) (A : V) : R (p3kPairSkew o b x ρ j i A) = r187OuterSkew o (e j) (e i) (R A) := by"
+        ],
+        [
+          81,
+          "def p3kSkewExpr (j i : TreeN) : R181ResponseExpr :="
+        ],
+        [
+          84,
+          "theorem p3k_eval_skew (j i : TreeN) (A : V) : eval (p3kSkewExpr o b x ρ j i) (R A) = R (p3kPairSkew o b x ρ j i A) := by"
+        ],
+        [
+          94,
+          "theorem p3k_actual_skew_bracket (i j k : TreeN) (hij : i ≠ j) (hik : i ≠ k) (A : V) :"
+        ]
+      ],
+      "status": "HOST_KERNEL_CHECKED_PRODUCTIVE",
+      "threads": []
+    },
+    {
+      "module": "Phase3_0011.GlobalMatrixUnits",
+      "source": "PHASE_III/Phase3_0011/GlobalMatrixUnits.lean",
+      "anchors": [
+        [
+          62,
+          "theorem p3k_birth_selfAdjoint (i : TreeN) (X Y : H) : E (F i X) Y = E X (F i Y) := by"
+        ]
+      ],
+      "status": "HOST_KERNEL_CHECKED_PRODUCTIVE",
+      "threads": []
+    },
+    {
+      "module": "Phase3_0012.ComponentExtension",
+      "source": "PHASE_III/Phase3_0012/ComponentExtension.lean",
+      "anchors": [
+        [
+          103,
+          "theorem p3l_JExt_skew (X Y W Z : H) (hX : p3lJExt o b x ρ X W) (hY : p3lJExt o b x ρ Y Z) : E W Y = -E X Z := by"
+        ]
+      ],
+      "status": "HOST_KERNEL_CHECKED_PRODUCTIVE",
+      "threads": []
+    },
+    {
+      "module": "Phase3_0013.HistoryTransport",
+      "source": "PHASE_III/Phase3_0013/HistoryTransport.lean",
+      "anchors": [
+        [
+          25,
+          "def p3mHistoryTransport (o : OmegaNode TreeN.zero) (b : TreeN) (x : Child (r248Arity b)) (ρ : R248Word b)"
+        ],
+        [
+          29,
+          "theorem p3m_history_intertwine (o : OmegaNode TreeN.zero) (b : TreeN) (x : Child (r248Arity b)) (ρ : R248Word b)"
+        ]
+      ],
+      "status": "HOST_KERNEL_CHECKED_PRODUCTIVE",
+      "threads": []
+    },
+    {
+      "module": "Phase3_0013.QuaternionTransport",
+      "source": "PHASE_III/Phase3_0013/QuaternionTransport.lean",
+      "anchors": [
+        [
+          31,
+          "theorem p3m_quat_history_J (o : OmegaNode TreeN.zero) (b : TreeN) (x : Child (r248Arity b)) (ρ : R248Word b)"
+        ],
+        [
+          38,
+          "theorem p3m_quat_history_I (o : OmegaNode TreeN.zero) (b : TreeN) (x : Child (r248Arity b)) (ρ : R248Word b)"
+        ]
+      ],
+      "status": "HOST_KERNEL_CHECKED_PRODUCTIVE",
+      "threads": []
+    },
+    {
+      "module": "Phase3_0014.DirectedCoupling",
+      "source": "PHASE_III/Phase3_0014/DirectedCoupling.lean",
+      "anchors": [
+        [
+          44,
+          "def p3nDirectedExpr (i j : TreeN) : R181ResponseExpr :="
+        ],
+        [
+          47,
+          "theorem p3n_directed_expr (i j : TreeN) (X : H) : eval (p3nDirectedExpr o b x ρ i j) X = r187OuterSkew o (D j) (D i) X := by"
+        ],
+        [
+          55,
+          "theorem p3n_directed_forward_energy (i j : TreeN) (h : TreeN.PathLT i j) :"
+        ],
+        [
+          63,
+          "theorem p3n_directed_forward_pos (i j : TreeN) (h : TreeN.PathLT i j) :"
+        ],
+        [
+          68,
+          "theorem p3n_directed_reverse_energy (i j : TreeN) (h : TreeN.PathLT i j) :"
+        ],
+        [
+          113,
+          "theorem p3n_directed_weight_decreases (i j k : TreeN) (hij : TreeN.PathLT i j) (hjk : TreeN.PathLT j k) :"
+        ]
+      ],
+      "status": "HOST_KERNEL_CHECKED_PRODUCTIVE",
+      "threads": []
+    },
+    {
+      "module": "Phase3_0014.BandwidthSelection",
+      "source": "PHASE_III/Phase3_0014/BandwidthSelection.lean",
+      "anchors": [
+        [
+          52,
+          "theorem p3n_skew_coeff (T : V → V) (hs : ∀ A B, E (T A) B = -E A (T B)) (i j : TreeN) :"
+        ],
+        [
+          56,
+          "theorem p3n_skew_diagonal (T : V → V) (hs : ∀ A B, E (T A) B = -E A (T B)) (i : TreeN) : c (T (u i)) i = 𝟘 := by"
+        ]
+      ],
+      "status": "HOST_KERNEL_CHECKED_PRODUCTIVE",
+      "threads": []
+    },
+    {
+      "module": "Phase3_0014.ResidualCouplings",
+      "source": "PHASE_III/Phase3_0014/ResidualCouplings.lean",
+      "anchors": [
+        [
+          72,
+          "def p3nResidualToBirth (n i : TreeN) : R181ResponseExpr :="
+        ],
+        [
+          75,
+          "def p3nBirthToResidual (n i : TreeN) : R181ResponseExpr :="
+        ],
+        [
+          78,
+          "theorem p3n_eval_residual_to_birth (n i : TreeN) (X : H) :"
+        ],
+        [
+          89,
+          "theorem p3n_eval_birth_to_residual (n i : TreeN) (X : H) :"
+        ],
+        [
+          100,
+          "theorem p3n_residual_to_birth_error (n i : TreeN) (X : H) :"
+        ],
+        [
+          113,
+          "theorem p3n_birth_to_residual_error (n i : TreeN) (X : H) :"
+        ]
+      ],
+      "status": "HOST_KERNEL_CHECKED_PRODUCTIVE",
+      "threads": []
+    },
+    {
+      "module": "Phase3_0015.DirectedNormalization",
+      "source": "PHASE_III/Phase3_0015/DirectedNormalization.lean",
+      "anchors": [
+        [
+          38,
+          "def p3oNormalizedDirectedExpr (i j : TreeN) : R181ResponseExpr :="
+        ],
+        [
+          41,
+          "theorem p3o_eval_normalized_directed (i j : TreeN) (X : H) :"
+        ],
+        [
+          53,
+          "theorem p3o_directed_successor_unit (i : TreeN) :"
+        ],
+        [
+          58,
+          "theorem p3o_directed_even_J (n : TreeN) :"
+        ],
+        [
+          62,
+          "theorem p3o_normalized_directed_realized (i j : TreeN) (A : V) :"
+        ]
+      ],
+      "status": "HOST_KERNEL_CHECKED_PRODUCTIVE",
+      "threads": []
+    },
+    {
+      "module": "Phase3_0015.PairQuadraticScore",
+      "source": "PHASE_III/Phase3_0015/PairQuadraticScore.lean",
+      "anchors": [
+        [
+          44,
+          "theorem p3o_pair_skew_scalar (T : V → V) (hs : ∀ A B, E (T A) B = -E A (T B))"
+        ]
+      ],
+      "status": "HOST_KERNEL_CHECKED_PRODUCTIVE",
+      "threads": []
+    },
+    {
+      "module": "Phase3_0016.DirectedRigidity",
+      "source": "PHASE_III/Phase3_0016/DirectedRigidity.lean",
+      "anchors": [
+        [
+          23,
+          "def p3pDirectedCompatible (T : V → V) : Prop :="
+        ],
+        [
+          27,
+          "theorem p3p_J_directed : p3pDirectedCompatible o b x ρ J := by"
+        ],
+        [
+          31,
+          "theorem p3p_directed_forward (T : V → V) (hd : p3pDirectedCompatible o b x ρ T) (n : TreeN) :"
+        ],
+        [
+          39,
+          "theorem p3p_directed_reverse (T : V → V) (hs : ∀ A B, E (T A) B = -E A (T B))"
+        ],
+        [
+          51,
+          "theorem p3p_skew_unit_ext (T S : V → V) (ht : ∀ A B, E (T A) B = -E A (T B))"
+        ],
+        [
+          62,
+          "theorem p3p_directed_unique (T : V → V) (hs : ∀ A B, E (T A) B = -E A (T B))"
+        ]
+      ],
+      "status": "HOST_KERNEL_CHECKED_PRODUCTIVE",
+      "threads": []
+    },
+    {
+      "module": "Phase3_0016.TransferLoss",
+      "source": "PHASE_III/Phase3_0016/TransferLoss.lean",
+      "anchors": [
+        [
+          51,
+          "def p3pCommutatorEnergy : TreeR QStar := p3pDoubleSum I I (fun i j => ((d i + -d j)*(d i + -d j))*t i j)"
+        ]
+      ],
+      "status": "HOST_KERNEL_CHECKED_PRODUCTIVE",
+      "threads": []
+    },
+    {
+      "module": "Phase3_0016.CutSaturation",
+      "source": "PHASE_III/Phase3_0016/CutSaturation.lean",
+      "anchors": [
+        [
+          122,
+          "theorem p3p_saturated_prefix_compatible (T : V → V) (hs : ∀ A B, E (T A) B = -E A (T B))"
+        ]
+      ],
+      "status": "HOST_KERNEL_CHECKED_PRODUCTIVE",
+      "threads": []
+    },
+    {
+      "module": "Phase3_0016.ResponseWeightDiagonal",
+      "source": "PHASE_III/Phase3_0016/ResponseWeightDiagonal.lean",
+      "anchors": [
+        [
+          72,
+          "def p3pEnergyCommutator (I : List TreeN) (T : V → V) (A : V) : V :="
+        ],
+        [
+          75,
+          "theorem p3p_energy_commutator_entry (I : List TreeN) (hI : NodupL I) (T : V → V)"
+        ],
+        [
+          83,
+          "theorem p3p_energy_commutator_square (I : List TreeN) (hI : NodupL I) (T : V → V)"
+        ]
+      ],
+      "status": "HOST_KERNEL_CHECKED_PRODUCTIVE",
+      "threads": []
+    },
+    {
+      "module": "Phase3_0017.RationalApproximation",
+      "source": "PHASE_III/Phase3_0017/RationalApproximation.lean",
+      "anchors": [
+        [
+          46,
+          "def p3qSkewRational (q : TreeN → TreeN → QStar) (i j : TreeN) : QStar :="
+        ],
+        [
+          49,
+          "theorem p3q_skew_rational_diagonal (q : TreeN → TreeN → QStar) (i : TreeN) : p3qSkewRational q i i = 𝟘 := by"
+        ],
+        [
+          53,
+          "theorem p3q_skew_rational_forward (q : TreeN → TreeN → QStar) (i j : TreeN) (h : TreeN.PathLT i j) :"
+        ],
+        [
+          58,
+          "theorem p3q_skew_rational_reverse (q : TreeN → TreeN → QStar) (i j : TreeN) (h : TreeN.PathLT i j) :"
+        ],
+        [
+          63,
+          "theorem p3q_skew_rational_skew (q : TreeN → TreeN → QStar) (i j : TreeN) : p3qSkewRational q i j = -p3qSkewRational q j i := by"
+        ],
+        [
+          69,
+          "theorem p3q_skew_matrix_rat_approx (I : List TreeN) (a : TreeN → TreeN → TreeR QStar) (k : TreeN)"
+        ],
+        [
+          91,
+          "theorem p3q_actual_skew_rat_approx (I : List TreeN) (T : V → V) (hs : ∀ A B, E (T A) B = -E A (T B)) (k : TreeN) :"
+        ]
+      ],
+      "status": "HOST_KERNEL_CHECKED_PRODUCTIVE",
+      "threads": []
+    },
+    {
+      "module": "Phase3_0017.SkewPivot",
+      "source": "PHASE_III/Phase3_0017/SkewPivot.lean",
+      "anchors": [
+        [
+          23,
+          "theorem p3q_schur_skew (B : TreeN → TreeN → QStar) (hs : ∀ i j, B i j = -B j i) (a b i j : TreeN) :"
+        ]
+      ],
+      "status": "HOST_KERNEL_CHECKED_PRODUCTIVE",
+      "threads": []
+    },
+    {
+      "module": "Phase3_0019.LimitRigidity",
+      "source": "PHASE_III/Phase3_0019/LimitRigidity.lean",
+      "anchors": [
+        [
+          131,
+          "theorem p3s_limit_directed_unique (T : V → V) (hs : ∀ X Y, E (T X) Y = -E X (T Y))"
+        ]
+      ],
+      "status": "HOST_KERNEL_CHECKED_PRODUCTIVE",
+      "threads": []
+    },
+    {
+      "module": "Phase3_0020.DirectedContraction",
+      "source": "PHASE_III/Phase3_0020/DirectedContraction.lean",
+      "anchors": [
+        [
+          38,
+          "def p3tDirectedRead (T : V → V) : Prop :="
+        ],
+        [
+          41,
+          "theorem p3t_directed_read_of_response (T : V → V) (hd : p3pDirectedCompatible o b x ρ T) : p3tDirectedRead o b x ρ T := by"
+        ],
+        [
+          45,
+          "theorem p3t_directed_response_of_read (T : V → V) (hi : ∀ A, E (T A) (T A) ≤ E A A)"
+        ],
+        [
+          54,
+          "theorem p3t_directed_contraction_reverse (T : V → V) (hs : ∀ A B, E (T A) B = -E A (T B))"
+        ],
+        [
+          64,
+          "theorem p3t_directed_contraction_unique (T : V → V) (hs : ∀ A B, E (T A) B = -E A (T B))"
+        ],
+        [
+          72,
+          "theorem p3t_directed_contraction_isometry (T : V → V) (hs : ∀ A B, E (T A) B = -E A (T B))"
+        ]
+      ],
+      "status": "ISOLATED_KERNEL_CHECKED_INTEGRATION_PENDING",
+      "threads": []
+    },
+    {
+      "module": "Phase3_0020.CofinalOptimality",
+      "source": "PHASE_III/Phase3_0020/CofinalOptimality.lean",
+      "anchors": [
+        [
+          22,
+          "def p3tCofinalOptimal (T : V → V) : Prop := ∀ k N : TreeN, ∃ m : TreeN, TreeN.PathLE N m ∧"
+        ],
+        [
+          25,
+          "theorem p3t_cofinal_equal_rectangles (T : V → V) (hs : ∀ A B, E (T A) B = -E A (T B))"
+        ],
+        [
+          54,
+          "theorem p3t_cofinal_equal_even_cut (T : V → V) (hs : ∀ A B, E (T A) B = -E A (T B))"
+        ],
+        [
+          69,
+          "theorem p3t_cofinal_partner_transfer (T : V → V) (hs : ∀ A B, E (T A) B = -E A (T B))"
+        ],
+        [
+          95,
+          "theorem p3t_cofinal_transfer_eq (T : V → V) (hs : ∀ A B, E (T A) B = -E A (T B))"
+        ],
+        [
+          124,
+          "theorem p3t_cofinal_iff_transfers (T : V → V) (hs : ∀ A B, E (T A) B = -E A (T B))"
+        ],
+        [
+          137,
+          "theorem p3t_cofinal_converges (T : V → V) (hs : ∀ A B, E (T A) B = -E A (T B))"
+        ]
+      ],
+      "status": "ISOLATED_KERNEL_CHECKED_INTEGRATION_PENDING",
+      "threads": []
+    },
+    {
+      "module": "Phase3_0020.EnergyRigidity",
+      "source": "PHASE_III/Phase3_0020/EnergyRigidity.lean",
+      "anchors": [
+        [
+          29,
+          "theorem p3t_skew_square_pair (T : V → V) (hs : ∀ A B, E (T A) B = -E A (T B))"
+        ],
+        [
+          75,
+          "theorem p3t_cofinal_isometry (T : V → V) (hs : ∀ A B, E (T A) B = -E A (T B))"
+        ]
+      ],
+      "status": "ISOLATED_KERNEL_CHECKED_INTEGRATION_PENDING",
+      "threads": []
+    }
+  ],
+  "selected_sources": [
+    "Phase3_0014.DirectedCoupling",
+    "Phase3_0015.DirectedNormalization",
+    "Phase3_0013.HistoryTransport",
+    "Phase3_0011.GlobalMatrixUnits",
+    "Phase3_0020.DirectedContraction",
+    "Phase3_0020.EnergyRigidity",
+    "Phase3_0019.TransferCompletion",
+    "Phase3_0013.AdjacentPairing",
+    "Phase3_0014.MatchingExistence",
+    "Phase3_0017.JSaturation"
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "allowed_status": [
+    "hypothesis",
+    "finite_tested",
+    "informal_proof",
+    "kernel_candidate",
+    "host_kernel_verified",
+    "host_fail_closed_audited",
+    "refuted"
+  ],
+  "closure_rules": [
+    "Do not mark closed_after_verified_proof without a concrete Lean proof and verified allowed-axiom result",
+    "Do not infer independence from missing proof",
+    "Preserve typed assumptions and any computational restrictions",
+    "Preserve historical supersessions for revised verdicts"
+  ],
+  "future_research_disposition": [
+    "still_open",
+    "candidate_for_closure",
+    "closed_after_verified_proof",
+    "recommended_to_merge",
+    "recommended_to_defer"
+  ],
+  "note": "Template, not a self-certifying schema parser",
+  "required_fields": [
+    "finding_id",
+    "question_id",
+    "status",
+    "lean_declaration",
+    "lean_type",
+    "source_path",
+    "source_sha256",
+    "binder_assumptions",
+    "axioms",
+    "kernel_test_log",
+    "scope_conditions",
+    "dependencies",
+    "reviewer",
+    "future_research_disposition"
+  ],
+  "schema": "cnna.astra-result-evidence.template.v1"
+}

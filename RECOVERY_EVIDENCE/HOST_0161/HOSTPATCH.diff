@@ -1,0 +1,38 @@
+diff -ru original_files/CLEAN_MANIFEST.tsv patched_files/CLEAN_MANIFEST.tsv
+--- original_files/CLEAN_MANIFEST.tsv	2026-12-08 14:51:16.325992271 +0100
++++ patched_files/CLEAN_MANIFEST.tsv	2026-12-08 14:51:16.327449068 +0100
+@@ -5385,9 +5385,9 @@
+ PHASE_III/Phase3_0161/ANALYTIC_EVIDENCE/DOT_lean-version.log	eb22144228dd41cd51a0c84af4f976cd0cef473102dcf99b60be756b11f2b95a
+ PHASE_III/Phase3_0161/ANALYTIC_EVIDENCE/EXACT_HORIZON.py	260e5b3e61101fff23d5c890ac5994e13db5f11e6584833879e2d10225d4cfe5
+ PHASE_III/Phase3_0161/ANALYTIC_EVIDENCE/EXACT_TEST.log	833ecde37db89990e9884af5b8593af29d1839c7c9c7f5322dcc7a1a9eabf21b
+-PHASE_III/Phase3_0161/CANDIDATE_INDEX.tsv	eea7f8a95bbda2240a34af14c1f5cc40216d3926751eb447c5d7ddbf8a3e7541
++PHASE_III/Phase3_0161/CANDIDATE_INDEX.tsv	df64f1f01790f692d41e6f1832ad635cf2ab010e8cfe32e657def5969fbdf623
+ PHASE_III/Phase3_0161/EXPORT_EXISTING_BANK_COEFFICIENTS.patch	9e5ab599d359490042065abfce8ad3ae8dff5639b0967ecc07f7eb5160c9915f
+-PHASE_III/Phase3_0161/GenesisRightPrecursorSector.lean	b04d8ee49f6fd78cf004f4471ebf7e058de1de816ec4a6f16a3563b96d2527d6
++PHASE_III/Phase3_0161/GenesisRightPrecursorSector.lean	e8c1401702876f7019003b17a37fdf126de50fbf63a6e77741e3ee4a8b50c385
+ PHASE_III/Phase3_0161/GenesisStoredPhaseGeometry.lean	9c492ba071cc8a62b6559914c05eb8338ef14e1722058c48f45648614aeb3411
+ PHASE_III/Phase3_0161/GenesisStoredPhaseMouth.lean	f7c780ea469a6e406f156f5719c1390b1c93fc76ebcc6c3275737ea5b574de7f
+ PHASE_III/Phase3_0161/GenesisStoredPhaseWitness.lean	50b5549749462474c76909801ba4aec29fbb34bdce9f8b81f1ed83ada71ffe4d
+diff -ru original_files/PHASE_III/Phase3_0161/CANDIDATE_INDEX.tsv patched_files/PHASE_III/Phase3_0161/CANDIDATE_INDEX.tsv
+--- original_files/PHASE_III/Phase3_0161/CANDIDATE_INDEX.tsv	2026-12-08 14:51:16.323528992 +0100
++++ patched_files/PHASE_III/Phase3_0161/CANDIDATE_INDEX.tsv	2026-12-08 14:51:16.324761638 +0100
+@@ -10,5 +10,5 @@
+ GenesisStoredPhaseWitness.lean	119	LocalStar.Rootless.ff_stored_phase_own_read	kandidat	50b5549749462474c76909801ba4aec29fbb34bdce9f8b81f1ed83ada71ffe4d
+ GenesisStoredPhaseWitness.lean	133	LocalStar.Rootless.ff_stored_phase_cross_read	kandidat	50b5549749462474c76909801ba4aec29fbb34bdce9f8b81f1ed83ada71ffe4d
+ GenesisStoredPhaseWitness.lean	154	LocalStar.Rootless.ff_stored_phase_named_reads	kandidat	50b5549749462474c76909801ba4aec29fbb34bdce9f8b81f1ed83ada71ffe4d
+-GenesisRightPrecursorSector.lean	20	LocalStar.Rootless.ff_right_backrow_sector	kandidat	b04d8ee49f6fd78cf004f4471ebf7e058de1de816ec4a6f16a3563b96d2527d6
+-GenesisRightPrecursorSector.lean	39	LocalStar.Rootless.ff_right_precursor_first_sector	kandidat	b04d8ee49f6fd78cf004f4471ebf7e058de1de816ec4a6f16a3563b96d2527d6
++GenesisRightPrecursorSector.lean	20	LocalStar.Rootless.ff_right_backrow_sector	kandidat	e8c1401702876f7019003b17a37fdf126de50fbf63a6e77741e3ee4a8b50c385
++GenesisRightPrecursorSector.lean	39	LocalStar.Rootless.ff_right_precursor_first_sector	kandidat	e8c1401702876f7019003b17a37fdf126de50fbf63a6e77741e3ee4a8b50c385
+diff -ru original_files/PHASE_III/Phase3_0161/GenesisRightPrecursorSector.lean patched_files/PHASE_III/Phase3_0161/GenesisRightPrecursorSector.lean
+--- original_files/PHASE_III/Phase3_0161/GenesisRightPrecursorSector.lean	2026-12-08 14:51:16.321008935 +0100
++++ patched_files/PHASE_III/Phase3_0161/GenesisRightPrecursorSector.lean	2026-12-08 14:51:16.322325324 +0100
+@@ -44,7 +44,7 @@
+     · change ffBackRow (oZ z) true = ffAutoDualPrecursor z true TreeN.one at h
+       rw [h] at hf
+       exact hf
+-    · change ffBackRow (oZ z) true = G (oZ z) (ffAutoDualPrecursor z true TreeN.one) at h
++    · simp only [ffSigned,ite_true] at h
+       rw [h,omegaHaarCompletion_reminimize_neg] at hf
+       apply omegaHaarCompletion_pair_ext (oZ z)
+       intro w

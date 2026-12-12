@@ -1,0 +1,5 @@
+Quarter-turn cyclic first hit: epsilon=1/10, power=12, elementary length=48
+Quarter-turn cyclic first hit: epsilon=1/100, power=25, elementary length=100
+Quarter-turn cyclic first hit: epsilon=1/1000, power=-188, elementary length=752
+Quarter-turn cyclic first hit: epsilon=1/10000, power=25067, elementary length=100268
+PASS 82256 exact rational/integer checks; no infinite-dimensional or kernel claim

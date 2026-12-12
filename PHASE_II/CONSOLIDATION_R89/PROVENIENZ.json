@@ -1,0 +1,25 @@
+{
+  "base": "R88 host project candidate",
+  "base_zip_sha256": "7e19dc7ca29e29b27eb6f7c4dc6546b48f7e3d03d86023bcd143ff3897612bfa",
+  "new_source": "ConsolidatedR89.MetricConvergenceJBridge",
+  "new_sha256": "b865f487f1c6fa0e63c434476067adc85f4203be2d9439d7f88f173360764434",
+  "source_match_to_upload": true,
+  "host_status": "R87 integrated PASS; R88C patched 2 PASS; R89C 8 isolated PASS; R214 pending",
+  "host_logs_sha256": "4c421c717971167c770e6bba071abc4dabdc520164493d40626448396f544a56",
+  "axioms_allowed": [
+    "propext",
+    "Quot.sound"
+  ],
+  "candidate_R90": "NOT KERNEL CHECKED",
+  "existing_G572_mode_span": {
+    "source": "Rootless_Global.G572HaarSpectralCliffordPlane",
+    "proven": [
+      "omegaHaarSpectralPlane_complex",
+      "omegaHaarSpectralPlane_complex_square",
+      "omegaHaarSpectralPlane_coordinates_injective"
+    ],
+    "nonzero_explicit": true,
+    "zero_mode_reference": "Rootless_Global.G771AngleModeZeroWitness",
+    "R90_reuses_not_reproves": true
+  }
+}

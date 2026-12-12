@@ -1,0 +1,4 @@
+PASS actual radial wedge, simplex and finite lower-bound cases: 385
+PASS actual finite witness overlaps, arities through 128
+finite family: 260 epsilon_*: 457/68719606784 approx 6.6502126741854905e-09
+PASS exact revised tail constants and binary full-read bounds

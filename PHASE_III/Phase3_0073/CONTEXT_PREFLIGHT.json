@@ -1,0 +1,342 @@
+{
+  "scope": "Lexical search of full preceding 1955 Lean files and registry; direct interface inspection, not full semantic re-review.",
+  "lean_files": 1955,
+  "hits": {
+    "PHASE_II/RESEARCH_R250_PERIOD_CLASSIFICATION/R250_ExceptionArithmetic.lean": [
+      "omegaNoteDecay"
+    ],
+    "PHASE_II/RESEARCH_R250_PERIOD_CLASSIFICATION/R250_PeriodArithmetic.lean": [
+      "omegaNoteDecay"
+    ],
+    "PHASE_II/RESEARCH_R248_GENERAL_ARITY/R248_AncestorInput.lean": [
+      "omegaNoteArity",
+      "omegaNoteDecay"
+    ],
+    "PHASE_II/RESEARCH_R248_GENERAL_ARITY/R248_ProfileTruncation.lean": [
+      "omegaNoteDecay"
+    ],
+    "PHASE_II/RESEARCH_R248_GENERAL_ARITY/R248C_FormTailLift.lean": [
+      "omegaNoteDecay"
+    ],
+    "PHASE_II/RESEARCH_R248_GENERAL_ARITY/R248_ProfileBridge.lean": [
+      "omegaNoteDecay"
+    ],
+    "PHASE_II/RESEARCH_R230_P55_COMMUTATOR/R230_RotationBridge.lean": [
+      "omegaNoteArity"
+    ],
+    "PHASE_II/RESEARCH_R229_P55_SPECTRAL_CLASSIFICATION/R229_MiddleRank.lean": [
+      "omegaNoteArity"
+    ],
+    "PHASE_II/RESEARCH_R242_BINARY_RETURN/R242_GaugeReturn.lean": [
+      "omegaNoteDecay"
+    ],
+    "PHASE_II/RESEARCH_R242_BINARY_RETURN/R242_ReturnProfiles.lean": [
+      "omegaNoteDecay"
+    ],
+    "PHASE_II/RESEARCH_R242_BINARY_RETURN/R242_QLiftBridge.lean": [
+      "omegaNoteDecay"
+    ],
+    "PHASE_II/RESEARCH_R242_BINARY_RETURN/R242C_QLift.lean": [
+      "omegaNoteDecay"
+    ],
+    "PHASE_II/RESEARCH_R242_BINARY_RETURN/R242_AncestorInput.lean": [
+      "omegaNoteDecay"
+    ],
+    "PHASE_II/RESEARCH_R241_Q_STAGE_BRIDGE/R241_StageBridge.lean": [
+      "omegaNoteDecay"
+    ],
+    "PHASE_II/RESEARCH_R249_GENERAL_BLOCKS/R249_AncestorSpectrum.lean": [
+      "omegaNoteDecay"
+    ],
+    "PHASE_II/RESEARCH_R249_GENERAL_BLOCKS/R249_AncestorMatrix.lean": [
+      "omegaNoteDecay"
+    ],
+    "PHASE_II/RESEARCH_R249_GENERAL_BLOCKS/R249_AncestorInvariance.lean": [
+      "omegaNoteDecay"
+    ],
+    "PHASE_II/RESEARCH_R249_GENERAL_BLOCKS/R249C_PathProjectors.lean": [
+      "omegaNoteDecay"
+    ],
+    "PHASE_II/RESEARCH_R244_BINARY_Q/R244C_FamilyNull.lean": [
+      "omegaNoteDecay"
+    ],
+    "PHASE_II/RESEARCH_R244_BINARY_Q/R244_BinaryQ.lean": [
+      "omegaNoteDecay"
+    ],
+    "PHASE_II/RESEARCH_R92_P55_EXPLICIT/P55C_TraceDecayCriterion.lean": [
+      "omegaNoteDecay"
+    ],
+    "PHASE_II/RESEARCH_R92_P55_EXPLICIT/P55F_P55Bridge.lean": [
+      "omegaNoteDecay"
+    ],
+    "PHASE_II/RESEARCH_R92_P55_EXPLICIT/P55_R92_AllCandidates.lean": [
+      "omegaNoteDecay"
+    ],
+    "GlobalOmega/FreeResponse/Rootless_Global/G261SideSectorExtension.lean": [
+      "omegaNoteArity"
+    ],
+    "GlobalOmega/FreeResponse/Rootless_Global/G255NoteSectorProfiles.lean": [
+      "omegaNoteArity",
+      "omegaNoteDecay"
+    ],
+    "GlobalOmega/FreeResponse/Rootless_Global/G262MatchedSideSector.lean": [
+      "omegaNoteArity"
+    ],
+    "GlobalOmega/FreeResponse/Rootless_Global/G264SectorShellAccounting.lean": [
+      "omegaNoteArity",
+      "omegaNoteDecay"
+    ],
+    "GlobalOmega/FreeResponse/Rootless_Global/G254NoteTreeHarmonicRatio.lean": [
+      "omegaNoteArity"
+    ],
+    "GlobalOmega/FreeResponse/Rootless_Global/G263BalancedSector.lean": [
+      "omegaNoteArity",
+      "omegaNoteDecay"
+    ],
+    "Interfaces/LocalGlobalBridge/Rootless_Global/G444HaarBoundarySpectralEnergy.lean": [
+      "omegaNoteArity"
+    ],
+    "Interfaces/LocalGlobalBridge/Rootless_Global/G273RootCylinderCurrent.lean": [
+      "omegaNoteDecay"
+    ],
+    "Interfaces/LocalGlobalBridge/Rootless_Global/G561HaarBinaryTernaryWitness.lean": [
+      "omegaNoteDecay"
+    ],
+    "Interfaces/LocalGlobalBridge/Rootless_Global/G269SectorTailBound.lean": [
+      "omegaNoteArity",
+      "omegaNoteDecay"
+    ],
+    "Interfaces/LocalGlobalBridge/Rootless_Global/G410ConeDistanceLower.lean": [
+      "omegaFiniteVariation_cone_distance_lower",
+      "omegaRootConeIndicator"
+    ],
+    "Interfaces/LocalGlobalBridge/Rootless_Global/G272BalancedAmplitudeBounds.lean": [
+      "omegaNoteArity"
+    ],
+    "Interfaces/LocalGlobalBridge/Rootless_Global/G260NoteLayerResistanceBridge.lean": [
+      "omegaNoteArity",
+      "omegaNoteDecay"
+    ],
+    "Interfaces/LocalGlobalBridge/Rootless_Global/G299DerivedBalancedCompletion.lean": [
+      "omegaNoteArity"
+    ],
+    "Interfaces/LocalGlobalBridge/Rootless_Global/G270BalancedEnergy.lean": [
+      "omegaNoteArity"
+    ],
+    "Interfaces/LocalGlobalBridge/Rootless_Global/G265SectorShellResistance.lean": [
+      "omegaNoteArity",
+      "omegaNoteDecay"
+    ],
+    "Interfaces/LocalGlobalBridge/Rootless_Global/G286SelectedCylinderCurrent.lean": [
+      "omegaNoteArity"
+    ],
+    "Interfaces/LocalGlobalBridge/Rootless_Global/G413ConeOneLayerWitness.lean": [
+      "omegaRootConeIndicator"
+    ],
+    "Interfaces/LocalGlobalBridge/Rootless_Global/G420IntrinsicShiftedHaarMode.lean": [
+      "omegaNoteArity"
+    ],
+    "Interfaces/LocalGlobalBridge/Rootless_Global/G290BalancedCylinderCurrent.lean": [
+      "omegaNoteArity"
+    ],
+    "Interfaces/LocalGlobalBridge/Rootless_Global/G438FiniteHaarFamilies.lean": [
+      "omegaNoteArity"
+    ],
+    "Interfaces/LocalGlobalBridge/Rootless_Global/G439UnaryCapacity.lean": [
+      "omegaRootConeIndicator"
+    ],
+    "Interfaces/LocalGlobalBridge/Rootless_Global/G313SectorFluxPairing.lean": [
+      "omegaNoteArity"
+    ],
+    "Interfaces/LocalGlobalBridge/Rootless_Global/G340BalancedSectorCoMovingDirichlet.lean": [
+      "omegaNoteArity"
+    ],
+    "Interfaces/LocalGlobalBridge/Rootless_Global/G271SectorShellCurrent.lean": [
+      "omegaNoteArity"
+    ],
+    "Interfaces/LocalGlobalBridge/Rootless_Global/G350SectorDtNLimitOperator.lean": [
+      "omegaNoteArity"
+    ],
+    "Interfaces/LocalGlobalBridge/Rootless_Global/G303BalancedEnergyFormula.lean": [
+      "omegaNoteArity"
+    ],
+    "Interfaces/LocalGlobalBridge/Rootless_Global/G441ShiftedHaarBoundaryData.lean": [
+      "omegaNoteDecay"
+    ],
+    "Interfaces/LocalGlobalBridge/Rootless_Global/G430RadialEnergyAccounting.lean": [
+      "omegaRadialVariation",
+      "omegaRootConeIndicator"
+    ],
+    "Interfaces/LocalGlobalBridge/Rootless_Global/G309DipoleInfiniteSupport.lean": [
+      "omegaNoteArity"
+    ],
+    "Interfaces/LocalGlobalBridge/Rootless_Global/G456HaarCommonCutConvergence.lean": [
+      "omegaNoteArity"
+    ],
+    "Interfaces/LocalGlobalBridge/Rootless_Global/G699HaarFiniteResponseCommutant.lean": [
+      "omegaNoteArity"
+    ],
+    "Interfaces/LocalGlobalBridge/Rootless_Global/G443LinearHaarTrace.lean": [
+      "omegaNoteArity"
+    ],
+    "Interfaces/LocalGlobalBridge/Rootless_Global/G586TernaryCorrectionLayers.lean": [
+      "omegaNoteArity"
+    ],
+    "Interfaces/LocalGlobalBridge/Rootless_Global/G267SectorCutEnergy.lean": [
+      "omegaNoteArity",
+      "omegaNoteDecay"
+    ],
+    "Interfaces/LocalGlobalBridge/Rootless_Global/G394SectorSingleRayObstruction.lean": [
+      "omegaNoteArity",
+      "omegaNoteDecay"
+    ],
+    "Interfaces/LocalGlobalBridge/Rootless_Global/G352UnaryTraceCompletion.lean": [
+      "omegaRootConeIndicator"
+    ],
+    "Interfaces/LocalGlobalBridge/Rootless_Global/G432RadialCapacitySharpness.lean": [
+      "omegaFiniteVariation_cone_distance_lower",
+      "omegaGeometricVariationProfile",
+      "omegaNoteArity",
+      "omegaNoteDecay",
+      "omegaRadialVariation",
+      "omegaRootConeIndicator"
+    ],
+    "Interfaces/LocalGlobalBridge/Rootless_Global/G442ActualHaarModeTrace.lean": [
+      "omegaNoteDecay"
+    ],
+    "Interfaces/LocalGlobalBridge/Rootless_Global/G449FiniteHaarEnergyOperator.lean": [
+      "omegaNoteArity"
+    ],
+    "Interfaces/LocalGlobalBridge/Rootless_Global/G426TrackedCylinderTrace.lean": [
+      "omegaNoteArity",
+      "omegaNoteDecay"
+    ],
+    "Interfaces/LocalGlobalBridge/Rootless_Global/G347SelectedTraceCutObstruction.lean": [
+      "omegaRootConeIndicator"
+    ],
+    "Interfaces/LocalGlobalBridge/Rootless_Global/G429RadialVariationCarrier.lean": [
+      "omegaRadialVariation",
+      "omegaRootConeIndicator"
+    ],
+    "Interfaces/LocalGlobalBridge/Rootless_Global/G433CofinalHaarEnergyOrthogonality.lean": [
+      "omegaNoteArity"
+    ],
+    "Interfaces/LocalGlobalBridge/Rootless_Global/G307BalancedPairGeometry.lean": [
+      "omegaNoteArity"
+    ],
+    "Interfaces/LocalGlobalBridge/Rootless_Global/G440SelectedConeLaminarity.lean": [
+      "omegaNoteArity"
+    ],
+    "Interfaces/LocalGlobalBridge/Rootless_Global/G302BalancedShellRecursion.lean": [
+      "omegaNoteArity"
+    ],
+    "Interfaces/LocalGlobalBridge/Rootless_Global/G268BalancedNontrivial.lean": [
+      "omegaNoteArity",
+      "omegaNoteDecay"
+    ],
+    "Interfaces/LocalGlobalBridge/Rootless_Global/G562HaarConcreteNoncommutativity.lean": [
+      "omegaNoteDecay"
+    ],
+    "Interfaces/LocalGlobalBridge/Rootless_Global/G310SimplifiedSectorEnergy.lean": [
+      "omegaNoteArity",
+      "omegaNoteDecay"
+    ],
+    "Interfaces/LocalGlobalBridge/Rootless_Global/G445HaarFamilySpectralExtension.lean": [
+      "omegaNoteArity"
+    ],
+    "Interfaces/LocalGlobalBridge/Rootless_Global/G318CertifiedCutFiniteDtN.lean": [
+      "omegaNoteArity"
+    ],
+    "Interfaces/LocalGlobalBridge/Rootless_Global/G447FiniteHarmonicBoundaryExtension.lean": [
+      "omegaNoteArity"
+    ],
+    "Interfaces/LocalGlobalBridge/ConsolidatedRun2/B08UniformForwardLayers.lean": [
+      "omegaRootConeIndicator"
+    ],
+    "Interfaces/LocalGlobalBridge/ConsolidatedR95/P55TernaryLift.lean": [
+      "omegaNoteDecay"
+    ],
+    "Interfaces/LocalGlobalBridge/ConsolidatedR96/P55Closed.lean": [
+      "omegaNoteArity",
+      "omegaNoteDecay"
+    ],
+    "Interfaces/LocalGlobalBridge/ConsolidatedR93/P55StageScale.lean": [
+      "omegaNoteDecay"
+    ],
+    "Interdisciplinary/B10_B14/LocalStar/WiredClosedForm.lean": [
+      "wiredR_closed"
+    ],
+    "Verification/Audit/LocalStarAudit/Run.lean": [
+      "wiredR_closed"
+    ],
+    "Verification/Audit/ResearchAudit/Run.lean": [
+      "omegaFiniteVariation_cone_distance_lower",
+      "omegaGeometricVariationProfile",
+      "omegaRadialVariation",
+      "omegaRootConeIndicator"
+    ],
+    "PHASE_III/Phase3_0004/ProfileScale.lean": [
+      "omegaNoteDecay"
+    ],
+    "PHASE_III/Phase3_0061/TightPrecision.lean": [
+      "p3bk_safe_square_tail"
+    ],
+    "PHASE_III/Phase3_0072/WiredGreenBridge.lean": [
+      "wiredR_closed"
+    ],
+    "PHASE_III/Phase3_0072/OmegaWiredComparison.lean": [
+      "omegaRootConeIndicator"
+    ],
+    "PHASE_III/Phase3_0072/BlaschkeCoordinates.lean": [
+      "p3bv_single_shift_add"
+    ],
+    "PHASE_III/Phase3_0052/EdgeTail.lean": [
+      "omegaNoteArity",
+      "omegaNoteDecay"
+    ],
+    "PHASE_III/Phase3_0053/EdgeDomination.lean": [
+      "omegaNoteArity",
+      "omegaNoteDecay"
+    ],
+    "PHASE_III/Phase3_0051/LimitCoordinates.lean": [
+      "omegaNoteDecay"
+    ],
+    "PHASE_III/Phase3_0051/FiniteCarrier.lean": [
+      "omegaNoteDecay"
+    ],
+    "PHASE_III/Phase3_0006/ProfileLimit.lean": [
+      "omegaNoteArity",
+      "omegaNoteDecay"
+    ],
+    "PHASE_III/Phase3_0050/EdgeProfiles.lean": [
+      "omegaNoteArity",
+      "omegaNoteDecay"
+    ]
+  },
+  "inspected": [
+    "G254NoteTreeHarmonicRatio",
+    "G255NoteSectorProfiles",
+    "G429RadialVariationCarrier",
+    "G430RadialEnergyAccounting",
+    "G432RadialCapacitySharpness",
+    "G338CoMovingPrimitiveVariation",
+    "G342FiniteCoMovingVariations",
+    "G347SelectedTraceCutObstruction",
+    "G592HaarEdgeCoordinatePair",
+    "G593HaarFiniteEdgeProjection",
+    "G594HaarBalancedShellProjection",
+    "G596MarkedShellProjector",
+    "G557HaarCompletionModuleLaws",
+    "G559HaarCommutatorSkew",
+    "Phase3_0065.AdjacentDefect",
+    "Phase3_0068.OutgoingCoherence",
+    "Phase3_0069.SingleDepthShift",
+    "Phase3_0071.NormalGalerkin",
+    "Phase3_0072.WiredGreenBridge",
+    "Phase3_0072.OmegaWiredComparison",
+    "Phase3_0072.BlaschkeCoordinates",
+    "Phase3_0072.NestedGalerkin",
+    "LocalStar.WiredClosedForm",
+    "LocalStar.WiredBase"
+  ]
+}

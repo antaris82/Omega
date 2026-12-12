@@ -1,0 +1,10 @@
+/tmp/p3gk_ctl/W2.lean:44:4: error: 'change' tactic failed, pattern
+  ffDRPProtectedRound p g f (A p (ffDRPBank p g o [a + d, a + -d]) (ffDRPStoredTrain p g (s (s o)) xs)) =
+    A p (ffDRPStored p g a d (s (s o))) (ffDRPStoredTrain p g (s (s (s (s o)))) xs)
+is not definitionally equal to target
+  ffDRPProtectedRound p g f (A p (ffDRPBank p g o [a + d, a + -d]) (ffDRPStoredTrain p g (s (s o)) xs)) =
+    ffDRPStoredTrain p g (s (s o)) ((d, a) :: xs)
+'LocalStar.Rootless.ffDRPStoredTrain' depends on axioms: [propext, Quot.sound]
+'LocalStar.Rootless.ff_drp_protected_train_advance' depends on axioms: [propext, Quot.sound]
+'LocalStar.Rootless.ff_drp_protected_train_write' depends on axioms: [propext, sorryAx, Quot.sound]
+'LocalStar.Rootless.ff_drp_register_energy_origin_ambiguous' depends on axioms: [propext, Quot.sound]

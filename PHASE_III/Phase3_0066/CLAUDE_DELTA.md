@@ -1,0 +1,7 @@
+# Hostübergabe 3.0066
+Basis HOST_BASELINE_3.0065.json (1849 Module), kein Patch. Tatsächlicher Export 3.0065: N16 T255 V524 und 16 Prämissenrecords/103 Binder übernommen. 11 isolierte Deklarationen aus 3.0065 nun konfiguriert.
+
+1. CLEAN_VERIFY; inkrementelle Integration genau Phase3_0065.AdjacentDefect (1 Modul) mit --graph --premises; Axiomprofile mit HOST_STATUS_3.0065.tsv abgleichen.
+2. Isolierter Runner Phase3_0066: EmbeddedGram (7) und RelativeMoments (8). Nur propext, Quot.sound zulassen, keine Warnungen. Insbesondere RFL/defeq natCast_succ und comp_uDZ, kontrollierte sumC-Rewrites, Rekursion bei verändertem Akkumulator, IH und Trace-Faktorisierung prüfen. Keine Aussagen abschwächen; Fehler minimal beheben. Keine Wiederholung existierender gInv_gram.
+3. Unabhängige mathematische Gegenprüfung der Gram-Identität und der B13-Rückziehung; g=0, g=1, variable g (effektive Elternleitwerte); Randbedingung/Koordinatenpaarung vs behauptete Selektion. Keine physikalische Wahl von b oder Vorzeichen. Zwei-Geraden-Algebra generisch; J-Kommutantenobstruktion und Normalenwegprodukte getrennt. Prüfe Spektralmoment-Rekursion bis >4 und nichtkommutierende Beispiele. EXACT_CHECK.log mitgeliefert (760); 3.0065 erneut identisch (663).
+4. P97 jetzt produktiv; unveränderter historischer Satz, keine globale LPO-Elimination. Σ₁, SequenceLifting, N6 literal k=0, B4, alte offene Pflichten erhalten. R218 externe Evidenz wie zuvor. Kein lokaler neuer Kerneltest behauptet.

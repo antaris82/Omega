@@ -1,0 +1,9 @@
+source	dependent	status
+Phase3_0174.GenesisOrientedAdjacency	Phase3_0175.GenesisPolarKernel	NATIVE_CANDIDATE
+Phase3_0053.FiniteDensity	Direct historical polar kernel	ANALYTIC_CONDITIONAL
+Phase3_0119.EdgeTransport	Phase3_0175.GenesisPolarKernel	NATIVE_CANDIDATE
+Direct historical polar kernel	Finite-label leakage	ANALYTIC_HILBERT
+Phase3_0174.GenesisHaarExteriorReturn	Phase3_0175.GenesisExteriorOutlet	NATIVE_CANDIDATE
+Phase3_0115.PrimitiveObservation	Phase3_0175.GenesisExteriorOutlet	NATIVE_CANDIDATE
+Phase3_0172.GenesisLateralNamed	Matched-energy outgoing cell	ANALYTIC_CONDITIONAL
+Phase3_0174.GenesisParallelCommutation	Matched-energy outgoing cell	ANALYTIC_CONDITIONAL

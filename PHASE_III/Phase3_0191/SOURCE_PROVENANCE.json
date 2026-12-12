@@ -1,0 +1,62 @@
+{
+  "status": "six Dot targets adapted only in import; eleven new native candidates; guarded check pending",
+  "host_base_anchor": "01c0acac8cf611cacc8c3e65b44cd44b32d32ec3980ee9bce91f9785480d0885",
+  "modules": {
+    "GenesisFoilAffineSegment": {
+      "candidate_sha256": "baffa583b0a1487007fff6b8aed3aec2a50d5a3f2d83f8090e660bd92ca7151b",
+      "targets": [
+        "LocalStar.Rootless.ff_foil_joint_affine_segment",
+        "LocalStar.Rootless.ff_foil_residual_segment_both",
+        "LocalStar.Rootless.ff_foil_affine_line_two_zeros",
+        "LocalStar.Rootless.ff_foil_affine_three_point_no_cover"
+      ],
+      "status": "new candidate; no local kernel check"
+    },
+    "GenesisFoilCellMixing": {
+      "candidate_sha256": "d709310942858e7063cb9423808212eae56bfa0993c8413939382c8474e331c5",
+      "targets": [
+        "LocalStar.Rootless.ff_foil_cell_mix_normal_pair",
+        "LocalStar.Rootless.ff_foil_cell_reflect_pair",
+        "LocalStar.Rootless.ff_foil_cell_reflect_right_read",
+        "LocalStar.Rootless.ff_foil_cell_reflect_cross",
+        "LocalStar.Rootless.ff_foil_cell_reflect_spectator"
+      ],
+      "status": "new candidate; no local kernel check"
+    },
+    "GenesisFoilRaceBudget": {
+      "candidate_sha256": "c150536bc911d08e6637e65dae38c0945b2e2e86a7af7e9fb698121e37db3d93",
+      "targets": [
+        "LocalStar.Rootless.ff_foil_race_no_double_before_total",
+        "LocalStar.Rootless.ff_foil_race_not_both_below_at_total"
+      ],
+      "status": "new candidate; no local kernel check"
+    },
+    "GenesisFoilRotationMoments": {
+      "candidate_sha256": "c553d0266ef01e3cd1ec176ff92c1b6fec5b70d5690e2893a716409ca9a01a2b",
+      "targets": [
+        "LocalStar.Rootless.ff_foil_rotation_native_step",
+        "LocalStar.Rootless.ff_foil_rotation_native_energies",
+        "LocalStar.Rootless.ff_foil_rotation_actual_orbit",
+        "LocalStar.Rootless.ff_foil_rotation_actual_energy_isometry",
+        "LocalStar.Rootless.ff_foil_rotation_harmonic_coboundary",
+        "LocalStar.Rootless.ff_foil_rotation_harmonic_prefix"
+      ],
+      "status": "upstream isolated kernel checked; import-qualified candidate pending guard",
+      "upstream_sha256": "d59958997f0ef0351d9d96f22ff1345de53c46df3480be99cace94a47e3f8163",
+      "upstream_target_profiles": {
+        "LocalStar.Rootless.ff_foil_rotation_native_step": "propext, Quot.sound",
+        "LocalStar.Rootless.ff_foil_rotation_native_energies": "propext, Quot.sound",
+        "LocalStar.Rootless.ff_foil_rotation_actual_orbit": "propext, Quot.sound",
+        "LocalStar.Rootless.ff_foil_rotation_actual_energy_isometry": "propext, Quot.sound",
+        "LocalStar.Rootless.ff_foil_rotation_harmonic_coboundary": "propext, Quot.sound",
+        "LocalStar.Rootless.ff_foil_rotation_harmonic_prefix": "propext, Quot.sound"
+      }
+    }
+  },
+  "host_inputs": {
+    "CNNA_Phase_3.0190_ResidualRace_FullProject.zip": "0853bff67e4fc8b98b51c527d8421877f2374beb41db3fb9af970af844bb392e",
+    "Phase3_0190_HOSTLOGS.zip": "39f44888197af74d6851521f7b927d1c46825c185ca143cf699c82a9d0af0bfd",
+    "CNNA_3_0190_ResidualRace_countercheck.ipynb": "4d3370b462e9b0b547e82b2224d5da308e38dfacb96fdc107b2c5c404ce87ca1",
+    "CLAUDE_TO_CHATGPT_PHASE3_0190_RESIDUAL_RACE_HOST_REVIEW.md": "65d609334fb84360e11af144509e539f45fe4a2c7a69ae1ed52c9e55e5a70c5a"
+  }
+}

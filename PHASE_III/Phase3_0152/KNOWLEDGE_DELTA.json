@@ -1,0 +1,14 @@
+{
+  "status": "PENDING_CANONICAL_MERGE",
+  "host_confirmed_integrated": {"Phase3_0150": {"targets": 47, "modules": 5, "actual_graph": "host_evidence/Phase3_0151_HOSTLOGS.zip:Phase3_0151_HOSTLOGS/host/integration/graph_delta/graph.tsv", "actual_premises": "host_evidence/Phase3_0151_HOSTLOGS.zip:Phase3_0151_HOSTLOGS/host/integration/delta_premises.log"}},
+  "host_confirmed_detached": {"Phase3_0151": {"targets": 44, "modules": 5}},
+  "new_detached_candidates": {"Phase3_0152": {"targets": 44, "modules": 5, "kernel_status": "UNTESTED_ASSEMBLY"}},
+  "research_dependencies_not_kernel_edges": [
+    {"from": ["Phase3_0151.CrossedDyads", "Phase3_0152.PrimitiveWordSupport"], "to": "directed rank r bound", "status": "analytic"},
+    {"from": ["Phase3_0152.StrongPrimitiveSeed", "Phase3_0152.PrimitiveSeedTotality", "compatible Hilbert density bridge"], "to": "strong isometry closure; strong-star orthogonal closure; compact ideal", "status": "analytic conditional"},
+    {"from": ["Side Extended Quotient groupoid comparison", "marked maximal-label chart"], "to": "lag-reversing groupoid obstruction", "status": "analytic conditional"},
+    {"from": ["Phase3_0151.ReducedAutonomy", "Phase3_0152.DirectionalAutonomy"], "to": "directional information recovery", "status": "candidate companion"}
+  ],
+  "gate": "NOT_READY",
+  "blocker": "7bd97eec81950511"
+}

@@ -1,0 +1,10 @@
+finite_tail 3360 PASS
+finite_weight_domination 3360 PASS
+increment_factor 637 PASS
+power_bound 6370 PASS
+rotation_residual 1 PASS
+singleton_bound 720 PASS
+singleton_partial_fraction 720 PASS
+stable_profile 6370 PASS
+unit_square_bound 6370 PASS
+TOTAL 27908 PASS

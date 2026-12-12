@@ -1,0 +1,13 @@
+Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)
+CNNA 3.0171 detached validation with GenesisJointAperture.lean
+Base SHA-256: 00695e1de0fc4d7c3bf63457b09052523cb1e38abf2b6753ac00bef18c5b9311
+Aperture source SHA-256: 2da4c94db1da40fcf080708ff674cf446fa9fec1d2e69598be1ac98e8b0af44a
+Source SHA-256: a9c9e8075ea51777d2ed132ef50c7ead2df00339adcbffedeb5c8b4b29e896cb
+'LocalStar.Rootless.ff_fixed_front_lower' does not depend on any axioms
+'LocalStar.Rootless.ff_fixed_front_cofinal' does not depend on any axioms
+'LocalStar.Rootless.ff_fixed_side_disjoint' does not depend on any axioms
+'LocalStar.Rootless.ff_fixed_cut_screened' does not depend on any axioms
+'LocalStar.Rootless.ff_fixed_expr_screened' depends on axioms: [propext, Quot.sound]
+'LocalStar.Rootless.ff_fixed_binary_all_arities' depends on axioms: [Quot.sound]
+'LocalStar.Rootless.ff_fixed_eventual_read' depends on axioms: [propext, Quot.sound]
+'LocalStar.Rootless.ff_fixed_binary_equal_energy_indistinguishable' depends on axioms: [propext, Quot.sound]

@@ -1,0 +1,15 @@
+Phase 3.0186 host controls (compiled against the isolated delta oleans of the patched tree
+plus the integration build; Lean 4.35.0). Rejection of a mutant is not a refutation.
+
+W1_lag_sign   mutant: lag-two value of source(false) claimed = -352 (true value +352)
+              proof attempt: rw with ff_drp_lag_two_five_exact.1      -> REJECTED (unsolved goals 352 = -352)
+W2_numeral    mutant: 252+420 = 352+320+1 (673)                        -> REJECTED (not a definitional equality)
+W3_count      mutant: countL (repeat a n) = succ n                     -> REJECTED (type mismatch)
+W4_inlet      mutant: inlet realization with pw(succ n)*pw(n)           -> REJECTED (type mismatch)
+C1_em         Classical.em probe                                       -> ACCEPTED, profile shows Classical.choice
+                                                                          (fail-closed detector is live)
+P_unchanged   p1_lag  = ff_drp_lag_two_five_exact.1 (unchanged)        -> ACCEPTED [propext, Quot.sound]
+              p2_count = ff_drp_repeat_count (unchanged)               -> ACCEPTED, no axioms
+              p3_inlet = ff_drp_load_inlet_realization (unchanged)     -> ACCEPTED [propext, Quot.sound]
+Resource note: a first W1 variant (term-mode type ascription) aborted on maxRecDepth / heartbeats
+while unfolding unary numerals. Recorded as resource abort, not counted, replaced by the rw variant.

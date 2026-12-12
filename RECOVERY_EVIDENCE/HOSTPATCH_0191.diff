@@ -1,0 +1,59 @@
+--- a/PHASE_III/Phase3_0191/GenesisFoilCellMixing.lean
++++ b/PHASE_III/Phase3_0191/GenesisFoilCellMixing.lean
+@@ -61,7 +61,7 @@
+     B p (M p v k (ffBufferWord k d j))
+       (ffFoilCellReflect p v k c d i j a b (M p v k (ffBufferWord k c i))) = -(two*a*b) := by
+   rw [ff_foil_cell_reflect_right_read p v k c d h i j a b]
+-  dsimp only
++  skip
+   rw [ff_buffer_arms_orthogonal p v k d c (Ne.symm h) j i,
+     (ff_buffer_arm_gram p v k c).1 i,mul_one,mul_zero,add_zero,zero_add]
+ 
+--- a/PHASE_III/Phase3_0191/SOURCE_PROVENANCE.json
++++ b/PHASE_III/Phase3_0191/SOURCE_PROVENANCE.json
+@@ -13,7 +13,7 @@
+       "status": "new candidate; no local kernel check"
+     },
+     "GenesisFoilCellMixing": {
+-      "candidate_sha256": "dede011ebf483c22f2283d5474ecc3445889fc4871bf43612b5137cc315886b7",
++      "candidate_sha256": "d709310942858e7063cb9423808212eae56bfa0993c8413939382c8474e331c5",
+       "targets": [
+         "LocalStar.Rootless.ff_foil_cell_mix_normal_pair",
+         "LocalStar.Rootless.ff_foil_cell_reflect_pair",
+--- a/PHASE_III/Phase3_0191/CANDIDATE_INDEX.tsv
++++ b/PHASE_III/Phase3_0191/CANDIDATE_INDEX.tsv
+@@ -3,11 +3,11 @@
+ GenesisFoilAffineSegment.lean	25	LocalStar.Rootless.ff_foil_residual_segment_both	candidate	baffa583b0a1487007fff6b8aed3aec2a50d5a3f2d83f8090e660bd92ca7151b
+ GenesisFoilAffineSegment.lean	44	LocalStar.Rootless.ff_foil_affine_line_two_zeros	candidate	baffa583b0a1487007fff6b8aed3aec2a50d5a3f2d83f8090e660bd92ca7151b
+ GenesisFoilAffineSegment.lean	80	LocalStar.Rootless.ff_foil_affine_three_point_no_cover	candidate	baffa583b0a1487007fff6b8aed3aec2a50d5a3f2d83f8090e660bd92ca7151b
+-GenesisFoilCellMixing.lean	24	LocalStar.Rootless.ff_foil_cell_mix_normal_pair	candidate	dede011ebf483c22f2283d5474ecc3445889fc4871bf43612b5137cc315886b7
+-GenesisFoilCellMixing.lean	36	LocalStar.Rootless.ff_foil_cell_reflect_pair	candidate	dede011ebf483c22f2283d5474ecc3445889fc4871bf43612b5137cc315886b7
+-GenesisFoilCellMixing.lean	45	LocalStar.Rootless.ff_foil_cell_reflect_right_read	candidate	dede011ebf483c22f2283d5474ecc3445889fc4871bf43612b5137cc315886b7
+-GenesisFoilCellMixing.lean	59	LocalStar.Rootless.ff_foil_cell_reflect_cross	candidate	dede011ebf483c22f2283d5474ecc3445889fc4871bf43612b5137cc315886b7
+-GenesisFoilCellMixing.lean	68	LocalStar.Rootless.ff_foil_cell_reflect_spectator	candidate	dede011ebf483c22f2283d5474ecc3445889fc4871bf43612b5137cc315886b7
++GenesisFoilCellMixing.lean	24	LocalStar.Rootless.ff_foil_cell_mix_normal_pair	candidate	d709310942858e7063cb9423808212eae56bfa0993c8413939382c8474e331c5
++GenesisFoilCellMixing.lean	36	LocalStar.Rootless.ff_foil_cell_reflect_pair	candidate	d709310942858e7063cb9423808212eae56bfa0993c8413939382c8474e331c5
++GenesisFoilCellMixing.lean	45	LocalStar.Rootless.ff_foil_cell_reflect_right_read	candidate	d709310942858e7063cb9423808212eae56bfa0993c8413939382c8474e331c5
++GenesisFoilCellMixing.lean	59	LocalStar.Rootless.ff_foil_cell_reflect_cross	candidate	d709310942858e7063cb9423808212eae56bfa0993c8413939382c8474e331c5
++GenesisFoilCellMixing.lean	68	LocalStar.Rootless.ff_foil_cell_reflect_spectator	candidate	d709310942858e7063cb9423808212eae56bfa0993c8413939382c8474e331c5
+ GenesisFoilRaceBudget.lean	8	LocalStar.Rootless.ff_foil_race_no_double_before_total	candidate	c150536bc911d08e6637e65dae38c0945b2e2e86a7af7e9fb698121e37db3d93
+ GenesisFoilRaceBudget.lean	14	LocalStar.Rootless.ff_foil_race_not_both_below_at_total	candidate	c150536bc911d08e6637e65dae38c0945b2e2e86a7af7e9fb698121e37db3d93
+ GenesisFoilRotationMoments.lean	28	LocalStar.Rootless.ff_foil_rotation_native_step	candidate	c553d0266ef01e3cd1ec176ff92c1b6fec5b70d5690e2893a716409ca9a01a2b
+--- a/CLEAN_MANIFEST.tsv
++++ b/CLEAN_MANIFEST.tsv
+@@ -6122,12 +6122,12 @@
+ PHASE_III/Phase3_0191/ANALYTIC_EVIDENCE/UPSTREAM/GenesisFoilRotationMoments.lean.upstream.txt	d59958997f0ef0351d9d96f22ff1345de53c46df3480be99cace94a47e3f8163
+ PHASE_III/Phase3_0191/ANALYTIC_EVIDENCE/UPSTREAM/REEXECUTION.log	e375b693747648e627cd4c441ed1df1af3eeb8c868f02ccaacd2cd0399904e51
+ PHASE_III/Phase3_0191/ANALYTIC_EVIDENCE/UPSTREAM/foil_rotation_exact.py	30b6ab287a6538987c9ef9cfbb79d98a6470bfcda15cf4af7034b647681e451d
+-PHASE_III/Phase3_0191/CANDIDATE_INDEX.tsv	e6e374f31f8b84c0e502c65cfd5a03dfb57edf723b5ec7ed99fe37ac66e683d2
++PHASE_III/Phase3_0191/CANDIDATE_INDEX.tsv	31f50adef93e17fc502b396794d468751b24e20421b713e6d43ba5d54763a10f
+ PHASE_III/Phase3_0191/GenesisFoilAffineSegment.lean	baffa583b0a1487007fff6b8aed3aec2a50d5a3f2d83f8090e660bd92ca7151b
+-PHASE_III/Phase3_0191/GenesisFoilCellMixing.lean	dede011ebf483c22f2283d5474ecc3445889fc4871bf43612b5137cc315886b7
++PHASE_III/Phase3_0191/GenesisFoilCellMixing.lean	d709310942858e7063cb9423808212eae56bfa0993c8413939382c8474e331c5
+ PHASE_III/Phase3_0191/GenesisFoilRaceBudget.lean	c150536bc911d08e6637e65dae38c0945b2e2e86a7af7e9fb698121e37db3d93
+ PHASE_III/Phase3_0191/GenesisFoilRotationMoments.lean	c553d0266ef01e3cd1ec176ff92c1b6fec5b70d5690e2893a716409ca9a01a2b
+-PHASE_III/Phase3_0191/SOURCE_PROVENANCE.json	323a3d9a9772a853b9873c0d0288852d90efd3506049d0acfc2f0640e4afd2c6
++PHASE_III/Phase3_0191/SOURCE_PROVENANCE.json	4a79c883c828a00ef779509332fed5a2318e3967c700ea2e9f1a6267dcce50d0
+ PHASE_III/Phase3_0191/STAGING.json	894d9fb4b0f8d4d3afc6450999961d9e93ca37f66e6d501b89562fa22089ecda
+ PROVENANCE_VERSION.md	f093cc6c33f50bd29884f7c3fe9903e645ed58070b2a5041c8c3527d1c0324bb
+ Pending/Review/Rootless_F0_A1/FiniteResponseBridge.lean	a858bf4130d92bda74c8c90bb0aed4993a3c15cf85cb09934acd375a87023bc5

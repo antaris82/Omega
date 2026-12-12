@@ -1,0 +1,2 @@
+PASS: 5456 exact radial Gram instances and all one-edge increments in the sampled arity window.
+PASS: arity-tail arithmetic, telescoping and lower test for cutoffs 2 through 256.

@@ -1,0 +1,9 @@
+PASS original manifest: 7293 files
+PASS 6 host delivery hashes
+PASS host 0184 checksums: 55
+PASS annex checksums: 21
+PASS original 0184 target bindings: 43
+PASS exact host patch and 56 annex target bindings
+PASS 63 native Dot target bindings and 4 arithmetic endpoints
+Staged 0184 targets: 62 (old 43, replacement prefix 27 + 6 new prerequisites); detached 0185: 120
+PASS actual graph delta through 0183: 36170/396305/849973

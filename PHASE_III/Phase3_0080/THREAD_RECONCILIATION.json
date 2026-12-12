@@ -1,0 +1,19 @@
+{
+  "graph": {
+    "N": 31036,
+    "T": 327661,
+    "V": 692381
+  },
+  "actual_delta": {
+    "N": 15,
+    "T": 375,
+    "V": 868
+  },
+  "order_endpoints": 434,
+  "hilbert_endpoints": 493,
+  "note": "Actual T/V only, no candidate edges.",
+  "open": [
+    "New Lean proofs not locally kernel checked.",
+    "T19 global/bilateral, arbitrary relabelled radial sector construction, total sector projectors, Rev48 general, N6 literal k=0, B4, Sigma1, SequenceLifting, Fan remain open."
+  ]
+}

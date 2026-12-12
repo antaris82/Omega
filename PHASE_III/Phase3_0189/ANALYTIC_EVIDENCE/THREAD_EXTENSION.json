@@ -1,0 +1,33 @@
+{
+  "status": "staged semantic extension; no new kernel graph for detached candidates",
+  "actual_host_graph": {
+    "V": 874123,
+    "T": 406140,
+    "N": 36733
+  },
+  "continuum_orientation": "CONTINUUM_RESEARCH/FOIL_INTERFACE_GENESIS.md",
+  "positive": [
+    "certified two-sided comparison bound",
+    "conditional separated interval decision",
+    "conditional singular variational selection",
+    "rate rigidity on calibrated span"
+  ],
+  "obstructions": [
+    "exclusive linear records on coherent span",
+    "nonfactorization of occupancy through second moments",
+    "no uniform deterministic margin on connected calibration path",
+    "metric completion does not derive selector",
+    "exact energy and asymptotic equilibrium not automatically equivalent"
+  ],
+  "source_anchors": [
+    "Phase3_0090.ErrorDecomposition",
+    "Phase3_0091.GradientComparison",
+    "Phase3_0182.GenesisCofinalComplements",
+    "Phase3_0185.GenesisDRPMetastability",
+    "Phase3_0186.GenesisDRPFixedWindow",
+    "Phase3_0186.GenesisDRPPrimitiveRecurrence",
+    "Phase3_0187.GenesisDRPSourceCalibration",
+    "Phase3_0188.GenesisDRPRegionalReadBoundary"
+  ],
+  "resource_settings": "Upstream file-wide maxRecDepth and maxHeartbeats retained in port; re-audit required; not mathematical premises."
+}

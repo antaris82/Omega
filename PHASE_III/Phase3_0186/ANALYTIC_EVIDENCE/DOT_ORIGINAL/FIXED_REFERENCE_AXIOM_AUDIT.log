@@ -1,0 +1,20 @@
+Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)
+daf2e0359fbde054bad960c77e42fd6aa8053fc49759e5c9479fa81d86feddf4  drp-window/GenesisDRPFivePulse.lean
+93cb0f2c729fa784ae1614b766f41dfbdb29b1d8b245487a400486ca86e615fd  drp-window/GenesisDRPFixedLag.lean
+b932f71c8425fb55bd4a2156df6bb64a10b0bdc552a299160d67883c818793da  drp-window/GenesisDRPFixedReference.lean
+855f28cfacb0d070e0972ec5db2d4aa588c5d785a905ed2738103564512eaad1  drp-window/GenesisDRPHomometric.lean
+b7feaa1587e83206b10aea1a6ea0911833443735033cede13afbe722f5fceb57  drp-window/GenesisDRPStationaryContrast.lean
+62d5c817d221beb3dbe5649ed1a3c22ba22ae4ca8a0d9919b085af34970b328c  drp-window/GenesisDRPStationaryPort.lean
+3b1d7a594de08b6b777925f34c2b4e7f0d4f8d0096eb9518d7b7bcca8d66e2e3  drp-window/GenesisMixedRecord.lean
+aaf67b82a534dd71d921258bee5071966a04c4f41b018983f21ea34a0cbae29b  drp-window/GenesisRecordAperture.lean
+df52240352e26175ff23902cd195cefff90646a29c3a6dbcf3ce83f49d612595  drp-window/CNNA_Phase_3.0177_OutletGeometry_FullProject.zip
+Detached target; no full Lake build.
+'LocalStar.Rootless.ff_drp_reference_orbit_unit' depends on axioms: [propext, Quot.sound]
+'LocalStar.Rootless.ff_drp_reference_orbit_orthogonal' depends on axioms: [propext, Quot.sound]
+'LocalStar.Rootless.ff_drp_reference_difference_split' depends on axioms: [propext, Quot.sound]
+'LocalStar.Rootless.ff_drp_reference_sum' depends on axioms: [propext, Quot.sound]
+'LocalStar.Rootless.ff_drp_reference_sum_energy' depends on axioms: [propext, Quot.sound]
+'LocalStar.Rootless.ff_drp_reference_fixed_same_dynamics' depends on axioms: [propext, Quot.sound]
+'LocalStar.Rootless.ff_drp_reference_triplet_initial' depends on axioms: [propext, Quot.sound]
+'LocalStar.Rootless.ff_drp_reference_matched_contrast' depends on axioms: [propext, Quot.sound]
+'LocalStar.Rootless.ff_drp_reference_actual_sum' depends on axioms: [propext, Quot.sound]

@@ -1,0 +1,5 @@
+W1 ff_drp_batch_count_bracket: upper bracket without +1 (false: residual up to 1): rejected.
+W2 ff_drp_protected_train_write: (d,a) written instead of (a,d) (false): rejected.
+C1 Classical.em probe appended to GenesisDRPBatchCount: compiles, Classical.choice reported -> audit fails.
+P2 unchanged GenesisDRPBatchCount, P3 unchanged GenesisDRPProtectedTrain: clean.
+Compiled against the fresh integration with the delta oleans on LEAN_PATH. Rejection of a mutant is not a refutation.

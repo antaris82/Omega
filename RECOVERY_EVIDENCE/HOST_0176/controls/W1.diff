@@ -1,0 +1,4 @@
+77c77
+<     B p (ffPersistentPhasePacket p g n 𝟙) (ffPersistentPhasePacket p g (s n) (-𝟙)) = 𝟙 := by
+---
+>     B p (ffPersistentPhasePacket p g n 𝟙) (ffPersistentPhasePacket p g (s n) (-𝟙)) = 𝟘 := by

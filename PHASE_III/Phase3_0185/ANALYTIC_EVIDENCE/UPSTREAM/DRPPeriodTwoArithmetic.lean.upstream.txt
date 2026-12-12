@@ -1,0 +1,21 @@
+import Init
+
+namespace DRPPeriodTwoArithmetic
+
+def nextTimes4 (a t : Int) : Int := -8*a-3*t
+
+def emitTimes32 (a t : Int) : Int := -24*a+7*t
+
+theorem steadyMemory : nextTimes4 8 0 = 4*(-16) ∧ nextTimes4 6 (-16) = 4*0 := by decide
+
+theorem steadyOutput : emitTimes32 8 0 = 32*(-6) ∧ emitTimes32 6 (-16) = 32*(-8) := by decide
+
+theorem energySplit :
+    (2 : Int)*(-7)*(-7) = 98 ∧ (2 : Int)*(-1)*(-1) = 2 ∧
+        (8 : Int)*8+(6 : Int)*6 = 98+2 := by decide
+
+#print axioms steadyMemory
+#print axioms steadyOutput
+#print axioms energySplit
+
+end DRPPeriodTwoArithmetic

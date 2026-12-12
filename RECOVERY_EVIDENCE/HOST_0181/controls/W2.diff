@@ -1,0 +1,11 @@
+--- /tmp/p3gh_ctl/P2.lean	2026-12-09 14:07:26.804320066 +0100
++++ /tmp/p3gh_ctl/W2.lean	2026-12-09 14:07:26.814489722 +0100
+@@ -23,7 +23,7 @@
+ 
+ theorem ff_atlas_tail_prefix_blind (p : N) (g : FFLateralSite) (n : TreeN) :
+     E p (ffLateralOut p g n) = 𝟙 ∧
+-      ∀ j, TreeN.PathLE j n → ffAtlasTailRead p g (ffLateralOut p g n) j = Z p := by
++      ∀ j, TreeN.PathLE n j → ffAtlasTailRead p g (ffLateralOut p g n) j = Z p := by
+   refine ⟨?_,fun j hj => ?_⟩
+   · rw [← omegaHaarCompletion_pair_self]
+     exact (ff_buffer_arm_gram p g.node g.arity g.out).1 n

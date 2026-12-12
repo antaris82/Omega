@@ -1,0 +1,117 @@
+{
+  "assertion_limits": [
+    "Seven topic questions are not seven proven independent atoms and not seven automatic Future Research projects.",
+    "ChoiceNN implies UBC in the project; independence has not been established.",
+    "Conditional equivalence and multi-premise Horn closure preserve all typeclass/instance constraints.",
+    "No impossibility of formal proof follows merely from inability to derive it using the current library.",
+    "The 13_lock_structure.log is a head-level computational index, not a universal proof."
+  ],
+  "consolidation": [
+    {
+      "claim": "For each K carrying TOField, ComparisonChoice K and PositiveTraceChoice K are equivalent and each ↔ Sigma1Comprehension ∧ SequenceLifting K",
+      "label": "Comparison/PositiveTrace",
+      "status": "existing Lean theorems plus externally checked G774"
+    },
+    {
+      "claim": "The pair LPO ∧ UBC is equivalent to Sigma1Comprehension ∧ DecidedSigma1Presentability",
+      "label": "LPO & UBC presentation",
+      "status": "externally checked G774"
+    },
+    {
+      "claim": "ChoiceNN implies the project-specific UBC predicate; UBC and ChoiceNN are not established as independent generators",
+      "label": "ChoiceNN vs UBC",
+      "status": "library implication; not a proof of converse or independence"
+    },
+    {
+      "claim": "No derivation of the general FanPrinciple from the displayed LPO/UBC/ChoiceNN implication graph",
+      "label": "Topology fan",
+      "status": "absence in displayed graph, not proof of logical independence"
+    },
+    {
+      "claim": "SequenceLifting → FormClosed → UnrestrictedCompleteness in listed instantiated theorem scopes",
+      "label": "Completeness chain",
+      "status": "witness-supported implication schematic, do not generalize to all K/b or arbitrary forms"
+    }
+  ],
+  "current_action_policy": "research allowed for all heads; these counts are priority/evidence categories only",
+  "existing_lean_basis": [
+    {
+      "declaration": "LocalStar.Rootless.r35ComparisonChoice_iff_sigmaOne_lifting",
+      "sha256": "764155e88e2c0d16a89c21836b05119e24786f5b05bc7d44f413a5fa0b8dce7f",
+      "source_line": 149,
+      "source_path": "Interfaces/LocalGlobalBridge/Rootless_Global/G760SigmaOneComprehension.lean",
+      "type": "Quellanker Interfaces/LocalGlobalBridge/Rootless_Global/G760SigmaOneComprehension.lean:149"
+    },
+    {
+      "declaration": "LocalStar.Rootless.r35PositiveTrace_iff_sigmaOne_lifting",
+      "sha256": "764155e88e2c0d16a89c21836b05119e24786f5b05bc7d44f413a5fa0b8dce7f",
+      "source_line": 142,
+      "source_path": "Interfaces/LocalGlobalBridge/Rootless_Global/G760SigmaOneComprehension.lean",
+      "type": "Quellanker Interfaces/LocalGlobalBridge/Rootless_Global/G760SigmaOneComprehension.lean:142"
+    },
+    {
+      "declaration": "LocalStar.Rootless.r35LPO_of_sigmaOneComprehension",
+      "sha256": "764155e88e2c0d16a89c21836b05119e24786f5b05bc7d44f413a5fa0b8dce7f",
+      "source_line": 28,
+      "source_path": "Interfaces/LocalGlobalBridge/Rootless_Global/G760SigmaOneComprehension.lean",
+      "type": "Quellanker Interfaces/LocalGlobalBridge/Rootless_Global/G760SigmaOneComprehension.lean:28"
+    },
+    {
+      "declaration": "LocalStar.Rootless.r35SigmaOneComprehension_of_lpo_uniqueBinary",
+      "sha256": "764155e88e2c0d16a89c21836b05119e24786f5b05bc7d44f413a5fa0b8dce7f",
+      "source_line": 40,
+      "source_path": "Interfaces/LocalGlobalBridge/Rootless_Global/G760SigmaOneComprehension.lean",
+      "type": "Quellanker Interfaces/LocalGlobalBridge/Rootless_Global/G760SigmaOneComprehension.lean:40"
+    },
+    {
+      "declaration": "LocalStar.Rootless.r36DecidedSigmaOnePresentability_of_uniqueBinary",
+      "sha256": "fd1516d873fb896e5729ad79340e2af98d17200b957c5490d38c9e32a985ee50",
+      "source_line": 13,
+      "source_path": "Interfaces/LocalGlobalBridge/Rootless_Global/G765PresentationBoundaries.lean",
+      "type": "Quellanker Interfaces/LocalGlobalBridge/Rootless_Global/G765PresentationBoundaries.lean:13"
+    },
+    {
+      "declaration": "LocalStar.Rootless.r36UniqueBinary_of_sigmaOne_presentability",
+      "sha256": "fd1516d873fb896e5729ad79340e2af98d17200b957c5490d38c9e32a985ee50",
+      "source_line": 24,
+      "source_path": "Interfaces/LocalGlobalBridge/Rootless_Global/G765PresentationBoundaries.lean",
+      "type": "Quellanker Interfaces/LocalGlobalBridge/Rootless_Global/G765PresentationBoundaries.lean:24"
+    }
+  ],
+  "lock_graph_source": "PHASE_II/PREMISE_ATTACK_REV45/STAGED_G774/13_lock_structure.log",
+  "not_integrated_into_lake": true,
+  "old_head_counts": {
+    "direct": 10,
+    "not_related_by_current_witness_graph": 15,
+    "propagated": 22
+  },
+  "schema": "cnna.lock-basis-research-review.v1",
+  "source_rev47": "host-confirmed mathematical project unchanged",
+  "stage_G774": {
+    "kernel_status": "externally_reported_kernel_checked_not_productively_integrated",
+    "path": "PHASE_II/PREMISE_ATTACK_REV45/STAGED_G774/G774LockBasisConsolidation.lean",
+    "proof_log": "PHASE_II/PREMISE_ATTACK_REV45/STAGED_G774/12_G774.log",
+    "sha256": "2591a40836b690038460b30dcfa41fe413c02f3d4ecbcab9045d558d5ac5c45e",
+    "theorems": [
+      {
+        "axioms_reported": "none",
+        "name": "LocalStar.Rootless.r46LPO_UBC_iff_sigmaOne_decPres",
+        "statement": "(LPO ∧ UBC) ↔ (Σ1Comprehension ∧ DecidedSigma1Presentability)"
+      },
+      {
+        "axioms_reported": "propext;Quot.sound",
+        "name": "LocalStar.Rootless.r46ComparisonChoice_iff_positiveTrace",
+        "statement": "∀ {K : Type} [TOField K], r31ComparisonChoice K ↔ r34PositiveTraceChoice K"
+      }
+    ]
+  },
+  "suggested_questions": [
+    "LPO",
+    "UBC",
+    "ChoiceNN",
+    "FanPrinciple",
+    "SequenceLifting",
+    "FormClosed",
+    "UnrestrictedCompleteness"
+  ]
+}

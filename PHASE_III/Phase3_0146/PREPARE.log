@@ -1,0 +1,8 @@
+PASS staged census: 2 phases; core boundary: 2200 Lean source files
+PASS staged census: 2 phases; core boundary: 2200 Lean source files
+PREPARED /tmp/cnna146-prepared: 3 real Lake modules, 2134 total. No kernel or production promotion claimed.
+AuxiliaryLabels
+ProvenanceMoments
+ActualSparseInlet
+OutputRecord
+PREPARED /tmp/cnna146-prepared: 8 additional Lake modules, 2142 total. Canonical graph promotion and kernel checks pending.

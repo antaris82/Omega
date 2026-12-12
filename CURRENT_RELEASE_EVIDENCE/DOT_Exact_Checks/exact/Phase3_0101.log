@@ -1,0 +1,8 @@
+Adjacent-arity spectral plane: q, first coherent half-exit, first monitored half-survival
+2 2 2
+4 2 4
+8 4 13
+16 7 48
+32 13 183
+64 26 721
+PASS 30698 exact rational assertions; scalar plane and finite schedules only; no Lean execution

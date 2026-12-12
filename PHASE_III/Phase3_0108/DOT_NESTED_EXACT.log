@@ -1,0 +1,5 @@
+primitive depth 8, Haar depth 4: profile cross in [-0.04302769, 0.08893819]
+primitive depth 10, Haar depth 6: profile cross in [-0.00311708, 0.06136254]
+rational primitive-edge lower bound on residual overlap: 6793/5038848
+primitive depth 11, Haar depth 7: profile cross in [0.00623094, 0.05412750]
+PASS 20823 exact rational assertions

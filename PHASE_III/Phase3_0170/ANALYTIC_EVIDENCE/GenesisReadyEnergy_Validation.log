@@ -1,0 +1,9 @@
+Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)
+Baseline archive SHA-256: a18ec0c9ae8069fbac1832573412d3da7960ace8ce94ffd8d48d8457722858aa
+Detached named-carrier check, not a full build.
+'LocalStar.Rootless.ff_ready_word_dark_energy' depends on axioms: [propext, Quot.sound]
+'LocalStar.Rootless.ff_ready_word_dark_scaled' depends on axioms: [propext, Quot.sound]
+'LocalStar.Rootless.ff_ready_bank_transport_unchanged' depends on axioms: [propext, Quot.sound]
+'LocalStar.Rootless.ff_ready_actual_bank_not_reservoir' depends on axioms: [propext, Quot.sound]
+'LocalStar.Rootless.ff_ready_word_regional_change' depends on axioms: [propext, Quot.sound]
+'LocalStar.Rootless.ff_ready_actual_first_scaled' depends on axioms: [propext, Quot.sound]

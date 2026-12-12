@@ -1,0 +1,105 @@
+[
+  {
+    "historical_source": "PHASE_II/CONSOLIDATION_R50/STAGED/CoxeterCliffordJoint.lean",
+    "sha256": "46ae677909eefae8afdd2cbd92f0609800843ed533cbd783615aa870b8849bda",
+    "decision": "superseded",
+    "reason": "ConsolidatedRun2.B03_CoxeterShell plus upow_five, upow_ten, conj_phi, nupow_five; only a conjunction and alias, no new theorem of group structure.",
+    "status": "retain historical source as evidence, do not register duplicate bundle",
+    "staged_module": "",
+    "targets": []
+  },
+  {
+    "historical_source": "PHASE_II/CONVERGENCE_AUDIT_REV39/G768NonvacuityCandidates.lean",
+    "sha256": "3489cb9fef4aff802b7f43f5bc50bf35d89685d8530f5502553ad8efea55bb0c",
+    "decision": "stage",
+    "reason": "Explicit tracked zero and alternating-zero nonvacuity; relevant to foundational nonvacuity.",
+    "status": "host compiled as reported; guard and registration pending",
+    "staged_module": "PHASE_III/Phase3_0197/G768NonvacuityCandidates.lean",
+    "targets": [
+      "LocalStar.TransverseAlternating.r39AlternatingZero_app",
+      "LocalStar.Rootless.r39TrackedHaarZero_nonempty",
+      "LocalStar.Rootless.r39TrackedHaarZero_pinned"
+    ]
+  },
+  {
+    "historical_source": "PHASE_II/RESEARCH_R221_BRIDGES/R221_Bruecken_Lean_Kandidaten.lean",
+    "sha256": "2c3023e1f384d41ea0d92219cf2b9ded2f258d8f3d4946e67b4d6994e3fed951",
+    "decision": "stage",
+    "reason": "Signed complex/split response links and actual P55 plane; distinct named bridge endpoints.",
+    "status": "host compiled as reported; guard and registration pending",
+    "staged_module": "PHASE_III/Phase3_0197/R221_Bruecken_Lean_Kandidaten.lean",
+    "targets": [
+      "LocalStar.Rootless.r221_signed_negPair_involutive",
+      "LocalStar.Rootless.r221_signed_split_minus_graph",
+      "LocalStar.Rootless.r221_signed_split_conjugates_complex",
+      "LocalStar.Rootless.r221_signed_complex_plus_to_minus",
+      "LocalStar.Rootless.r221_P55_complex_square",
+      "LocalStar.Rootless.r221_P55_split_square",
+      "LocalStar.Rootless.r221_P55_coordinates_injective",
+      "LocalStar.Rootless.r221_P55_J_not_sector_commutant",
+      "LocalStar.Rootless.r221_P55_J_generator_energy"
+    ]
+  },
+  {
+    "historical_source": "PHASE_II/RESEARCH_R55/STAGED/R55PB01DepthNoDigits.lean",
+    "sha256": "347497160f9f152f1c95323d962910f799b271a28e3ab5eb39e9bc1ee1d9204d",
+    "decision": "stage",
+    "reason": "Explicit depth quotient information loss, directly relevant to logical fibres.",
+    "status": "host compiled as reported; guard and registration pending",
+    "staged_module": "PHASE_III/Phase3_0197/R55PB01DepthNoDigits.lean",
+    "targets": [
+      "LocalStar.ArithBoundary.no_digit_sensitive_head_factorization"
+    ]
+  },
+  {
+    "historical_source": "PHASE_II/RESEARCH_R55/STAGED/R55PB04CylinderEntourages.lean",
+    "sha256": "f38212f12299bbe6fa4297e273656bbb1c6edb741108f08f59fbffd8956097c5",
+    "decision": "stage",
+    "reason": "Finite prefix equality, refinement and separation; direct logical foil base.",
+    "status": "host compiled as reported; guard and registration pending",
+    "staged_module": "PHASE_III/Phase3_0197/R55PB04CylinderEntourages.lean",
+    "targets": [
+      "LocalStar.ArithBoundary.cylinderAgree_step",
+      "LocalStar.ArithBoundary.cylinderAgree_separates",
+      "LocalStar.ArithBoundary.cylinderAgree_refl",
+      "LocalStar.ArithBoundary.cylinderAgree_symm",
+      "LocalStar.ArithBoundary.cylinderAgree_trans"
+    ]
+  },
+  {
+    "historical_source": "PHASE_II/RESEARCH_R55/STAGED/R55PB11DistanceToResponse.lean",
+    "sha256": "2f46b92594ea25fd9f684c26cfc21a9536b5671a1140cb4ed5119cda17bbdf55",
+    "decision": "stage",
+    "reason": "Distance equivariance implies labelled DtN agreement; not a geometric identification.",
+    "status": "host compiled as reported; guard and registration pending",
+    "staged_module": "PHASE_III/Phase3_0197/R55PB11DistanceToResponse.lean",
+    "targets": [
+      "LocalStar.ArithBoundary.distance_equivariance_implies_effective_DtN"
+    ]
+  },
+  {
+    "historical_source": "PHASE_II/RESEARCH_R70/CANDIDATES/HaarLimitNamedSup.lean",
+    "sha256": "e765a14edced49e6c78e2c167a7d83487cafeadedd0f548bdbe3b04210b4ca1b",
+    "decision": "stage",
+    "reason": "Names and located supremum obligation for strong limits; central to logical foil.",
+    "status": "host compiled as reported; guard and registration pending",
+    "staged_module": "PHASE_III/Phase3_0197/HaarLimitNamedSup.lean",
+    "targets": [
+      "LocalStar.Rootless.r70_truncationData_iff_namedSup",
+      "LocalStar.Rootless.r70_haarComplete_of_scalar_uniqueChoice_namedSup",
+      "LocalStar.Rootless.r70_haarComplete_requires_namedSup"
+    ]
+  },
+  {
+    "historical_source": "PHASE_II/RESEARCH_R71/CANDIDATES/R71C_OneEdgeReuse.lean",
+    "sha256": "6764c008168b4eb17b4ba32a2782340c496b50eed6c23df869d3bca00595581d",
+    "decision": "stage",
+    "reason": "One-edge potential reuse identifies equivalent native representatives.",
+    "status": "host compiled as reported; guard and registration pending",
+    "staged_module": "PHASE_III/Phase3_0197/R71C_OneEdgeReuse.lean",
+    "targets": [
+      "LocalStar.Rootless.r71G282Unit_edgeDrop",
+      "LocalStar.Rootless.r71G282Unit_eq_r67C_U0"
+    ]
+  }
+]

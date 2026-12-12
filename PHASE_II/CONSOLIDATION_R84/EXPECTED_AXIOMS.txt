@@ -1,0 +1,15 @@
+LocalStar.Rootless.r83C_clamp01_fixed
+LocalStar.Rootless.r83C_sqrt01_square_on_unit
+LocalStar.Rootless.r83C_nonneg_square_root_unique
+LocalStar.Rootless.r83C_sqrt01_characterization
+LocalStar.Rootless.r84C_clampQ_scale
+LocalStar.Rootless.r84C_clampR_indep
+LocalStar.Rootless.r84C_le_bound
+LocalStar.Rootless.r84C_bound_le_A
+LocalStar.Rootless.r84C_sqk_square
+LocalStar.Rootless.r84C_sqk_indep
+LocalStar.Rootless.r84C_sqrtR
+LocalStar.Rootless.r84C_sqrtR_nonneg
+LocalStar.Rootless.r84C_sqrtR_square
+LocalStar.Rootless.r84C_sqrtR_unique
+LocalStar.Rootless.r84C_sqrtR_eq_sqrt01

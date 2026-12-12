@@ -1,0 +1,15 @@
+actual_core_distance: 256 PASS
+actual_core_energy: 256 PASS
+actual_core_iteration: 128 PASS
+actual_core_reversibility: 128 PASS
+actual_full_budget: 320 PASS
+actual_masked_budget: 640 PASS
+constant_position_radical: 128 PASS
+form_equivalence: 128 PASS
+frozen_constant: 128 PASS
+global_dyadic_budget: 256 PASS
+joint_dyadic_budget: 256 PASS
+negative_controls: 3 PASS
+sharp_tail_factor: 24 PASS
+time_modulus: 128 PASS
+TOTAL: 2779 PASS; finite exact model, not Lean execution

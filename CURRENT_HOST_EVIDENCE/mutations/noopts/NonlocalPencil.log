@@ -1,0 +1,5 @@
+'LocalStar.Rootless.p3nl_quinary_angle' depends on axioms: [propext, Quot.sound]
+'LocalStar.Rootless.p3nl_common_ancestor_dark' depends on axioms: [propext, Quot.sound]
+'LocalStar.Rootless.p3nl_pencil_sign' depends on axioms: [propext, Quot.sound]
+'LocalStar.Rootless.p3nl_cubic_error' depends on axioms: [propext, Quot.sound]
+'LocalStar.Rootless.p3nl_ancestor_contrast_sign' depends on axioms: [propext, Quot.sound]

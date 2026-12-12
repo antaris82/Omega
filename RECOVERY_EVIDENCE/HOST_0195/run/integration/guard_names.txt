@@ -1,0 +1,13 @@
+LocalStar.Rootless.ff_foil_diagonal_attenuation_compare
+LocalStar.Rootless.ff_foil_drain_initial_dark
+LocalStar.Rootless.ff_foil_drain_input_comm
+LocalStar.Rootless.ff_foil_drain_old_advance
+LocalStar.Rootless.ff_foil_drain_opposite_orbits
+LocalStar.Rootless.ff_foil_drain_orbit
+LocalStar.Rootless.ff_foil_drain_outgoing_energy
+LocalStar.Rootless.ff_foil_drain_round_inverse
+LocalStar.Rootless.ff_foil_drain_round_pair
+LocalStar.Rootless.ff_foil_drain_selected
+LocalStar.Rootless.ff_foil_drain_senary_opposite
+LocalStar.Rootless.ff_foil_drain_spectator
+LocalStar.Rootless.ff_foil_fixed_state_no_entry

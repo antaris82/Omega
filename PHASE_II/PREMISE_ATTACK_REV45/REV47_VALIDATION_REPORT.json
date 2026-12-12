@@ -1,0 +1,19 @@
+{
+  "schema": "cnna.rev47.verification.v1",
+  "base": "Rev46 host-confirmed (user-uploaded archive)",
+  "existing_lean_files_preserved": 1503,
+  "new_staged_lean": 2,
+  "productive_module_changes": 0,
+  "provenance": "26 imported witness references, original exact lemma sources and SHA-256 verified; G773 externally kernel-reviewed per uploaded logs",
+  "kernel_executed_in_current_environment": false,
+  "policy_static_tests": "PASS",
+  "status": "candidate_pending_host_lean_recheck",
+  "global_D": {
+    "direct": 10,
+    "indirect": 22,
+    "unblocked_by_current_evidence": 15
+  },
+  "local_V_active": 47,
+  "future_research_project_count": 3,
+  "astra_ready": false
+}

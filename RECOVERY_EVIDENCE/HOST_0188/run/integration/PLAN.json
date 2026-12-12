@@ -1,0 +1,28 @@
+{
+  "baseline": "incremental:5d00acf8558aed3b",
+  "last_full_release": "3.0004",
+  "changed": [
+    "Phase3_0187.GenesisDRPBeforeRead",
+    "Phase3_0187.GenesisDRPPortInverse",
+    "Phase3_0187.GenesisDRPSourceCalibration",
+    "Phase3_0187.GenesisDRPStepLemmas"
+  ],
+  "affected": [
+    "Phase3_0187.GenesisDRPBeforeRead",
+    "Phase3_0187.GenesisDRPPortInverse",
+    "Phase3_0187.GenesisDRPSourceCalibration",
+    "Phase3_0187.GenesisDRPStepLemmas"
+  ],
+  "optional_libraries": [],
+  "math_audit": [
+    "Phase3_0187.GenesisDRPBeforeRead",
+    "Phase3_0187.GenesisDRPPortInverse",
+    "Phase3_0187.GenesisDRPSourceCalibration",
+    "Phase3_0187.GenesisDRPStepLemmas"
+  ],
+  "technical_audits": [],
+  "scope": "source delta plus reverse import closure; no fresh global premise/T/V export",
+  "baseline_sha256": "348c125eeec09e3d2626e3b2d33b06d67796ec42b71d15aef39578dd30018359",
+  "premise_export_requested": true,
+  "graph_export_requested": true
+}

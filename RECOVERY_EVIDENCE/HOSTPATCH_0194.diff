@@ -1,0 +1,73 @@
+--- a/CNNA_Phase_3.0194/PHASE_III/Phase3_0194/GenesisFoilOutgoingOrientation.lean	2026-12-10 19:07:50.000000000 +0100
++++ b/CNNA_Phase_3.0194/PHASE_III/Phase3_0194/GenesisFoilOutgoingOrientation.lean	2026-12-10 20:22:21.191444663 +0100
+@@ -143,12 +143,12 @@
+   | nil =>
+     change ffFoilDrainRound p g c (A p (S p a (M p g c)) (S p b (M p g d))) = _
+     rw [drain_round_add,drain_round_scale,drain_round_scale,
+-      ff_foil_drain_selected p g c hco,ff_foil_drain_spectator p g c d hcd hdo hdi]
++      ff_foil_drain_selected p g c hco,ff_foil_drain_spectator p g c d hcd hdo hdi]; rfl
+   | cons k n ih =>
+     cases k
+     change ffFoilDrainRound p g c (I p (ffFoilDrainRound p g c) (s n) (ffFoilDrainInput p g c d a b)) = _
+     rw [ih,drain_round_add,drain_round_scale,drain_round_scale,
+-      ff_foil_drain_old_advance p g c hco,ff_foil_drain_spectator p g c d hcd hdo hdi]
++      ff_foil_drain_old_advance p g c hco,ff_foil_drain_spectator p g c d hcd hdo hdi]; rfl
+ 
+ theorem ff_foil_drain_outgoing_energy (p : N) (g : FFLateralSite) (c d : Child (r248Arity g.arity))
+     (hco : c.idx ≠ g.out.idx) (hcd : c.idx ≠ d.idx) (hdo : d.idx ≠ g.out.idx)
+--- a/CNNA_Phase_3.0194/PHASE_III/Phase3_0194/SOURCE_PROVENANCE.json	2026-12-10 19:11:38.000000000 +0100
++++ b/CNNA_Phase_3.0194/PHASE_III/Phase3_0194/SOURCE_PROVENANCE.json	2026-12-10 20:22:21.198541829 +0100
+@@ -3,7 +3,7 @@
+   "host_base_anchor": "78ae65316c24dc26c448189af45393a7859c2bab405260eb76cff9db790ba194",
+   "modules": {
+     "GenesisFoilOutgoingOrientation": {
+-      "candidate_sha256": "7d4bc62d26b67f0c106529e593ad84d36d12fe4f316d8fe0370f0f934ac2bd9f",
++      "candidate_sha256": "4890067543bdaf713638c02295f03a7a170db320289bb4062fdfd888a2ef0e4b",
+       "targets": [
+         "LocalStar.Rootless.ff_foil_drain_round_pair",
+         "LocalStar.Rootless.ff_foil_drain_round_inverse",
+--- a/CNNA_Phase_3.0194/PHASE_III/Phase3_0194/CANDIDATE_INDEX.tsv	2026-12-10 19:11:38.000000000 +0100
++++ b/CNNA_Phase_3.0194/PHASE_III/Phase3_0194/CANDIDATE_INDEX.tsv	2026-12-10 20:22:21.279974066 +0100
+@@ -1,14 +1,14 @@
+ file	line	declaration	status	sha256
+-GenesisFoilOutgoingOrientation.lean	60	LocalStar.Rootless.ff_foil_drain_round_pair	candidate	7d4bc62d26b67f0c106529e593ad84d36d12fe4f316d8fe0370f0f934ac2bd9f
+-GenesisFoilOutgoingOrientation.lean	67	LocalStar.Rootless.ff_foil_drain_round_inverse	candidate	7d4bc62d26b67f0c106529e593ad84d36d12fe4f316d8fe0370f0f934ac2bd9f
+-GenesisFoilOutgoingOrientation.lean	81	LocalStar.Rootless.ff_foil_drain_selected	candidate	7d4bc62d26b67f0c106529e593ad84d36d12fe4f316d8fe0370f0f934ac2bd9f
+-GenesisFoilOutgoingOrientation.lean	88	LocalStar.Rootless.ff_foil_drain_spectator	candidate	7d4bc62d26b67f0c106529e593ad84d36d12fe4f316d8fe0370f0f934ac2bd9f
+-GenesisFoilOutgoingOrientation.lean	100	LocalStar.Rootless.ff_foil_drain_old_advance	candidate	7d4bc62d26b67f0c106529e593ad84d36d12fe4f316d8fe0370f0f934ac2bd9f
+-GenesisFoilOutgoingOrientation.lean	120	LocalStar.Rootless.ff_foil_drain_input_comm	candidate	7d4bc62d26b67f0c106529e593ad84d36d12fe4f316d8fe0370f0f934ac2bd9f
+-GenesisFoilOutgoingOrientation.lean	124	LocalStar.Rootless.ff_foil_drain_initial_dark	candidate	7d4bc62d26b67f0c106529e593ad84d36d12fe4f316d8fe0370f0f934ac2bd9f
+-GenesisFoilOutgoingOrientation.lean	137	LocalStar.Rootless.ff_foil_drain_orbit	candidate	7d4bc62d26b67f0c106529e593ad84d36d12fe4f316d8fe0370f0f934ac2bd9f
+-GenesisFoilOutgoingOrientation.lean	153	LocalStar.Rootless.ff_foil_drain_outgoing_energy	candidate	7d4bc62d26b67f0c106529e593ad84d36d12fe4f316d8fe0370f0f934ac2bd9f
+-GenesisFoilOutgoingOrientation.lean	168	LocalStar.Rootless.ff_foil_drain_opposite_orbits	candidate	7d4bc62d26b67f0c106529e593ad84d36d12fe4f316d8fe0370f0f934ac2bd9f
+-GenesisFoilOutgoingOrientation.lean	183	LocalStar.Rootless.ff_foil_drain_senary_opposite	candidate	7d4bc62d26b67f0c106529e593ad84d36d12fe4f316d8fe0370f0f934ac2bd9f
+-GenesisFoilOutgoingOrientation.lean	193	LocalStar.Rootless.ff_foil_fixed_state_no_entry	candidate	7d4bc62d26b67f0c106529e593ad84d36d12fe4f316d8fe0370f0f934ac2bd9f
+-GenesisFoilOutgoingOrientation.lean	216	LocalStar.Rootless.ff_foil_diagonal_attenuation_compare	candidate	7d4bc62d26b67f0c106529e593ad84d36d12fe4f316d8fe0370f0f934ac2bd9f
++GenesisFoilOutgoingOrientation.lean	60	LocalStar.Rootless.ff_foil_drain_round_pair	candidate	4890067543bdaf713638c02295f03a7a170db320289bb4062fdfd888a2ef0e4b
++GenesisFoilOutgoingOrientation.lean	67	LocalStar.Rootless.ff_foil_drain_round_inverse	candidate	4890067543bdaf713638c02295f03a7a170db320289bb4062fdfd888a2ef0e4b
++GenesisFoilOutgoingOrientation.lean	81	LocalStar.Rootless.ff_foil_drain_selected	candidate	4890067543bdaf713638c02295f03a7a170db320289bb4062fdfd888a2ef0e4b
++GenesisFoilOutgoingOrientation.lean	88	LocalStar.Rootless.ff_foil_drain_spectator	candidate	4890067543bdaf713638c02295f03a7a170db320289bb4062fdfd888a2ef0e4b
++GenesisFoilOutgoingOrientation.lean	100	LocalStar.Rootless.ff_foil_drain_old_advance	candidate	4890067543bdaf713638c02295f03a7a170db320289bb4062fdfd888a2ef0e4b
++GenesisFoilOutgoingOrientation.lean	120	LocalStar.Rootless.ff_foil_drain_input_comm	candidate	4890067543bdaf713638c02295f03a7a170db320289bb4062fdfd888a2ef0e4b
++GenesisFoilOutgoingOrientation.lean	124	LocalStar.Rootless.ff_foil_drain_initial_dark	candidate	4890067543bdaf713638c02295f03a7a170db320289bb4062fdfd888a2ef0e4b
++GenesisFoilOutgoingOrientation.lean	137	LocalStar.Rootless.ff_foil_drain_orbit	candidate	4890067543bdaf713638c02295f03a7a170db320289bb4062fdfd888a2ef0e4b
++GenesisFoilOutgoingOrientation.lean	153	LocalStar.Rootless.ff_foil_drain_outgoing_energy	candidate	4890067543bdaf713638c02295f03a7a170db320289bb4062fdfd888a2ef0e4b
++GenesisFoilOutgoingOrientation.lean	168	LocalStar.Rootless.ff_foil_drain_opposite_orbits	candidate	4890067543bdaf713638c02295f03a7a170db320289bb4062fdfd888a2ef0e4b
++GenesisFoilOutgoingOrientation.lean	183	LocalStar.Rootless.ff_foil_drain_senary_opposite	candidate	4890067543bdaf713638c02295f03a7a170db320289bb4062fdfd888a2ef0e4b
++GenesisFoilOutgoingOrientation.lean	193	LocalStar.Rootless.ff_foil_fixed_state_no_entry	candidate	4890067543bdaf713638c02295f03a7a170db320289bb4062fdfd888a2ef0e4b
++GenesisFoilOutgoingOrientation.lean	216	LocalStar.Rootless.ff_foil_diagonal_attenuation_compare	candidate	4890067543bdaf713638c02295f03a7a170db320289bb4062fdfd888a2ef0e4b
+--- a/CNNA_Phase_3.0194/CLEAN_MANIFEST.tsv	2026-12-10 19:11:44.000000000 +0100
++++ b/CNNA_Phase_3.0194/CLEAN_MANIFEST.tsv	2026-12-10 20:22:28.440653164 +0100
+@@ -6182,9 +6182,9 @@
+ PHASE_III/Phase3_0194/ANALYTIC_EVIDENCE/RESOURCE_SETTINGS.json	b042ad6a09b5893e346161cc5901d7ff9b6915037e1a41da2bb4a4d5d529f923
+ PHASE_III/Phase3_0194/ANALYTIC_EVIDENCE/STAGED_HOST_GRAPH_MERGE.json	1ce73d7dfc5210e0869d9cca3a5be156f439c0da527feb2f4318c68a80eee5a7
+ PHASE_III/Phase3_0194/ANALYTIC_EVIDENCE/THREAD_EXTENSION.json	f02dd0714d0704f0d05e436560e666a4da1e127073628ae7f9cb149ca1b5c17e
+-PHASE_III/Phase3_0194/CANDIDATE_INDEX.tsv	53bb7e79a02dc525b6f266bc9fdddcd58a6e2ba76c6f0e0f9918a0dde00598d3
+-PHASE_III/Phase3_0194/GenesisFoilOutgoingOrientation.lean	7d4bc62d26b67f0c106529e593ad84d36d12fe4f316d8fe0370f0f934ac2bd9f
+-PHASE_III/Phase3_0194/SOURCE_PROVENANCE.json	d1839a0db47d938e0d7bdcdd6a7a99cb6f44394e40e3fa9f0e625d9601bfe919
++PHASE_III/Phase3_0194/CANDIDATE_INDEX.tsv	69270ac169e44c7ba1aadabc786bdc5838a045238595f55b5a3aa818a9206dde
++PHASE_III/Phase3_0194/GenesisFoilOutgoingOrientation.lean	4890067543bdaf713638c02295f03a7a170db320289bb4062fdfd888a2ef0e4b
++PHASE_III/Phase3_0194/SOURCE_PROVENANCE.json	d2205df61b3dfcaf7c25a20cfdbdba22b6d78a8de56cc603ba958ebc2a3f9473
+ PHASE_III/Phase3_0194/STAGING.json	69efe6a5425096f9e1384438c435387d6e7ff66de754f03984310cd141de74a8
+ PROVENANCE_VERSION.md	f093cc6c33f50bd29884f7c3fe9903e645ed58070b2a5041c8c3527d1c0324bb
+ Pending/Review/Rootless_F0_A1/FiniteResponseBridge.lean	a858bf4130d92bda74c8c90bb0aed4993a3c15cf85cb09934acd375a87023bc5

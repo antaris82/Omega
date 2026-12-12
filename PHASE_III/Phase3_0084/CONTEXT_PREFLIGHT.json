@@ -1,0 +1,56 @@
+{
+  "phase": "3.0084",
+  "source_inventory_lean_files": 1981,
+  "inventory_scope": "Lexical inventory and targeted interfaces, not exhaustive semantic review.",
+  "reused": [
+    "G266",
+    "G348",
+    "G420",
+    "G429",
+    "G593",
+    "Phase3_0078.RadialVariational",
+    "LocalStar.FinEnergy",
+    "LocalStar.FinCoercive",
+    "LocalStar.GreenCore",
+    "LocalStar.Shunt",
+    "LocalStar.TailShunt",
+    "Phase3_0071.NormalGalerkin"
+  ],
+  "new_candidates": [
+    "LocalStar.Rootless.p3chFiniteTarget",
+    "LocalStar.Rootless.p3ch_finite_target_word",
+    "LocalStar.Rootless.p3chFiniteMoves",
+    "LocalStar.Rootless.p3ch_finite_moves_valid",
+    "LocalStar.Rootless.p3ch_finite_potential_word",
+    "LocalStar.Rootless.p3ch_finite_incoming_drop",
+    "LocalStar.Rootless.p3ch_finite_selected_drop",
+    "LocalStar.Rootless.p3ch_finite_drop_off",
+    "LocalStar.Rootless.p3chChartEdge",
+    "LocalStar.Rootless.p3ch_chart_edge_injective",
+    "LocalStar.Rootless.p3ch_chart_cut_members",
+    "LocalStar.Rootless.p3chFiniteNormalVector",
+    "LocalStar.Rootless.p3ch_finite_vector_coordinate",
+    "LocalStar.Rootless.p3ch_finite_vector_energy",
+    "LocalStar.Rootless.p3chWordParentValue",
+    "LocalStar.Rootless.p3ch_finite_normal_row",
+    "LocalStar.Rootless.p3ch_finite_normal_coercive",
+    "LocalStar.Rootless.p3chCoreSolve",
+    "LocalStar.Rootless.p3ch_core_solve",
+    "LocalStar.Rootless.p3chRootGreen",
+    "LocalStar.Rootless.p3ch_root_green_positive",
+    "LocalStar.Rootless.p3chRootGroundAction",
+    "LocalStar.Rootless.p3chGroundCoefficient",
+    "LocalStar.Rootless.p3chRootGroundSolve",
+    "LocalStar.Rootless.p3ch_root_ground_solve"
+  ],
+  "open": [
+    "New proofs not locally kernel checked.",
+    "Identify the finite Omega normal Gram action with the root-grounded finite Green operator; represent rational Galerkin witnesses and frontier Haar lift; arbitrary labels, bilateral/global T19, Rev48, N6 literal k=0, B4, Sigma1, SequenceLifting and Fan remain open."
+  ],
+  "corpus_search": {
+    "file": "CORPUS_SEARCH.tsv",
+    "prior_lean_files": 1981,
+    "matching_source_heads": 105,
+    "scope": "complete lexical inventory; targeted signature review; not exhaustive semantic equivalence"
+  }
+}

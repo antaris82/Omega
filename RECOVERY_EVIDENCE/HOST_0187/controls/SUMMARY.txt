@@ -1,0 +1,14 @@
+Phase 3.0187 host controls (compiled against /tmp/CNNA_0187_HOSTLOGS/delta/olean plus the
+integration build; Lean 4.35.0). Rejection of a mutant is not a refutation of its statement.
+
+W1_power_succ  pw(succ n) = x*x*pw n, attempt rw [ff_drp_load_power_succ]      -> REJECTED (unsolved goals)
+W2_gain        register energy with gain 2c^2 only (c^6 term dropped)        -> REJECTED (unsolved goals)
+W3_gate_swap   x- front writes 2c^2 into the plus register                   -> REJECTED (unsolved goals)
+W4_no_even     ff_drp_box_single_even_blind without evenness (rfl supplied)  -> REJECTED (type mismatch at the
+               evenness argument: q (S p (-1) x) = q x is not provable for an arbitrary q)
+C1_em          Classical.em probe -> ACCEPTED, profile shows Classical.choice (detector live)
+P_unchanged    p1 = ff_drp_load_power_succ            -> ACCEPTED [Quot.sound]
+               p2 = ff_drp_box_common_gate_reads.2.1  -> ACCEPTED [propext, Quot.sound]
+               p3 = ff_drp_source_effect_complete     -> ACCEPTED [propext, Quot.sound]
+Semantic counterpart of W4 (countercheck notebook, section C): a single sign-sensitive affine read of
+box A alone predicts the plus register exactly; evenness is essential, not a technicality.

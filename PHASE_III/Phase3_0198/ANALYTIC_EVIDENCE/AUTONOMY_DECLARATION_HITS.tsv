@@ -1,0 +1,1033 @@
+path	line	head
+CONTINUUM_RESEARCH/MATHLIB_BRIDGE/Bridge/E2OrientationFixture.lean	21	theorem liftCommutator (s t : Int) (hs : s = 1 ∨ s = -1) (ht : t = 1 ∨ t = -1) :
+CONTINUUM_RESEARCH/MATHLIB_BRIDGE/Dynamics/NullSectorTask10/AxialDerivation.lean	307	theorem Dgen_eq_half_commutator (x : W) :
+CONTINUUM_RESEARCH/MATHLIB_BRIDGE/Dynamics/NullSectorTask12/CarrierFamily.lean	130	theorem carrierEquiv_intertwines (r x ψ : W) : (x ⋆ ψ) ⋆ r = x ⋆ (ψ ⋆ r) :=
+CONTINUUM_RESEARCH/MATHLIB_BRIDGE/Dynamics/NullSectorTask13/CarrierIntertwiners.lean	34	theorem carrier_equiv_intertwines_left (r x ψ : W) : (x ⋆ ψ) ⋆ r = x ⋆ (ψ ⋆ r) :=
+CONTINUUM_RESEARCH/MATHLIB_BRIDGE/Dynamics/NullSectorTask13/CarrierIntertwiners.lean	37	theorem carrier_equiv_intertwines_reference (r ψ : W) (θ : ℝ) :
+CONTINUUM_RESEARCH/MATHLIB_BRIDGE/Dynamics/NullSectorTask13/CarrierIntertwiners.lean	40	theorem carrier_equiv_intertwines_fullLift {U : ℝ → W} (_hU : IsFullLift U) (r ψ : W)
+CONTINUUM_RESEARCH/MATHLIB_BRIDGE/Dynamics/NullSectorTask13/CarrierIntertwiners.lean	43	theorem carrier_equiv_intertwines_generator (r ψ : W) (α β : ℝ) :
+CONTINUUM_RESEARCH/MATHLIB_BRIDGE/Dynamics/NullSectorTask14/CarrierIntertwiners.lean	28	theorem word_action_intertwined (l : AxisWord) (r ψ : W) :
+CONTINUUM_RESEARCH/MATHLIB_BRIDGE/Dynamics/NullSectorTask14/CarrierIntertwiners.lean	33	theorem full_lift_action_intertwined (a b : ℝ) (n : Vec3) (θ : ℝ) (r ψ : W) :
+CONTINUUM_RESEARCH/MATHLIB_BRIDGE/Dynamics/NullSectorTask14/MixedInfinitesimalComposition.lean	89	theorem mixed_commutator : GA ⋆ GB - GB ⋆ GA = GC := by
+CONTINUUM_RESEARCH/MATHLIB_BRIDGE/Dynamics/NullSectorTask14/MixedInfinitesimalComposition.lean	108	theorem commutator_not_central : GC ∉ Z := by
+CONTINUUM_RESEARCH/MATHLIB_BRIDGE/Dynamics/NullSectorTask14/ReferenceWordDefect.lean	38	theorem Implements.intertwine {u ui : W} {F : W →ₗ[ℝ] W} (h : Implements u ui F) (y : W) :
+CONTINUUM_RESEARCH/MATHLIB_BRIDGE/Dynamics/NullSectorTask14/ReferenceWordDefect.lean	45	theorem Implements.intertwine_inv {u ui : W} {F : W →ₗ[ℝ] W} (h : Implements u ui F) (y : W) :
+CONTINUUM_RESEARCH/MATHLIB_BRIDGE/Dynamics/NullSectorTask20/ReversalQuotient.lean	73	theorem antipodalFree_iff_fibre_subsingleton {D : Set Vec3} (hunit : UnitSet D) :
+CONTINUUM_RESEARCH/MATHLIB_BRIDGE/Dynamics/NullSectorTask20/ReversalQuotient.lean	97	theorem antipodalComplete_iff_fibre_nonempty {D : Set Vec3} :
+CONTINUUM_RESEARCH/MATHLIB_BRIDGE/Dynamics/NullSectorTask23/Hierarchy.lean	41	theorem core_fibre_two (g : GvisT) :
+CONTINUUM_RESEARCH/MATHLIB_BRIDGE/Dynamics/NullSectorTask23/Hierarchy.lean	59	theorem trivTotal_fibre_two (g : GvisT) :
+CONTINUUM_RESEARCH/MATHLIB_BRIDGE/Dynamics/NullSectorTask23/Hierarchy.lean	124	theorem extended_fibre_infinite :
+CONTINUUM_RESEARCH/MATHLIB_BRIDGE/Dynamics/NullSectorTask23/Hierarchy.lean	155	theorem badProj_fibre_two (x : ℝ) :
+CONTINUUM_RESEARCH/MATHLIB_BRIDGE/Dynamics/NullSectorTask23/Hierarchy.lean	168	theorem no_local_product_of_two_element_fibre :
+CONTINUUM_RESEARCH/MATHLIB_BRIDGE/Dynamics/NullSectorTask24/LiftedFrames.lean	208	theorem lifted_fibre_ncard (F₀ F : FramePlus) :
+CONTINUUM_RESEARCH/MATHLIB_BRIDGE/Dynamics/NullSectorTask25/LiftedFrameEquivariance.lean	97	theorem fibre_free_transitive_kerSign (F₀ : FramePlus) (x y : LiftedFrame F₀)
+CONTINUUM_RESEARCH/MATHLIB_BRIDGE/Dynamics/NullSectorTask25/LiftedFrameEquivariance.lean	181	theorem exists_liftSmul_changes_fibre (F₀ : FramePlus) :
+CONTINUUM_RESEARCH/MATHLIB_BRIDGE/Dynamics/NullSectorTask25/OneFiberInterface.lean	35	structure OneFiberLiftInterface where
+CONTINUUM_RESEARCH/MATHLIB_BRIDGE/Dynamics/NullSectorTask25/OneFiberInterface.lean	56	theorem OneFiberLiftInterface.existsUnique (I : OneFiberLiftInterface) (x y : I.Carrier) :
+CONTINUUM_RESEARCH/MATHLIB_BRIDGE/Dynamics/NullSectorTask25/OneFiberInterface.lean	117	theorem oneFiberInterface_kerSign_eq_signSmul (F₀ : FramePlus) (e : KerSign)
+CONTINUUM_RESEARCH/MATHLIB_BRIDGE/Dynamics/NullSectorTask25/OneFiberInterface.lean	125	structure InterfaceEquiv (I J : OneFiberLiftInterface) where
+CONTINUUM_RESEARCH/MATHLIB_BRIDGE/Dynamics/NullSectorTask25/OneFiberInterface.lean	146	theorem oneFiberInterface_reference_independent (F₀ F₁ : FramePlus) :
+CONTINUUM_RESEARCH/MATHLIB_BRIDGE/Dynamics/NullSectorTask25/OneFiberInterface.lean	153	theorem oneFiberInterfaceEquiv_ambiguity (F₀ F₁ : FramePlus) (c d : LiftChoice F₀ F₁) :
+CONTINUUM_RESEARCH/MATHLIB_BRIDGE/Dynamics/NullSectorTask25/OneFiberInterface.lean	161	theorem oneFiberInterfaceEquiv_toEquiv (F₀ F₁ : FramePlus) (c : LiftChoice F₀ F₁) :
+CONTINUUM_RESEARCH/MATHLIB_BRIDGE/Dynamics/NullSectorTask25/OneFiberInterface.lean	171	structure FiberFamilyInput where
+CONTINUUM_RESEARCH/MATHLIB_BRIDGE/Dynamics/NullSectorTask25/OneFiberInterface.lean	187	theorem one_fibre_only (F₀ : FramePlus) :
+CONTINUUM_RESEARCH/MATHLIB_BRIDGE/Dynamics/NullSectorTask26/FrameTotal.lean	49	def frameFiberEquiv (F : MetricOrientedRankThreeFamily B E) (b : B) :
+CONTINUUM_RESEARCH/MATHLIB_BRIDGE/Dynamics/NullSectorTask26/FrameTotal.lean	96	theorem isOpen_sigmaFiber (b : B) : IsOpen {x : Σ b : B, E b | x.1 = b} := by
+CONTINUUM_RESEARCH/MATHLIB_BRIDGE/Dynamics/NullSectorTask26/LocalTrivialization.lean	105	structure LocalFibreTriv (F : MetricOrientedRankThreeFamily B E) (U : Set B) where
+CONTINUUM_RESEARCH/MATHLIB_BRIDGE/Dynamics/NullSectorTask26/LocalTrivialization.lean	122	theorem exists_localFibreTriv (F : MetricOrientedRankThreeFamily B E) (U : Set B) :
+CONTINUUM_RESEARCH/MATHLIB_BRIDGE/Dynamics/NullSectorTask26/Task26.lean	109	abbrev task26_LocalFibreTriv (F : MetricOrientedRankThreeFamily B E) (U : Set B) : Type _ :=
+CONTINUUM_RESEARCH/MATHLIB_BRIDGE/Dynamics/NullSectorTask26/TransitionData.lean	109	theorem transition_self {U : Set B} (Φ : F.LocalFibreTriv U) {b : B} (hU hU' : b ∈ U) :
+CONTINUUM_RESEARCH/MATHLIB_BRIDGE/Dynamics/NullSectorTask26/TransitionData.lean	114	theorem transition_symm {U W : Set B} (Φ : F.LocalFibreTriv U) (Ψ : F.LocalFibreTriv W)
+CONTINUUM_RESEARCH/MATHLIB_BRIDGE/Dynamics/NullSectorTask26/TransitionData.lean	121	theorem transition_trans {U W X : Set B} (Φ : F.LocalFibreTriv U) (Ψ : F.LocalFibreTriv W)
+CONTINUUM_RESEARCH/MATHLIB_BRIDGE/Dynamics/NullSectorTask26/TransitionData.lean	129	theorem frameTrivAt_transition {U W : Set B} (Φ : F.LocalFibreTriv U)
+CONTINUUM_RESEARCH/MATHLIB_BRIDGE/Dynamics/NullSectorTask27/ContinuousTransitions.lean	51	theorem transitionOn_self (Φ : F.LocalFibreTriv U) (b : ↥(U ∩ U)) :
+CONTINUUM_RESEARCH/MATHLIB_BRIDGE/Dynamics/NullSectorTask27/ContinuousTransitions.lean	57	theorem transitionOn_symm (Φ : F.LocalFibreTriv U) (Ψ : F.LocalFibreTriv W) (b : B)
+CONTINUUM_RESEARCH/MATHLIB_BRIDGE/Dynamics/NullSectorTask27/ContinuousTransitions.lean	64	theorem transitionOn_trans (Φ : F.LocalFibreTriv U) (Ψ : F.LocalFibreTriv W)
+CONTINUUM_RESEARCH/MATHLIB_BRIDGE/Dynamics/NullSectorTask27/ContinuousTransitions.lean	74	theorem frameTrivAt_transitionOn (Φ : F.LocalFibreTriv U) (Ψ : F.LocalFibreTriv W) (b : B)
+CONTINUUM_RESEARCH/MATHLIB_BRIDGE/Dynamics/NullSectorTask27/ContinuousTransitions.lean	88	theorem continuous_transitionOn (Φ : TopologicalFibreTriv F U) (Ψ : TopologicalFibreTriv F W) :
+CONTINUUM_RESEARCH/MATHLIB_BRIDGE/Dynamics/NullSectorTask27/ContinuousTransitions.lean	111	theorem continuous_frame_transition (Φ : TopologicalFibreTriv F U)
+CONTINUUM_RESEARCH/MATHLIB_BRIDGE/Dynamics/NullSectorTask27/FiberTopology.lean	38	theorem fiberTotal_def : Total E = Σ b : B, E b := rfl
+CONTINUUM_RESEARCH/MATHLIB_BRIDGE/Dynamics/NullSectorTask27/FiberTopology.lean	42	theorem fiberBase_preimage_singleton (b : B) :
+CONTINUUM_RESEARCH/MATHLIB_BRIDGE/Dynamics/NullSectorTask27/FiberTopology.lean	46	def fibrePart (E : B → Type v) (U : Set B) : Set (Total E) := {x | totalBase E x ∈ U}
+CONTINUUM_RESEARCH/MATHLIB_BRIDGE/Dynamics/NullSectorTask27/FiberTopology.lean	48	theorem mem_fibrePart {U : Set B} {x : Total E} : x ∈ fibrePart E U ↔ totalBase E x ∈ U :=
+CONTINUUM_RESEARCH/MATHLIB_BRIDGE/Dynamics/NullSectorTask27/FiberTopology.lean	96	theorem fibreChartFun_fst {U : Set B} (Φ : F.LocalFibreTriv U) (x : fibrePart E U) :
+CONTINUUM_RESEARCH/MATHLIB_BRIDGE/Dynamics/NullSectorTask27/FiberTopology.lean	110	structure TopologicalFibreTriv [τtot : TopologicalSpace (Total E)]
+CONTINUUM_RESEARCH/MATHLIB_BRIDGE/Dynamics/NullSectorTask27/FiberTopology.lean	133	theorem homeo_fst (x : fibrePart E U) : ((Φ.homeo x).1 : B) = totalBase E x.1 := rfl
+CONTINUUM_RESEARCH/MATHLIB_BRIDGE/Dynamics/NullSectorTask27/FiberTopology.lean	136	theorem fibrewise_linear (b : U) (r : ℝ) (e f : E (b : B)) :
+CONTINUUM_RESEARCH/MATHLIB_BRIDGE/Dynamics/NullSectorTask27/FiberTopology.lean	141	theorem fibrewise_isometry (b : U) (e f : E (b : B)) :
+CONTINUUM_RESEARCH/MATHLIB_BRIDGE/Dynamics/NullSectorTask27/FiberTopology.lean	146	theorem fibrewise_orientation (b : U) :
+CONTINUUM_RESEARCH/MATHLIB_BRIDGE/Dynamics/NullSectorTask27/FiberTopology.lean	156	def topologicalFibreTriv_of_homeo [TopologicalSpace (Total E)] {U : Set B}
+CONTINUUM_RESEARCH/MATHLIB_BRIDGE/Dynamics/NullSectorTask27/FiberTopology.lean	184	structure MetricOrientedFibreAtlas (F : MetricOrientedRankThreeFamily B E) (ι : Type t) where
+CONTINUUM_RESEARCH/MATHLIB_BRIDGE/Dynamics/NullSectorTask27/FiberTopology.lean	212	theorem toChartAtlas_dom (i : ι) : A.toChartAtlas.dom i = fibrePart E (A.U i) := rfl
+CONTINUUM_RESEARCH/MATHLIB_BRIDGE/Dynamics/NullSectorTask27/FiberTopology.lean	230	theorem continuous_top_fiberBase : letI := A.top; Continuous (totalBase E) :=
+CONTINUUM_RESEARCH/MATHLIB_BRIDGE/Dynamics/NullSectorTask27/FiberTopology.lean	256	theorem continuous_top_fibreInclusion (b : B) :
+CONTINUUM_RESEARCH/MATHLIB_BRIDGE/Dynamics/NullSectorTask27/FiberTopology.lean	281	theorem isOpen_sigmaTop_fibre (b : B) :
+CONTINUUM_RESEARCH/MATHLIB_BRIDGE/Dynamics/NullSectorTask27/FiberTopology.lean	331	theorem not_isOpen_fibre_in_atlasTop :
+CONTINUUM_RESEARCH/MATHLIB_BRIDGE/Dynamics/NullSectorTask27/FrameTopology.lean	194	theorem continuousOn_fibre_transition (Φ : TopologicalFibreTriv F U)
+CONTINUUM_RESEARCH/MATHLIB_BRIDGE/Dynamics/NullSectorTask27/FrameTopology.lean	216	theorem continuousOn_frame_transition (Φ : TopologicalFibreTriv F U)
+CONTINUUM_RESEARCH/MATHLIB_BRIDGE/Dynamics/NullSectorTask27/FrameTopology.lean	293	theorem topologicalFibreTriv_induces_frameEquiv
+CONTINUUM_RESEARCH/MATHLIB_BRIDGE/Dynamics/NullSectorTask27/ReverseReconstruction.lean	278	theorem topologicalFibreTriv_ext {τ : TopologicalSpace (Total E)}
+CONTINUUM_RESEARCH/MATHLIB_BRIDGE/Dynamics/NullSectorTask27/ReverseReconstruction.lean	314	theorem compatibleFrameTrivOfFibreTriv_frameEquiv
+CONTINUUM_RESEARCH/MATHLIB_BRIDGE/Dynamics/NullSectorTask27/ReverseReconstruction.lean	323	theorem fibreTrivOfCompatibleFrameTriv_alg
+CONTINUUM_RESEARCH/MATHLIB_BRIDGE/Dynamics/NullSectorTask27/ReverseReconstruction.lean	330	theorem fibreTriv_roundtrip (Φ : TopologicalFibreTriv (τtot := A.top) F U) :
+CONTINUUM_RESEARCH/MATHLIB_BRIDGE/Dynamics/NullSectorTask27/ReverseReconstruction.lean	361	theorem compatibleFrameTrivOfFibreTriv_atlas (i : ι) (b : A.U i) :
+CONTINUUM_RESEARCH/MATHLIB_BRIDGE/Dynamics/NullSectorTask27/Task27.lean	70	abbrev task27_FiberTotal (E : B → Type v) : Type _ := Total E
+CONTINUUM_RESEARCH/MATHLIB_BRIDGE/Dynamics/NullSectorTask27/Task27.lean	93	abbrev task27_TopologicalFibreTriv [TopologicalSpace (Total E)]
+CONTINUUM_RESEARCH/MATHLIB_BRIDGE/Dynamics/NullSectorTask27/Task27.lean	107	abbrev task27_MetricOrientedFibreAtlas (F : MetricOrientedRankThreeFamily B E) (ι : Type t) :
+CONTINUUM_RESEARCH/MATHLIB_BRIDGE/Dynamics/NullSectorTask27/TopologicalFrameFamily.lean	62	theorem continuous_fibreBase : @Continuous _ _ T.fibreTopology _ (totalBase E) :=
+CONTINUUM_RESEARCH/MATHLIB_BRIDGE/Dynamics/NullSectorTask30/InternalGroupAction.lean	143	def InternalFiber (b : B) : Set (InternalTotal T) := {x | internalBase T x = b}
+CONTINUUM_RESEARCH/MATHLIB_BRIDGE/Dynamics/NullSectorTask30/InternalGroupAction.lean	145	theorem mem_internalFiber {b : B} {x : InternalTotal T} :
+CONTINUUM_RESEARCH/MATHLIB_BRIDGE/Dynamics/NullSectorTask30/InternalGroupAction.lean	149	theorem internalFiber_nonempty (b : B) : (InternalFiber T b).Nonempty := by
+CONTINUUM_RESEARCH/MATHLIB_BRIDGE/Dynamics/NullSectorTask30/InternalGroupAction.lean	196	theorem fiberEquiv_chart_change (i j : ι) (b : B) (hi : b ∈ S.U i) (hj : b ∈ S.U j)
+CONTINUUM_RESEARCH/MATHLIB_BRIDGE/Dynamics/NullSectorTask30/InternalGroupAction.lean	204	theorem fiberEquiv_ismul (i : ι) (b : B) (hb : b ∈ S.U i) (x : ↥(InternalFiber T b)) (h : L) :
+CONTINUUM_RESEARCH/MATHLIB_BRIDGE/Dynamics/NullSectorTask30/InternalGroupAction.lean	215	theorem internal_fibre_existsUnique_groupTransport (x y : InternalTotal T)
+CONTINUUM_RESEARCH/MATHLIB_BRIDGE/Dynamics/NullSectorTask30/InternalGroupAction.lean	242	theorem ismul_transitive_on_fiber (b : B) (x y : ↥(InternalFiber T b)) :
+CONTINUUM_RESEARCH/MATHLIB_BRIDGE/Dynamics/NullSectorTask30/KernelFibres.lean	87	theorem internalToFrame_fibre_kerSign_torsor (x y : InternalTotal T)
+CONTINUUM_RESEARCH/MATHLIB_BRIDGE/Dynamics/NullSectorTask30/KernelFibres.lean	137	theorem internalToFrame_fibre_card_two (x : InternalTotal T) (hker : Nat.card P.Ker = 2) :
+CONTINUUM_RESEARCH/MATHLIB_BRIDGE/Dynamics/NullSectorTask30/LocalComparison.lean	68	theorem fibre_comparison (i : ι) (b : B) (hb : b ∈ S.U i) (x : ↥(InternalFiber T b))
+CONTINUUM_RESEARCH/MATHLIB_BRIDGE/Dynamics/NullSectorTask30/LocalComparison.lean	79	theorem fibre_chart_independence_internal (i j : ι) (b : B) (hi : b ∈ S.U i) (hj : b ∈ S.U j)
+CONTINUUM_RESEARCH/MATHLIB_BRIDGE/Dynamics/NullSectorTask30/LocalComparison.lean	86	theorem fibre_chart_independence_ordinary (i j : ι) (t : Tot)
+CONTINUUM_RESEARCH/MATHLIB_BRIDGE/Dynamics/NullSectorTask30/LocalComparison.lean	94	theorem chart_change_intertwined (i j : ι) (b : B) (hi : b ∈ S.U i) (hj : b ∈ S.U j) (a : L) :
+CONTINUUM_RESEARCH/MATHLIB_BRIDGE/Dynamics/NullSectorTask30/LocalComparison.lean	102	theorem fibre_kernel_comparison (b : B) (x : ↥(InternalFiber T b)) {a : L} (ha : a ∈ P.Ker) :
+CONTINUUM_RESEARCH/MATHLIB_BRIDGE/Dynamics/NullSectorTask31/GlobalMapHardening.lean	96	theorem ract_existsUnique_fibre (x y : Tot) (hb : F.base x = F.base y) :
+CONTINUUM_RESEARCH/MATHLIB_BRIDGE/Dynamics/NullSectorTask31/GlobalMapHardening.lean	182	theorem toFrame_fibre_nonempty (y : Tot) : ∃ x : E, Q.toFrame x = y := Q.toFrame_surjective y
+CONTINUUM_RESEARCH/MATHLIB_BRIDGE/Dynamics/NullSectorTask31/GlobalMapHardening.lean	188	theorem toFrame_fibre_torsor (y : Tot) :
+CONTINUUM_RESEARCH/MATHLIB_BRIDGE/Dynamics/NullSectorTask31/GlobalMapHardening.lean	195	theorem mem_fibre_act_ker {y : Tot} {x : E} (hx : Q.toFrame x = y) (z : P.Ker) :
+CONTINUUM_RESEARCH/MATHLIB_BRIDGE/Dynamics/NullSectorTask31/GlobalMapHardening.lean	217	theorem toFrame_fibre_card (y : Tot) :
+CONTINUUM_RESEARCH/MATHLIB_BRIDGE/Dynamics/NullSectorTask31/GlobalMapHardening.lean	224	theorem toFrame_fibre_card_two (y : Tot) (hker : Nat.card P.Ker = 2) :
+CONTINUUM_RESEARCH/MATHLIB_BRIDGE/Dynamics/NullSectorTask31/GlobalMapHardening.lean	256	theorem internalToFrame_fibre_nonempty_over_every_frame (y : Tot) :
+CONTINUUM_RESEARCH/MATHLIB_BRIDGE/Dynamics/NullSectorTask31/GlobalMapHardening.lean	262	theorem internalToFrame_fibre_torsor_over_every_frame (y : Tot) :
+CONTINUUM_RESEARCH/MATHLIB_BRIDGE/Dynamics/NullSectorTask31/GlobalMapHardening.lean	269	theorem internalToFrame_fibre_card_two_over_every_frame (y : Tot) (hker : Nat.card P.Ker = 2) :
+CONTINUUM_RESEARCH/MATHLIB_BRIDGE/Dynamics/NullSectorTask32/OrdinaryCoverRefinement.lean	46	def restrictTriv {U V : Set B} (Φ : F.LocalFibreTriv U) (h : V ⊆ U) : F.LocalFibreTriv V where
+CONTINUUM_RESEARCH/MATHLIB_BRIDGE/Dynamics/NullSectorTask32/OrdinaryCoverRefinement.lean	57	theorem transitionOn_restrictTriv {U W V X : Set B} (Φ : F.LocalFibreTriv U)
+CONTINUUM_RESEARCH/MATHLIB_BRIDGE/Dynamics/NullSectorTask32/OrdinaryCoverRefinement.lean	63	theorem restrictTriv_self {U : Set B} (Φ : F.LocalFibreTriv U) :
+CONTINUUM_RESEARCH/MATHLIB_BRIDGE/Dynamics/NullSectorTask32/OrdinaryCoverRefinement.lean	67	theorem restrictTriv_comp {U V W : Set B} (Φ : F.LocalFibreTriv U) (h : V ⊆ U) (h' : W ⊆ V) :
+CONTINUUM_RESEARCH/MATHLIB_BRIDGE/Kinematics/Task11BivectorLie.lean	34	theorem Kend_commutator (u v x y : Spin) :
+CONTINUUM_RESEARCH/MATHLIB_BRIDGE/Kinematics/Task11CliffordHodgeBridge.lean	123	theorem iota_intertwines (z : ⋀[ℝ]^2 Spin) : iota (hodgeStar z) = (-omega) * iota z := by
+CONTINUUM_RESEARCH/MATHLIB_BRIDGE/Kinematics/Task15Action.lean	139	theorem quadratic_density_not_unique (a b : ℝ)
+CONTINUUM_RESEARCH/MATHLIB_BRIDGE/Kinematics/Task15Action.lean	152	theorem density_normalization_free {t : ℝ} (ht : t ≠ 0) (z : ⋀[ℝ]^2 Spin) :
+CONTINUUM_RESEARCH/MATHLIB_BRIDGE/Kinematics/Task18Final.lean	154	def spinorHodgeIntertwinerStatus : Task18Status := Task18Status.OPEN
+CONTINUUM_RESEARCH/MATHLIB_BRIDGE/Kinematics/Task26GLorLieAlgebra.lean	417	theorem commutator_mem_glAlg (v w : GA) :
+CONTINUUM_RESEARCH/MATHLIB_BRIDGE/Kinematics/Task26GLorLieAlgebra.lean	426	theorem projGlie_commutator (v w : GA) :
+CONTINUUM_RESEARCH/MATHLIB_BRIDGE/Kinematics/Task26GLorLieAlgebra.lean	573	def cayleyNormalization : (↥Task10.gBLie) ≃ₗ[ℝ] (↥Task10.gBLie) :=
+CONTINUUM_RESEARCH/MATHLIB_BRIDGE/Kinematics/Task6Jordan.lean	61	theorem cayleyHamilton_two (M : M2) :
+CONTINUUM_RESEARCH/MATHLIB_BRIDGE/Kinematics/Task6Jordan.lean	71	theorem cayleyHamilton_selfAdjoint {H : M2} (hH : H.IsHermitian) :
+CONTINUUM_RESEARCH/MATHLIB_BRIDGE/Kinematics/Task7Polarization.lean	30	theorem cayleyHamilton_NJr (H : Herm2.Herm) :
+CONTINUUM_RESEARCH/MATHLIB_BRIDGE/Kinematics/Task7Trace.lean	86	theorem jordan_cayleyHamilton (H : M2) :
+CONTINUUM_RESEARCH/MATHLIB_BRIDGE/Kinematics/Task8Intrinsic.lean	130	theorem jordan_cayleyHamilton_intr (H : Herm) :
+CONTINUUM_RESEARCH/MATHLIB_BRIDGE/Kinematics/Task8Intrinsic.lean	155	theorem Nintr_unique_of_cayleyHamilton {H : Herm} {r : ℝ}
+CONTINUUM_RESEARCH/MATHLIB_BRIDGE/Kinematics/Task9SpinFactor.lean	152	theorem sJ_cayleyHamilton (x : Spin) :
+CONTINUUM_RESEARCH/TOP_DOWN/ClassicDischarge.lean	31	theorem p3co_classical_named_preimage_left (p : OmegaNode TreeN.zero) (X : OmegaHaarNamedEnergyCompletion p) :
+GlobalOmega/FreeResponse/Rootless_Global/G251TwoContextProjectionAlgebra.lean	44	def omegaTwoContextCommutator (x : QStar × QStar) : QStar × QStar :=
+GlobalOmega/FreeResponse/Rootless_Global/G251TwoContextProjectionAlgebra.lean	50	theorem omegaTwoContextCommutator_formula (x : QStar × QStar) :
+Interfaces/LocalGlobalBridge/ConsolidatedR53/FiveEdgeOperatorLaws.lean	76	theorem cd_add (A B : OmegaHaarNamedEnergyCompletion p) (f : OmegaOrientedEdge TreeN.zero) :
+Interfaces/LocalGlobalBridge/ConsolidatedR53/FiveEdgeOperatorLaws.lean	80	theorem cd_scale (r : TreeR QStar) (A : OmegaHaarNamedEnergyCompletion p)
+Interfaces/LocalGlobalBridge/ConsolidatedR53/FiveEdgeOperatorLaws.lean	85	theorem cd_diff (A B : OmegaHaarNamedEnergyCompletion p) (f : OmegaOrientedEdge TreeN.zero) :
+Interfaces/LocalGlobalBridge/ConsolidatedR53/FiveEdgeOperatorLaws.lean	141	theorem projection_coord_in (U : OmegaHaarNamedEnergyCompletion p)
+Interfaces/LocalGlobalBridge/ConsolidatedR53/FiveEdgeOperatorLaws.lean	146	theorem projection_coord_out (U : OmegaHaarNamedEnergyCompletion p)
+Interfaces/LocalGlobalBridge/ConsolidatedR53/FiveEdgeOperatorLaws.lean	152	theorem ambient_coord_out (U : OmegaHaarNamedEnergyCompletion p)
+Interfaces/LocalGlobalBridge/ConsolidatedR53/FiveEdgeOperatorLaws.lean	160	theorem readFive_ambient (U : OmegaHaarNamedEnergyCompletion p) :
+Interfaces/LocalGlobalBridge/ConsolidatedR53/FiveEdgeOperatorLaws.lean	182	theorem ambientSignedCycle_fifth (U : OmegaHaarNamedEnergyCompletion p) :
+Interfaces/LocalGlobalBridge/ConsolidatedR53/FiveEdgeOperatorLaws.lean	278	theorem embed_intertwines_coxeter (a : Child four → QStar) :
+Interfaces/LocalGlobalBridge/ConsolidatedR53/FiveEdgeOperatorLaws.lean	303	theorem pair_unit_eq (A : OmegaHaarNamedEnergyCompletion p) (e : OmegaOrientedEdge TreeN.zero) :
+Interfaces/LocalGlobalBridge/ConsolidatedR53/FiveEdgeOperatorLaws.lean	306	theorem proj_eq_write (U : OmegaHaarNamedEnergyCompletion p) :
+Interfaces/LocalGlobalBridge/ConsolidatedR53/FiveEdgeOperatorLaws.lean	312	theorem decomp (U W : OmegaHaarNamedEnergyCompletion p) :
+Interfaces/LocalGlobalBridge/ConsolidatedR53/FiveEdgeOperatorLaws.lean	318	theorem pair_write_right (A : OmegaHaarNamedEnergyCompletion p) (y : FiveReal) :
+Interfaces/LocalGlobalBridge/ConsolidatedR53/FiveEdgeOperatorLaws.lean	325	theorem complement_coord (U : OmegaHaarNamedEnergyCompletion p) (f : OmegaOrientedEdge TreeN.zero)
+Interfaces/LocalGlobalBridge/ConsolidatedR53/FiveEdgeOperatorLaws.lean	330	theorem complement_orth (U : OmegaHaarNamedEnergyCompletion p) (y : FiveReal) :
+Interfaces/LocalGlobalBridge/ConsolidatedR53/FiveEdgeOperatorLaws.lean	363	theorem pair_split (A B W1 W2 : OmegaHaarNamedEnergyCompletion p)
+Interfaces/LocalGlobalBridge/ConsolidatedR53/FiveEdgeOperatorLaws.lean	371	theorem ambientSignedCycle_isometry (U V : OmegaHaarNamedEnergyCompletion p) :
+Interfaces/LocalGlobalBridge/ConsolidatedR76/ProjectiveImage.lean	14	def r75D_projectionFiber (p : OmegaNode TreeN.zero) (a : OmegaHaarAnchorIndex) : Type :=
+Interfaces/LocalGlobalBridge/ConsolidatedR76/ProjectiveImage.lean	39	def r75D_globalProjection (p : OmegaNode TreeN.zero) (A : OmegaHaarNamedEnergyCompletion p)
+Interfaces/LocalGlobalBridge/ConsolidatedR87/MetricComplexRoot.lean	115	theorem r87C_ext_pinned (p : OmegaNode TreeN.zero) (A B : OmegaHaarNamedEnergyCompletion p)
+Interfaces/LocalGlobalBridge/ConsolidatedR87/MetricComplexRoot.lean	122	theorem r87C_difference_swap (p : OmegaNode TreeN.zero) (A B : OmegaHaarNamedEnergyCompletion p) :
+Interfaces/LocalGlobalBridge/ConsolidatedR87/MetricComplexRoot.lean	136	theorem r87C_energy_neg (p : OmegaNode TreeN.zero) (A : OmegaHaarNamedEnergyCompletion p) :
+Interfaces/LocalGlobalBridge/ConsolidatedR87/MetricComplexRoot.lean	142	theorem r87C_haarDist_comm (p : OmegaNode TreeN.zero) (A B : OmegaHaarNamedEnergyCompletion p) :
+Interfaces/LocalGlobalBridge/ConsolidatedR87/MetricComplexRoot.lean	147	theorem r87C_difference_chain (p : OmegaNode TreeN.zero) (A B C : OmegaHaarNamedEnergyCompletion p) :
+Interfaces/LocalGlobalBridge/ConsolidatedR87/MetricComplexRoot.lean	168	theorem r87C_haarDist_triangle (p : OmegaNode TreeN.zero) (A B C : OmegaHaarNamedEnergyCompletion p) :
+Interfaces/LocalGlobalBridge/ConsolidatedRun3/B05EdgeApartTight.lean	6	def edgeApart (p : OmegaNode TreeN.zero) (U V : OmegaHaarNamedEnergyCompletion p) : Prop :=
+Interfaces/LocalGlobalBridge/ConsolidatedRun3/B05EdgeApartTight.lean	9	theorem edgeApart_tight (p : OmegaNode TreeN.zero) (U V : OmegaHaarNamedEnergyCompletion p) :
+Interfaces/LocalGlobalBridge/ConsolidatedRun3/B05EdgeApartTight.lean	21	theorem edgeApart_symmetric (p : OmegaNode TreeN.zero) (U V : OmegaHaarNamedEnergyCompletion p) :
+Interfaces/LocalGlobalBridge/ConsolidatedRun3/B05EdgeApartTight.lean	26	theorem edgeApart_cotransitive (p : OmegaNode TreeN.zero) (U V W : OmegaHaarNamedEnergyCompletion p)
+Interfaces/LocalGlobalBridge/Rootless_Global/G425CylinderCompletionEmbedding.lean	72	def OmegaHaarCompletion (q : TreeN) (hq : (𝟘 : QStar) < natCast q) := Comp (omegaHaarWeightedForm q hq)
+Interfaces/LocalGlobalBridge/Rootless_Global/G436TrackedBalancedBoundary.lean	47	theorem omegaHaarTrackedBoundary_density (q : TreeN) (hq : (𝟘 : QStar) < natCast q)
+Interfaces/LocalGlobalBridge/Rootless_Global/G453HaarResolvent.lean	100	theorem omegaCompletionFiniteTests_separate {q : TreeN} (Q : PosForm q)
+Interfaces/LocalGlobalBridge/Rootless_Global/G459HaarGraphWeakCharacterization.lean	10	theorem omegaCompletion_cls_eq_of_pointwise_eqv {q : TreeN} {Q : PosForm q} (X Y : MC Q)
+Interfaces/LocalGlobalBridge/Rootless_Global/G459HaarGraphWeakCharacterization.lean	22	theorem omegaCompletion_pair_embed_add {q : TreeN} (Q : PosForm q) (x : Comp Q) (p r : FinPot q) :
+Interfaces/LocalGlobalBridge/Rootless_Global/G459HaarGraphWeakCharacterization.lean	32	theorem omegaCompletion_add_left_cancel {q : TreeN} (Q : PosForm q) (x y z : Comp Q)
+Interfaces/LocalGlobalBridge/Rootless_Global/G460HaarGraphClosedness.lean	41	theorem omegaCompletion_add_distance_eps {q : TreeN} {Q : PosForm q} (x y u v : Comp Q) (k : TreeN)
+Interfaces/LocalGlobalBridge/Rootless_Global/G460HaarGraphClosedness.lean	73	theorem omegaCompletion_add_converges {q : TreeN} {Q : PosForm q} (f g : TreeN → Comp Q) (x y : Comp Q)
+Interfaces/LocalGlobalBridge/Rootless_Global/G462HaarProjectedOperatorBudget.lean	90	theorem omegaCompletion_norm_rational_bound {q : TreeN} (Q : PosForm q) (y : Comp Q) :
+Interfaces/LocalGlobalBridge/Rootless_Global/G466HaarRelativeAdjoint.lean	26	theorem omegaCompletion_own_tests_separate {q : TreeN} {Q : PosForm q} (W : MC Q)
+Interfaces/LocalGlobalBridge/Rootless_Global/G468ClosedBalancedHaarBoundary.lean	32	def omegaHaarBalanceProjection {q : TreeN} (hq : (𝟘 : QStar) < natCast q) : OmegaHaarCompletion q hq → OmegaHaarCompletion q hq :=
+Interfaces/LocalGlobalBridge/Rootless_Global/G468ClosedBalancedHaarBoundary.lean	36	theorem omegaHaarBalanceProjection_balanced {q : TreeN} (hq : (𝟘 : QStar) < natCast q) (x : OmegaHaarCompletion q hq) :
+Interfaces/LocalGlobalBridge/Rootless_Global/G468ClosedBalancedHaarBoundary.lean	43	theorem omegaHaarBalanceProjection_fixed {q : TreeN} (hq : (𝟘 : QStar) < natCast q) (x : OmegaHaarCompletion q hq)
+Interfaces/LocalGlobalBridge/Rootless_Global/G468ClosedBalancedHaarBoundary.lean	59	theorem omegaHaarBalanceProjection_fixed_iff {q : TreeN} (hq : (𝟘 : QStar) < natCast q) (x : OmegaHaarCompletion q hq) :
+Interfaces/LocalGlobalBridge/Rootless_Global/G468ClosedBalancedHaarBoundary.lean	66	theorem omegaHaarBalanceProjection_idempotent {q : TreeN} (hq : (𝟘 : QStar) < natCast q) (x : OmegaHaarCompletion q hq) :
+Interfaces/LocalGlobalBridge/Rootless_Global/G468ClosedBalancedHaarBoundary.lean	70	theorem omegaHaarBalanceProjection_range_iff {q : TreeN} (hq : (𝟘 : QStar) < natCast q) (x : OmegaHaarCompletion q hq) :
+Interfaces/LocalGlobalBridge/Rootless_Global/G468ClosedBalancedHaarBoundary.lean	79	theorem omegaHaarBalanceProjection_distance_le {q : TreeN} (hq : (𝟘 : QStar) < natCast q) (x y : OmegaHaarCompletion q hq) :
+Interfaces/LocalGlobalBridge/Rootless_Global/G470HaarProjectionFormCompatibility.lean	56	theorem omegaHaarBalanceProjection_depthCut {q : TreeN} (hq : (𝟘 : QStar) < natCast q) (H : TreeN) (x : OmegaHaarCompletion q hq) :
+Interfaces/LocalGlobalBridge/Rootless_Global/G546HaarTrackedEnergyCompletion.lean	70	def OmegaHaarNamedEnergyCompletion (p : OmegaNode TreeN.zero) : Type := Quotient (omegaHaarNamedEnergySetoid p)
+Interfaces/LocalGlobalBridge/Rootless_Global/G546HaarTrackedEnergyCompletion.lean	72	def omegaHaarNamedEnergy_class (p : OmegaNode TreeN.zero) (A : OmegaHaarNamedEnergyCauchy p) : OmegaHaarNamedEnergyCompletion p :=
+Interfaces/LocalGlobalBridge/Rootless_Global/G546HaarTrackedEnergyCompletion.lean	75	def omegaHaarNamedEnergyCompletion_pinned (p : OmegaNode TreeN.zero) : OmegaHaarNamedEnergyCompletion p → OmegaPinnedRealEnergyCarrier p :=
+Interfaces/LocalGlobalBridge/Rootless_Global/G546HaarTrackedEnergyCompletion.lean	78	theorem omegaHaarNamedEnergyCompletion_pinned_injective (p : OmegaNode TreeN.zero) : Function.Injective (omegaHaarNamedEnergyCompletion_pinned p) := by
+Interfaces/LocalGlobalBridge/Rootless_Global/G546HaarTrackedEnergyCompletion.lean	87	theorem omegaHaarNamedEnergyCompletion_range (p : OmegaNode TreeN.zero) (U : OmegaPinnedRealEnergyCarrier p) :
+Interfaces/LocalGlobalBridge/Rootless_Global/G546HaarTrackedEnergyCompletion.lean	112	def omegaHaarCompletion_toPrimitive (p : OmegaNode TreeN.zero) : OmegaHaarNamedEnergyCompletion p → OmegaHaarTrackedPrimitiveQuotient p :=
+Interfaces/LocalGlobalBridge/Rootless_Global/G546HaarTrackedEnergyCompletion.lean	117	def omegaHaarCompletion_fromPrimitive (p : OmegaNode TreeN.zero) : OmegaHaarTrackedPrimitiveQuotient p → OmegaHaarNamedEnergyCompletion p :=
+Interfaces/LocalGlobalBridge/Rootless_Global/G546HaarTrackedEnergyCompletion.lean	126	theorem omegaHaarCompletion_primitive_inverse (p : OmegaNode TreeN.zero) (A : OmegaHaarNamedEnergyCompletion p) :
+Interfaces/LocalGlobalBridge/Rootless_Global/G546HaarTrackedEnergyCompletion.lean	134	theorem omegaHaarCompletion_cauchy_inverse (p : OmegaNode TreeN.zero) (A : OmegaHaarTrackedPrimitiveQuotient p) :
+Interfaces/LocalGlobalBridge/Rootless_Global/G546HaarTrackedEnergyCompletion.lean	141	def omegaHaarCompletion_rebase (p t : OmegaNode TreeN.zero) : OmegaHaarNamedEnergyCompletion p → OmegaHaarNamedEnergyCompletion t :=
+Interfaces/LocalGlobalBridge/Rootless_Global/G546HaarTrackedEnergyCompletion.lean	148	theorem omegaHaarCompletion_rebase_pinned (p t : OmegaNode TreeN.zero) (A : OmegaHaarNamedEnergyCompletion p) :
+Interfaces/LocalGlobalBridge/Rootless_Global/G546HaarTrackedEnergyCompletion.lean	154	theorem omegaHaarCompletion_rebase_comp (p t s : OmegaNode TreeN.zero) (A : OmegaHaarNamedEnergyCompletion p) :
+Interfaces/LocalGlobalBridge/Rootless_Global/G546HaarTrackedEnergyCompletion.lean	159	theorem omegaHaarCompletion_rebase_id (p : OmegaNode TreeN.zero) (A : OmegaHaarNamedEnergyCompletion p) :
+Interfaces/LocalGlobalBridge/Rootless_Global/G547HaarCompletionEmbedding.lean	27	def omegaHaarCompletion_includeNamed (p : OmegaNode TreeN.zero) (a : OmegaHaarNamedStage) : OmegaHaarNamedEnergyCompletion p :=
+Interfaces/LocalGlobalBridge/Rootless_Global/G547HaarCompletionEmbedding.lean	30	theorem omegaHaarCompletion_includeNamed_pinned (p : OmegaNode TreeN.zero) (a : OmegaHaarNamedStage) :
+Interfaces/LocalGlobalBridge/Rootless_Global/G547HaarCompletionEmbedding.lean	56	def omegaHaarCompletion_includeForm (p : OmegaNode TreeN.zero) (a : OmegaHaarAnchorIndex) :
+Interfaces/LocalGlobalBridge/Rootless_Global/G547HaarCompletionEmbedding.lean	71	theorem omegaHaarCompletion_includeForm_pinned (p : OmegaNode TreeN.zero) (a : OmegaHaarAnchorIndex)
+Interfaces/LocalGlobalBridge/Rootless_Global/G547HaarCompletionEmbedding.lean	90	def omegaHaarCompletion_includeUnion (p : OmegaNode TreeN.zero) : OmegaHaarGlobalDirectedUnion → OmegaHaarNamedEnergyCompletion p :=
+Interfaces/LocalGlobalBridge/Rootless_Global/G547HaarCompletionEmbedding.lean	98	theorem omegaHaarCompletion_includeUnion_pinned (p : OmegaNode TreeN.zero) (a : OmegaHaarGlobalDirectedUnion) :
+Interfaces/LocalGlobalBridge/Rootless_Global/G547HaarCompletionEmbedding.lean	103	def omegaHaarCompletion_includeGauge (p : OmegaNode TreeN.zero) : OmegaHaarGlobalGaugeUnion → OmegaHaarNamedEnergyCompletion p :=
+Interfaces/LocalGlobalBridge/Rootless_Global/G547HaarCompletionEmbedding.lean	113	theorem omegaHaarCompletion_includeGauge_pinned (p : OmegaNode TreeN.zero) (a : OmegaHaarGlobalGaugeUnion) :
+Interfaces/LocalGlobalBridge/Rootless_Global/G547HaarCompletionEmbedding.lean	118	theorem omegaHaarCompletion_includeGauge_injective (p : OmegaNode TreeN.zero) :
+Interfaces/LocalGlobalBridge/Rootless_Global/G547HaarCompletionEmbedding.lean	124	theorem omegaHaarCompletion_includeGauge_rebase (p t : OmegaNode TreeN.zero) (a : OmegaHaarGlobalGaugeUnion) :
+Interfaces/LocalGlobalBridge/Rootless_Global/G547HaarCompletionEmbedding.lean	130	theorem omegaHaarCompletion_includeGauge_dense (p : OmegaNode TreeN.zero) (A : OmegaHaarNamedEnergyCompletion p) :
+Interfaces/LocalGlobalBridge/Rootless_Global/G548HaarCompletionDiagonal.lean	97	def OmegaHaarCompletionConverges (p : OmegaNode TreeN.zero) (A : TreeN → OmegaHaarNamedEnergyCompletion p)
+Interfaces/LocalGlobalBridge/Rootless_Global/G548HaarCompletionDiagonal.lean	102	theorem omegaHaarCompletion_limit_unique (p : OmegaNode TreeN.zero) (A : TreeN → OmegaHaarNamedEnergyCompletion p)
+Interfaces/LocalGlobalBridge/Rootless_Global/G548HaarCompletionDiagonal.lean	108	theorem omegaHaarCompletion_complete_of_named (p : OmegaNode TreeN.zero)
+Interfaces/LocalGlobalBridge/Rootless_Global/G549HaarCompletionEnergyAlgebra.lean	85	def omegaHaarCompletion_addNamed (p : OmegaNode TreeN.zero) (A : OmegaHaarNamedEnergyCauchy p) :
+Interfaces/LocalGlobalBridge/Rootless_Global/G549HaarCompletionEnergyAlgebra.lean	93	def omegaHaarCompletion_add (p : OmegaNode TreeN.zero) : OmegaHaarNamedEnergyCompletion p →
+Interfaces/LocalGlobalBridge/Rootless_Global/G549HaarCompletionEnergyAlgebra.lean	104	def omegaHaarCompletion_neg (p : OmegaNode TreeN.zero) : OmegaHaarNamedEnergyCompletion p → OmegaHaarNamedEnergyCompletion p :=
+Interfaces/LocalGlobalBridge/Rootless_Global/G549HaarCompletionEnergyAlgebra.lean	111	theorem omegaHaarCompletion_add_pinned (p : OmegaNode TreeN.zero) (A B : OmegaHaarNamedEnergyCompletion p) :
+Interfaces/LocalGlobalBridge/Rootless_Global/G549HaarCompletionEnergyAlgebra.lean	119	theorem omegaHaarCompletion_neg_pinned (p : OmegaNode TreeN.zero) (A : OmegaHaarNamedEnergyCompletion p) :
+Interfaces/LocalGlobalBridge/Rootless_Global/G549HaarCompletionEnergyAlgebra.lean	125	def omegaHaarCompletion_energy (p : OmegaNode TreeN.zero) : OmegaHaarNamedEnergyCompletion p → TreeR QStar :=
+Interfaces/LocalGlobalBridge/Rootless_Global/G549HaarCompletionEnergyAlgebra.lean	136	theorem omegaHaarCompletion_energy_exact (p : OmegaNode TreeN.zero) (A : OmegaHaarNamedEnergyCompletion p) :
+Interfaces/LocalGlobalBridge/Rootless_Global/G549HaarCompletionEnergyAlgebra.lean	141	theorem omegaHaarCompletion_energy_nonneg (p : OmegaNode TreeN.zero) (A : OmegaHaarNamedEnergyCompletion p) :
+Interfaces/LocalGlobalBridge/Rootless_Global/G549HaarCompletionEnergyAlgebra.lean	145	theorem omegaHaarCompletion_energy_zero_iff (p : OmegaNode TreeN.zero) (A : OmegaHaarNamedEnergyCompletion p) :
+Interfaces/LocalGlobalBridge/Rootless_Global/G549HaarCompletionEnergyAlgebra.lean	161	theorem omegaHaarCompletion_energy_rebase (p t : OmegaNode TreeN.zero) (A : OmegaHaarNamedEnergyCompletion p) :
+Interfaces/LocalGlobalBridge/Rootless_Global/G550HaarCompletionBilinearEnergy.lean	10	theorem omegaHaarCompletion_tailTight (p : OmegaNode TreeN.zero) (A : OmegaHaarNamedEnergyCompletion p) :
+Interfaces/LocalGlobalBridge/Rootless_Global/G550HaarCompletionBilinearEnergy.lean	15	theorem omegaHaarCompletion_exhaustion_converges (p : OmegaNode TreeN.zero) (A : OmegaHaarNamedEnergyCompletion p) :
+Interfaces/LocalGlobalBridge/Rootless_Global/G550HaarCompletionBilinearEnergy.lean	37	def omegaHaarCompletion_pair (p : OmegaNode TreeN.zero) (A B : OmegaHaarNamedEnergyCompletion p) : TreeR QStar :=
+Interfaces/LocalGlobalBridge/Rootless_Global/G550HaarCompletionBilinearEnergy.lean	41	theorem omegaHaarCompletion_pair_converges (p : OmegaNode TreeN.zero) (A B : OmegaHaarNamedEnergyCompletion p) :
+Interfaces/LocalGlobalBridge/Rootless_Global/G550HaarCompletionBilinearEnergy.lean	69	theorem omegaHaarCompletion_pair_comm (p : OmegaNode TreeN.zero) (A B : OmegaHaarNamedEnergyCompletion p) :
+Interfaces/LocalGlobalBridge/Rootless_Global/G550HaarCompletionBilinearEnergy.lean	79	theorem omegaHaarCompletion_pair_self (p : OmegaNode TreeN.zero) (A : OmegaHaarNamedEnergyCompletion p) :
+Interfaces/LocalGlobalBridge/Rootless_Global/G550HaarCompletionBilinearEnergy.lean	84	theorem omegaHaarCompletion_pair_add_right (p : OmegaNode TreeN.zero) (A B C : OmegaHaarNamedEnergyCompletion p) :
+Interfaces/LocalGlobalBridge/Rootless_Global/G550HaarCompletionBilinearEnergy.lean	99	theorem omegaHaarCompletion_pair_add_left (p : OmegaNode TreeN.zero) (A B C : OmegaHaarNamedEnergyCompletion p) :
+Interfaces/LocalGlobalBridge/Rootless_Global/G550HaarCompletionBilinearEnergy.lean	105	theorem omegaHaarCompletion_pair_nonneg (p : OmegaNode TreeN.zero) (A : OmegaHaarNamedEnergyCompletion p) :
+Interfaces/LocalGlobalBridge/Rootless_Global/G550HaarCompletionBilinearEnergy.lean	110	theorem omegaHaarCompletion_pair_self_zero (p : OmegaNode TreeN.zero) (A : OmegaHaarNamedEnergyCompletion p) :
+Interfaces/LocalGlobalBridge/Rootless_Global/G551HaarCompletionReminimization.lean	39	def omegaHaarCompletion_sectorStage (p : OmegaNode TreeN.zero) (a : OmegaHaarAnchorIndex) :
+Interfaces/LocalGlobalBridge/Rootless_Global/G551HaarCompletionReminimization.lean	48	theorem omegaHaarCompletion_sectorStage_trace (p : OmegaNode TreeN.zero) (a : OmegaHaarAnchorIndex)
+Interfaces/LocalGlobalBridge/Rootless_Global/G551HaarCompletionReminimization.lean	55	def omegaHaarCompletion_reminimize (p : OmegaNode TreeN.zero) (a : OmegaHaarAnchorIndex)
+Interfaces/LocalGlobalBridge/Rootless_Global/G551HaarCompletionReminimization.lean	59	theorem omegaHaarCompletion_reminimize_pinned (p : OmegaNode TreeN.zero) (a : OmegaHaarAnchorIndex)
+Interfaces/LocalGlobalBridge/Rootless_Global/G551HaarCompletionReminimization.lean	65	theorem omegaHaarCompletion_reminimize_energy (p : OmegaNode TreeN.zero) (a : OmegaHaarAnchorIndex)
+Interfaces/LocalGlobalBridge/Rootless_Global/G551HaarCompletionReminimization.lean	73	theorem omegaHaarCompletion_reminimize_energy_le (p : OmegaNode TreeN.zero) (a : OmegaHaarAnchorIndex)
+Interfaces/LocalGlobalBridge/Rootless_Global/G551HaarCompletionReminimization.lean	82	theorem omegaHaarCompletion_reminimize_rebase (p t : OmegaNode TreeN.zero) (a : OmegaHaarAnchorIndex)
+Interfaces/LocalGlobalBridge/Rootless_Global/G551HaarCompletionReminimization.lean	94	theorem omegaHaarCompletion_reminimize_probe_lower (p : OmegaNode TreeN.zero) (a : OmegaHaarAnchorIndex)
+Interfaces/LocalGlobalBridge/Rootless_Global/G551HaarCompletionReminimization.lean	112	theorem omegaHaarCompletion_reminimize_energy_eq_iff (p : OmegaNode TreeN.zero) (a : OmegaHaarAnchorIndex)
+Interfaces/LocalGlobalBridge/Rootless_Global/G552HaarCompletionProjectionLaws.lean	10	theorem omegaHaarCompletion_energy_includeUnion (p : OmegaNode TreeN.zero) (a : OmegaHaarGlobalDirectedUnion) :
+Interfaces/LocalGlobalBridge/Rootless_Global/G552HaarCompletionProjectionLaws.lean	27	theorem omegaHaarCompletion_reminimize_fixesStage (p : OmegaNode TreeN.zero) (a : OmegaHaarAnchorIndex)
+Interfaces/LocalGlobalBridge/Rootless_Global/G552HaarCompletionProjectionLaws.lean	67	theorem omegaHaarCompletion_reminimize_idem (p : OmegaNode TreeN.zero) (a : OmegaHaarAnchorIndex)
+Interfaces/LocalGlobalBridge/Rootless_Global/G552HaarCompletionProjectionLaws.lean	82	theorem omegaHaarCompletion_sectorStage_add (p : OmegaNode TreeN.zero) (a : OmegaHaarAnchorIndex)
+Interfaces/LocalGlobalBridge/Rootless_Global/G552HaarCompletionProjectionLaws.lean	109	theorem omegaHaarCompletion_reminimize_add (p : OmegaNode TreeN.zero) (a : OmegaHaarAnchorIndex)
+Interfaces/LocalGlobalBridge/Rootless_Global/G553HaarCompletionRealScaling.lean	86	def omegaHaarCompletion_scaleNamed (p : OmegaNode TreeN.zero) (c : CSeq QStar) :
+Interfaces/LocalGlobalBridge/Rootless_Global/G553HaarCompletionRealScaling.lean	94	theorem omegaHaarCompletion_scaleNamed_pinned (p : OmegaNode TreeN.zero) (c : CSeq QStar) (A : OmegaHaarNamedEnergyCompletion p) :
+Interfaces/LocalGlobalBridge/Rootless_Global/G553HaarCompletionRealScaling.lean	100	def omegaHaarCompletion_scale (p : OmegaNode TreeN.zero) : TreeR QStar →
+Interfaces/LocalGlobalBridge/Rootless_Global/G553HaarCompletionRealScaling.lean	109	theorem omegaHaarCompletion_scale_pinned (p : OmegaNode TreeN.zero) (r : TreeR QStar) (A : OmegaHaarNamedEnergyCompletion p) :
+Interfaces/LocalGlobalBridge/Rootless_Global/G554HaarCompletionScalarPairing.lean	19	theorem omegaHaarCompletion_pair_scale_right (p : OmegaNode TreeN.zero) (A B : OmegaHaarNamedEnergyCompletion p) (r : TreeR QStar) :
+Interfaces/LocalGlobalBridge/Rootless_Global/G554HaarCompletionScalarPairing.lean	32	theorem omegaHaarCompletion_pair_scale_left (p : OmegaNode TreeN.zero) (A B : OmegaHaarNamedEnergyCompletion p) (r : TreeR QStar) :
+Interfaces/LocalGlobalBridge/Rootless_Global/G554HaarCompletionScalarPairing.lean	37	theorem omegaHaarCompletion_energy_scale (p : OmegaNode TreeN.zero) (A : OmegaHaarNamedEnergyCompletion p) (r : TreeR QStar) :
+Interfaces/LocalGlobalBridge/Rootless_Global/G554HaarCompletionScalarPairing.lean	42	theorem omegaHaarCompletion_scale_one (p : OmegaNode TreeN.zero) (A : OmegaHaarNamedEnergyCompletion p) :
+Interfaces/LocalGlobalBridge/Rootless_Global/G554HaarCompletionScalarPairing.lean	49	theorem omegaHaarCompletion_scale_mul (p : OmegaNode TreeN.zero) (A : OmegaHaarNamedEnergyCompletion p) (r s : TreeR QStar) :
+Interfaces/LocalGlobalBridge/Rootless_Global/G554HaarCompletionScalarPairing.lean	56	theorem omegaHaarCompletion_scale_add_scalar (p : OmegaNode TreeN.zero) (A : OmegaHaarNamedEnergyCompletion p) (r s : TreeR QStar) :
+Interfaces/LocalGlobalBridge/Rootless_Global/G554HaarCompletionScalarPairing.lean	63	theorem omegaHaarCompletion_scale_add (p : OmegaNode TreeN.zero) (A B : OmegaHaarNamedEnergyCompletion p) (r : TreeR QStar) :
+Interfaces/LocalGlobalBridge/Rootless_Global/G555HaarCompletionExactOrthogonality.lean	11	def omegaHaarCompletion_residual (p : OmegaNode TreeN.zero) (a : OmegaHaarAnchorIndex) (A : OmegaHaarNamedEnergyCompletion p) :
+Interfaces/LocalGlobalBridge/Rootless_Global/G555HaarCompletionExactOrthogonality.lean	15	theorem omegaHaarCompletion_residual_pinned (p : OmegaNode TreeN.zero) (a : OmegaHaarAnchorIndex) (A : OmegaHaarNamedEnergyCompletion p) :
+Interfaces/LocalGlobalBridge/Rootless_Global/G555HaarCompletionExactOrthogonality.lean	21	theorem omegaHaarCompletion_energy_exact_of_drops (p : OmegaNode TreeN.zero) (A : OmegaHaarNamedEnergyCompletion p)
+Interfaces/LocalGlobalBridge/Rootless_Global/G555HaarCompletionExactOrthogonality.lean	38	theorem omegaHaarCompletion_stage_residual_energy (p : OmegaNode TreeN.zero) (a : OmegaHaarAnchorIndex)
+Interfaces/LocalGlobalBridge/Rootless_Global/G555HaarCompletionExactOrthogonality.lean	82	theorem omegaHaarCompletion_stage_residual_pair_zero (p : OmegaNode TreeN.zero) (a : OmegaHaarAnchorIndex)
+Interfaces/LocalGlobalBridge/Rootless_Global/G555HaarCompletionExactOrthogonality.lean	93	theorem omegaHaarCompletion_reminimize_residual_pair_zero (p : OmegaNode TreeN.zero) (a : OmegaHaarAnchorIndex)
+Interfaces/LocalGlobalBridge/Rootless_Global/G555HaarCompletionExactOrthogonality.lean	98	theorem omegaHaarCompletion_residual_decompose (p : OmegaNode TreeN.zero) (a : OmegaHaarAnchorIndex)
+Interfaces/LocalGlobalBridge/Rootless_Global/G555HaarCompletionExactOrthogonality.lean	111	theorem omegaHaarCompletion_reminimize_pythagoras (p : OmegaNode TreeN.zero) (a : OmegaHaarAnchorIndex)
+Interfaces/LocalGlobalBridge/Rootless_Global/G555HaarCompletionExactOrthogonality.lean	119	theorem omegaHaarCompletion_reminimize_selfAdjoint (p : OmegaNode TreeN.zero) (a : OmegaHaarAnchorIndex)
+Interfaces/LocalGlobalBridge/Rootless_Global/G556HaarCompletionProjectionGeometry.lean	10	def omegaHaarCompletion_difference (p : OmegaNode TreeN.zero) (A B : OmegaHaarNamedEnergyCompletion p) : OmegaHaarNamedEnergyCompletion p :=
+Interfaces/LocalGlobalBridge/Rootless_Global/G556HaarCompletionProjectionGeometry.lean	13	theorem omegaHaarCompletion_difference_pinned (p : OmegaNode TreeN.zero) (A B : OmegaHaarNamedEnergyCompletion p) :
+Interfaces/LocalGlobalBridge/Rootless_Global/G556HaarCompletionProjectionGeometry.lean	19	theorem omegaHaarCompletion_pair_neg_right (p : OmegaNode TreeN.zero) (A B : OmegaHaarNamedEnergyCompletion p) :
+Interfaces/LocalGlobalBridge/Rootless_Global/G556HaarCompletionProjectionGeometry.lean	32	theorem omegaHaarCompletion_pair_ext (p : OmegaNode TreeN.zero) (A B : OmegaHaarNamedEnergyCompletion p)
+Interfaces/LocalGlobalBridge/Rootless_Global/G556HaarCompletionProjectionGeometry.lean	53	theorem omegaHaarCompletion_reminimize_scale (p : OmegaNode TreeN.zero) (a : OmegaHaarAnchorIndex)
+Interfaces/LocalGlobalBridge/Rootless_Global/G556HaarCompletionProjectionGeometry.lean	67	theorem omegaHaarCompletion_reminimize_neg (p : OmegaNode TreeN.zero) (a : OmegaHaarAnchorIndex)
+Interfaces/LocalGlobalBridge/Rootless_Global/G556HaarCompletionProjectionGeometry.lean	80	theorem omegaHaarCompletion_reminimize_difference (p : OmegaNode TreeN.zero) (a : OmegaHaarAnchorIndex)
+Interfaces/LocalGlobalBridge/Rootless_Global/G556HaarCompletionProjectionGeometry.lean	87	theorem omegaHaarCompletion_reminimize_nonexpansive (p : OmegaNode TreeN.zero) (a : OmegaHaarAnchorIndex)
+Interfaces/LocalGlobalBridge/Rootless_Global/G556HaarCompletionProjectionGeometry.lean	94	theorem omegaHaarCompletion_reminimize_nested_up (p : OmegaNode TreeN.zero) (a d : OmegaHaarAnchorIndex) (h : OmegaHaarAnchorLE a d)
+Interfaces/LocalGlobalBridge/Rootless_Global/G556HaarCompletionProjectionGeometry.lean	104	theorem omegaHaarCompletion_reminimize_nested_down (p : OmegaNode TreeN.zero) (a d : OmegaHaarAnchorIndex) (h : OmegaHaarAnchorLE a d)
+Interfaces/LocalGlobalBridge/Rootless_Global/G556HaarCompletionProjectionGeometry.lean	112	theorem omegaHaarCompletion_reminimize_omittedEdge_zero (p : OmegaNode TreeN.zero) (a : OmegaHaarAnchorIndex)
+Interfaces/LocalGlobalBridge/Rootless_Global/G556HaarCompletionProjectionGeometry.lean	119	theorem omegaHaarCompletion_reminimize_notCommute_of_edge (p : OmegaNode TreeN.zero) (a d : OmegaHaarAnchorIndex)
+Interfaces/LocalGlobalBridge/Rootless_Global/G557HaarCompletionModuleLaws.lean	10	def omegaHaarCompletion_zero (p : OmegaNode TreeN.zero) : OmegaHaarNamedEnergyCompletion p :=
+Interfaces/LocalGlobalBridge/Rootless_Global/G557HaarCompletionModuleLaws.lean	14	theorem omegaHaarCompletion_zero_pinned (p : OmegaNode TreeN.zero) :
+Interfaces/LocalGlobalBridge/Rootless_Global/G557HaarCompletionModuleLaws.lean	33	theorem omegaHaarCompletion_add_comm (p : OmegaNode TreeN.zero) (A B : OmegaHaarNamedEnergyCompletion p) :
+Interfaces/LocalGlobalBridge/Rootless_Global/G557HaarCompletionModuleLaws.lean	41	theorem omegaHaarCompletion_add_assoc (p : OmegaNode TreeN.zero) (A B C : OmegaHaarNamedEnergyCompletion p) :
+Interfaces/LocalGlobalBridge/Rootless_Global/G557HaarCompletionModuleLaws.lean	49	theorem omegaHaarCompletion_add_zero (p : OmegaNode TreeN.zero) (A : OmegaHaarNamedEnergyCompletion p) :
+Interfaces/LocalGlobalBridge/Rootless_Global/G557HaarCompletionModuleLaws.lean	57	theorem omegaHaarCompletion_zero_add (p : OmegaNode TreeN.zero) (A : OmegaHaarNamedEnergyCompletion p) :
+Interfaces/LocalGlobalBridge/Rootless_Global/G557HaarCompletionModuleLaws.lean	61	theorem omegaHaarCompletion_add_neg_cancel (p : OmegaNode TreeN.zero) (A : OmegaHaarNamedEnergyCompletion p) :
+Interfaces/LocalGlobalBridge/Rootless_Global/G557HaarCompletionModuleLaws.lean	69	theorem omegaHaarCompletion_scale_zero (p : OmegaNode TreeN.zero) (A : OmegaHaarNamedEnergyCompletion p) :
+Interfaces/LocalGlobalBridge/Rootless_Global/G557HaarCompletionModuleLaws.lean	76	theorem omegaHaarCompletion_scale_zeroVector (p : OmegaNode TreeN.zero) (r : TreeR QStar) :
+Interfaces/LocalGlobalBridge/Rootless_Global/G557HaarCompletionModuleLaws.lean	84	theorem omegaHaarCompletion_pair_definite (p : OmegaNode TreeN.zero) (A : OmegaHaarNamedEnergyCompletion p) :
+Interfaces/LocalGlobalBridge/Rootless_Global/G558HaarCompletionCommutator.lean	10	def omegaHaarCompletion_commutator (p : OmegaNode TreeN.zero) (a d : OmegaHaarAnchorIndex)
+Interfaces/LocalGlobalBridge/Rootless_Global/G558HaarCompletionCommutator.lean	15	theorem omegaHaarCompletion_difference_zero_iff (p : OmegaNode TreeN.zero) (A B : OmegaHaarNamedEnergyCompletion p) :
+Interfaces/LocalGlobalBridge/Rootless_Global/G558HaarCompletionCommutator.lean	35	theorem omegaHaarCompletion_commutator_nested_zero (p : OmegaNode TreeN.zero) (a d : OmegaHaarAnchorIndex)
+Interfaces/LocalGlobalBridge/Rootless_Global/G558HaarCompletionCommutator.lean	42	theorem omegaHaarCompletion_commutator_nonzero_of_edge (p : OmegaNode TreeN.zero) (a d : OmegaHaarAnchorIndex)
+Interfaces/LocalGlobalBridge/Rootless_Global/G558HaarCompletionCommutator.lean	52	theorem omegaHaarCompletion_reminimize_disjoint_pair_zero (p : OmegaNode TreeN.zero) (a d : OmegaHaarAnchorIndex)
+Interfaces/LocalGlobalBridge/Rootless_Global/G558HaarCompletionCommutator.lean	79	theorem omegaHaarCompletion_reminimize_disjoint_zero (p : OmegaNode TreeN.zero) (a d : OmegaHaarAnchorIndex)
+Interfaces/LocalGlobalBridge/Rootless_Global/G559HaarCommutatorSkew.lean	10	theorem omegaHaarCompletion_pair_neg_left (p : OmegaNode TreeN.zero) (A B : OmegaHaarNamedEnergyCompletion p) :
+Interfaces/LocalGlobalBridge/Rootless_Global/G559HaarCommutatorSkew.lean	17	theorem omegaHaarCompletion_pair_difference_right (p : OmegaNode TreeN.zero) (A B C : OmegaHaarNamedEnergyCompletion p) :
+Interfaces/LocalGlobalBridge/Rootless_Global/G559HaarCommutatorSkew.lean	23	theorem omegaHaarCompletion_pair_difference_left (p : OmegaNode TreeN.zero) (A B C : OmegaHaarNamedEnergyCompletion p) :
+Interfaces/LocalGlobalBridge/Rootless_Global/G559HaarCommutatorSkew.lean	29	theorem omegaHaarCompletion_pair_zero_right (p : OmegaNode TreeN.zero) (A : OmegaHaarNamedEnergyCompletion p) :
+Interfaces/LocalGlobalBridge/Rootless_Global/G559HaarCommutatorSkew.lean	35	theorem omegaHaarCompletion_pair_zero_left (p : OmegaNode TreeN.zero) (A : OmegaHaarNamedEnergyCompletion p) :
+Interfaces/LocalGlobalBridge/Rootless_Global/G559HaarCommutatorSkew.lean	39	theorem omegaHaarCompletion_reminimize_zero (p : OmegaNode TreeN.zero) (a : OmegaHaarAnchorIndex) :
+Interfaces/LocalGlobalBridge/Rootless_Global/G559HaarCommutatorSkew.lean	46	theorem omegaHaarCompletion_pair_projectorProduct_reverse (p : OmegaNode TreeN.zero) (a d : OmegaHaarAnchorIndex)
+Interfaces/LocalGlobalBridge/Rootless_Global/G559HaarCommutatorSkew.lean	53	theorem omegaHaarCompletion_commutator_skew (p : OmegaNode TreeN.zero) (a d : OmegaHaarAnchorIndex)
+Interfaces/LocalGlobalBridge/Rootless_Global/G559HaarCommutatorSkew.lean	63	theorem omegaHaarCompletion_commutator_diagonal_zero (p : OmegaNode TreeN.zero) (a d : OmegaHaarAnchorIndex)
+Interfaces/LocalGlobalBridge/Rootless_Global/G559HaarCommutatorSkew.lean	70	theorem omegaHaarCompletion_commutator_square_energy (p : OmegaNode TreeN.zero) (a d : OmegaHaarAnchorIndex)
+Interfaces/LocalGlobalBridge/Rootless_Global/G559HaarCommutatorSkew.lean	77	theorem omegaHaarCompletion_commutator_square_zero_iff (p : OmegaNode TreeN.zero) (a d : OmegaHaarAnchorIndex)
+Interfaces/LocalGlobalBridge/Rootless_Global/G562HaarConcreteNoncommutativity.lean	10	def omegaHaarTernaryCommutatorWitness (o : OmegaNode TreeN.zero) : OmegaHaarNamedEnergyCompletion o :=
+Interfaces/LocalGlobalBridge/Rootless_Global/G562HaarConcreteNoncommutativity.lean	18	theorem omegaHaarTernaryCommutatorWitness_potential (o : OmegaNode TreeN.zero) :
+Interfaces/LocalGlobalBridge/Rootless_Global/G562HaarConcreteNoncommutativity.lean	26	theorem omegaHaarTernaryCommutatorWitness_fixed (o : OmegaNode TreeN.zero) :
+Interfaces/LocalGlobalBridge/Rootless_Global/G562HaarConcreteNoncommutativity.lean	31	theorem omegaHaarTernaryCommutatorWitness_binaryStage (o : OmegaNode TreeN.zero) :
+Interfaces/LocalGlobalBridge/Rootless_Global/G562HaarConcreteNoncommutativity.lean	92	theorem omegaHaarTernaryCommutatorWitness_binaryDrop (o : OmegaNode TreeN.zero) :
+Interfaces/LocalGlobalBridge/Rootless_Global/G562HaarConcreteNoncommutativity.lean	98	theorem omegaHaarCompletion_binaryTernary_commutator_nonzero (o : OmegaNode TreeN.zero) :
+Interfaces/LocalGlobalBridge/Rootless_Global/G562HaarConcreteNoncommutativity.lean	105	theorem omegaHaarCompletion_has_noncommuting_sectors (o : OmegaNode TreeN.zero) :
+Interfaces/LocalGlobalBridge/Rootless_Global/G563HaarSectorReflection.lean	10	def omegaHaarCompletion_reflection (p : OmegaNode TreeN.zero) (a : OmegaHaarAnchorIndex)
+Interfaces/LocalGlobalBridge/Rootless_Global/G563HaarSectorReflection.lean	15	theorem omegaHaarCompletion_pair_reflection_right (p : OmegaNode TreeN.zero) (a : OmegaHaarAnchorIndex)
+Interfaces/LocalGlobalBridge/Rootless_Global/G563HaarSectorReflection.lean	23	theorem omegaHaarCompletion_reflection_selfAdjoint (p : OmegaNode TreeN.zero) (a : OmegaHaarAnchorIndex)
+Interfaces/LocalGlobalBridge/Rootless_Global/G563HaarSectorReflection.lean	32	theorem omegaHaarCompletion_reminimize_reflection (p : OmegaNode TreeN.zero) (a : OmegaHaarAnchorIndex)
+Interfaces/LocalGlobalBridge/Rootless_Global/G563HaarSectorReflection.lean	43	theorem omegaHaarCompletion_reflection_involution (p : OmegaNode TreeN.zero) (a : OmegaHaarAnchorIndex)
+Interfaces/LocalGlobalBridge/Rootless_Global/G563HaarSectorReflection.lean	52	theorem omegaHaarCompletion_reflection_pair (p : OmegaNode TreeN.zero) (a : OmegaHaarAnchorIndex)
+Interfaces/LocalGlobalBridge/Rootless_Global/G563HaarSectorReflection.lean	58	theorem omegaHaarCompletion_reflection_energy (p : OmegaNode TreeN.zero) (a : OmegaHaarAnchorIndex)
+Interfaces/LocalGlobalBridge/Rootless_Global/G564HaarReversibleResponseStep.lean	10	def omegaHaarCompletion_responseStep (p : OmegaNode TreeN.zero) (a d : OmegaHaarAnchorIndex)
+Interfaces/LocalGlobalBridge/Rootless_Global/G564HaarReversibleResponseStep.lean	14	theorem omegaHaarCompletion_responseStep_inverse (p : OmegaNode TreeN.zero) (a d : OmegaHaarAnchorIndex)
+Interfaces/LocalGlobalBridge/Rootless_Global/G564HaarReversibleResponseStep.lean	20	theorem omegaHaarCompletion_responseStep_pair (p : OmegaNode TreeN.zero) (a d : OmegaHaarAnchorIndex)
+Interfaces/LocalGlobalBridge/Rootless_Global/G564HaarReversibleResponseStep.lean	27	theorem omegaHaarCompletion_responseStep_energy (p : OmegaNode TreeN.zero) (a d : OmegaHaarAnchorIndex)
+Interfaces/LocalGlobalBridge/Rootless_Global/G564HaarReversibleResponseStep.lean	33	theorem omegaHaarCompletion_responseStep_reverseAdjoint (p : OmegaNode TreeN.zero) (a d : OmegaHaarAnchorIndex)
+Interfaces/LocalGlobalBridge/Rootless_Global/G564HaarReversibleResponseStep.lean	40	theorem omegaHaarResponseStep_scalar_expand (x u v w : TreeR QStar) :
+Interfaces/LocalGlobalBridge/Rootless_Global/G564HaarReversibleResponseStep.lean	45	theorem omegaHaarCompletion_responseStep_pair_expand (p : OmegaNode TreeN.zero) (a d : OmegaHaarAnchorIndex)
+Interfaces/LocalGlobalBridge/Rootless_Global/G564HaarReversibleResponseStep.lean	62	theorem omegaHaarResponseStep_scalar_difference (x y u v w : TreeR QStar) :
+Interfaces/LocalGlobalBridge/Rootless_Global/G564HaarReversibleResponseStep.lean	68	theorem omegaHaarCompletion_responseStep_antisym (p : OmegaNode TreeN.zero) (a d : OmegaHaarAnchorIndex)
+Interfaces/LocalGlobalBridge/Rootless_Global/G564HaarReversibleResponseStep.lean	81	theorem omegaHaarCompletion_scale_four_zero_iff (p : OmegaNode TreeN.zero) (A : OmegaHaarNamedEnergyCompletion p) :
+Interfaces/LocalGlobalBridge/Rootless_Global/G564HaarReversibleResponseStep.lean	97	theorem omegaHaarCompletion_responseStep_reverse_eq_iff (p : OmegaNode TreeN.zero) (a d : OmegaHaarAnchorIndex)
+Interfaces/LocalGlobalBridge/Rootless_Global/G564HaarReversibleResponseStep.lean	105	theorem omegaHaarCompletion_responseStep_nested_reverse_eq (p : OmegaNode TreeN.zero) (a d : OmegaHaarAnchorIndex)
+Interfaces/LocalGlobalBridge/Rootless_Global/G564HaarReversibleResponseStep.lean	110	theorem omegaHaarCompletion_responseStep_ne_self_of_commutator (p : OmegaNode TreeN.zero) (a d : OmegaHaarAnchorIndex)
+Interfaces/LocalGlobalBridge/Rootless_Global/G565HaarResponseIteration.lean	11	def omegaHaarCompletion_responseIterate (p : OmegaNode TreeN.zero) (a d : OmegaHaarAnchorIndex)
+Interfaces/LocalGlobalBridge/Rootless_Global/G565HaarResponseIteration.lean	15	theorem omegaHaarCompletion_responseIterate_zero (p : OmegaNode TreeN.zero) (a d : OmegaHaarAnchorIndex)
+Interfaces/LocalGlobalBridge/Rootless_Global/G565HaarResponseIteration.lean	19	theorem omegaHaarCompletion_responseIterate_succ (p : OmegaNode TreeN.zero) (a d : OmegaHaarAnchorIndex)
+Interfaces/LocalGlobalBridge/Rootless_Global/G565HaarResponseIteration.lean	24	theorem omegaHaarCompletion_responseIterate_add (p : OmegaNode TreeN.zero) (a d : OmegaHaarAnchorIndex)
+Interfaces/LocalGlobalBridge/Rootless_Global/G565HaarResponseIteration.lean	36	theorem omegaHaarCompletion_responseIterate_pair (p : OmegaNode TreeN.zero) (a d : OmegaHaarAnchorIndex)
+Interfaces/LocalGlobalBridge/Rootless_Global/G565HaarResponseIteration.lean	49	theorem omegaHaarCompletion_responseIterate_energy (p : OmegaNode TreeN.zero) (a d : OmegaHaarAnchorIndex)
+Interfaces/LocalGlobalBridge/Rootless_Global/G565HaarResponseIteration.lean	55	theorem omegaHaarCompletion_responseIterate_inverse (p : OmegaNode TreeN.zero) (a d : OmegaHaarAnchorIndex)
+Interfaces/LocalGlobalBridge/Rootless_Global/G565HaarResponseIteration.lean	81	theorem omegaHaarCompletion_has_nontrivial_responseStep (o : OmegaNode TreeN.zero) :
+Interfaces/LocalGlobalBridge/Rootless_Global/G566HaarCommutatorEnergyBound.lean	16	theorem omegaHaarCompletion_parallelogram (p : OmegaNode TreeN.zero) (A B : OmegaHaarNamedEnergyCompletion p) :
+Interfaces/LocalGlobalBridge/Rootless_Global/G566HaarCommutatorEnergyBound.lean	29	theorem omegaHaarCompletion_responseStep_difference_energy_le (p : OmegaNode TreeN.zero) (a d : OmegaHaarAnchorIndex)
+Interfaces/LocalGlobalBridge/Rootless_Global/G566HaarCommutatorEnergyBound.lean	52	theorem omegaHaarCompletion_commutator_scaled_energy_le (p : OmegaNode TreeN.zero) (a d : OmegaHaarAnchorIndex)
+Interfaces/LocalGlobalBridge/Rootless_Global/G567HaarSkewOperatorBracket.lean	55	theorem omegaHaarSkewOperator_commutator (p : OmegaNode TreeN.zero) (a d : OmegaHaarAnchorIndex) :
+Interfaces/LocalGlobalBridge/Rootless_Global/G568HaarResponseCovariance.lean	10	theorem omegaHaarCompletion_rebase_add (p t : OmegaNode TreeN.zero) (A B : OmegaHaarNamedEnergyCompletion p) :
+Interfaces/LocalGlobalBridge/Rootless_Global/G568HaarResponseCovariance.lean	17	theorem omegaHaarCompletion_rebase_neg (p t : OmegaNode TreeN.zero) (A : OmegaHaarNamedEnergyCompletion p) :
+Interfaces/LocalGlobalBridge/Rootless_Global/G568HaarResponseCovariance.lean	24	theorem omegaHaarCompletion_rebase_scale (p t : OmegaNode TreeN.zero) (A : OmegaHaarNamedEnergyCompletion p) (r : TreeR QStar) :
+Interfaces/LocalGlobalBridge/Rootless_Global/G568HaarResponseCovariance.lean	31	theorem omegaHaarCompletion_rebase_difference (p t : OmegaNode TreeN.zero) (A B : OmegaHaarNamedEnergyCompletion p) :
+Interfaces/LocalGlobalBridge/Rootless_Global/G568HaarResponseCovariance.lean	37	theorem omegaHaarCompletion_reflection_rebase (p t : OmegaNode TreeN.zero) (a : OmegaHaarAnchorIndex)
+Interfaces/LocalGlobalBridge/Rootless_Global/G568HaarResponseCovariance.lean	44	theorem omegaHaarCompletion_responseStep_rebase (p t : OmegaNode TreeN.zero) (a d : OmegaHaarAnchorIndex)
+Interfaces/LocalGlobalBridge/Rootless_Global/G568HaarResponseCovariance.lean	51	theorem omegaHaarCompletion_responseIterate_rebase (p t : OmegaNode TreeN.zero) (a d : OmegaHaarAnchorIndex)
+Interfaces/LocalGlobalBridge/Rootless_Global/G568HaarResponseCovariance.lean	64	theorem omegaHaarCompletion_commutator_disjoint_zero (p : OmegaNode TreeN.zero) (a d : OmegaHaarAnchorIndex)
+Interfaces/LocalGlobalBridge/Rootless_Global/G568HaarResponseCovariance.lean	75	theorem omegaHaarCompletion_responseStep_square_fixed_iff (p : OmegaNode TreeN.zero) (a d : OmegaHaarAnchorIndex)
+Interfaces/LocalGlobalBridge/Rootless_Global/G570HaarAngleEigenplane.lean	61	theorem omegaHaarAngleMode_commutator (p : OmegaNode TreeN.zero) (a d : OmegaHaarAnchorIndex)
+Interfaces/LocalGlobalBridge/Rootless_Global/G570HaarAngleEigenplane.lean	71	theorem omegaHaarAngleTransverse_commutator (p : OmegaNode TreeN.zero) (a d : OmegaHaarAnchorIndex)
+Interfaces/LocalGlobalBridge/Rootless_Global/G570HaarAngleEigenplane.lean	83	theorem omegaHaarAngleMode_commutator_square (p : OmegaNode TreeN.zero) (a d : OmegaHaarAnchorIndex)
+Interfaces/LocalGlobalBridge/Rootless_Global/G573HaarAngleSpectralDefect.lean	11	theorem omegaHaarAngle_commutator_square_fixed (p : OmegaNode TreeN.zero) (a d : OmegaHaarAnchorIndex)
+Interfaces/LocalGlobalBridge/Rootless_Global/G574HaarLocalAlgebraObstruction.lean	42	theorem omegaHaarLocalPlaneMap_intertwines (p : OmegaNode TreeN.zero) (a d : OmegaHaarAnchorIndex)
+Interfaces/LocalGlobalBridge/Rootless_Global/G575HaarBinarySpectralTarget.lean	10	def omegaHaarBinarySpectralVector (o : OmegaNode TreeN.zero) : OmegaHaarNamedEnergyCompletion o :=
+Interfaces/LocalGlobalBridge/Rootless_Global/G581HaarReflectionTwistedPair.lean	68	theorem r161TwistedPair_commutator_selfAdjoint (p : OmegaNode TreeN.zero) (a d : OmegaHaarAnchorIndex)
+Interfaces/LocalGlobalBridge/Rootless_Global/G581HaarReflectionTwistedPair.lean	87	theorem r161Reflection_commutator_conj (p : OmegaNode TreeN.zero) (a d : OmegaHaarAnchorIndex)
+Interfaces/LocalGlobalBridge/Rootless_Global/G581HaarReflectionTwistedPair.lean	102	theorem r161Commutator_neg (p : OmegaNode TreeN.zero) (a d : OmegaHaarAnchorIndex)
+Interfaces/LocalGlobalBridge/Rootless_Global/G583HaarProjectorDefectAlgebra.lean	129	theorem omegaHaarProjector_commutator_square_factor (p : OmegaNode TreeN.zero) (a d : OmegaHaarAnchorIndex)
+Interfaces/LocalGlobalBridge/Rootless_Global/G591HaarFiniteGradientRealization.lean	13	theorem r163FiniteGradient_completion_exists (p : OmegaNode TreeN.zero)
+Interfaces/LocalGlobalBridge/Rootless_Global/G591HaarFiniteGradientRealization.lean	58	def r163FiniteRationalCompletion (p : OmegaNode TreeN.zero) (F : List (OmegaOrientedEdge TreeN.zero))
+Interfaces/LocalGlobalBridge/Rootless_Global/G591HaarFiniteGradientRealization.lean	65	theorem r163FiniteRationalCompletion_pinned (p : OmegaNode TreeN.zero) (F : List (OmegaOrientedEdge TreeN.zero))
+Interfaces/LocalGlobalBridge/Rootless_Global/G591HaarFiniteGradientRealization.lean	72	theorem r163FiniteRationalCompletion_drop (p : OmegaNode TreeN.zero) (F : List (OmegaOrientedEdge TreeN.zero))
+Interfaces/LocalGlobalBridge/Rootless_Global/G591HaarFiniteGradientRealization.lean	79	theorem r163Completion_energy_on_support (p : OmegaNode TreeN.zero) (V : OmegaHaarNamedEnergyCompletion p)
+Interfaces/LocalGlobalBridge/Rootless_Global/G591HaarFiniteGradientRealization.lean	91	theorem r163FiniteRationalCompletion_energy (p : OmegaNode TreeN.zero) (F : List (OmegaOrientedEdge TreeN.zero))
+Interfaces/LocalGlobalBridge/Rootless_Global/G591HaarFiniteGradientRealization.lean	104	def r163CutCompletion (p : OmegaNode TreeN.zero) (L : List (OmegaOrientedEdge TreeN.zero × QStar))
+Interfaces/LocalGlobalBridge/Rootless_Global/G591HaarFiniteGradientRealization.lean	108	theorem r163CutCompletion_signedDrop (p : OmegaNode TreeN.zero) (L : List (OmegaOrientedEdge TreeN.zero × QStar))
+Interfaces/LocalGlobalBridge/Rootless_Global/G591HaarFiniteGradientRealization.lean	115	theorem r163CutCompletion_exterior (p : OmegaNode TreeN.zero) (L : List (OmegaOrientedEdge TreeN.zero × QStar))
+Interfaces/LocalGlobalBridge/Rootless_Global/G592HaarEdgeCoordinatePair.lean	11	theorem r163Completion_pair_singleEdge (p : OmegaNode TreeN.zero)
+Interfaces/LocalGlobalBridge/Rootless_Global/G592HaarEdgeCoordinatePair.lean	40	theorem r163Completion_pair_overlap (p : OmegaNode TreeN.zero) (U V : OmegaHaarNamedEnergyCompletion p)
+Interfaces/LocalGlobalBridge/Rootless_Global/G592HaarEdgeCoordinatePair.lean	56	def r163EdgeUnit (p : OmegaNode TreeN.zero) (e : OmegaOrientedEdge TreeN.zero) : OmegaHaarNamedEnergyCompletion p :=
+Interfaces/LocalGlobalBridge/Rootless_Global/G592HaarEdgeCoordinatePair.lean	74	theorem r163EdgeUnit_pair (p : OmegaNode TreeN.zero) (U : OmegaHaarNamedEnergyCompletion p) (e : OmegaOrientedEdge TreeN.zero) :
+Interfaces/LocalGlobalBridge/Rootless_Global/G593HaarFiniteEdgeProjection.lean	12	def r164EdgeCoord (p : OmegaNode TreeN.zero) (U : OmegaHaarNamedEnergyCompletion p) (e : OmegaOrientedEdge TreeN.zero) : TreeR QStar :=
+Interfaces/LocalGlobalBridge/Rootless_Global/G593HaarFiniteEdgeProjection.lean	15	theorem r164EdgeCoord_drop (p : OmegaNode TreeN.zero) (U : OmegaHaarNamedEnergyCompletion p) (e : OmegaOrientedEdge TreeN.zero) :
+Interfaces/LocalGlobalBridge/Rootless_Global/G593HaarFiniteEdgeProjection.lean	19	def r164EdgeSum (p : OmegaNode TreeN.zero) : List (OmegaOrientedEdge TreeN.zero) → ((OmegaOrientedEdge TreeN.zero) → TreeR QStar) → OmegaHaarNamedEnergyCompletion p
+Interfaces/LocalGlobalBridge/Rootless_Global/G593HaarFiniteEdgeProjection.lean	23	theorem r164EdgeSum_pair_right (p : OmegaNode TreeN.zero) (F : List (OmegaOrientedEdge TreeN.zero)) (a : (OmegaOrientedEdge TreeN.zero) → TreeR QStar) (U : OmegaHaarNamedEnergyCompletion p) :
+Interfaces/LocalGlobalBridge/Rootless_Global/G593HaarFiniteEdgeProjection.lean	64	def r164EdgeProjection (p : OmegaNode TreeN.zero) (F : List (OmegaOrientedEdge TreeN.zero)) (U : OmegaHaarNamedEnergyCompletion p) : OmegaHaarNamedEnergyCompletion p :=
+Interfaces/LocalGlobalBridge/Rootless_Global/G593HaarFiniteEdgeProjection.lean	67	theorem r164EdgeProjection_idem (p : OmegaNode TreeN.zero) (F : List (OmegaOrientedEdge TreeN.zero)) (hF : NodupL F) (U : OmegaHaarNamedEnergyCompletion p) :
+Interfaces/LocalGlobalBridge/Rootless_Global/G593HaarFiniteEdgeProjection.lean	74	theorem r164EdgeProjection_selfAdjoint (p : OmegaNode TreeN.zero) (F : List (OmegaOrientedEdge TreeN.zero)) (U V : OmegaHaarNamedEnergyCompletion p) :
+Interfaces/LocalGlobalBridge/Rootless_Global/G593HaarFiniteEdgeProjection.lean	80	theorem r164EdgeCoord_ext (p : OmegaNode TreeN.zero) (U V : OmegaHaarNamedEnergyCompletion p)
+Interfaces/LocalGlobalBridge/Rootless_Global/G594HaarBalancedShellProjection.lean	10	def r164ShellNormal (p : OmegaNode TreeN.zero) (F : List (OmegaOrientedEdge TreeN.zero)) (s : (OmegaOrientedEdge TreeN.zero) → TreeR QStar) : OmegaHaarNamedEnergyCompletion p := r164EdgeSum p F s
+Interfaces/LocalGlobalBridge/Rootless_Global/G596MarkedShellProjector.lean	73	def r164MarkedShellProjector (p v : OmegaNode TreeN.zero) (cs : List TreeN) (U : OmegaHaarNamedEnergyCompletion p) : OmegaHaarNamedEnergyCompletion p :=
+Interfaces/LocalGlobalBridge/Rootless_Global/G596MarkedShellProjector.lean	76	theorem r164MarkedShellProjector_idem (p v : OmegaNode TreeN.zero) (cs : List TreeN) (hc : NodupL cs) (U : OmegaHaarNamedEnergyCompletion p) :
+Interfaces/LocalGlobalBridge/Rootless_Global/G596MarkedShellProjector.lean	80	theorem r164MarkedShellProjector_selfAdjoint (p v : OmegaNode TreeN.zero) (cs : List TreeN) (U V : OmegaHaarNamedEnergyCompletion p) :
+Interfaces/LocalGlobalBridge/Rootless_Global/G598HaarHalfAnglePlane.lean	40	def r165ProjectorReflection (p : OmegaNode TreeN.zero) (P : R165Endo p) (U : OmegaHaarNamedEnergyCompletion p) :=
+Interfaces/LocalGlobalBridge/Rootless_Global/G598HaarHalfAnglePlane.lean	43	def r165ProjectorComplex (p : OmegaNode TreeN.zero) (P Q : R165Endo p) (U : OmegaHaarNamedEnergyCompletion p) :=
+Interfaces/LocalGlobalBridge/Rootless_Global/G601HaarCylinderDensityMatrix.lean	58	def r165CylinderDensity (q n : TreeN) (a : Word (Child q)) : OmegaCylinderLevelData q n :=
+Interfaces/LocalGlobalBridge/Rootless_Global/G601HaarCylinderDensityMatrix.lean	61	theorem r165CylinderDensity_mean (q n : TreeN) (hq : (𝟘 : QStar) < natCast q)
+Interfaces/LocalGlobalBridge/Rootless_Global/G601HaarCylinderDensityMatrix.lean	78	theorem r165CylinderDensity_pair (q n : TreeN) (hq : (𝟘 : QStar) < natCast q)
+Interfaces/LocalGlobalBridge/Rootless_Global/G601HaarCylinderDensityMatrix.lean	105	def r165DensityMatrix (q : TreeN) (hq : (𝟘 : QStar) < natCast q) (n : TreeN)
+Interfaces/LocalGlobalBridge/Rootless_Global/G601HaarCylinderDensityMatrix.lean	109	theorem r165DensityMatrix_step (q n : TreeN) (hq : (𝟘 : QStar) < natCast q)
+Interfaces/LocalGlobalBridge/Rootless_Global/G602HaarActualPrefixKernel.lean	28	theorem r165DensityMatrix_diagonal (q n : TreeN) (hq : (𝟘 : QStar) < natCast q)
+Interfaces/LocalGlobalBridge/Rootless_Global/G602HaarActualPrefixKernel.lean	43	theorem r165DensityMatrix_offDiagonal (q n : TreeN) (hq : (𝟘 : QStar) < natCast q)
+Interfaces/LocalGlobalBridge/Rootless_Global/G602HaarActualPrefixKernel.lean	74	theorem r165DensityMatrix_closed (q n : TreeN) (hq : (𝟘 : QStar) < natCast q)
+Interfaces/LocalGlobalBridge/Rootless_Global/G603MarkedShellSpinAction.lean	30	def r166ShellSpinInverse (p v : OmegaNode TreeN.zero) (c : TreeN) (cs ds : List TreeN) (X : OmegaHaarNamedEnergyCompletion p) : OmegaHaarNamedEnergyCompletion p :=
+Interfaces/LocalGlobalBridge/Rootless_Global/G603MarkedShellSpinAction.lean	65	def r166ShellVector (p v : OmegaNode TreeN.zero) (c : TreeN) (cs ds : List TreeN) (a b : TreeR QStar) (X : OmegaHaarNamedEnergyCompletion p) : OmegaHaarNamedEnergyCompletion p :=
+Interfaces/LocalGlobalBridge/Rootless_Global/G604MarkedShellRationalRotor.lean	10	def r166ShellQuarter (p v : OmegaNode TreeN.zero) (c : TreeN) (cs ds : List TreeN) (X : OmegaHaarNamedEnergyCompletion p) : OmegaHaarNamedEnergyCompletion p :=
+Interfaces/LocalGlobalBridge/Rootless_Global/G604MarkedShellRationalRotor.lean	13	def r166ShellQuarterInverse (p v : OmegaNode TreeN.zero) (c : TreeN) (cs ds : List TreeN) (X : OmegaHaarNamedEnergyCompletion p) : OmegaHaarNamedEnergyCompletion p :=
+Interfaces/LocalGlobalBridge/Rootless_Global/G605HaarResponseIndicatorMatrix.lean	92	theorem r166Density_scale_indicator (q n : TreeN) (hq : (𝟘 : QStar) < natCast q) (a : Word (Child q)) :
+Interfaces/LocalGlobalBridge/Rootless_Global/G605HaarResponseIndicatorMatrix.lean	103	theorem r166IndicatorMatrix_density (q n : TreeN) (hq : (𝟘 : QStar) < natCast q) (a b : Word (Child q)) :
+Interfaces/LocalGlobalBridge/Rootless_Global/G605HaarResponseIndicatorMatrix.lean	121	theorem r166CylinderOperatorEntry_density (q n : TreeN) (hq : (𝟘 : QStar) < natCast q) (a b : Word (Child q)) :
+Interfaces/LocalGlobalBridge/Rootless_Global/G610HaarAdjacentPlaneTransport.lean	10	def r167PlaneProjection (p : OmegaNode TreeN.zero) (V W : OmegaHaarNamedEnergyCompletion p)
+Interfaces/LocalGlobalBridge/Rootless_Global/G610HaarAdjacentPlaneTransport.lean	16	theorem r167PlaneProjection_pair_first (p : OmegaNode TreeN.zero) (V W : OmegaHaarNamedEnergyCompletion p)
+Interfaces/LocalGlobalBridge/Rootless_Global/G610HaarAdjacentPlaneTransport.lean	24	theorem r167PlaneProjection_pair_second (p : OmegaNode TreeN.zero) (V W : OmegaHaarNamedEnergyCompletion p)
+Interfaces/LocalGlobalBridge/Rootless_Global/G610HaarAdjacentPlaneTransport.lean	32	theorem r167PlaneProjection_idem (p : OmegaNode TreeN.zero) (V W : OmegaHaarNamedEnergyCompletion p)
+Interfaces/LocalGlobalBridge/Rootless_Global/G611HaarDiagonalShellFrames.lean	10	def r168Residual (p : OmegaNode TreeN.zero) (A B : OmegaHaarNamedEnergyCompletion p) (a : TreeR QStar) :=
+Interfaces/LocalGlobalBridge/Rootless_Global/G611HaarDiagonalShellFrames.lean	13	theorem r168Residual_pair (p : OmegaNode TreeN.zero) (A B V : OmegaHaarNamedEnergyCompletion p) (a : TreeR QStar) :
+Interfaces/LocalGlobalBridge/Rootless_Global/G611HaarDiagonalShellFrames.lean	19	theorem r168Residual_right_pair (p : OmegaNode TreeN.zero) (A B V : OmegaHaarNamedEnergyCompletion p) (a : TreeR QStar) :
+Interfaces/LocalGlobalBridge/Rootless_Global/G611HaarDiagonalShellFrames.lean	25	theorem r168Residual_orthogonal (p : OmegaNode TreeN.zero) (A B : OmegaHaarNamedEnergyCompletion p)
+Interfaces/LocalGlobalBridge/Rootless_Global/G611HaarDiagonalShellFrames.lean	31	theorem r168Residual_norm (p : OmegaNode TreeN.zero) (A B : OmegaHaarNamedEnergyCompletion p)
+Interfaces/LocalGlobalBridge/Rootless_Global/G611HaarDiagonalShellFrames.lean	40	theorem r168Diagonal_cross (p : OmegaNode TreeN.zero) (A B C D : OmegaHaarNamedEnergyCompletion p)
+Interfaces/LocalGlobalBridge/Rootless_Global/G612HaarConformalCriterion.lean	39	def r168DiagonalProjection (p : OmegaNode TreeN.zero) (C Y : OmegaHaarNamedEnergyCompletion p)
+Interfaces/LocalGlobalBridge/Rootless_Global/G612HaarConformalCriterion.lean	45	theorem r168DiagonalProjection_first (p : OmegaNode TreeN.zero) (B C Y : OmegaHaarNamedEnergyCompletion p)
+Interfaces/LocalGlobalBridge/Rootless_Global/G612HaarConformalCriterion.lean	51	theorem r168DiagonalProjection_second (p : OmegaNode TreeN.zero) (X C Y : OmegaHaarNamedEnergyCompletion p)
+Interfaces/LocalGlobalBridge/Rootless_Global/G612HaarConformalCriterion.lean	57	theorem r168DiagonalProjection_pair_first (p : OmegaNode TreeN.zero) (C Y U : OmegaHaarNamedEnergyCompletion p)
+Interfaces/LocalGlobalBridge/Rootless_Global/G612HaarConformalCriterion.lean	64	theorem r168DiagonalProjection_pair_second (p : OmegaNode TreeN.zero) (C Y U : OmegaHaarNamedEnergyCompletion p)
+Interfaces/LocalGlobalBridge/Rootless_Global/G612HaarConformalCriterion.lean	88	theorem r168DiagonalGain_iff (p : OmegaNode TreeN.zero) (B X C Y : OmegaHaarNamedEnergyCompletion p)
+Interfaces/LocalGlobalBridge/Rootless_Global/G613HaarRationalTransportLaws.lean	21	theorem r168BinaryTernaryBinary_intertwines (p v : OmegaNode TreeN.zero) (c d : TreeN) (cs ds es : List TreeN)
+Interfaces/LocalGlobalBridge/Rootless_Global/G613HaarRationalTransportLaws.lean	37	theorem r168Frame_pair (p : OmegaNode TreeN.zero) (A B : OmegaHaarNamedEnergyCompletion p)
+Interfaces/LocalGlobalBridge/Rootless_Global/G615HaarPolarFrameTransport.lean	10	def r169Frame (p : OmegaNode TreeN.zero) (B X : OmegaHaarNamedEnergyCompletion p) (x y : TreeR QStar) :=
+Interfaces/LocalGlobalBridge/Rootless_Global/G615HaarPolarFrameTransport.lean	13	theorem r169Frame_pair_right (p : OmegaNode TreeN.zero) (B X V : OmegaHaarNamedEnergyCompletion p) (x y : TreeR QStar) :
+Interfaces/LocalGlobalBridge/Rootless_Global/G615HaarPolarFrameTransport.lean	19	theorem r169Frame_pair_left (p : OmegaNode TreeN.zero) (B X V : OmegaHaarNamedEnergyCompletion p) (x y : TreeR QStar) :
+Interfaces/LocalGlobalBridge/Rootless_Global/G615HaarPolarFrameTransport.lean	25	theorem r169Frame_pair (p : OmegaNode TreeN.zero) (B X : OmegaHaarNamedEnergyCompletion p)
+Interfaces/LocalGlobalBridge/Rootless_Global/G615HaarPolarFrameTransport.lean	34	theorem r169Frame_first (p : OmegaNode TreeN.zero) (B X : OmegaHaarNamedEnergyCompletion p) : r169Frame p B X 𝟙 𝟘 = B := by
+Interfaces/LocalGlobalBridge/Rootless_Global/G615HaarPolarFrameTransport.lean	38	theorem r169Frame_second (p : OmegaNode TreeN.zero) (B X : OmegaHaarNamedEnergyCompletion p) : r169Frame p B X 𝟘 𝟙 = X := by
+Interfaces/LocalGlobalBridge/Rootless_Global/G615HaarPolarFrameTransport.lean	42	theorem r169Frame_injective (p : OmegaNode TreeN.zero) (B X : OmegaHaarNamedEnergyCompletion p)
+Interfaces/LocalGlobalBridge/Rootless_Global/G615HaarPolarFrameTransport.lean	56	def r169FrameTransport (p : OmegaNode TreeN.zero) (B X C Y : OmegaHaarNamedEnergyCompletion p)
+Interfaces/LocalGlobalBridge/Rootless_Global/G615HaarPolarFrameTransport.lean	60	theorem r169FrameTransport_coordinates (p : OmegaNode TreeN.zero) (B X C Y : OmegaHaarNamedEnergyCompletion p)
+Interfaces/LocalGlobalBridge/Rootless_Global/G615HaarPolarFrameTransport.lean	68	theorem r169FrameTransport_pair (p : OmegaNode TreeN.zero) (B X C Y : OmegaHaarNamedEnergyCompletion p)
+Interfaces/LocalGlobalBridge/Rootless_Global/G615HaarPolarFrameTransport.lean	83	theorem r169FrameTransport_reverse (p : OmegaNode TreeN.zero) (B X C Y : OmegaHaarNamedEnergyCompletion p)
+Interfaces/LocalGlobalBridge/Rootless_Global/G615HaarPolarFrameTransport.lean	92	theorem r169Projection_factorization (p : OmegaNode TreeN.zero) (B X C Y : OmegaHaarNamedEnergyCompletion p)
+Interfaces/LocalGlobalBridge/Rootless_Global/G615HaarPolarFrameTransport.lean	101	theorem r169Frame_commonPolar (p : OmegaNode TreeN.zero) (B X Y : OmegaHaarNamedEnergyCompletion p)
+Interfaces/LocalGlobalBridge/Rootless_Global/G615HaarPolarFrameTransport.lean	112	theorem r169FramePolar_factorization (p : OmegaNode TreeN.zero) (B X C Y : OmegaHaarNamedEnergyCompletion p)
+Interfaces/LocalGlobalBridge/Rootless_Global/G616HaarNestedShellFrames.lean	48	theorem r169CommonResidual_cross (p : OmegaNode TreeN.zero) (A D B : OmegaHaarNamedEnergyCompletion p)
+Interfaces/LocalGlobalBridge/Rootless_Global/G617HaarMarkingTransport.lean	11	theorem r169Frame_swap (p : OmegaNode TreeN.zero) (A B : OmegaHaarNamedEnergyCompletion p) (x y : TreeR QStar) :
+Interfaces/LocalGlobalBridge/Rootless_Global/G617HaarMarkingTransport.lean	25	theorem r169Frame_fromResidual (p : OmegaNode TreeN.zero) (A B : OmegaHaarNamedEnergyCompletion p)
+Interfaces/LocalGlobalBridge/Rootless_Global/G617HaarMarkingTransport.lean	33	theorem r169Frame_toResidual (p : OmegaNode TreeN.zero) (A B : OmegaHaarNamedEnergyCompletion p)
+Interfaces/LocalGlobalBridge/Rootless_Global/G617HaarMarkingTransport.lean	38	def r169KeepTransport (p : OmegaNode TreeN.zero) (A B D : OmegaHaarNamedEnergyCompletion p)
+Interfaces/LocalGlobalBridge/Rootless_Global/G617HaarMarkingTransport.lean	42	theorem r169KeepTransport_coordinates (p : OmegaNode TreeN.zero) (A B D : OmegaHaarNamedEnergyCompletion p)
+Interfaces/LocalGlobalBridge/Rootless_Global/G617HaarMarkingTransport.lean	99	theorem r169KeepTransport_pair (p : OmegaNode TreeN.zero) (A B D : OmegaHaarNamedEnergyCompletion p)
+Interfaces/LocalGlobalBridge/Rootless_Global/G621HaarFlatFrameConnection.lean	10	def r170OrthonormalFrame (p : OmegaNode TreeN.zero) (A B : OmegaHaarNamedEnergyCompletion p) : Prop :=
+Interfaces/LocalGlobalBridge/Rootless_Global/G621HaarFlatFrameConnection.lean	14	def r170FlatTransfer (p : OmegaNode TreeN.zero) (A B C D : OmegaHaarNamedEnergyCompletion p)
+Interfaces/LocalGlobalBridge/Rootless_Global/G621HaarFlatFrameConnection.lean	18	theorem r170FlatTransfer_coordinates (p : OmegaNode TreeN.zero) (A B C D : OmegaHaarNamedEnergyCompletion p)
+Interfaces/LocalGlobalBridge/Rootless_Global/G621HaarFlatFrameConnection.lean	24	theorem r170FlatTransfer_pair (p : OmegaNode TreeN.zero) (A B C D : OmegaHaarNamedEnergyCompletion p)
+Interfaces/LocalGlobalBridge/Rootless_Global/G621HaarFlatFrameConnection.lean	32	theorem r170FlatTransfer_comp (p : OmegaNode TreeN.zero) (A B C D F G : OmegaHaarNamedEnergyCompletion p)
+Interfaces/LocalGlobalBridge/Rootless_Global/G621HaarFlatFrameConnection.lean	39	theorem r170FlatTransfer_reverse (p : OmegaNode TreeN.zero) (A B C D : OmegaHaarNamedEnergyCompletion p)
+Interfaces/LocalGlobalBridge/Rootless_Global/G621HaarFlatFrameConnection.lean	52	theorem r170NormalizeFrame (p : OmegaNode TreeN.zero) (A B : OmegaHaarNamedEnergyCompletion p)
+Interfaces/LocalGlobalBridge/Rootless_Global/G625HaarCommonLine.lean	10	def r171FrameMember (p : OmegaNode TreeN.zero) (B X U : OmegaHaarNamedEnergyCompletion p) : Prop :=
+Interfaces/LocalGlobalBridge/Rootless_Global/G625HaarCommonLine.lean	13	theorem r171Frame_common_coordinates (p : OmegaNode TreeN.zero) (B X Y : OmegaHaarNamedEnergyCompletion p)
+Interfaces/LocalGlobalBridge/Rootless_Global/G625HaarCommonLine.lean	51	theorem r171Frame_intersection (p : OmegaNode TreeN.zero) (B X Y U : OmegaHaarNamedEnergyCompletion p)
+Interfaces/LocalGlobalBridge/Rootless_Global/G626HaarIntersectionFixedTransport.lean	35	def r171FixingIsometry (p : OmegaNode TreeN.zero) (B X Y : OmegaHaarNamedEnergyCompletion p)
+Interfaces/LocalGlobalBridge/Rootless_Global/G626HaarIntersectionFixedTransport.lean	44	theorem r171FixingIsometry_unique (p : OmegaNode TreeN.zero) (B X Y : OmegaHaarNamedEnergyCompletion p)
+Interfaces/LocalGlobalBridge/Rootless_Global/G626HaarIntersectionFixedTransport.lean	84	theorem r171FrameTransport_fixes_line (p : OmegaNode TreeN.zero) (B X Y : OmegaHaarNamedEnergyCompletion p)
+Interfaces/LocalGlobalBridge/Rootless_Global/G626HaarIntersectionFixedTransport.lean	95	theorem r171FrameTransport_characterization (p : OmegaNode TreeN.zero) (B X Y : OmegaHaarNamedEnergyCompletion p)
+Interfaces/LocalGlobalBridge/Rootless_Global/G626HaarIntersectionFixedTransport.lean	122	theorem r171FixingIsometry_fixes_intersection (p : OmegaNode TreeN.zero) (B X Y : OmegaHaarNamedEnergyCompletion p)
+Interfaces/LocalGlobalBridge/Rootless_Global/G626HaarIntersectionFixedTransport.lean	140	theorem r171FixingIsometry_of_intersection (p : OmegaNode TreeN.zero) (B X Y : OmegaHaarNamedEnergyCompletion p)
+Interfaces/LocalGlobalBridge/Rootless_Global/G626HaarIntersectionFixedTransport.lean	152	def r171IntersectionIsometry (p : OmegaNode TreeN.zero) (B X Y : OmegaHaarNamedEnergyCompletion p)
+Interfaces/LocalGlobalBridge/Rootless_Global/G626HaarIntersectionFixedTransport.lean	161	theorem r171IntersectionIsometry_iff (p : OmegaNode TreeN.zero) (B X Y : OmegaHaarNamedEnergyCompletion p)
+Interfaces/LocalGlobalBridge/Rootless_Global/G630HaarUnorientedCommonLineTransport.lean	10	def r172FixedPairIsometry (p : OmegaNode TreeN.zero) (B X Y : OmegaHaarNamedEnergyCompletion p)
+Interfaces/LocalGlobalBridge/Rootless_Global/G630HaarUnorientedCommonLineTransport.lean	18	theorem r172FixedPairIsometry_of_intersection (p : OmegaNode TreeN.zero) (B X Y : OmegaHaarNamedEnergyCompletion p)
+Interfaces/LocalGlobalBridge/Rootless_Global/G630HaarUnorientedCommonLineTransport.lean	24	theorem r172FixedPairIsometry_coordinates (p : OmegaNode TreeN.zero) (B X Y : OmegaHaarNamedEnergyCompletion p)
+Interfaces/LocalGlobalBridge/Rootless_Global/G630HaarUnorientedCommonLineTransport.lean	67	theorem r172ModeChange_coordinates (p : OmegaNode TreeN.zero) (A B D : OmegaHaarNamedEnergyCompletion p)
+Interfaces/LocalGlobalBridge/Rootless_Global/G634HaarReversiblePlaneMaps.lean	10	structure r173PlaneIso (p : OmegaNode TreeN.zero) (A B C D : OmegaHaarNamedEnergyCompletion p) where
+Interfaces/LocalGlobalBridge/Rootless_Global/G634HaarReversiblePlaneMaps.lean	22	def r173PlaneIso_id (p : OmegaNode TreeN.zero) (A B : OmegaHaarNamedEnergyCompletion p) :
+Interfaces/LocalGlobalBridge/Rootless_Global/G634HaarReversiblePlaneMaps.lean	26	def r173PlaneIso_reverse (p : OmegaNode TreeN.zero) (A B C D : OmegaHaarNamedEnergyCompletion p)
+Interfaces/LocalGlobalBridge/Rootless_Global/G634HaarReversiblePlaneMaps.lean	30	def r173PlaneIso_comp (p : OmegaNode TreeN.zero) (A B C D F G : OmegaHaarNamedEnergyCompletion p)
+Interfaces/LocalGlobalBridge/Rootless_Global/G634HaarReversiblePlaneMaps.lean	43	theorem r173PlaneIso_injective (p : OmegaNode TreeN.zero) (A B C D : OmegaHaarNamedEnergyCompletion p)
+Interfaces/LocalGlobalBridge/Rootless_Global/G634HaarReversiblePlaneMaps.lean	51	theorem r173FrameMember_residual (p : OmegaNode TreeN.zero) (A B U : OmegaHaarNamedEnergyCompletion p)
+Interfaces/LocalGlobalBridge/Rootless_Global/G634HaarReversiblePlaneMaps.lean	59	theorem r173FrameMember_swap (p : OmegaNode TreeN.zero) (A B U : OmegaHaarNamedEnergyCompletion p) :
+Interfaces/LocalGlobalBridge/Rootless_Global/G634HaarReversiblePlaneMaps.lean	67	def r173PlaneIso_reframe (p : OmegaNode TreeN.zero) (A B C D E F G H : OmegaHaarNamedEnergyCompletion p)
+Interfaces/LocalGlobalBridge/Rootless_Global/G634HaarReversiblePlaneMaps.lean	95	def r173CommonFrameIso (p : OmegaNode TreeN.zero) (B X Y : OmegaHaarNamedEnergyCompletion p)
+Interfaces/LocalGlobalBridge/Rootless_Global/G635HaarReversibleMarkingSteps.lean	28	def r173MarkingMember (p v : OmegaNode TreeN.zero) (c : TreeN) (M : r173Marking c) (U : OmegaHaarNamedEnergyCompletion p) : Prop :=
+Interfaces/LocalGlobalBridge/Rootless_Global/G637HaarRotationCoordinates.lean	103	def r173RotationAction (p : OmegaNode TreeN.zero) (A B : OmegaHaarNamedEnergyCompletion p)
+Interfaces/LocalGlobalBridge/Rootless_Global/G637HaarRotationCoordinates.lean	109	theorem r173RotationAction_coordinates (p : OmegaNode TreeN.zero) (A B : OmegaHaarNamedEnergyCompletion p)
+Interfaces/LocalGlobalBridge/Rootless_Global/G637HaarRotationCoordinates.lean	116	theorem r173RotationAction_pair (p : OmegaNode TreeN.zero) (A B : OmegaHaarNamedEnergyCompletion p)
+Interfaces/LocalGlobalBridge/Rootless_Global/G637HaarRotationCoordinates.lean	127	theorem r173RotationAction_comp (p : OmegaNode TreeN.zero) (A B : OmegaHaarNamedEnergyCompletion p)
+Interfaces/LocalGlobalBridge/Rootless_Global/G637HaarRotationCoordinates.lean	140	theorem r173RotationAction_comm (p : OmegaNode TreeN.zero) (A B : OmegaHaarNamedEnergyCompletion p)
+Interfaces/LocalGlobalBridge/Rootless_Global/G637HaarRotationCoordinates.lean	146	theorem r173RotationAction_one (p : OmegaNode TreeN.zero) (A B : OmegaHaarNamedEnergyCompletion p)
+Interfaces/LocalGlobalBridge/Rootless_Global/G637HaarRotationCoordinates.lean	153	theorem r173RotationAction_inverse (p : OmegaNode TreeN.zero) (A B : OmegaHaarNamedEnergyCompletion p)
+Interfaces/LocalGlobalBridge/Rootless_Global/G637HaarRotationCoordinates.lean	160	theorem r173RotationAction_faithful (p : OmegaNode TreeN.zero) (A B : OmegaHaarNamedEnergyCompletion p)
+Interfaces/LocalGlobalBridge/Rootless_Global/G639HaarAmbientRotation.lean	10	abbrev R174Vector (p : OmegaNode TreeN.zero) := OmegaHaarNamedEnergyCompletion p
+Interfaces/LocalGlobalBridge/Rootless_Global/G643HaarRotationFrameCovariance.lean	10	theorem r174FrameTransfer_rotation_intertwines (p : OmegaNode TreeN.zero) (A B C D : R174Vector p)
+Interfaces/LocalGlobalBridge/Rootless_Global/G646HaarBivectorLieGeneration.lean	70	theorem r175ComplexCommutator_cert : Cliff.checkB (r175PEBracket (Cliff.addB r175PEE12 r175PEE34) (r175PESecond (vv i0) (vv i1) (vv i2) (vv i3))) (Cliff.smulB ((vv i1)+(vv i2)) (Cliff.addB r175PEE13 (Cliff.negB r175PEE24)))=true := by decide +kernel
+Interfaces/LocalGlobalBridge/Rootless_Global/G646HaarBivectorLieGeneration.lean	71	theorem r175ComplexCommutator (a b c d : R175Scalar) : r175Bracket (Cliff.addB r175E12 r175E34) (r175Second a b c d) = Cliff.smulB (b+c) (Cliff.addB r175E13 (Cliff.negB r175E24)) :=
+Interfaces/LocalGlobalBridge/Rootless_Global/G667HaarFiniteRationalSectorTwist.lean	57	theorem r178Sector_pair_projected (p : OmegaNode TreeN.zero) (a : OmegaHaarAnchorIndex) (A B : OmegaHaarNamedEnergyCompletion p) :
+Interfaces/LocalGlobalBridge/Rootless_Global/G667HaarFiniteRationalSectorTwist.lean	64	theorem r178Sector_twist_pair (p : OmegaNode TreeN.zero) (a : OmegaHaarAnchorIndex) (A B : OmegaHaarNamedEnergyCompletion p) :
+Interfaces/LocalGlobalBridge/Rootless_Global/G667HaarFiniteRationalSectorTwist.lean	77	theorem r178FiniteSum_completion (p : OmegaNode TreeN.zero) (F : List (OmegaOrientedEdge TreeN.zero)) (hF : NodupL F)
+Interfaces/LocalGlobalBridge/Rootless_Global/G668HaarSectorFiniteSupportObstruction.lean	13	def r178FiniteSupported (p : OmegaNode TreeN.zero) (F : List (OmegaOrientedEdge TreeN.zero)) (U : OmegaHaarNamedEnergyCompletion p) : Prop :=
+Interfaces/LocalGlobalBridge/Rootless_Global/G669HaarMarkedSectorCompression.lean	83	theorem r178MarkedMode_completion (p v : OmegaNode TreeN.zero) (cs : List TreeN) (hc : NodupL cs)
+Interfaces/LocalGlobalBridge/Rootless_Global/G684HaarPBFiniteOperator.lean	75	theorem r181PBScaled_density_offDiagonal (q n : TreeN) (hq : (𝟘 : QStar) < natCast q)
+Interfaces/LocalGlobalBridge/Rootless_Global/G685HaarGeneratedResponseAlgebra.lean	68	theorem r181ResponseEval_add (p : OmegaNode TreeN.zero) (X : R181ResponseExpr) (U V : OmegaHaarNamedEnergyCompletion p) :
+Interfaces/LocalGlobalBridge/Rootless_Global/G692HaarResponseAlgebraLinear.lean	38	theorem r181AlgebraAdd_rep (p : OmegaNode TreeN.zero) (A B : R181ResponseAlgebra p) (U : OmegaHaarNamedEnergyCompletion p) :
+Interfaces/LocalGlobalBridge/Rootless_Global/G692HaarResponseAlgebraLinear.lean	45	theorem r181AlgebraScale_rep (p : OmegaNode TreeN.zero) (r : TreeR QStar) (A : R181ResponseAlgebra p) (U : OmegaHaarNamedEnergyCompletion p) :
+Interfaces/LocalGlobalBridge/Rootless_Global/G692HaarResponseAlgebraLinear.lean	50	theorem r181AlgebraRep_add (p : OmegaNode TreeN.zero) (A : R181ResponseAlgebra p) (U V : OmegaHaarNamedEnergyCompletion p) :
+Interfaces/LocalGlobalBridge/Rootless_Global/G692HaarResponseAlgebraLinear.lean	55	theorem r181AlgebraRep_scale (p : OmegaNode TreeN.zero) (A : R181ResponseAlgebra p) (r : TreeR QStar) (U : OmegaHaarNamedEnergyCompletion p) :
+Interfaces/LocalGlobalBridge/Rootless_Global/G692HaarResponseAlgebraLinear.lean	60	theorem r181AlgebraOne_rep (p : OmegaNode TreeN.zero) (U : OmegaHaarNamedEnergyCompletion p) :
+Interfaces/LocalGlobalBridge/Rootless_Global/G692HaarResponseAlgebraLinear.lean	63	theorem r181AlgebraZero_rep (p : OmegaNode TreeN.zero) (U : OmegaHaarNamedEnergyCompletion p) :
+Interfaces/LocalGlobalBridge/Rootless_Global/G692HaarResponseAlgebraLinear.lean	122	theorem r181AlgebraStar_square_positive (p : OmegaNode TreeN.zero) (A : R181ResponseAlgebra p) (U : OmegaHaarNamedEnergyCompletion p) :
+Interfaces/LocalGlobalBridge/Rootless_Global/G693HaarRegionalVladimirov.lean	61	theorem r182Regional_actual_density (b n : TreeN) (hb : TreeN.PathLT TreeN.zero b)
+Interfaces/LocalGlobalBridge/Rootless_Global/G695HaarScaledGreenDensity.lean	30	def r182GreenDensity (q : TreeN) (hq : (𝟘 : QStar) < natCast q) (n : TreeN)
+Interfaces/LocalGlobalBridge/Rootless_Global/G695HaarScaledGreenDensity.lean	34	theorem r182GreenDensity_base (q : TreeN) (hq : (𝟘 : QStar) < natCast q) (a b : Word (Child q)) :
+Interfaces/LocalGlobalBridge/Rootless_Global/G695HaarScaledGreenDensity.lean	40	theorem r182GreenDensity_step (q n : TreeN) (hq : (𝟘 : QStar) < natCast q)
+Interfaces/LocalGlobalBridge/Rootless_Global/G696HaarCriticalGreenResistance.lean	24	theorem r182GreenDensity_diag (q n : TreeN) (hq : (𝟘 : QStar) < natCast q)
+Interfaces/LocalGlobalBridge/Rootless_Global/G696HaarCriticalGreenResistance.lean	42	theorem r182GreenDensity_off (q n : TreeN) (hq : (𝟘 : QStar) < natCast q)
+Interfaces/LocalGlobalBridge/Rootless_Global/G697HaarResponseCovariantAlgebra.lean	68	theorem r182AlgebraRebase_rep (p t : OmegaNode TreeN.zero) (A : R181ResponseAlgebra p) (U : OmegaHaarNamedEnergyCompletion p) :
+Interfaces/LocalGlobalBridge/Rootless_Global/G700HaarPointCapacity.lean	23	def r184PointDensity (q n : TreeN) (hq : (𝟘 : QStar) < natCast q) (a : Word (Child q)) : FinPot q :=
+Interfaces/LocalGlobalBridge/Rootless_Global/G701HaarCylinderPointVariations.lean	11	theorem r184CylinderDensity_eval (q n : TreeN) (hq : (𝟘 : QStar) < natCast q)
+Interfaces/LocalGlobalBridge/Rootless_Global/G702HaarResponseRankOne.lean	11	def r184Outer (p : OmegaNode TreeN.zero) (u v : OmegaHaarNamedEnergyCompletion p) : R165Endo p :=
+Interfaces/LocalGlobalBridge/Rootless_Global/G702HaarResponseRankOne.lean	14	theorem r184Outer_product (p : OmegaNode TreeN.zero) (u v w z x : OmegaHaarNamedEnergyCompletion p) :
+Interfaces/LocalGlobalBridge/Rootless_Global/G702HaarResponseRankOne.lean	21	theorem r184Outer_adjoint (p : OmegaNode TreeN.zero) (u v x y : OmegaHaarNamedEnergyCompletion p) :
+Interfaces/LocalGlobalBridge/Rootless_Global/G703HaarSectorResidualProjection.lean	13	def r184Residual (p : OmegaNode TreeN.zero) (a l r : OmegaHaarAnchorIndex) (U : OmegaHaarNamedEnergyCompletion p) : OmegaHaarNamedEnergyCompletion p :=
+Interfaces/LocalGlobalBridge/Rootless_Global/G703HaarSectorResidualProjection.lean	17	theorem r184Scale_minusOne (p : OmegaNode TreeN.zero) (U : OmegaHaarNamedEnergyCompletion p) :
+Interfaces/LocalGlobalBridge/Rootless_Global/G703HaarSectorResidualProjection.lean	23	theorem r184Residual_eval (p : OmegaNode TreeN.zero) (a l r : OmegaHaarAnchorIndex) (U : OmegaHaarNamedEnergyCompletion p) :
+Interfaces/LocalGlobalBridge/Rootless_Global/G706HaarRegionalBoundaryObstruction.lean	32	theorem r185RegionExpr_scalar_on (p : OmegaNode TreeN.zero) (R : R185Region) (U : OmegaHaarNamedEnergyCompletion p)
+Interfaces/LocalGlobalBridge/Rootless_Global/G707HaarDirectedResponseConvergence.lean	49	theorem r185Directed_response_energy (p : OmegaNode TreeN.zero) (U : OmegaHaarNamedEnergyCompletion p) (k : TreeN) :
+Interfaces/LocalGlobalBridge/Rootless_Global/G707HaarDirectedResponseConvergence.lean	65	theorem r185Directed_response_pair (p : OmegaNode TreeN.zero) (U : OmegaHaarNamedEnergyCompletion p) (k : TreeN) :
+Interfaces/LocalGlobalBridge/Rootless_Global/G709HaarRankFamilyCommutant.lean	66	theorem r185OverlapReach_constant {α : Type} (p : OmegaNode TreeN.zero) (u : α → OmegaHaarNamedEnergyCompletion p)
+Interfaces/LocalGlobalBridge/Rootless_Global/G714HaarVectorStatesOrbit.lean	11	def r185VectorState (p : OmegaNode TreeN.zero) (U : OmegaHaarNamedEnergyCompletion p)
+Interfaces/LocalGlobalBridge/Rootless_Global/G714HaarVectorStatesOrbit.lean	14	theorem r185VectorState_one (p : OmegaNode TreeN.zero) (U : OmegaHaarNamedEnergyCompletion p)
+Interfaces/LocalGlobalBridge/Rootless_Global/G714HaarVectorStatesOrbit.lean	21	theorem r185VectorState_add (p : OmegaNode TreeN.zero) (U : OmegaHaarNamedEnergyCompletion p) (A B : R181ResponseAlgebra p) :
+Interfaces/LocalGlobalBridge/Rootless_Global/G714HaarVectorStatesOrbit.lean	26	theorem r185VectorState_scale (p : OmegaNode TreeN.zero) (U : OmegaHaarNamedEnergyCompletion p) (A : R181ResponseAlgebra p) (r : TreeR QStar) :
+Interfaces/LocalGlobalBridge/Rootless_Global/G714HaarVectorStatesOrbit.lean	31	theorem r185VectorState_star (p : OmegaNode TreeN.zero) (U : OmegaHaarNamedEnergyCompletion p) (A : R181ResponseAlgebra p) :
+Interfaces/LocalGlobalBridge/Rootless_Global/G714HaarVectorStatesOrbit.lean	36	theorem r185VectorState_pair (p : OmegaNode TreeN.zero) (U : OmegaHaarNamedEnergyCompletion p) (A B : R181ResponseAlgebra p) :
+Interfaces/LocalGlobalBridge/Rootless_Global/G714HaarVectorStatesOrbit.lean	41	theorem r185VectorState_positive (p : OmegaNode TreeN.zero) (U : OmegaHaarNamedEnergyCompletion p) (A : R181ResponseAlgebra p) :
+Interfaces/LocalGlobalBridge/Rootless_Global/G714HaarVectorStatesOrbit.lean	46	theorem r185VectorState_null (p : OmegaNode TreeN.zero) (U : OmegaHaarNamedEnergyCompletion p) (A : R181ResponseAlgebra p) :
+Interfaces/LocalGlobalBridge/Rootless_Global/G714HaarVectorStatesOrbit.lean	52	def r185OrbitRel (p : OmegaNode TreeN.zero) (U : OmegaHaarNamedEnergyCompletion p) (A B : R181ResponseAlgebra p) : Prop :=
+Interfaces/LocalGlobalBridge/Rootless_Global/G714HaarVectorStatesOrbit.lean	55	def R185StateOrbit (p : OmegaNode TreeN.zero) (U : OmegaHaarNamedEnergyCompletion p) := Quot (r185OrbitRel p U)
+Interfaces/LocalGlobalBridge/Rootless_Global/G714HaarVectorStatesOrbit.lean	57	def r185OrbitClass (p : OmegaNode TreeN.zero) (U : OmegaHaarNamedEnergyCompletion p) (A : R181ResponseAlgebra p) : R185StateOrbit p U := Quot.mk _ A
+Interfaces/LocalGlobalBridge/Rootless_Global/G714HaarVectorStatesOrbit.lean	59	def r185OrbitRep (p : OmegaNode TreeN.zero) (U : OmegaHaarNamedEnergyCompletion p) : R185StateOrbit p U → OmegaHaarNamedEnergyCompletion p :=
+Interfaces/LocalGlobalBridge/Rootless_Global/G714HaarVectorStatesOrbit.lean	62	theorem r185OrbitRep_injective (p : OmegaNode TreeN.zero) (U : OmegaHaarNamedEnergyCompletion p) : Function.Injective (r185OrbitRep p U) := by
+Interfaces/LocalGlobalBridge/Rootless_Global/G714HaarVectorStatesOrbit.lean	69	def r185OrbitAct (p : OmegaNode TreeN.zero) (U : OmegaHaarNamedEnergyCompletion p) (A : R181ResponseAlgebra p) : R185StateOrbit p U → R185StateOrbit p U :=
+Interfaces/LocalGlobalBridge/Rootless_Global/G714HaarVectorStatesOrbit.lean	75	theorem r185OrbitAct_rep (p : OmegaNode TreeN.zero) (U : OmegaHaarNamedEnergyCompletion p) (A : R181ResponseAlgebra p) (B : R185StateOrbit p U) :
+Interfaces/LocalGlobalBridge/Rootless_Global/G714HaarVectorStatesOrbit.lean	80	theorem r185OrbitAct_mul (p : OmegaNode TreeN.zero) (U : OmegaHaarNamedEnergyCompletion p) (A B : R181ResponseAlgebra p) (C : R185StateOrbit p U) :
+Interfaces/LocalGlobalBridge/Rootless_Global/G714HaarVectorStatesOrbit.lean	85	theorem r185Orbit_cyclic (p : OmegaNode TreeN.zero) (U : OmegaHaarNamedEnergyCompletion p) (C : R185StateOrbit p U) :
+Interfaces/LocalGlobalBridge/Rootless_Global/G714HaarVectorStatesOrbit.lean	95	theorem r185OrbitAct_one (p : OmegaNode TreeN.zero) (U : OmegaHaarNamedEnergyCompletion p) (C : R185StateOrbit p U) :
+Interfaces/LocalGlobalBridge/Rootless_Global/G716HaarResponseHistories.lean	15	theorem r186ReflectionExpr_eval (p : OmegaNode TreeN.zero) (a : OmegaHaarAnchorIndex) (U : OmegaHaarNamedEnergyCompletion p) :
+Interfaces/LocalGlobalBridge/Rootless_Global/G716HaarResponseHistories.lean	61	theorem r186Reflection_omitted (p : OmegaNode TreeN.zero) (a : OmegaHaarAnchorIndex) (U : OmegaHaarNamedEnergyCompletion p)
+Interfaces/LocalGlobalBridge/Rootless_Global/G716HaarResponseHistories.lean	68	theorem r186Step_commonKernel_fixed (p : OmegaNode TreeN.zero) (a d : OmegaHaarAnchorIndex) (U : OmegaHaarNamedEnergyCompletion p)
+Interfaces/LocalGlobalBridge/Rootless_Global/G718HaarUnrestrictedFixedVectors.lean	24	theorem r186AllStepFixed_projectors_equal (p : OmegaNode TreeN.zero) (U : OmegaHaarNamedEnergyCompletion p)
+Interfaces/LocalGlobalBridge/Rootless_Global/G718HaarUnrestrictedFixedVectors.lean	33	theorem r186EqualProjectors_zero (p : OmegaNode TreeN.zero) (U : OmegaHaarNamedEnergyCompletion p)
+Interfaces/LocalGlobalBridge/Rootless_Global/G718HaarUnrestrictedFixedVectors.lean	45	theorem r186AllProjectors_zero (p : OmegaNode TreeN.zero) (U : OmegaHaarNamedEnergyCompletion p)
+Interfaces/LocalGlobalBridge/Rootless_Global/G718HaarUnrestrictedFixedVectors.lean	69	theorem r186AllStepFixed_zero (p : OmegaNode TreeN.zero) (U : OmegaHaarNamedEnergyCompletion p)
+Interfaces/LocalGlobalBridge/Rootless_Global/G720HaarStateDistanceObstruction.lean	10	def r186ZeroCommutator (p : OmegaNode TreeN.zero) (D : R165Endo p) (A : R181ResponseAlgebra p) : Prop :=
+Interfaces/LocalGlobalBridge/Rootless_Global/G720HaarStateDistanceObstruction.lean	13	theorem r186ZeroCommutator_scale (p : OmegaNode TreeN.zero) (D : R165Endo p)
+Interfaces/LocalGlobalBridge/Rootless_Global/G723HaarJumpGradientGeometry.lean	40	theorem r186JumpGrad_commutator {α : Type} (f g : α → QStar) (x y : α) :
+Interfaces/LocalGlobalBridge/Rootless_Global/G726HaarComplexSupport.lean	10	theorem r187Commutator_common_kernel (p : OmegaNode TreeN.zero) (a d : OmegaHaarAnchorIndex)
+Interfaces/LocalGlobalBridge/Rootless_Global/G728HaarTwoPlaneFactor.lean	11	def r187OuterSkew (p : OmegaNode TreeN.zero) (u v : OmegaHaarNamedEnergyCompletion p) : R165Endo p :=
+Interfaces/LocalGlobalBridge/Rootless_Global/G728HaarTwoPlaneFactor.lean	14	theorem r187OuterSkew_range (p : OmegaNode TreeN.zero) (u v x : OmegaHaarNamedEnergyCompletion p) :
+Interfaces/LocalGlobalBridge/Rootless_Global/G728HaarTwoPlaneFactor.lean	24	theorem r187OuterSkew_skew (p : OmegaNode TreeN.zero) (u v x y : OmegaHaarNamedEnergyCompletion p) :
+Interfaces/LocalGlobalBridge/Rootless_Global/G728HaarTwoPlaneFactor.lean	30	theorem r187Commutator_outer_factor (p : OmegaNode TreeN.zero) (a d c : OmegaHaarAnchorIndex)
+Interfaces/LocalGlobalBridge/Rootless_Global/G730HaarWordRotationObstruction.lean	38	theorem r188TipWitness_commutator_zero (p o : OmegaNode TreeN.zero) (c : TreeN) (hc : c ≠ TreeN.zero)
+Interfaces/LocalGlobalBridge/Rootless_Global/G730HaarWordRotationObstruction.lean	59	theorem r188TipComplex_no_intertwiner (o p : OmegaNode TreeN.zero) (c : TreeN) (hc : c ≠ TreeN.zero)
+Interfaces/LocalGlobalBridge/Rootless_Global/G731HaarRotationIntertwining.lean	11	theorem r188Commutator_rebase (p t : OmegaNode TreeN.zero) (a d : OmegaHaarAnchorIndex)
+Interfaces/LocalGlobalBridge/Rootless_Global/G731HaarRotationIntertwining.lean	25	theorem r188Complex_intertwine (p t : OmegaNode TreeN.zero) (a d a' d' : OmegaHaarAnchorIndex)
+LocalStars/Algebra/LocalStar/ZornInformation.lean	49	theorem orientation_fibers : SameFibersOn Complete histVol histEven := by
+LocalStars/Algebra/LocalStar/ZornInformation.lean	59	theorem product_fibers : SameFibersOn Complete prodH histEven := fun _ _ h h' =>
+LocalStars/Algebra/LocalStar/ZornInformation.lean	98	theorem schurZ_fiber (z z' : Z4) : FiberEq schurZ z z' ↔ z.x = z'.x ∧ z.al = z'.al := by
+LocalStars/Algebra/LocalStar/ZornPrerequisites.lean	55	theorem product_orientation_fibers : SameFibersOn Complete prodH histVol := fun R R' h h' =>
+LocalStars/Completions/LocalStar/BarycentricCompletion.lean	259	theorem completion_mk_eq_iff (p q : BaryCSeq b) :
+LocalStars/Completions/LocalStar/BarycentricCompletion.lean	491	def completionTopology (b : TreeN) : Topology (BaryComplete b) where
+LocalStars/Completions/LocalStar/BarycentricCompletion.lean	556	theorem embed_dense_open {U : BaryComplete b → Prop} (hU : (completionTopology b).IsOpen U)
+LocalStars/Completions/LocalStar/BarycentricFlowCauchy.lean	1103	theorem completion_point_flow (x : BaryComplete b) :
+LocalStars/Completions/LocalStar/BarycentricFlowCauchy.lean	2191	theorem completion_zero_arity_locallyCompact (x : BaryComplete TreeN.zero) :
+LocalStars/Completions/LocalStar/BarycentricFlowCauchy.lean	2201	theorem completion_zero_arity_not_nowhere :
+LocalStars/Completions/LocalStar/BarycentricFlowCauchy.lean	2289	theorem test_b0_no_child : Child TreeN.zero → False := completion_zero_arity_not_nowhere.2
+LocalStars/Completions/LocalStar/BarycentricFlowCauchy.lean	2557	theorem trackedFlowQ_range_dense {U : BaryComplete b → Prop} (hU : (completionTopology b).IsOpen U)
+LocalStars/Completions/LocalStar/BarycentricLocalObstructions.lean	102	theorem completion_trace_ne_weak (c : Child b) :
+LocalStars/Completions/LocalStar/BarycentricLocalObstructions.lean	191	theorem not_locallyCompact_completion_root (c : Child b) :
+LocalStars/Completions/LocalStar/BarycentricLocalObstructions.lean	226	theorem no_chart_at_root_completion (c : Child b) {Y : Type} {TY : Topology Y}
+LocalStars/Completions/LocalStar/BarycentricLocalObstructions.lean	242	theorem completion_local_dim (c : Child b) (u : Word (Child b)) (k n : TreeN) :
+LocalStars/Completions/LocalStar/BarycentricLocalObstructions.lean	414	theorem not_locallyCompact_completion (c : Child b) (x : BaryComplete b) :
+LocalStars/Completions/LocalStar/BarycentricLocalObstructions.lean	433	theorem no_chart_completion (c : Child b) {Y : Type} {TY : Topology Y}
+LocalStars/Completions/LocalStar/BarycentricLocalObstructions.lean	447	theorem no_chart_cover_completion (c : Child b) {Y : Type} {TY : Topology Y}
+LocalStars/Completions/LocalStar/CompletionClassification.lean	48	theorem completion_source_duality (hb : PathLT TreeN.one b) (φ : Charge b) :
+LocalStars/Completions/LocalStar/CompletionClassification.lean	57	theorem completion_rep_eq (hb : PathLT TreeN.one b) (φ ψ : Charge b)
+LocalStars/Completions/LocalStar/L2Match.lean	349	theorem l2_density (X : MC (l2Form b)) (k n : TreeN) (hn : PathLE (X.mod k) n) :
+LocalStars/Completions/LocalStar/ModCompletion.lean	519	theorem density (X : MC Q) (k n : TreeN) (hn : PathLE (X.mod k) n) :
+LocalStars/Core/LocalStar/CompositionTransport.lean	135	theorem tr_intertwine (X : Op b) (g : UV b → QStar) (a : LV b) :
+LocalStars/Core/LocalStar/FiberPairing.lean	33	theorem pair_refines (F : X → Y) (E : X → W) {x x' : X} (h : FiberEq (pairMap F E) x x') :
+LocalStars/Core/LocalStar/FiberPairing.lean	37	theorem pair_refines_right (F : X → Y) (E : X → W) {x x' : X} (h : FiberEq (pairMap F E) x x') :
+LocalStars/Core/LocalStar/FiberPairing.lean	41	theorem pair_fiber_iff (F : X → Y) (E : X → W) (x x' : X) :
+LocalStars/Core/LocalStar/FiberPairing.lean	61	def collision_of_strict {F : X → Y} {E : X → W} {x x' : X} (h1 : FiberEq F x x')
+LocalStars/Core/LocalStar/FiberPairing.lean	78	theorem sameFibers_iff_factors_both (F : X → Y) (G : X → Z) :
+LocalStars/Core/LocalStar/NeighbourShell.lean	322	theorem test_b4_completion (v : Word (Child four)) :
+LocalStars/Core/LocalStar/PermutationClassification.lean	284	theorem permOp_intertwine (σ : CPerm b) {B B' : LV b → Bool} (h : ∀ x, B' (lvMap σ x) = B x)
+LocalStars/Core/LocalStar/ProvenanceData.lean	169	theorem forget_fiber (p q : ProvQ α) : FiberEq forget p q ↔ Rel p.source q.source := by
+LocalStars/Core/LocalStar/ProvenanceData.lean	174	theorem forget_fiber_canon (p q : ProvQ α) : FiberEq forget p q ↔ canon p = canon q :=
+LocalStars/Core/LocalStar/ProvenanceData.lean	177	theorem forget_fiber_nf (p q : ProvQ α) :
+LocalStars/Core/LocalStar/ProvenanceData.lean	182	theorem source_refines_forget {p q : ProvQ α} (h : p.source = q.source) : FiberEq forget p q := by
+LocalStars/Core/LocalStar/ProvenanceData.lean	192	theorem fiberQ_forget_bijective :
+LocalStars/Core/LocalStar/VertexRayComparison.lean	66	theorem vertex_completion_trivial {f : TreeN → Word (Child b)} (hf : GCauchy f) :
+LocalStars/History/LocalStar/HistoryInformation.lean	54	theorem respMap_fiber (H₁ H₂ : LocalHistory b) : FiberEq respMap H₁ H₂ ↔ H₁.final = H₂.final := by
+LocalStars/History/LocalStar/HistoryObservables.lean	83	theorem resp_adds_nothing : SameFibersOn Complete (pairMap ordOmega ordResp) ordOmega :=
+LocalStars/History/LocalStar/HistoryObservables.lean	87	theorem orientation_adds_nothing : SameFibersOn Complete (pairMap ordOmega histVol) ordOmega :=
+LocalStars/Information/LocalStar/InformationFibers.lean	43	def FiberEq (F : X → Y) (x x' : X) : Prop := F x = F x'
+LocalStars/Information/LocalStar/InformationFibers.lean	45	theorem fiberEq_refl (F : X → Y) (x : X) : FiberEq F x x := rfl
+LocalStars/Information/LocalStar/InformationFibers.lean	47	theorem fiberEq_symm {F : X → Y} {x x' : X} (h : FiberEq F x x') : FiberEq F x' x := h.symm
+LocalStars/Information/LocalStar/InformationFibers.lean	49	theorem fiberEq_trans {F : X → Y} {x x' x'' : X} (h₁ : FiberEq F x x') (h₂ : FiberEq F x' x'') :
+LocalStars/Information/LocalStar/InformationFibers.lean	52	theorem fiberEq_equivalence (F : X → Y) : Equivalence (FiberEq F) :=
+LocalStars/Information/LocalStar/InformationFibers.lean	56	theorem injective_iff_fibers (F : X → Y) :
+LocalStars/Information/LocalStar/InformationFibers.lean	76	def FiberQ (F : X → Y) : Type := Quot (FiberEq F)
+LocalStars/Information/LocalStar/InformationFibers.lean	79	def FiberQ.mk (F : X → Y) (x : X) : FiberQ F := Quot.mk _ x
+LocalStars/Information/LocalStar/InformationFibers.lean	82	def FiberQ.toY (F : X → Y) : FiberQ F → Y := Quot.lift F (fun _ _ h => h)
+LocalStars/Information/LocalStar/InformationFibers.lean	84	theorem FiberQ.toY_mk (F : X → Y) (x : X) : FiberQ.toY F (FiberQ.mk F x) = F x := rfl
+LocalStars/Information/LocalStar/InformationFibers.lean	86	theorem FiberQ.ind {F : X → Y} {motive : FiberQ F → Prop} (h : ∀ x, motive (FiberQ.mk F x))
+LocalStars/Information/LocalStar/InformationFibers.lean	89	theorem FiberQ.sound {F : X → Y} {x x' : X} (h : F x = F x') : FiberQ.mk F x = FiberQ.mk F x' :=
+LocalStars/Information/LocalStar/InformationFibers.lean	93	theorem FiberQ.mk_eq_iff (F : X → Y) (x x' : X) : FiberQ.mk F x = FiberQ.mk F x' ↔ F x = F x' :=
+LocalStars/Information/LocalStar/InformationFibers.lean	97	theorem FiberQ.toY_injective (F : X → Y) : Function.Injective (FiberQ.toY F) := by
+LocalStars/Information/LocalStar/InformationFibers.lean	104	theorem FiberQ.toY_image (F : X → Y) (y : Y) : (∃ q, FiberQ.toY F q = y) ↔ ∃ x, F x = y := by
+LocalStars/Information/LocalStar/InformationFibers.lean	113	theorem FiberQ.mk_surjective (F : X → Y) : Function.Surjective (FiberQ.mk F) := by
+LocalStars/Information/LocalStar/InformationFibers.lean	123	def descend {F : X → Y} {O : X → Z} (h : Factors F O) : FiberQ F → Z := Quot.lift O h
+LocalStars/Information/LocalStar/InformationFibers.lean	129	theorem descend_unique {F : X → Y} {O : X → Z} (h : Factors F O) (g : FiberQ F → Z)
+LocalStars/Information/LocalStar/InformationFibers.lean	210	theorem fiberEq_comp (F : X → Y) (G : Y → Z) {x x' : X} (h : FiberEq F x x') :
+LocalStars/Information/LocalStar/InformationFibers.lean	223	theorem fiberEq_comp_injective (F : X → Y) {G : Y → Z} (hG : Function.Injective G) (x x' : X) :
+LocalStars/Information/LocalStar/InformationFibers.lean	269	def SameFibersOn (D : X → Prop) (F : X → Y) (G : X → Z) : Prop :=
+LocalStars/Information/LocalStar/InformationFibers.lean	273	theorem SameFibersOn.factorsOn {D : X → Prop} {F : X → Y} {G : X → Z} (h : SameFibersOn D F G) :
+LocalStars/Information/LocalStar/InformationRefinement.lean	40	theorem sameFibers_iff_injOnImage (F : X → Y) (G : Y → Z) :
+LocalStars/Information/LocalStar/PathInformation.lean	54	theorem pathSum_fiber_iff (u v : Word α) : FiberEq pathSum u v ↔ depth u = depth v := by
+LocalStars/Information/LocalStar/RayRealInformation.lean	119	theorem mkR_fiber (a b : CSeq K) : FiberEq (mkR (K := K)) a b ↔ SeqEquiv a.seq b.seq :=
+LocalStars/NumberBridges/LocalStar/NumberPrerequisites.lean	71	theorem toFrac_fiber (t t' : TriplePath α) :
+LocalStars/NumberBridges/LocalStar/NumberPrerequisites.lean	76	theorem toFrac_fiber_lengths (t t' : TriplePath α) :
+LocalStars/NumberBridges/LocalStar/NumberRealBridge.lean	43	theorem realTriple_fiber (t t' : TriplePath α) :
+LocalStars/NumberBridges/LocalStar/NumberRealBridge.lean	49	theorem realTriple_fiber_eq_mk (t t' : TriplePath α) :
+LocalStars/NumberBridges/LocalStar/NumberRealBridge.lean	78	theorem realLength_fiber (w w' : Word β) :
+LocalStars/NumberBridges/LocalStar/NumberRepresentations.lean	87	theorem mkZP_fiber (p q : TreeN × TreeN) : FiberEq mkZP p q ↔ PairRel p q :=
+LocalStars/NumberBridges/LocalStar/NumberRepresentations.lean	155	theorem ofF_fiber (f g : Frac) : FiberEq (TreeQ.ofF (α := α)) f g ↔ Frac.Eqv f g :=
+LocalStars/NumberBridges/LocalStar/NumberRepresentations.lean	169	theorem mk_fiber (t t' : TriplePath α) : FiberEq (TreeQ.mk (α := α)) t t' ↔ Rel t t' :=
+LocalStars/Prefixes/LocalStar/UnaryUniversalProperty.lean	174	theorem treeZ_group_completion (h0 : f TreeN.zero = A.mon.unit)
+LocalStars/Response/LocalStar/ResponseInformation.lean	49	theorem respOf_same_fiber (B : Terminals b) {T T' : FTree b} (h : Contains B T) (h' : Contains B T') :
+LocalStars/Response/LocalStar/ResponsePrerequisites.lean	39	theorem respOf_single_fiber (B : Terminals b) :
+PHASE_II/RESEARCH_R226_P55_SPECTRAL_PROJECTORS/R226_P55SpectralProjectorLaws.lean	436	theorem r226_P55_lift_zero (o : OmegaNode TreeN.zero) : r225P55Lift o r226ZeroCoords = (omegaHaarCompletion_zero o,omegaHaarCompletion_zero o) := by
+PHASE_II/RESEARCH_R227_ANGLE_CLASSIFICATION/R227_AngleEndpoints.lean	40	def r227BranchVector (o : OmegaNode TreeN.zero) (k : TreeN) : OmegaHaarNamedEnergyCompletion o :=
+PHASE_II/RESEARCH_R227_ANGLE_CLASSIFICATION/R227_AngleEndpoints.lean	148	theorem r227_endpoint_one_commutator_zero (o : OmegaNode TreeN.zero) :
+PHASE_II/RESEARCH_R227_ANGLE_CLASSIFICATION/R227_AngleEndpoints.lean	155	theorem r227_endpoint_zero_commutator_zero (o : OmegaNode TreeN.zero) :
+PHASE_II/RESEARCH_R228_P55_CLASSIFICATION/R228_P55Classification.lean	294	theorem r228_P55_annihilating_polynomial (o : OmegaNode TreeN.zero) (U : OmegaHaarNamedEnergyCompletion o) :
+PHASE_II/RESEARCH_R229_P55_SPECTRAL_CLASSIFICATION/R229C_EigenspaceIff.lean	10	theorem r229C_eigen_zero_iff (o : OmegaNode TreeN.zero) (U : OmegaHaarNamedEnergyCompletion o) :
+PHASE_II/RESEARCH_R229_P55_SPECTRAL_CLASSIFICATION/R229C_EigenspaceIff.lean	19	theorem r229C_eigen_middle_iff (o : OmegaNode TreeN.zero) (U : OmegaHaarNamedEnergyCompletion o) :
+PHASE_II/RESEARCH_R229_P55_SPECTRAL_CLASSIFICATION/R229C_EigenspaceIff.lean	28	theorem r229C_eigen_one_iff (o : OmegaNode TreeN.zero) (U : OmegaHaarNamedEnergyCompletion o) :
+PHASE_II/RESEARCH_R229_P55_SPECTRAL_CLASSIFICATION/R229C_EigenspaceIff.lean	37	theorem r229C_middle_eigenspace_line (o : OmegaNode TreeN.zero) (U : OmegaHaarNamedEnergyCompletion o) :
+PHASE_II/RESEARCH_R229_P55_SPECTRAL_CLASSIFICATION/R229_MiddleRank.lean	41	theorem r229_middle_fixed_sector (o : OmegaNode TreeN.zero) (U : OmegaHaarNamedEnergyCompletion o) :
+PHASE_II/RESEARCH_R229_P55_SPECTRAL_CLASSIFICATION/R229_MiddleRank.lean	47	theorem r229_middle_add (o : OmegaNode TreeN.zero) (U V : OmegaHaarNamedEnergyCompletion o) :
+PHASE_II/RESEARCH_R229_P55_SPECTRAL_CLASSIFICATION/R229_MiddleRank.lean	52	theorem r229_middle_scale (o : OmegaNode TreeN.zero) (U : OmegaHaarNamedEnergyCompletion o) (r : TreeR QStar) :
+PHASE_II/RESEARCH_R229_P55_SPECTRAL_CLASSIFICATION/R229_MiddleRank.lean	60	theorem r229_middle_pair_fixed (o : OmegaNode TreeN.zero) (T V : OmegaHaarNamedEnergyCompletion o)
+PHASE_II/RESEARCH_R229_P55_SPECTRAL_CLASSIFICATION/R229_MiddleRank.lean	65	theorem r229_middle_block_orthogonal (o : OmegaNode TreeN.zero) (T : OmegaHaarNamedEnergyCompletion o)
+PHASE_II/RESEARCH_R229_P55_SPECTRAL_CLASSIFICATION/R229_MiddleRank.lean	90	theorem r229_middle_blockSum_orthogonal (o : OmegaNode TreeN.zero) (T : OmegaHaarNamedEnergyCompletion o)
+PHASE_II/RESEARCH_R229_P55_SPECTRAL_CLASSIFICATION/R229_MiddleRank.lean	114	theorem r229_middle_finite_orthogonal (o : OmegaNode TreeN.zero) (T : OmegaHaarNamedEnergyCompletion o)
+PHASE_II/RESEARCH_R229_P55_SPECTRAL_CLASSIFICATION/R229_MiddleRank.lean	135	theorem r229_middle_orthogonal_zero (o : OmegaNode TreeN.zero) (T : OmegaHaarNamedEnergyCompletion o)
+PHASE_II/RESEARCH_R229_P55_SPECTRAL_CLASSIFICATION/R229_MiddleRank.lean	144	def r229MiddleCoefficient (o : OmegaNode TreeN.zero) (V : OmegaHaarNamedEnergyCompletion o) : TreeR QStar :=
+PHASE_II/RESEARCH_R229_P55_SPECTRAL_CLASSIFICATION/R229_MiddleRank.lean	147	theorem r229_middle_coefficient_pair (o : OmegaNode TreeN.zero) (V : OmegaHaarNamedEnergyCompletion o) :
+PHASE_II/RESEARCH_R229_P55_SPECTRAL_CLASSIFICATION/R229_MiddleRank.lean	153	theorem r229_middle_rank_one (o : OmegaNode TreeN.zero) (X : OmegaHaarNamedEnergyCompletion o) :
+PHASE_II/RESEARCH_R229_P55_SPECTRAL_CLASSIFICATION/R229_MiddleRank.lean	195	theorem r229_middle_image_iff (o : OmegaNode TreeN.zero) (V : OmegaHaarNamedEnergyCompletion o) :
+PHASE_II/RESEARCH_R229_P55_SPECTRAL_CLASSIFICATION/R229_SpectralProjectors.lean	50	theorem r229_cubic (o : OmegaNode TreeN.zero) (U : OmegaHaarNamedEnergyCompletion o) :
+PHASE_II/RESEARCH_R229_P55_SPECTRAL_CLASSIFICATION/R229_SpectralProjectors.lean	112	theorem r229_quad_congr (o : OmegaNode TreeN.zero) (U : OmegaHaarNamedEnergyCompletion o)
+PHASE_II/RESEARCH_R229_P55_SPECTRAL_CLASSIFICATION/R229_SpectralProjectors.lean	120	def r229E_zero (o : OmegaNode TreeN.zero) (U : OmegaHaarNamedEnergyCompletion o) : OmegaHaarNamedEnergyCompletion o :=
+PHASE_II/RESEARCH_R229_P55_SPECTRAL_CLASSIFICATION/R229_SpectralProjectors.lean	123	theorem r229_E_zero_eigen (o : OmegaNode TreeN.zero) (U : OmegaHaarNamedEnergyCompletion o) :
+PHASE_II/RESEARCH_R229_P55_SPECTRAL_CLASSIFICATION/R229_SpectralProjectors.lean	129	theorem r229_E_zero_on_zero (o : OmegaNode TreeN.zero) (U : OmegaHaarNamedEnergyCompletion o)
+PHASE_II/RESEARCH_R229_P55_SPECTRAL_CLASSIFICATION/R229_SpectralProjectors.lean	135	theorem r229_E_zero_on_middle (o : OmegaNode TreeN.zero) (U : OmegaHaarNamedEnergyCompletion o)
+PHASE_II/RESEARCH_R229_P55_SPECTRAL_CLASSIFICATION/R229_SpectralProjectors.lean	141	theorem r229_E_zero_on_one (o : OmegaNode TreeN.zero) (U : OmegaHaarNamedEnergyCompletion o)
+PHASE_II/RESEARCH_R229_P55_SPECTRAL_CLASSIFICATION/R229_SpectralProjectors.lean	147	theorem r229_E_zero_selfAdjoint (o : OmegaNode TreeN.zero) (U V : OmegaHaarNamedEnergyCompletion o) :
+PHASE_II/RESEARCH_R229_P55_SPECTRAL_CLASSIFICATION/R229_SpectralProjectors.lean	151	theorem r229_E_zero_idem (o : OmegaNode TreeN.zero) (U : OmegaHaarNamedEnergyCompletion o) :
+PHASE_II/RESEARCH_R229_P55_SPECTRAL_CLASSIFICATION/R229_SpectralProjectors.lean	155	def r229E_middle (o : OmegaNode TreeN.zero) (U : OmegaHaarNamedEnergyCompletion o) : OmegaHaarNamedEnergyCompletion o :=
+PHASE_II/RESEARCH_R229_P55_SPECTRAL_CLASSIFICATION/R229_SpectralProjectors.lean	158	theorem r229_E_middle_eigen (o : OmegaNode TreeN.zero) (U : OmegaHaarNamedEnergyCompletion o) :
+PHASE_II/RESEARCH_R229_P55_SPECTRAL_CLASSIFICATION/R229_SpectralProjectors.lean	164	theorem r229_E_middle_on_zero (o : OmegaNode TreeN.zero) (U : OmegaHaarNamedEnergyCompletion o)
+PHASE_II/RESEARCH_R229_P55_SPECTRAL_CLASSIFICATION/R229_SpectralProjectors.lean	170	theorem r229_E_middle_on_middle (o : OmegaNode TreeN.zero) (U : OmegaHaarNamedEnergyCompletion o)
+PHASE_II/RESEARCH_R229_P55_SPECTRAL_CLASSIFICATION/R229_SpectralProjectors.lean	176	theorem r229_E_middle_on_one (o : OmegaNode TreeN.zero) (U : OmegaHaarNamedEnergyCompletion o)
+PHASE_II/RESEARCH_R229_P55_SPECTRAL_CLASSIFICATION/R229_SpectralProjectors.lean	182	theorem r229_E_middle_selfAdjoint (o : OmegaNode TreeN.zero) (U V : OmegaHaarNamedEnergyCompletion o) :
+PHASE_II/RESEARCH_R229_P55_SPECTRAL_CLASSIFICATION/R229_SpectralProjectors.lean	186	theorem r229_E_middle_idem (o : OmegaNode TreeN.zero) (U : OmegaHaarNamedEnergyCompletion o) :
+PHASE_II/RESEARCH_R229_P55_SPECTRAL_CLASSIFICATION/R229_SpectralProjectors.lean	190	def r229E_one (o : OmegaNode TreeN.zero) (U : OmegaHaarNamedEnergyCompletion o) : OmegaHaarNamedEnergyCompletion o :=
+PHASE_II/RESEARCH_R229_P55_SPECTRAL_CLASSIFICATION/R229_SpectralProjectors.lean	193	theorem r229_E_one_eigen (o : OmegaNode TreeN.zero) (U : OmegaHaarNamedEnergyCompletion o) :
+PHASE_II/RESEARCH_R229_P55_SPECTRAL_CLASSIFICATION/R229_SpectralProjectors.lean	199	theorem r229_E_one_on_zero (o : OmegaNode TreeN.zero) (U : OmegaHaarNamedEnergyCompletion o)
+PHASE_II/RESEARCH_R229_P55_SPECTRAL_CLASSIFICATION/R229_SpectralProjectors.lean	205	theorem r229_E_one_on_middle (o : OmegaNode TreeN.zero) (U : OmegaHaarNamedEnergyCompletion o)
+PHASE_II/RESEARCH_R229_P55_SPECTRAL_CLASSIFICATION/R229_SpectralProjectors.lean	211	theorem r229_E_one_on_one (o : OmegaNode TreeN.zero) (U : OmegaHaarNamedEnergyCompletion o)
+PHASE_II/RESEARCH_R229_P55_SPECTRAL_CLASSIFICATION/R229_SpectralProjectors.lean	217	theorem r229_E_one_selfAdjoint (o : OmegaNode TreeN.zero) (U V : OmegaHaarNamedEnergyCompletion o) :
+PHASE_II/RESEARCH_R229_P55_SPECTRAL_CLASSIFICATION/R229_SpectralProjectors.lean	221	theorem r229_E_one_idem (o : OmegaNode TreeN.zero) (U : OmegaHaarNamedEnergyCompletion o) :
+PHASE_II/RESEARCH_R229_P55_SPECTRAL_CLASSIFICATION/R229_SpectralProjectors.lean	225	theorem r229_E_zero_middle_zero (o : OmegaNode TreeN.zero) (U : OmegaHaarNamedEnergyCompletion o) :
+PHASE_II/RESEARCH_R229_P55_SPECTRAL_CLASSIFICATION/R229_SpectralProjectors.lean	229	theorem r229_E_zero_middle_orthogonal (o : OmegaNode TreeN.zero) (U V : OmegaHaarNamedEnergyCompletion o) :
+PHASE_II/RESEARCH_R229_P55_SPECTRAL_CLASSIFICATION/R229_SpectralProjectors.lean	233	theorem r229_E_zero_one_zero (o : OmegaNode TreeN.zero) (U : OmegaHaarNamedEnergyCompletion o) :
+PHASE_II/RESEARCH_R229_P55_SPECTRAL_CLASSIFICATION/R229_SpectralProjectors.lean	237	theorem r229_E_zero_one_orthogonal (o : OmegaNode TreeN.zero) (U V : OmegaHaarNamedEnergyCompletion o) :
+PHASE_II/RESEARCH_R229_P55_SPECTRAL_CLASSIFICATION/R229_SpectralProjectors.lean	241	theorem r229_E_middle_zero_zero (o : OmegaNode TreeN.zero) (U : OmegaHaarNamedEnergyCompletion o) :
+PHASE_II/RESEARCH_R229_P55_SPECTRAL_CLASSIFICATION/R229_SpectralProjectors.lean	245	theorem r229_E_middle_one_zero (o : OmegaNode TreeN.zero) (U : OmegaHaarNamedEnergyCompletion o) :
+PHASE_II/RESEARCH_R229_P55_SPECTRAL_CLASSIFICATION/R229_SpectralProjectors.lean	249	theorem r229_E_middle_one_orthogonal (o : OmegaNode TreeN.zero) (U V : OmegaHaarNamedEnergyCompletion o) :
+PHASE_II/RESEARCH_R229_P55_SPECTRAL_CLASSIFICATION/R229_SpectralProjectors.lean	253	theorem r229_E_one_zero_zero (o : OmegaNode TreeN.zero) (U : OmegaHaarNamedEnergyCompletion o) :
+PHASE_II/RESEARCH_R229_P55_SPECTRAL_CLASSIFICATION/R229_SpectralProjectors.lean	257	theorem r229_E_one_middle_zero (o : OmegaNode TreeN.zero) (U : OmegaHaarNamedEnergyCompletion o) :
+PHASE_II/RESEARCH_R229_P55_SPECTRAL_CLASSIFICATION/R229_SpectralProjectors.lean	261	theorem r229_E_sum (o : OmegaNode TreeN.zero) (U : OmegaHaarNamedEnergyCompletion o) :
+PHASE_II/RESEARCH_R229_P55_SPECTRAL_CLASSIFICATION/R229_SpectralProjectors.lean	271	theorem r229_A_reconstruct (o : OmegaNode TreeN.zero) (U : OmegaHaarNamedEnergyCompletion o) :
+PHASE_II/RESEARCH_R230_P55_COMMUTATOR/R230C_KernelReduction.lean	25	theorem r230C_P_kernel_invariant (o : OmegaNode TreeN.zero) (X : OmegaHaarNamedEnergyCompletion o)
+PHASE_II/RESEARCH_R230_P55_COMMUTATOR/R230C_KernelReduction.lean	31	theorem r230C_Q_kernel_invariant (o : OmegaNode TreeN.zero) (X : OmegaHaarNamedEnergyCompletion o)
+PHASE_II/RESEARCH_R230_P55_COMMUTATOR/R230C_KernelReduction.lean	37	theorem r230C_commute_on_kernel (o : OmegaNode TreeN.zero) (X : OmegaHaarNamedEnergyCompletion o)
+PHASE_II/RESEARCH_R230_P55_COMMUTATOR/R230C_KernelReduction.lean	44	theorem r230C_support_J (o : OmegaNode TreeN.zero) (X : OmegaHaarNamedEnergyCompletion o) :
+PHASE_II/RESEARCH_R230_P55_COMMUTATOR/R230C_KernelReduction.lean	49	theorem r230C_J_support (o : OmegaNode TreeN.zero) (X : OmegaHaarNamedEnergyCompletion o) :
+PHASE_II/RESEARCH_R230_P55_COMMUTATOR/R230C_KernelReduction.lean	53	theorem r230C_support_kernel_iff (o : OmegaNode TreeN.zero) (X : OmegaHaarNamedEnergyCompletion o) :
+PHASE_II/RESEARCH_R230_P55_COMMUTATOR/R230_CommutatorSupport.lean	12	abbrev r230P (o : OmegaNode TreeN.zero) := omegaHaarCompletion_reminimize o (omegaHaarWitnessBinaryIndex o)
+PHASE_II/RESEARCH_R230_P55_COMMUTATOR/R230_CommutatorSupport.lean	13	abbrev r230Q (o : OmegaNode TreeN.zero) := omegaHaarCompletion_reminimize o (omegaHaarWitnessTernaryIndex o)
+PHASE_II/RESEARCH_R230_P55_COMMUTATOR/R230_CommutatorSupport.lean	14	abbrev r230C (o : OmegaNode TreeN.zero) := omegaHaarCompletion_commutator o (omegaHaarWitnessBinaryIndex o) (omegaHaarWitnessTernaryIndex o)
+PHASE_II/RESEARCH_R230_P55_COMMUTATOR/R230_CommutatorSupport.lean	19	def r230SecondCoefficient (o : OmegaNode TreeN.zero) (X : OmegaHaarNamedEnergyCompletion o) : TreeR QStar :=
+PHASE_II/RESEARCH_R230_P55_COMMUTATOR/R230_CommutatorSupport.lean	25	theorem r230_J_add (o : OmegaNode TreeN.zero) (X Y : OmegaHaarNamedEnergyCompletion o) :
+PHASE_II/RESEARCH_R230_P55_COMMUTATOR/R230_CommutatorSupport.lean	29	theorem r230_J_scale (o : OmegaNode TreeN.zero) (X : OmegaHaarNamedEnergyCompletion o) (r : TreeR QStar) :
+PHASE_II/RESEARCH_R230_P55_COMMUTATOR/R230_CommutatorSupport.lean	36	theorem r230_P_V (o : OmegaNode TreeN.zero) : r230P o (r230V o) = omegaHaarCompletion_zero o :=
+PHASE_II/RESEARCH_R230_P55_COMMUTATOR/R230_CommutatorSupport.lean	39	theorem r230_quad_fixed (o : OmegaNode TreeN.zero) (X : OmegaHaarNamedEnergyCompletion o)
+PHASE_II/RESEARCH_R230_P55_COMMUTATOR/R230_CommutatorSupport.lean	46	theorem r230_J_endpoint_zero (o : OmegaNode TreeN.zero) (X : OmegaHaarNamedEnergyCompletion o)
+PHASE_II/RESEARCH_R230_P55_COMMUTATOR/R230_CommutatorSupport.lean	62	theorem r230_J_endpoint_one (o : OmegaNode TreeN.zero) (X : OmegaHaarNamedEnergyCompletion o)
+PHASE_II/RESEARCH_R230_P55_COMMUTATOR/R230_CommutatorSupport.lean	71	theorem r230_coefficient_P (o : OmegaNode TreeN.zero) (X : OmegaHaarNamedEnergyCompletion o) :
+PHASE_II/RESEARCH_R230_P55_COMMUTATOR/R230_CommutatorSupport.lean	78	theorem r230_J_on_P (o : OmegaNode TreeN.zero) (X : OmegaHaarNamedEnergyCompletion o) :
+PHASE_II/RESEARCH_R230_P55_COMMUTATOR/R230_CommutatorSupport.lean	93	theorem r230_P_on_J (o : OmegaNode TreeN.zero) (X : OmegaHaarNamedEnergyCompletion o) :
+PHASE_II/RESEARCH_R230_P55_COMMUTATOR/R230_CommutatorSupport.lean	108	theorem r230_J_offdiagonal (o : OmegaNode TreeN.zero) (X : OmegaHaarNamedEnergyCompletion o) :
+PHASE_II/RESEARCH_R230_P55_COMMUTATOR/R230_CommutatorSupport.lean	122	theorem r230_J_formula (o : OmegaNode TreeN.zero) (X : OmegaHaarNamedEnergyCompletion o) :
+PHASE_II/RESEARCH_R230_P55_COMMUTATOR/R230_CommutatorSupport.lean	134	theorem r230_J_image_iff (o : OmegaNode TreeN.zero) (Y : OmegaHaarNamedEnergyCompletion o) :
+PHASE_II/RESEARCH_R230_P55_COMMUTATOR/R230_CommutatorSupport.lean	151	def r230Support (o : OmegaNode TreeN.zero) (X : OmegaHaarNamedEnergyCompletion o) : OmegaHaarNamedEnergyCompletion o :=
+PHASE_II/RESEARCH_R230_P55_COMMUTATOR/R230_CommutatorSupport.lean	171	theorem r230_support_idem (o : OmegaNode TreeN.zero) (X : OmegaHaarNamedEnergyCompletion o) :
+PHASE_II/RESEARCH_R230_P55_COMMUTATOR/R230_CommutatorSupport.lean	175	theorem r230_support_selfAdjoint (o : OmegaNode TreeN.zero) (X Y : OmegaHaarNamedEnergyCompletion o) :
+PHASE_II/RESEARCH_R230_P55_COMMUTATOR/R230_CommutatorSupport.lean	185	theorem r230_J_square_support (o : OmegaNode TreeN.zero) (X : OmegaHaarNamedEnergyCompletion o) :
+PHASE_II/RESEARCH_R230_P55_COMMUTATOR/R230_CommutatorSupport.lean	191	theorem r230_support_image_iff (o : OmegaNode TreeN.zero) (Y : OmegaHaarNamedEnergyCompletion o) :
+PHASE_II/RESEARCH_R230_P55_COMMUTATOR/R230_CommutatorSupport.lean	201	theorem r230_J_cube (o : OmegaNode TreeN.zero) (X : OmegaHaarNamedEnergyCompletion o) :
+PHASE_II/RESEARCH_R230_P55_COMMUTATOR/R230_CommutatorSupport.lean	215	theorem r230_C_from_J (o : OmegaNode TreeN.zero) (X : OmegaHaarNamedEnergyCompletion o) :
+PHASE_II/RESEARCH_R230_P55_COMMUTATOR/R230_CommutatorSupport.lean	220	theorem r230_C_image_iff (o : OmegaNode TreeN.zero) (Y : OmegaHaarNamedEnergyCompletion o) :
+PHASE_II/RESEARCH_R230_P55_COMMUTATOR/R230_CommutatorSupport.lean	238	theorem r230_J_kernel_coefficients (o : OmegaNode TreeN.zero) (X : OmegaHaarNamedEnergyCompletion o) :
+PHASE_II/RESEARCH_R230_P55_COMMUTATOR/R230_CommutatorSupport.lean	254	theorem r230_J_kernel_orthogonal (o : OmegaNode TreeN.zero) (X : OmegaHaarNamedEnergyCompletion o) :
+PHASE_II/RESEARCH_R230_P55_COMMUTATOR/R230_CommutatorSupport.lean	280	theorem r230_J_offdiagonal_Q (o : OmegaNode TreeN.zero) (X : OmegaHaarNamedEnergyCompletion o) :
+PHASE_II/RESEARCH_R230_P55_COMMUTATOR/R230_CommutatorSupport.lean	306	theorem r230_P_plane_invariant (o : OmegaNode TreeN.zero) (Y : OmegaHaarNamedEnergyCompletion o)
+PHASE_II/RESEARCH_R230_P55_COMMUTATOR/R230_CommutatorSupport.lean	313	theorem r230_Q_plane_invariant (o : OmegaNode TreeN.zero) (Y : OmegaHaarNamedEnergyCompletion o)
+PHASE_II/RESEARCH_R230_P55_COMMUTATOR/R230_RotationBridge.lean	37	theorem r230_J_simple_action (o : OmegaNode TreeN.zero) (X : OmegaHaarNamedEnergyCompletion o) :
+PHASE_II/RESEARCH_R230_P55_COMMUTATOR/R230_RotationBridge.lean	43	theorem r230_rotation_bridge (o : OmegaNode TreeN.zero) (q : r173RotationCoord) (X : OmegaHaarNamedEnergyCompletion o) :
+PHASE_II/RESEARCH_R230_P55_COMMUTATOR/R230_RotationBridge.lean	56	theorem r230_rotation_comp (o : OmegaNode TreeN.zero) (q t : r173RotationCoord) (X : OmegaHaarNamedEnergyCompletion o) :
+PHASE_II/RESEARCH_R230_P55_COMMUTATOR/R230_RotationBridge.lean	71	theorem r230_rotation_commutes_J (o : OmegaNode TreeN.zero) (q : r173RotationCoord) (X : OmegaHaarNamedEnergyCompletion o) :
+PHASE_II/RESEARCH_R234_RESPONSE_STEP/R234_ResponseStepCore.lean	368	theorem r234_minus_fixed (o : OmegaNode TreeN.zero) (X : R174Vector o) (h : r234T o X = omegaHaarCompletion_neg o X) : r234KernelMinus o X = X := by
+PHASE_II/RESEARCH_R234_RESPONSE_STEP/R234_ResponseStepCore.lean	439	theorem r234_T_zero (o : OmegaNode TreeN.zero) : r234T o (omegaHaarCompletion_zero o) = omegaHaarCompletion_zero o := by
+PHASE_II/RESEARCH_R237_GENESIS_DYNAMICS/R237_SplitMotion.lean	33	abbrev r237L (o : OmegaNode TreeN.zero) := omegaHaarCompletion_reflection o (omegaHaarWitnessBinaryIndex o)
+PHASE_II/RESEARCH_R238_FORM_ORBIT/R238_HalfGeometry.lean	68	theorem r238_half_Q_P_intertwine (o : OmegaNode TreeN.zero) (x y : TreeR QStar) :
+PHASE_II/RESEARCH_R245_BINARY_Q_RANK/R245C_EndpointProjectors.lean	70	theorem r245C_cubic (o : OmegaNode TreeN.zero) (b : TreeN) (U : OmegaHaarNamedEnergyCompletion o) :
+PHASE_II/RESEARCH_R245_BINARY_Q_RANK/R245C_EndpointProjectors.lean	132	theorem r245C_quad_congr (o : OmegaNode TreeN.zero) (b : TreeN) (U : OmegaHaarNamedEnergyCompletion o)
+PHASE_II/RESEARCH_R245_BINARY_Q_RANK/R245C_EndpointProjectors.lean	140	def r245CE0 (o : OmegaNode TreeN.zero) (b : TreeN) (U : OmegaHaarNamedEnergyCompletion o) : OmegaHaarNamedEnergyCompletion o :=
+PHASE_II/RESEARCH_R245_BINARY_Q_RANK/R245C_EndpointProjectors.lean	143	theorem r245C_E_zero_eigen (o : OmegaNode TreeN.zero) (b : TreeN) (U : OmegaHaarNamedEnergyCompletion o) :
+PHASE_II/RESEARCH_R245_BINARY_Q_RANK/R245C_EndpointProjectors.lean	149	theorem r245C_E_zero_on_zero (o : OmegaNode TreeN.zero) (b : TreeN) (U : OmegaHaarNamedEnergyCompletion o)
+PHASE_II/RESEARCH_R245_BINARY_Q_RANK/R245C_EndpointProjectors.lean	155	theorem r245C_E_zero_on_middle (o : OmegaNode TreeN.zero) (b : TreeN) (U : OmegaHaarNamedEnergyCompletion o)
+PHASE_II/RESEARCH_R245_BINARY_Q_RANK/R245C_EndpointProjectors.lean	161	theorem r245C_E_zero_on_one (o : OmegaNode TreeN.zero) (b : TreeN) (U : OmegaHaarNamedEnergyCompletion o)
+PHASE_II/RESEARCH_R245_BINARY_Q_RANK/R245C_EndpointProjectors.lean	167	theorem r245C_E_zero_selfAdjoint (o : OmegaNode TreeN.zero) (b : TreeN) (U V : OmegaHaarNamedEnergyCompletion o) :
+PHASE_II/RESEARCH_R245_BINARY_Q_RANK/R245C_EndpointProjectors.lean	171	theorem r245C_E_zero_idem (o : OmegaNode TreeN.zero) (b : TreeN) (U : OmegaHaarNamedEnergyCompletion o) :
+PHASE_II/RESEARCH_R245_BINARY_Q_RANK/R245C_EndpointProjectors.lean	175	def r245CEmid (o : OmegaNode TreeN.zero) (b : TreeN) (U : OmegaHaarNamedEnergyCompletion o) : OmegaHaarNamedEnergyCompletion o :=
+PHASE_II/RESEARCH_R245_BINARY_Q_RANK/R245C_EndpointProjectors.lean	178	theorem r245C_E_middle_eigen (o : OmegaNode TreeN.zero) (b : TreeN) (U : OmegaHaarNamedEnergyCompletion o) :
+PHASE_II/RESEARCH_R245_BINARY_Q_RANK/R245C_EndpointProjectors.lean	184	theorem r245C_E_middle_on_zero (o : OmegaNode TreeN.zero) (b : TreeN) (U : OmegaHaarNamedEnergyCompletion o)
+PHASE_II/RESEARCH_R245_BINARY_Q_RANK/R245C_EndpointProjectors.lean	190	theorem r245C_E_middle_on_middle (o : OmegaNode TreeN.zero) (b : TreeN) (U : OmegaHaarNamedEnergyCompletion o)
+PHASE_II/RESEARCH_R245_BINARY_Q_RANK/R245C_EndpointProjectors.lean	196	theorem r245C_E_middle_on_one (o : OmegaNode TreeN.zero) (b : TreeN) (U : OmegaHaarNamedEnergyCompletion o)
+PHASE_II/RESEARCH_R245_BINARY_Q_RANK/R245C_EndpointProjectors.lean	202	theorem r245C_E_middle_selfAdjoint (o : OmegaNode TreeN.zero) (b : TreeN) (U V : OmegaHaarNamedEnergyCompletion o) :
+PHASE_II/RESEARCH_R245_BINARY_Q_RANK/R245C_EndpointProjectors.lean	206	theorem r245C_E_middle_idem (o : OmegaNode TreeN.zero) (b : TreeN) (U : OmegaHaarNamedEnergyCompletion o) :
+PHASE_II/RESEARCH_R245_BINARY_Q_RANK/R245C_EndpointProjectors.lean	210	def r245CE1 (o : OmegaNode TreeN.zero) (b : TreeN) (U : OmegaHaarNamedEnergyCompletion o) : OmegaHaarNamedEnergyCompletion o :=
+PHASE_II/RESEARCH_R245_BINARY_Q_RANK/R245C_EndpointProjectors.lean	213	theorem r245C_E_one_eigen (o : OmegaNode TreeN.zero) (b : TreeN) (U : OmegaHaarNamedEnergyCompletion o) :
+PHASE_II/RESEARCH_R245_BINARY_Q_RANK/R245C_EndpointProjectors.lean	219	theorem r245C_E_one_on_zero (o : OmegaNode TreeN.zero) (b : TreeN) (U : OmegaHaarNamedEnergyCompletion o)
+PHASE_II/RESEARCH_R245_BINARY_Q_RANK/R245C_EndpointProjectors.lean	225	theorem r245C_E_one_on_middle (o : OmegaNode TreeN.zero) (b : TreeN) (U : OmegaHaarNamedEnergyCompletion o)
+PHASE_II/RESEARCH_R245_BINARY_Q_RANK/R245C_EndpointProjectors.lean	231	theorem r245C_E_one_on_one (o : OmegaNode TreeN.zero) (b : TreeN) (U : OmegaHaarNamedEnergyCompletion o)
+PHASE_II/RESEARCH_R245_BINARY_Q_RANK/R245C_EndpointProjectors.lean	237	theorem r245C_E_one_selfAdjoint (o : OmegaNode TreeN.zero) (b : TreeN) (U V : OmegaHaarNamedEnergyCompletion o) :
+PHASE_II/RESEARCH_R245_BINARY_Q_RANK/R245C_EndpointProjectors.lean	241	theorem r245C_E_one_idem (o : OmegaNode TreeN.zero) (b : TreeN) (U : OmegaHaarNamedEnergyCompletion o) :
+PHASE_II/RESEARCH_R245_BINARY_Q_RANK/R245C_EndpointProjectors.lean	245	theorem r245C_E_zero_middle_zero (o : OmegaNode TreeN.zero) (b : TreeN) (U : OmegaHaarNamedEnergyCompletion o) :
+PHASE_II/RESEARCH_R245_BINARY_Q_RANK/R245C_EndpointProjectors.lean	249	theorem r245C_E_zero_middle_orthogonal (o : OmegaNode TreeN.zero) (b : TreeN) (U V : OmegaHaarNamedEnergyCompletion o) :
+PHASE_II/RESEARCH_R245_BINARY_Q_RANK/R245C_EndpointProjectors.lean	253	theorem r245C_E_zero_one_zero (o : OmegaNode TreeN.zero) (b : TreeN) (U : OmegaHaarNamedEnergyCompletion o) :
+PHASE_II/RESEARCH_R245_BINARY_Q_RANK/R245C_EndpointProjectors.lean	257	theorem r245C_E_zero_one_orthogonal (o : OmegaNode TreeN.zero) (b : TreeN) (U V : OmegaHaarNamedEnergyCompletion o) :
+PHASE_II/RESEARCH_R245_BINARY_Q_RANK/R245C_EndpointProjectors.lean	261	theorem r245C_E_middle_zero_zero (o : OmegaNode TreeN.zero) (b : TreeN) (U : OmegaHaarNamedEnergyCompletion o) :
+PHASE_II/RESEARCH_R245_BINARY_Q_RANK/R245C_EndpointProjectors.lean	265	theorem r245C_E_middle_one_zero (o : OmegaNode TreeN.zero) (b : TreeN) (U : OmegaHaarNamedEnergyCompletion o) :
+PHASE_II/RESEARCH_R245_BINARY_Q_RANK/R245C_EndpointProjectors.lean	269	theorem r245C_E_middle_one_orthogonal (o : OmegaNode TreeN.zero) (b : TreeN) (U V : OmegaHaarNamedEnergyCompletion o) :
+PHASE_II/RESEARCH_R245_BINARY_Q_RANK/R245C_EndpointProjectors.lean	273	theorem r245C_E_one_zero_zero (o : OmegaNode TreeN.zero) (b : TreeN) (U : OmegaHaarNamedEnergyCompletion o) :
+PHASE_II/RESEARCH_R245_BINARY_Q_RANK/R245C_EndpointProjectors.lean	277	theorem r245C_E_one_middle_zero (o : OmegaNode TreeN.zero) (b : TreeN) (U : OmegaHaarNamedEnergyCompletion o) :
+PHASE_II/RESEARCH_R245_BINARY_Q_RANK/R245C_EndpointProjectors.lean	281	theorem r245C_E_sum (o : OmegaNode TreeN.zero) (b : TreeN) (U : OmegaHaarNamedEnergyCompletion o) :
+PHASE_II/RESEARCH_R245_BINARY_Q_RANK/R245C_EndpointProjectors.lean	291	theorem r245C_A_reconstruct (o : OmegaNode TreeN.zero) (b : TreeN) (U : OmegaHaarNamedEnergyCompletion o) :
+PHASE_II/RESEARCH_R245_BINARY_Q_RANK/R245C_EndpointProjectors.lean	321	theorem r245C_eigen_zero_iff (o : OmegaNode TreeN.zero) (b : TreeN) (U : OmegaHaarNamedEnergyCompletion o) :
+PHASE_II/RESEARCH_R245_BINARY_Q_RANK/R245C_EndpointProjectors.lean	330	theorem r245C_eigen_middle_iff (o : OmegaNode TreeN.zero) (b : TreeN) (U : OmegaHaarNamedEnergyCompletion o) :
+PHASE_II/RESEARCH_R245_BINARY_Q_RANK/R245C_EndpointProjectors.lean	339	theorem r245C_eigen_one_iff (o : OmegaNode TreeN.zero) (b : TreeN) (U : OmegaHaarNamedEnergyCompletion o) :
+PHASE_II/RESEARCH_R245_BINARY_Q_RANK/R245C_EndpointProjectors.lean	357	theorem r245C_E_middle_eq (o : OmegaNode TreeN.zero) (b : TreeN) (U : OmegaHaarNamedEnergyCompletion o) :
+PHASE_II/RESEARCH_R245_BINARY_Q_RANK/R245C_EndpointProjectors.lean	368	theorem r245C_E_middle_rank_one (o : OmegaNode TreeN.zero) (b : TreeN) (U : OmegaHaarNamedEnergyCompletion o) :
+PHASE_II/RESEARCH_R245_BINARY_Q_RANK/R245C_EndpointProjectors.lean	398	theorem r245C_E_one_form (o : OmegaNode TreeN.zero) (b : TreeN) (U : OmegaHaarNamedEnergyCompletion o) :
+PHASE_II/RESEARCH_R245_BINARY_Q_RANK/R245C_EndpointProjectors.lean	411	theorem r245C_E_zero_form (o : OmegaNode TreeN.zero) (b : TreeN) (U : OmegaHaarNamedEnergyCompletion o) :
+PHASE_II/RESEARCH_R245_BINARY_Q_RANK/R245C_EndpointProjectors.lean	425	theorem r245C_zero_of_block_orth (o : OmegaNode TreeN.zero) (R : OmegaHaarNamedEnergyCompletion o)
+PHASE_II/RESEARCH_R245_BINARY_Q_RANK/R245C_EndpointProjectors.lean	475	theorem r245C_E_one_fixed (o : OmegaNode TreeN.zero) (b : TreeN) (U : OmegaHaarNamedEnergyCompletion o) :
+PHASE_II/RESEARCH_R245_BINARY_Q_RANK/R245C_EndpointProjectors.lean	507	theorem r245C_E_one_q_independent (o : OmegaNode TreeN.zero) (b d : TreeN) (X : OmegaHaarNamedEnergyCompletion o) :
+PHASE_II/RESEARCH_R245_BINARY_Q_RANK/R245C_EndpointProjectors.lean	517	theorem r245C_E_middle_q_independent (o : OmegaNode TreeN.zero) (b d : TreeN) (X : OmegaHaarNamedEnergyCompletion o) :
+PHASE_II/RESEARCH_R245_BINARY_Q_RANK/R245C_EndpointProjectors.lean	523	theorem r245C_E_zero_q_independent (o : OmegaNode TreeN.zero) (b d : TreeN) (X : OmegaHaarNamedEnergyCompletion o) :
+PHASE_II/RESEARCH_R245_BINARY_Q_RANK/R245C_EndpointProjectors.lean	528	theorem r245C_fix_q_independent (o : OmegaNode TreeN.zero) (b d : TreeN) (U : OmegaHaarNamedEnergyCompletion o) :
+PHASE_II/RESEARCH_R245_BINARY_Q_RANK/R245C_EndpointProjectors.lean	532	theorem r245C_kernel_q_independent (o : OmegaNode TreeN.zero) (b d : TreeN) (U : OmegaHaarNamedEnergyCompletion o) :
+PHASE_II/RESEARCH_R245_BINARY_Q_RANK/R245C_EndpointProjectors.lean	537	theorem r245C_common_decomposition (o : OmegaNode TreeN.zero) (b d : TreeN) (U : OmegaHaarNamedEnergyCompletion o) :
+PHASE_II/RESEARCH_R245_BINARY_Q_RANK/R245_BlockSpectrum.lean	173	theorem r245_annihilating_polynomial (o : OmegaNode TreeN.zero) (b : TreeN) (U : OmegaHaarNamedEnergyCompletion o) :
+PHASE_II/RESEARCH_R247_GLOBAL_ORDER/R247_CompressionAlgebra.lean	106	theorem r247_quad_congr (o : OmegaNode TreeN.zero) (a d : OmegaHaarAnchorIndex) (U : OmegaHaarNamedEnergyCompletion o)
+PHASE_II/RESEARCH_R247_GLOBAL_ORDER/R247_CompressionAlgebra.lean	114	def r247E0 (o : OmegaNode TreeN.zero) (a d : OmegaHaarAnchorIndex) (l n : TreeR QStar) (U : OmegaHaarNamedEnergyCompletion o) : OmegaHaarNamedEnergyCompletion o :=
+PHASE_II/RESEARCH_R247_GLOBAL_ORDER/R247_CompressionAlgebra.lean	124	def r247Emid (o : OmegaNode TreeN.zero) (a d : OmegaHaarAnchorIndex) (_l n : TreeR QStar) (U : OmegaHaarNamedEnergyCompletion o) : OmegaHaarNamedEnergyCompletion o :=
+PHASE_II/RESEARCH_R247_GLOBAL_ORDER/R247_CompressionAlgebra.lean	134	def r247E1 (o : OmegaNode TreeN.zero) (a d : OmegaHaarAnchorIndex) (l n : TreeR QStar) (U : OmegaHaarNamedEnergyCompletion o) : OmegaHaarNamedEnergyCompletion o :=
+PHASE_II/RESEARCH_R247_GLOBAL_ORDER/R247_CompressionAlgebra.lean	144	theorem r247_E_sum (o : OmegaNode TreeN.zero) (a d : OmegaHaarAnchorIndex) (l n : TreeR QStar) (U : OmegaHaarNamedEnergyCompletion o) :
+PHASE_II/RESEARCH_R247_GLOBAL_ORDER/R247_CompressionAlgebra.lean	154	theorem r247_A_reconstruct (o : OmegaNode TreeN.zero) (a d : OmegaHaarAnchorIndex) (l n : TreeR QStar) (hn : n*((𝟙 + -l)*l) = 𝟙) (U : OmegaHaarNamedEnergyCompletion o) :
+PHASE_II/RESEARCH_R247_GLOBAL_ORDER/R247_ResponseOrder.lean	15	abbrev r247P (o : OmegaNode TreeN.zero) (a : OmegaHaarAnchorIndex) := omegaHaarCompletion_reminimize o a
+PHASE_II/RESEARCH_R247_GLOBAL_ORDER/R247_ResponseOrder.lean	16	abbrev r247T (o : OmegaNode TreeN.zero) (a d : OmegaHaarAnchorIndex) := omegaHaarCompletion_responseStep o a d
+PHASE_II/RESEARCH_R247_GLOBAL_ORDER/R247_ResponseOrder.lean	17	abbrev r247I (o : OmegaNode TreeN.zero) (a d : OmegaHaarAnchorIndex) := omegaHaarCompletion_responseIterate o a d
+PHASE_II/RESEARCH_R249_GENERAL_BLOCKS/R249_BlockDensity.lean	14	theorem r249_zero_of_block_orth (o : OmegaNode TreeN.zero) (b : TreeN) (R : OmegaHaarNamedEnergyCompletion o)
+PHASE_II/RESEARCH_R252_GENERAL_COMPLEX_SUPPORT/R252C_ReflectionInjectivity.lean	60	theorem r252C_rebase_nonzero (p t : OmegaNode TreeN.zero) (A : R174Vector p) (h : A ≠ omegaHaarCompletion_zero p) :
+PHASE_II/RESEARCH_R252_GENERAL_COMPLEX_SUPPORT/R252_PathSupport.lean	57	theorem r252_J_kernel_P (D : R252RankData o a d) (X : R174Vector o) (hX : r252J D X = omegaHaarCompletion_zero o) :
+PHASE_II/RESEARCH_R252_GENERAL_COMPLEX_SUPPORT/R252_PathSupport.lean	64	theorem r252_J_kernel_Q (D : R252RankData o a d) (X : R174Vector o) (hX : r252J D X = omegaHaarCompletion_zero o) :
+PHASE_II/RESEARCH_R252_GENERAL_COMPLEX_SUPPORT/R252_PathSupport.lean	71	theorem r252_commute_on_kernel (D : R252RankData o a d) (X : R174Vector o) (hX : r252J D X = omegaHaarCompletion_zero o) :
+PHASE_II/RESEARCH_R252_GENERAL_COMPLEX_SUPPORT/R252_RankOneSupport.lean	33	abbrev r252CoeffU (D : R252RankData o a d) (X : R174Vector o) := D.kappa*omegaHaarCompletion_pair o X D.U
+PHASE_II/RESEARCH_R252_GENERAL_COMPLEX_SUPPORT/R252_RankOneSupport.lean	34	abbrev r252CoeffV (D : R252RankData o a d) (X : R174Vector o) := D.kappa*omegaHaarCompletion_pair o X (r252V D)
+PHASE_II/RESEARCH_R252_GENERAL_COMPLEX_SUPPORT/R252_RebaseSupport.lean	39	theorem r252_rebase_commutator (p t : OmegaNode TreeN.zero) (a d : OmegaHaarAnchorIndex) (X : R174Vector p) :
+PHASE_II/RESEARCH_R53/STAGED/R53SignedShellEmbedding.lean	48	theorem embed_intertwines_coxeter (a : Child four → QStar) :
+PHASE_II/RESEARCH_R75_PROJECTIVE/CANDIDATES/R75D_ProjectiveProjectionSystem.lean	13	def r75D_projectionFiber (p : OmegaNode TreeN.zero) (a : OmegaHaarAnchorIndex) : Type :=
+PHASE_II/RESEARCH_R75_PROJECTIVE/CANDIDATES/R75D_ProjectiveProjectionSystem.lean	38	def r75D_globalProjection (p : OmegaNode TreeN.zero) (A : OmegaHaarNamedEnergyCompletion p)
+PHASE_III/Phase3_0001/CompletionContracts.lean	25	theorem p3_exhaustion_residual_small (p : OmegaNode TreeN.zero) (U : OmegaHaarNamedEnergyCompletion p) (k : TreeN) :
+PHASE_III/Phase3_0001/CompletionContracts.lean	47	theorem p3_named_energy_converges (p : OmegaNode TreeN.zero) (U : OmegaHaarNamedEnergyCompletion p) :
+PHASE_III/Phase3_0001/CompletionContracts.lean	51	theorem p3_named_representable (p : OmegaNode TreeN.zero) (U : OmegaHaarNamedEnergyCompletion p) :
+PHASE_III/Phase3_0001/CompletionContracts.lean	55	theorem p3_named_edge_naming (p : OmegaNode TreeN.zero) (U : OmegaHaarNamedEnergyCompletion p) :
+PHASE_III/Phase3_0001/CompletionContracts.lean	59	theorem p3_named_gauge_approx (p : OmegaNode TreeN.zero) (U : OmegaHaarNamedEnergyCompletion p) :
+PHASE_III/Phase3_0001/Dynamics.lean	70	theorem p3_wave_step (p : OmegaNode TreeN.zero) (a d : OmegaHaarAnchorIndex)
+PHASE_III/Phase3_0001/Dynamics.lean	84	theorem p3_wave_iterate (p : OmegaNode TreeN.zero) (a d : OmegaHaarAnchorIndex)
+PHASE_III/Phase3_0001/Dynamics.lean	93	def p3WaveEnergy (p : OmegaNode TreeN.zero) (a d : OmegaHaarAnchorIndex)
+PHASE_III/Phase3_0001/Dynamics.lean	98	def p3WaveResidualEnergy (p : OmegaNode TreeN.zero) (a d : OmegaHaarAnchorIndex)
+PHASE_III/Phase3_0001/Dynamics.lean	103	theorem p3_wave_energy_identity (p : OmegaNode TreeN.zero) (a d : OmegaHaarAnchorIndex)
+PHASE_III/Phase3_0001/Dynamics.lean	120	theorem p3_wave_forward_defect (p : OmegaNode TreeN.zero) (a d : OmegaHaarAnchorIndex)
+PHASE_III/Phase3_0001/Dynamics.lean	139	theorem p3_wave_reverse_defect (p : OmegaNode TreeN.zero) (a d : OmegaHaarAnchorIndex)
+PHASE_III/Phase3_0001/Dynamics.lean	151	theorem p3_wave_residual_energy_conserved (p : OmegaNode TreeN.zero) (a d : OmegaHaarAnchorIndex)
+PHASE_III/Phase3_0001/Dynamics.lean	160	theorem p3_wave_energy_conserved (p : OmegaNode TreeN.zero) (a d : OmegaHaarAnchorIndex)
+PHASE_III/Phase3_0001/FiniteObservation.lean	88	theorem p3_edge_coord_energy_le (p : OmegaNode TreeN.zero) (U : OmegaHaarNamedEnergyCompletion p)
+PHASE_III/Phase3_0001/FiniteObservation.lean	172	theorem p3_root_response_involution (o : OmegaNode TreeN.zero) (U : OmegaHaarNamedEnergyCompletion o) :
+PHASE_III/Phase3_0002/Arity.lean	80	def p3bPathProjection (o : OmegaNode TreeN.zero) (b d : TreeN) (π : R248Word b) : OmegaHaarNamedEnergyCompletion o :=
+PHASE_III/Phase3_0002/ArityChain.lean	11	def p3bPathIncrement (o : OmegaNode TreeN.zero) (b : TreeN) (π : R248Word b) (n : TreeN) : OmegaHaarNamedEnergyCompletion o :=
+PHASE_III/Phase3_0002/Defect.lean	25	theorem p3b_wave_forward_exact_iff (p : OmegaNode TreeN.zero) (a d : OmegaHaarAnchorIndex)
+PHASE_III/Phase3_0002/Lie.lean	19	theorem p3b_outer_skew_pair (p : OmegaNode TreeN.zero) (u v C X : OmegaHaarNamedEnergyCompletion p) :
+PHASE_III/Phase3_0002/Lie.lean	26	theorem p3b_outer_bracket_common (p : OmegaNode TreeN.zero) (u v w X : OmegaHaarNamedEnergyCompletion p)
+PHASE_III/Phase3_0003/LimitGeometry.lean	10	theorem p3c_eventual_constant_converges (o : OmegaNode TreeN.zero) (V : TreeN → OmegaHaarNamedEnergyCompletion o)
+PHASE_III/Phase3_0003/LimitGeometry.lean	35	theorem p3c_limit_sqdist_bound (o : OmegaNode TreeN.zero) (V : TreeN → OmegaHaarNamedEnergyCompletion o)
+PHASE_III/Phase3_0003/NamedProjectionLimit.lean	74	def p3cArityLimit (o : OmegaNode TreeN.zero) (b : TreeN) (π : R248Word b) : OmegaHaarNamedEnergyCompletion o :=
+PHASE_III/Phase3_0004/ChainGeometry.lean	81	def p3dPartialSum (o : OmegaNode TreeN.zero) (b : TreeN) (π : R248Word b) : TreeN → OmegaHaarNamedEnergyCompletion o
+PHASE_III/Phase3_0006/ChainHilbert.lean	123	def p3fUnitIncrement (o : OmegaNode TreeN.zero) (b : TreeN) (π : R248Word b) (n : TreeN) : OmegaHaarNamedEnergyCompletion o :=
+PHASE_III/Phase3_0008/PairSpace.lean	80	theorem p3h_block_J_pair (D F : P3gBlockData) : omegaHaarCompletion_pair o (ℒ (p3gBlockJ D)) (ℒ (p3gBlockJ F)) = omegaHaarCompletion_pair o (ℒ D) (ℒ F) := by
+PHASE_III/Phase3_0008/PairSpace.lean	85	theorem p3h_block_K_pair (D F : P3gBlockData) : omegaHaarCompletion_pair o (ℒ (p3gBlockK D)) (ℒ (p3gBlockK F)) = omegaHaarCompletion_pair o (ℒ D) (ℒ F) := by
+PHASE_III/Phase3_0008/PairSpace.lean	90	theorem p3h_block_J_skew (D F : P3gBlockData) : omegaHaarCompletion_pair o (ℒ (p3gBlockJ D)) (ℒ F) = -omegaHaarCompletion_pair o (ℒ D) (ℒ (p3gBlockJ F)) := by
+PHASE_III/Phase3_0008/PairSpace.lean	95	theorem p3h_block_K_selfAdjoint (D F : P3gBlockData) : omegaHaarCompletion_pair o (ℒ (p3gBlockK D)) (ℒ F) = omegaHaarCompletion_pair o (ℒ D) (ℒ (p3gBlockK F)) := by
+PHASE_III/Phase3_0008/PairSpace.lean	236	def p3hPairE (A B : P3hPairSpace o b x ρ) : TreeR QStar := omegaHaarCompletion_pair o (p3hPairRealize o b x ρ A) (p3hPairRealize o b x ρ B)
+PHASE_III/Phase3_0008/PairSpaceLaws.lean	36	theorem p3h_zero_partial (n : TreeN) : p3gBlockPartial o b (x::ρ) p3hBlockZero n = omegaHaarCompletion_zero o := by
+PHASE_III/Phase3_0008/PairSpaceLaws.lean	46	theorem p3h_block_zero_limit : p3gBlockLimit o b x ρ p3hBlockZero = omegaHaarCompletion_zero o :=
+PHASE_III/Phase3_0008/PairSpaceLaws.lean	52	theorem p3h_pair_realize_zero : R (p3hPairZero o b x ρ) = omegaHaarCompletion_zero o := p3h_block_zero_limit o b x ρ
+PHASE_III/Phase3_0008/PairSpaceLaws.lean	94	theorem p3h_pair_E_nonneg (A : H) : 𝟘 ≤ E A A := omegaHaarCompletion_pair_nonneg o _
+PHASE_III/Phase3_0008/PairSpaceLaws.lean	117	theorem p3h_realized_residual_orthogonal (A : H) : omegaHaarCompletion_pair o
+PHASE_III/Phase3_0008/PairSpaceLaws.lean	123	theorem p3h_ancestor_not_realized_of_pair_ne (h : omegaHaarCompletion_pair o
+PHASE_III/Phase3_0008/PairSpaceLaws.lean	170	theorem p3h_pair_prefix_converges (A : H) : OmegaHaarCompletionConverges o
+PHASE_III/Phase3_0008/PairSpaceLaws.lean	180	theorem p3h_pair_coefficient_ext (A B : H) (h : ∀ i, omegaHaarCompletion_pair o (p3fUnitIncrement o b (x::ρ) i) (R A) =
+PHASE_III/Phase3_0009/PairDynamics.lean	102	def p3iPairCommutator (n m : TreeN) (A : H) : H := A₊ (J (p3iPairResponse o b x ρ n m A)) (A₋ (p3iPairResponse o b x ρ n m (J A)))
+PHASE_III/Phase3_0009/PairDynamics.lean	104	theorem p3i_pair_commutator_mask (n m : TreeN) (A : H) : p3iPairCommutator o b x ρ n m A =
+PHASE_III/Phase3_0009/PairDynamics.lean	123	theorem p3i_pair_commutator_energy (n m : TreeN) (A : H) : E (p3iPairCommutator o b x ρ n m A) (p3iPairCommutator o b x ρ n m A) =
+PHASE_III/Phase3_0009/PairDynamics.lean	183	theorem p3i_pair_commutator_witness (n m i : TreeN) (hs : p3iCrossMask n m i = true) :
+PHASE_III/Phase3_0009/PairMasks.lean	107	def p3iPairCoefficient (A : H) (i : TreeN) : TreeR QStar := omegaHaarCompletion_pair o (e i) (R A)
+PHASE_III/Phase3_0009/ProjectionLimits.lean	83	theorem p3i_J_truncated_converges (A : H) : OmegaHaarCompletionConverges o
+PHASE_III/Phase3_0010/CutParity.lean	100	theorem p3j_commutator_zero_iff_parity (n m : TreeN) : (∀ A : H, J (T n m A) = T n m (J A)) ↔
+PHASE_III/Phase3_0010/LimitInSpan.lean	57	theorem p3j_limit_scaled_increment (n : TreeN) : omegaHaarCompletion_scale o (E (e n) L) (e n) = D n := by
+PHASE_III/Phase3_0010/MaskGeometry.lean	59	theorem p3j_commutator_upper (n m : TreeN) (A : H) :
+PHASE_III/Phase3_0011/ResponseComplexClosure.lean	84	theorem p3k_response_J_strong (A : H) : OmegaHaarCompletionConverges o (fun n => R (p3kResponseJFinite o b x ρ n A)) (R (J A)) := by
+PHASE_III/Phase3_0011/ResponseExpressions.lean	144	theorem p3k_response_expr_J_strong (A : V) : OmegaHaarCompletionConverges o (fun n => eval (p3kJExpr o b x ρ n) (R A)) (R (J A)) := by
+PHASE_III/Phase3_0013/HistoryTransport.lean	29	theorem p3m_history_intertwine (o : OmegaNode TreeN.zero) (b : TreeN) (x : Child (r248Arity b)) (ρ : R248Word b)
+PHASE_III/Phase3_0013/HistoryTransport.lean	36	theorem p3m_b20_intertwine (o : OmegaNode TreeN.zero) (b : TreeN) (x : Child (r248Arity b)) (ρ : R248Word b)
+PHASE_III/Phase3_0013/OrderedPair.lean	34	theorem p3m_pair_symm (A B : V) : E A B = E B A := omegaHaarCompletion_pair_comm o (R A) (R B)
+PHASE_III/Phase3_0013/SpectralOrientation.lean	62	theorem p3m_pair_to_innovation_intertwine {o : OmegaNode TreeN.zero} {a d : OmegaHaarAnchorIndex} (D : R252RankData o a d)
+PHASE_III/Phase3_0014/ResidualNorm.lean	82	theorem p3n_residual_sum (n : TreeN) : omegaHaarCompletion_add o Z (A n) = Δ U (Y n) := by
+PHASE_III/Phase3_0016/ResponseWeightDiagonal.lean	72	def p3pEnergyCommutator (I : List TreeN) (T : V → V) (A : V) : V :=
+PHASE_III/Phase3_0016/ResponseWeightDiagonal.lean	75	theorem p3p_energy_commutator_entry (I : List TreeN) (hI : NodupL I) (T : V → V)
+PHASE_III/Phase3_0016/ResponseWeightDiagonal.lean	83	theorem p3p_energy_commutator_square (I : List TreeN) (hI : NodupL I) (T : V → V)
+PHASE_III/Phase3_0016/TransferLoss.lean	51	def p3pCommutatorEnergy : TreeR QStar := p3pDoubleSum I I (fun i j => ((d i + -d j)*(d i + -d j))*t i j)
+PHASE_III/Phase3_0021/BirthSchedule.lean	110	theorem p3u_birth_strong (A : V) : OmegaHaarCompletionConverges o
+PHASE_III/Phase3_0030/GradientRead.lean	16	def p3adPairPinned (A : V) : OmegaPinnedRealEnergyCarrier o := omegaHaarNamedEnergyCompletion_pinned o (R A)
+PHASE_III/Phase3_0036/HostControls.lean	19	theorem p3akHostAUX_dist_self (X : OmegaHaarNamedEnergyCompletion o) : δ X X = 𝟘 := by
+PHASE_III/Phase3_0047/ResponseGeometryBridge.lean	64	theorem p3aw_projective_transport_of_intertwining (σ : TreeN → Bool) (F : V → V)
+PHASE_III/Phase3_0053/FiniteDensity.lean	43	theorem p3bc_finite_density (X : H) (k : TreeN) :
+PHASE_III/Phase3_0053/FiniteDensity.lean	49	theorem p3bc_named_density (X : OmegaHaarNamedEnergyCauchy o) (k : TreeN) :
+PHASE_III/Phase3_0054/GlobalProjectorMap.lean	63	theorem p3bd_component_add (X Y : H) : C (omegaHaarCompletion_add o X Y) = p3hPairAdd o b x ρ (C X) (C Y) :=
+PHASE_III/Phase3_0054/GlobalProjectorMap.lean	67	theorem p3bd_component_scale (a : TreeR QStar) (X : H) : C (omegaHaarCompletion_scale o a X) = p3hPairScale o b x ρ a (C X) :=
+PHASE_III/Phase3_0054/GlobalProjectorMap.lean	93	theorem p3bd_projector_add (X Y : H) : P (omegaHaarCompletion_add o X Y) = omegaHaarCompletion_add o (P X) (P Y) := by
+PHASE_III/Phase3_0054/GlobalProjectorMap.lean	97	theorem p3bd_projector_scale (a : TreeR QStar) (X : H) : P (omegaHaarCompletion_scale o a X) = omegaHaarCompletion_scale o a (P X) := by
+PHASE_III/Phase3_0054/GlobalProjectorMap.lean	108	theorem p3bd_global_J_square (X : H) : J (J X) = omegaHaarCompletion_neg o (P X) := by
+PHASE_III/Phase3_0055/ProjectorBlocks.lean	26	theorem p3be_split (X : H) : omegaHaarCompletion_add o (P X) (Q X) = X := by
+PHASE_III/Phase3_0055/ProjectorBlocks.lean	32	theorem p3be_projector_residual_zero (X : H) : P (Q X) = omegaHaarCompletion_zero o := by
+PHASE_III/Phase3_0055/ProjectorBlocks.lean	46	theorem p3be_residual_projector_zero (X : H) : Q (P X) = omegaHaarCompletion_zero o := by
+PHASE_III/Phase3_0056/AdjointReturn.lean	67	theorem p3bf_residual_zero_iff_image (X : H) : Q X = omegaHaarCompletion_zero o ↔ P X = X := by
+PHASE_III/Phase3_0058/PairShift.lean	188	theorem p3bh_shift_energy (A : V) : omegaHaarCompletion_energy o (R (T A)) = omegaHaarCompletion_energy o (R A) := by
+PHASE_III/Phase3_0069/NamedEdgeModulus.lean	69	theorem p3bs_completion_has_modulus (p : OmegaNode TreeN.zero) (U : OmegaHaarNamedEnergyCompletion p) :
+PHASE_III/Phase3_0070/NamedNormPrecision.lean	20	theorem p3bt_completion_has_norm_modulus (p : OmegaNode TreeN.zero) (U : OmegaHaarNamedEnergyCompletion p) :
+PHASE_III/Phase3_0073/UnrestrictedVariation.lean	33	theorem p3bw_empty_normal_pair (p v : OmegaNode TreeN.zero) (X : OmegaHaarNamedEnergyCompletion p) :
+PHASE_III/Phase3_0073/UnrestrictedVariation.lean	38	theorem p3bw_unrestricted_normal_annihilator (p : OmegaNode TreeN.zero) (X : OmegaHaarNamedEnergyCompletion p)
+PHASE_III/Phase3_0074/RadialEnergyTransfer.lean	15	def p3bxRadialVector (H : TreeN) : OmegaHaarNamedEnergyCompletion p :=
+PHASE_III/Phase3_0076/RadialLimit.lean	43	def p3bzRadialLimit : OmegaHaarNamedEnergyCompletion p :=
+PHASE_III/Phase3_0076/RadialLimit.lean	47	theorem p3bz_radial_limit_converges : OmegaHaarCompletionConverges p X (p3bzRadialLimit p root b) := by
+PHASE_III/Phase3_0076/RadialLimit.lean	56	theorem p3bz_radial_limit_unique (L : OmegaHaarNamedEnergyCompletion p) (hL : OmegaHaarCompletionConverges p X L) :
+PHASE_III/Phase3_0077/RadialCapacity.lean	76	theorem p3ca_radial_residual_converges : OmegaHaarCompletionConverges p (fun H => D C (X H)) (D C L) := by
+PHASE_III/Phase3_0081/ReminimizeCone.lean	27	theorem p3ce_reminimize_cone_zero : P C = omegaHaarCompletion_zero p := by
+PHASE_III/Phase3_0084/FinitePotentialBridge.lean	123	def p3chFiniteNormalVector : OmegaHaarNamedEnergyCompletion p := p3cbMovesVector p (p3chFiniteMoves root b a)
+PHASE_III/Phase3_0085/GalerkinWitness.lean	55	def p3ciSectorNormal (w : Word (Child (TreeN.succ b))) : OmegaHaarNamedEnergyCompletion p :=
+PHASE_III/Phase3_0085/GalerkinWitness.lean	86	theorem p3ci_rational_normal_source (X : OmegaHaarNamedEnergyCompletion p)
+PHASE_III/Phase3_0085/GalerkinWitness.lean	100	def p3ciGalerkinVector (j : Word (Child (TreeN.succ b)) → QStar) : OmegaHaarNamedEnergyCompletion p :=
+PHASE_III/Phase3_0085/GalerkinWitness.lean	115	theorem p3ci_galerkin_equation (j : Word (Child (TreeN.succ b)) → QStar) (X : OmegaHaarNamedEnergyCompletion p)
+PHASE_III/Phase3_0085/GalerkinWitness.lean	134	theorem p3ci_galerkin_residual_span (j : Word (Child (TreeN.succ b)) → QStar) (X : OmegaHaarNamedEnergyCompletion p)
+PHASE_III/Phase3_0086/RealGalerkin.lean	91	theorem p3cj_real_project_contraction (X : H) : omegaHaarCompletion_energy p (P X) ≤ omegaHaarCompletion_energy p X :=
+PHASE_III/Phase3_0087/GalerkinCutFlow.lean	99	theorem p3ck_galerkin_cut_flow_orthogonal (X : H) (hP : P X = omegaHaarCompletion_zero p)
+PHASE_III/Phase3_0088/GalerkinEstimate.lean	117	theorem p3cl_cut_galerkin_residual_identity (X : H) (hP : P X = omegaHaarCompletion_zero p) (hR : E X R = 𝟘) :
+PHASE_III/Phase3_0088/GalerkinEstimate.lean	144	theorem p3cl_cut_galerkin_residual_bound (X : H) (hP : P X = omegaHaarCompletion_zero p) (hR : E X R = 𝟘) :
+PHASE_III/Phase3_0088/GalerkinEstimate.lean	160	theorem p3cl_galerkin_cut_estimate (X : H) (hP : P X = omegaHaarCompletion_zero p) (hR : E X R = 𝟘) :
+PHASE_III/Phase3_0088/GalerkinEstimate.lean	171	theorem p3cl_galerkin_cut_double (X : H) (hP : P X = omegaHaarCompletion_zero p) (hR : E X R = 𝟘) :
+PHASE_III/Phase3_0088/NamedGalerkinDensity.lean	53	def p3clNamedRationalVector (j : TreeN) : OmegaHaarNamedEnergyCompletion p :=
+PHASE_III/Phase3_0089/AmbientSectorProjection.lean	94	theorem p3cm_ambient_variation_contraction (X : H) : omegaHaarCompletion_energy p (W X) ≤ omegaHaarCompletion_energy p X :=
+PHASE_III/Phase3_0089/AmbientSectorProjection.lean	144	theorem p3cm_ambient_galerkin_limit (X : H) : OmegaHaarCompletionConverges p (fun n => Q n X) (W X) := by
+PHASE_III/Phase3_0089/SectorProjectionEndpoint.lean	65	theorem p3cm_variation_contraction (X : H) : omegaHaarCompletion_energy p (V X) ≤ omegaHaarCompletion_energy p X :=
+PHASE_III/Phase3_0091/GradientComparison.lean	9	def p3coNamedGradient (p : OmegaNode TreeN.zero) (X : OmegaHaarNamedEnergyCompletion p) : r29SquareGradient :=
+PHASE_III/Phase3_0091/GradientComparison.lean	22	theorem p3co_named_gradient_finite_energy (p : OmegaNode TreeN.zero) (X : OmegaHaarNamedEnergyCompletion p)
+PHASE_III/Phase3_0091/GradientComparison.lean	31	theorem p3co_named_gradient_coordinate (p : OmegaNode TreeN.zero) (X : OmegaHaarNamedEnergyCompletion p)
+PHASE_III/Phase3_0091/GradientComparison.lean	35	theorem p3co_named_gradient_energy_lub (p : OmegaNode TreeN.zero) (X : OmegaHaarNamedEnergyCompletion p) :
+PHASE_III/Phase3_0092/WaveCore.lean	10	def cnnaWaveGenerator (q : TreeN) (u : R186DiracCore q) : R186DiracCore q :=
+PHASE_III/Phase3_0092/WaveCore.lean	13	theorem cnnaWaveGenerator_skew (q : TreeN) (u v : R186DiracCore q) :
+PHASE_III/Phase3_0092/WaveCore.lean	30	theorem cnnaWaveGenerator_square (q : TreeN) (u : R186DiracCore q) :
+PHASE_III/Phase3_0092/WaveCore.lean	42	def cnnaWaveA (k rate : QStar) : QStar := (𝟙 + -(k*k*rate)) * inv (𝟙+k*k*rate)
+PHASE_III/Phase3_0092/WaveCore.lean	43	def cnnaWaveB (k rate : QStar) : QStar := (k+k) * inv (𝟙+k*k*rate)
+PHASE_III/Phase3_0092/WaveCore.lean	57	theorem cnnaWaveCayley_unit (k rate : QStar) (h : 𝟙+k*k*rate ≠ 𝟘) :
+PHASE_III/Phase3_0092/WaveCore.lean	67	theorem cnnaWaveCayley_Haar_unit (k : QStar) (q n : TreeN)
+PHASE_III/Phase3_0092/WaveCore.lean	73	def cnnaWaveMode (k rate x p : QStar) : QStar × QStar :=
+PHASE_III/Phase3_0092/WaveCore.lean	97	theorem cnnaWaveMode_energy (k rate x p : QStar) (h : 𝟙+k*k*rate ≠ 𝟘) :
+PHASE_III/Phase3_0092/WaveCore.lean	107	theorem cnnaWaveMode_symplectic (k rate x p y r : QStar) (h : 𝟙+k*k*rate ≠ 𝟘) :
+PHASE_III/Phase3_0092/WaveDifference.lean	20	theorem p3cp_wave_mode_difference_energy (k l rate x p : QStar) :
+PHASE_III/Phase3_0093/WaveClosedDifference.lean	31	theorem p3cq_wave_difference_factor (k l r : QStar)
+PHASE_III/Phase3_0093/WaveClosedDifference.lean	84	theorem p3cq_wave_doubling_factor (k r : QStar)
+PHASE_III/Phase3_0093/WaveMaskTransport.lean	7	theorem p3cq_wave_diagonal_commutes (q : TreeN) (s : TreeN → QStar) (u : R186DiracCore q) :
+PHASE_III/Phase3_0095/ShellWaveTransport.lean	9	structure CNNAWaveTransportContext where
+PHASE_III/Phase3_0095/ShellWaveTransport.lean	30	def source (o : CNNAWaveTransportContext) (x y : R) :=
+PHASE_III/Phase3_0095/ShellWaveTransport.lean	33	def target (o : CNNAWaveTransportContext) (x y : R) :=
+PHASE_III/Phase3_0095/ShellWaveTransport.lean	36	def transport (o : CNNAWaveTransportContext) :=
+PHASE_III/Phase3_0095/ShellWaveTransport.lean	42	def sourceStep (o : CNNAWaveTransportContext) (a b x y : R) :=
+PHASE_III/Phase3_0095/ShellWaveTransport.lean	45	def targetStep (o : CNNAWaveTransportContext) (a b x y : R) :=
+PHASE_III/Phase3_0095/ShellWaveTransport.lean	51	theorem transport_coordinates (o : CNNAWaveTransportContext) (x y : R) :
+PHASE_III/Phase3_0095/ShellWaveTransport.lean	56	theorem transport_pair (o : CNNAWaveTransportContext) (x y u v : R) :
+PHASE_III/Phase3_0095/ShellWaveTransport.lean	84	theorem transport_step (o : CNNAWaveTransportContext) (a b x y : R) :
+PHASE_III/Phase3_0095/ShellWaveTransport.lean	89	theorem target_step_on_transport (o : CNNAWaveTransportContext) (a b x y : R) :
+PHASE_III/Phase3_0095/ShellWaveTransport.lean	106	theorem transport_intertwines_step (o : CNNAWaveTransportContext) (a b x y : R) :
+PHASE_III/Phase3_0095/ShellWaveTransport.lean	152	def defect (o : CNNAWaveTransportContext) (a b c d x y : R) :=
+PHASE_III/Phase3_0095/ShellWaveTransport.lean	156	theorem defect_energy (o : CNNAWaveTransportContext) (a b c d x y : R) :
+PHASE_III/Phase3_0095/ShellWaveTransport.lean	171	theorem transport_step_eq_iff (o : CNNAWaveTransportContext) (a b c d x y : R)
+PHASE_III/Phase3_0095/ShellWaveTransport.lean	194	def cnnaCayleyCos (s : QStar) : QStar := (𝟙 + -s)*inv (𝟙+s)
+PHASE_III/Phase3_0095/ShellWaveTransport.lean	205	theorem cnnaCayleyCos_eq_iff (s t : QStar) (hs : 𝟙+s ≠ 𝟘) (ht : 𝟙+t ≠ 𝟘) :
+PHASE_III/Phase3_0095/ShellWaveTransport.lean	218	theorem cnnaWaveDiagonal_eq_iff (k l rate other : QStar) (hk : 𝟙+k*k*rate ≠ 𝟘) (hl : 𝟙+l*l*other ≠ 𝟘) :
+PHASE_III/Phase3_0095/ShellWaveTransport.lean	222	def cnnaCayleySin (u : QStar) : QStar := (u+u)*inv (𝟙+u*u)
+PHASE_III/Phase3_0095/ShellWaveTransport.lean	224	theorem cnnaCayleyCoefficients_eq_iff (u v : QStar) (hu : 𝟙+u*u ≠ 𝟘) (hv : 𝟙+v*v ≠ 𝟘) :
+PHASE_III/Phase3_0095/ShellWaveTransport.lean	242	theorem transport_cayley_eq_iff (o : CNNAWaveTransportContext) (u v : QStar) (x y : R)
+PHASE_III/Phase3_0095/WaveChartBridge.lean	12	theorem cnnaWaveA_chart (k r : QStar) :
+PHASE_III/Phase3_0095/WaveChartBridge.lean	17	theorem cnnaWaveB_chart (k r : QStar) :
+PHASE_III/Phase3_0095/WaveChartBridge.lean	34	theorem cnnaWaveMode_in_chart (k r x p : QStar) :
+PHASE_III/Phase3_0095/WaveChartBridge.lean	46	def sourceEmbed (o : CNNAWaveTransportContext) (r : QStar) (z : QStar × QStar) :=
+PHASE_III/Phase3_0095/WaveChartBridge.lean	49	def targetEmbed (o : CNNAWaveTransportContext) (r : QStar) (z : QStar × QStar) :=
+PHASE_III/Phase3_0095/WaveChartBridge.lean	83	theorem transport_embedded_wave_iff (o : CNNAWaveTransportContext) (k l r s x p : QStar)
+PHASE_III/Phase3_0095/WaveChartBridge.lean	95	theorem transport_embedded_wave_defect_energy (o : CNNAWaveTransportContext)
+PHASE_III/Phase3_0095/WaveTransportGap.lean	7	theorem p3cs_cayley_gap_closed (u v : QStar) :
+PHASE_III/Phase3_0096/TransportDefect.lean	13	theorem p3ct_transport_wave_scaled_defect (o : CNNAWaveTransportContext)
+PHASE_III/Phase3_0096/TransportWitness.lean	6	def p3cwHostContext : CNNAWaveTransportContext where
+PHASE_III/Phase3_0096/WaveFiniteBudget.lean	13	def p3ctWaveIterate (k rate : QStar) : TreeN → (QStar × QStar) → QStar × QStar
+PHASE_III/Phase3_0096/WaveFiniteBudget.lean	17	theorem p3ct_wave_iterate_energy (k rate : QStar) (h : 𝟙+k*k*rate ≠ 𝟘)
+PHASE_III/Phase3_0096/WaveFiniteBudget.lean	34	def p3ctFiniteWave {α : Type} (k : QStar) (n : TreeN) (rate : α → QStar)
+PHASE_III/Phase3_0096/WaveFiniteBudget.lean	38	def p3ctMaskedWave {α : Type} (keep : α → Bool) (z : α → QStar × QStar)
+PHASE_III/Phase3_0096/WaveFiniteBudget.lean	41	theorem p3ct_finite_wave_budget {α : Type} (I : List α) (weight rate : α → QStar)
+PHASE_III/Phase3_0097/CoreDistance.lean	11	theorem p3cu_wave_mode_sub (k rate : QStar) (u v : QStar × QStar) :
+PHASE_III/Phase3_0098/WaveVariation.lean	44	theorem p3cv_wave_action_left (k r x p : QStar) (h : 𝟙+k*k*r ≠ 𝟘) :
+PHASE_III/Phase3_0098/WaveVariation.lean	57	theorem p3cv_wave_action_right (k r x p : QStar) (h : 𝟙+k*k*r ≠ 𝟘) :
+PHASE_III/Phase3_0098/WaveVariation.lean	73	def p3cvWaveAction (k r x y : QStar) : QStar :=
+PHASE_III/Phase3_0098/WaveVariation.lean	76	def p3cvWaveVariation (k r x y e f : QStar) : QStar :=
+PHASE_III/Phase3_0098/WaveVariation.lean	82	theorem p3cv_wave_action_expansion (k r x y e f : QStar) :
+PHASE_III/Phase3_0098/WaveVariation.lean	87	theorem p3cv_wave_action_boundary (k r x p e f : QStar) (h : 𝟙+k*k*r ≠ 𝟘) :
+PHASE_III/Phase3_0098/WaveVariation.lean	99	theorem p3cv_wave_two_step_stationary (k r x p e : QStar) (h : 𝟙+k*k*r ≠ 𝟘) :
+PHASE_III/Phase3_0100/CompletedGroup.lean	17	theorem p3cx_wave_a_neg (k r : QStar) : cnnaWaveA (-k) r = cnnaWaveA k r := by
+PHASE_III/Phase3_0100/CompletedGroup.lean	21	theorem p3cx_wave_b_neg (k r : QStar) : cnnaWaveB (-k) r = -cnnaWaveB k r := by
+PHASE_III/Phase3_0100/CompletedGroup.lean	25	theorem p3cx_wave_inverse (k r x z : QStar) (h : 𝟙+k*k*r ≠ 𝟘) :
+PHASE_III/Phase3_0100/DetectorResponse.lean	76	theorem p3cx_residual_zero_projected (a : OmegaHaarAnchorIndex) (U : H) : P a (R a U) = omegaHaarCompletion_zero p := by
+PHASE_III/Phase3_0100/RankBlockSpan.lean	29	theorem p3cx_block_zero (w : W) : B w (fun _ => 𝟘) = omegaHaarCompletion_zero o := by
+PHASE_III/Phase3_0100/RankBlockSpan.lean	136	theorem p3cx_eta_total_in_cone (U : H) (hf : omegaHaarCompletion_reminimize o (r249Base o b) U = U)
+PHASE_III/Phase3_0101/AnglePersistence.lean	41	theorem p3cy_monitored_single_angle (a d : OmegaHaarAnchorIndex) (l : TreeR QStar) (U : H)
+PHASE_III/Phase3_0101/MonitoredResponse.lean	15	def p3cyMonitoredState (a : OmegaHaarAnchorIndex) (U : H) : List (OmegaHaarAnchorIndex × OmegaHaarAnchorIndex) → H
+PHASE_III/Phase3_0101/MonitoredResponse.lean	19	def p3cyMonitoredLoss (a : OmegaHaarAnchorIndex) (U : H) : List (OmegaHaarAnchorIndex × OmegaHaarAnchorIndex) → TreeR QStar
+PHASE_III/Phase3_0101/MonitoredResponse.lean	23	theorem p3cy_monitored_energy_budget (a : OmegaHaarAnchorIndex) (U : H) (L : List (OmegaHaarAnchorIndex × OmegaHaarAnchorIndex)) :
+PHASE_III/Phase3_0101/MonitoredResponse.lean	34	theorem p3cy_monitored_loss_nonneg (a : OmegaHaarAnchorIndex) (U : H) (L : List (OmegaHaarAnchorIndex × OmegaHaarAnchorIndex)) :
+PHASE_III/Phase3_0101/MonitoredResponse.lean	44	theorem p3cy_monitored_energy_le (a : OmegaHaarAnchorIndex) (U : H) (L : List (OmegaHaarAnchorIndex × OmegaHaarAnchorIndex)) :
+PHASE_III/Phase3_0102/MonitoredAngleIteration.lean	21	theorem p3cz_monitored_angle_power (a d : OmegaHaarAnchorIndex) (l : TreeR QStar) (U : H)
+PHASE_III/Phase3_0102/MonitoredAngleIteration.lean	41	theorem p3cz_monitored_angle_energy (a d : OmegaHaarAnchorIndex) (l : TreeR QStar) (U : H)
+PHASE_III/Phase3_0102/MonitoredAngleIteration.lean	65	theorem p3cz_monitored_angle_geometric_energy (a d : OmegaHaarAnchorIndex) (l : TreeR QStar) (U : H)
+PHASE_III/Phase3_0103/MonitoredEffects.lean	74	def p3daMonitoredOp (a : OmegaHaarAnchorIndex) : List (OmegaHaarAnchorIndex × OmegaHaarAnchorIndex) → A
+PHASE_III/Phase3_0105/ShiftLapse.lean	19	theorem cnnaADM_mode_zero (k r : QStar) : cnnaWaveMode k r 𝟘 𝟘 = (𝟘,𝟘) := by
+PHASE_III/Phase3_0105/Trace.lean	80	theorem cnnaTrace_commutator_support (a d : OmegaHaarAnchorIndex) :
+PHASE_III/Phase3_0112/GeneratedWord.lean	50	def p3djGeneratedCommutatorExpr (A D M : R181ResponseExpr) : R181ResponseExpr :=
+PHASE_III/Phase3_0112/GeneratedWord.lean	55	theorem p3dj_generated_commutator_pair (A D M : R181ResponseExpr)
+PHASE_III/Phase3_0113/RankReadout.lean	70	theorem p3dk_read_commutator {T : Type} (read : H → T) (f r t : T → T) (A D M : R181ResponseExpr)
+PHASE_III/Phase3_0115/RegionalCoherence.lean	190	theorem cnna113_vector_rebase (g t : OmegaNode TreeN.zero) (u : OmegaHaarNamedEnergyCompletion g)
+PHASE_III/Phase3_0116/AngleBridge.lean	34	theorem p3dn_residual_at_commutator (b d : TreeN) (h : TreeN.PathLE b d)
+PHASE_III/Phase3_0116/AngleBridge.lean	42	theorem p3dn_commutator_zero_of_orthogonal_image (a d : OmegaHaarAnchorIndex) (x : H)
+PHASE_III/Phase3_0117/PlaneConnectivity.lean	74	theorem p3do_rebased_residual_commutator (o : OmegaNode TreeN.zero) (b d : TreeN)
+PHASE_III/Phase3_0119/SelectionTransport.lean	98	def p3selPullCompletion (t : TreeZ) (p : O) : H p → H (tau (-t) p) :=
+PHASE_III/Phase3_0119/SelectionTransport.lean	117	theorem p3sel_completion_pull_pinned (t : TreeZ) (p : O) (A : H p) :
+PHASE_III/Phase3_0122/WaveReadout.lean	29	def p3dtWaveStep (P Q : R165Endo g) (x : H) : H := N (R Q (R P x))
+PHASE_III/Phase3_0122/WaveReadout.lean	31	theorem p3dt_wave_inverse (P Q : R165Endo g) (hp : R165SelfAdjoint g P)
+PHASE_III/Phase3_0122/WaveReadout.lean	44	theorem p3dt_wave_centered_read (P Q : R165Endo g) (hp : R165SelfAdjoint g P)
+PHASE_III/Phase3_0122/WaveReadout.lean	58	theorem p3dt_wave_adjacent_read (P Q : R165Endo g) (hp : R165SelfAdjoint g P)
+PHASE_III/Phase3_0123/ScheduleControls.lean	20	theorem p3dtHost_finite_layer_wave (g : OmegaNode TreeN.zero) (u v : List OmegaHaarAnchorIndex)
+PHASE_III/Phase3_0125/QuaternionFixture.lean	27	theorem all_lift_commutators (q r : LiftedUnit) (hq : visible q = A) (hr : visible r = B) :
+PHASE_III/Phase3_0125/ResponseSpin.lean	95	theorem p3spin_chart_commutator (v : H) :
+PHASE_III/Phase3_0143/ConcreteOutput.lean	32	theorem p3co_v_dark (o g : Node) : P g (p3coBinary o) (p3coV o g) = omegaHaarCompletion_zero g := by
+PHASE_III/Phase3_0148/DirectedAperture.lean	72	theorem p3dap_sector_zero (z : TreeZ) : p3slSector z (omegaHaarCompletion_zero (oZ z)) := by
+PHASE_III/Phase3_0149/AdjointComplementResponse.lean	120	theorem p3ar_commutator_is_complement (p : N) (z : TreeZ) (b : TreeN) (x : H p) :
+PHASE_III/Phase3_0150/JointResponseInfiniteDefect.lean	105	theorem p3jd_transport_commutator (p : N) (z : TreeZ) (b : TreeN) (x : H p) :
+PHASE_III/Phase3_0151/CrossedDyads.lean	104	theorem p3qd_commutator_dyads (h : TreeN.PathLT b d) (x : H o) :
+PHASE_III/Phase3_0151/CrossedMeet.lean	27	theorem p3qm_density_at (p : N) (a : OmegaHaarAnchorIndex) (x : H p)
+PHASE_III/Phase3_0154/ExteriorEndToEnd.lean	23	theorem ff_actual_sibling (o : N) : p3exActualWord o CNNAExterior.word (e o [c₀]) = omegaHaarCompletion_neg o (e o [c₁]) := by
+PHASE_III/Phase3_0154/SharedRecordAutonomous.lean	18	def ffAutonomousStep (z : TreeZ) (x : H (oZ z)) : H (oZ z) :=
+PHASE_III/Phase3_0154/SharedRecordAutonomous.lean	21	theorem ff_autonomous_pair (z : TreeZ) (x y : H (oZ z)) :
+PHASE_III/Phase3_0154/SharedRecordAutonomous.lean	41	theorem ff_autonomous_shift (z : TreeZ) (n : TreeN) :
+PHASE_III/Phase3_0154/SharedRecordAutonomous.lean	56	theorem ff_autonomous_entry (z : TreeZ) (b : Bool) (x : H (oZ z)) :
+PHASE_III/Phase3_0154/SharedRecordAutonomous.lean	82	theorem ff_autonomous_record_shift (z : TreeZ) (b : Bool) (n : TreeN) (x : H (oZ z)) :
+PHASE_III/Phase3_0154/SharedRecordAutonomous.lean	90	theorem ff_autonomous_first_record (z : TreeZ) (b : Bool) (n : TreeN) (x : H (oZ z)) :
+PHASE_III/Phase3_0154/SharedRecordAutonomous.lean	101	theorem ff_autonomous_lanes_ne (n m : TreeN) : ffAutAge false n ≠ ffAutAge true m := by
+PHASE_III/Phase3_0163/GenesisMassTransport.lean	112	theorem ff_mass_rate_commutator_exact (z : TreeZ) :
+PHASE_III/Phase3_0163/GenesisMassTransport.lean	121	theorem ff_mass_rate_commutator_nonzero (z : TreeZ) :
+PHASE_III/Phase3_0163/GenesisMassTransport.lean	132	def ffMassWaveChart (z : TreeZ) (p : FinPot q) : H (g z) :=
+PHASE_III/Phase3_0163/GenesisMassTransport.lean	156	theorem ff_mass_wave_square_on_named_carrier (z : TreeZ) (x : R186DiracCore q) :
+PHASE_III/Phase3_0163/GenesisMassTransport.lean	171	theorem ff_mass_wave_extension_witness (z : TreeZ) (K : H (g z) → H (g z))
+PHASE_III/Phase3_0163/GenesisMassTransport.lean	183	theorem ff_mass_wave_extension_not_translation (z : TreeZ) (K : H (g z) → H (g z))
+PHASE_III/Phase3_0163/GenesisSignedLaws.lean	5	theorem ffSigned_false (p : OmegaNode TreeN.zero) (x : OmegaHaarNamedEnergyCompletion p) :
+PHASE_III/Phase3_0163/GenesisSignedLaws.lean	8	theorem ffSigned_true (p : OmegaNode TreeN.zero) (x : OmegaHaarNamedEnergyCompletion p) :
+PHASE_III/Phase3_0166/GenesisCutBudget.lean	156	theorem ff_cut_commutator_budget (o : N) (m n : TreeN) (l k : List N)
+PHASE_III/Phase3_0169/GenesisFlagEdgeWitness.lean	13	def ffFlagEdgeWitness (o u : N) (p c : TreeN) : OmegaHaarNamedEnergyCompletion o :=
+PHASE_III/Phase3_0173/GenesisComplexCutObstruction.lean	176	theorem ff_complex_cut_forces_commutator_gap (p : N) (g : FFLateralSite) (J : H p → H p)
+PHASE_III/Phase3_0174/GenesisHaarExteriorReturn.lean	26	abbrev ffOutsideU (p : N) := omegaHaarCompletion_responseStep p (a p) (d p)
+PHASE_III/Phase3_0178/GenesisCellObservability.lean	106	theorem ff_cell_cross_intertwine (p : N) (a d : OmegaHaarAnchorIndex) (x : H p)
+PHASE_III/Phase3_0183/GenesisDRPStationaryPort.lean	144	theorem ff_drp_autonomous_round (p : N) (g : FFLateralSite) (f : TreeN)
+PHASE_III/Phase3_0184/GenesisDRPProtectedBridge.lean	990	theorem ff_drp_register_advance_autonomous_port (p : N) (g : FFLateralSite) (h : g.arity = o)
+PHASE_III/Phase3_0185/GenesisDRPMetastability.lean	113	theorem ff_drp_autonomous_trigger_uniform_bound (p : N) (g : FFLateralSite) (h : g.arity = TreeN.zero)
+PHASE_III/Phase3_0185/GenesisDRPMetastability.lean	123	theorem ff_drp_autonomous_dark_ready_bound (p : N) (g : FFLateralSite) (h : g.arity = TreeN.zero)
+PHASE_III/Phase3_0185/GenesisDRPMetastability.lean	151	theorem ff_drp_autonomous_no_oversized_release (p : N) (g : FFLateralSite) (h : g.arity = TreeN.zero)
+PHASE_III/Phase3_0185/GenesisDRPMetastability.lean	225	theorem ff_drp_autonomous_train_release_budget (p : N) (g : FFLateralSite) (h : g.arity = TreeN.zero)
+PHASE_III/Phase3_0185/GenesisDRPPhasePreparation.lean	122	theorem ff_drp_phase_preparation_autonomous (p : N) (g : FFLateralSite) (f : TreeN)
+PHASE_III/Phase3_0186/GenesisDRPFixedLag.lean	206	theorem ff_drp_lag_autonomous_coast (p : N) (g : FFLateralSite) (f : TreeN)
+PHASE_III/Phase3_0190/GenesisFoilAngleCayley.lean	21	theorem ff_foil_angle_cayley_den (k l : QStar) (hk : k*l = 𝟙) :
+PHASE_III/Phase3_0190/GenesisFoilAngleCayley.lean	26	theorem ff_foil_angle_cayley_coefficients (k l : QStar) (hk : k*l = 𝟙) :
+PHASE_III/Phase3_0190/GenesisFoilAngleCayley.lean	45	theorem ff_foil_angle_wave_step (k l x p : QStar) (hk : k*l = 𝟙) :
+PHASE_III/Phase3_0190/GenesisFoilSelectionNoGo.lean	10	theorem ff_foil_completion_no_new_values (F G : TreeR K → TreeR K)
+PHASE_III/Phase3_0190/GenesisFoilSelectionNoGo.lean	15	theorem ff_foil_fibre_no_selection {X M : Type} (read : X → M) (out : X → Bool)
+PHASE_III/Phase3_0193/GenesisFoilPulledFeedback.lean	102	theorem ff_foil_pulled_cayley_unit (k z : F) (hz : z*(𝟙+k*k) = 𝟙) :
+PHASE_III/Phase3_0198/GenesisFoilAutonomy.lean	14	theorem ff_foil_autonomy_fibre (read : X → Y) (step : X → X) (top : Y → Y)
+PHASE_III/Phase3_0198/GenesisFoilAutonomy.lean	19	theorem ff_foil_autonomy_section_iff (read : X → Y) (step : X → X) (lift : Y → X)
+PHASE_III/Phase3_0198/GenesisFoilAutonomy.lean	29	theorem ff_foil_autonomy_unique (read : X → Y) (step : X → X) (lift : Y → X)
+PHASE_III/Phase3_0198/GenesisFoilAutonomy.lean	37	theorem ff_foil_autonomy_read_no_factor (read : X → Y) (step : X → X)
+PHASE_III/Phase3_0198/GenesisFoilAutonomy.lean	46	theorem ff_foil_wave_read_autonomy (q : TreeN) (k : QStar) (n : TreeN)
+PHASE_III/Phase3_0198/GenesisFoilAutonomy.lean	63	theorem ff_foil_residual_commutator_pair (o : N) (a d : OmegaHaarAnchorIndex)
+Verification/Tests/LocalStar/Task16Tests.lean	126	theorem response_single_fiber_b4 :
+Verification/Tests/LocalStar/Task18Tests.lean	25	theorem omega_real_fiber (t t' : TriplePath ChildOmega) :
+Verification/Tests/LocalStar/Task40Tests.lean	38	theorem first_commutator :
+Verification/Tests/LocalStar/Task40Tests.lean	44	theorem three_commutators_independent (d1 d2 d3 : QStar)

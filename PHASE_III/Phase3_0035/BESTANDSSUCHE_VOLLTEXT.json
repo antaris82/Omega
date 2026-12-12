@@ -1,0 +1,677 @@
+{
+  "kind": "LEXICAL_ONLY",
+  "files_scanned": 1890,
+  "pattern": "topolog|homeomorph|continuous|prefix.*(agree|open)|binary.*(ray|end)|end.*(ray|binary)|pathintegral|holonomy|limit.*(coeff|pair_image)|increment_decreases|bessel|mask.*coeff",
+  "hits": [
+    {
+      "path": "LocalStars/Core/LocalStar/MetricTopology.lean",
+      "line": 67,
+      "text": "def topology (D : PseudoDist X K) : Topology X where"
+    },
+    {
+      "path": "LocalStars/Core/LocalStar/MetricTopology.lean",
+      "line": 145,
+      "text": "theorem continuous_of_lipschitz {D : PseudoDist X K} {E : PseudoDist Y K} {f : X → Y}"
+    },
+    {
+      "path": "LocalStars/Core/LocalStar/RealTopologyBridge.lean",
+      "line": 53,
+      "text": "theorem ball_open (x : TreeR K) (k : TreeN) : (realTopology K).IsOpen (Ball x k) :="
+    },
+    {
+      "path": "LocalStars/Core/LocalStar/RealTopologyBridge.lean",
+      "line": 57,
+      "text": "theorem interval_open (a b : TreeR K) : (realTopology K).IsOpen (fun y => a < y ∧ y < b) :="
+    },
+    {
+      "path": "LocalStars/Core/LocalStar/RealTopologyBridge.lean",
+      "line": 90,
+      "text": "theorem translate_open {U : TreeR K → Prop} (hU : (realTopology K).IsOpen U) (a : TreeR K) :"
+    },
+    {
+      "path": "LocalStars/Core/LocalStar/RealTopologyBridge.lean",
+      "line": 97,
+      "text": "def translateChart (a : TreeR K) : Chart (realTopology K) (realTopology K) where"
+    },
+    {
+      "path": "LocalStars/Core/LocalStar/RealTopologyBridge.lean",
+      "line": 129,
+      "text": "theorem neg_open {U : TreeR K → Prop} (hU : (realTopology K).IsOpen U) :"
+    },
+    {
+      "path": "LocalStars/Core/LocalStar/RealTopologyBridge.lean",
+      "line": 136,
+      "text": "def negChart (K : Type) [TOField K] : Chart (realTopology K) (realTopology K) where"
+    },
+    {
+      "path": "LocalStars/Core/LocalStar/RealTopologyBridge.lean",
+      "line": 157,
+      "text": "def prodTopology {X Y : Type} (TX : Topology X) (TY : Topology Y) : Topology (X × Y) where"
+    },
+    {
+      "path": "LocalStars/Core/LocalStar/RealTopologyBridge.lean",
+      "line": 188,
+      "text": "theorem add_continuous :"
+    },
+    {
+      "path": "LocalStars/Core/LocalStar/VertexRayComparison.lean",
+      "line": 40,
+      "text": "theorem prefixRays_agree (t r : Ray (Child b)) (n : TreeN) : Agree n (prefixRays t r n) r :="
+    },
+    {
+      "path": "LocalStars/Completions/LocalStar/BarycentricMetric.lean",
+      "line": 124,
+      "text": "def baryTopology (b : TreeN) : Topology (BaryPt b) := MetricTop.topology (baryDist b)"
+    },
+    {
+      "path": "LocalStars/Completions/LocalStar/BarycentricMetric.lean",
+      "line": 128,
+      "text": "theorem baryOpen_saturated {U : BaryPt b → Prop} (hU : (baryTopology b).IsOpen U) {p q : BaryPt b}"
+    },
+    {
+      "path": "LocalStars/Completions/LocalStar/BarycentricMetric.lean",
+      "line": 150,
+      "text": "theorem realize_continuous (e : Word (Child b)) :"
+    },
+    {
+      "path": "LocalStars/Completions/LocalStar/BarycentricMetric.lean",
+      "line": 204,
+      "text": "def baryTopologyE (b : TreeN) : Topology (BaryPtE b) := MetricTop.topology (baryDistE b)"
+    },
+    {
+      "path": "LocalStars/Completions/LocalStar/BarycentricMetric.lean",
+      "line": 403,
+      "text": "def weakTopology (b : TreeN) : Topology (BaryPt b) where"
+    },
+    {
+      "path": "LocalStars/Completions/LocalStar/BarycentricMetric.lean",
+      "line": 462,
+      "text": "theorem metric_open_weak_open {U : BaryPt b → Prop} (hU : (baryTopology b).IsOpen U) :"
+    },
+    {
+      "path": "LocalStars/Completions/LocalStar/BarycentricMetric.lean",
+      "line": 583,
+      "text": "theorem weightedU_not_open (c : Child b) : ¬ (baryTopology b).IsOpen (WeightedU (b := b)) := by"
+    },
+    {
+      "path": "LocalStars/Completions/LocalStar/BarycentricMetric.lean",
+      "line": 731,
+      "text": "theorem bary_not_isolated (c : Child b) (p : BaryPt b) : ¬ (baryTopology b).IsolatedPoint p := by"
+    },
+    {
+      "path": "LocalStars/Completions/LocalStar/BarycentricMetric.lean",
+      "line": 742,
+      "text": "theorem no_zero_dim_chart_bary (c : Child b) (ch : Topology.Chart (baryTopology b) Topology.pointTopology)"
+    },
+    {
+      "path": "LocalStars/Completions/LocalStar/BarycentricCompletion.lean",
+      "line": 491,
+      "text": "def completionTopology (b : TreeN) : Topology (BaryComplete b) where"
+    },
+    {
+      "path": "LocalStars/Completions/LocalStar/BarycentricCompletion.lean",
+      "line": 519,
+      "text": "theorem embed_continuous :"
+    },
+    {
+      "path": "LocalStars/Completions/LocalStar/BarycentricCompletion.lean",
+      "line": 556,
+      "text": "theorem embed_dense_open {U : BaryComplete b → Prop} (hU : (completionTopology b).IsOpen U)"
+    },
+    {
+      "path": "LocalStars/Completions/LocalStar/BarycentricFlowCauchy.lean",
+      "line": 2557,
+      "text": "theorem trackedFlowQ_range_dense {U : BaryComplete b → Prop} (hU : (completionTopology b).IsOpen U)"
+    },
+    {
+      "path": "LocalStars/Completions/LocalStar/BarycentricLocalObstructions.lean",
+      "line": 69,
+      "text": "def weakTopologyE (b : TreeN) : Topology (BaryPtE b) where"
+    },
+    {
+      "path": "LocalStars/Completions/LocalStar/BarycentricLocalObstructions.lean",
+      "line": 76,
+      "text": "theorem metricE_open_weakE_open {U : BaryPtE b → Prop} (hU : (baryTopologyE b).IsOpen U) :"
+    },
+    {
+      "path": "LocalStars/Completions/LocalStar/BarycentricLocalObstructions.lean",
+      "line": 85,
+      "text": "theorem weightedUE_weakOpen : (weakTopologyE b).IsOpen (WeightedUE (b := b)) :="
+    },
+    {
+      "path": "LocalStars/Completions/LocalStar/BarycentricLocalObstructions.lean",
+      "line": 88,
+      "text": "theorem weightedUE_not_metric_open (c : Child b) : ¬ (baryTopologyE b).IsOpen (WeightedUE (b := b)) :="
+    },
+    {
+      "path": "LocalStars/Completions/LocalStar/BarycentricLocalObstructions.lean",
+      "line": 112,
+      "text": "theorem compact_totallyBoundedE {N : BaryPtE b → Prop} (hN : (baryTopologyE b).Compact N) :"
+    },
+    {
+      "path": "LocalStars/Completions/LocalStar/BarycentricLocalObstructions.lean",
+      "line": 203,
+      "text": "def StronglyLocallyCompact {Y : Type} (TY : Topology Y) : Prop :="
+    },
+    {
+      "path": "LocalStars/Completions/LocalStar/BarycentricLocalObstructions.lean",
+      "line": 208,
+      "text": "theorem locallyCompact_of_chart {X Y : Type} {TX : Topology X} {TY : Topology Y}"
+    },
+    {
+      "path": "LocalStars/Completions/LocalStar/BarycentricLocalObstructions.lean",
+      "line": 226,
+      "text": "theorem no_chart_at_root_completion (c : Child b) {Y : Type} {TY : Topology Y}"
+    },
+    {
+      "path": "LocalStars/Completions/LocalStar/BarycentricLocalObstructions.lean",
+      "line": 232,
+      "text": "theorem no_chart_at_root_rational (c : Child b) {Y : Type} {TY : Topology Y}"
+    },
+    {
+      "path": "LocalStars/Completions/LocalStar/BarycentricLocalObstructions.lean",
+      "line": 433,
+      "text": "theorem no_chart_completion (c : Child b) {Y : Type} {TY : Topology Y}"
+    },
+    {
+      "path": "LocalStars/Completions/LocalStar/BarycentricLocalObstructions.lean",
+      "line": 439,
+      "text": "theorem no_chart_rational (c : Child b) {Y : Type} {TY : Topology Y}"
+    },
+    {
+      "path": "LocalStars/Completions/LocalStar/BarycentricLocalObstructions.lean",
+      "line": 447,
+      "text": "theorem no_chart_cover_completion (c : Child b) {Y : Type} {TY : Topology Y}"
+    },
+    {
+      "path": "LocalStars/Completions/LocalStar/BarycentricLocalObstructions.lean",
+      "line": 461,
+      "text": "theorem locallyCompactAt_of_subsingleton {X : Type} (T : Topology X) (hX : ∀ x y : X, x = y)"
+    },
+    {
+      "path": "LocalStars/Completions/LocalStar/BarycentricLocalObstructions.lean",
+      "line": 503,
+      "text": "theorem test_b4_no_chart {Y : Type} {TY : Topology Y} (hY : StronglyLocallyCompact TY)"
+    },
+    {
+      "path": "LocalStars/Completions/LocalStar/BarycentricLocalObstructions.lean",
+      "line": 616,
+      "text": "theorem test_b4_no_chart_anywhere {Y : Type} {TY : Topology Y} (hY : StronglyLocallyCompact TY)"
+    },
+    {
+      "path": "LocalStars/Completions/LocalStar/BarycentricLocalObstructions.lean",
+      "line": 621,
+      "text": "theorem test_b2_no_chart_cover {Y : Type} {TY : Topology Y} (hY : StronglyLocallyCompact TY)"
+    },
+    {
+      "path": "LocalStars/Completions/LocalStar/PrefixUniformCompletion.lean",
+      "line": 184,
+      "text": "theorem fan_of_compact (h : (prefixTopology α).Compact (fun _ => True)) : FanPrinciple α := by"
+    },
+    {
+      "path": "LocalStars/Completions/LocalStar/PrefixUniformCompletion.lean",
+      "line": 319,
+      "text": "theorem compact_b1 : (prefixTopology (Child TreeN.one)).Compact (fun _ => True) :="
+    },
+    {
+      "path": "LocalStars/Completions/LocalStar/PrefixUniformCompletion.lean",
+      "line": 324,
+      "text": "theorem compact_b0 : (prefixTopology (Child TreeN.zero)).Compact (fun _ => True) :="
+    },
+    {
+      "path": "Research/Alternative/BoundaryTopology/PrefixTopology.lean",
+      "line": 28,
+      "text": "structure Topology (X : Type) where"
+    },
+    {
+      "path": "Research/Alternative/BoundaryTopology/PrefixTopology.lean",
+      "line": 39,
+      "text": "def PrefixOpen (U : Ray α → Prop) : Prop := ∀ r, U r → ∃ n : TreeN, ∀ r', Agree n r' r → U r'"
+    },
+    {
+      "path": "Research/Alternative/BoundaryTopology/PrefixTopology.lean",
+      "line": 42,
+      "text": "def prefixTopology (α : Type) : Topology (Ray α) where"
+    },
+    {
+      "path": "Research/Alternative/BoundaryTopology/PrefixTopology.lean",
+      "line": 55,
+      "text": "theorem isOpen_empty : PrefixOpen (fun _ : Ray α => False) := fun _ h => False.elim h"
+    },
+    {
+      "path": "Research/Alternative/BoundaryTopology/PrefixTopology.lean",
+      "line": 58,
+      "text": "theorem cyl_open (w : Word α) : PrefixOpen (Cyl w) := fun _ hr =>"
+    },
+    {
+      "path": "Research/Alternative/BoundaryTopology/PrefixTopology.lean",
+      "line": 62,
+      "text": "theorem cyl_compl_open (w : Word α) : PrefixOpen (fun r => ¬ Cyl w r) := fun _ hr =>"
+    },
+    {
+      "path": "Research/Alternative/BoundaryTopology/PrefixTopology.lean",
+      "line": 129,
+      "text": "def PrefixCoherent (s : TreeN → Ray α) : Prop := ∀ k, Agree k (s k) (s (succ k))"
+    },
+    {
+      "path": "Research/Alternative/BoundaryTopology/RealLineManifold.lean",
+      "line": 41,
+      "text": "theorem lt_open_left (y : TreeR K) : (realTopology K).IsOpen (fun w => w < y) := by"
+    },
+    {
+      "path": "Research/Alternative/BoundaryTopology/RealLineManifold.lean",
+      "line": 55,
+      "text": "theorem lt_open_right (y : TreeR K) : (realTopology K).IsOpen (fun w => y < w) := by"
+    },
+    {
+      "path": "Research/Alternative/BoundaryTopology/RealLineManifold.lean",
+      "line": 81,
+      "text": "def realIdChart (K : Type) [TOField K] : Chart (realTopology K) (realTopology K) where"
+    },
+    {
+      "path": "Research/Alternative/BoundaryTopology/TopologicalObstructions.lean",
+      "line": 81,
+      "text": "theorem no_isolated {U : Ray α → Prop} (hU : PrefixOpen U) {r : Ray α} (hr : U r) :"
+    },
+    {
+      "path": "Research/Alternative/BoundaryTopology/TopologicalObstructions.lean",
+      "line": 88,
+      "text": "theorem not_isolated (r : Ray α) : ¬ (prefixTopology α).IsolatedPoint r := by"
+    },
+    {
+      "path": "Research/Alternative/BoundaryTopology/TopologicalObstructions.lean",
+      "line": 119,
+      "text": "theorem boundary_disconnected : ¬ (prefixTopology α).Connected (fun _ => True) :="
+    },
+    {
+      "path": "Research/Alternative/BoundaryTopology/TopologicalObstructions.lean",
+      "line": 124,
+      "text": "theorem open_not_connected {S : Ray α → Prop} (hS : PrefixOpen S) {r : Ray α} (hr : S r) :"
+    },
+    {
+      "path": "Research/Alternative/BoundaryTopology/TopologicalObstructions.lean",
+      "line": 133,
+      "text": "theorem connected_subsingleton {S : Ray α → Prop} (hc : (prefixTopology α).Connected S)"
+    },
+    {
+      "path": "Research/Alternative/BoundaryTopology/TopologicalObstructions.lean",
+      "line": 162,
+      "text": "theorem cyl_not_compact (w : Word TreeN) : ¬ (prefixTopology TreeN).Compact (Cyl w) := by"
+    },
+    {
+      "path": "Research/Alternative/BoundaryTopology/TopologicalObstructions.lean",
+      "line": 219,
+      "text": "theorem not_locallyCompactAt (r : Ray TreeN) : ¬ (prefixTopology TreeN).LocallyCompactAt r := by"
+    },
+    {
+      "path": "Research/Alternative/BoundaryTopology/ManifoldConditions.lean",
+      "line": 37,
+      "text": "def ContinuousOn (f : X → Y) (U : X → Prop) : Prop :="
+    },
+    {
+      "path": "Research/Alternative/BoundaryTopology/ManifoldConditions.lean",
+      "line": 75,
+      "text": "def HasConnectedPairs (TY : Topology Y) : Prop :="
+    },
+    {
+      "path": "Research/Alternative/BoundaryTopology/ManifoldConditions.lean",
+      "line": 80,
+      "text": "def pointTopology : Topology Unit where"
+    },
+    {
+      "path": "Research/Alternative/BoundaryTopology/ManifoldConditions.lean",
+      "line": 96,
+      "text": "theorem chart_connected_subsingleton [DecidableEq α] (c : Chart (prefixTopology α) TY)"
+    },
+    {
+      "path": "Research/Alternative/BoundaryTopology/ManifoldConditions.lean",
+      "line": 117,
+      "text": "theorem no_zero_dim_chart [DecidableEq α] [TwoLetters α] (c : Chart (prefixTopology α) pointTopology)"
+    },
+    {
+      "path": "Research/Alternative/BoundaryTopology/ManifoldConditions.lean",
+      "line": 127,
+      "text": "def unaryChart : Chart (prefixTopology (Child TreeN.one)) pointTopology where"
+    },
+    {
+      "path": "Research/Alternative/BoundaryTopology/ManifoldConditions.lean",
+      "line": 170,
+      "text": "def realTopology (K : Type) [TOField K] : Topology (TreeR K) where"
+    },
+    {
+      "path": "Research/Alternative/BoundaryTopology/Cylinders.lean",
+      "line": 134,
+      "text": "theorem cyl_prefixAt_of_agree {r r' : Ray α} {n : TreeN} (h : Agree n r' r) :"
+    },
+    {
+      "path": "GlobalOmega/Ends/Rootless_Ends/H1e7cForwardEndEmbedding.lean",
+      "line": 96,
+      "text": "theorem omegaForwardEndIntoCertified_mk (x : OmegaForwardRay TreeN.zero) :"
+    },
+    {
+      "path": "GlobalOmega/Ends/Rootless_Ends/H1e4bPrefixLift.lean",
+      "line": 6,
+      "text": "def omegaPrependLabel (c : TreeN) (r : RayOmega) : RayOmega :="
+    },
+    {
+      "path": "GlobalOmega/Ends/Rootless_Ends/H1e4bPrefixLift.lean",
+      "line": 11,
+      "text": "theorem omegaPrependLabel_shift (c : TreeN) (r : RayOmega) :"
+    },
+    {
+      "path": "GlobalOmega/Ends/Rootless_Ends/H1e7eDirectionalEndInjection.lean",
+      "line": 6,
+      "text": "def omegaCanonicalBackwardEnd : OmegaCertifiedRayEnd TreeN.zero :="
+    },
+    {
+      "path": "GlobalOmega/Ends/Rootless_Ends/H1dForwardEndQuotient.lean",
+      "line": 60,
+      "text": "def omegaForwardEndOf {axis : TreeN} (x : OmegaForwardRay axis) :"
+    },
+    {
+      "path": "PHASE_II/RESEARCH_R247_GLOBAL_ORDER/R247C_PathProjectors.lean",
+      "line": 571,
+      "text": "theorem r247C_Emid_q_independent (o : OmegaNode TreeN.zero) (x : Child (TreeN.succ TreeN.one)) (ρ : R246BinaryWord)"
+    },
+    {
+      "path": "PHASE_II/RESEARCH_R247_GLOBAL_ORDER/R247C_PathProjectors.lean",
+      "line": 594,
+      "text": "theorem r247C_E1_q_independent (o : OmegaNode TreeN.zero) (x : Child (TreeN.succ TreeN.one)) (ρ : R246BinaryWord)"
+    },
+    {
+      "path": "PHASE_II/RESEARCH_R247_GLOBAL_ORDER/R247C_PathProjectors.lean",
+      "line": 608,
+      "text": "theorem r247C_E0_q_independent (o : OmegaNode TreeN.zero) (x : Child (TreeN.succ TreeN.one)) (ρ : R246BinaryWord)"
+    },
+    {
+      "path": "PHASE_II/RESEARCH_R246_ANCESTOR_MATRIX/R246C_AncestorInvariance.lean",
+      "line": 412,
+      "text": "abbrev r246CWitAmp : TreeN → QStar := omegaFiniteSectorAmplitudeExtend TreeN.zero omegaHaarWitnessBinaryAmplitude"
+    },
+    {
+      "path": "PHASE_II/RESEARCH_R246_ANCESTOR_MATRIX/R246_AncestorMatrix.lean",
+      "line": 43,
+      "text": "theorem r246_scan_append (w : Word TreeN) (s : R246BinaryWord) :"
+    },
+    {
+      "path": "PHASE_II/RESEARCH_R246_ANCESTOR_MATRIX/R246_AncestorMatrix.lean",
+      "line": 82,
+      "text": "theorem r246_wordOmega_append (u v : R246BinaryWord) :"
+    },
+    {
+      "path": "PHASE_II/RESEARCH_R246_ANCESTOR_MATRIX/R246_AncestorMatrix.lean",
+      "line": 259,
+      "text": "theorem r246_ancestor_descendant_zero (p t : OmegaNode TreeN.zero) (c : Child (TreeN.succ TreeN.one)) (s : R246BinaryWord) :"
+    },
+    {
+      "path": "PHASE_II/RESEARCH_R73_HILBERT/CANDIDATES/R73_HilbertBridges.lean",
+      "line": 111,
+      "text": "theorem r73_reminimize_strongContinuous (p : OmegaNode TreeN.zero) (a : OmegaHaarAnchorIndex)"
+    },
+    {
+      "path": "PHASE_III/Phase3_0014/DirectedCoupling.lean",
+      "line": 90,
+      "text": "theorem p3n_increment_decreases (i j : TreeN) (h : TreeN.PathLT i j) :"
+    },
+    {
+      "path": "PHASE_III/Phase3_0009/PairMasks.lean",
+      "line": 58,
+      "text": "theorem p3i_mask_coeff (c : P3gStreams) (s : TreeN → Bool) (i : TreeN) :"
+    },
+    {
+      "path": "PHASE_III/Phase3_0009/PairMasks.lean",
+      "line": 121,
+      "text": "theorem p3i_pair_mask_coeff (s : TreeN → Bool) (A : H) (i : TreeN) :"
+    },
+    {
+      "path": "PHASE_III/Phase3_0007/SquareSeries.lean",
+      "line": 113,
+      "text": "theorem p3g_series_limit_coefficient (o : OmegaNode TreeN.zero) (b : TreeN) (x : Child (r248Arity b)) (ρ : R248Word b)"
+    },
+    {
+      "path": "PHASE_III/Phase3_0007/PairedSeries.lean",
+      "line": 164,
+      "text": "theorem p3g_block_limit_coefficient (o : OmegaNode TreeN.zero) (b : TreeN) (x : Child (r248Arity b)) (ρ : R248Word b) (D : P3gBlockData) (i : TreeN) :"
+    },
+    {
+      "path": "PHASE_III/Phase3_0007/ChainCoordinates.lean",
+      "line": 108,
+      "text": "theorem p3g_bessel (o : OmegaNode TreeN.zero) (b : TreeN) (x : Child (r248Arity b)) (ρ : R248Word b)"
+    },
+    {
+      "path": "PHASE_III/Phase3_0010/LimitInSpan.lean",
+      "line": 43,
+      "text": "theorem p3j_limit_increment_coefficient (n : TreeN) : E (e n) L = E (e n) (D n) := by"
+    },
+    {
+      "path": "PHASE_III/Phase3_0010/LimitInSpan.lean",
+      "line": 91,
+      "text": "theorem p3j_limit_in_pair_image : ∃ A : P3hPairSpace o b x ρ, p3hPairRealize o b x ρ A = L :="
+    },
+    {
+      "path": "PHASE_III/Phase3_0022/SignCovariance.lean",
+      "line": 45,
+      "text": "theorem p3v_limit_coeff_nonzero (A : V) (hA : R A = L) (i : TreeN) : c A i ≠ 𝟘 := by"
+    },
+    {
+      "path": "PHASE_III/Phase3_0025/SignGeometry.lean",
+      "line": 98,
+      "text": "def p3yPrefixAgreement (σ τ : TreeN → Bool) (r : TreeN) : Prop :="
+    },
+    {
+      "path": "PHASE_III/Phase3_0025/SignGeometry.lean",
+      "line": 101,
+      "text": "theorem p3y_difference_outside (σ τ : TreeN → Bool) (r : TreeN) (h : p3yPrefixAgreement σ τ r) (i : TreeN) :"
+    },
+    {
+      "path": "PHASE_III/Phase3_0025/SignGeometry.lean",
+      "line": 127,
+      "text": "theorem p3y_prefix_distance_bound (σ τ : TreeN → Bool) (r : TreeN) (h : p3yPrefixAgreement σ τ r) (A : V) :"
+    },
+    {
+      "path": "PHASE_III/Phase3_0025/SignGeometry.lean",
+      "line": 133,
+      "text": "theorem p3y_prefix_agreement_strong (σ : TreeN → TreeN → Bool) (τ : TreeN → Bool)"
+    },
+    {
+      "path": "PHASE_III/Phase3_0034/PrefixObservers.lean",
+      "line": 52,
+      "text": "theorem p3ah_no_injection_of_separates (U : TreeR K → Prop) (hU : (realTopology K).IsOpen U)"
+    },
+    {
+      "path": "PHASE_III/Phase3_0034/PrefixObservers.lean",
+      "line": 68,
+      "text": "theorem p3ah_no_continuous_injection [DecidableEq α] (U : TreeR K → Prop) (hU : (realTopology K).IsOpen U)"
+    },
+    {
+      "path": "PHASE_III/Phase3_0034/PrefixObservers.lean",
+      "line": 74,
+      "text": "theorem p3ah_no_continuous_left_inverse [DecidableEq α] (U : TreeR K → Prop) (hU : (realTopology K).IsOpen U)"
+    },
+    {
+      "path": "PHASE_III/Phase3_0034/PrefixObservers.lean",
+      "line": 82,
+      "text": "theorem p3ah_no_chart_of_separates (c : Topology.Chart (Ray.prefixTopology α) (realTopology K))"
+    },
+    {
+      "path": "PHASE_III/Phase3_0034/SignedTopology.lean",
+      "line": 9,
+      "text": "theorem p3ah_prefix_agreement_iff (σ τ : Ray Bool) (r : TreeN) :"
+    },
+    {
+      "path": "PHASE_III/Phase3_0034/SignedTopology.lean",
+      "line": 95,
+      "text": "def p3ahSignedTopology : Topology (Ray Bool) where"
+    },
+    {
+      "path": "PHASE_III/Phase3_0033/PrefixChart.lean",
+      "line": 14,
+      "text": "theorem p3ag_chart_ball_coordinate (c : Topology.Chart (Ray.prefixTopology α) (realTopology K))"
+    },
+    {
+      "path": "PHASE_III/Phase3_0033/PrefixChart.lean",
+      "line": 35,
+      "text": "theorem p3ag_chart_ball_constant (c : Topology.Chart (Ray.prefixTopology α) (realTopology K))"
+    },
+    {
+      "path": "PHASE_III/Phase3_0033/PrefixChart.lean",
+      "line": 41,
+      "text": "theorem p3ag_no_chart_into_real (c : Topology.Chart (Ray.prefixTopology α) (realTopology K))"
+    },
+    {
+      "path": "PHASE_III/Phase3_0032/OptimalContinuity.lean",
+      "line": 19,
+      "text": "def p3afUnitWitnessContinuous (T : U → V → V) : Prop :="
+    },
+    {
+      "path": "Interfaces/LocalGlobalBridge/ConsolidatedR73/HilbertBridges.lean",
+      "line": 111,
+      "text": "theorem r73_reminimize_strongContinuous (p : OmegaNode TreeN.zero) (a : OmegaHaarAnchorIndex)"
+    },
+    {
+      "path": "Interfaces/LocalGlobalBridge/Rootless_Global/G352UnaryTraceCompletion.lean",
+      "line": 16,
+      "text": "theorem omegaUnarySelectedDescendant_asRay (root : OmegaNode TreeN.zero) (c : TreeN)"
+    },
+    {
+      "path": "Interfaces/LocalGlobalBridge/Rootless_Global/G636HaarBasedMarkingHolonomy.lean",
+      "line": 27,
+      "text": "def r173Holonomy (p v : OmegaNode TreeN.zero) (c : TreeN) (M : r173Marking c)"
+    },
+    {
+      "path": "Interfaces/LocalGlobalBridge/Rootless_Global/G636HaarBasedMarkingHolonomy.lean",
+      "line": 32,
+      "text": "theorem r173Holonomy_id (p v : OmegaNode TreeN.zero) (c : TreeN) (M : r173Marking c) :"
+    },
+    {
+      "path": "Interfaces/LocalGlobalBridge/Rootless_Global/G636HaarBasedMarkingHolonomy.lean",
+      "line": 36,
+      "text": "theorem r173Holonomy_member (p v : OmegaNode TreeN.zero) (c : TreeN) (M : r173Marking c)"
+    },
+    {
+      "path": "Interfaces/LocalGlobalBridge/Rootless_Global/G636HaarBasedMarkingHolonomy.lean",
+      "line": 44,
+      "text": "theorem r173Holonomy_pair (p v : OmegaNode TreeN.zero) (c : TreeN) (M : r173Marking c)"
+    },
+    {
+      "path": "Interfaces/LocalGlobalBridge/Rootless_Global/G636HaarBasedMarkingHolonomy.lean",
+      "line": 53,
+      "text": "theorem r173Holonomy_comp (p v : OmegaNode TreeN.zero) (c : TreeN) (M : r173Marking c)"
+    },
+    {
+      "path": "Interfaces/LocalGlobalBridge/Rootless_Global/G636HaarBasedMarkingHolonomy.lean",
+      "line": 64,
+      "text": "theorem r173Holonomy_inverse (p v : OmegaNode TreeN.zero) (c : TreeN) (M : r173Marking c)"
+    },
+    {
+      "path": "Interfaces/LocalGlobalBridge/Rootless_Global/G636HaarBasedMarkingHolonomy.lean",
+      "line": 76,
+      "text": "theorem r173Holonomy_congr (p v : OmegaNode TreeN.zero) (c : TreeN) (M : r173Marking c)"
+    },
+    {
+      "path": "Interfaces/LocalGlobalBridge/Rootless_Global/G636HaarBasedMarkingHolonomy.lean",
+      "line": 83,
+      "text": "theorem r173MarkedRectangle_holonomy_exists (p v : OmegaNode TreeN.zero) (c : TreeN) (cs es ds fs : List TreeN)"
+    },
+    {
+      "path": "Interfaces/LocalGlobalBridge/Rootless_Global/G0j60SchurChainCompletionIdentification.lean",
+      "line": 67,
+      "text": "theorem omegaChain_trackedLimit_eq_pathIntegral"
+    },
+    {
+      "path": "Interfaces/LocalGlobalBridge/Rootless_Global/G0j60SchurChainCompletionIdentification.lean",
+      "line": 120,
+      "text": "theorem omegaChain_genericLimit_eq_pathIntegral"
+    },
+    {
+      "path": "Interfaces/LocalGlobalBridge/Rootless_Global/G656HaarMarkedHolonomyFrame.lean",
+      "line": 92,
+      "text": "theorem r176Marked_holonomy_rotation (p v : OmegaNode TreeN.zero) (c : TreeN) (M : r173Marking c) :"
+    },
+    {
+      "path": "Interfaces/LocalGlobalBridge/Rootless_Global/G689HaarHolonomyEndpoint.lean",
+      "line": 11,
+      "text": "theorem r181Holonomy_inverse_adjoint (p v : OmegaNode TreeN.zero) (c : TreeN) (M : r173Marking c)"
+    },
+    {
+      "path": "Interfaces/LocalGlobalBridge/Rootless_Global/G689HaarHolonomyEndpoint.lean",
+      "line": 25,
+      "text": "theorem r181Holonomy_not_unique_endpoint (p v : OmegaNode TreeN.zero) (c : TreeN) (M : r173Marking c)"
+    },
+    {
+      "path": "Interfaces/LocalGlobalBridge/Rootless_Global/G187SolverCompletionBridge.lean",
+      "line": 61,
+      "text": "theorem omegaSolvedTerminalTrackedLimit_eq_pathIntegral"
+    },
+    {
+      "path": "Interfaces/LocalGlobalBridge/Rootless_Global/G680HaarBinaryMixtureRadical.lean",
+      "line": 96,
+      "text": "theorem r180Binary_centered_energy (p : OmegaNode TreeN.zero) (P Q : R165Endo p)"
+    },
+    {
+      "path": "Interfaces/LocalGlobalBridge/Rootless_Global/G680HaarBinaryMixtureRadical.lean",
+      "line": 120,
+      "text": "theorem r180Binary_offHalf_radical_zero (p : OmegaNode TreeN.zero) (P Q : R165Endo p)"
+    },
+    {
+      "path": "Interfaces/LocalGlobalBridge/Rootless_Global/G350SectorDtNLimitOperator.lean",
+      "line": 9,
+      "text": "def omegaSectorDtNLimitCoefficient (b : TreeN) : QStar :="
+    },
+    {
+      "path": "Interfaces/LocalGlobalBridge/Rootless_Global/G350SectorDtNLimitOperator.lean",
+      "line": 44,
+      "text": "theorem omegaSectorDtNLimitCoefficient_lower (b : TreeN) :"
+    },
+    {
+      "path": "Interfaces/LocalGlobalBridge/Rootless_Global/G350SectorDtNLimitOperator.lean",
+      "line": 59,
+      "text": "theorem omegaSectorDtNLimitCoefficient_pos (b : TreeN) :"
+    },
+    {
+      "path": "Interfaces/LocalGlobalBridge/Rootless_Global/G643HaarRotationFrameCovariance.lean",
+      "line": 32,
+      "text": "theorem r174Holonomy_positiveFrame_rotation (p v : OmegaNode TreeN.zero) (c : TreeN)"
+    },
+    {
+      "path": "Interfaces/LocalGlobalBridge/Rootless_Global/G638HaarMarkingOrientation.lean",
+      "line": 187,
+      "text": "theorem r173Holonomy_orientation (p v : OmegaNode TreeN.zero) (c : TreeN) (M : r173Marking c)"
+    },
+    {
+      "path": "Interfaces/LocalGlobalBridge/ConsolidatedRun2/B04MarkedHolonomy.lean",
+      "line": 8,
+      "text": "theorem run2B04_every_marking_has_moving_holonomy (p v : OmegaNode TreeN.zero)"
+    },
+    {
+      "path": "Foundation/Completions/TreeAnalysis/CompletionCharacterization.lean",
+      "line": 70,
+      "text": "def RatSeqContinuous (F : TreeR K → TreeR K) : Prop :="
+    },
+    {
+      "path": "Foundation/Completions/TreeAnalysis/CompletionCharacterization.lean",
+      "line": 73,
+      "text": "theorem extendR_ratSeqContinuous (f : K → K) (ω : TreeN → TreeN) (h : UCMod f ω) :"
+    },
+    {
+      "path": "Foundation/Completions/TreeAnalysis/CompletionCharacterization.lean",
+      "line": 82,
+      "text": "theorem eq_of_ratSeqContinuous {F G : TreeR K → TreeR K} (hF : RatSeqContinuous F)"
+    },
+    {
+      "path": "Verification/Tests/LocalStar/Task30Tests.lean",
+      "line": 42,
+      "text": "theorem test_b0_compact : (prefixTopology (Child TreeN.zero)).Compact (fun _ => True) := compact_b0"
+    },
+    {
+      "path": "Verification/Tests/LocalStar/Task30Tests.lean",
+      "line": 44,
+      "text": "theorem test_b1_compact : (prefixTopology (Child TreeN.one)).Compact (fun _ => True) := compact_b1"
+    },
+    {
+      "path": "Verification/Tests/LocalStar/Task30Tests.lean",
+      "line": 150,
+      "text": "theorem test_interval_open : (realTopology QStar).IsOpen (fun y => (𝟘 : TreeRStar) < y ∧ y < 𝟙) :="
+    }
+  ]
+}

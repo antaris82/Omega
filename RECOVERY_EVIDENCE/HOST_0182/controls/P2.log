@@ -1,0 +1,7 @@
+'LocalStar.Rootless.ffEndpointCutSum' depends on axioms: [propext, Quot.sound]
+'LocalStar.Rootless.ffEndpointDisjoint' does not depend on any axioms
+'LocalStar.Rootless.ff_endpoint_sum_reflection' depends on axioms: [propext, Quot.sound]
+'LocalStar.Rootless.ff_endpoint_disjoint_formula' depends on axioms: [propext, Quot.sound]
+'LocalStar.Rootless.ff_endpoint_disjoint_region' depends on axioms: [propext, Quot.sound]
+'LocalStar.Rootless.ff_endpoint_word_difference' depends on axioms: [propext, Quot.sound]
+'LocalStar.Rootless.ff_endpoint_all_words_identify' depends on axioms: [propext, Quot.sound]

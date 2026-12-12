@@ -1,0 +1,6 @@
+PASS sibling crossing Gram, non-anticommutation and unequal sum/difference singular squares: 378
+PASS exact negative real Bargmann products: 210
+Rank-four actual complement commutators: 252 equal singular squares: 0 (finite sample only)
+Example (pair, sum of squared singular values, product, squared difference): ((2, (), (0,)), (3, (1,), (1, 0)), '191/1024', '35/4096', '641/1048576')
+PASS exact ancestor evaluation shell Gram: 360
+PASS rational finite shell bounds: 24

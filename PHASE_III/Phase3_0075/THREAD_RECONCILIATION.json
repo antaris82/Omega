@@ -1,0 +1,19 @@
+{
+  "graph": {
+    "N": 30928,
+    "T": 325877,
+    "V": 688588
+  },
+  "actual_delta": {
+    "N": 24,
+    "T": 441,
+    "V": 803
+  },
+  "order_endpoints": 420,
+  "hilbert_endpoints": 479,
+  "note": "Actual T/V only, no candidate edges.",
+  "open": [
+    "New Lean proofs not locally kernel checked.",
+    "T19 bilateral/global, Rev48 general, N6 literal k=0, B4, Sigma1, SequenceLifting, Fan remain open."
+  ]
+}

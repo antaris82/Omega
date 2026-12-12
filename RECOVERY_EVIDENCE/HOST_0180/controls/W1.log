@@ -1,0 +1,21 @@
+/tmp/p3gf_ctl/W1.lean:42:66: error: Application type mismatch: The argument
+  he
+has type
+  P p (ffPhaseOutput ffRegionalSeparationSite) (W p x) = P p (ffPhaseOutput ffRegionalSeparationSite) y
+but is expected to have type
+  P p (ffPhaseOutput ffRegionalSeparationSite) (W p x) = P p (ffPhaseOutput ffRegionalSeparationSite) (W p y)
+in the application
+  ff_atlas_returning_equal_visible p (W p x) (W p y) he
+/tmp/p3gf_ctl/W1.lean:45:4: error: Type mismatch
+  ff_atlas_returning_equal_visible p x y
+has type
+  P p (ffPhaseOutput ffRegionalSeparationSite) x = P p (ffPhaseOutput ffRegionalSeparationSite) y →
+    P p (ffPhaseOutput ffRegionalSeparationSite) (W p x) = P p (ffPhaseOutput ffRegionalSeparationSite) (W p y)
+but is expected to have type
+  P p (ffPhaseOutput ffRegionalSeparationSite) x = P p (ffPhaseOutput ffRegionalSeparationSite) y →
+    P p (ffPhaseOutput ffRegionalSeparationSite) (W p x) = P p (ffPhaseOutput ffRegionalSeparationSite) y
+'LocalStar.Rootless.ff_atlas_ternary_full_polynomial' depends on axioms: [propext, Quot.sound]
+'LocalStar.Rootless.ff_atlas_ternary_middle_rank_one' depends on axioms: [propext, Quot.sound]
+'LocalStar.Rootless.ff_atlas_returning_equal_visible' depends on axioms: [propext, Quot.sound]
+'LocalStar.Rootless.ff_atlas_returning_equal_visible_iff' depends on axioms: [propext, sorryAx, Quot.sound]
+'LocalStar.Rootless.ff_atlas_two_step_visible_energy' depends on axioms: [propext, Quot.sound]

@@ -1,0 +1,6 @@
+PASS exact nested-tail weighted prefix energies: 16384
+PASS non-dyadic telescoping budget: 6176
+PASS algebraic dark reflection in rational crossing coordinates: 600
+PASS rank-one crossing budget (synthetic exact comparator): 768
+PASS exact weighted channel Gram on finite packets: 128
+LIMIT: no new Lean kernel test; tests validate the rational induced models only.

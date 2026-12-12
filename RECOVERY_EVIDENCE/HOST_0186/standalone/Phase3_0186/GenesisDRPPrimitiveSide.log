@@ -1,0 +1,4 @@
+'LocalStar.Rootless.ff_drp_side_transport_dark' depends on axioms: [propext, Quot.sound]
+'LocalStar.Rootless.ff_drp_side_word_tests' depends on axioms: [propext, Quot.sound]
+'LocalStar.Rootless.ff_drp_register_word_tests' depends on axioms: [propext, Quot.sound]
+'LocalStar.Rootless.ff_drp_balanced_mixed_square_tests' depends on axioms: [propext, Quot.sound]

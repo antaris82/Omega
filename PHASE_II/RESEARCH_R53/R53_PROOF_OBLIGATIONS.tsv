@@ -1,0 +1,9 @@
+id	existing_obligation	target	missing_proof_step	candidate	status
+R53-OB01	B03-1	C10->C5 generated group morphism	Prove actual subgroup data, homomorphism, kernel {1,-1}, surjectivity and splitting from explicit Clifford multiplications	R53-CYCLIC-01	open
+R53-OB02	RUN3-Q3-C	Finite Clifford shell Coxeter signed five-cycle bridge	Kernel-verify toFive/embed/Gram/intertwining and preserve actual domains, not external arbitrary Euclidean vectors	R53-GRAM-01	HOST_KERNEL_CLOSED_FOR_EXACT_MARKED_SCOPE_R53C_OR_R53
+R53-OB03	RUN3-Q3-C	Global marked Haar five-cycle operator	Prove read/write orthogonality, projection-reconstruction, order five, pair preservation and chart conjugation for any FiveEdgeMark	R53-HAAR-02	HOST_KERNEL_CLOSED_FOR_EXACT_MARKED_SCOPE_R53C_OR_R53
+R53-OB04	RUN3-Q3-C	Existence/canonical nature of marked shells	Distinguish existence of any five distinct primitive Ω edges from canonical geometric shell; prove invariance or explicitly remain relative	R53-HAAR-02	open
+R53-OB05	Q1	Scalar completeness assumption	Derive UnrestrictedCompleteness QStar from project primitives or retain as noncanonical explicitly; no independent strength claim	R53-ANALYSIS-01	open
+R53-OB06	Q1	Coherent edge coordinate selection	Derive r53CoherentEdgeLimitAssembly from existing simultaneous name/index data or document its logical strength; do not assume arbitrary choice	R53-ANALYSIS-01	R54_CHOICE_NN_EXPLICIT_CONDITIONAL_PROOF_CANDIDATE
+R53-OB07	Q1	Separate H_p named Haar sequential Hilbert completeness	Do not transfer pinned global completeness to named Haar carrier without proved common representative and energy comparison	R53-ANALYSIS-01	open
+R53-OB08	RUN3-Q3-C	Reflection isometry	Kernel-verify existing self-adjoint and involution lemmas imply pair preservation; not a C5 proof	R53-HAAR-01	HOST_KERNEL_CLOSED_FOR_EXACT_MARKED_SCOPE_R53C_OR_R53

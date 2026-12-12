@@ -1,0 +1,47 @@
+{
+  "hinweis": "REDAKTIONELLER KANDIDAT – KEINE ASTRA FREIGABE. Die Ziele sind Environment-bestätigt, aber noch nicht semantisch freigegeben.",
+  "ausgeschlossene_schichten": [
+    "Verification",
+    "Pending"
+  ],
+  "basisschichten": [
+    "Foundation"
+  ],
+  "kantenschwelle": 50,
+  "hauptfaeden": [
+    {
+      "id": "T05",
+      "name": "Zahlengenesis und rationale Identität",
+      "ziele": [
+        "LocalStar.RatNF.canonicalFracProduct_represents",
+        "LocalStar.SymSep.swap01_no_equivariant_section",
+        "Ray.r200Encode_same_iff_positive",
+        "LocalStar.RatNF.canonicalFracSum_represents"
+      ]
+    }
+  ],
+  "komplex": "K-GENESIS",
+  "nebenfaeden_als_kontext": [
+    {
+      "id": "T01",
+      "rolle": "neben"
+    },
+    {
+      "id": "T02",
+      "rolle": "neben"
+    },
+    {
+      "id": "T06",
+      "rolle": "neben"
+    },
+    {
+      "id": "T44",
+      "rolle": "neben"
+    },
+    {
+      "id": "T60",
+      "rolle": "neben"
+    }
+  ],
+  "binderexport": "binders.tsv"
+}

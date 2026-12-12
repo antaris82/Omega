@@ -1,0 +1,32 @@
+{
+  "old_hash": "23c66aa2445466d8543432a12b8d0278a7ba10a519009e30e990bae3e5900a41",
+  "new_hash": "23a04a4fcf5a009587fb07e27b920e0fb7939979ab1aecd740c8fa9cfef4da26",
+  "nodes": {
+    "N": 32180,
+    "T": 344732,
+    "V": 729714
+  },
+  "scope_modules": 2,
+  "new_nodes": 34,
+  "new_premise_records": 22,
+  "replaced_existing_nodes": 0,
+  "changed_existing_nodes": 0,
+  "premise_classes": 1034,
+  "new_unreviewed_classes": [
+    "LocalStar.Rootless.P3ContSwapTrace"
+  ],
+  "host_run": "3.0118",
+  "source_phase": "3.0117",
+  "delivery": "3.0119",
+  "host_export_sha256": "000f7f4654b73a3a6827aab2944efbe90db6093522148df78fba1bf3d58d9ec1",
+  "host_log_sha256": "26f74ab45b66dff793c1a475bdaa748e42e167470b608fa0be98b4d9c0f9a12a",
+  "host_export_path": "PHASE_III/Phase3_0119/HOST_EVIDENCE/graph.tsv",
+  "host_log_path": "PHASE_III/Phase3_0119/HOST_EVIDENCE/Phase3_0118_HOSTLOGS.zip",
+  "public_premise_records": 22,
+  "private_or_generated_premise_records": 0,
+  "actual_delta": {
+    "N": 34,
+    "T": 413,
+    "V": 659
+  }
+}

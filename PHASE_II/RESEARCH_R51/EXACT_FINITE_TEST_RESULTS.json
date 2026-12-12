@@ -1,0 +1,30 @@
+{
+  "status": "PASS exact test only, no Lean kernel",
+  "cyclic_cover": {
+    "carrier": "C10 -> C5",
+    "kernel": [
+      0,
+      5
+    ],
+    "section": "s(j)=6*j mod 10",
+    "hom_pairs_checked": 100
+  },
+  "half_phase": {
+    "scalar": "sqrt(5)/5",
+    "phase": "(2s,s)",
+    "square": "(3/5,4/5)",
+    "norm": 1
+  },
+  "coxeter_finite_model": {
+    "model": "Q^5",
+    "shell_embedding": "(sum(a),a1,a2,a3,a4)",
+    "action": "D C D",
+    "order": 5,
+    "tested": "basis pair Gram, all five standard basis orbits"
+  },
+  "implicit_two_rates": {
+    "lambda_1_forces_u": 3,
+    "lambda_2_forces_u": 4
+  },
+  "scope": "These tests do not establish a global operator on H_p, group isomorphism to generated Clifford subgroup, or constructive choice/full completeness."
+}

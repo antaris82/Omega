@@ -1,0 +1,59 @@
+{
+  "hinweis": "REDAKTIONELLER KANDIDAT – KEINE ASTRA FREIGABE. Die Ziele sind Environment-bestätigt, aber noch nicht semantisch freigegeben.",
+  "ausgeschlossene_schichten": [
+    "Verification",
+    "Pending"
+  ],
+  "basisschichten": [
+    "Foundation"
+  ],
+  "kantenschwelle": 50,
+  "hauptfaeden": [
+    {
+      "id": "T39",
+      "name": "Globale lokale Lie-/Clifford-Brücken",
+      "ziele": [
+        "LocalStar.Rootless.omegaHaarProjectorDifference_square_nonneg",
+        "LocalStar.Rootless.omegaHaarLocalPlaneMap_intertwines",
+        "LocalStar.Rootless.r161OmegaShell_clifford_square",
+        "LocalStar.Rootless.r161OmegaShell_clifford_polar"
+      ]
+    },
+    {
+      "id": "T40",
+      "name": "Schalentransport und Holonomie",
+      "ziele": [
+        "LocalStar.Rootless.r181MarkedRectangle_endpointObstruction",
+        "LocalStar.Rootless.r168BinaryTernaryBinary_intertwines",
+        "LocalStar.Rootless.r168Marked_conformalGain_iff",
+        "LocalStar.Rootless.r168BinaryTernaryBinary_inverse_coordinates"
+      ]
+    },
+    {
+      "id": "T41",
+      "name": "Ambientholonomie und Lie-Gruppenabschlüsse",
+      "ziele": [
+        "LocalStar.Rootless.r174MarkedAdjacent_ambient_noncommute",
+        "LocalStar.Rootless.r171IntersectionIsometry_iff",
+        "LocalStar.Rootless.omegaHaarCompletion_commutator_nonzero_of_edge",
+        "LocalStar.Rootless.omegaHaarCompletion_reminimize_disjoint_zero"
+      ]
+    }
+  ],
+  "komplex": "K-HOL",
+  "nebenfaeden_als_kontext": [
+    {
+      "id": "T16",
+      "rolle": "neben"
+    },
+    {
+      "id": "T34",
+      "rolle": "neben"
+    },
+    {
+      "id": "T42",
+      "rolle": "neben"
+    }
+  ],
+  "binderexport": "binders.tsv"
+}

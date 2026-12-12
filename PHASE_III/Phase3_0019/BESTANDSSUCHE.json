@@ -1,0 +1,3123 @@
+{
+  "kind": "LEXICAL_SOURCE_AND_REGISTERED_TYPE_SEARCH_NOT_KERNEL_CHECK",
+  "registry_sha256": "4fac132c28bc1a8b6cb5f5e13f7fefb746023b2acf02f7a88a6f362ce0b22e61",
+  "modules_scanned": 1725,
+  "terms": {
+    "p3cTailQ|p3fIncrementQ|p3qGap|p3q_layer_point_lower|p3p_transfer_column_bound|p3p_directed_unique|limit_of_approx|ApproxData|RCauchyMod|SequenceLifting|omegaConverges_le_of|sumRL.*(subset|ofQ|mul_left)|p3q_score_layers|p3r_odd_bound|p3q_J_partner": 168
+  },
+  "hits": [
+    {
+      "module": "Foundation.RealListSums",
+      "source": "Foundation/Shared/Foundation/RealListSums.lean",
+      "line": 26,
+      "name": "sumRL_ofQ",
+      "kind": "theorem",
+      "scope": "D",
+      "module_status": "kernelgeprueft",
+      "sha256": "36e7d9cbe6fb0968ebe24c80357c7ad7975a8a4b4c97e278b839c9b32cc25820",
+      "registered_names": [
+        "LocalStar.SComplex.sumRL_ofQ"
+      ],
+      "registered_types": [
+        "∀ {α : Type} (f : α → QStar) (l : List α),   (LocalStar.SComplex.sumRL l fun x => TreeR.ofQ (f x)) = TreeR.ofQ (LocalStar.sumL l f)"
+      ],
+      "matched_terms": [
+        "p3cTailQ|p3fIncrementQ|p3qGap|p3q_layer_point_lower|p3p_transfer_column_bound|p3p_directed_unique|limit_of_approx|ApproxData|RCauchyMod|SequenceLifting|omegaConverges_le_of|sumRL.*(subset|ofQ|mul_left)|p3q_score_layers|p3r_odd_bound|p3q_J_partner"
+      ]
+    },
+    {
+      "module": "Foundation.RealListSums",
+      "source": "Foundation/Shared/Foundation/RealListSums.lean",
+      "line": 55,
+      "name": "sumRL_mul_left",
+      "kind": "theorem",
+      "scope": "D",
+      "module_status": "kernelgeprueft",
+      "sha256": "36e7d9cbe6fb0968ebe24c80357c7ad7975a8a4b4c97e278b839c9b32cc25820",
+      "registered_names": [
+        "LocalStar.SComplex.sumRL_mul_left"
+      ],
+      "registered_types": [
+        "∀ {α : Type} (c : TreeR QStar) (f : α → TreeR QStar) (l : List α),   (LocalStar.SComplex.sumRL l fun x => c * f x) = c * LocalStar.SComplex.sumRL l f"
+      ],
+      "matched_terms": [
+        "p3cTailQ|p3fIncrementQ|p3qGap|p3q_layer_point_lower|p3p_transfer_column_bound|p3p_directed_unique|limit_of_approx|ApproxData|RCauchyMod|SequenceLifting|omegaConverges_le_of|sumRL.*(subset|ofQ|mul_left)|p3q_score_layers|p3r_odd_bound|p3q_J_partner"
+      ]
+    },
+    {
+      "module": "Foundation.RealListSums",
+      "source": "Foundation/Shared/Foundation/RealListSums.lean",
+      "line": 108,
+      "name": "sumRL_pt",
+      "kind": "theorem",
+      "scope": "D",
+      "module_status": "kernelgeprueft",
+      "sha256": "36e7d9cbe6fb0968ebe24c80357c7ad7975a8a4b4c97e278b839c9b32cc25820",
+      "registered_names": [
+        "LocalStar.SComplex.sumRL_pt"
+      ],
+      "registered_types": [
+        "∀ {α : Type} [inst : DecidableEq α] {l : List α},   ListOps.NodupL l →     ∀ (a : α) (g : α → TreeR QStar),       (LocalStar.SComplex.sumRL l fun x => TreeR.ofQ (LocalStar.pt a x) * g x) =         TreeR.ofQ (LocalStar.ind (LocalStar.memB a l)) * g a"
+      ],
+      "matched_terms": [
+        "p3cTailQ|p3fIncrementQ|p3qGap|p3q_layer_point_lower|p3p_transfer_column_bound|p3p_directed_unique|limit_of_approx|ApproxData|RCauchyMod|SequenceLifting|omegaConverges_le_of|sumRL.*(subset|ofQ|mul_left)|p3q_score_layers|p3r_odd_bound|p3q_J_partner"
+      ]
+    },
+    {
+      "module": "Foundation.RealListSums",
+      "source": "Foundation/Shared/Foundation/RealListSums.lean",
+      "line": 128,
+      "name": "sumRL_pt_mem",
+      "kind": "theorem",
+      "scope": "D",
+      "module_status": "kernelgeprueft",
+      "sha256": "36e7d9cbe6fb0968ebe24c80357c7ad7975a8a4b4c97e278b839c9b32cc25820",
+      "registered_names": [
+        "LocalStar.SComplex.sumRL_pt_mem"
+      ],
+      "registered_types": [
+        "∀ {α : Type} [inst : DecidableEq α] {l : List α},   ListOps.NodupL l →     ∀ {a : α},       ListOps.InL a l →         ∀ (g : α → TreeR QStar), (LocalStar.SComplex.sumRL l fun x => TreeR.ofQ (LocalStar.pt a x) * g x) = g a"
+      ],
+      "matched_terms": [
+        "p3cTailQ|p3fIncrementQ|p3qGap|p3q_layer_point_lower|p3p_transfer_column_bound|p3p_directed_unique|limit_of_approx|ApproxData|RCauchyMod|SequenceLifting|omegaConverges_le_of|sumRL.*(subset|ofQ|mul_left)|p3q_score_layers|p3r_odd_bound|p3q_J_partner"
+      ]
+    },
+    {
+      "module": "Foundation.RealListSums",
+      "source": "Foundation/Shared/Foundation/RealListSums.lean",
+      "line": 170,
+      "name": "sumRL_le_of_subset",
+      "kind": "theorem",
+      "scope": "D",
+      "module_status": "kernelgeprueft",
+      "sha256": "36e7d9cbe6fb0968ebe24c80357c7ad7975a8a4b4c97e278b839c9b32cc25820",
+      "registered_names": [
+        "LocalStar.SComplex.sumRL_le_of_subset"
+      ],
+      "registered_types": [
+        "∀ {α : Type} [DecidableEq α] {l m : List α},   ListOps.NodupL l →     ListOps.NodupL m →       (∀ (x : α), ListOps.InL x l → ListOps.InL x m) →         ∀ {f : α → TreeR QStar},           (∀ (x : α), ListOps.InL x m → 𝟘 ≤ f x) → LocalStar.SComplex.sumRL l f ≤ LocalStar.SComplex.sumRL m f"
+      ],
+      "matched_terms": [
+        "p3cTailQ|p3fIncrementQ|p3qGap|p3q_layer_point_lower|p3p_transfer_column_bound|p3p_directed_unique|limit_of_approx|ApproxData|RCauchyMod|SequenceLifting|omegaConverges_le_of|sumRL.*(subset|ofQ|mul_left)|p3q_score_layers|p3r_odd_bound|p3q_J_partner"
+      ]
+    },
+    {
+      "module": "LocalStar.BarycentricFlowCauchy",
+      "source": "LocalStars/Completions/LocalStar/BarycentricFlowCauchy.lean",
+      "line": 1556,
+      "name": "realFlowRep_of_lifting",
+      "kind": "theorem",
+      "scope": "D",
+      "module_status": "kernelgeprueft",
+      "sha256": "4cc354cf98cdbb88e0b98488b5787ddf766932be4ddd10e01c95347c47cff7c3",
+      "registered_names": [
+        "LocalStar.SComplex.realFlowRep_of_lifting"
+      ],
+      "registered_types": [
+        "∀ {b : TreeN},   TreeR.SequenceLifting QStar → ∀ (F : LocalStar.SComplex.RealFlow b), Nonempty (LocalStar.SComplex.RealFlowRep F)"
+      ],
+      "matched_terms": [
+        "p3cTailQ|p3fIncrementQ|p3qGap|p3q_layer_point_lower|p3p_transfer_column_bound|p3p_directed_unique|limit_of_approx|ApproxData|RCauchyMod|SequenceLifting|omegaConverges_le_of|sumRL.*(subset|ofQ|mul_left)|p3q_score_layers|p3r_odd_bound|p3q_J_partner"
+      ]
+    },
+    {
+      "module": "LocalStar.BarycentricFlowCauchy",
+      "source": "LocalStars/Completions/LocalStar/BarycentricFlowCauchy.lean",
+      "line": 1563,
+      "name": "realFlow_surj_of_lifting_choiceNN",
+      "kind": "theorem",
+      "scope": "D",
+      "module_status": "kernelgeprueft",
+      "sha256": "4cc354cf98cdbb88e0b98488b5787ddf766932be4ddd10e01c95347c47cff7c3",
+      "registered_names": [
+        "LocalStar.SComplex.realFlow_surj_of_lifting_choiceNN"
+      ],
+      "registered_types": [
+        "∀ {b : TreeN},   TreeR.SequenceLifting QStar →     TreeR.ChoiceNN →       ∀ (F : LocalStar.SComplex.RealFlow b),         LocalStar.SComplex.RealTailCond F.fn → ∃ x, ∀ (e : Word (Child b)), LocalStar.SComplex.coordC x e = F.fn e"
+      ],
+      "matched_terms": [
+        "p3cTailQ|p3fIncrementQ|p3qGap|p3q_layer_point_lower|p3p_transfer_column_bound|p3p_directed_unique|limit_of_approx|ApproxData|RCauchyMod|SequenceLifting|omegaConverges_le_of|sumRL.*(subset|ofQ|mul_left)|p3q_score_layers|p3r_odd_bound|p3q_J_partner"
+      ]
+    },
+    {
+      "module": "LocalStar.BarycentricFlowCauchy",
+      "source": "LocalStars/Completions/LocalStar/BarycentricFlowCauchy.lean",
+      "line": 2298,
+      "name": "TrackedApproxData",
+      "kind": "structure",
+      "scope": "D",
+      "module_status": "kernelgeprueft",
+      "sha256": "4cc354cf98cdbb88e0b98488b5787ddf766932be4ddd10e01c95347c47cff7c3",
+      "registered_names": [],
+      "registered_types": [],
+      "matched_terms": [
+        "p3cTailQ|p3fIncrementQ|p3qGap|p3q_layer_point_lower|p3p_transfer_column_bound|p3p_directed_unique|limit_of_approx|ApproxData|RCauchyMod|SequenceLifting|omegaConverges_le_of|sumRL.*(subset|ofQ|mul_left)|p3q_score_layers|p3r_odd_bound|p3q_J_partner"
+      ]
+    },
+    {
+      "module": "LocalStar.BarycentricFlowCauchy",
+      "source": "LocalStars/Completions/LocalStar/BarycentricFlowCauchy.lean",
+      "line": 2304,
+      "name": "TrackedApproxData.point",
+      "kind": "def",
+      "scope": "D",
+      "module_status": "kernelgeprueft",
+      "sha256": "4cc354cf98cdbb88e0b98488b5787ddf766932be4ddd10e01c95347c47cff7c3",
+      "registered_names": [],
+      "registered_types": [],
+      "matched_terms": [
+        "p3cTailQ|p3fIncrementQ|p3qGap|p3q_layer_point_lower|p3p_transfer_column_bound|p3p_directed_unique|limit_of_approx|ApproxData|RCauchyMod|SequenceLifting|omegaConverges_le_of|sumRL.*(subset|ofQ|mul_left)|p3q_score_layers|p3r_odd_bound|p3q_J_partner"
+      ]
+    },
+    {
+      "module": "LocalStar.BarycentricFlowCauchy",
+      "source": "LocalStars/Completions/LocalStar/BarycentricFlowCauchy.lean",
+      "line": 2307,
+      "name": "TrackedApproxData.coordC_point",
+      "kind": "theorem",
+      "scope": "D",
+      "module_status": "kernelgeprueft",
+      "sha256": "4cc354cf98cdbb88e0b98488b5787ddf766932be4ddd10e01c95347c47cff7c3",
+      "registered_names": [
+        "LocalStar.SComplex.TrackedApproxData.coordC_point"
+      ],
+      "registered_types": [
+        "∀ {b : TreeN} (T : LocalStar.SComplex.TrackedApproxData b) (e : Word (Child b)),   LocalStar.SComplex.coordC T.point e = T.coords e"
+      ],
+      "matched_terms": [
+        "p3cTailQ|p3fIncrementQ|p3qGap|p3q_layer_point_lower|p3p_transfer_column_bound|p3p_directed_unique|limit_of_approx|ApproxData|RCauchyMod|SequenceLifting|omegaConverges_le_of|sumRL.*(subset|ofQ|mul_left)|p3q_score_layers|p3r_odd_bound|p3q_J_partner"
+      ]
+    },
+    {
+      "module": "LocalStar.BarycentricFlowCauchy",
+      "source": "LocalStars/Completions/LocalStar/BarycentricFlowCauchy.lean",
+      "line": 2320,
+      "name": "TrackedApproxData.point_congr",
+      "kind": "theorem",
+      "scope": "D",
+      "module_status": "kernelgeprueft",
+      "sha256": "4cc354cf98cdbb88e0b98488b5787ddf766932be4ddd10e01c95347c47cff7c3",
+      "registered_names": [
+        "LocalStar.SComplex.TrackedApproxData.point_congr"
+      ],
+      "registered_types": [
+        "∀ {b : TreeN} {T U : LocalStar.SComplex.TrackedApproxData b},   LocalStar.SComplex.TrackedApproxEqv T U → T.point = U.point"
+      ],
+      "matched_terms": [
+        "p3cTailQ|p3fIncrementQ|p3qGap|p3q_layer_point_lower|p3p_transfer_column_bound|p3p_directed_unique|limit_of_approx|ApproxData|RCauchyMod|SequenceLifting|omegaConverges_le_of|sumRL.*(subset|ofQ|mul_left)|p3q_score_layers|p3r_odd_bound|p3q_J_partner"
+      ]
+    },
+    {
+      "module": "LocalStar.BarycentricFlowCauchy",
+      "source": "LocalStars/Completions/LocalStar/BarycentricFlowCauchy.lean",
+      "line": 2329,
+      "name": "TrackedApproxQ.toPoint_mk",
+      "kind": "theorem",
+      "scope": "D",
+      "module_status": "kernelgeprueft",
+      "sha256": "4cc354cf98cdbb88e0b98488b5787ddf766932be4ddd10e01c95347c47cff7c3",
+      "registered_names": [
+        "LocalStar.SComplex.TrackedApproxQ.toPoint_mk"
+      ],
+      "registered_types": [
+        "∀ {b : TreeN} (T : LocalStar.SComplex.TrackedApproxData b),   (LocalStar.SComplex.TrackedApproxQ.mk T).toPoint = LocalStar.SComplex.reconstructTracked T.coords T.approx ⋯"
+      ],
+      "matched_terms": [
+        "p3cTailQ|p3fIncrementQ|p3qGap|p3q_layer_point_lower|p3p_transfer_column_bound|p3p_directed_unique|limit_of_approx|ApproxData|RCauchyMod|SequenceLifting|omegaConverges_le_of|sumRL.*(subset|ofQ|mul_left)|p3q_score_layers|p3r_odd_bound|p3q_J_partner"
+      ]
+    },
+    {
+      "module": "LocalStar.BarycentricFlowCauchy",
+      "source": "LocalStars/Completions/LocalStar/BarycentricFlowCauchy.lean",
+      "line": 2333,
+      "name": "TrackedApproxQ.coordC_toPoint_mk",
+      "kind": "theorem",
+      "scope": "D",
+      "module_status": "kernelgeprueft",
+      "sha256": "4cc354cf98cdbb88e0b98488b5787ddf766932be4ddd10e01c95347c47cff7c3",
+      "registered_names": [
+        "LocalStar.SComplex.TrackedApproxQ.coordC_toPoint_mk"
+      ],
+      "registered_types": [
+        "∀ {b : TreeN} (T : LocalStar.SComplex.TrackedApproxData b) (e : Word (Child b)),   LocalStar.SComplex.coordC (LocalStar.SComplex.TrackedApproxQ.mk T).toPoint e = T.coords e"
+      ],
+      "matched_terms": [
+        "p3cTailQ|p3fIncrementQ|p3qGap|p3q_layer_point_lower|p3p_transfer_column_bound|p3p_directed_unique|limit_of_approx|ApproxData|RCauchyMod|SequenceLifting|omegaConverges_le_of|sumRL.*(subset|ofQ|mul_left)|p3q_score_layers|p3r_odd_bound|p3q_J_partner"
+      ]
+    },
+    {
+      "module": "LocalStar.BarycentricFlowCauchy",
+      "source": "LocalStars/Completions/LocalStar/BarycentricFlowCauchy.lean",
+      "line": 2361,
+      "name": "TrackedApproxData.ofRep",
+      "kind": "def",
+      "scope": "D",
+      "module_status": "kernelgeprueft",
+      "sha256": "4cc354cf98cdbb88e0b98488b5787ddf766932be4ddd10e01c95347c47cff7c3",
+      "registered_names": [],
+      "registered_types": [],
+      "matched_terms": [
+        "p3cTailQ|p3fIncrementQ|p3qGap|p3q_layer_point_lower|p3p_transfer_column_bound|p3p_directed_unique|limit_of_approx|ApproxData|RCauchyMod|SequenceLifting|omegaConverges_le_of|sumRL.*(subset|ofQ|mul_left)|p3q_score_layers|p3r_odd_bound|p3q_J_partner"
+      ]
+    },
+    {
+      "module": "LocalStar.BarycentricFlowCauchy",
+      "source": "LocalStars/Completions/LocalStar/BarycentricFlowCauchy.lean",
+      "line": 2400,
+      "name": "trackedApproxQDist_flowL1_iff",
+      "kind": "theorem",
+      "scope": "D",
+      "module_status": "kernelgeprueft",
+      "sha256": "4cc354cf98cdbb88e0b98488b5787ddf766932be4ddd10e01c95347c47cff7c3",
+      "registered_names": [
+        "LocalStar.SComplex.trackedApproxQDist_flowL1_iff"
+      ],
+      "registered_types": [
+        "∀ {b : TreeN} (T U : LocalStar.SComplex.TrackedApproxData b) (r : TreeR QStar),   LocalStar.SComplex.FlowL1Distance T.coords U.coords r ↔     r =       LocalStar.SComplex.trackedApproxQDist (LocalStar.SComplex.TrackedApproxQ.mk T)         (LocalStar.SComplex.TrackedApproxQ.mk U)"
+      ],
+      "matched_terms": [
+        "p3cTailQ|p3fIncrementQ|p3qGap|p3q_layer_point_lower|p3p_transfer_column_bound|p3p_directed_unique|limit_of_approx|ApproxData|RCauchyMod|SequenceLifting|omegaConverges_le_of|sumRL.*(subset|ofQ|mul_left)|p3q_score_layers|p3r_odd_bound|p3q_J_partner"
+      ]
+    },
+    {
+      "module": "LocalStar.BarycentricFlowCauchy",
+      "source": "LocalStars/Completions/LocalStar/BarycentricFlowCauchy.lean",
+      "line": 2406,
+      "name": "trackedApproxQDist_flowL1",
+      "kind": "theorem",
+      "scope": "D",
+      "module_status": "kernelgeprueft",
+      "sha256": "4cc354cf98cdbb88e0b98488b5787ddf766932be4ddd10e01c95347c47cff7c3",
+      "registered_names": [
+        "LocalStar.SComplex.trackedApproxQDist_flowL1"
+      ],
+      "registered_types": [
+        "∀ {b : TreeN} (T U : LocalStar.SComplex.TrackedApproxData b),   LocalStar.SComplex.FlowL1Distance T.coords U.coords     (LocalStar.SComplex.trackedApproxQDist (LocalStar.SComplex.TrackedApproxQ.mk T)       (LocalStar.SComplex.TrackedApproxQ.mk U))"
+      ],
+      "matched_terms": [
+        "p3cTailQ|p3fIncrementQ|p3qGap|p3q_layer_point_lower|p3p_transfer_column_bound|p3p_directed_unique|limit_of_approx|ApproxData|RCauchyMod|SequenceLifting|omegaConverges_le_of|sumRL.*(subset|ofQ|mul_left)|p3q_score_layers|p3r_odd_bound|p3q_J_partner"
+      ]
+    },
+    {
+      "module": "LocalStar.BarycentricFlowCauchy",
+      "source": "LocalStars/Completions/LocalStar/BarycentricFlowCauchy.lean",
+      "line": 2445,
+      "name": "TrackedSummableFlow.toApproxData",
+      "kind": "def",
+      "scope": "D",
+      "module_status": "kernelgeprueft",
+      "sha256": "4cc354cf98cdbb88e0b98488b5787ddf766932be4ddd10e01c95347c47cff7c3",
+      "registered_names": [],
+      "registered_types": [],
+      "matched_terms": [
+        "p3cTailQ|p3fIncrementQ|p3qGap|p3q_layer_point_lower|p3p_transfer_column_bound|p3p_directed_unique|limit_of_approx|ApproxData|RCauchyMod|SequenceLifting|omegaConverges_le_of|sumRL.*(subset|ofQ|mul_left)|p3q_score_layers|p3r_odd_bound|p3q_J_partner"
+      ]
+    },
+    {
+      "module": "LocalStar.BarycentricFlowCauchy",
+      "source": "LocalStars/Completions/LocalStar/BarycentricFlowCauchy.lean",
+      "line": 2513,
+      "name": "trackedFlowData_of_lifting_choiceNN",
+      "kind": "theorem",
+      "scope": "D",
+      "module_status": "kernelgeprueft",
+      "sha256": "4cc354cf98cdbb88e0b98488b5787ddf766932be4ddd10e01c95347c47cff7c3",
+      "registered_names": [
+        "LocalStar.SComplex.trackedFlowData_of_lifting_choiceNN"
+      ],
+      "registered_types": [
+        "∀ {b : TreeN}, TreeR.SequenceLifting QStar → TreeR.ChoiceNN → LocalStar.SComplex.TrackedFlowData b"
+      ],
+      "matched_terms": [
+        "p3cTailQ|p3fIncrementQ|p3qGap|p3q_layer_point_lower|p3p_transfer_column_bound|p3p_directed_unique|limit_of_approx|ApproxData|RCauchyMod|SequenceLifting|omegaConverges_le_of|sumRL.*(subset|ofQ|mul_left)|p3q_score_layers|p3r_odd_bound|p3q_J_partner"
+      ]
+    },
+    {
+      "module": "LocalStar.BarycentricFlowCauchy",
+      "source": "LocalStars/Completions/LocalStar/BarycentricFlowCauchy.lean",
+      "line": 2637,
+      "name": "test_trackedFlowData_arities",
+      "kind": "theorem",
+      "scope": "D",
+      "module_status": "kernelgeprueft",
+      "sha256": "4cc354cf98cdbb88e0b98488b5787ddf766932be4ddd10e01c95347c47cff7c3",
+      "registered_names": [
+        "LocalStar.SComplex.Task34ATests.test_trackedFlowData_arities"
+      ],
+      "registered_types": [
+        "TreeR.SequenceLifting QStar →   TreeR.ChoiceNN →     LocalStar.SComplex.TrackedFlowData TreeN.one ∧       LocalStar.SComplex.TrackedFlowData TreeN.two ∧         LocalStar.SComplex.TrackedFlowData LocalStar.SComplex.BaryMetricExamples.four"
+      ],
+      "matched_terms": [
+        "p3cTailQ|p3fIncrementQ|p3qGap|p3q_layer_point_lower|p3p_transfer_column_bound|p3p_directed_unique|limit_of_approx|ApproxData|RCauchyMod|SequenceLifting|omegaConverges_le_of|sumRL.*(subset|ofQ|mul_left)|p3q_score_layers|p3r_odd_bound|p3q_J_partner"
+      ]
+    },
+    {
+      "module": "LocalStar.BarycentricRealFlow",
+      "source": "LocalStars/Completions/LocalStar/BarycentricRealFlow.lean",
+      "line": 372,
+      "name": "realTail_weight_mass",
+      "kind": "theorem",
+      "scope": "D",
+      "module_status": "kernelgeprueft",
+      "sha256": "3f370c768ac968fec6ee3a38050ba08978fefb004db8921b8393fc67142f2ad6",
+      "registered_names": [
+        "LocalStar.SComplex.realTail_weight_mass"
+      ],
+      "registered_types": [
+        "∀ {b : TreeN} (F : LocalStar.SComplex.RealFlow b),   LocalStar.SComplex.RealTailCond F.fn →     ∀ (k : TreeN),       ∃ N,         ∀ (n : TreeN),           N.PathLE n →             𝟙 ≤                 LocalStar.SComplex.sumRL (LocalStar.Ground.ballL b n) (LocalStar.SComplex.weightR F.fn) +                   TreeR.ofQ (TOField.eps k) ∧               LocalStar.SComplex.sumRL (LocalStar.Ground.ballL b n) (LocalStar.SComplex.weightR F.fn) ≤ 𝟙"
+      ],
+      "matched_terms": [
+        "p3cTailQ|p3fIncrementQ|p3qGap|p3q_layer_point_lower|p3p_transfer_column_bound|p3p_directed_unique|limit_of_approx|ApproxData|RCauchyMod|SequenceLifting|omegaConverges_le_of|sumRL.*(subset|ofQ|mul_left)|p3q_score_layers|p3r_odd_bound|p3q_J_partner"
+      ]
+    },
+    {
+      "module": "LocalStar.BarycentricRealFlow",
+      "source": "LocalStars/Completions/LocalStar/BarycentricRealFlow.lean",
+      "line": 406,
+      "name": "coefRealize_root_flow",
+      "kind": "theorem",
+      "scope": "D",
+      "module_status": "kernelgeprueft",
+      "sha256": "3f370c768ac968fec6ee3a38050ba08978fefb004db8921b8393fc67142f2ad6",
+      "registered_names": [
+        "LocalStar.SComplex.coefRealize_root_flow"
+      ],
+      "registered_types": [
+        "∀ {b : TreeN} {S : List (Word (Child b))},   ListOps.NodupL S →     ∀ (c : Word (Child b) → TreeR QStar),       LocalStar.SComplex.sumRL S c =         TreeR.ofQ (LocalStar.ind (LocalStar.memB [] S)) * c [] +           LocalStar.SComplex.childR (LocalStar.SComplex.coefRealize S c) []"
+      ],
+      "matched_terms": [
+        "p3cTailQ|p3fIncrementQ|p3qGap|p3q_layer_point_lower|p3p_transfer_column_bound|p3p_directed_unique|limit_of_approx|ApproxData|RCauchyMod|SequenceLifting|omegaConverges_le_of|sumRL.*(subset|ofQ|mul_left)|p3q_score_layers|p3r_odd_bound|p3q_J_partner"
+      ]
+    },
+    {
+      "module": "LocalStar.BarycentricRealFlow",
+      "source": "LocalStars/Completions/LocalStar/BarycentricRealFlow.lean",
+      "line": 576,
+      "name": "sumRL_ecoord_le",
+      "kind": "theorem",
+      "scope": "D",
+      "module_status": "kernelgeprueft",
+      "sha256": "3f370c768ac968fec6ee3a38050ba08978fefb004db8921b8393fc67142f2ad6",
+      "registered_names": [
+        "LocalStar.SComplex.sumRL_ecoord_le"
+      ],
+      "registered_types": [
+        "∀ {b : TreeN} (u : Word (Child b)) {L : List (Word (Child b))},   ListOps.NodupL L →     (LocalStar.SComplex.sumRL L fun e => TreeR.ofQ (LocalStar.FTree.ecoord u e)) ≤ TreeR.ofQ (LocalStar.FTree.depthQ u)"
+      ],
+      "matched_terms": [
+        "p3cTailQ|p3fIncrementQ|p3qGap|p3q_layer_point_lower|p3p_transfer_column_bound|p3p_directed_unique|limit_of_approx|ApproxData|RCauchyMod|SequenceLifting|omegaConverges_le_of|sumRL.*(subset|ofQ|mul_left)|p3q_score_layers|p3r_odd_bound|p3q_J_partner"
+      ]
+    },
+    {
+      "module": "LocalStar.BarycentricRealFlow",
+      "source": "LocalStars/Completions/LocalStar/BarycentricRealFlow.lean",
+      "line": 585,
+      "name": "sumRL_deep_le",
+      "kind": "theorem",
+      "scope": "D",
+      "module_status": "kernelgeprueft",
+      "sha256": "3f370c768ac968fec6ee3a38050ba08978fefb004db8921b8393fc67142f2ad6",
+      "registered_names": [
+        "LocalStar.SComplex.sumRL_deep_le"
+      ],
+      "registered_types": [
+        "∀ {b : TreeN} (F : LocalStar.SComplex.RealFlow b) (N : TreeN) {L : List (Word (Child b))},   ListOps.NodupL L →     (LocalStar.SComplex.sumRL L fun e => TreeR.ofQ (LocalStar.ind (Decidable.decide (N.PathLT e.depth))) * F.fn e) ≤       LocalStar.SComplex.realShell F.fn N (LocalStar.Ground.maxDepth L)"
+      ],
+      "matched_terms": [
+        "p3cTailQ|p3fIncrementQ|p3qGap|p3q_layer_point_lower|p3p_transfer_column_bound|p3p_directed_unique|limit_of_approx|ApproxData|RCauchyMod|SequenceLifting|omegaConverges_le_of|sumRL.*(subset|ofQ|mul_left)|p3q_score_layers|p3r_odd_bound|p3q_J_partner"
+      ]
+    },
+    {
+      "module": "LocalStar.BarycentricRealFlow",
+      "source": "LocalStars/Completions/LocalStar/BarycentricRealFlow.lean",
+      "line": 607,
+      "name": "exists_rat_simplex_approx",
+      "kind": "theorem",
+      "scope": "D",
+      "module_status": "kernelgeprueft",
+      "sha256": "3f370c768ac968fec6ee3a38050ba08978fefb004db8921b8393fc67142f2ad6",
+      "registered_names": [
+        "LocalStar.SComplex.exists_rat_simplex_approx"
+      ],
+      "registered_types": [
+        "∀ {b : TreeN} {S : List (Word (Child b))},   ListOps.NodupL S →     ∀ {a : Word (Child b)},       ListOps.InL a S →         ∀ {c : Word (Child b) → TreeR QStar},           (∀ (v : Word (Child b)), 𝟘 ≤ c v) →             LocalStar.SComplex.sumRL S c = 𝟙 →               ∀ (d : TreeN),                 ∃ q,                   q.coef.supp = S ∧                     (∀ (v : Word (Child b)), ¬ListOps.InL v S → q.coef.fn v = 𝟘) ∧                       (LocalStar.SComplex.sumRL S fun v => LocalStar.SComplex.absR (c v + -TreeR.ofQ (q.coef.fn v))) ≤                         TreeR.ofQ                           (TField.natCast (LocalStar.countL S) * TOField.eps d +                             TField.natCast (LocalStar.countL S) * TOField.eps d)"
+      ],
+      "matched_terms": [
+        "p3cTailQ|p3fIncrementQ|p3qGap|p3q_layer_point_lower|p3p_transfer_column_bound|p3p_directed_unique|limit_of_approx|ApproxData|RCauchyMod|SequenceLifting|omegaConverges_le_of|sumRL.*(subset|ofQ|mul_left)|p3q_score_layers|p3r_odd_bound|p3q_J_partner"
+      ]
+    },
+    {
+      "module": "LocalStar.BarycentricRealFlow",
+      "source": "LocalStars/Completions/LocalStar/BarycentricRealFlow.lean",
+      "line": 666,
+      "name": "approx_pointwise",
+      "kind": "theorem",
+      "scope": "D",
+      "module_status": "kernelgeprueft",
+      "sha256": "3f370c768ac968fec6ee3a38050ba08978fefb004db8921b8393fc67142f2ad6",
+      "registered_names": [
+        "LocalStar.SComplex.approx_pointwise"
+      ],
+      "registered_types": [
+        "∀ {b : TreeN} (F : LocalStar.SComplex.RealFlow b) (N : TreeN) (q : LocalStar.SComplex.BaryPt b),   (∀ (u : Word (Child b)), ¬ListOps.InL u (LocalStar.Ground.ballL b N) → q.coef.fn u = 𝟘) →     ∀ (e : Word (Child b)),       LocalStar.SComplex.absR (F.fn e + -TreeR.ofQ (LocalStar.SComplex.realize q e)) ≤         (LocalStar.SComplex.sumRL (LocalStar.Ground.ballL b N) fun u =>             LocalStar.SComplex.absR (LocalStar.SComplex.truncCoefR F.fn N u + -TreeR.ofQ (q.coef.fn u)) *               TreeR.ofQ (LocalStar.FTree.ecoord u e)) +           TreeR.ofQ (LocalStar.ind (Decidable.decide (N.PathLT e.depth))) * F.fn e"
+      ],
+      "matched_terms": [
+        "p3cTailQ|p3fIncrementQ|p3qGap|p3q_layer_point_lower|p3p_transfer_column_bound|p3p_directed_unique|limit_of_approx|ApproxData|RCauchyMod|SequenceLifting|omegaConverges_le_of|sumRL.*(subset|ofQ|mul_left)|p3q_score_layers|p3r_odd_bound|p3q_J_partner"
+      ]
+    },
+    {
+      "module": "LocalStar.BarycentricRealFlow",
+      "source": "LocalStars/Completions/LocalStar/BarycentricRealFlow.lean",
+      "line": 729,
+      "name": "realFlow_rat_approx",
+      "kind": "theorem",
+      "scope": "D",
+      "module_status": "kernelgeprueft",
+      "sha256": "3f370c768ac968fec6ee3a38050ba08978fefb004db8921b8393fc67142f2ad6",
+      "registered_names": [
+        "LocalStar.SComplex.realFlow_rat_approx"
+      ],
+      "registered_types": [
+        "∀ {b : TreeN} (F : LocalStar.SComplex.RealFlow b) {N k : TreeN},   (∀ (j : TreeN), LocalStar.SComplex.realShell F.fn N j ≤ TreeR.ofQ (TOField.eps k.succ)) →     ∃ q,       ∀ (L : List (Word (Child b))),         ListOps.NodupL L →           (LocalStar.SComplex.sumRL L fun e =>               LocalStar.SComplex.absR (F.fn e + -TreeR.ofQ (LocalStar.SComplex.realize q e))) ≤             TreeR.ofQ (TOField.eps k)"
+      ],
+      "matched_terms": [
+        "p3cTailQ|p3fIncrementQ|p3qGap|p3q_layer_point_lower|p3p_transfer_column_bound|p3p_directed_unique|limit_of_approx|ApproxData|RCauchyMod|SequenceLifting|omegaConverges_le_of|sumRL.*(subset|ofQ|mul_left)|p3q_score_layers|p3r_odd_bound|p3q_J_partner"
+      ]
+    },
+    {
+      "module": "LocalStar.BarycentricRealFlow",
+      "source": "LocalStars/Completions/LocalStar/BarycentricRealFlow.lean",
+      "line": 762,
+      "name": "realFlow_rat_dense",
+      "kind": "theorem",
+      "scope": "D",
+      "module_status": "kernelgeprueft",
+      "sha256": "3f370c768ac968fec6ee3a38050ba08978fefb004db8921b8393fc67142f2ad6",
+      "registered_names": [
+        "LocalStar.SComplex.realFlow_rat_dense"
+      ],
+      "registered_types": [
+        "∀ {b : TreeN} (F : LocalStar.SComplex.RealFlow b),   LocalStar.SComplex.RealTailCond F.fn →     ∀ (k : TreeN),       ∃ q,         ∀ (L : List (Word (Child b))),           ListOps.NodupL L →             (LocalStar.SComplex.sumRL L fun e =>                 LocalStar.SComplex.absR (F.fn e + -TreeR.ofQ (LocalStar.SComplex.realize q e))) ≤               TreeR.ofQ (TOField.eps k)"
+      ],
+      "matched_terms": [
+        "p3cTailQ|p3fIncrementQ|p3qGap|p3q_layer_point_lower|p3p_transfer_column_bound|p3p_directed_unique|limit_of_approx|ApproxData|RCauchyMod|SequenceLifting|omegaConverges_le_of|sumRL.*(subset|ofQ|mul_left)|p3q_score_layers|p3r_odd_bound|p3q_J_partner"
+      ]
+    },
+    {
+      "module": "LocalStar.BarycentricRealFlow",
+      "source": "LocalStars/Completions/LocalStar/BarycentricRealFlow.lean",
+      "line": 858,
+      "name": "lowDeficit_real",
+      "kind": "theorem",
+      "scope": "D",
+      "module_status": "kernelgeprueft",
+      "sha256": "3f370c768ac968fec6ee3a38050ba08978fefb004db8921b8393fc67142f2ad6",
+      "registered_names": [
+        "LocalStar.SComplex.lowDeficit_real"
+      ],
+      "registered_types": [
+        "∀ {b : TreeN} {S : List (Word (Child b))} {c : Word (Child b) → TreeR QStar},   LocalStar.SComplex.sumRL S c = 𝟙 →     ∀ (f : Word (Child b) → QStar),       TreeR.ofQ (LocalStar.SComplex.lowDeficit S f) =         LocalStar.SComplex.sumRL S fun u => c u + -TreeR.ofQ (LocalStar.ind (LocalStar.memB u S) * f u)"
+      ],
+      "matched_terms": [
+        "p3cTailQ|p3fIncrementQ|p3qGap|p3q_layer_point_lower|p3p_transfer_column_bound|p3p_directed_unique|limit_of_approx|ApproxData|RCauchyMod|SequenceLifting|omegaConverges_le_of|sumRL.*(subset|ofQ|mul_left)|p3q_score_layers|p3r_odd_bound|p3q_J_partner"
+      ]
+    },
+    {
+      "module": "LocalStar.BarycentricRealFlow",
+      "source": "LocalStars/Completions/LocalStar/BarycentricRealFlow.lean",
+      "line": 878,
+      "name": "lowDeficit_le",
+      "kind": "theorem",
+      "scope": "D",
+      "module_status": "kernelgeprueft",
+      "sha256": "3f370c768ac968fec6ee3a38050ba08978fefb004db8921b8393fc67142f2ad6",
+      "registered_names": [
+        "LocalStar.SComplex.lowDeficit_le"
+      ],
+      "registered_types": [
+        "∀ {b : TreeN} {S : List (Word (Child b))} {c : Word (Child b) → TreeR QStar},   LocalStar.SComplex.sumRL S c = 𝟙 →     ∀ {f : Word (Child b) → QStar} {d : TreeN},       LocalStar.SComplex.LowerApprox S c f d →         TreeR.ofQ (LocalStar.SComplex.lowDeficit S f) ≤ TreeR.ofQ (TField.natCast (LocalStar.countL S) * TOField.eps d)"
+      ],
+      "matched_terms": [
+        "p3cTailQ|p3fIncrementQ|p3qGap|p3q_layer_point_lower|p3p_transfer_column_bound|p3p_directed_unique|limit_of_approx|ApproxData|RCauchyMod|SequenceLifting|omegaConverges_le_of|sumRL.*(subset|ofQ|mul_left)|p3q_score_layers|p3r_odd_bound|p3q_J_partner"
+      ]
+    },
+    {
+      "module": "LocalStar.BarycentricRealFlow",
+      "source": "LocalStars/Completions/LocalStar/BarycentricRealFlow.lean",
+      "line": 916,
+      "name": "ratSimplexPt_err",
+      "kind": "theorem",
+      "scope": "D",
+      "module_status": "kernelgeprueft",
+      "sha256": "3f370c768ac968fec6ee3a38050ba08978fefb004db8921b8393fc67142f2ad6",
+      "registered_names": [
+        "LocalStar.SComplex.ratSimplexPt_err"
+      ],
+      "registered_types": [
+        "∀ {b : TreeN} {S : List (Word (Child b))} (hS : ListOps.NodupL S) {a : Word (Child b)} (ha : ListOps.InL a S)   {c : Word (Child b) → TreeR QStar},   LocalStar.SComplex.sumRL S c = 𝟙 →     ∀ {f : Word (Child b) → QStar} {d : TreeN},       LocalStar.SComplex.LowerApprox S c f d →         ∀ (hf0 : ∀ (u : Word (Child b)), ListOps.InL u S → 𝟘 ≤ f u) (hD0 : 𝟘 ≤ LocalStar.SComplex.lowDeficit S f),           (LocalStar.SComplex.sumRL S fun v =>               LocalStar.SComplex.absR                 (c v + -TreeR.ofQ ((LocalStar.SComplex.ratSimplexPt hS ha f hf0 hD0).coef.fn v))) ≤             TreeR.ofQ               (TField.natCast (LocalStar.countL S) * TOField.eps d +                 TField.natCast (LocalStar.countL S) * TOField.eps d)"
+      ],
+      "matched_terms": [
+        "p3cTailQ|p3fIncrementQ|p3qGap|p3q_layer_point_lower|p3p_transfer_column_bound|p3p_directed_unique|limit_of_approx|ApproxData|RCauchyMod|SequenceLifting|omegaConverges_le_of|sumRL.*(subset|ofQ|mul_left)|p3q_score_layers|p3r_odd_bound|p3q_J_partner"
+      ]
+    },
+    {
+      "module": "LocalStar.BarycentricRealFlow",
+      "source": "LocalStars/Completions/LocalStar/BarycentricRealFlow.lean",
+      "line": 1068,
+      "name": "repApproxPt_coef_err",
+      "kind": "theorem",
+      "scope": "D",
+      "module_status": "kernelgeprueft",
+      "sha256": "3f370c768ac968fec6ee3a38050ba08978fefb004db8921b8393fc67142f2ad6",
+      "registered_names": [
+        "LocalStar.SComplex.repApproxPt_coef_err"
+      ],
+      "registered_types": [
+        "∀ {b : TreeN} {F : LocalStar.SComplex.RealFlow b} (R : LocalStar.SComplex.RealFlowRep F) (N k : TreeN),   (LocalStar.SComplex.sumRL (LocalStar.Ground.ballL b N) fun v =>       LocalStar.SComplex.absR         (LocalStar.SComplex.truncCoefR F.fn N v + -TreeR.ofQ ((LocalStar.SComplex.repApproxPt R N k).coef.fn v))) ≤     TreeR.ofQ       (TField.natCast (LocalStar.countL (LocalStar.Ground.ballL b N)) *           TOField.eps (LocalStar.SComplex.coefPrec b N k) +         TField.natCast (LocalStar.countL (LocalStar.Ground.ballL b N)) *           TOField.eps (LocalStar.SComplex.coefPrec b N k))"
+      ],
+      "matched_terms": [
+        "p3cTailQ|p3fIncrementQ|p3qGap|p3q_layer_point_lower|p3p_transfer_column_bound|p3p_directed_unique|limit_of_approx|ApproxData|RCauchyMod|SequenceLifting|omegaConverges_le_of|sumRL.*(subset|ofQ|mul_left)|p3q_score_layers|p3r_odd_bound|p3q_J_partner"
+      ]
+    },
+    {
+      "module": "LocalStar.BarycentricRealFlow",
+      "source": "LocalStars/Completions/LocalStar/BarycentricRealFlow.lean",
+      "line": 1077,
+      "name": "repApproxPt_err",
+      "kind": "theorem",
+      "scope": "D",
+      "module_status": "kernelgeprueft",
+      "sha256": "3f370c768ac968fec6ee3a38050ba08978fefb004db8921b8393fc67142f2ad6",
+      "registered_names": [
+        "LocalStar.SComplex.repApproxPt_err"
+      ],
+      "registered_types": [
+        "∀ {b : TreeN} {F : LocalStar.SComplex.RealFlow b} (R : LocalStar.SComplex.RealFlowRep F) {N k : TreeN},   (∀ (j : TreeN), LocalStar.SComplex.realShell F.fn N j ≤ TreeR.ofQ (TOField.eps k.succ)) →     ∀ (L : List (Word (Child b))),       ListOps.NodupL L →         (LocalStar.SComplex.sumRL L fun e =>             LocalStar.SComplex.absR               (F.fn e + -TreeR.ofQ (LocalStar.SComplex.realize (LocalStar.SComplex.repApproxPt R N k) e))) ≤           TreeR.ofQ (TOField.eps k)"
+      ],
+      "matched_terms": [
+        "p3cTailQ|p3fIncrementQ|p3qGap|p3q_layer_point_lower|p3p_transfer_column_bound|p3p_directed_unique|limit_of_approx|ApproxData|RCauchyMod|SequenceLifting|omegaConverges_le_of|sumRL.*(subset|ofQ|mul_left)|p3q_score_layers|p3r_odd_bound|p3q_J_partner"
+      ]
+    },
+    {
+      "module": "LocalStar.BarycentricRealFlow",
+      "source": "LocalStars/Completions/LocalStar/BarycentricRealFlow.lean",
+      "line": 1112,
+      "name": "repApproxSeq_err",
+      "kind": "theorem",
+      "scope": "D",
+      "module_status": "kernelgeprueft",
+      "sha256": "3f370c768ac968fec6ee3a38050ba08978fefb004db8921b8393fc67142f2ad6",
+      "registered_names": [
+        "LocalStar.SComplex.repApproxSeq_err"
+      ],
+      "registered_types": [
+        "∀ {b : TreeN} {F : LocalStar.SComplex.RealFlow b} (R : LocalStar.SComplex.RealFlowRep F) {μ : TreeN → TreeN},   LocalStar.SComplex.RealTailMod F.fn μ →     ∀ (k : TreeN) (L : List (Word (Child b))),       ListOps.NodupL L →         (LocalStar.SComplex.sumRL L fun e =>             LocalStar.SComplex.absR               (F.fn e + -TreeR.ofQ (LocalStar.SComplex.realize (LocalStar.SComplex.repApproxSeq R μ k) e))) ≤           TreeR.ofQ (TOField.eps k)"
+      ],
+      "matched_terms": [
+        "p3cTailQ|p3fIncrementQ|p3qGap|p3q_layer_point_lower|p3p_transfer_column_bound|p3p_directed_unique|limit_of_approx|ApproxData|RCauchyMod|SequenceLifting|omegaConverges_le_of|sumRL.*(subset|ofQ|mul_left)|p3q_score_layers|p3r_odd_bound|p3q_J_partner"
+      ]
+    },
+    {
+      "module": "LocalStar.CompCompleteness",
+      "source": "LocalStars/Core/LocalStar/CompCompleteness.lean",
+      "line": 211,
+      "name": "CompApproxData",
+      "kind": "def",
+      "scope": "D",
+      "module_status": "kernelgeprueft",
+      "sha256": "7521b2257a6864e8e96621252f537cd96248e859a0e1b54ebf90bf5c7bff986d",
+      "registered_names": [],
+      "registered_types": [],
+      "matched_terms": [
+        "p3cTailQ|p3fIncrementQ|p3qGap|p3q_layer_point_lower|p3p_transfer_column_bound|p3p_directed_unique|limit_of_approx|ApproxData|RCauchyMod|SequenceLifting|omegaConverges_le_of|sumRL.*(subset|ofQ|mul_left)|p3q_score_layers|p3r_odd_bound|p3q_J_partner"
+      ]
+    },
+    {
+      "module": "LocalStar.CompCompleteness",
+      "source": "LocalStars/Core/LocalStar/CompCompleteness.lean",
+      "line": 324,
+      "name": "converges_of_approxData",
+      "kind": "theorem",
+      "scope": "D",
+      "module_status": "kernelgeprueft",
+      "sha256": "7521b2257a6864e8e96621252f537cd96248e859a0e1b54ebf90bf5c7bff986d",
+      "registered_names": [
+        "LocalStar.Energy.converges_of_approxData"
+      ],
+      "registered_types": [
+        "∀ {b : TreeN} {Q : LocalStar.Energy.PosForm b} {f : TreeN → LocalStar.Energy.Comp Q} {ν : TreeN → TreeN}   (hc : LocalStar.Energy.CompCauchyMod Q f ν) {u : TreeN → LocalStar.Energy.FinPot b} {M : TreeN → TreeN}   (hu : LocalStar.Energy.CompApproxData f u M),   LocalStar.Energy.CompConvMod f (LocalStar.Energy.apxTower hc hu).limit (LocalStar.Energy.apxOut ν M)"
+      ],
+      "matched_terms": [
+        "p3cTailQ|p3fIncrementQ|p3qGap|p3q_layer_point_lower|p3p_transfer_column_bound|p3p_directed_unique|limit_of_approx|ApproxData|RCauchyMod|SequenceLifting|omegaConverges_le_of|sumRL.*(subset|ofQ|mul_left)|p3q_score_layers|p3r_odd_bound|p3q_J_partner"
+      ]
+    },
+    {
+      "module": "LocalStar.CompCompleteness",
+      "source": "LocalStars/Core/LocalStar/CompCompleteness.lean",
+      "line": 364,
+      "name": "approxData_of_lift",
+      "kind": "theorem",
+      "scope": "D",
+      "module_status": "kernelgeprueft",
+      "sha256": "7521b2257a6864e8e96621252f537cd96248e859a0e1b54ebf90bf5c7bff986d",
+      "registered_names": [
+        "LocalStar.Energy.approxData_of_lift"
+      ],
+      "registered_types": [
+        "∀ {b : TreeN} {Q : LocalStar.Energy.PosForm b} {f : TreeN → LocalStar.Energy.Comp Q}   {r : TreeN → LocalStar.Energy.MC Q},   (∀ (i : TreeN), LocalStar.Energy.cls (r i) = f i) →     LocalStar.Energy.CompApproxData f (fun i => (r i).seq ((r i).mod i)) fun k => k"
+      ],
+      "matched_terms": [
+        "p3cTailQ|p3fIncrementQ|p3qGap|p3q_layer_point_lower|p3p_transfer_column_bound|p3p_directed_unique|limit_of_approx|ApproxData|RCauchyMod|SequenceLifting|omegaConverges_le_of|sumRL.*(subset|ofQ|mul_left)|p3q_score_layers|p3r_odd_bound|p3q_J_partner"
+      ]
+    },
+    {
+      "module": "LocalStar.CompletionLifting",
+      "source": "LocalStars/Completions/LocalStar/CompletionLifting.lean",
+      "line": 124,
+      "name": "lineC_cauchy",
+      "kind": "theorem",
+      "scope": "D",
+      "module_status": "kernelgeprueft",
+      "sha256": "4d50832e3aeab6f80ce7faa4814edd60fc6fe1a22fecf0840307297d44fefa15",
+      "registered_names": [
+        "LocalStar.Energy.lineC_cauchy"
+      ],
+      "registered_types": [
+        "∀ {b : TreeN} {Q : LocalStar.Energy.PosForm b} (v : LocalStar.Energy.FinPot b) {f : TreeN → TreeRStar}   {ν : TreeN → TreeN},   TreeR.RCauchyMod f ν →     LocalStar.Energy.CompCauchyMod Q (fun i => LocalStar.Energy.lineC Q v (f i)) fun k =>       ν (LocalStar.Energy.lineExp Q v + k).succ"
+      ],
+      "matched_terms": [
+        "p3cTailQ|p3fIncrementQ|p3qGap|p3q_layer_point_lower|p3p_transfer_column_bound|p3p_directed_unique|limit_of_approx|ApproxData|RCauchyMod|SequenceLifting|omegaConverges_le_of|sumRL.*(subset|ofQ|mul_left)|p3q_score_layers|p3r_odd_bound|p3q_J_partner"
+      ]
+    },
+    {
+      "module": "LocalStar.L2Codes",
+      "source": "LocalStars/Completions/LocalStar/L2Codes.lean",
+      "line": 216,
+      "name": "l2_complete_of_seqLifting",
+      "kind": "theorem",
+      "scope": "D",
+      "module_status": "kernelgeprueft",
+      "sha256": "f3be3e8bae24b4d14d956117ed3e5c6e21cb1617f39ef61a5a357a01691b320c",
+      "registered_names": [
+        "LocalStar.Energy.l2_complete_of_seqLifting"
+      ],
+      "registered_types": [
+        "∀ {b : TreeN}, TreeR.SequenceLifting QStar → LocalStar.Energy.CompComplete (LocalStar.Energy.l2Form b)"
+      ],
+      "matched_terms": [
+        "p3cTailQ|p3fIncrementQ|p3qGap|p3q_layer_point_lower|p3p_transfer_column_bound|p3p_directed_unique|limit_of_approx|ApproxData|RCauchyMod|SequenceLifting|omegaConverges_le_of|sumRL.*(subset|ofQ|mul_left)|p3q_score_layers|p3r_odd_bound|p3q_J_partner"
+      ]
+    },
+    {
+      "module": "LocalStar.RayRealInformation",
+      "source": "LocalStars/Information/LocalStar/RayRealInformation.lean",
+      "line": 166,
+      "name": "completeness_conditional",
+      "kind": "theorem",
+      "scope": "D",
+      "module_status": "kernelgeprueft",
+      "sha256": "7e54a3d553e960d7b9cac2e591893a7156f24d9156fce16e69d5c9d4c745f6f2",
+      "registered_names": [
+        "LocalStar.RayReal.completeness_conditional"
+      ],
+      "registered_types": [
+        "∀ {K : Type} [inst : TOField K], TreeR.SequenceLifting K → TreeR.UnrestrictedCompleteness K"
+      ],
+      "matched_terms": [
+        "p3cTailQ|p3fIncrementQ|p3qGap|p3q_layer_point_lower|p3p_transfer_column_bound|p3p_directed_unique|limit_of_approx|ApproxData|RCauchyMod|SequenceLifting|omegaConverges_le_of|sumRL.*(subset|ofQ|mul_left)|p3q_score_layers|p3r_odd_bound|p3q_J_partner"
+      ]
+    },
+    {
+      "module": "LocalStar.ScalarApprox",
+      "source": "LocalStars/NumberBridges/LocalStar/ScalarApprox.lean",
+      "line": 300,
+      "name": "seqLifting_of_seqApprox",
+      "kind": "theorem",
+      "scope": "D",
+      "module_status": "kernelgeprueft",
+      "sha256": "105bac7d04d1d92475798eb54d270824f24f01bf23dcb53084907a282cfed35f",
+      "registered_names": [
+        "LocalStar.Scalar.seqLifting_of_seqApprox"
+      ],
+      "registered_types": [
+        "∀ {K : Type} [inst : TOField K], TreeR.SequenceApprox K → TreeR.SequenceLifting K"
+      ],
+      "matched_terms": [
+        "p3cTailQ|p3fIncrementQ|p3qGap|p3q_layer_point_lower|p3p_transfer_column_bound|p3p_directed_unique|limit_of_approx|ApproxData|RCauchyMod|SequenceLifting|omegaConverges_le_of|sumRL.*(subset|ofQ|mul_left)|p3q_score_layers|p3r_odd_bound|p3q_J_partner"
+      ]
+    },
+    {
+      "module": "LocalStar.ScalarApprox",
+      "source": "LocalStars/NumberBridges/LocalStar/ScalarApprox.lean",
+      "line": 362,
+      "name": "locatedChoice_of_seqLifting",
+      "kind": "theorem",
+      "scope": "D",
+      "module_status": "kernelgeprueft",
+      "sha256": "105bac7d04d1d92475798eb54d270824f24f01bf23dcb53084907a282cfed35f",
+      "registered_names": [
+        "LocalStar.Scalar.locatedChoice_of_seqLifting"
+      ],
+      "registered_types": [
+        "∀ {K : Type} [inst : TOField K], TreeR.SequenceLifting K → LocalStar.Scalar.LocatedChoice K"
+      ],
+      "matched_terms": [
+        "p3cTailQ|p3fIncrementQ|p3qGap|p3q_layer_point_lower|p3p_transfer_column_bound|p3p_directed_unique|limit_of_approx|ApproxData|RCauchyMod|SequenceLifting|omegaConverges_le_of|sumRL.*(subset|ofQ|mul_left)|p3q_score_layers|p3r_odd_bound|p3q_J_partner"
+      ]
+    },
+    {
+      "module": "LocalStar.ScalarApprox",
+      "source": "LocalStars/NumberBridges/LocalStar/ScalarApprox.lean",
+      "line": 378,
+      "name": "locatedChoice_tfae",
+      "kind": "theorem",
+      "scope": "D",
+      "module_status": "kernelgeprueft",
+      "sha256": "105bac7d04d1d92475798eb54d270824f24f01bf23dcb53084907a282cfed35f",
+      "registered_names": [
+        "LocalStar.Scalar.locatedChoice_tfae"
+      ],
+      "registered_types": [
+        "∀ {K : Type} [inst : TOField K],   (LocalStar.Scalar.LocatedChoice K → TreeR.SequenceApprox K) ∧     (TreeR.SequenceApprox K → TreeR.SequenceLifting K) ∧ (TreeR.SequenceLifting K → LocalStar.Scalar.LocatedChoice K)"
+      ],
+      "matched_terms": [
+        "p3cTailQ|p3fIncrementQ|p3qGap|p3q_layer_point_lower|p3p_transfer_column_bound|p3p_directed_unique|limit_of_approx|ApproxData|RCauchyMod|SequenceLifting|omegaConverges_le_of|sumRL.*(subset|ofQ|mul_left)|p3q_score_layers|p3r_odd_bound|p3q_J_partner"
+      ]
+    },
+    {
+      "module": "LocalStar.ScalarApprox",
+      "source": "LocalStars/NumberBridges/LocalStar/ScalarApprox.lean",
+      "line": 387,
+      "name": "locatedChoice_iff_seqLifting",
+      "kind": "theorem",
+      "scope": "D",
+      "module_status": "kernelgeprueft",
+      "sha256": "105bac7d04d1d92475798eb54d270824f24f01bf23dcb53084907a282cfed35f",
+      "registered_names": [
+        "LocalStar.Scalar.locatedChoice_iff_seqLifting"
+      ],
+      "registered_types": [
+        "∀ {K : Type} [inst : TOField K],   (LocalStar.Scalar.LocatedChoice K → TreeR.SequenceLifting K) ∧     (TreeR.SequenceLifting K → LocalStar.Scalar.LocatedChoice K)"
+      ],
+      "matched_terms": [
+        "p3cTailQ|p3fIncrementQ|p3qGap|p3q_layer_point_lower|p3p_transfer_column_bound|p3p_directed_unique|limit_of_approx|ApproxData|RCauchyMod|SequenceLifting|omegaConverges_le_of|sumRL.*(subset|ofQ|mul_left)|p3q_score_layers|p3r_odd_bound|p3q_J_partner"
+      ]
+    },
+    {
+      "module": "LocalStar.ScalarApprox",
+      "source": "LocalStars/NumberBridges/LocalStar/ScalarApprox.lean",
+      "line": 419,
+      "name": "scalar_locatedChoice_tfae",
+      "kind": "theorem",
+      "scope": "D",
+      "module_status": "kernelgeprueft",
+      "sha256": "105bac7d04d1d92475798eb54d270824f24f01bf23dcb53084907a282cfed35f",
+      "registered_names": [
+        "LocalStar.Scalar.scalar_locatedChoice_tfae"
+      ],
+      "registered_types": [
+        "(LocalStar.Scalar.LocatedChoice QStar → TreeR.SequenceApprox QStar) ∧   (TreeR.SequenceApprox QStar → TreeR.SequenceLifting QStar) ∧     (TreeR.SequenceLifting QStar → LocalStar.Scalar.LocatedChoice QStar)"
+      ],
+      "matched_terms": [
+        "p3cTailQ|p3fIncrementQ|p3qGap|p3q_layer_point_lower|p3p_transfer_column_bound|p3p_directed_unique|limit_of_approx|ApproxData|RCauchyMod|SequenceLifting|omegaConverges_le_of|sumRL.*(subset|ofQ|mul_left)|p3q_score_layers|p3r_odd_bound|p3q_J_partner"
+      ]
+    },
+    {
+      "module": "LocalStar.ScalarStrength",
+      "source": "LocalStars/NumberBridges/LocalStar/ScalarStrength.lean",
+      "line": 355,
+      "name": "encSeq_cauchy",
+      "kind": "theorem",
+      "scope": "D",
+      "module_status": "kernelgeprueft",
+      "sha256": "7b2ea8e4c62c9d5e2ef3f24eecea45b3416002a0dcd520a42637e1c436277fb0",
+      "registered_names": [
+        "LocalStar.Scalar.encSeq_cauchy"
+      ],
+      "registered_types": [
+        "∀ {K : Type} [inst : TOField K] (x : TreeN → TreeR K) (p r : TreeN → K) (hpr : ∀ (n : TreeN), p n < r n),   TreeR.RCauchyMod (LocalStar.Scalar.encSeq x p r hpr) fun k => k.succ.succ"
+      ],
+      "matched_terms": [
+        "p3cTailQ|p3fIncrementQ|p3qGap|p3q_layer_point_lower|p3p_transfer_column_bound|p3p_directed_unique|limit_of_approx|ApproxData|RCauchyMod|SequenceLifting|omegaConverges_le_of|sumRL.*(subset|ofQ|mul_left)|p3q_score_layers|p3r_odd_bound|p3q_J_partner"
+      ]
+    },
+    {
+      "module": "LocalStar.ScalarStrength",
+      "source": "LocalStars/NumberBridges/LocalStar/ScalarStrength.lean",
+      "line": 428,
+      "name": "cauchyPointApprox_iff_idSchedule",
+      "kind": "theorem",
+      "scope": "D",
+      "module_status": "kernelgeprueft",
+      "sha256": "7b2ea8e4c62c9d5e2ef3f24eecea45b3416002a0dcd520a42637e1c436277fb0",
+      "registered_names": [
+        "LocalStar.Scalar.cauchyPointApprox_iff_idSchedule"
+      ],
+      "registered_types": [
+        "∀ {K : Type} [inst : TOField K],   (LocalStar.Scalar.CauchyPointApprox K →       ∀ (f : TreeN → TreeR K) (ν : TreeN → TreeN), TreeR.RCauchyMod f ν → ∃ q, TreeR.ApproxData f q fun k => k) ∧     ((∀ (f : TreeN → TreeR K) (ν : TreeN → TreeN), TreeR.RCauchyMod f ν → ∃ q, TreeR.ApproxData f q fun k => k) →       LocalStar.Scalar.CauchyPointApprox K)"
+      ],
+      "matched_terms": [
+        "p3cTailQ|p3fIncrementQ|p3qGap|p3q_layer_point_lower|p3p_transfer_column_bound|p3p_directed_unique|limit_of_approx|ApproxData|RCauchyMod|SequenceLifting|omegaConverges_le_of|sumRL.*(subset|ofQ|mul_left)|p3q_score_layers|p3r_odd_bound|p3q_J_partner"
+      ]
+    },
+    {
+      "module": "LocalStar.ScalarStrength",
+      "source": "LocalStars/NumberBridges/LocalStar/ScalarStrength.lean",
+      "line": 444,
+      "name": "approxData_of_same_limit",
+      "kind": "theorem",
+      "scope": "D",
+      "module_status": "kernelgeprueft",
+      "sha256": "7b2ea8e4c62c9d5e2ef3f24eecea45b3416002a0dcd520a42637e1c436277fb0",
+      "registered_names": [
+        "LocalStar.Scalar.approxData_of_same_limit"
+      ],
+      "registered_types": [
+        "∀ {K : Type} [inst : TOField K] {f g : TreeN → TreeR K} {ν μ : TreeN → TreeN},   TreeR.RCauchyMod f ν →     TreeR.RCauchyMod g μ →       ∀ {L : TreeR K},         TreeR.ConvergesTo f L →           TreeR.ConvergesTo g L →             ∀ {q : TreeN → K} {M : TreeN → TreeN},               TreeR.ApproxData f q M →                 TreeR.ApproxData g q fun k => (M k.succ.succ).maxN ((ν k.succ.succ).maxN (μ k.succ.succ))"
+      ],
+      "matched_terms": [
+        "p3cTailQ|p3fIncrementQ|p3qGap|p3q_layer_point_lower|p3p_transfer_column_bound|p3p_directed_unique|limit_of_approx|ApproxData|RCauchyMod|SequenceLifting|omegaConverges_le_of|sumRL.*(subset|ofQ|mul_left)|p3q_score_layers|p3r_odd_bound|p3q_J_partner"
+      ]
+    },
+    {
+      "module": "LocalStar.ScalarStrength",
+      "source": "LocalStars/NumberBridges/LocalStar/ScalarStrength.lean",
+      "line": 462,
+      "name": "approxData_encSeq_trivial",
+      "kind": "theorem",
+      "scope": "D",
+      "module_status": "kernelgeprueft",
+      "sha256": "7b2ea8e4c62c9d5e2ef3f24eecea45b3416002a0dcd520a42637e1c436277fb0",
+      "registered_names": [
+        "LocalStar.Scalar.approxData_encSeq_trivial"
+      ],
+      "registered_types": [
+        "∀ {K : Type} [inst : TOField K] (x : TreeN → TreeR K) (p r : TreeN → K) (hpr : ∀ (n : TreeN), p n < r n),   TreeR.ApproxData (LocalStar.Scalar.encSeq x p r hpr) (fun x => 𝟘) fun k => k.succ.succ"
+      ],
+      "matched_terms": [
+        "p3cTailQ|p3fIncrementQ|p3qGap|p3q_layer_point_lower|p3p_transfer_column_bound|p3p_directed_unique|limit_of_approx|ApproxData|RCauchyMod|SequenceLifting|omegaConverges_le_of|sumRL.*(subset|ofQ|mul_left)|p3q_score_layers|p3r_odd_bound|p3q_J_partner"
+      ]
+    },
+    {
+      "module": "LocalStar.ScalarStrength",
+      "source": "LocalStars/NumberBridges/LocalStar/ScalarStrength.lean",
+      "line": 587,
+      "name": "test_encSeq_unbounded",
+      "kind": "theorem",
+      "scope": "D",
+      "module_status": "kernelgeprueft",
+      "sha256": "7b2ea8e4c62c9d5e2ef3f24eecea45b3416002a0dcd520a42637e1c436277fb0",
+      "registered_names": [
+        "LocalStar.Scalar.test_encSeq_unbounded"
+      ],
+      "registered_types": [
+        "(TreeR.RCauchyMod     (LocalStar.Scalar.encSeq (fun n => TreeR.natR n) (fun n => TOField.eps n.succ) (fun n => TOField.eps n) ⋯) fun k =>     k.succ.succ) ∧   TreeR.ApproxData     (LocalStar.Scalar.encSeq (fun n => TreeR.natR n) (fun n => TOField.eps n.succ) (fun n => TOField.eps n) ⋯)     (fun x => 𝟘) fun k => k.succ.succ"
+      ],
+      "matched_terms": [
+        "p3cTailQ|p3fIncrementQ|p3qGap|p3q_layer_point_lower|p3p_transfer_column_bound|p3p_directed_unique|limit_of_approx|ApproxData|RCauchyMod|SequenceLifting|omegaConverges_le_of|sumRL.*(subset|ofQ|mul_left)|p3q_score_layers|p3r_odd_bound|p3q_J_partner"
+      ]
+    },
+    {
+      "module": "LocalStar.ScalarTests",
+      "source": "Verification/Tests/LocalStar/ScalarTests.lean",
+      "line": 60,
+      "name": "task08_scalar",
+      "kind": "theorem",
+      "scope": "D",
+      "module_status": "hostgeprueft_rev23_voll",
+      "sha256": "534d8edfeedf0881629c7464816e543e2e02ad269d3f43965bae389fc1e49be9",
+      "registered_names": [
+        "LocalStar.ScalarTests.task08_scalar"
+      ],
+      "registered_types": [
+        "(∀ (x : TreeRStar) (p r : QStar), p < r → ∃ c, (c = Bool.true → TreeR.ofQ p < x) ∧ (c = Bool.false → x < TreeR.ofQ r)) ∧   (TreeR.ChoiceNN → LocalStar.Scalar.BinaryChoice) ∧     (LocalStar.Scalar.BinaryChoice → LocalStar.Scalar.LocatedChoice QStar) ∧       (LocalStar.Scalar.LocatedChoice QStar → TreeR.SequenceApprox QStar) ∧         (TreeR.SequenceApprox QStar → TreeR.SequenceLifting QStar) ∧           (TreeR.SequenceLifting QStar → LocalStar.Scalar.LocatedChoice QStar) ∧             (LocalStar.Scalar.LocatedChoice QStar → TreeR.CauchyApprox QStar) ∧               (LocalStar.Scalar.LocatedChoice QStar → TreeR.UnrestrictedCompleteness QStar) ∧                 (LocalStar.Scalar.BinaryChoice → TreeR.UnrestrictedCompleteness QStar)"
+      ],
+      "matched_terms": [
+        "p3cTailQ|p3fIncrementQ|p3qGap|p3q_layer_point_lower|p3p_transfer_column_bound|p3p_directed_unique|limit_of_approx|ApproxData|RCauchyMod|SequenceLifting|omegaConverges_le_of|sumRL.*(subset|ofQ|mul_left)|p3q_score_layers|p3r_odd_bound|p3q_J_partner"
+      ]
+    },
+    {
+      "module": "LocalStar.SpaceAtlasCompleteness",
+      "source": "LocalStars/Core/LocalStar/SpaceAtlasCompleteness.lean",
+      "line": 121,
+      "name": "repDiag_isModulus",
+      "kind": "theorem",
+      "scope": "D",
+      "module_status": "kernelgeprueft",
+      "sha256": "66a712d83a502276ce86a55db43f8f6524548d4e6908d73204e2d1e0cf32a9f5",
+      "registered_names": [
+        "TreeR.repDiag_isModulus"
+      ],
+      "registered_types": [
+        "∀ {K : Type} [inst : TOField K] {r : TreeN → TOField.CSeq K} {ν : TreeN → TreeN},   TreeR.RCauchyMod (fun n => TreeR.mkR (r n)) ν → TOField.IsModulus (TreeR.repDiag r) (TreeR.repMod ν)"
+      ],
+      "matched_terms": [
+        "p3cTailQ|p3fIncrementQ|p3qGap|p3q_layer_point_lower|p3p_transfer_column_bound|p3p_directed_unique|limit_of_approx|ApproxData|RCauchyMod|SequenceLifting|omegaConverges_le_of|sumRL.*(subset|ofQ|mul_left)|p3q_score_layers|p3r_odd_bound|p3q_J_partner"
+      ]
+    },
+    {
+      "module": "LocalStar.SpaceAtlasCompleteness",
+      "source": "LocalStars/Core/LocalStar/SpaceAtlasCompleteness.lean",
+      "line": 142,
+      "name": "repLimit_converges",
+      "kind": "theorem",
+      "scope": "D",
+      "module_status": "kernelgeprueft",
+      "sha256": "66a712d83a502276ce86a55db43f8f6524548d4e6908d73204e2d1e0cf32a9f5",
+      "registered_names": [
+        "TreeR.repLimit_converges"
+      ],
+      "registered_types": [
+        "∀ {K : Type} [inst : TOField K] (r : TreeN → TOField.CSeq K) (ν : TreeN → TreeN)   (h : TreeR.RCauchyMod (fun n => TreeR.mkR (r n)) ν),   TreeR.ConvergesTo (fun n => TreeR.mkR (r n)) (TreeR.repLimit r ν h)"
+      ],
+      "matched_terms": [
+        "p3cTailQ|p3fIncrementQ|p3qGap|p3q_layer_point_lower|p3p_transfer_column_bound|p3p_directed_unique|limit_of_approx|ApproxData|RCauchyMod|SequenceLifting|omegaConverges_le_of|sumRL.*(subset|ofQ|mul_left)|p3q_score_layers|p3r_odd_bound|p3q_J_partner"
+      ]
+    },
+    {
+      "module": "LocalStar.SpaceAtlasCompleteness",
+      "source": "LocalStars/Core/LocalStar/SpaceAtlasCompleteness.lean",
+      "line": 156,
+      "name": "modulusFree_of_lifting_ratSel",
+      "kind": "theorem",
+      "scope": "D",
+      "module_status": "kernelgeprueft",
+      "sha256": "66a712d83a502276ce86a55db43f8f6524548d4e6908d73204e2d1e0cf32a9f5",
+      "registered_names": [
+        "TreeR.modulusFree_of_lifting_ratSel"
+      ],
+      "registered_types": [
+        "∀ {K : Type} [inst : TOField K], TreeR.SequenceLifting K → TreeR.RatModulusSelection K → TreeR.ModulusFreeCompleteness K"
+      ],
+      "matched_terms": [
+        "p3cTailQ|p3fIncrementQ|p3qGap|p3q_layer_point_lower|p3p_transfer_column_bound|p3p_directed_unique|limit_of_approx|ApproxData|RCauchyMod|SequenceLifting|omegaConverges_le_of|sumRL.*(subset|ofQ|mul_left)|p3q_score_layers|p3r_odd_bound|p3q_J_partner"
+      ]
+    },
+    {
+      "module": "LocalStar.SpaceAtlasCompleteness",
+      "source": "LocalStars/Core/LocalStar/SpaceAtlasCompleteness.lean",
+      "line": 210,
+      "name": "rawDiag_counterexample",
+      "kind": "theorem",
+      "scope": "D",
+      "module_status": "kernelgeprueft",
+      "sha256": "66a712d83a502276ce86a55db43f8f6524548d4e6908d73204e2d1e0cf32a9f5",
+      "registered_names": [
+        "TreeR.rawDiag_counterexample"
+      ],
+      "registered_types": [
+        "∀ {K : Type} [inst : TOField K],   (∀ (n : TreeN), TreeR.mkR (TreeR.bump n) = TreeR.ofQ 𝟘) ∧     (TreeR.RCauchyMod (fun n => TreeR.mkR (TreeR.bump n)) fun k => k) ∧       (¬TOField.IsCauchy fun n => (TreeR.bump n).seq n) ∧ ∀ (n : TreeN), TreeR.repDiag TreeR.bump n = 𝟘"
+      ],
+      "matched_terms": [
+        "p3cTailQ|p3fIncrementQ|p3qGap|p3q_layer_point_lower|p3p_transfer_column_bound|p3p_directed_unique|limit_of_approx|ApproxData|RCauchyMod|SequenceLifting|omegaConverges_le_of|sumRL.*(subset|ofQ|mul_left)|p3q_score_layers|p3r_odd_bound|p3q_J_partner"
+      ]
+    },
+    {
+      "module": "LocalStar.SpaceAtlasCompleteness",
+      "source": "LocalStars/Core/LocalStar/SpaceAtlasCompleteness.lean",
+      "line": 231,
+      "name": "choice_atlas",
+      "kind": "theorem",
+      "scope": "D",
+      "module_status": "kernelgeprueft",
+      "sha256": "66a712d83a502276ce86a55db43f8f6524548d4e6908d73204e2d1e0cf32a9f5",
+      "registered_names": [
+        "TreeR.choice_atlas"
+      ],
+      "registered_types": [
+        "∀ {K : Type} [inst : TOField K],   (TreeR.ChoiceNN → TreeR.SequenceApprox K) ∧     (TreeR.ChoiceNN → TreeR.RatModulusSelection K) ∧       (TreeR.ChoiceNN → TreeR.ModulusSelection K) ∧         (TreeR.SequenceLifting K → TreeR.SequenceApprox K) ∧           (TreeR.SequenceApprox K → TreeR.CauchyApprox K) ∧             (TreeR.CauchyApprox K → TreeR.UnrestrictedCompleteness K) ∧               (TreeR.UnrestrictedCompleteness K → TreeR.CauchyApprox K) ∧                 (TreeR.ModulusFreeCompleteness K → TreeR.UnrestrictedCompleteness K) ∧                   (TreeR.ModulusSelection K → TreeR.RatModulusSelection K) ∧                     (TreeR.ModulusSelection K → TreeR.UnrestrictedCompleteness K → TreeR.ModulusFreeCompleteness K) ∧                       (TreeR.ChoiceNN → TreeR.ModulusFreeCompleteness K) ∧                         (TreeR.SequenceLifting K → TreeR.RatModulusSelection K → TreeR.ModulusFreeCompleteness K)"
+      ],
+      "matched_terms": [
+        "p3cTailQ|p3fIncrementQ|p3qGap|p3q_layer_point_lower|p3p_transfer_column_bound|p3p_directed_unique|limit_of_approx|ApproxData|RCauchyMod|SequenceLifting|omegaConverges_le_of|sumRL.*(subset|ofQ|mul_left)|p3q_score_layers|p3r_odd_bound|p3q_J_partner"
+      ]
+    },
+    {
+      "module": "Rootless_Global.G0j33LimitGradientEnergyBound",
+      "source": "Interfaces/LocalGlobalBridge/Rootless_Global/G0j33LimitGradientEnergyBound.lean",
+      "line": 22,
+      "name": "omegaConverges_le_of_pointwise",
+      "kind": "theorem",
+      "scope": "D",
+      "module_status": "kernelgeprueft",
+      "sha256": "a50911286e232bc3c1fb073aadf667464ce1bcdbb5960e19a57c84c78d6c7f4f",
+      "registered_names": [
+        "LocalStar.Rootless.omegaConverges_le_of_pointwise"
+      ],
+      "registered_types": [
+        "∀ (f g : TreeN → TreeR QStar) (L M : TreeR QStar),   TreeR.ConvergesTo f L → TreeR.ConvergesTo g M → (∀ (n : TreeN), f n ≤ g n) → L ≤ M"
+      ],
+      "matched_terms": [
+        "p3cTailQ|p3fIncrementQ|p3qGap|p3q_layer_point_lower|p3p_transfer_column_bound|p3p_directed_unique|limit_of_approx|ApproxData|RCauchyMod|SequenceLifting|omegaConverges_le_of|sumRL.*(subset|ofQ|mul_left)|p3q_score_layers|p3r_odd_bound|p3q_J_partner"
+      ]
+    },
+    {
+      "module": "Rootless_Global.G0j34StrongGradientEnergyConvergence",
+      "source": "Interfaces/LocalGlobalBridge/Rootless_Global/G0j34StrongGradientEnergyConvergence.lean",
+      "line": 106,
+      "name": "omegaConverges_le_of_eventual_bound",
+      "kind": "theorem",
+      "scope": "D",
+      "module_status": "kernelgeprueft",
+      "sha256": "5450cd8e0e458ec26013208ab992e94aa8b892adf6f036d8a038453eec1a0e43",
+      "registered_names": [
+        "LocalStar.Rootless.omegaConverges_le_of_eventual_bound"
+      ],
+      "registered_types": [
+        "∀ (f : TreeN → TreeR QStar) (L B : TreeR QStar),   TreeR.ConvergesTo f L → ∀ (N : TreeN), (∀ (m : TreeN), N.PathLE m → f m ≤ B) → L ≤ B"
+      ],
+      "matched_terms": [
+        "p3cTailQ|p3fIncrementQ|p3qGap|p3q_layer_point_lower|p3p_transfer_column_bound|p3p_directed_unique|limit_of_approx|ApproxData|RCauchyMod|SequenceLifting|omegaConverges_le_of|sumRL.*(subset|ofQ|mul_left)|p3q_score_layers|p3r_odd_bound|p3q_J_partner"
+      ]
+    },
+    {
+      "module": "Rootless_Global.G0j54EdgeCauchyApproximationScope",
+      "source": "Interfaces/LocalGlobalBridge/Rootless_Global/G0j54EdgeCauchyApproximationScope.lean",
+      "line": 8,
+      "name": "omegaPinnedRealEnergyCauchy_edgeDrop_rcauchyMod",
+      "kind": "theorem",
+      "scope": "D",
+      "module_status": "kernelgeprueft",
+      "sha256": "11580c5f6ab2323eaeb2bcf5726f58d8f0b2173457deff8db7804e9a55618fdc",
+      "registered_names": [
+        "LocalStar.Rootless.omegaPinnedRealEnergyCauchy_edgeDrop_rcauchyMod"
+      ],
+      "registered_types": [
+        "∀ {anchor : LocalStar.Rootless.OmegaNode TreeN.zero}   (V : TreeN → LocalStar.Rootless.OmegaPinnedRealEnergyCarrier anchor) (μ : TreeN → TreeN),   LocalStar.Rootless.OmegaPinnedRealEnergyCauchy V μ →     ∀ (e : LocalStar.Rootless.OmegaOrientedEdge TreeN.zero),       TreeR.RCauchyMod (fun n => LocalStar.Rootless.omegaRealEdgeDrop (V n).potential e) fun k => μ (k + k)"
+      ],
+      "matched_terms": [
+        "p3cTailQ|p3fIncrementQ|p3qGap|p3q_layer_point_lower|p3p_transfer_column_bound|p3p_directed_unique|limit_of_approx|ApproxData|RCauchyMod|SequenceLifting|omegaConverges_le_of|sumRL.*(subset|ofQ|mul_left)|p3q_score_layers|p3r_odd_bound|p3q_J_partner"
+      ]
+    },
+    {
+      "module": "Rootless_Global.G0j54EdgeCauchyApproximationScope",
+      "source": "Interfaces/LocalGlobalBridge/Rootless_Global/G0j54EdgeCauchyApproximationScope.lean",
+      "line": 47,
+      "name": "OmegaPinnedRealEdgeApproxData",
+      "kind": "structure",
+      "scope": "D",
+      "module_status": "kernelgeprueft",
+      "sha256": "11580c5f6ab2323eaeb2bcf5726f58d8f0b2173457deff8db7804e9a55618fdc",
+      "registered_names": [],
+      "registered_types": [],
+      "matched_terms": [
+        "p3cTailQ|p3fIncrementQ|p3qGap|p3q_layer_point_lower|p3p_transfer_column_bound|p3p_directed_unique|limit_of_approx|ApproxData|RCauchyMod|SequenceLifting|omegaConverges_le_of|sumRL.*(subset|ofQ|mul_left)|p3q_score_layers|p3r_odd_bound|p3q_J_partner"
+      ]
+    },
+    {
+      "module": "Rootless_Global.G0j54EdgeCauchyApproximationScope",
+      "source": "Interfaces/LocalGlobalBridge/Rootless_Global/G0j54EdgeCauchyApproximationScope.lean",
+      "line": 68,
+      "name": "omegaPinnedRealCauchyLimitGradient_converges",
+      "kind": "theorem",
+      "scope": "D",
+      "module_status": "kernelgeprueft",
+      "sha256": "11580c5f6ab2323eaeb2bcf5726f58d8f0b2173457deff8db7804e9a55618fdc",
+      "registered_names": [
+        "LocalStar.Rootless.omegaPinnedRealCauchyLimitGradient_converges"
+      ],
+      "registered_types": [
+        "∀ {anchor : LocalStar.Rootless.OmegaNode TreeN.zero}   (V : TreeN → LocalStar.Rootless.OmegaPinnedRealEnergyCarrier anchor) (μ : TreeN → TreeN)   (hCauchy : LocalStar.Rootless.OmegaPinnedRealEnergyCauchy V μ)   (A : LocalStar.Rootless.OmegaPinnedRealEdgeApproxData V) (e : LocalStar.Rootless.OmegaOrientedEdge TreeN.zero),   TreeR.ConvergesTo (fun n => LocalStar.Rootless.omegaRealEdgeDrop (V n).potential e)     (LocalStar.Rootless.omegaPinnedRealCauchyLimitGradient V μ hCauchy A e)"
+      ],
+      "matched_terms": [
+        "p3cTailQ|p3fIncrementQ|p3qGap|p3q_layer_point_lower|p3p_transfer_column_bound|p3p_directed_unique|limit_of_approx|ApproxData|RCauchyMod|SequenceLifting|omegaConverges_le_of|sumRL.*(subset|ofQ|mul_left)|p3q_score_layers|p3r_odd_bound|p3q_J_partner"
+      ]
+    },
+    {
+      "module": "Rootless_Global.G0j54EdgeCauchyApproximationScope",
+      "source": "Interfaces/LocalGlobalBridge/Rootless_Global/G0j54EdgeCauchyApproximationScope.lean",
+      "line": 87,
+      "name": "omegaPinnedRealCauchyLimitGradient_unique",
+      "kind": "theorem",
+      "scope": "D",
+      "module_status": "kernelgeprueft",
+      "sha256": "11580c5f6ab2323eaeb2bcf5726f58d8f0b2173457deff8db7804e9a55618fdc",
+      "registered_names": [
+        "LocalStar.Rootless.omegaPinnedRealCauchyLimitGradient_unique"
+      ],
+      "registered_types": [
+        "∀ {anchor : LocalStar.Rootless.OmegaNode TreeN.zero}   (V : TreeN → LocalStar.Rootless.OmegaPinnedRealEnergyCarrier anchor) (μ ν : TreeN → TreeN)   (hμ : LocalStar.Rootless.OmegaPinnedRealEnergyCauchy V μ) (hν : LocalStar.Rootless.OmegaPinnedRealEnergyCauchy V ν)   (A B : LocalStar.Rootless.OmegaPinnedRealEdgeApproxData V) (e : LocalStar.Rootless.OmegaOrientedEdge TreeN.zero),   LocalStar.Rootless.omegaPinnedRealCauchyLimitGradient V μ hμ A e =     LocalStar.Rootless.omegaPinnedRealCauchyLimitGradient V ν hν B e"
+      ],
+      "matched_terms": [
+        "p3cTailQ|p3fIncrementQ|p3qGap|p3q_layer_point_lower|p3p_transfer_column_bound|p3p_directed_unique|limit_of_approx|ApproxData|RCauchyMod|SequenceLifting|omegaConverges_le_of|sumRL.*(subset|ofQ|mul_left)|p3q_score_layers|p3r_odd_bound|p3q_J_partner"
+      ]
+    },
+    {
+      "module": "Rootless_Global.G0j54EdgeCauchyApproximationScope",
+      "source": "Interfaces/LocalGlobalBridge/Rootless_Global/G0j54EdgeCauchyApproximationScope.lean",
+      "line": 109,
+      "name": "omegaPinnedRealEnergyCauchy_gradientLimit_of_approxData",
+      "kind": "theorem",
+      "scope": "D",
+      "module_status": "kernelgeprueft",
+      "sha256": "11580c5f6ab2323eaeb2bcf5726f58d8f0b2173457deff8db7804e9a55618fdc",
+      "registered_names": [
+        "LocalStar.Rootless.omegaPinnedRealEnergyCauchy_gradientLimit_of_approxData"
+      ],
+      "registered_types": [
+        "∀ {anchor : LocalStar.Rootless.OmegaNode TreeN.zero}   (V : TreeN → LocalStar.Rootless.OmegaPinnedRealEnergyCarrier anchor) (μ : TreeN → TreeN),   LocalStar.Rootless.OmegaPinnedRealEnergyCauchy V μ →     ∀ (A : LocalStar.Rootless.OmegaPinnedRealEdgeApproxData V),       LocalStar.Rootless.OmegaPinnedRealEdgewiseGradientLimitExists V"
+      ],
+      "matched_terms": [
+        "p3cTailQ|p3fIncrementQ|p3qGap|p3q_layer_point_lower|p3p_transfer_column_bound|p3p_directed_unique|limit_of_approx|ApproxData|RCauchyMod|SequenceLifting|omegaConverges_le_of|sumRL.*(subset|ofQ|mul_left)|p3q_score_layers|p3r_odd_bound|p3q_J_partner"
+      ]
+    },
+    {
+      "module": "Rootless_Global.G0j54EdgeCauchyApproximationScope",
+      "source": "Interfaces/LocalGlobalBridge/Rootless_Global/G0j54EdgeCauchyApproximationScope.lean",
+      "line": 134,
+      "name": "omegaPinnedRealEdgeApproxData_rebase",
+      "kind": "def",
+      "scope": "D",
+      "module_status": "kernelgeprueft",
+      "sha256": "11580c5f6ab2323eaeb2bcf5726f58d8f0b2173457deff8db7804e9a55618fdc",
+      "registered_names": [],
+      "registered_types": [],
+      "matched_terms": [
+        "p3cTailQ|p3fIncrementQ|p3qGap|p3q_layer_point_lower|p3p_transfer_column_bound|p3p_directed_unique|limit_of_approx|ApproxData|RCauchyMod|SequenceLifting|omegaConverges_le_of|sumRL.*(subset|ofQ|mul_left)|p3q_score_layers|p3r_odd_bound|p3q_J_partner"
+      ]
+    },
+    {
+      "module": "Rootless_Global.G0j54EdgeCauchyApproximationScope",
+      "source": "Interfaces/LocalGlobalBridge/Rootless_Global/G0j54EdgeCauchyApproximationScope.lean",
+      "line": 152,
+      "name": "omegaPinnedRealCauchyLimitGradient_rebase",
+      "kind": "theorem",
+      "scope": "D",
+      "module_status": "kernelgeprueft",
+      "sha256": "11580c5f6ab2323eaeb2bcf5726f58d8f0b2173457deff8db7804e9a55618fdc",
+      "registered_names": [
+        "LocalStar.Rootless.omegaPinnedRealCauchyLimitGradient_rebase"
+      ],
+      "registered_types": [
+        "∀ {a : LocalStar.Rootless.OmegaNode TreeN.zero} (V : TreeN → LocalStar.Rootless.OmegaPinnedRealEnergyCarrier a)   (μ : TreeN → TreeN) (hμ : LocalStar.Rootless.OmegaPinnedRealEnergyCauchy V μ)   (A : LocalStar.Rootless.OmegaPinnedRealEdgeApproxData V) (b : LocalStar.Rootless.OmegaNode TreeN.zero)   (e : LocalStar.Rootless.OmegaOrientedEdge TreeN.zero),   LocalStar.Rootless.omegaPinnedRealCauchyLimitGradient (fun n => LocalStar.Rootless.omegaPinnedRealRebase (V n) b) μ ⋯       (LocalStar.Rootless.omegaPinnedRealEdgeApproxData_rebase V A b) e =     LocalStar.Rootless.omegaPinnedRealCauchyLimitGradient V μ hμ A e"
+      ],
+      "matched_terms": [
+        "p3cTailQ|p3fIncrementQ|p3qGap|p3q_layer_point_lower|p3p_transfer_column_bound|p3p_directed_unique|limit_of_approx|ApproxData|RCauchyMod|SequenceLifting|omegaConverges_le_of|sumRL.*(subset|ofQ|mul_left)|p3q_score_layers|p3r_odd_bound|p3q_J_partner"
+      ]
+    },
+    {
+      "module": "Rootless_Global.G0j55PathIntegratedRealEnergyClosure",
+      "source": "Interfaces/LocalGlobalBridge/Rootless_Global/G0j55PathIntegratedRealEnergyClosure.lean",
+      "line": 49,
+      "name": "omegaPinnedRealCauchyWalkIntegral_converges",
+      "kind": "theorem",
+      "scope": "D",
+      "module_status": "kernelgeprueft",
+      "sha256": "5158e6ae03d27584b899e89017c8522ff35ef6c3d53041ed314c63447fe8c920",
+      "registered_names": [
+        "LocalStar.Rootless.omegaPinnedRealCauchyWalkIntegral_converges"
+      ],
+      "registered_types": [
+        "∀ {anchor : LocalStar.Rootless.OmegaNode TreeN.zero}   (V : TreeN → LocalStar.Rootless.OmegaPinnedRealEnergyCarrier anchor) (μ : TreeN → TreeN)   (hCauchy : LocalStar.Rootless.OmegaPinnedRealEnergyCauchy V μ)   (A : LocalStar.Rootless.OmegaPinnedRealEdgeApproxData V) {u v : LocalStar.Rootless.OmegaNode TreeN.zero}   (p : LocalStar.Rootless.OmegaDataWalk TreeN.zero u v),   TreeR.ConvergesTo (fun n => (V n).potential u + -(V n).potential v)     (LocalStar.Rootless.omegaPinnedRealCauchyWalkIntegral V μ hCauchy A p)"
+      ],
+      "matched_terms": [
+        "p3cTailQ|p3fIncrementQ|p3qGap|p3q_layer_point_lower|p3p_transfer_column_bound|p3p_directed_unique|limit_of_approx|ApproxData|RCauchyMod|SequenceLifting|omegaConverges_le_of|sumRL.*(subset|ofQ|mul_left)|p3q_score_layers|p3r_odd_bound|p3q_J_partner"
+      ]
+    },
+    {
+      "module": "Rootless_Global.G0j55PathIntegratedRealEnergyClosure",
+      "source": "Interfaces/LocalGlobalBridge/Rootless_Global/G0j55PathIntegratedRealEnergyClosure.lean",
+      "line": 79,
+      "name": "omegaPinnedRealCauchyWalkIntegral_path_independent",
+      "kind": "theorem",
+      "scope": "D",
+      "module_status": "kernelgeprueft",
+      "sha256": "5158e6ae03d27584b899e89017c8522ff35ef6c3d53041ed314c63447fe8c920",
+      "registered_names": [
+        "LocalStar.Rootless.omegaPinnedRealCauchyWalkIntegral_path_independent"
+      ],
+      "registered_types": [
+        "∀ {anchor : LocalStar.Rootless.OmegaNode TreeN.zero}   (V : TreeN → LocalStar.Rootless.OmegaPinnedRealEnergyCarrier anchor) (μ : TreeN → TreeN)   (hCauchy : LocalStar.Rootless.OmegaPinnedRealEnergyCauchy V μ)   (A : LocalStar.Rootless.OmegaPinnedRealEdgeApproxData V) {u v : LocalStar.Rootless.OmegaNode TreeN.zero}   (p q : LocalStar.Rootless.OmegaDataWalk TreeN.zero u v),   LocalStar.Rootless.omegaPinnedRealCauchyWalkIntegral V μ hCauchy A p =     LocalStar.Rootless.omegaPinnedRealCauchyWalkIntegral V μ hCauchy A q"
+      ],
+      "matched_terms": [
+        "p3cTailQ|p3fIncrementQ|p3qGap|p3q_layer_point_lower|p3p_transfer_column_bound|p3p_directed_unique|limit_of_approx|ApproxData|RCauchyMod|SequenceLifting|omegaConverges_le_of|sumRL.*(subset|ofQ|mul_left)|p3q_score_layers|p3r_odd_bound|p3q_J_partner"
+      ]
+    },
+    {
+      "module": "Rootless_Global.G0j55PathIntegratedRealEnergyClosure",
+      "source": "Interfaces/LocalGlobalBridge/Rootless_Global/G0j55PathIntegratedRealEnergyClosure.lean",
+      "line": 103,
+      "name": "omegaPinnedRealCauchyLimitPotential_converges",
+      "kind": "theorem",
+      "scope": "D",
+      "module_status": "kernelgeprueft",
+      "sha256": "5158e6ae03d27584b899e89017c8522ff35ef6c3d53041ed314c63447fe8c920",
+      "registered_names": [
+        "LocalStar.Rootless.omegaPinnedRealCauchyLimitPotential_converges"
+      ],
+      "registered_types": [
+        "∀ {anchor : LocalStar.Rootless.OmegaNode TreeN.zero}   (V : TreeN → LocalStar.Rootless.OmegaPinnedRealEnergyCarrier anchor) (μ : TreeN → TreeN)   (hCauchy : LocalStar.Rootless.OmegaPinnedRealEnergyCauchy V μ)   (A : LocalStar.Rootless.OmegaPinnedRealEdgeApproxData V) (v : LocalStar.Rootless.OmegaNode TreeN.zero),   TreeR.ConvergesTo (fun n => (V n).potential v)     (LocalStar.Rootless.omegaPinnedRealCauchyLimitPotential V μ hCauchy A v)"
+      ],
+      "matched_terms": [
+        "p3cTailQ|p3fIncrementQ|p3qGap|p3q_layer_point_lower|p3p_transfer_column_bound|p3p_directed_unique|limit_of_approx|ApproxData|RCauchyMod|SequenceLifting|omegaConverges_le_of|sumRL.*(subset|ofQ|mul_left)|p3q_score_layers|p3r_odd_bound|p3q_J_partner"
+      ]
+    },
+    {
+      "module": "Rootless_Global.G0j55PathIntegratedRealEnergyClosure",
+      "source": "Interfaces/LocalGlobalBridge/Rootless_Global/G0j55PathIntegratedRealEnergyClosure.lean",
+      "line": 122,
+      "name": "omegaPinnedRealCauchyLimitPotential_gauge",
+      "kind": "theorem",
+      "scope": "D",
+      "module_status": "kernelgeprueft",
+      "sha256": "5158e6ae03d27584b899e89017c8522ff35ef6c3d53041ed314c63447fe8c920",
+      "registered_names": [
+        "LocalStar.Rootless.omegaPinnedRealCauchyLimitPotential_gauge"
+      ],
+      "registered_types": [
+        "∀ {anchor : LocalStar.Rootless.OmegaNode TreeN.zero}   (V : TreeN → LocalStar.Rootless.OmegaPinnedRealEnergyCarrier anchor) (μ : TreeN → TreeN)   (hCauchy : LocalStar.Rootless.OmegaPinnedRealEnergyCauchy V μ)   (A : LocalStar.Rootless.OmegaPinnedRealEdgeApproxData V),   LocalStar.Rootless.omegaPinnedRealCauchyLimitPotential V μ hCauchy A anchor = 𝟘"
+      ],
+      "matched_terms": [
+        "p3cTailQ|p3fIncrementQ|p3qGap|p3q_layer_point_lower|p3p_transfer_column_bound|p3p_directed_unique|limit_of_approx|ApproxData|RCauchyMod|SequenceLifting|omegaConverges_le_of|sumRL.*(subset|ofQ|mul_left)|p3q_score_layers|p3r_odd_bound|p3q_J_partner"
+      ]
+    },
+    {
+      "module": "Rootless_Global.G0j55PathIntegratedRealEnergyClosure",
+      "source": "Interfaces/LocalGlobalBridge/Rootless_Global/G0j55PathIntegratedRealEnergyClosure.lean",
+      "line": 137,
+      "name": "omegaPinnedRealCauchyLimitPotential_edge",
+      "kind": "theorem",
+      "scope": "D",
+      "module_status": "kernelgeprueft",
+      "sha256": "5158e6ae03d27584b899e89017c8522ff35ef6c3d53041ed314c63447fe8c920",
+      "registered_names": [
+        "LocalStar.Rootless.omegaPinnedRealCauchyLimitPotential_edge"
+      ],
+      "registered_types": [
+        "∀ {anchor : LocalStar.Rootless.OmegaNode TreeN.zero}   (V : TreeN → LocalStar.Rootless.OmegaPinnedRealEnergyCarrier anchor) (μ : TreeN → TreeN)   (hCauchy : LocalStar.Rootless.OmegaPinnedRealEnergyCauchy V μ)   (A : LocalStar.Rootless.OmegaPinnedRealEdgeApproxData V) (e : LocalStar.Rootless.OmegaOrientedEdge TreeN.zero),   LocalStar.Rootless.omegaRealEdgeDrop (LocalStar.Rootless.omegaPinnedRealCauchyLimitPotential V μ hCauchy A) e =     LocalStar.Rootless.omegaPinnedRealCauchyLimitGradient V μ hCauchy A e"
+      ],
+      "matched_terms": [
+        "p3cTailQ|p3fIncrementQ|p3qGap|p3q_layer_point_lower|p3p_transfer_column_bound|p3p_directed_unique|limit_of_approx|ApproxData|RCauchyMod|SequenceLifting|omegaConverges_le_of|sumRL.*(subset|ofQ|mul_left)|p3q_score_layers|p3r_odd_bound|p3q_J_partner"
+      ]
+    },
+    {
+      "module": "Rootless_Global.G0j55PathIntegratedRealEnergyClosure",
+      "source": "Interfaces/LocalGlobalBridge/Rootless_Global/G0j55PathIntegratedRealEnergyClosure.lean",
+      "line": 157,
+      "name": "omegaPinnedRealCauchyLimitPotential_unique",
+      "kind": "theorem",
+      "scope": "D",
+      "module_status": "kernelgeprueft",
+      "sha256": "5158e6ae03d27584b899e89017c8522ff35ef6c3d53041ed314c63447fe8c920",
+      "registered_names": [
+        "LocalStar.Rootless.omegaPinnedRealCauchyLimitPotential_unique"
+      ],
+      "registered_types": [
+        "∀ {anchor : LocalStar.Rootless.OmegaNode TreeN.zero}   (V : TreeN → LocalStar.Rootless.OmegaPinnedRealEnergyCarrier anchor) (μ ν : TreeN → TreeN)   (hμ : LocalStar.Rootless.OmegaPinnedRealEnergyCauchy V μ) (hν : LocalStar.Rootless.OmegaPinnedRealEnergyCauchy V ν)   (A B : LocalStar.Rootless.OmegaPinnedRealEdgeApproxData V) (v : LocalStar.Rootless.OmegaNode TreeN.zero),   LocalStar.Rootless.omegaPinnedRealCauchyLimitPotential V μ hμ A v =     LocalStar.Rootless.omegaPinnedRealCauchyLimitPotential V ν hν B v"
+      ],
+      "matched_terms": [
+        "p3cTailQ|p3fIncrementQ|p3qGap|p3q_layer_point_lower|p3p_transfer_column_bound|p3p_directed_unique|limit_of_approx|ApproxData|RCauchyMod|SequenceLifting|omegaConverges_le_of|sumRL.*(subset|ofQ|mul_left)|p3q_score_layers|p3r_odd_bound|p3q_J_partner"
+      ]
+    },
+    {
+      "module": "Rootless_Global.G0j55PathIntegratedRealEnergyClosure",
+      "source": "Interfaces/LocalGlobalBridge/Rootless_Global/G0j55PathIntegratedRealEnergyClosure.lean",
+      "line": 171,
+      "name": "omegaPinnedRealCauchyLimitPotential_energyOn_converges",
+      "kind": "theorem",
+      "scope": "D",
+      "module_status": "kernelgeprueft",
+      "sha256": "5158e6ae03d27584b899e89017c8522ff35ef6c3d53041ed314c63447fe8c920",
+      "registered_names": [
+        "LocalStar.Rootless.omegaPinnedRealCauchyLimitPotential_energyOn_converges"
+      ],
+      "registered_types": [
+        "∀ {anchor : LocalStar.Rootless.OmegaNode TreeN.zero}   (V : TreeN → LocalStar.Rootless.OmegaPinnedRealEnergyCarrier anchor) (μ : TreeN → TreeN)   (hCauchy : LocalStar.Rootless.OmegaPinnedRealEnergyCauchy V μ)   (A : LocalStar.Rootless.OmegaPinnedRealEdgeApproxData V) (F : List (LocalStar.Rootless.OmegaOrientedEdge TreeN.zero)),   TreeR.ConvergesTo (fun n => LocalStar.Rootless.omegaRealEnergyOn (V n).potential F)     (LocalStar.Rootless.omegaRealEnergyOn (LocalStar.Rootless.omegaPinnedRealCauchyLimitPotential V μ hCauchy A) F)"
+      ],
+      "matched_terms": [
+        "p3cTailQ|p3fIncrementQ|p3qGap|p3q_layer_point_lower|p3p_transfer_column_bound|p3p_directed_unique|limit_of_approx|ApproxData|RCauchyMod|SequenceLifting|omegaConverges_le_of|sumRL.*(subset|ofQ|mul_left)|p3q_score_layers|p3r_odd_bound|p3q_J_partner"
+      ]
+    },
+    {
+      "module": "Rootless_Global.G0j55PathIntegratedRealEnergyClosure",
+      "source": "Interfaces/LocalGlobalBridge/Rootless_Global/G0j55PathIntegratedRealEnergyClosure.lean",
+      "line": 243,
+      "name": "omegaPinnedRealCauchyLimitPotential_boundedEnergy",
+      "kind": "theorem",
+      "scope": "D",
+      "module_status": "kernelgeprueft",
+      "sha256": "5158e6ae03d27584b899e89017c8522ff35ef6c3d53041ed314c63447fe8c920",
+      "registered_names": [
+        "LocalStar.Rootless.omegaPinnedRealCauchyLimitPotential_boundedEnergy"
+      ],
+      "registered_types": [
+        "∀ {anchor : LocalStar.Rootless.OmegaNode TreeN.zero}   (V : TreeN → LocalStar.Rootless.OmegaPinnedRealEnergyCarrier anchor) (μ : TreeN → TreeN)   (hCauchy : LocalStar.Rootless.OmegaPinnedRealEnergyCauchy V μ)   (A : LocalStar.Rootless.OmegaPinnedRealEdgeApproxData V),   LocalStar.Rootless.OmegaRealBoundedEnergy (LocalStar.Rootless.omegaPinnedRealCauchyLimitPotential V μ hCauchy A)"
+      ],
+      "matched_terms": [
+        "p3cTailQ|p3fIncrementQ|p3qGap|p3q_layer_point_lower|p3p_transfer_column_bound|p3p_directed_unique|limit_of_approx|ApproxData|RCauchyMod|SequenceLifting|omegaConverges_le_of|sumRL.*(subset|ofQ|mul_left)|p3q_score_layers|p3r_odd_bound|p3q_J_partner"
+      ]
+    },
+    {
+      "module": "Rootless_Global.G0j55PathIntegratedRealEnergyClosure",
+      "source": "Interfaces/LocalGlobalBridge/Rootless_Global/G0j55PathIntegratedRealEnergyClosure.lean",
+      "line": 277,
+      "name": "omegaPinnedRealCauchyLimitCarrier_edgewise",
+      "kind": "theorem",
+      "scope": "D",
+      "module_status": "kernelgeprueft",
+      "sha256": "5158e6ae03d27584b899e89017c8522ff35ef6c3d53041ed314c63447fe8c920",
+      "registered_names": [
+        "LocalStar.Rootless.omegaPinnedRealCauchyLimitCarrier_edgewise"
+      ],
+      "registered_types": [
+        "∀ {anchor : LocalStar.Rootless.OmegaNode TreeN.zero}   (V : TreeN → LocalStar.Rootless.OmegaPinnedRealEnergyCarrier anchor) (μ : TreeN → TreeN)   (hCauchy : LocalStar.Rootless.OmegaPinnedRealEnergyCauchy V μ)   (A : LocalStar.Rootless.OmegaPinnedRealEdgeApproxData V),   LocalStar.Rootless.OmegaPinnedRealEdgewiseConverges V     (LocalStar.Rootless.omegaPinnedRealCauchyLimitCarrier V μ hCauchy A)"
+      ],
+      "matched_terms": [
+        "p3cTailQ|p3fIncrementQ|p3qGap|p3q_layer_point_lower|p3p_transfer_column_bound|p3p_directed_unique|limit_of_approx|ApproxData|RCauchyMod|SequenceLifting|omegaConverges_le_of|sumRL.*(subset|ofQ|mul_left)|p3q_score_layers|p3r_odd_bound|p3q_J_partner"
+      ]
+    },
+    {
+      "module": "Rootless_Global.G0j55PathIntegratedRealEnergyClosure",
+      "source": "Interfaces/LocalGlobalBridge/Rootless_Global/G0j55PathIntegratedRealEnergyClosure.lean",
+      "line": 292,
+      "name": "omegaPinnedRealCauchyLimitCarrier_strong",
+      "kind": "theorem",
+      "scope": "D",
+      "module_status": "kernelgeprueft",
+      "sha256": "5158e6ae03d27584b899e89017c8522ff35ef6c3d53041ed314c63447fe8c920",
+      "registered_names": [
+        "LocalStar.Rootless.omegaPinnedRealCauchyLimitCarrier_strong"
+      ],
+      "registered_types": [
+        "∀ {anchor : LocalStar.Rootless.OmegaNode TreeN.zero}   (V : TreeN → LocalStar.Rootless.OmegaPinnedRealEnergyCarrier anchor) (μ : TreeN → TreeN)   (hCauchy : LocalStar.Rootless.OmegaPinnedRealEnergyCauchy V μ)   (A : LocalStar.Rootless.OmegaPinnedRealEdgeApproxData V),   LocalStar.Rootless.OmegaPinnedRealStrongConverges V     (LocalStar.Rootless.omegaPinnedRealCauchyLimitCarrier V μ hCauchy A)"
+      ],
+      "matched_terms": [
+        "p3cTailQ|p3fIncrementQ|p3qGap|p3q_layer_point_lower|p3p_transfer_column_bound|p3p_directed_unique|limit_of_approx|ApproxData|RCauchyMod|SequenceLifting|omegaConverges_le_of|sumRL.*(subset|ofQ|mul_left)|p3q_score_layers|p3r_odd_bound|p3q_J_partner"
+      ]
+    },
+    {
+      "module": "Rootless_Global.G0j55PathIntegratedRealEnergyClosure",
+      "source": "Interfaces/LocalGlobalBridge/Rootless_Global/G0j55PathIntegratedRealEnergyClosure.lean",
+      "line": 304,
+      "name": "omegaPinnedRealCauchyLimitCarrier_unique",
+      "kind": "theorem",
+      "scope": "D",
+      "module_status": "kernelgeprueft",
+      "sha256": "5158e6ae03d27584b899e89017c8522ff35ef6c3d53041ed314c63447fe8c920",
+      "registered_names": [
+        "LocalStar.Rootless.omegaPinnedRealCauchyLimitCarrier_unique"
+      ],
+      "registered_types": [
+        "∀ {anchor : LocalStar.Rootless.OmegaNode TreeN.zero}   (V : TreeN → LocalStar.Rootless.OmegaPinnedRealEnergyCarrier anchor) (μ ν : TreeN → TreeN)   (hμ : LocalStar.Rootless.OmegaPinnedRealEnergyCauchy V μ) (hν : LocalStar.Rootless.OmegaPinnedRealEnergyCauchy V ν)   (A B : LocalStar.Rootless.OmegaPinnedRealEdgeApproxData V),   LocalStar.Rootless.omegaPinnedRealCauchyLimitCarrier V μ hμ A =     LocalStar.Rootless.omegaPinnedRealCauchyLimitCarrier V ν hν B"
+      ],
+      "matched_terms": [
+        "p3cTailQ|p3fIncrementQ|p3qGap|p3q_layer_point_lower|p3p_transfer_column_bound|p3p_directed_unique|limit_of_approx|ApproxData|RCauchyMod|SequenceLifting|omegaConverges_le_of|sumRL.*(subset|ofQ|mul_left)|p3q_score_layers|p3r_odd_bound|p3q_J_partner"
+      ]
+    },
+    {
+      "module": "Rootless_Global.G0j55PathIntegratedRealEnergyClosure",
+      "source": "Interfaces/LocalGlobalBridge/Rootless_Global/G0j55PathIntegratedRealEnergyClosure.lean",
+      "line": 317,
+      "name": "omegaPinnedRealCauchyLimitCarrier_rebase",
+      "kind": "theorem",
+      "scope": "D",
+      "module_status": "kernelgeprueft",
+      "sha256": "5158e6ae03d27584b899e89017c8522ff35ef6c3d53041ed314c63447fe8c920",
+      "registered_names": [
+        "LocalStar.Rootless.omegaPinnedRealCauchyLimitCarrier_rebase"
+      ],
+      "registered_types": [
+        "∀ {a : LocalStar.Rootless.OmegaNode TreeN.zero} (V : TreeN → LocalStar.Rootless.OmegaPinnedRealEnergyCarrier a)   (μ : TreeN → TreeN) (hCauchy : LocalStar.Rootless.OmegaPinnedRealEnergyCauchy V μ)   (A : LocalStar.Rootless.OmegaPinnedRealEdgeApproxData V) (b : LocalStar.Rootless.OmegaNode TreeN.zero),   LocalStar.Rootless.omegaPinnedRealRebase (LocalStar.Rootless.omegaPinnedRealCauchyLimitCarrier V μ hCauchy A) b =     LocalStar.Rootless.omegaPinnedRealCauchyLimitCarrier (fun n => LocalStar.Rootless.omegaPinnedRealRebase (V n) b) μ ⋯       (LocalStar.Rootless.omegaPinnedRealEdgeApproxData_rebase V A b)"
+      ],
+      "matched_terms": [
+        "p3cTailQ|p3fIncrementQ|p3qGap|p3q_layer_point_lower|p3p_transfer_column_bound|p3p_directed_unique|limit_of_approx|ApproxData|RCauchyMod|SequenceLifting|omegaConverges_le_of|sumRL.*(subset|ofQ|mul_left)|p3q_score_layers|p3r_odd_bound|p3q_J_partner"
+      ]
+    },
+    {
+      "module": "Rootless_Global.G0j56EdgeGradientFamilyClosure",
+      "source": "Interfaces/LocalGlobalBridge/Rootless_Global/G0j56EdgeGradientFamilyClosure.lean",
+      "line": 260,
+      "name": "omegaPinnedRealCauchyLimitCarrier_eq_gradientLimitCarrier",
+      "kind": "theorem",
+      "scope": "D",
+      "module_status": "kernelgeprueft",
+      "sha256": "71fd8ab563a31179dd918b6756ba723d0312546e50afeba86dd5a610041452cd",
+      "registered_names": [
+        "LocalStar.Rootless.omegaPinnedRealCauchyLimitCarrier_eq_gradientLimitCarrier"
+      ],
+      "registered_types": [
+        "∀ {anchor : LocalStar.Rootless.OmegaNode TreeN.zero}   (V : TreeN → LocalStar.Rootless.OmegaPinnedRealEnergyCarrier anchor) (μ : TreeN → TreeN)   (hμ : LocalStar.Rootless.OmegaPinnedRealEnergyCauchy V μ) (A : LocalStar.Rootless.OmegaPinnedRealEdgeApproxData V),   LocalStar.Rootless.omegaPinnedRealCauchyLimitCarrier V μ hμ A =     LocalStar.Rootless.omegaPinnedRealGradientLimitCarrier V μ hμ       (LocalStar.Rootless.omegaPinnedRealCauchyLimitGradient V μ hμ A) ⋯"
+      ],
+      "matched_terms": [
+        "p3cTailQ|p3fIncrementQ|p3qGap|p3q_layer_point_lower|p3p_transfer_column_bound|p3p_directed_unique|limit_of_approx|ApproxData|RCauchyMod|SequenceLifting|omegaConverges_le_of|sumRL.*(subset|ofQ|mul_left)|p3q_score_layers|p3r_odd_bound|p3q_J_partner"
+      ]
+    },
+    {
+      "module": "Rootless_Global.G0j58ExplicitRationalEdgeClosure",
+      "source": "Interfaces/LocalGlobalBridge/Rootless_Global/G0j58ExplicitRationalEdgeClosure.lean",
+      "line": 16,
+      "name": "omegaPinnedRealPointwiseEdgeApproxData",
+      "kind": "def",
+      "scope": "D",
+      "module_status": "kernelgeprueft",
+      "sha256": "c040d97a1c6f5242b7e805f6c4f1057993d742fbf69e8d90f9d28e2adfa4e5b1",
+      "registered_names": [],
+      "registered_types": [],
+      "matched_terms": [
+        "p3cTailQ|p3fIncrementQ|p3qGap|p3q_layer_point_lower|p3p_transfer_column_bound|p3p_directed_unique|limit_of_approx|ApproxData|RCauchyMod|SequenceLifting|omegaConverges_le_of|sumRL.*(subset|ofQ|mul_left)|p3q_score_layers|p3r_odd_bound|p3q_J_partner"
+      ]
+    },
+    {
+      "module": "Rootless_Global.G0j59CofinalRationalChartClosure",
+      "source": "Interfaces/LocalGlobalBridge/Rootless_Global/G0j59CofinalRationalChartClosure.lean",
+      "line": 22,
+      "name": "omegaPinnedRealCofinalRationalEdgeCharts_approxData",
+      "kind": "def",
+      "scope": "D",
+      "module_status": "kernelgeprueft",
+      "sha256": "d2dbbece65ac2fb5331d375dbc7af763dcf8b15edefe2300b5efa61d1264327f",
+      "registered_names": [],
+      "registered_types": [],
+      "matched_terms": [
+        "p3cTailQ|p3fIncrementQ|p3qGap|p3q_layer_point_lower|p3p_transfer_column_bound|p3p_directed_unique|limit_of_approx|ApproxData|RCauchyMod|SequenceLifting|omegaConverges_le_of|sumRL.*(subset|ofQ|mul_left)|p3q_score_layers|p3r_odd_bound|p3q_J_partner"
+      ]
+    },
+    {
+      "module": "Rootless_Global.G0j59CofinalRationalChartClosure",
+      "source": "Interfaces/LocalGlobalBridge/Rootless_Global/G0j59CofinalRationalChartClosure.lean",
+      "line": 188,
+      "name": "omegaPinnedRealCofinalRationalEdgeCharts_limit_independent",
+      "kind": "theorem",
+      "scope": "D",
+      "module_status": "kernelgeprueft",
+      "sha256": "d2dbbece65ac2fb5331d375dbc7af763dcf8b15edefe2300b5efa61d1264327f",
+      "registered_names": [
+        "LocalStar.Rootless.omegaPinnedRealCofinalRationalEdgeCharts_limit_independent"
+      ],
+      "registered_types": [
+        "∀ {anchor : LocalStar.Rootless.OmegaNode TreeN.zero}   (V : TreeN → LocalStar.Rootless.OmegaPinnedRealEnergyCarrier anchor) (μ ν : TreeN → TreeN)   (hμ : LocalStar.Rootless.OmegaPinnedRealEnergyCauchy V μ) (hν : LocalStar.Rootless.OmegaPinnedRealEnergyCauchy V ν)   (D E : LocalStar.Rootless.OmegaPinnedRealCofinalRationalEdgeCharts V),   LocalStar.Rootless.omegaPinnedRealCauchyLimitCarrier V μ hμ       (LocalStar.Rootless.omegaPinnedRealCofinalRationalEdgeCharts_approxData V D) =     LocalStar.Rootless.omegaPinnedRealCauchyLimitCarrier V ν hν       (LocalStar.Rootless.omegaPinnedRealCofinalRationalEdgeCharts_approxData V E)"
+      ],
+      "matched_terms": [
+        "p3cTailQ|p3fIncrementQ|p3qGap|p3q_layer_point_lower|p3p_transfer_column_bound|p3p_directed_unique|limit_of_approx|ApproxData|RCauchyMod|SequenceLifting|omegaConverges_le_of|sumRL.*(subset|ofQ|mul_left)|p3q_score_layers|p3r_odd_bound|p3q_J_partner"
+      ]
+    },
+    {
+      "module": "Rootless_Global.G306TightEnergySuprema",
+      "source": "Interfaces/LocalGlobalBridge/Rootless_Global/G306TightEnergySuprema.lean",
+      "line": 9,
+      "name": "omegaEnergyLUB_le_core_add_tail",
+      "kind": "theorem",
+      "scope": "D",
+      "module_status": "kernelgeprueft",
+      "sha256": "8e65c0cb315ece5d56384db90c0ef775ac348a8bd276d428f8c3204bcf0ffef2",
+      "registered_names": [
+        "LocalStar.Rootless.omegaEnergyLUB_le_core_add_tail"
+      ],
+      "registered_types": [
+        "∀ (W : LocalStar.Rootless.OmegaNode TreeN.zero → TreeR QStar) (E : TreeR QStar),   TreeR.IsLUB (LocalStar.Rootless.OmegaRealSampleEnergySet W) E →     ∀ (M : LocalStar.Rootless.OmegaOrientedEdge TreeN.zero → TreeR QStar),       (∀ (e : LocalStar.Rootless.OmegaOrientedEdge TreeN.zero), LocalStar.Rootless.omegaRealEdgeCost W e ≤ M e) →         ∀ (H : List (LocalStar.Rootless.OmegaOrientedEdge TreeN.zero)),           ListOps.NodupL H →             ∀ (k : TreeN),               (∀ (F : List (LocalStar.Rootless.OmegaOrientedEdge TreeN.zero)),                   ListOps.NodupL F →                     LocalStar.SComplex.sumRL (LocalStar.filterL (fun e => !LocalStar.memB e H) F) M ≤                       TreeR.ofQ (TOField.eps k)) →                 E ≤ LocalStar.Rootless.omegaRealEnergyOn W H + TreeR.ofQ (TOField.eps k)"
+      ],
+      "matched_terms": [
+        "p3cTailQ|p3fIncrementQ|p3qGap|p3q_layer_point_lower|p3p_transfer_column_bound|p3p_directed_unique|limit_of_approx|ApproxData|RCauchyMod|SequenceLifting|omegaConverges_le_of|sumRL.*(subset|ofQ|mul_left)|p3q_score_layers|p3r_odd_bound|p3q_J_partner"
+      ]
+    },
+    {
+      "module": "Rootless_Global.G381RealEnergyPerturbation",
+      "source": "Interfaces/LocalGlobalBridge/Rootless_Global/G381RealEnergyPerturbation.lean",
+      "line": 35,
+      "name": "omegaRealSumSquare_budget_uniform",
+      "kind": "theorem",
+      "scope": "D",
+      "module_status": "kernelgeprueft",
+      "sha256": "89a0bae58013eb81214aa965510b20fc9b15a4790ba52dbd8e2a36801e05c136",
+      "registered_names": [
+        "LocalStar.Rootless.omegaRealSumSquare_budget_uniform"
+      ],
+      "registered_types": [
+        "∀ (M : QStar),   𝟘 ≤ M →     ∀ (k : TreeN),       ∃ j,         ∀ {α : Type} (L : List α) (a d : α → TreeR QStar),           (LocalStar.SComplex.sumRL L fun x => a x * a x) ≤ TreeR.ofQ M →             (LocalStar.SComplex.sumRL L fun x => d x * d x) ≤ TreeR.ofQ (TOField.eps j) →               (LocalStar.SComplex.sumRL L fun x => (a x + d x) * (a x + d x)) ≤                 (LocalStar.SComplex.sumRL L fun x => a x * a x) + TreeR.ofQ (TOField.eps k)"
+      ],
+      "matched_terms": [
+        "p3cTailQ|p3fIncrementQ|p3qGap|p3q_layer_point_lower|p3p_transfer_column_bound|p3p_directed_unique|limit_of_approx|ApproxData|RCauchyMod|SequenceLifting|omegaConverges_le_of|sumRL.*(subset|ofQ|mul_left)|p3q_score_layers|p3r_odd_bound|p3q_J_partner"
+      ]
+    },
+    {
+      "module": "Rootless_Global.G491RealSectorLevelCapacity",
+      "source": "Interfaces/LocalGlobalBridge/Rootless_Global/G491RealSectorLevelCapacity.lean",
+      "line": 63,
+      "name": "omegaRealSectorLevel_null_capacity",
+      "kind": "theorem",
+      "scope": "D",
+      "module_status": "kernelgeprueft",
+      "sha256": "110a1cfc051b8ec85f36eaf9337602e12f97fe68afd1bd16c91467f90f06c5bd",
+      "registered_names": [
+        "LocalStar.Rootless.omegaRealSectorLevel_null_capacity"
+      ],
+      "registered_types": [
+        "∀ (q : TreeN),   𝟘 < TField.natCast q →     𝟘 < TField.natCast q + -𝟙 →       ∀ (root : LocalStar.Rootless.OmegaNode TreeN.zero) (V : LocalStar.Rootless.OmegaNode TreeN.zero → TreeR QStar),         LocalStar.Rootless.OmegaSelectedRealMeanSquareNull root q V →           ∀ (M : TreeR QStar),             (∀ (F : List (LocalStar.Rootless.OmegaOrientedEdge TreeN.zero)),                 ListOps.NodupL F → LocalStar.Rootless.omegaRealEnergyOn V F ≤ M) →               ∀ (n : TreeN),                 (LocalStar.SComplex.sumRL (LocalStar.Rootless.omegaSectorWords q n) fun w =>                     V (LocalStar.Rootless.omegaSelectedWordNode TreeN.zero root w) *                       V (LocalStar.Rootless.omegaSelectedWordNode TreeN.zero root w)) ≤                   TreeR.ofQ (TField.inv (TField.natCast q + -𝟙)) * M"
+      ],
+      "matched_terms": [
+        "p3cTailQ|p3fIncrementQ|p3qGap|p3q_layer_point_lower|p3p_transfer_column_bound|p3p_directed_unique|limit_of_approx|ApproxData|RCauchyMod|SequenceLifting|omegaConverges_le_of|sumRL.*(subset|ofQ|mul_left)|p3q_score_layers|p3r_odd_bound|p3q_J_partner"
+      ]
+    },
+    {
+      "module": "Rootless_Global.G492RealSectorFluxLimit",
+      "source": "Interfaces/LocalGlobalBridge/Rootless_Global/G492RealSectorFluxLimit.lean",
+      "line": 19,
+      "name": "omegaRealListProduct_close_zero",
+      "kind": "theorem",
+      "scope": "D",
+      "module_status": "kernelgeprueft",
+      "sha256": "a587fd58c76b15d296bc33aa79ec7e791b30248e11b5377ae2009ddfc6ad24bf",
+      "registered_names": [
+        "LocalStar.Rootless.omegaRealListProduct_close_zero"
+      ],
+      "registered_types": [
+        "∀ {α : Type} (L : List α) (f g : α → TreeR QStar) (r s : TreeR QStar),   𝟘 ≤ r →     r * s = 𝟙 →       ∀ (e : QStar),         ((r * LocalStar.SComplex.sumRL L fun a => f a * f a) + s * LocalStar.SComplex.sumRL L fun a => g a * g a) ≤             TreeR.ofQ e →           (LocalStar.Rootless.omegaRealTwo * LocalStar.SComplex.sumRL L fun a => f a * g a).RClose 𝟘 e"
+      ],
+      "matched_terms": [
+        "p3cTailQ|p3fIncrementQ|p3qGap|p3q_layer_point_lower|p3p_transfer_column_bound|p3p_directed_unique|limit_of_approx|ApproxData|RCauchyMod|SequenceLifting|omegaConverges_le_of|sumRL.*(subset|ofQ|mul_left)|p3q_score_layers|p3r_odd_bound|p3q_J_partner"
+      ]
+    },
+    {
+      "module": "Rootless_Global.G542HaarGlobalNamedEnergyLimit",
+      "source": "Interfaces/LocalGlobalBridge/Rootless_Global/G542HaarGlobalNamedEnergyLimit.lean",
+      "line": 67,
+      "name": "omegaHaarNamedEnergyApproxData",
+      "kind": "def",
+      "scope": "D",
+      "module_status": "kernelgeprueft",
+      "sha256": "1ddb13ca6fb31f906bf6ace81edbcf9d26334b267f45704f35bdb908110994f9",
+      "registered_names": [],
+      "registered_types": [],
+      "matched_terms": [
+        "p3cTailQ|p3fIncrementQ|p3qGap|p3q_layer_point_lower|p3p_transfer_column_bound|p3p_directed_unique|limit_of_approx|ApproxData|RCauchyMod|SequenceLifting|omegaConverges_le_of|sumRL.*(subset|ofQ|mul_left)|p3q_score_layers|p3r_odd_bound|p3q_J_partner"
+      ]
+    },
+    {
+      "module": "Rootless_Global.G596MarkedShellProjector",
+      "source": "Interfaces/LocalGlobalBridge/Rootless_Global/G596MarkedShellProjector.lean",
+      "line": 55,
+      "name": "r164RealSumOnes",
+      "kind": "theorem",
+      "scope": "D",
+      "module_status": "kernelgeprueft",
+      "sha256": "1e76b87413a73e4fd26475331ee6127004b5221634bb9ed9496c6be460f493d0",
+      "registered_names": [
+        "LocalStar.Rootless.r164RealSumOnes"
+      ],
+      "registered_types": [
+        "∀ {α : Type} (F : List α), (LocalStar.SComplex.sumRL F fun x => 𝟙) = TreeR.ofQ (TField.natCast (LocalStar.countL F))"
+      ],
+      "matched_terms": [
+        "p3cTailQ|p3fIncrementQ|p3qGap|p3q_layer_point_lower|p3p_transfer_column_bound|p3p_directed_unique|limit_of_approx|ApproxData|RCauchyMod|SequenceLifting|omegaConverges_le_of|sumRL.*(subset|ofQ|mul_left)|p3q_score_layers|p3r_odd_bound|p3q_J_partner"
+      ]
+    },
+    {
+      "module": "TreeAnalysis.ApproxClosure",
+      "source": "Research/Integration/TreeAnalysis/ApproxClosure.lean",
+      "line": 276,
+      "name": "rcauchyMod_of_approx",
+      "kind": "theorem",
+      "scope": "D",
+      "module_status": "kernelgeprueft",
+      "sha256": "d47da1e2661b8d18c4ea87d2e310b8805ffaeeb516a13bf8a09458b48b41abaf",
+      "registered_names": [
+        "TreeR.Tracked.rcauchyMod_of_approx"
+      ],
+      "registered_types": [
+        "∀ {K : Type} [inst : TOField K] {f : TreeN → TreeR K} {q : TreeN → K} {M μ : TreeN → TreeN},   TreeR.ApproxData f q M → TOField.IsModulus q μ → TreeR.RCauchyMod f fun k => (M k.succ.succ).maxN (μ k.succ)"
+      ],
+      "matched_terms": [
+        "p3cTailQ|p3fIncrementQ|p3qGap|p3q_layer_point_lower|p3p_transfer_column_bound|p3p_directed_unique|limit_of_approx|ApproxData|RCauchyMod|SequenceLifting|omegaConverges_le_of|sumRL.*(subset|ofQ|mul_left)|p3q_score_layers|p3r_odd_bound|p3q_J_partner"
+      ]
+    },
+    {
+      "module": "TreeAnalysis.ApproxClosure",
+      "source": "Research/Integration/TreeAnalysis/ApproxClosure.lean",
+      "line": 353,
+      "name": "mul_approx",
+      "kind": "theorem",
+      "scope": "D",
+      "module_status": "kernelgeprueft",
+      "sha256": "d47da1e2661b8d18c4ea87d2e310b8805ffaeeb516a13bf8a09458b48b41abaf",
+      "registered_names": [
+        "TreeR.Tracked.mul_approx"
+      ],
+      "registered_types": [
+        "∀ {K : Type} [inst : TOField K] {f g : TreeN → TreeR K} (T : TreeR.Tracked f) (S : TreeR.Tracked g),   TreeR.ApproxData (fun i => f i * g i) (fun i => T.q i * S.q i) (T.mulM S)"
+      ],
+      "matched_terms": [
+        "p3cTailQ|p3fIncrementQ|p3qGap|p3q_layer_point_lower|p3p_transfer_column_bound|p3p_directed_unique|limit_of_approx|ApproxData|RCauchyMod|SequenceLifting|omegaConverges_le_of|sumRL.*(subset|ofQ|mul_left)|p3q_score_layers|p3r_odd_bound|p3q_J_partner"
+      ]
+    },
+    {
+      "module": "TreeAnalysis.CompletenessScope",
+      "source": "Foundation/Completions/TreeAnalysis/CompletenessScope.lean",
+      "line": 277,
+      "name": "RCauchyMod",
+      "kind": "def",
+      "scope": "D",
+      "module_status": "kernelgeprueft",
+      "sha256": "3a24762217ce983db3dacfdc557c3197fa3a88f5f6735127b557469190b0ebb7",
+      "registered_names": [],
+      "registered_types": [],
+      "matched_terms": [
+        "p3cTailQ|p3fIncrementQ|p3qGap|p3q_layer_point_lower|p3p_transfer_column_bound|p3p_directed_unique|limit_of_approx|ApproxData|RCauchyMod|SequenceLifting|omegaConverges_le_of|sumRL.*(subset|ofQ|mul_left)|p3q_score_layers|p3r_odd_bound|p3q_J_partner"
+      ]
+    },
+    {
+      "module": "TreeAnalysis.CompletenessScope",
+      "source": "Foundation/Completions/TreeAnalysis/CompletenessScope.lean",
+      "line": 290,
+      "name": "SequenceLifting",
+      "kind": "def",
+      "scope": "D",
+      "module_status": "kernelgeprueft",
+      "sha256": "3a24762217ce983db3dacfdc557c3197fa3a88f5f6735127b557469190b0ebb7",
+      "registered_names": [],
+      "registered_types": [],
+      "matched_terms": [
+        "p3cTailQ|p3fIncrementQ|p3qGap|p3q_layer_point_lower|p3p_transfer_column_bound|p3p_directed_unique|limit_of_approx|ApproxData|RCauchyMod|SequenceLifting|omegaConverges_le_of|sumRL.*(subset|ofQ|mul_left)|p3q_score_layers|p3r_odd_bound|p3q_J_partner"
+      ]
+    },
+    {
+      "module": "TreeAnalysis.CompletenessScope",
+      "source": "Foundation/Completions/TreeAnalysis/CompletenessScope.lean",
+      "line": 299,
+      "name": "complete_of_lifting",
+      "kind": "theorem",
+      "scope": "D",
+      "module_status": "kernelgeprueft",
+      "sha256": "3a24762217ce983db3dacfdc557c3197fa3a88f5f6735127b557469190b0ebb7",
+      "registered_names": [
+        "TreeR.complete_of_lifting"
+      ],
+      "registered_types": [
+        "∀ {K : Type} [inst : TOField K], TreeR.SequenceLifting K → TreeR.UnrestrictedCompleteness K"
+      ],
+      "matched_terms": [
+        "p3cTailQ|p3fIncrementQ|p3qGap|p3q_layer_point_lower|p3p_transfer_column_bound|p3p_directed_unique|limit_of_approx|ApproxData|RCauchyMod|SequenceLifting|omegaConverges_le_of|sumRL.*(subset|ofQ|mul_left)|p3q_score_layers|p3r_odd_bound|p3q_J_partner"
+      ]
+    },
+    {
+      "module": "TreeAnalysis.CompletenessScope",
+      "source": "Foundation/Completions/TreeAnalysis/CompletenessScope.lean",
+      "line": 315,
+      "name": "complete_of_lifting_choice",
+      "kind": "theorem",
+      "scope": "D",
+      "module_status": "kernelgeprueft",
+      "sha256": "3a24762217ce983db3dacfdc557c3197fa3a88f5f6735127b557469190b0ebb7",
+      "registered_names": [
+        "TreeR.complete_of_lifting_choice"
+      ],
+      "registered_types": [
+        "∀ {K : Type} [inst : TOField K],   TreeR.SequenceLifting K → TreeR.ChoiceNN → ∀ (f : TreeN → TreeR K), TreeR.RCauchy f → ∃ L, TreeR.ConvergesTo f L"
+      ],
+      "matched_terms": [
+        "p3cTailQ|p3fIncrementQ|p3qGap|p3q_layer_point_lower|p3p_transfer_column_bound|p3p_directed_unique|limit_of_approx|ApproxData|RCauchyMod|SequenceLifting|omegaConverges_le_of|sumRL.*(subset|ofQ|mul_left)|p3q_score_layers|p3r_odd_bound|p3q_J_partner"
+      ]
+    },
+    {
+      "module": "TreeAnalysis.CompletenessStrength",
+      "source": "Foundation/Completions/TreeAnalysis/CompletenessStrength.lean",
+      "line": 75,
+      "name": "rcauchyMod_close",
+      "kind": "theorem",
+      "scope": "D",
+      "module_status": "kernelgeprueft",
+      "sha256": "ff65dde87f731e618eef67c0fcf732bff3f727ef180c1a104e676180d193032e",
+      "registered_names": [
+        "TreeR.rcauchyMod_close"
+      ],
+      "registered_types": [
+        "∀ {K : Type} [inst : TOField K] {f : TreeN → TreeR K} {ν : TreeN → TreeN},   TreeR.RCauchyMod f ν → ∀ {k i j : TreeN}, (ν k).PathLE i → (ν k).PathLE j → (f i).RClose (f j) (TOField.eps k)"
+      ],
+      "matched_terms": [
+        "p3cTailQ|p3fIncrementQ|p3qGap|p3q_layer_point_lower|p3p_transfer_column_bound|p3p_directed_unique|limit_of_approx|ApproxData|RCauchyMod|SequenceLifting|omegaConverges_le_of|sumRL.*(subset|ofQ|mul_left)|p3q_score_layers|p3r_odd_bound|p3q_J_partner"
+      ]
+    },
+    {
+      "module": "TreeAnalysis.CompletenessStrength",
+      "source": "Foundation/Completions/TreeAnalysis/CompletenessStrength.lean",
+      "line": 80,
+      "name": "rcauchyMod_iff_close",
+      "kind": "theorem",
+      "scope": "D",
+      "module_status": "kernelgeprueft",
+      "sha256": "ff65dde87f731e618eef67c0fcf732bff3f727ef180c1a104e676180d193032e",
+      "registered_names": [
+        "TreeR.rcauchyMod_iff_close"
+      ],
+      "registered_types": [
+        "∀ {K : Type} [inst : TOField K] (f : TreeN → TreeR K) (ν : TreeN → TreeN),   (TreeR.RCauchyMod f ν → ∀ (k i j : TreeN), (ν k).PathLE i → (ν k).PathLE j → (f i).RClose (f j) (TOField.eps k)) ∧     ((∀ (k i j : TreeN), (ν k).PathLE i → (ν k).PathLE j → (f i).RClose (f j) (TOField.eps k)) → TreeR.RCauchyMod f ν)"
+      ],
+      "matched_terms": [
+        "p3cTailQ|p3fIncrementQ|p3qGap|p3q_layer_point_lower|p3p_transfer_column_bound|p3p_directed_unique|limit_of_approx|ApproxData|RCauchyMod|SequenceLifting|omegaConverges_le_of|sumRL.*(subset|ofQ|mul_left)|p3q_score_layers|p3r_odd_bound|p3q_J_partner"
+      ]
+    },
+    {
+      "module": "TreeAnalysis.CompletenessStrength",
+      "source": "Foundation/Completions/TreeAnalysis/CompletenessStrength.lean",
+      "line": 98,
+      "name": "rcauchy_of_rcauchyMod",
+      "kind": "theorem",
+      "scope": "D",
+      "module_status": "kernelgeprueft",
+      "sha256": "ff65dde87f731e618eef67c0fcf732bff3f727ef180c1a104e676180d193032e",
+      "registered_names": [
+        "TreeR.rcauchy_of_rcauchyMod"
+      ],
+      "registered_types": [
+        "∀ {K : Type} [inst : TOField K] {f : TreeN → TreeR K} {ν : TreeN → TreeN}, TreeR.RCauchyMod f ν → TreeR.RCauchy f"
+      ],
+      "matched_terms": [
+        "p3cTailQ|p3fIncrementQ|p3qGap|p3q_layer_point_lower|p3p_transfer_column_bound|p3p_directed_unique|limit_of_approx|ApproxData|RCauchyMod|SequenceLifting|omegaConverges_le_of|sumRL.*(subset|ofQ|mul_left)|p3q_score_layers|p3r_odd_bound|p3q_J_partner"
+      ]
+    },
+    {
+      "module": "TreeAnalysis.CompletenessStrength",
+      "source": "Foundation/Completions/TreeAnalysis/CompletenessStrength.lean",
+      "line": 112,
+      "name": "rcauchyMod_of_converges_mod",
+      "kind": "theorem",
+      "scope": "D",
+      "module_status": "kernelgeprueft",
+      "sha256": "ff65dde87f731e618eef67c0fcf732bff3f727ef180c1a104e676180d193032e",
+      "registered_names": [
+        "TreeR.rcauchyMod_of_converges_mod"
+      ],
+      "registered_types": [
+        "∀ {K : Type} [inst : TOField K] {f : TreeN → TreeR K} {L : TreeR K} {μ : TreeN → TreeN},   (∀ (k n : TreeN), (μ k).PathLE n → (f n).RClose L (TOField.eps k)) → TreeR.RCauchyMod f fun k => μ k.succ"
+      ],
+      "matched_terms": [
+        "p3cTailQ|p3fIncrementQ|p3qGap|p3q_layer_point_lower|p3p_transfer_column_bound|p3p_directed_unique|limit_of_approx|ApproxData|RCauchyMod|SequenceLifting|omegaConverges_le_of|sumRL.*(subset|ofQ|mul_left)|p3q_score_layers|p3r_odd_bound|p3q_J_partner"
+      ]
+    },
+    {
+      "module": "TreeAnalysis.CompletenessStrength",
+      "source": "Foundation/Completions/TreeAnalysis/CompletenessStrength.lean",
+      "line": 153,
+      "name": "rcauchyMod_ofQ",
+      "kind": "theorem",
+      "scope": "D",
+      "module_status": "kernelgeprueft",
+      "sha256": "ff65dde87f731e618eef67c0fcf732bff3f727ef180c1a104e676180d193032e",
+      "registered_names": [
+        "TreeR.rcauchyMod_ofQ"
+      ],
+      "registered_types": [
+        "∀ {K : Type} [inst : TOField K] {s : TreeN → K} {μ : TreeN → TreeN},   TOField.IsModulus s μ → TreeR.RCauchyMod (fun n => TreeR.ofQ (s n)) μ"
+      ],
+      "matched_terms": [
+        "p3cTailQ|p3fIncrementQ|p3qGap|p3q_layer_point_lower|p3p_transfer_column_bound|p3p_directed_unique|limit_of_approx|ApproxData|RCauchyMod|SequenceLifting|omegaConverges_le_of|sumRL.*(subset|ofQ|mul_left)|p3q_score_layers|p3r_odd_bound|p3q_J_partner"
+      ]
+    },
+    {
+      "module": "TreeAnalysis.CompletenessStrength",
+      "source": "Foundation/Completions/TreeAnalysis/CompletenessStrength.lean",
+      "line": 158,
+      "name": "isModulus_of_rcauchyMod_ofQ",
+      "kind": "theorem",
+      "scope": "D",
+      "module_status": "kernelgeprueft",
+      "sha256": "ff65dde87f731e618eef67c0fcf732bff3f727ef180c1a104e676180d193032e",
+      "registered_names": [
+        "TreeR.isModulus_of_rcauchyMod_ofQ"
+      ],
+      "registered_types": [
+        "∀ {K : Type} [inst : TOField K] {s : TreeN → K} {μ : TreeN → TreeN},   TreeR.RCauchyMod (fun n => TreeR.ofQ (s n)) μ → TOField.IsModulus s μ"
+      ],
+      "matched_terms": [
+        "p3cTailQ|p3fIncrementQ|p3qGap|p3q_layer_point_lower|p3p_transfer_column_bound|p3p_directed_unique|limit_of_approx|ApproxData|RCauchyMod|SequenceLifting|omegaConverges_le_of|sumRL.*(subset|ofQ|mul_left)|p3q_score_layers|p3r_odd_bound|p3q_J_partner"
+      ]
+    },
+    {
+      "module": "TreeAnalysis.CompletenessStrength",
+      "source": "Foundation/Completions/TreeAnalysis/CompletenessStrength.lean",
+      "line": 264,
+      "name": "ApproxData",
+      "kind": "def",
+      "scope": "D",
+      "module_status": "kernelgeprueft",
+      "sha256": "ff65dde87f731e618eef67c0fcf732bff3f727ef180c1a104e676180d193032e",
+      "registered_names": [],
+      "registered_types": [],
+      "matched_terms": [
+        "p3cTailQ|p3fIncrementQ|p3qGap|p3q_layer_point_lower|p3p_transfer_column_bound|p3p_directed_unique|limit_of_approx|ApproxData|RCauchyMod|SequenceLifting|omegaConverges_le_of|sumRL.*(subset|ofQ|mul_left)|p3q_score_layers|p3r_odd_bound|p3q_J_partner"
+      ]
+    },
+    {
+      "module": "TreeAnalysis.CompletenessStrength",
+      "source": "Foundation/Completions/TreeAnalysis/CompletenessStrength.lean",
+      "line": 268,
+      "name": "approxData_of_pointwise",
+      "kind": "theorem",
+      "scope": "D",
+      "module_status": "kernelgeprueft",
+      "sha256": "ff65dde87f731e618eef67c0fcf732bff3f727ef180c1a104e676180d193032e",
+      "registered_names": [
+        "TreeR.approxData_of_pointwise"
+      ],
+      "registered_types": [
+        "∀ {K : Type} [inst : TOField K] {f : TreeN → TreeR K} {q : TreeN → K},   (∀ (i : TreeN), (f i).RClose (TreeR.ofQ (q i)) (TOField.eps i)) → TreeR.ApproxData f q fun k => k"
+      ],
+      "matched_terms": [
+        "p3cTailQ|p3fIncrementQ|p3qGap|p3q_layer_point_lower|p3p_transfer_column_bound|p3p_directed_unique|limit_of_approx|ApproxData|RCauchyMod|SequenceLifting|omegaConverges_le_of|sumRL.*(subset|ofQ|mul_left)|p3q_score_layers|p3r_odd_bound|p3q_J_partner"
+      ]
+    },
+    {
+      "module": "TreeAnalysis.CompletenessStrength",
+      "source": "Foundation/Completions/TreeAnalysis/CompletenessStrength.lean",
+      "line": 276,
+      "name": "approx_isModulus",
+      "kind": "theorem",
+      "scope": "D",
+      "module_status": "kernelgeprueft",
+      "sha256": "ff65dde87f731e618eef67c0fcf732bff3f727ef180c1a104e676180d193032e",
+      "registered_names": [
+        "TreeR.approx_isModulus"
+      ],
+      "registered_types": [
+        "∀ {K : Type} [inst : TOField K] {f : TreeN → TreeR K} {ν : TreeN → TreeN},   TreeR.RCauchyMod f ν →     ∀ {q : TreeN → K} {M : TreeN → TreeN}, TreeR.ApproxData f q M → TOField.IsModulus q (TreeR.approxMod ν M)"
+      ],
+      "matched_terms": [
+        "p3cTailQ|p3fIncrementQ|p3qGap|p3q_layer_point_lower|p3p_transfer_column_bound|p3p_directed_unique|limit_of_approx|ApproxData|RCauchyMod|SequenceLifting|omegaConverges_le_of|sumRL.*(subset|ofQ|mul_left)|p3q_score_layers|p3r_odd_bound|p3q_J_partner"
+      ]
+    },
+    {
+      "module": "TreeAnalysis.CompletenessStrength",
+      "source": "Foundation/Completions/TreeAnalysis/CompletenessStrength.lean",
+      "line": 295,
+      "name": "approxSeq_converges",
+      "kind": "theorem",
+      "scope": "D",
+      "module_status": "kernelgeprueft",
+      "sha256": "ff65dde87f731e618eef67c0fcf732bff3f727ef180c1a104e676180d193032e",
+      "registered_names": [
+        "TreeR.approxSeq_converges"
+      ],
+      "registered_types": [
+        "∀ {K : Type} [inst : TOField K] {f : TreeN → TreeR K} {ν : TreeN → TreeN} (hc : TreeR.RCauchyMod f ν) {q : TreeN → K}   {M : TreeN → TreeN} (hq : TreeR.ApproxData f q M) (k i : TreeN),   ((TreeR.approxMod ν M k.succ).maxN (M k.succ)).PathLE i →     (f i).RClose (TreeR.mkR (TreeR.approxSeq hc hq)) (TOField.eps k)"
+      ],
+      "matched_terms": [
+        "p3cTailQ|p3fIncrementQ|p3qGap|p3q_layer_point_lower|p3p_transfer_column_bound|p3p_directed_unique|limit_of_approx|ApproxData|RCauchyMod|SequenceLifting|omegaConverges_le_of|sumRL.*(subset|ofQ|mul_left)|p3q_score_layers|p3r_odd_bound|p3q_J_partner"
+      ]
+    },
+    {
+      "module": "TreeAnalysis.CompletenessStrength",
+      "source": "Foundation/Completions/TreeAnalysis/CompletenessStrength.lean",
+      "line": 306,
+      "name": "limit_of_approx",
+      "kind": "theorem",
+      "scope": "D",
+      "module_status": "kernelgeprueft",
+      "sha256": "ff65dde87f731e618eef67c0fcf732bff3f727ef180c1a104e676180d193032e",
+      "registered_names": [
+        "TreeR.limit_of_approx"
+      ],
+      "registered_types": [
+        "∀ {K : Type} [inst : TOField K] {f : TreeN → TreeR K} {ν : TreeN → TreeN},   TreeR.RCauchyMod f ν → ∀ {q : TreeN → K} {M : TreeN → TreeN}, TreeR.ApproxData f q M → ∃ L, TreeR.ConvergesTo f L"
+      ],
+      "matched_terms": [
+        "p3cTailQ|p3fIncrementQ|p3qGap|p3q_layer_point_lower|p3p_transfer_column_bound|p3p_directed_unique|limit_of_approx|ApproxData|RCauchyMod|SequenceLifting|omegaConverges_le_of|sumRL.*(subset|ofQ|mul_left)|p3q_score_layers|p3r_odd_bound|p3q_J_partner"
+      ]
+    },
+    {
+      "module": "TreeAnalysis.CompletenessStrength",
+      "source": "Foundation/Completions/TreeAnalysis/CompletenessStrength.lean",
+      "line": 311,
+      "name": "close_of_cauchy_of_converges",
+      "kind": "theorem",
+      "scope": "D",
+      "module_status": "kernelgeprueft",
+      "sha256": "ff65dde87f731e618eef67c0fcf732bff3f727ef180c1a104e676180d193032e",
+      "registered_names": [
+        "TreeR.close_of_cauchy_of_converges"
+      ],
+      "registered_types": [
+        "∀ {K : Type} [inst : TOField K] {f : TreeN → TreeR K} {ν : TreeN → TreeN},   TreeR.RCauchyMod f ν →     ∀ {L : TreeR K}, TreeR.ConvergesTo f L → ∀ {k i : TreeN}, (ν k).PathLE i → (f i).RClose L (TOField.eps k)"
+      ],
+      "matched_terms": [
+        "p3cTailQ|p3fIncrementQ|p3qGap|p3q_layer_point_lower|p3p_transfer_column_bound|p3p_directed_unique|limit_of_approx|ApproxData|RCauchyMod|SequenceLifting|omegaConverges_le_of|sumRL.*(subset|ofQ|mul_left)|p3q_score_layers|p3r_odd_bound|p3q_J_partner"
+      ]
+    },
+    {
+      "module": "TreeAnalysis.CompletenessStrength",
+      "source": "Foundation/Completions/TreeAnalysis/CompletenessStrength.lean",
+      "line": 323,
+      "name": "TrackedCauchyTower.approx",
+      "kind": "theorem",
+      "scope": "D",
+      "module_status": "kernelgeprueft",
+      "sha256": "ff65dde87f731e618eef67c0fcf732bff3f727ef180c1a104e676180d193032e",
+      "registered_names": [
+        "TreeR.TrackedCauchyTower.approx"
+      ],
+      "registered_types": [
+        "∀ {K : Type} [inst : TOField K] (T : TreeR.TrackedCauchyTower K),   TreeR.ApproxData (fun i => TreeR.mkR (T.r i)) (fun i => TreeR.approxAt (T.r i) i) fun k => k"
+      ],
+      "matched_terms": [
+        "p3cTailQ|p3fIncrementQ|p3qGap|p3q_layer_point_lower|p3p_transfer_column_bound|p3p_directed_unique|limit_of_approx|ApproxData|RCauchyMod|SequenceLifting|omegaConverges_le_of|sumRL.*(subset|ofQ|mul_left)|p3q_score_layers|p3r_odd_bound|p3q_J_partner"
+      ]
+    },
+    {
+      "module": "TreeAnalysis.LiftingPrinciples",
+      "source": "Foundation/Completions/TreeAnalysis/LiftingPrinciples.lean",
+      "line": 52,
+      "name": "CauchySequenceLifting",
+      "kind": "def",
+      "scope": "D",
+      "module_status": "kernelgeprueft",
+      "sha256": "099fc35315ad0523a0aec8a069b0a77d9b2177de61de066b7e80614c480c47f9",
+      "registered_names": [],
+      "registered_types": [],
+      "matched_terms": [
+        "p3cTailQ|p3fIncrementQ|p3qGap|p3q_layer_point_lower|p3p_transfer_column_bound|p3p_directed_unique|limit_of_approx|ApproxData|RCauchyMod|SequenceLifting|omegaConverges_le_of|sumRL.*(subset|ofQ|mul_left)|p3q_score_layers|p3r_odd_bound|p3q_J_partner"
+      ]
+    },
+    {
+      "module": "TreeAnalysis.LiftingPrinciples",
+      "source": "Foundation/Completions/TreeAnalysis/LiftingPrinciples.lean",
+      "line": 79,
+      "name": "cauchyLifting_of_lifting",
+      "kind": "theorem",
+      "scope": "D",
+      "module_status": "kernelgeprueft",
+      "sha256": "099fc35315ad0523a0aec8a069b0a77d9b2177de61de066b7e80614c480c47f9",
+      "registered_names": [
+        "TreeR.cauchyLifting_of_lifting"
+      ],
+      "registered_types": [
+        "∀ {K : Type} [inst : TOField K], TreeR.SequenceLifting K → TreeR.CauchySequenceLifting K"
+      ],
+      "matched_terms": [
+        "p3cTailQ|p3fIncrementQ|p3qGap|p3q_layer_point_lower|p3p_transfer_column_bound|p3p_directed_unique|limit_of_approx|ApproxData|RCauchyMod|SequenceLifting|omegaConverges_le_of|sumRL.*(subset|ofQ|mul_left)|p3q_score_layers|p3r_odd_bound|p3q_J_partner"
+      ]
+    },
+    {
+      "module": "TreeAnalysis.LiftingPrinciples",
+      "source": "Foundation/Completions/TreeAnalysis/LiftingPrinciples.lean",
+      "line": 82,
+      "name": "seqApprox_of_lifting",
+      "kind": "theorem",
+      "scope": "D",
+      "module_status": "kernelgeprueft",
+      "sha256": "099fc35315ad0523a0aec8a069b0a77d9b2177de61de066b7e80614c480c47f9",
+      "registered_names": [
+        "TreeR.seqApprox_of_lifting"
+      ],
+      "registered_types": [
+        "∀ {K : Type} [inst : TOField K], TreeR.SequenceLifting K → TreeR.SequenceApprox K"
+      ],
+      "matched_terms": [
+        "p3cTailQ|p3fIncrementQ|p3qGap|p3q_layer_point_lower|p3p_transfer_column_bound|p3p_directed_unique|limit_of_approx|ApproxData|RCauchyMod|SequenceLifting|omegaConverges_le_of|sumRL.*(subset|ofQ|mul_left)|p3q_score_layers|p3r_odd_bound|p3q_J_partner"
+      ]
+    },
+    {
+      "module": "TreeAnalysis.LiftingPrinciples",
+      "source": "Foundation/Completions/TreeAnalysis/LiftingPrinciples.lean",
+      "line": 90,
+      "name": "cauchyApprox_of_cauchyLifting",
+      "kind": "theorem",
+      "scope": "D",
+      "module_status": "kernelgeprueft",
+      "sha256": "099fc35315ad0523a0aec8a069b0a77d9b2177de61de066b7e80614c480c47f9",
+      "registered_names": [
+        "TreeR.cauchyApprox_of_cauchyLifting"
+      ],
+      "registered_types": [
+        "∀ {K : Type} [inst : TOField K], TreeR.CauchySequenceLifting K → TreeR.CauchyApprox K"
+      ],
+      "matched_terms": [
+        "p3cTailQ|p3fIncrementQ|p3qGap|p3q_layer_point_lower|p3p_transfer_column_bound|p3p_directed_unique|limit_of_approx|ApproxData|RCauchyMod|SequenceLifting|omegaConverges_le_of|sumRL.*(subset|ofQ|mul_left)|p3q_score_layers|p3r_odd_bound|p3q_J_partner"
+      ]
+    },
+    {
+      "module": "TreeAnalysis.LiftingPrinciples",
+      "source": "Foundation/Completions/TreeAnalysis/LiftingPrinciples.lean",
+      "line": 129,
+      "name": "complete_of_cauchyLifting",
+      "kind": "theorem",
+      "scope": "D",
+      "module_status": "kernelgeprueft",
+      "sha256": "099fc35315ad0523a0aec8a069b0a77d9b2177de61de066b7e80614c480c47f9",
+      "registered_names": [
+        "TreeR.complete_of_cauchyLifting"
+      ],
+      "registered_types": [
+        "∀ {K : Type} [inst : TOField K], TreeR.CauchySequenceLifting K → TreeR.UnrestrictedCompleteness K"
+      ],
+      "matched_terms": [
+        "p3cTailQ|p3fIncrementQ|p3qGap|p3q_layer_point_lower|p3p_transfer_column_bound|p3p_directed_unique|limit_of_approx|ApproxData|RCauchyMod|SequenceLifting|omegaConverges_le_of|sumRL.*(subset|ofQ|mul_left)|p3q_score_layers|p3r_odd_bound|p3q_J_partner"
+      ]
+    },
+    {
+      "module": "TreeAnalysis.Task04Summary",
+      "source": "Research/Integration/TreeAnalysis/Task04Summary.lean",
+      "line": 191,
+      "name": "treeR_convergence_certificate",
+      "kind": "theorem",
+      "scope": "D",
+      "module_status": "kernelgeprueft",
+      "sha256": "83d5f37685c129ff9143ff67fb817d0f37cfb5004d2fdc1a05a6b78d02a89a16",
+      "registered_names": [
+        "Task04.treeR_convergence_certificate"
+      ],
+      "registered_types": [
+        "(∀ (c : TOField.CSeq QStar), TreeR.ConvergesTo (fun n => TreeR.ofQ (c.seq n)) (TreeR.mkR c)) ∧   (∀ (f : TreeN → TreeRStar) (L L' : TreeRStar), TreeR.ConvergesTo f L → TreeR.ConvergesTo f L' → L = L') ∧     (∀ (f : TreeN → TreeRStar) (T : TreeR.Tracked f), TreeR.ConvergesTo f T.lim) ∧       (∀ (f g : TreeN → TreeRStar) (L L' : TreeRStar),           TreeR.ConvergesTo f L → TreeR.ConvergesTo g L' → TreeR.ConvergesTo (fun i => f i * g i) (L * L')) ∧         (∀ (f g : TreeN → TreeRStar) (T : TreeR.Tracked f) (S : TreeR.Tracked g),             (T.mul S).lim = T.lim * S.lim ∧ (T.add S).lim = T.lim + S.lim ∧ T.neg.lim = -T.lim) ∧           ∀ (s : TreeN → QStar) (ν : TreeN → TreeN),             TreeR.RCauchyMod (fun i => TreeR.ofQ (s i)) ν → ∃ L, TreeR.ConvergesTo (fun i => TreeR.ofQ (s i)) L"
+      ],
+      "matched_terms": [
+        "p3cTailQ|p3fIncrementQ|p3qGap|p3q_layer_point_lower|p3p_transfer_column_bound|p3p_directed_unique|limit_of_approx|ApproxData|RCauchyMod|SequenceLifting|omegaConverges_le_of|sumRL.*(subset|ofQ|mul_left)|p3q_score_layers|p3r_odd_bound|p3q_J_partner"
+      ]
+    },
+    {
+      "module": "Rootless_Global.G743ScalarEnergyCompleteness",
+      "source": "Interfaces/LocalGlobalBridge/Rootless_Global/G743ScalarEnergyCompleteness.lean",
+      "line": 36,
+      "name": "r201OneEdge_scalarCauchy",
+      "kind": "theorem",
+      "scope": "D",
+      "module_status": "kernelgeprueft",
+      "sha256": "e5a92c5237822e6cd235c7d5c7f979154b7d1fb9f3f21bddb7b8ad8df1ed1576",
+      "registered_names": [
+        "LocalStar.Rootless.r201OneEdge_scalarCauchy"
+      ],
+      "registered_types": [
+        "∀ (v : LocalStar.Rootless.OmegaNode TreeN.zero) (c : TreeN) (f : TreeN → TreeR QStar) (μ : TreeN → TreeN),   TreeR.RCauchyMod f μ →     LocalStar.Rootless.OmegaPinnedRealEnergyCauchy (fun n => LocalStar.Rootless.omegaOneEdgeReal v c (-f n)) μ"
+      ],
+      "matched_terms": [
+        "p3cTailQ|p3fIncrementQ|p3qGap|p3q_layer_point_lower|p3p_transfer_column_bound|p3p_directed_unique|limit_of_approx|ApproxData|RCauchyMod|SequenceLifting|omegaConverges_le_of|sumRL.*(subset|ofQ|mul_left)|p3q_score_layers|p3r_odd_bound|p3q_J_partner"
+      ]
+    },
+    {
+      "module": "Rootless_Global.G744HaarCompletionRangePrinciples",
+      "source": "Interfaces/LocalGlobalBridge/Rootless_Global/G744HaarCompletionRangePrinciples.lean",
+      "line": 51,
+      "name": "r26EdgeNaming_iff_sequenceLifting",
+      "kind": "theorem",
+      "scope": "D",
+      "module_status": "integriert",
+      "sha256": "5742440b5987963bca022bd093c14540a81eca5edd99ae4de5ddddadb27a7d36",
+      "registered_names": [
+        "LocalStar.Rootless.r26EdgeNaming_iff_sequenceLifting"
+      ],
+      "registered_types": [
+        "(∀ (g : LocalStar.Rootless.OmegaOrientedEdge TreeN.zero → TreeR QStar), LocalStar.Rootless.r26EdgeNaming g) ↔   TreeR.SequenceLifting QStar"
+      ],
+      "matched_terms": [
+        "p3cTailQ|p3fIncrementQ|p3qGap|p3q_layer_point_lower|p3p_transfer_column_bound|p3p_directed_unique|limit_of_approx|ApproxData|RCauchyMod|SequenceLifting|omegaConverges_le_of|sumRL.*(subset|ofQ|mul_left)|p3q_score_layers|p3r_odd_bound|p3q_J_partner"
+      ]
+    },
+    {
+      "module": "Rootless_Global.G744HaarCompletionRangePrinciples",
+      "source": "Interfaces/LocalGlobalBridge/Rootless_Global/G744HaarCompletionRangePrinciples.lean",
+      "line": 120,
+      "name": "r26HaarRepresentable_iff_tail_of_choice_lifting",
+      "kind": "theorem",
+      "scope": "D",
+      "module_status": "integriert",
+      "sha256": "5742440b5987963bca022bd093c14540a81eca5edd99ae4de5ddddadb27a7d36",
+      "registered_names": [
+        "LocalStar.Rootless.r26HaarRepresentable_iff_tail_of_choice_lifting"
+      ],
+      "registered_types": [
+        "TreeR.ChoiceNN →   TreeR.SequenceLifting QStar →     ∀ (p : LocalStar.Rootless.OmegaNode TreeN.zero) (U : LocalStar.Rootless.OmegaPinnedRealEnergyCarrier p),       LocalStar.Rootless.r26HaarRepresentable p U ↔ LocalStar.Rootless.OmegaRealTailTight U.potential"
+      ],
+      "matched_terms": [
+        "p3cTailQ|p3fIncrementQ|p3qGap|p3q_layer_point_lower|p3p_transfer_column_bound|p3p_directed_unique|limit_of_approx|ApproxData|RCauchyMod|SequenceLifting|omegaConverges_le_of|sumRL.*(subset|ofQ|mul_left)|p3q_score_layers|p3r_odd_bound|p3q_J_partner"
+      ]
+    },
+    {
+      "module": "Rootless_Global.G744HaarCompletionRangePrinciples",
+      "source": "Interfaces/LocalGlobalBridge/Rootless_Global/G744HaarCompletionRangePrinciples.lean",
+      "line": 136,
+      "name": "r26TailTight_energy_exists_of_choice_lifting",
+      "kind": "theorem",
+      "scope": "D",
+      "module_status": "integriert",
+      "sha256": "5742440b5987963bca022bd093c14540a81eca5edd99ae4de5ddddadb27a7d36",
+      "registered_names": [
+        "LocalStar.Rootless.r26TailTight_energy_exists_of_choice_lifting"
+      ],
+      "registered_types": [
+        "TreeR.ChoiceNN →   TreeR.SequenceLifting QStar →     ∀ (p : LocalStar.Rootless.OmegaNode TreeN.zero) (U : LocalStar.Rootless.OmegaPinnedRealEnergyCarrier p),       LocalStar.Rootless.OmegaRealTailTight U.potential →         ∃ E, TreeR.IsLUB (LocalStar.Rootless.OmegaRealSampleEnergySet U.potential) E"
+      ],
+      "matched_terms": [
+        "p3cTailQ|p3fIncrementQ|p3qGap|p3q_layer_point_lower|p3p_transfer_column_bound|p3p_directed_unique|limit_of_approx|ApproxData|RCauchyMod|SequenceLifting|omegaConverges_le_of|sumRL.*(subset|ofQ|mul_left)|p3q_score_layers|p3r_odd_bound|p3q_J_partner"
+      ]
+    },
+    {
+      "module": "Rootless_Global.G745HaarTailStrength",
+      "source": "Interfaces/LocalGlobalBridge/Rootless_Global/G745HaarTailStrength.lean",
+      "line": 101,
+      "name": "r27TailTight_of_lpo_lifting",
+      "kind": "theorem",
+      "scope": "D",
+      "module_status": "integriert",
+      "sha256": "5bf6d4114f6ac8a7d76529036a42a3f1d9490d639aed7afbebf331c4b9bbb132",
+      "registered_names": [
+        "LocalStar.Rootless.r27TailTight_of_lpo_lifting"
+      ],
+      "registered_types": [
+        "TreeR.LPO →   TreeR.SequenceLifting QStar →     ∀ (U : LocalStar.Rootless.OmegaNode TreeN.zero → TreeR QStar),       LocalStar.Rootless.OmegaRealBoundedEnergy U → LocalStar.Rootless.OmegaRealTailTight U"
+      ],
+      "matched_terms": [
+        "p3cTailQ|p3fIncrementQ|p3qGap|p3q_layer_point_lower|p3p_transfer_column_bound|p3p_directed_unique|limit_of_approx|ApproxData|RCauchyMod|SequenceLifting|omegaConverges_le_of|sumRL.*(subset|ofQ|mul_left)|p3q_score_layers|p3r_odd_bound|p3q_J_partner"
+      ]
+    },
+    {
+      "module": "Rootless_Global.G746BoundedEnergyTailTightLPO",
+      "source": "Interfaces/LocalGlobalBridge/Rootless_Global/G746BoundedEnergyTailTightLPO.lean",
+      "line": 111,
+      "name": "r27RealTailTight_iff_LPO_of_lifting",
+      "kind": "theorem",
+      "scope": "D",
+      "module_status": "integriert",
+      "sha256": "e0f407e7bf046446a6cd70e2ee19ea37fe236a6acf6aabbadba30f0b820eda24",
+      "registered_names": [
+        "LocalStar.Rootless.r27RealTailTight_iff_LPO_of_lifting"
+      ],
+      "registered_types": [
+        "TreeR.SequenceLifting QStar →   ((∀ (U : LocalStar.Rootless.OmegaNode TreeN.zero → TreeR QStar),       LocalStar.Rootless.OmegaRealBoundedEnergy U → LocalStar.Rootless.OmegaRealTailTight U) ↔     TreeR.LPO)"
+      ],
+      "matched_terms": [
+        "p3cTailQ|p3fIncrementQ|p3qGap|p3q_layer_point_lower|p3p_transfer_column_bound|p3p_directed_unique|limit_of_approx|ApproxData|RCauchyMod|SequenceLifting|omegaConverges_le_of|sumRL.*(subset|ofQ|mul_left)|p3q_score_layers|p3r_odd_bound|p3q_J_partner"
+      ]
+    },
+    {
+      "module": "Rootless_Global.G747UnrestrictedRealGradientIntegration",
+      "source": "Interfaces/LocalGlobalBridge/Rootless_Global/G747UnrestrictedRealGradientIntegration.lean",
+      "line": 158,
+      "name": "r28SquareCauchy_iff_lpo_of_lifting",
+      "kind": "theorem",
+      "scope": "D",
+      "module_status": "integriert",
+      "sha256": "b725754f7be1c4731a6d1ffb106dac638749835f02c82641fc46cef0788684f7",
+      "registered_names": [
+        "LocalStar.Rootless.r28SquareCauchy_iff_lpo_of_lifting"
+      ],
+      "registered_types": [
+        "TreeR.SequenceLifting QStar → (LocalStar.Rootless.r28SquareCauchyPrinciple ↔ TreeR.LPO)"
+      ],
+      "matched_terms": [
+        "p3cTailQ|p3fIncrementQ|p3qGap|p3q_layer_point_lower|p3p_transfer_column_bound|p3p_directed_unique|limit_of_approx|ApproxData|RCauchyMod|SequenceLifting|omegaConverges_le_of|sumRL.*(subset|ofQ|mul_left)|p3q_score_layers|p3r_odd_bound|p3q_J_partner"
+      ]
+    },
+    {
+      "module": "Rootless_Global.G750PerPrecisionRealRange",
+      "source": "Interfaces/LocalGlobalBridge/Rootless_Global/G750PerPrecisionRealRange.lean",
+      "line": 22,
+      "name": "r29PerPrecisionApprox_of_lifting",
+      "kind": "theorem",
+      "scope": "D",
+      "module_status": "integriert",
+      "sha256": "eee427045491284d171e1494f904c01f1a1bd362334078a97ebe82017c91dc3e",
+      "registered_names": [
+        "LocalStar.Rootless.r29PerPrecisionApprox_of_lifting"
+      ],
+      "registered_types": [
+        "TreeR.SequenceLifting QStar → ∀ (f : TreeN → TreeR QStar), LocalStar.Rootless.r29PerPrecisionApprox f"
+      ],
+      "matched_terms": [
+        "p3cTailQ|p3fIncrementQ|p3qGap|p3q_layer_point_lower|p3p_transfer_column_bound|p3p_directed_unique|limit_of_approx|ApproxData|RCauchyMod|SequenceLifting|omegaConverges_le_of|sumRL.*(subset|ofQ|mul_left)|p3q_score_layers|p3r_odd_bound|p3q_J_partner"
+      ]
+    },
+    {
+      "module": "Rootless_Global.G751LPOUniqueBinaryChoice",
+      "source": "Interfaces/LocalGlobalBridge/Rootless_Global/G751LPOUniqueBinaryChoice.lean",
+      "line": 100,
+      "name": "r29SequenceLifting_of_lpo_uniqueBinary",
+      "kind": "theorem",
+      "scope": "D",
+      "module_status": "kernelgeprueft",
+      "sha256": "8a07b32f8cd9d2050f90a63fed1aca4d0879a8f9f559894ddabfa7adc350031b",
+      "registered_names": [
+        "LocalStar.Rootless.r29SequenceLifting_of_lpo_uniqueBinary"
+      ],
+      "registered_types": [
+        "∀ {K : Type} [inst : TOField K], TreeR.LPO → LocalStar.Rootless.r29UniqueBinaryChoice → TreeR.SequenceLifting K"
+      ],
+      "matched_terms": [
+        "p3cTailQ|p3fIncrementQ|p3qGap|p3q_layer_point_lower|p3p_transfer_column_bound|p3p_directed_unique|limit_of_approx|ApproxData|RCauchyMod|SequenceLifting|omegaConverges_le_of|sumRL.*(subset|ofQ|mul_left)|p3q_score_layers|p3r_odd_bound|p3q_J_partner"
+      ]
+    },
+    {
+      "module": "Rootless_Global.G752DecidableWitnessSelection",
+      "source": "Interfaces/LocalGlobalBridge/Rootless_Global/G752DecidableWitnessSelection.lean",
+      "line": 110,
+      "name": "r31RCauchy_modulus_of_lpo_uniqueBinary",
+      "kind": "theorem",
+      "scope": "D",
+      "module_status": "integriert",
+      "sha256": "c2ee9eda53df65ac8a41be6b38cadf6d56852f0b7a3332e36b1dad1bd09cffd3",
+      "registered_names": [
+        "LocalStar.Rootless.r31RCauchy_modulus_of_lpo_uniqueBinary"
+      ],
+      "registered_types": [
+        "∀ {K : Type} [inst : TOField K],   TreeR.LPO →     LocalStar.Rootless.r29UniqueBinaryChoice → ∀ (f : TreeN → TreeR K), TreeR.RCauchy f → ∃ mu, TreeR.RCauchyMod f mu"
+      ],
+      "matched_terms": [
+        "p3cTailQ|p3fIncrementQ|p3qGap|p3q_layer_point_lower|p3p_transfer_column_bound|p3p_directed_unique|limit_of_approx|ApproxData|RCauchyMod|SequenceLifting|omegaConverges_le_of|sumRL.*(subset|ofQ|mul_left)|p3q_score_layers|p3r_odd_bound|p3q_J_partner"
+      ]
+    },
+    {
+      "module": "Rootless_Global.G753RestrictedComparisonsAndEnergyModuli",
+      "source": "Interfaces/LocalGlobalBridge/Rootless_Global/G753RestrictedComparisonsAndEnergyModuli.lean",
+      "line": 43,
+      "name": "r31SequenceLifting_of_comparisonChoice",
+      "kind": "theorem",
+      "scope": "D",
+      "module_status": "integriert",
+      "sha256": "a8671db7c7358daf9ad679ad7818d1e6ad522e670f292e78a65e19dafa012fb4",
+      "registered_names": [
+        "LocalStar.Rootless.r31SequenceLifting_of_comparisonChoice"
+      ],
+      "registered_types": [
+        "∀ {K : Type} [inst : TOField K], LocalStar.Rootless.r31ComparisonChoice K → TreeR.SequenceLifting K"
+      ],
+      "matched_terms": [
+        "p3cTailQ|p3fIncrementQ|p3qGap|p3q_layer_point_lower|p3p_transfer_column_bound|p3p_directed_unique|limit_of_approx|ApproxData|RCauchyMod|SequenceLifting|omegaConverges_le_of|sumRL.*(subset|ofQ|mul_left)|p3q_score_layers|p3r_odd_bound|p3q_J_partner"
+      ]
+    },
+    {
+      "module": "Rootless_Global.G760SigmaOneComprehension",
+      "source": "Interfaces/LocalGlobalBridge/Rootless_Global/G760SigmaOneComprehension.lean",
+      "line": 128,
+      "name": "r35PositiveTrace_of_sigmaOne_lifting",
+      "kind": "theorem",
+      "scope": "D",
+      "module_status": "integriert",
+      "sha256": "764155e88e2c0d16a89c21836b05119e24786f5b05bc7d44f413a5fa0b8dce7f",
+      "registered_names": [
+        "LocalStar.Rootless.r35PositiveTrace_of_sigmaOne_lifting"
+      ],
+      "registered_types": [
+        "∀ {K : Type} [inst : TOField K],   LocalStar.Rootless.r35SigmaOneComprehension → TreeR.SequenceLifting K → LocalStar.Rootless.r34PositiveTraceChoice K"
+      ],
+      "matched_terms": [
+        "p3cTailQ|p3fIncrementQ|p3qGap|p3q_layer_point_lower|p3p_transfer_column_bound|p3p_directed_unique|limit_of_approx|ApproxData|RCauchyMod|SequenceLifting|omegaConverges_le_of|sumRL.*(subset|ofQ|mul_left)|p3q_score_layers|p3r_odd_bound|p3q_J_partner"
+      ]
+    },
+    {
+      "module": "Rootless_Global.G760SigmaOneComprehension",
+      "source": "Interfaces/LocalGlobalBridge/Rootless_Global/G760SigmaOneComprehension.lean",
+      "line": 142,
+      "name": "r35PositiveTrace_iff_sigmaOne_lifting",
+      "kind": "theorem",
+      "scope": "D",
+      "module_status": "integriert",
+      "sha256": "764155e88e2c0d16a89c21836b05119e24786f5b05bc7d44f413a5fa0b8dce7f",
+      "registered_names": [
+        "LocalStar.Rootless.r35PositiveTrace_iff_sigmaOne_lifting"
+      ],
+      "registered_types": [
+        "∀ {K : Type} [inst : TOField K],   LocalStar.Rootless.r34PositiveTraceChoice K ↔ LocalStar.Rootless.r35SigmaOneComprehension ∧ TreeR.SequenceLifting K"
+      ],
+      "matched_terms": [
+        "p3cTailQ|p3fIncrementQ|p3qGap|p3q_layer_point_lower|p3p_transfer_column_bound|p3p_directed_unique|limit_of_approx|ApproxData|RCauchyMod|SequenceLifting|omegaConverges_le_of|sumRL.*(subset|ofQ|mul_left)|p3q_score_layers|p3r_odd_bound|p3q_J_partner"
+      ]
+    },
+    {
+      "module": "Rootless_Global.G760SigmaOneComprehension",
+      "source": "Interfaces/LocalGlobalBridge/Rootless_Global/G760SigmaOneComprehension.lean",
+      "line": 149,
+      "name": "r35ComparisonChoice_iff_sigmaOne_lifting",
+      "kind": "theorem",
+      "scope": "D",
+      "module_status": "integriert",
+      "sha256": "764155e88e2c0d16a89c21836b05119e24786f5b05bc7d44f413a5fa0b8dce7f",
+      "registered_names": [
+        "LocalStar.Rootless.r35ComparisonChoice_iff_sigmaOne_lifting"
+      ],
+      "registered_types": [
+        "∀ {K : Type} [inst : TOField K],   LocalStar.Rootless.r31ComparisonChoice K ↔ LocalStar.Rootless.r35SigmaOneComprehension ∧ TreeR.SequenceLifting K"
+      ],
+      "matched_terms": [
+        "p3cTailQ|p3fIncrementQ|p3qGap|p3q_layer_point_lower|p3p_transfer_column_bound|p3p_directed_unique|limit_of_approx|ApproxData|RCauchyMod|SequenceLifting|omegaConverges_le_of|sumRL.*(subset|ofQ|mul_left)|p3q_score_layers|p3r_odd_bound|p3q_J_partner"
+      ]
+    },
+    {
+      "module": "Rootless_Global.G760SigmaOneComprehension",
+      "source": "Interfaces/LocalGlobalBridge/Rootless_Global/G760SigmaOneComprehension.lean",
+      "line": 154,
+      "name": "r35RealTailTight_of_sigmaOne_lifting",
+      "kind": "theorem",
+      "scope": "D",
+      "module_status": "integriert",
+      "sha256": "764155e88e2c0d16a89c21836b05119e24786f5b05bc7d44f413a5fa0b8dce7f",
+      "registered_names": [
+        "LocalStar.Rootless.r35RealTailTight_of_sigmaOne_lifting"
+      ],
+      "registered_types": [
+        "LocalStar.Rootless.r35SigmaOneComprehension →   TreeR.SequenceLifting QStar →     ∀ (U : LocalStar.Rootless.OmegaNode TreeN.zero → TreeR QStar),       LocalStar.Rootless.OmegaRealBoundedEnergy U → LocalStar.Rootless.OmegaRealTailTight U"
+      ],
+      "matched_terms": [
+        "p3cTailQ|p3fIncrementQ|p3qGap|p3q_layer_point_lower|p3p_transfer_column_bound|p3p_directed_unique|limit_of_approx|ApproxData|RCauchyMod|SequenceLifting|omegaConverges_le_of|sumRL.*(subset|ofQ|mul_left)|p3q_score_layers|p3r_odd_bound|p3q_J_partner"
+      ]
+    },
+    {
+      "module": "Rootless_Global.G763MinimalRealTailContracts",
+      "source": "Interfaces/LocalGlobalBridge/Rootless_Global/G763MinimalRealTailContracts.lean",
+      "line": 40,
+      "name": "r36ComparisonChoice_iff_lifting_of_sigmaOne",
+      "kind": "theorem",
+      "scope": "D",
+      "module_status": "kandidat",
+      "sha256": "1a684d04a36f1407d0c3623eda6e169ab6746740a7455c62bbcbb23a0303d267",
+      "registered_names": [
+        "LocalStar.Rootless.r36ComparisonChoice_iff_lifting_of_sigmaOne"
+      ],
+      "registered_types": [
+        "∀ {K : Type} [inst : TOField K],   LocalStar.Rootless.r35SigmaOneComprehension → (LocalStar.Rootless.r31ComparisonChoice K ↔ TreeR.SequenceLifting K)"
+      ],
+      "matched_terms": [
+        "p3cTailQ|p3fIncrementQ|p3qGap|p3q_layer_point_lower|p3p_transfer_column_bound|p3p_directed_unique|limit_of_approx|ApproxData|RCauchyMod|SequenceLifting|omegaConverges_le_of|sumRL.*(subset|ofQ|mul_left)|p3q_score_layers|p3r_odd_bound|p3q_J_partner"
+      ]
+    },
+    {
+      "module": "Rootless_Global.G763MinimalRealTailContracts",
+      "source": "Interfaces/LocalGlobalBridge/Rootless_Global/G763MinimalRealTailContracts.lean",
+      "line": 48,
+      "name": "r36PositiveTrace_iff_lifting_of_sigmaOne",
+      "kind": "theorem",
+      "scope": "D",
+      "module_status": "kandidat",
+      "sha256": "1a684d04a36f1407d0c3623eda6e169ab6746740a7455c62bbcbb23a0303d267",
+      "registered_names": [
+        "LocalStar.Rootless.r36PositiveTrace_iff_lifting_of_sigmaOne"
+      ],
+      "registered_types": [
+        "∀ {K : Type} [inst : TOField K],   LocalStar.Rootless.r35SigmaOneComprehension → (LocalStar.Rootless.r34PositiveTraceChoice K ↔ TreeR.SequenceLifting K)"
+      ],
+      "matched_terms": [
+        "p3cTailQ|p3fIncrementQ|p3qGap|p3q_layer_point_lower|p3p_transfer_column_bound|p3p_directed_unique|limit_of_approx|ApproxData|RCauchyMod|SequenceLifting|omegaConverges_le_of|sumRL.*(subset|ofQ|mul_left)|p3q_score_layers|p3r_odd_bound|p3q_J_partner"
+      ]
+    },
+    {
+      "module": "ConsolidatedR54.PinnedCompletionOfChoice",
+      "source": "Interfaces/LocalGlobalBridge/ConsolidatedR54/PinnedCompletionOfChoice.lean",
+      "line": 42,
+      "name": "r54_edgeApproxData_of_choice",
+      "kind": "theorem",
+      "scope": "D",
+      "module_status": "R54_STANDALONE_KERNEL_HOSTCHECKED",
+      "sha256": "c359980268ad5c79201af73a0456edd61510300b89f89e76fb6041560c8c1756",
+      "registered_names": [
+        "LocalStar.Rootless.r54_edgeApproxData_of_choice"
+      ],
+      "registered_types": [
+        "∀ {p : LocalStar.Rootless.OmegaNode TreeN.zero},   TreeR.ChoiceNN →     ∀ (V : TreeN → LocalStar.Rootless.OmegaPinnedRealEnergyCarrier p),       Nonempty (LocalStar.Rootless.OmegaPinnedRealEdgeApproxData V)"
+      ],
+      "matched_terms": [
+        "p3cTailQ|p3fIncrementQ|p3qGap|p3q_layer_point_lower|p3p_transfer_column_bound|p3p_directed_unique|limit_of_approx|ApproxData|RCauchyMod|SequenceLifting|omegaConverges_le_of|sumRL.*(subset|ofQ|mul_left)|p3q_score_layers|p3r_odd_bound|p3q_J_partner"
+      ]
+    },
+    {
+      "module": "ConsolidatedR67.HaarCompletenessSandwich",
+      "source": "Interfaces/LocalGlobalBridge/ConsolidatedR67/HaarCompletenessSandwich.lean",
+      "line": 114,
+      "name": "r67C_g_energy_le",
+      "kind": "theorem",
+      "scope": "D",
+      "module_status": "HOST_JOINT_KERNEL_PASS_26_THEOREMS_AXPROFILE_ALLOWED",
+      "sha256": "888058a61e63e80f23b0b499214c483d29ed65adb8dc46676adbcc020383f730",
+      "registered_names": [
+        "LocalStar.Rootless.r67C_g_energy_le"
+      ],
+      "registered_types": [
+        "∀ (F : List (LocalStar.Rootless.OmegaOrientedEdge TreeN.zero)),   ListOps.NodupL F →     (LocalStar.SComplex.sumRL F fun e => LocalStar.Rootless.r67C_g e * LocalStar.Rootless.r67C_g e) ≤ TreeR.ofQ 𝟙"
+      ],
+      "matched_terms": [
+        "p3cTailQ|p3fIncrementQ|p3qGap|p3q_layer_point_lower|p3p_transfer_column_bound|p3p_directed_unique|limit_of_approx|ApproxData|RCauchyMod|SequenceLifting|omegaConverges_le_of|sumRL.*(subset|ofQ|mul_left)|p3q_score_layers|p3r_odd_bound|p3q_J_partner"
+      ]
+    },
+    {
+      "module": "Phase3_0003.LimitGeometry",
+      "source": "PHASE_III/Phase3_0003/LimitGeometry.lean",
+      "line": 87,
+      "name": "p3cTailQ",
+      "kind": "def",
+      "scope": "D",
+      "module_status": "HOST_KERNEL_CHECKED_PRODUCTIVE",
+      "sha256": "ad39194c9d3690651236736461573e5ed15828ef24b1713a59a6474e236e505a",
+      "registered_names": [],
+      "registered_types": [],
+      "matched_terms": [
+        "p3cTailQ|p3fIncrementQ|p3qGap|p3q_layer_point_lower|p3p_transfer_column_bound|p3p_directed_unique|limit_of_approx|ApproxData|RCauchyMod|SequenceLifting|omegaConverges_le_of|sumRL.*(subset|ofQ|mul_left)|p3q_score_layers|p3r_odd_bound|p3q_J_partner"
+      ]
+    },
+    {
+      "module": "Phase3_0003.LimitGeometry",
+      "source": "PHASE_III/Phase3_0003/LimitGeometry.lean",
+      "line": 90,
+      "name": "p3c_increment_tail_difference",
+      "kind": "theorem",
+      "scope": "D",
+      "module_status": "HOST_KERNEL_CHECKED_PRODUCTIVE",
+      "sha256": "ad39194c9d3690651236736461573e5ed15828ef24b1713a59a6474e236e505a",
+      "registered_names": [
+        "LocalStar.Rootless.p3c_increment_tail_difference"
+      ],
+      "registered_types": [
+        "∀ (o : LocalStar.Rootless.OmegaNode TreeN.zero) (b d f : TreeN) (π : LocalStar.Rootless.R248Word b),   b.PathLE d →     d.PathLE f →       LocalStar.Rootless.r73HaarSqDist o (LocalStar.Rootless.p3bPathProjection o b f π)           (LocalStar.Rootless.p3bPathProjection o b d π) =         TreeR.ofQ (LocalStar.Rootless.p3cTailQ b (Word.depth π) d) +           -TreeR.ofQ (LocalStar.Rootless.p3cTailQ b (Word.depth π) f)"
+      ],
+      "matched_terms": [
+        "p3cTailQ|p3fIncrementQ|p3qGap|p3q_layer_point_lower|p3p_transfer_column_bound|p3p_directed_unique|limit_of_approx|ApproxData|RCauchyMod|SequenceLifting|omegaConverges_le_of|sumRL.*(subset|ofQ|mul_left)|p3q_score_layers|p3r_odd_bound|p3q_J_partner"
+      ]
+    },
+    {
+      "module": "Phase3_0003.LimitGeometry",
+      "source": "PHASE_III/Phase3_0003/LimitGeometry.lean",
+      "line": 112,
+      "name": "p3c_arity_limit_exact_tail",
+      "kind": "theorem",
+      "scope": "D",
+      "module_status": "HOST_KERNEL_CHECKED_PRODUCTIVE",
+      "sha256": "ad39194c9d3690651236736461573e5ed15828ef24b1713a59a6474e236e505a",
+      "registered_names": [
+        "LocalStar.Rootless.p3c_arity_limit_exact_tail"
+      ],
+      "registered_types": [
+        "∀ (o : LocalStar.Rootless.OmegaNode TreeN.zero) (b : TreeN) (π : LocalStar.Rootless.R248Word b) (n : TreeN),   LocalStar.Rootless.r73HaarSqDist o (LocalStar.Rootless.p3cArityLimit o b π)       (LocalStar.Rootless.p3bPathProjection o b (b + n) π) =     TreeR.ofQ (LocalStar.Rootless.p3cTailQ b (Word.depth π) (b + n))"
+      ],
+      "matched_terms": [
+        "p3cTailQ|p3fIncrementQ|p3qGap|p3q_layer_point_lower|p3p_transfer_column_bound|p3p_directed_unique|limit_of_approx|ApproxData|RCauchyMod|SequenceLifting|omegaConverges_le_of|sumRL.*(subset|ofQ|mul_left)|p3q_score_layers|p3r_odd_bound|p3q_J_partner"
+      ]
+    },
+    {
+      "module": "Phase3_0003.LimitGeometry",
+      "source": "PHASE_III/Phase3_0003/LimitGeometry.lean",
+      "line": 142,
+      "name": "p3c_arity_limit_energy",
+      "kind": "theorem",
+      "scope": "D",
+      "module_status": "HOST_KERNEL_CHECKED_PRODUCTIVE",
+      "sha256": "ad39194c9d3690651236736461573e5ed15828ef24b1713a59a6474e236e505a",
+      "registered_names": [
+        "LocalStar.Rootless.p3c_arity_limit_energy"
+      ],
+      "registered_types": [
+        "∀ (o : LocalStar.Rootless.OmegaNode TreeN.zero) (b : TreeN) (π : LocalStar.Rootless.R248Word b),   LocalStar.Rootless.omegaHaarCompletion_energy o (LocalStar.Rootless.p3cArityLimit o b π) =     TreeR.ofQ (LocalStar.Rootless.p3cTailQ b (Word.depth π) b)"
+      ],
+      "matched_terms": [
+        "p3cTailQ|p3fIncrementQ|p3qGap|p3q_layer_point_lower|p3p_transfer_column_bound|p3p_directed_unique|limit_of_approx|ApproxData|RCauchyMod|SequenceLifting|omegaConverges_le_of|sumRL.*(subset|ofQ|mul_left)|p3q_score_layers|p3r_odd_bound|p3q_J_partner"
+      ]
+    },
+    {
+      "module": "Phase3_0003.LimitContracts",
+      "source": "PHASE_III/Phase3_0003/LimitContracts.lean",
+      "line": 8,
+      "name": "p3c_arity_limit_local_contracts",
+      "kind": "theorem",
+      "scope": "D",
+      "module_status": "HOST_KERNEL_CHECKED_PRODUCTIVE",
+      "sha256": "6bdda6de4f9de26f5a689e1825c5478e5f91feee4d25a6cf5894304eee54a743",
+      "registered_names": [
+        "LocalStar.Rootless.p3c_arity_limit_local_contracts"
+      ],
+      "registered_types": [
+        "∀ (o : LocalStar.Rootless.OmegaNode TreeN.zero) (b : TreeN) (π : LocalStar.Rootless.R248Word b),   have L := LocalStar.Rootless.p3cArityLimit o b π;   have U := LocalStar.Rootless.omegaHaarNamedEnergyCompletion_pinned o L;   LocalStar.Rootless.r62EnergyConverges U.potential (TreeR.ofQ (LocalStar.Rootless.p3cTailQ b (Word.depth π) b)) ∧     LocalStar.Rootless.r26HaarRepresentable o U ∧       LocalStar.Rootless.r26EdgeNaming (LocalStar.Rootless.omegaRealEdgeDrop U.potential) ∧         LocalStar.Rootless.OmegaHaarGlobalGaugeApprox o U ∧ LocalStar.Rootless.OmegaRealTailTight U.potential"
+      ],
+      "matched_terms": [
+        "p3cTailQ|p3fIncrementQ|p3qGap|p3q_layer_point_lower|p3p_transfer_column_bound|p3p_directed_unique|limit_of_approx|ApproxData|RCauchyMod|SequenceLifting|omegaConverges_le_of|sumRL.*(subset|ofQ|mul_left)|p3q_score_layers|p3r_odd_bound|p3q_J_partner"
+      ]
+    },
+    {
+      "module": "Phase3_0004.ChainGeometry",
+      "source": "PHASE_III/Phase3_0004/ChainGeometry.lean",
+      "line": 107,
+      "name": "p3d_partial_sum_exact_tail",
+      "kind": "theorem",
+      "scope": "D",
+      "module_status": "HOST_KERNEL_CHECKED_PRODUCTIVE",
+      "sha256": "6c7d152e4d1103c26c2bcbeaa4a4c225f95d0ba32c1cc7212ec3df3f847e359d",
+      "registered_names": [
+        "LocalStar.Rootless.p3d_partial_sum_exact_tail"
+      ],
+      "registered_types": [
+        "∀ (o : LocalStar.Rootless.OmegaNode TreeN.zero) (b : TreeN) (π : LocalStar.Rootless.R248Word b) (n : TreeN),   LocalStar.Rootless.r73HaarSqDist o (LocalStar.Rootless.p3cArityLimit o b π)       (LocalStar.Rootless.p3dPartialSum o b π n) =     TreeR.ofQ (LocalStar.Rootless.p3cTailQ b (Word.depth π) (b + n))"
+      ],
+      "matched_terms": [
+        "p3cTailQ|p3fIncrementQ|p3qGap|p3q_layer_point_lower|p3p_transfer_column_bound|p3p_directed_unique|limit_of_approx|ApproxData|RCauchyMod|SequenceLifting|omegaConverges_le_of|sumRL.*(subset|ofQ|mul_left)|p3q_score_layers|p3r_odd_bound|p3q_J_partner"
+      ]
+    },
+    {
+      "module": "Phase3_0006.ChainHilbert",
+      "source": "PHASE_III/Phase3_0006/ChainHilbert.lean",
+      "line": 70,
+      "name": "p3f_tail_pair_ancestor",
+      "kind": "theorem",
+      "scope": "D",
+      "module_status": "HOST_KERNEL_CHECKED_PRODUCTIVE",
+      "sha256": "5681d85bce3db382fbf37c545df82f95e6861be61c53c52ae154310a47757329",
+      "registered_names": [
+        "LocalStar.Rootless.p3f_tail_pair_ancestor"
+      ],
+      "registered_types": [
+        "∀ (o : LocalStar.Rootless.OmegaNode TreeN.zero) (b : TreeN) (π : LocalStar.Rootless.R248Word b) (n : TreeN),   LocalStar.Rootless.omegaHaarCompletion_pair o       (LocalStar.Rootless.omegaHaarCompletion_difference o (LocalStar.Rootless.p3cArityLimit o b π)         (LocalStar.Rootless.p3dStage o b π n))       (LocalStar.Rootless.r249Eta o b π) =     TreeR.ofQ (LocalStar.Rootless.p3cTailQ b (Word.depth π) (b + n))"
+      ],
+      "matched_terms": [
+        "p3cTailQ|p3fIncrementQ|p3qGap|p3q_layer_point_lower|p3p_transfer_column_bound|p3p_directed_unique|limit_of_approx|ApproxData|RCauchyMod|SequenceLifting|omegaConverges_le_of|sumRL.*(subset|ofQ|mul_left)|p3q_score_layers|p3r_odd_bound|p3q_J_partner"
+      ]
+    },
+    {
+      "module": "Phase3_0006.ChainHilbert",
+      "source": "PHASE_III/Phase3_0006/ChainHilbert.lean",
+      "line": 96,
+      "name": "p3fIncrementQ",
+      "kind": "def",
+      "scope": "D",
+      "module_status": "HOST_KERNEL_CHECKED_PRODUCTIVE",
+      "sha256": "5681d85bce3db382fbf37c545df82f95e6861be61c53c52ae154310a47757329",
+      "registered_names": [],
+      "registered_types": [],
+      "matched_terms": [
+        "p3cTailQ|p3fIncrementQ|p3qGap|p3q_layer_point_lower|p3p_transfer_column_bound|p3p_directed_unique|limit_of_approx|ApproxData|RCauchyMod|SequenceLifting|omegaConverges_le_of|sumRL.*(subset|ofQ|mul_left)|p3q_score_layers|p3r_odd_bound|p3q_J_partner"
+      ]
+    },
+    {
+      "module": "Phase3_0006.ChainHilbert",
+      "source": "PHASE_III/Phase3_0006/ChainHilbert.lean",
+      "line": 99,
+      "name": "p3f_increment_pair_rational",
+      "kind": "theorem",
+      "scope": "D",
+      "module_status": "HOST_KERNEL_CHECKED_PRODUCTIVE",
+      "sha256": "5681d85bce3db382fbf37c545df82f95e6861be61c53c52ae154310a47757329",
+      "registered_names": [
+        "LocalStar.Rootless.p3f_increment_pair_rational"
+      ],
+      "registered_types": [
+        "∀ (o : LocalStar.Rootless.OmegaNode TreeN.zero) (b : TreeN) (π : LocalStar.Rootless.R248Word b) (n : TreeN),   LocalStar.Rootless.omegaHaarCompletion_pair o (LocalStar.Rootless.p3bPathIncrement o b π n)       (LocalStar.Rootless.p3bPathIncrement o b π n) =     TreeR.ofQ (LocalStar.Rootless.p3fIncrementQ b π n)"
+      ],
+      "matched_terms": [
+        "p3cTailQ|p3fIncrementQ|p3qGap|p3q_layer_point_lower|p3p_transfer_column_bound|p3p_directed_unique|limit_of_approx|ApproxData|RCauchyMod|SequenceLifting|omegaConverges_le_of|sumRL.*(subset|ofQ|mul_left)|p3q_score_layers|p3r_odd_bound|p3q_J_partner"
+      ]
+    },
+    {
+      "module": "Phase3_0006.ChainHilbert",
+      "source": "PHASE_III/Phase3_0006/ChainHilbert.lean",
+      "line": 105,
+      "name": "p3f_incrementQ_pos",
+      "kind": "theorem",
+      "scope": "D",
+      "module_status": "HOST_KERNEL_CHECKED_PRODUCTIVE",
+      "sha256": "5681d85bce3db382fbf37c545df82f95e6861be61c53c52ae154310a47757329",
+      "registered_names": [
+        "LocalStar.Rootless.p3f_incrementQ_pos"
+      ],
+      "registered_types": [
+        "∀ (b : TreeN) (x : Child (LocalStar.Rootless.r248Arity b)) (ρ : LocalStar.Rootless.R248Word b) (n : TreeN),   𝟘 < LocalStar.Rootless.p3fIncrementQ b (x :: ρ) n"
+      ],
+      "matched_terms": [
+        "p3cTailQ|p3fIncrementQ|p3qGap|p3q_layer_point_lower|p3p_transfer_column_bound|p3p_directed_unique|limit_of_approx|ApproxData|RCauchyMod|SequenceLifting|omegaConverges_le_of|sumRL.*(subset|ofQ|mul_left)|p3q_score_layers|p3r_odd_bound|p3q_J_partner"
+      ]
+    },
+    {
+      "module": "Phase3_0006.ChainHilbert",
+      "source": "PHASE_III/Phase3_0006/ChainHilbert.lean",
+      "line": 126,
+      "name": "p3f_unit_scale_certificate",
+      "kind": "theorem",
+      "scope": "D",
+      "module_status": "HOST_KERNEL_CHECKED_PRODUCTIVE",
+      "sha256": "5681d85bce3db382fbf37c545df82f95e6861be61c53c52ae154310a47757329",
+      "registered_names": [
+        "LocalStar.Rootless.p3f_unit_scale_certificate"
+      ],
+      "registered_types": [
+        "∀ (b : TreeN) (x : Child (LocalStar.Rootless.r248Arity b)) (ρ : LocalStar.Rootless.R248Word b) (n : TreeN),   LocalStar.Rootless.p3fUnitScale b (x :: ρ) n * LocalStar.Rootless.p3fUnitScale b (x :: ρ) n *       TreeR.ofQ (LocalStar.Rootless.p3fIncrementQ b (x :: ρ) n) =     𝟙"
+      ],
+      "matched_terms": [
+        "p3cTailQ|p3fIncrementQ|p3qGap|p3q_layer_point_lower|p3p_transfer_column_bound|p3p_directed_unique|limit_of_approx|ApproxData|RCauchyMod|SequenceLifting|omegaConverges_le_of|sumRL.*(subset|ofQ|mul_left)|p3q_score_layers|p3r_odd_bound|p3q_J_partner"
+      ]
+    },
+    {
+      "module": "Phase3_0006.ComplexLie",
+      "source": "PHASE_III/Phase3_0006/ComplexLie.lean",
+      "line": 93,
+      "name": "p3f_outer_tail_norm_witness",
+      "kind": "theorem",
+      "scope": "D",
+      "module_status": "HOST_KERNEL_CHECKED_PRODUCTIVE",
+      "sha256": "7b5a253e50e8608cca5ffe9c49e76c521c03475d50f5d220a3af2773a29b18aa",
+      "registered_names": [
+        "LocalStar.Rootless.p3f_outer_tail_norm_witness"
+      ],
+      "registered_types": [
+        "∀ (o : LocalStar.Rootless.OmegaNode TreeN.zero) (b : TreeN) (π : LocalStar.Rootless.R248Word b) (n : TreeN),   have A :=     LocalStar.Rootless.omegaHaarCompletion_difference o (LocalStar.Rootless.p3cArityLimit o b π)       (LocalStar.Rootless.p3dStage o b π n);   have U := LocalStar.Rootless.r249Eta o b π;   have N := TreeR.ofQ (LocalStar.Rootless.r249NormSq b (Word.depth π));   have B := TreeR.ofQ (LocalStar.Rootless.p3cTailQ b (Word.depth π) (b + n));   LocalStar.Rootless.omegaHaarCompletion_pair o (LocalStar.Rootless.r187OuterSkew o A U U)       (LocalStar.Rootless.r187OuterSkew o A U U) =     N * (N * B + -(B * B))"
+      ],
+      "matched_terms": [
+        "p3cTailQ|p3fIncrementQ|p3qGap|p3q_layer_point_lower|p3p_transfer_column_bound|p3p_directed_unique|limit_of_approx|ApproxData|RCauchyMod|SequenceLifting|omegaConverges_le_of|sumRL.*(subset|ofQ|mul_left)|p3q_score_layers|p3r_odd_bound|p3q_J_partner"
+      ]
+    },
+    {
+      "module": "Phase3_0007.OuterNorm",
+      "source": "PHASE_III/Phase3_0007/OuterNorm.lean",
+      "line": 91,
+      "name": "p3g_outer_tail_sharp_upper",
+      "kind": "theorem",
+      "scope": "D",
+      "module_status": "HOST_KERNEL_CHECKED_PRODUCTIVE",
+      "sha256": "2bf537cace3f46d64d273a726eddd43cbac8f834908915a3a04078b1163a6e18",
+      "registered_names": [
+        "LocalStar.Rootless.p3g_outer_tail_sharp_upper"
+      ],
+      "registered_types": [
+        "∀ (o : LocalStar.Rootless.OmegaNode TreeN.zero) (b : TreeN) (π : LocalStar.Rootless.R248Word b) (n : TreeN)   (X : LocalStar.Rootless.R174Vector o),   have A :=     LocalStar.Rootless.omegaHaarCompletion_difference o (LocalStar.Rootless.p3cArityLimit o b π)       (LocalStar.Rootless.p3dStage o b π n);   have U := LocalStar.Rootless.r249Eta o b π;   have N := TreeR.ofQ (LocalStar.Rootless.r249NormSq b (Word.depth π));   have B := TreeR.ofQ (LocalStar.Rootless.p3cTailQ b (Word.depth π) (b + n));   LocalStar.Rootless.omegaHaarCompletion_pair o (LocalStar.Rootless.r187OuterSkew o A U X)       (LocalStar.Rootless.r187OuterSkew o A U X) ≤     (N * B + -(B * B)) * LocalStar.Rootless.omegaHaarCompletion_pair o X X"
+      ],
+      "matched_terms": [
+        "p3cTailQ|p3fIncrementQ|p3qGap|p3q_layer_point_lower|p3p_transfer_column_bound|p3p_directed_unique|limit_of_approx|ApproxData|RCauchyMod|SequenceLifting|omegaConverges_le_of|sumRL.*(subset|ofQ|mul_left)|p3q_score_layers|p3r_odd_bound|p3q_J_partner"
+      ]
+    },
+    {
+      "module": "Phase3_0009.ProperSubspace",
+      "source": "PHASE_III/Phase3_0009/ProperSubspace.lean",
+      "line": 43,
+      "name": "p3i_initial_tail_factor",
+      "kind": "theorem",
+      "scope": "D",
+      "module_status": "HOST_KERNEL_CHECKED_PRODUCTIVE",
+      "sha256": "73422ed001dcaaed8a02fff1acbc0f3e65b022347ce32f381329a737d949d435",
+      "registered_names": [
+        "LocalStar.Rootless.p3i_initial_tail_factor"
+      ],
+      "registered_types": [
+        "∀ (b k : TreeN),   LocalStar.Rootless.p3cTailQ b k b = LocalStar.Rootless.r249NormSq b k * LocalStar.Rootless.p3bArityFactor b k"
+      ],
+      "matched_terms": [
+        "p3cTailQ|p3fIncrementQ|p3qGap|p3q_layer_point_lower|p3p_transfer_column_bound|p3p_directed_unique|limit_of_approx|ApproxData|RCauchyMod|SequenceLifting|omegaConverges_le_of|sumRL.*(subset|ofQ|mul_left)|p3q_score_layers|p3r_odd_bound|p3q_J_partner"
+      ]
+    },
+    {
+      "module": "Phase3_0009.ProperSubspace",
+      "source": "PHASE_III/Phase3_0009/ProperSubspace.lean",
+      "line": 48,
+      "name": "p3i_initial_tail_ne_norm",
+      "kind": "theorem",
+      "scope": "D",
+      "module_status": "HOST_KERNEL_CHECKED_PRODUCTIVE",
+      "sha256": "73422ed001dcaaed8a02fff1acbc0f3e65b022347ce32f381329a737d949d435",
+      "registered_names": [
+        "LocalStar.Rootless.p3i_initial_tail_ne_norm"
+      ],
+      "registered_types": [
+        "∀ (b : TreeN) (x : Child (LocalStar.Rootless.r248Arity b)) (ρ : LocalStar.Rootless.R248Word b),   LocalStar.Rootless.p3cTailQ b (Word.depth (x :: ρ)) b ≠ LocalStar.Rootless.r249NormSq b (Word.depth (x :: ρ))"
+      ],
+      "matched_terms": [
+        "p3cTailQ|p3fIncrementQ|p3qGap|p3q_layer_point_lower|p3p_transfer_column_bound|p3p_directed_unique|limit_of_approx|ApproxData|RCauchyMod|SequenceLifting|omegaConverges_le_of|sumRL.*(subset|ofQ|mul_left)|p3q_score_layers|p3r_odd_bound|p3q_J_partner"
+      ]
+    },
+    {
+      "module": "Phase3_0012.ResidualRank",
+      "source": "PHASE_III/Phase3_0012/ResidualRank.lean",
+      "line": 73,
+      "name": "p3l_residual_distance",
+      "kind": "theorem",
+      "scope": "D",
+      "module_status": "HOST_KERNEL_CHECKED_PRODUCTIVE",
+      "sha256": "93a050b9f757d9ba4eeb321208a3c71234b43d1f0185e91a6c5f82ff99f5e275",
+      "registered_names": [
+        "LocalStar.Rootless.p3l_residual_distance"
+      ],
+      "registered_types": [
+        "∀ (o : LocalStar.Rootless.OmegaNode TreeN.zero) (b : TreeN) (x : Child (LocalStar.Rootless.r248Arity b))   (ρ : LocalStar.Rootless.R248Word b) (n : TreeN),   LocalStar.Rootless.r73HaarSqDist o       (LocalStar.Rootless.omegaHaarCompletion_difference o (LocalStar.Rootless.r249Eta o b (x :: ρ))         (LocalStar.Rootless.p3cArityLimit o b (x :: ρ)))       (LocalStar.Rootless.omegaHaarCompletion_difference o (LocalStar.Rootless.r249Eta o b (x :: ρ))         (LocalStar.Rootless.p3dStage o b (x :: ρ) n)) =     TreeR.ofQ (LocalStar.Rootless.p3cTailQ b (Word.depth (x :: ρ)) (b + n))"
+      ],
+      "matched_terms": [
+        "p3cTailQ|p3fIncrementQ|p3qGap|p3q_layer_point_lower|p3p_transfer_column_bound|p3p_directed_unique|limit_of_approx|ApproxData|RCauchyMod|SequenceLifting|omegaConverges_le_of|sumRL.*(subset|ofQ|mul_left)|p3q_score_layers|p3r_odd_bound|p3q_J_partner"
+      ]
+    },
+    {
+      "module": "Phase3_0014.DirectedCoupling",
+      "source": "PHASE_III/Phase3_0014/DirectedCoupling.lean",
+      "line": 55,
+      "name": "p3n_directed_forward_energy",
+      "kind": "theorem",
+      "scope": "D",
+      "module_status": "HOST_KERNEL_CHECKED_PRODUCTIVE",
+      "sha256": "463478522d3a23c1002544ee335b13f8eee7c7608c2420def79982713af5fdd7",
+      "registered_names": [
+        "LocalStar.Rootless.p3n_directed_forward_energy"
+      ],
+      "registered_types": [
+        "∀ (o : LocalStar.Rootless.OmegaNode TreeN.zero) (b : TreeN) (x : Child (LocalStar.Rootless.r248Arity b))   (ρ : LocalStar.Rootless.R248Word b) (i j : TreeN),   i.PathLT j →     LocalStar.Rootless.omegaHaarCompletion_pair o (LocalStar.Rootless.p3bPathIncrement o b (x :: ρ) j)         (LocalStar.Rootless.r181ResponseEval o (LocalStar.Rootless.p3nDirectedExpr o b x ρ i j)           (LocalStar.Rootless.p3bPathIncrement o b (x :: ρ) i)) =       TreeR.ofQ (LocalStar.Rootless.p3fIncrementQ b (x :: ρ) i * LocalStar.Rootless.p3fIncrementQ b (x :: ρ) j)"
+      ],
+      "matched_terms": [
+        "p3cTailQ|p3fIncrementQ|p3qGap|p3q_layer_point_lower|p3p_transfer_column_bound|p3p_directed_unique|limit_of_approx|ApproxData|RCauchyMod|SequenceLifting|omegaConverges_le_of|sumRL.*(subset|ofQ|mul_left)|p3q_score_layers|p3r_odd_bound|p3q_J_partner"
+      ]
+    },
+    {
+      "module": "Phase3_0014.DirectedCoupling",
+      "source": "PHASE_III/Phase3_0014/DirectedCoupling.lean",
+      "line": 68,
+      "name": "p3n_directed_reverse_energy",
+      "kind": "theorem",
+      "scope": "D",
+      "module_status": "HOST_KERNEL_CHECKED_PRODUCTIVE",
+      "sha256": "463478522d3a23c1002544ee335b13f8eee7c7608c2420def79982713af5fdd7",
+      "registered_names": [
+        "LocalStar.Rootless.p3n_directed_reverse_energy"
+      ],
+      "registered_types": [
+        "∀ (o : LocalStar.Rootless.OmegaNode TreeN.zero) (b : TreeN) (x : Child (LocalStar.Rootless.r248Arity b))   (ρ : LocalStar.Rootless.R248Word b) (i j : TreeN),   i.PathLT j →     LocalStar.Rootless.omegaHaarCompletion_pair o (LocalStar.Rootless.p3bPathIncrement o b (x :: ρ) i)         (LocalStar.Rootless.r181ResponseEval o (LocalStar.Rootless.p3nDirectedExpr o b x ρ i j)           (LocalStar.Rootless.p3bPathIncrement o b (x :: ρ) j)) =       -TreeR.ofQ (LocalStar.Rootless.p3fIncrementQ b (x :: ρ) i * LocalStar.Rootless.p3fIncrementQ b (x :: ρ) j)"
+      ],
+      "matched_terms": [
+        "p3cTailQ|p3fIncrementQ|p3qGap|p3q_layer_point_lower|p3p_transfer_column_bound|p3p_directed_unique|limit_of_approx|ApproxData|RCauchyMod|SequenceLifting|omegaConverges_le_of|sumRL.*(subset|ofQ|mul_left)|p3q_score_layers|p3r_odd_bound|p3q_J_partner"
+      ]
+    },
+    {
+      "module": "Phase3_0014.DirectedCoupling",
+      "source": "PHASE_III/Phase3_0014/DirectedCoupling.lean",
+      "line": 74,
+      "name": "p3n_increment_product_formula",
+      "kind": "theorem",
+      "scope": "D",
+      "module_status": "HOST_KERNEL_CHECKED_PRODUCTIVE",
+      "sha256": "463478522d3a23c1002544ee335b13f8eee7c7608c2420def79982713af5fdd7",
+      "registered_names": [
+        "LocalStar.Rootless.p3n_increment_product_formula"
+      ],
+      "registered_types": [
+        "∀ (b₀ : TreeN) (π : LocalStar.Rootless.R248Word b₀) (n : TreeN),   LocalStar.Rootless.p3fIncrementQ b₀ π n =     LocalStar.Rootless.p3bArityCoefficient b₀ (Word.depth π) *         (TField.inv (LocalStar.Rootless.r249M (b₀ + n)) * TField.inv (LocalStar.Rootless.r249M (b₀ + n.succ))) *       LocalStar.Rootless.r249NormSq b₀ (Word.depth π)"
+      ],
+      "matched_terms": [
+        "p3cTailQ|p3fIncrementQ|p3qGap|p3q_layer_point_lower|p3p_transfer_column_bound|p3p_directed_unique|limit_of_approx|ApproxData|RCauchyMod|SequenceLifting|omegaConverges_le_of|sumRL.*(subset|ofQ|mul_left)|p3q_score_layers|p3r_odd_bound|p3q_J_partner"
+      ]
+    },
+    {
+      "module": "Phase3_0014.DirectedCoupling",
+      "source": "PHASE_III/Phase3_0014/DirectedCoupling.lean",
+      "line": 90,
+      "name": "p3n_increment_decreases",
+      "kind": "theorem",
+      "scope": "D",
+      "module_status": "HOST_KERNEL_CHECKED_PRODUCTIVE",
+      "sha256": "463478522d3a23c1002544ee335b13f8eee7c7608c2420def79982713af5fdd7",
+      "registered_names": [
+        "LocalStar.Rootless.p3n_increment_decreases"
+      ],
+      "registered_types": [
+        "∀ (b : TreeN) (x : Child (LocalStar.Rootless.r248Arity b)) (ρ : LocalStar.Rootless.R248Word b) (i j : TreeN),   i.PathLT j →     TreeR.ofQ (LocalStar.Rootless.p3fIncrementQ b (x :: ρ) j) <       TreeR.ofQ (LocalStar.Rootless.p3fIncrementQ b (x :: ρ) i)"
+      ],
+      "matched_terms": [
+        "p3cTailQ|p3fIncrementQ|p3qGap|p3q_layer_point_lower|p3p_transfer_column_bound|p3p_directed_unique|limit_of_approx|ApproxData|RCauchyMod|SequenceLifting|omegaConverges_le_of|sumRL.*(subset|ofQ|mul_left)|p3q_score_layers|p3r_odd_bound|p3q_J_partner"
+      ]
+    },
+    {
+      "module": "Phase3_0014.ResidualCouplings",
+      "source": "PHASE_III/Phase3_0014/ResidualCouplings.lean",
+      "line": 100,
+      "name": "p3n_residual_to_birth_error",
+      "kind": "theorem",
+      "scope": "D",
+      "module_status": "HOST_KERNEL_CHECKED_PRODUCTIVE",
+      "sha256": "2d4109be2dc321a9d6a2bd852f411fc2e48edb52de368d618b6c5e1ff53e4d8c",
+      "registered_names": [
+        "LocalStar.Rootless.p3n_residual_to_birth_error"
+      ],
+      "registered_types": [
+        "∀ (o : LocalStar.Rootless.OmegaNode TreeN.zero) (b : TreeN) (x : Child (LocalStar.Rootless.r248Arity b))   (ρ : LocalStar.Rootless.R248Word b) (n i : TreeN) (X : LocalStar.Rootless.R174Vector o),   LocalStar.Rootless.r73HaarSqDist o       (LocalStar.Rootless.r184Outer o (LocalStar.Rootless.p3fUnitIncrement o b (x :: ρ) i)         (LocalStar.Rootless.omegaHaarCompletion_difference o (LocalStar.Rootless.r249Eta o b (x :: ρ))           (LocalStar.Rootless.p3cArityLimit o b (x :: ρ)))         X)       (LocalStar.Rootless.r181ResponseEval o (LocalStar.Rootless.p3nResidualToBirth o b x ρ n i) X) ≤     (fun n => TreeR.ofQ (LocalStar.Rootless.p3cTailQ b (Word.depth (x :: ρ)) (b + n))) n *       LocalStar.Rootless.omegaHaarCompletion_pair o X X"
+      ],
+      "matched_terms": [
+        "p3cTailQ|p3fIncrementQ|p3qGap|p3q_layer_point_lower|p3p_transfer_column_bound|p3p_directed_unique|limit_of_approx|ApproxData|RCauchyMod|SequenceLifting|omegaConverges_le_of|sumRL.*(subset|ofQ|mul_left)|p3q_score_layers|p3r_odd_bound|p3q_J_partner"
+      ]
+    },
+    {
+      "module": "Phase3_0014.ResidualCouplings",
+      "source": "PHASE_III/Phase3_0014/ResidualCouplings.lean",
+      "line": 113,
+      "name": "p3n_birth_to_residual_error",
+      "kind": "theorem",
+      "scope": "D",
+      "module_status": "HOST_KERNEL_CHECKED_PRODUCTIVE",
+      "sha256": "2d4109be2dc321a9d6a2bd852f411fc2e48edb52de368d618b6c5e1ff53e4d8c",
+      "registered_names": [
+        "LocalStar.Rootless.p3n_birth_to_residual_error"
+      ],
+      "registered_types": [
+        "∀ (o : LocalStar.Rootless.OmegaNode TreeN.zero) (b : TreeN) (x : Child (LocalStar.Rootless.r248Arity b))   (ρ : LocalStar.Rootless.R248Word b) (n i : TreeN) (X : LocalStar.Rootless.R174Vector o),   LocalStar.Rootless.r73HaarSqDist o       (LocalStar.Rootless.r184Outer o         (LocalStar.Rootless.omegaHaarCompletion_difference o (LocalStar.Rootless.r249Eta o b (x :: ρ))           (LocalStar.Rootless.p3cArityLimit o b (x :: ρ)))         (LocalStar.Rootless.p3fUnitIncrement o b (x :: ρ) i) X)       (LocalStar.Rootless.r181ResponseEval o (LocalStar.Rootless.p3nBirthToResidual o b x ρ n i) X) ≤     (fun n => TreeR.ofQ (LocalStar.Rootless.p3cTailQ b (Word.depth (x :: ρ)) (b + n))) n *       LocalStar.Rootless.omegaHaarCompletion_pair o X X"
+      ],
+      "matched_terms": [
+        "p3cTailQ|p3fIncrementQ|p3qGap|p3q_layer_point_lower|p3p_transfer_column_bound|p3p_directed_unique|limit_of_approx|ApproxData|RCauchyMod|SequenceLifting|omegaConverges_le_of|sumRL.*(subset|ofQ|mul_left)|p3q_score_layers|p3r_odd_bound|p3q_J_partner"
+      ]
+    },
+    {
+      "module": "Phase3_0014.ResidualNorm",
+      "source": "PHASE_III/Phase3_0014/ResidualNorm.lean",
+      "line": 88,
+      "name": "p3n_actual_residual_rank_error",
+      "kind": "theorem",
+      "scope": "D",
+      "module_status": "HOST_KERNEL_CHECKED_PRODUCTIVE",
+      "sha256": "2760dc189048b98eb9a06b77d90a81e8b4d22ef3b12a89d1e497ac994b451336",
+      "registered_names": [
+        "LocalStar.Rootless.p3n_actual_residual_rank_error"
+      ],
+      "registered_types": [
+        "∀ (o : LocalStar.Rootless.OmegaNode TreeN.zero) (b : TreeN) (x : Child (LocalStar.Rootless.r248Arity b))   (ρ : LocalStar.Rootless.R248Word b) (n : TreeN) (X : LocalStar.Rootless.R174Vector o),   LocalStar.Rootless.r73HaarSqDist o       (LocalStar.Rootless.r181ResponseEval o (LocalStar.Rootless.p3lResidualRankExpr o b x ρ n) X)       (LocalStar.Rootless.r184Outer o         (LocalStar.Rootless.omegaHaarCompletion_difference o (LocalStar.Rootless.r249Eta o b (x :: ρ))           (LocalStar.Rootless.p3cArityLimit o b (x :: ρ)))         (LocalStar.Rootless.omegaHaarCompletion_difference o (LocalStar.Rootless.r249Eta o b (x :: ρ))           (LocalStar.Rootless.p3cArityLimit o b (x :: ρ)))         X) ≤     (fun n => TreeR.ofQ (LocalStar.Rootless.p3cTailQ b (Word.depth (x :: ρ)) (b + n))) n *         (LocalStar.Rootless.omegaHaarCompletion_pair o               (LocalStar.Rootless.omegaHaarCompletion_difference o (LocalStar.Rootless.r249Eta o b (x :: ρ))                 (LocalStar.Rootless.p3cArityLimit o b (x :: ρ)))               (LocalStar.Rootless.omegaHaarCompletion_difference o (LocalStar.Rootless.r249Eta o b (x :: ρ))                 (LocalStar.Rootless.p3cArityLimit o b (x :: ρ))) +             (fun n => TreeR.ofQ (LocalStar.Rootless.p3cTailQ b (Word.depth (x :: ρ)) (b + n))) n +           LocalStar.Rootless.omegaHaarCompletion_pair o             (LocalStar.Rootless.omegaHaarCompletion_difference o (LocalStar.Rootless.r249Eta o b (x :: ρ))               (LocalStar.Rootless.p3cArityLimit o b (x :: ρ)))             (LocalStar.Rootless.omegaHaarCompletion_difference o (LocalStar.Rootless.r249Eta o b (x :: ρ))               (LocalStar.Rootless.p3cArityLimit o b (x :: ρ)))) *       LocalStar.Rootless.omegaHaarCompletion_pair o X X"
+      ],
+      "matched_terms": [
+        "p3cTailQ|p3fIncrementQ|p3qGap|p3q_layer_point_lower|p3p_transfer_column_bound|p3p_directed_unique|limit_of_approx|ApproxData|RCauchyMod|SequenceLifting|omegaConverges_le_of|sumRL.*(subset|ofQ|mul_left)|p3q_score_layers|p3r_odd_bound|p3q_J_partner"
+      ]
+    },
+    {
+      "module": "Phase3_0015.PairQuadraticScore",
+      "source": "PHASE_III/Phase3_0015/PairQuadraticScore.lean",
+      "line": 32,
+      "name": "p3o_raw_unit_factor_square",
+      "kind": "theorem",
+      "scope": "D",
+      "module_status": "HOST_KERNEL_CHECKED_PRODUCTIVE",
+      "sha256": "5ad2c288fc864333108ee2ef671f75e309ed286dc6ab97ce7b0ed50d9bcc0621",
+      "registered_names": [
+        "LocalStar.Rootless.p3o_raw_unit_factor_square"
+      ],
+      "registered_types": [
+        "∀ (b : TreeN) (x : Child (LocalStar.Rootless.r248Arity b)) (ρ : LocalStar.Rootless.R248Word b) (i : TreeN),   LocalStar.Rootless.p3oRawUnitFactor b x ρ i * LocalStar.Rootless.p3oRawUnitFactor b x ρ i =     (fun i => TreeR.ofQ (LocalStar.Rootless.p3fIncrementQ b (x :: ρ) i)) i"
+      ],
+      "matched_terms": [
+        "p3cTailQ|p3fIncrementQ|p3qGap|p3q_layer_point_lower|p3p_transfer_column_bound|p3p_directed_unique|limit_of_approx|ApproxData|RCauchyMod|SequenceLifting|omegaConverges_le_of|sumRL.*(subset|ofQ|mul_left)|p3q_score_layers|p3r_odd_bound|p3q_J_partner"
+      ]
+    },
+    {
+      "module": "Phase3_0015.ResidualExact",
+      "source": "PHASE_III/Phase3_0015/ResidualExact.lean",
+      "line": 40,
+      "name": "p3o_actual_rank_error_exact",
+      "kind": "theorem",
+      "scope": "D",
+      "module_status": "HOST_KERNEL_CHECKED_PRODUCTIVE",
+      "sha256": "72e00f2a3375a36d86012434d48b365496eb9716554829cb6c1fd48ae63d0fdb",
+      "registered_names": [
+        "LocalStar.Rootless.p3o_actual_rank_error_exact"
+      ],
+      "registered_types": [
+        "∀ (o : LocalStar.Rootless.OmegaNode TreeN.zero) (b : TreeN) (x : Child (LocalStar.Rootless.r248Arity b))   (ρ : LocalStar.Rootless.R248Word b) (n : TreeN) (X : LocalStar.Rootless.R174Vector o),   LocalStar.Rootless.r73HaarSqDist o       (LocalStar.Rootless.r181ResponseEval o (LocalStar.Rootless.p3lResidualRankExpr o b x ρ n) X)       (LocalStar.Rootless.r184Outer o         (LocalStar.Rootless.omegaHaarCompletion_difference o (LocalStar.Rootless.r249Eta o b (x :: ρ))           (LocalStar.Rootless.p3cArityLimit o b (x :: ρ)))         (LocalStar.Rootless.omegaHaarCompletion_difference o (LocalStar.Rootless.r249Eta o b (x :: ρ))           (LocalStar.Rootless.p3cArityLimit o b (x :: ρ)))         X) =     LocalStar.Rootless.omegaHaarCompletion_pair o             (LocalStar.Rootless.omegaHaarCompletion_difference o (LocalStar.Rootless.r249Eta o b (x :: ρ))               (LocalStar.Rootless.p3dStage o b (x :: ρ) n))             X *           LocalStar.Rootless.omegaHaarCompletion_pair o             (LocalStar.Rootless.omegaHaarCompletion_difference o (LocalStar.Rootless.r249Eta o b (x :: ρ))               (LocalStar.Rootless.p3dStage o b (x :: ρ) n))             X *         (fun n => TreeR.ofQ (LocalStar.Rootless.p3cTailQ b (Word.depth (x :: ρ)) (b + n))) n +       LocalStar.Rootless.omegaHaarCompletion_pair o             ((fun n =>                 LocalStar.Rootless.omegaHaarCompletion_difference o (LocalStar.Rootless.p3cArityLimit o b (x :: ρ))                   (LocalStar.Rootless.p3dStage o b (x :: ρ) n))               n)             X *           LocalStar.Rootless.omegaHaarCompletion_pair o             ((fun n =>                 LocalStar.Rootless.omegaHaarCompletion_difference o (LocalStar.Rootless.p3cArityLimit o b (x :: ρ))                   (LocalStar.Rootless.p3dStage o b (x :: ρ) n))               n)             X *         LocalStar.Rootless.omegaHaarCompletion_pair o           (LocalStar.Rootless.omegaHaarCompletion_difference o (LocalStar.Rootless.r249Eta o b (x :: ρ))             (LocalStar.Rootless.p3cArityLimit o b (x :: ρ)))           (LocalStar.Rootless.omegaHaarCompletion_difference o (LocalStar.Rootless.r249Eta o b (x :: ρ))             (LocalStar.Rootless.p3cArityLimit o b (x :: ρ)))"
+      ],
+      "matched_terms": [
+        "p3cTailQ|p3fIncrementQ|p3qGap|p3q_layer_point_lower|p3p_transfer_column_bound|p3p_directed_unique|limit_of_approx|ApproxData|RCauchyMod|SequenceLifting|omegaConverges_le_of|sumRL.*(subset|ofQ|mul_left)|p3q_score_layers|p3r_odd_bound|p3q_J_partner"
+      ]
+    },
+    {
+      "module": "Phase3_0016.DirectedRigidity",
+      "source": "PHASE_III/Phase3_0016/DirectedRigidity.lean",
+      "line": 62,
+      "name": "p3p_directed_unique",
+      "kind": "theorem",
+      "scope": "D",
+      "module_status": "HOST_KERNEL_CHECKED_PRODUCTIVE",
+      "sha256": "cfdcc5445612c0c7e1b0eb185f5aa80821c8defcaa8864d1c002559efc63b601",
+      "registered_names": [
+        "LocalStar.Rootless.p3p_directed_unique"
+      ],
+      "registered_types": [
+        "∀ (o : LocalStar.Rootless.OmegaNode TreeN.zero) (b : TreeN) (x : Child (LocalStar.Rootless.r248Arity b))   (ρ : LocalStar.Rootless.R248Word b)   (T : LocalStar.Rootless.P3hPairSpace o b x ρ → LocalStar.Rootless.P3hPairSpace o b x ρ),   (∀ (A B : LocalStar.Rootless.P3hPairSpace o b x ρ),       LocalStar.Rootless.p3hPairE o b x ρ (T A) B = -LocalStar.Rootless.p3hPairE o b x ρ A (T B)) →     LocalStar.Rootless.p3oEvenCutCompatible o b x ρ T →       LocalStar.Rootless.p3pDirectedCompatible o b x ρ T →         ∀ (A : LocalStar.Rootless.P3hPairSpace o b x ρ), T A = LocalStar.Rootless.p3hPairJ o b x ρ A"
+      ],
+      "matched_terms": [
+        "p3cTailQ|p3fIncrementQ|p3qGap|p3q_layer_point_lower|p3p_transfer_column_bound|p3p_directed_unique|limit_of_approx|ApproxData|RCauchyMod|SequenceLifting|omegaConverges_le_of|sumRL.*(subset|ofQ|mul_left)|p3q_score_layers|p3r_odd_bound|p3q_J_partner"
+      ]
+    },
+    {
+      "module": "Phase3_0016.TransferBounds",
+      "source": "PHASE_III/Phase3_0016/TransferBounds.lean",
+      "line": 53,
+      "name": "p3p_transfer_column_bound",
+      "kind": "theorem",
+      "scope": "D",
+      "module_status": "HOST_KERNEL_CHECKED_PRODUCTIVE",
+      "sha256": "72ac49be5cc97fd61321173e87b4db2766cc11b37f35b890b4346d5bcb1bdaca",
+      "registered_names": [
+        "LocalStar.Rootless.p3p_transfer_column_bound"
+      ],
+      "registered_types": [
+        "∀ (o : LocalStar.Rootless.OmegaNode TreeN.zero) (b : TreeN) (x : Child (LocalStar.Rootless.r248Arity b))   (ρ : LocalStar.Rootless.R248Word b)   (T : LocalStar.Rootless.P3hPairSpace o b x ρ → LocalStar.Rootless.P3hPairSpace o b x ρ),   (∀ (A : LocalStar.Rootless.P3hPairSpace o b x ρ),       LocalStar.Rootless.p3hPairE o b x ρ (T A) (T A) ≤ LocalStar.Rootless.p3hPairE o b x ρ A A) →     ∀ (I : List TreeN),       ListOps.NodupL I → ∀ (i : TreeN), LocalStar.SComplex.sumRL I (LocalStar.Rootless.p3pTransfer o b x ρ T i) ≤ 𝟙"
+      ],
+      "matched_terms": [
+        "p3cTailQ|p3fIncrementQ|p3qGap|p3q_layer_point_lower|p3p_transfer_column_bound|p3p_directed_unique|limit_of_approx|ApproxData|RCauchyMod|SequenceLifting|omegaConverges_le_of|sumRL.*(subset|ofQ|mul_left)|p3q_score_layers|p3r_odd_bound|p3q_J_partner"
+      ]
+    },
+    {
+      "module": "Phase3_0016.TransferLoss",
+      "source": "PHASE_III/Phase3_0016/TransferLoss.lean",
+      "line": 111,
+      "name": "p3p_actual_weighted_score",
+      "kind": "theorem",
+      "scope": "D",
+      "module_status": "HOST_KERNEL_CHECKED_PRODUCTIVE",
+      "sha256": "5b2778f4d586d678a18fcf1a99f31c0025b9b62030e59fa49073d643586d4fc5",
+      "registered_names": [
+        "LocalStar.Rootless.p3p_actual_weighted_score"
+      ],
+      "registered_types": [
+        "∀ (o : LocalStar.Rootless.OmegaNode TreeN.zero) (b : TreeN) (x : Child (LocalStar.Rootless.r248Arity b))   (ρ : LocalStar.Rootless.R248Word b) (I : List TreeN)   (T : LocalStar.Rootless.P3hPairSpace o b x ρ → LocalStar.Rootless.P3hPairSpace o b x ρ),   LocalStar.Rootless.p3pWeightedScore I (fun i => TreeR.ofQ (LocalStar.Rootless.p3fIncrementQ b (x :: ρ) i))       (LocalStar.Rootless.p3pTransfer o b x ρ T) =     LocalStar.Rootless.p3oPairWeightedScore o b x ρ I T"
+      ],
+      "matched_terms": [
+        "p3cTailQ|p3fIncrementQ|p3qGap|p3q_layer_point_lower|p3p_transfer_column_bound|p3p_directed_unique|limit_of_approx|ApproxData|RCauchyMod|SequenceLifting|omegaConverges_le_of|sumRL.*(subset|ofQ|mul_left)|p3q_score_layers|p3r_odd_bound|p3q_J_partner"
+      ]
+    },
+    {
+      "module": "Phase3_0016.TransferLoss",
+      "source": "PHASE_III/Phase3_0016/TransferLoss.lean",
+      "line": 121,
+      "name": "p3p_actual_loss_identity",
+      "kind": "theorem",
+      "scope": "D",
+      "module_status": "HOST_KERNEL_CHECKED_PRODUCTIVE",
+      "sha256": "5b2778f4d586d678a18fcf1a99f31c0025b9b62030e59fa49073d643586d4fc5",
+      "registered_names": [
+        "LocalStar.Rootless.p3p_actual_loss_identity"
+      ],
+      "registered_types": [
+        "∀ (o : LocalStar.Rootless.OmegaNode TreeN.zero) (b : TreeN) (x : Child (LocalStar.Rootless.r248Arity b))   (ρ : LocalStar.Rootless.R248Word b) (I : List TreeN)   (T : LocalStar.Rootless.P3hPairSpace o b x ρ → LocalStar.Rootless.P3hPairSpace o b x ρ),   (∀ (A B : LocalStar.Rootless.P3hPairSpace o b x ρ),       LocalStar.Rootless.p3hPairE o b x ρ (T A) B = -LocalStar.Rootless.p3hPairE o b x ρ A (T B)) →     LocalStar.Rootless.p3pCommutatorEnergy I (fun i => TreeR.ofQ (LocalStar.Rootless.p3fIncrementQ b (x :: ρ) i))             (LocalStar.Rootless.p3pTransfer o b x ρ T) +           (LocalStar.Rootless.p3oPairWeightedScore o b x ρ I T + LocalStar.Rootless.p3oPairWeightedScore o b x ρ I T) +         (LocalStar.Rootless.p3pLeakage I (fun i => TreeR.ofQ (LocalStar.Rootless.p3fIncrementQ b (x :: ρ) i))             (LocalStar.Rootless.p3pTransfer o b x ρ T) +           LocalStar.Rootless.p3pLeakage I (fun i => TreeR.ofQ (LocalStar.Rootless.p3fIncrementQ b (x :: ρ) i))             (LocalStar.Rootless.p3pTransfer o b x ρ T)) =       (LocalStar.Rootless.p3pWeightSquare I fun i => TreeR.ofQ (LocalStar.Rootless.p3fIncrementQ b (x :: ρ) i)) +         LocalStar.Rootless.p3pWeightSquare I fun i => TreeR.ofQ (LocalStar.Rootless.p3fIncrementQ b (x :: ρ) i)"
+      ],
+      "matched_terms": [
+        "p3cTailQ|p3fIncrementQ|p3qGap|p3q_layer_point_lower|p3p_transfer_column_bound|p3p_directed_unique|limit_of_approx|ApproxData|RCauchyMod|SequenceLifting|omegaConverges_le_of|sumRL.*(subset|ofQ|mul_left)|p3q_score_layers|p3r_odd_bound|p3q_J_partner"
+      ]
+    },
+    {
+      "module": "Phase3_0016.TransferLoss",
+      "source": "PHASE_III/Phase3_0016/TransferLoss.lean",
+      "line": 128,
+      "name": "p3p_actual_leakage_nonneg",
+      "kind": "theorem",
+      "scope": "D",
+      "module_status": "HOST_KERNEL_CHECKED_PRODUCTIVE",
+      "sha256": "5b2778f4d586d678a18fcf1a99f31c0025b9b62030e59fa49073d643586d4fc5",
+      "registered_names": [
+        "LocalStar.Rootless.p3p_actual_leakage_nonneg"
+      ],
+      "registered_types": [
+        "∀ (o : LocalStar.Rootless.OmegaNode TreeN.zero) (b : TreeN) (x : Child (LocalStar.Rootless.r248Arity b))   (ρ : LocalStar.Rootless.R248Word b) (I : List TreeN),   ListOps.NodupL I →     ∀ (T : LocalStar.Rootless.P3hPairSpace o b x ρ → LocalStar.Rootless.P3hPairSpace o b x ρ),       (∀ (A : LocalStar.Rootless.P3hPairSpace o b x ρ),           LocalStar.Rootless.p3hPairE o b x ρ (T A) (T A) ≤ LocalStar.Rootless.p3hPairE o b x ρ A A) →         𝟘 ≤           LocalStar.Rootless.p3pLeakage I (fun i => TreeR.ofQ (LocalStar.Rootless.p3fIncrementQ b (x :: ρ) i))             (LocalStar.Rootless.p3pTransfer o b x ρ T)"
+      ],
+      "matched_terms": [
+        "p3cTailQ|p3fIncrementQ|p3qGap|p3q_layer_point_lower|p3p_transfer_column_bound|p3p_directed_unique|limit_of_approx|ApproxData|RCauchyMod|SequenceLifting|omegaConverges_le_of|sumRL.*(subset|ofQ|mul_left)|p3q_score_layers|p3r_odd_bound|p3q_J_partner"
+      ]
+    },
+    {
+      "module": "Phase3_0016.ResponseWeightDiagonal",
+      "source": "PHASE_III/Phase3_0016/ResponseWeightDiagonal.lean",
+      "line": 47,
+      "name": "p3p_energy_diagonal_coeff",
+      "kind": "theorem",
+      "scope": "D",
+      "module_status": "HOST_KERNEL_CHECKED_PRODUCTIVE",
+      "sha256": "c88ad36ce5ab5b1f4bb8bed7807efc0e3f9f54e895afa0555a4771e4741a5073",
+      "registered_names": [
+        "LocalStar.Rootless.p3p_energy_diagonal_coeff"
+      ],
+      "registered_types": [
+        "∀ (o : LocalStar.Rootless.OmegaNode TreeN.zero) (b : TreeN) (x : Child (LocalStar.Rootless.r248Arity b))   (ρ : LocalStar.Rootless.R248Word b) (I : List TreeN),   ListOps.NodupL I →     ∀ (A : LocalStar.Rootless.P3hPairSpace o b x ρ) (j : TreeN),       ListOps.InL j I →         LocalStar.Rootless.p3iPairCoefficient o b x ρ (LocalStar.Rootless.p3pEnergyDiagonal o b x ρ I A) j =           (fun i => TreeR.ofQ (LocalStar.Rootless.p3fIncrementQ b (x :: ρ) i)) j *             LocalStar.Rootless.p3iPairCoefficient o b x ρ A j"
+      ],
+      "matched_terms": [
+        "p3cTailQ|p3fIncrementQ|p3qGap|p3q_layer_point_lower|p3p_transfer_column_bound|p3p_directed_unique|limit_of_approx|ApproxData|RCauchyMod|SequenceLifting|omegaConverges_le_of|sumRL.*(subset|ofQ|mul_left)|p3q_score_layers|p3r_odd_bound|p3q_J_partner"
+      ]
+    },
+    {
+      "module": "Phase3_0016.ResponseWeightDiagonal",
+      "source": "PHASE_III/Phase3_0016/ResponseWeightDiagonal.lean",
+      "line": 53,
+      "name": "p3p_energy_diagonal_unit",
+      "kind": "theorem",
+      "scope": "D",
+      "module_status": "HOST_KERNEL_CHECKED_PRODUCTIVE",
+      "sha256": "c88ad36ce5ab5b1f4bb8bed7807efc0e3f9f54e895afa0555a4771e4741a5073",
+      "registered_names": [
+        "LocalStar.Rootless.p3p_energy_diagonal_unit"
+      ],
+      "registered_types": [
+        "∀ (o : LocalStar.Rootless.OmegaNode TreeN.zero) (b : TreeN) (x : Child (LocalStar.Rootless.r248Arity b))   (ρ : LocalStar.Rootless.R248Word b) (I : List TreeN),   ListOps.NodupL I →     ∀ (i : TreeN),       ListOps.InL i I →         LocalStar.Rootless.p3pEnergyDiagonal o b x ρ I (LocalStar.Rootless.p3iPairUnit o b x ρ i) =           LocalStar.Rootless.p3hPairScale o b x ρ             ((fun i => TreeR.ofQ (LocalStar.Rootless.p3fIncrementQ b (x :: ρ) i)) i)             (LocalStar.Rootless.p3iPairUnit o b x ρ i)"
+      ],
+      "matched_terms": [
+        "p3cTailQ|p3fIncrementQ|p3qGap|p3q_layer_point_lower|p3p_transfer_column_bound|p3p_directed_unique|limit_of_approx|ApproxData|RCauchyMod|SequenceLifting|omegaConverges_le_of|sumRL.*(subset|ofQ|mul_left)|p3q_score_layers|p3r_odd_bound|p3q_J_partner"
+      ]
+    },
+    {
+      "module": "Phase3_0016.ResponseWeightDiagonal",
+      "source": "PHASE_III/Phase3_0016/ResponseWeightDiagonal.lean",
+      "line": 75,
+      "name": "p3p_energy_commutator_entry",
+      "kind": "theorem",
+      "scope": "D",
+      "module_status": "HOST_KERNEL_CHECKED_PRODUCTIVE",
+      "sha256": "c88ad36ce5ab5b1f4bb8bed7807efc0e3f9f54e895afa0555a4771e4741a5073",
+      "registered_names": [
+        "LocalStar.Rootless.p3p_energy_commutator_entry"
+      ],
+      "registered_types": [
+        "∀ (o : LocalStar.Rootless.OmegaNode TreeN.zero) (b : TreeN) (x : Child (LocalStar.Rootless.r248Arity b))   (ρ : LocalStar.Rootless.R248Word b) (I : List TreeN),   ListOps.NodupL I →     ∀ (T : LocalStar.Rootless.P3hPairSpace o b x ρ → LocalStar.Rootless.P3hPairSpace o b x ρ),       (∀ (A B : LocalStar.Rootless.P3hPairSpace o b x ρ),           LocalStar.Rootless.p3hPairE o b x ρ (T A) B = -LocalStar.Rootless.p3hPairE o b x ρ A (T B)) →         ∀ (i j : TreeN),           ListOps.InL i I →             ListOps.InL j I →               LocalStar.Rootless.p3iPairCoefficient o b x ρ                   (LocalStar.Rootless.p3pEnergyCommutator o b x ρ I T (LocalStar.Rootless.p3iPairUnit o b x ρ i)) j =                 ((fun i => TreeR.ofQ (LocalStar.Rootless.p3fIncrementQ b (x :: ρ) i)) j +                     -(fun i => TreeR.ofQ (LocalStar.Rootless.p3fIncrementQ b (x :: ρ) i)) i) *                   LocalStar.Rootless.p3iPairCoefficient o b x ρ (T (LocalStar.Rootless.p3iPairUnit o b x ρ i)) j"
+      ],
+      "matched_terms": [
+        "p3cTailQ|p3fIncrementQ|p3qGap|p3q_layer_point_lower|p3p_transfer_column_bound|p3p_directed_unique|limit_of_approx|ApproxData|RCauchyMod|SequenceLifting|omegaConverges_le_of|sumRL.*(subset|ofQ|mul_left)|p3q_score_layers|p3r_odd_bound|p3q_J_partner"
+      ]
+    },
+    {
+      "module": "Phase3_0016.ResponseWeightDiagonal",
+      "source": "PHASE_III/Phase3_0016/ResponseWeightDiagonal.lean",
+      "line": 83,
+      "name": "p3p_energy_commutator_square",
+      "kind": "theorem",
+      "scope": "D",
+      "module_status": "HOST_KERNEL_CHECKED_PRODUCTIVE",
+      "sha256": "c88ad36ce5ab5b1f4bb8bed7807efc0e3f9f54e895afa0555a4771e4741a5073",
+      "registered_names": [
+        "LocalStar.Rootless.p3p_energy_commutator_square"
+      ],
+      "registered_types": [
+        "∀ (o : LocalStar.Rootless.OmegaNode TreeN.zero) (b : TreeN) (x : Child (LocalStar.Rootless.r248Arity b))   (ρ : LocalStar.Rootless.R248Word b) (I : List TreeN),   ListOps.NodupL I →     ∀ (T : LocalStar.Rootless.P3hPairSpace o b x ρ → LocalStar.Rootless.P3hPairSpace o b x ρ),       (∀ (A B : LocalStar.Rootless.P3hPairSpace o b x ρ),           LocalStar.Rootless.p3hPairE o b x ρ (T A) B = -LocalStar.Rootless.p3hPairE o b x ρ A (T B)) →         LocalStar.Rootless.p3pDoubleSum I I             (LocalStar.Rootless.p3pTransfer o b x ρ (LocalStar.Rootless.p3pEnergyCommutator o b x ρ I T)) =           LocalStar.Rootless.p3pCommutatorEnergy I (fun i => TreeR.ofQ (LocalStar.Rootless.p3fIncrementQ b (x :: ρ) i))             (LocalStar.Rootless.p3pTransfer o b x ρ T)"
+      ],
+      "matched_terms": [
+        "p3cTailQ|p3fIncrementQ|p3qGap|p3q_layer_point_lower|p3p_transfer_column_bound|p3p_directed_unique|limit_of_approx|ApproxData|RCauchyMod|SequenceLifting|omegaConverges_le_of|sumRL.*(subset|ofQ|mul_left)|p3q_score_layers|p3r_odd_bound|p3q_J_partner"
+      ]
+    },
+    {
+      "module": "Phase3_0017.JSaturation",
+      "source": "PHASE_III/Phase3_0017/JSaturation.lean",
+      "line": 38,
+      "name": "p3q_J_partner_transfer",
+      "kind": "theorem",
+      "scope": "D",
+      "module_status": "ISOLATED_KERNEL_CHECKED_INTEGRATION_PENDING",
+      "sha256": "cd7d26b0ea2fe4a0f89c910928786dc1ee64468a016b9c048355e8f1de4438c8",
+      "registered_names": [],
+      "registered_types": [],
+      "matched_terms": [
+        "p3cTailQ|p3fIncrementQ|p3qGap|p3q_layer_point_lower|p3p_transfer_column_bound|p3p_directed_unique|limit_of_approx|ApproxData|RCauchyMod|SequenceLifting|omegaConverges_le_of|sumRL.*(subset|ofQ|mul_left)|p3q_score_layers|p3r_odd_bound|p3q_J_partner"
+      ]
+    },
+    {
+      "module": "Phase3_0017.LayerExpansion",
+      "source": "PHASE_III/Phase3_0017/LayerExpansion.lean",
+      "line": 15,
+      "name": "p3qGap",
+      "kind": "def",
+      "scope": "D",
+      "module_status": "ISOLATED_KERNEL_CHECKED_INTEGRATION_PENDING",
+      "sha256": "7da6b4271a9ffb92739bcb292b55c3f45ef23f2be869727d40d5f7b0d2ed9519",
+      "registered_names": [],
+      "registered_types": [],
+      "matched_terms": [
+        "p3cTailQ|p3fIncrementQ|p3qGap|p3q_layer_point_lower|p3p_transfer_column_bound|p3p_directed_unique|limit_of_approx|ApproxData|RCauchyMod|SequenceLifting|omegaConverges_le_of|sumRL.*(subset|ofQ|mul_left)|p3q_score_layers|p3r_odd_bound|p3q_J_partner"
+      ]
+    },
+    {
+      "module": "Phase3_0017.ConditionalOptimality",
+      "source": "PHASE_III/Phase3_0017/ConditionalOptimality.lean",
+      "line": 23,
+      "name": "p3q_layer_point_lower",
+      "kind": "theorem",
+      "scope": "D",
+      "module_status": "ISOLATED_KERNEL_CHECKED_INTEGRATION_PENDING",
+      "sha256": "6919279622d757e200c2f22b40fc4cabef1784a3b7653de24ba191291ea3298a",
+      "registered_names": [],
+      "registered_types": [],
+      "matched_terms": [
+        "p3cTailQ|p3fIncrementQ|p3qGap|p3q_layer_point_lower|p3p_transfer_column_bound|p3p_directed_unique|limit_of_approx|ApproxData|RCauchyMod|SequenceLifting|omegaConverges_le_of|sumRL.*(subset|ofQ|mul_left)|p3q_score_layers|p3r_odd_bound|p3q_J_partner"
+      ]
+    },
+    {
+      "module": "Phase3_0017.ConditionalOptimality",
+      "source": "PHASE_III/Phase3_0017/ConditionalOptimality.lean",
+      "line": 92,
+      "name": "p3q_score_layers",
+      "kind": "theorem",
+      "scope": "D",
+      "module_status": "ISOLATED_KERNEL_CHECKED_INTEGRATION_PENDING",
+      "sha256": "6919279622d757e200c2f22b40fc4cabef1784a3b7653de24ba191291ea3298a",
+      "registered_names": [],
+      "registered_types": [],
+      "matched_terms": [
+        "p3cTailQ|p3fIncrementQ|p3qGap|p3q_layer_point_lower|p3p_transfer_column_bound|p3p_directed_unique|limit_of_approx|ApproxData|RCauchyMod|SequenceLifting|omegaConverges_le_of|sumRL.*(subset|ofQ|mul_left)|p3q_score_layers|p3r_odd_bound|p3q_J_partner"
+      ]
+    }
+  ],
+  "limitations": "No match is not proof of absence. Scope/status is copied from registry, not independently established. Read actual definitions and graph separately. Includes only registered modules."
+}

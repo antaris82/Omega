@@ -1,0 +1,29 @@
+--- a/PHASE_II/RESEARCH_R88_METRIC_COMPLEX/R88C_MetricEnergyThreshold.lean
++++ b/PHASE_II/RESEARCH_R88_METRIC_COMPLEX/R88C_MetricEnergyThreshold.lean
+@@ -16,9 +16,14 @@
+   constructor
+   · intro h
+     rw [← r86C_haarDist_square p A B]
+-    have h1 := mul_le_mul_of_nonneg_right h (r86C_haarDist_nonneg p A B)
+-    have h2 := mul_le_mul_of_nonneg_left h hδ
+-    exact le_trans h1 h2
++    have hsum : (𝟘 : TreeR QStar) ≤ δ + r86C_haarDist p A B := by
++      have := TreeR.add_le_add hδ (r86C_haarDist_nonneg p A B)
++      rw [add_zero] at this
++      exact this
++    have hp := r84C_mul_nonneg hsum (r87C_nonneg_of_le h)
++    rw [r87C_idDiff, TreeR.le_def, neg_zero, add_zero] at hp
++    rw [TreeR.le_def]
++    exact hp
+   · intro h
+     apply r67C_le_of_sq_le _ _ hδ
+     rw [r86C_haarDist_square p A B]
+@@ -31,7 +36,7 @@
+     r73HaarSqDist p A B ≤ TreeR.ofQ (eps (K := QStar) (k + k)) := by
+   have h := r88C_metric_sq_threshold p A B (TreeR.ofQ (eps (K := QStar) k))
+     (TreeR.ofQ_le_ofQ (eps_nonneg k))
+-  rw [eps_add, TreeR.ofQ_mul] at h
++  rw [eps_add, TreeR.ofQ_mul]
+   exact h
+ 
+ end Rootless

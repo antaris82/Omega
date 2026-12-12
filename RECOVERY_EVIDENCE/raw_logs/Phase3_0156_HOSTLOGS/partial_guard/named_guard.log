@@ -1,0 +1,2 @@
+/tmp/p3fh_scan/NamedGuard.lean:38:0: error: HOST GUARD FAIL (2): [LocalStar.Rootless.ff_private_marker_narrow: forbidden axiom Classical.choice,
+ LocalStar.Rootless.ff_private_marker_narrow: forbidden axiom Classical.choice (name lookup)]

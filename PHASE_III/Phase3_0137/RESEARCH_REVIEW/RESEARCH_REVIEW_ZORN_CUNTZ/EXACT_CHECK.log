@@ -1,0 +1,2 @@
+PASS 1090 exact finite identities/witness checks
+LIMIT: no Lean kernel check; no infinite operator, semigroup, GNS or physical interpretation test.

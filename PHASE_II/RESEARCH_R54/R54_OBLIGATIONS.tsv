@@ -1,0 +1,10 @@
+id	exact_target	remaining_proof_step	finding_id	status
+R54-A1	Cyclic cover actual exact two-element kernel	Proof that evaluation to opposite-power quotient has kernel exactly {one, fifth-power class}, no assumed residue representation	R54-GR-01	HOST_KERNEL_CONFIRMED_R54_R54C
+R54-A2	Actual C10/C5 identifications	Derive finite group isomorphisms from exact order ten and five of u and -u, using intrinsic finite quotient, no Nat/Fin in math source	R54-GR-01	OPEN_EXPLICIT_ABSTRACT_C10_C5_IDENTIFICATION_NOT_REQUIRED_FOR_KERNEL
+R54-A3	Kernelcheck generated group and cover	Compile R54CliffordGeneratedMonoid and check all printed axiom dependencies individually; no sorryAx/classical	R54-GR-01	HOST_KERNEL_CONFIRMED_R54_R54C
+R54-B1	Conditional ChoiceNN pinned strong completeness	Compile R54PinnedCompletionOfChoice and check exact scalar/pair decode, approx data, and no stronger hidden assumptions	R54-CH-01	HOST_KERNEL_CONFIRMED_R54_R54C
+R54-B2	Eliminate global ChoiceNN premise	Try deriving exact needed unique representative selection from a strictly weaker local principle, or prove relative strength through kernel reduction; no circular assumption	R54-CH-01	OPEN
+R54-B3	Named Haar quotient sequential completeness	Produce shared named stage representatives and diagonal modulus for arbitrary Cauchy sequences of classes, with explicit principle requirements	R54-CO-02	OPEN
+R54-C1	Nontriviality and exact order five of marked Haar operator	Compile explicit first-unit witness; T^5 and isometry are already kernelchecked for given mark	R54-HR-01	HOST_KERNEL_CONFIRMED_R54_R54C
+R54-C2	Naturality or obstruction for changing a five-edge mark	Prove an actual transport intertwiner or a counterexample; do not reify the chosen mark as intrinsic	R54-HR-02	OPEN
+R54-TECH1	Host R54 combined release and fresh 1516 module environment export	Joint lake build, check, audits and per-decl axioms for 4 integrated R53 modules; regenerate current theorem/binder/dependency index, supersede old Rev38 snapshot only after export	R54-HR-02	HOST_KERNEL_CONFIRMED_R54_R54C

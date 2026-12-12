@@ -1,0 +1,692 @@
+{
+  "status": "SOURCE_CORRECTIONS_PENDING_HOST",
+  "total_warnings": 73,
+  "files": {
+    "Interfaces/LocalGlobalBridge/ConsolidatedR93/P55StageScale.lean": {
+      "before": "8a1fb9b449765ca3e49b5b2b396691e5c000176dced0cd6f70b1a548697eee45",
+      "after": "8e86a30ce24104b9b62108ee4ac91baf202112618d8e113a36158e3cc81eb373",
+      "warning_count": 12
+    },
+    "Interfaces/LocalGlobalBridge/ConsolidatedR95/P55TernaryLift.lean": {
+      "before": "cbd17d98264d5fea8207b8d2e6f08ccc427b9529844d543c8349153e8deb488b",
+      "after": "0d2dce4394433d4dd62c7aa024a2ab9c5738e5c0ba0b94b6585ecde7ad8e6a33",
+      "warning_count": 8
+    },
+    "Interfaces/LocalGlobalBridge/ConsolidatedR96/P55Closed.lean": {
+      "before": "efc2ae4a6e4eac4a13df8610ea5f8dcfffba9334a2d0cbccc76cfa9637f920c2",
+      "after": "24ae5439035998755724b4f54323322ce9e0154dfa70a78be8027c3f31b4eab0",
+      "warning_count": 5
+    },
+    "Interfaces/LocalGlobalBridge/Rootless_Global/G704HaarPointFormBound.lean": {
+      "before": "cb37045cb5d4cee49d0c4fccc508f2d4715def262888fd0c5959e8ea4bba94b1",
+      "after": "d227b70891ca597b8abe8100214cba93e976a06ba53b7d9ecd994a2690b100e8",
+      "warning_count": 1
+    },
+    "Interfaces/LocalGlobalBridge/Rootless_Global/G735GreenMedianReconstruction.lean": {
+      "before": "92bda668b4914870f380f877f479f3382656dc47d7b1022f4a6ea913bc95a425",
+      "after": "bad05bf5f0e706a1d2a8ccfda9440a6c7a982017d510ae5014b7e7f0511ededa",
+      "warning_count": 4
+    },
+    "PHASE_II/RESEARCH_R222_HISTORY_LORENTZ/R222_HistoricalLorentzBridge.lean": {
+      "before": "91f83ae89c7364e899c6140134e235829824aa80b36afb7545f9bb296834a7fa",
+      "after": "2b5c16e19fd7566a89aa3b218519d068535a29cf076cceeeffb72356d0ca4255",
+      "warning_count": 3
+    },
+    "PHASE_II/RESEARCH_R226_P55_SPECTRAL_PROJECTORS/R226_P55SpectralProjectorLaws.lean": {
+      "before": "ebbbba1cb00e5cc630515a872e635c07b6ab269474b516693171b2bea381d1d8",
+      "after": "a3cea5709017a3b3929fd432caf4dcc4936f152c56a1ef3748ecaaaf94850118",
+      "warning_count": 1
+    },
+    "PHASE_II/RESEARCH_R228_P55_CLASSIFICATION/R228_P55Classification.lean": {
+      "before": "ed13f6ea4ee84a48d124809ca292c8b259cb10d2f3a743f610ea3ef8d31f20e4",
+      "after": "9fd73fca192d4826def84059431eaf9a3dcef87c05ee3eb8ee42772d414a626e",
+      "warning_count": 6
+    },
+    "PHASE_II/RESEARCH_R228_P55_CLASSIFICATION/R228_SectorFiniteDensity.lean": {
+      "before": "3dcc973b89042e140ab2639c44a725a5598830f332293b1c871216534395341e",
+      "after": "7349e6e82262b855199d585fd2cd1794174de72773bb0dc1454a81f1581e08da",
+      "warning_count": 6
+    },
+    "PHASE_II/RESEARCH_R229_P55_SPECTRAL_CLASSIFICATION/R229_SpectralProjectors.lean": {
+      "before": "29814436f3f532132fdecbfb53d15d24bf93f52a4385055c7b21a02fb97ad881",
+      "after": "9d788ed132686b898bdb420c4a2faa8ad911fc3a762422d3a6c360f36d51e09a",
+      "warning_count": 1
+    },
+    "PHASE_II/RESEARCH_R231_GLOBAL_COMPLEX_SPECTRUM/R231_GlobalComplexSpectrum.lean": {
+      "before": "16e38518cdd2a19be0c949509e0eaf615c20e1041dd24526bd8dcca2f6e94e39",
+      "after": "8f23d051f86fbd08157a94187b71aca4bfe254c5ea9d968a2ac3ce4d222a4b52",
+      "warning_count": 3
+    },
+    "PHASE_II/RESEARCH_R241_Q_STAGE_BRIDGE/R241_StageBridge.lean": {
+      "before": "a3aa17a079936ec6ef507a934ae1a57eba27c43059dc1deabcd2ddeaa4f3f0e1",
+      "after": "a9d071e983834c4262df37b70459579235dbbdb5ab6c6d91a26e996861c45064",
+      "warning_count": 3
+    },
+    "PHASE_II/RESEARCH_R242_BINARY_RETURN/R242C_QLift.lean": {
+      "before": "70393dafeb39671ac670d7656b816c6b1cd570f42b8e12a25dd2cd1ef4aa7df2",
+      "after": "a34d4ed2790b8539d3883ea3d7507213d07e8750f1f1248ea10e51c0934d3ebb",
+      "warning_count": 6
+    },
+    "PHASE_II/RESEARCH_R242_BINARY_RETURN/R242_ReturnProfiles.lean": {
+      "before": "0ddac96689b804a1256ae1db66567abca29342e10836a556edeec71e29f7b1e0",
+      "after": "5d7d08e0a74e94377ccee07e53a77ac8e08eed6e325515bb95f2f0dab2aee0f5",
+      "warning_count": 3
+    },
+    "PHASE_II/RESEARCH_R244_BINARY_Q/R244C_FamilyNull.lean": {
+      "before": "9716a2340ec5c624639d2a2d0136fc0c31cca5f70042387981e8770256c469b1",
+      "after": "fc74021f6e2ed766fec1b8c4611fb111a9dc1acd5a4440a7fb94e250260b1182",
+      "warning_count": 1
+    },
+    "PHASE_II/RESEARCH_R245_BINARY_Q_RANK/R245C_EndpointProjectors.lean": {
+      "before": "98bcdd651adc53ab5d4419e7312aa75ebb074d2820d2eaaee9541c0bdf585d0d",
+      "after": "ab2a760174438cec9d0462e6775cd5944f76a6c569e0d7489d63148f34dc81d7",
+      "warning_count": 1
+    },
+    "PHASE_II/RESEARCH_R247_GLOBAL_ORDER/R247_CompressionAlgebra.lean": {
+      "before": "afe6e4554fbc8d64d59ba2597ac1cfd25304752ddc95cf746b1fc885d73cd002",
+      "after": "2bdf71a99f6abea9ae9ce8826c3d393688fd10594d1827c5728b7d12e8824b87",
+      "warning_count": 1
+    },
+    "PHASE_II/RESEARCH_R251_GEOMETRIC_CLASSIFICATION/R253_TwoInvolutions.lean": {
+      "before": "3a4d4e0fa83949bf16aaf4e6d95f027d9cb69d1347dc617657dfef3351c867ef",
+      "after": "a47a275ebbee88ccbbb2f3dbdf8c00ea001a626b03add5f31dda5e8b233bbf1b",
+      "warning_count": 5
+    },
+    "PHASE_II/RESEARCH_R252_GENERAL_COMPLEX_SUPPORT/R252C_ReflectionInjectivity.lean": {
+      "before": "82ea674cb66f81ac34b3ce4dcb39804e6271471648b42cb0355b72bb6b8403b1",
+      "after": "5d2a74c001685f19c1f671f993d99981c8175d6a2dd4a0e7e24ae5f007a6cd61",
+      "warning_count": 2
+    },
+    "PHASE_III/Phase3_0006/ComplexLie.lean": {
+      "before": "7b5a253e50e8608cca5ffe9c49e76c521c03475d50f5d220a3af2773a29b18aa",
+      "after": "18ab0e0ad254e598754661eaf76c2da0cfec4991a822da13d563d99ec3fd2435",
+      "warning_count": 1
+    }
+  },
+  "edits": [
+    {
+      "path": "Interfaces/LocalGlobalBridge/ConsolidatedR93/P55StageScale.lean",
+      "line": 165,
+      "column": 8,
+      "old": "dif_pos",
+      "new": "dite_eq_left",
+      "kind": "deprecated"
+    },
+    {
+      "path": "Interfaces/LocalGlobalBridge/ConsolidatedR93/P55StageScale.lean",
+      "line": 165,
+      "column": 20,
+      "old": "dif_pos",
+      "new": "dite_eq_left",
+      "kind": "deprecated"
+    },
+    {
+      "path": "Interfaces/LocalGlobalBridge/ConsolidatedR93/P55StageScale.lean",
+      "line": 170,
+      "column": 10,
+      "old": "if_pos",
+      "new": "ite_eq_left",
+      "kind": "deprecated"
+    },
+    {
+      "path": "Interfaces/LocalGlobalBridge/ConsolidatedR93/P55StageScale.lean",
+      "line": 170,
+      "column": 21,
+      "old": "if_pos",
+      "new": "ite_eq_left",
+      "kind": "deprecated"
+    },
+    {
+      "path": "Interfaces/LocalGlobalBridge/ConsolidatedR93/P55StageScale.lean",
+      "line": 173,
+      "column": 10,
+      "old": "if_neg",
+      "new": "ite_eq_right",
+      "kind": "deprecated"
+    },
+    {
+      "path": "Interfaces/LocalGlobalBridge/ConsolidatedR93/P55StageScale.lean",
+      "line": 173,
+      "column": 21,
+      "old": "if_neg",
+      "new": "ite_eq_right",
+      "kind": "deprecated"
+    },
+    {
+      "path": "Interfaces/LocalGlobalBridge/ConsolidatedR93/P55StageScale.lean",
+      "line": 174,
+      "column": 8,
+      "old": "dif_neg",
+      "new": "dite_eq_right",
+      "kind": "deprecated"
+    },
+    {
+      "path": "Interfaces/LocalGlobalBridge/ConsolidatedR93/P55StageScale.lean",
+      "line": 174,
+      "column": 20,
+      "old": "dif_neg",
+      "new": "dite_eq_right",
+      "kind": "deprecated"
+    },
+    {
+      "path": "Interfaces/LocalGlobalBridge/ConsolidatedR93/P55StageScale.lean",
+      "line": 183,
+      "column": 8,
+      "old": "if_pos",
+      "new": "ite_eq_left",
+      "kind": "deprecated"
+    },
+    {
+      "path": "Interfaces/LocalGlobalBridge/ConsolidatedR93/P55StageScale.lean",
+      "line": 183,
+      "column": 18,
+      "old": "if_pos",
+      "new": "ite_eq_left",
+      "kind": "deprecated"
+    },
+    {
+      "path": "Interfaces/LocalGlobalBridge/ConsolidatedR93/P55StageScale.lean",
+      "line": 186,
+      "column": 8,
+      "old": "if_neg",
+      "new": "ite_eq_right",
+      "kind": "deprecated"
+    },
+    {
+      "path": "Interfaces/LocalGlobalBridge/ConsolidatedR93/P55StageScale.lean",
+      "line": 186,
+      "column": 18,
+      "old": "if_neg",
+      "new": "ite_eq_right",
+      "kind": "deprecated"
+    },
+    {
+      "path": "Interfaces/LocalGlobalBridge/ConsolidatedR95/P55TernaryLift.lean",
+      "line": 151,
+      "column": 10,
+      "old": "if_pos",
+      "new": "ite_eq_left",
+      "kind": "deprecated"
+    },
+    {
+      "path": "Interfaces/LocalGlobalBridge/ConsolidatedR95/P55TernaryLift.lean",
+      "line": 156,
+      "column": 12,
+      "old": "if_pos",
+      "new": "ite_eq_left",
+      "kind": "deprecated"
+    },
+    {
+      "path": "Interfaces/LocalGlobalBridge/ConsolidatedR95/P55TernaryLift.lean",
+      "line": 157,
+      "column": 10,
+      "old": "if_neg",
+      "new": "ite_eq_right",
+      "kind": "deprecated"
+    },
+    {
+      "path": "Interfaces/LocalGlobalBridge/ConsolidatedR95/P55TernaryLift.lean",
+      "line": 161,
+      "column": 30,
+      "old": "if_neg",
+      "new": "ite_eq_right",
+      "kind": "deprecated"
+    },
+    {
+      "path": "Interfaces/LocalGlobalBridge/ConsolidatedR95/P55TernaryLift.lean",
+      "line": 178,
+      "column": 10,
+      "old": "if_pos",
+      "new": "ite_eq_left",
+      "kind": "deprecated"
+    },
+    {
+      "path": "Interfaces/LocalGlobalBridge/ConsolidatedR95/P55TernaryLift.lean",
+      "line": 179,
+      "column": 10,
+      "old": "if_neg",
+      "new": "ite_eq_right",
+      "kind": "deprecated"
+    },
+    {
+      "path": "Interfaces/LocalGlobalBridge/ConsolidatedR95/P55TernaryLift.lean",
+      "line": 436,
+      "column": 12,
+      "old": "if_neg",
+      "new": "ite_eq_right",
+      "kind": "deprecated"
+    },
+    {
+      "path": "Interfaces/LocalGlobalBridge/ConsolidatedR95/P55TernaryLift.lean",
+      "line": 615,
+      "column": 10,
+      "old": "if_pos",
+      "new": "ite_eq_left",
+      "kind": "deprecated"
+    },
+    {
+      "path": "Interfaces/LocalGlobalBridge/ConsolidatedR96/P55Closed.lean",
+      "line": 52,
+      "column": 10,
+      "old": "if_neg",
+      "new": "ite_eq_right",
+      "kind": "deprecated"
+    },
+    {
+      "path": "Interfaces/LocalGlobalBridge/ConsolidatedR96/P55Closed.lean",
+      "line": 74,
+      "column": 10,
+      "old": "if_pos",
+      "new": "ite_eq_left",
+      "kind": "deprecated"
+    },
+    {
+      "path": "Interfaces/LocalGlobalBridge/ConsolidatedR96/P55Closed.lean",
+      "line": 75,
+      "column": 10,
+      "old": "if_neg",
+      "new": "ite_eq_right",
+      "kind": "deprecated"
+    },
+    {
+      "path": "Interfaces/LocalGlobalBridge/ConsolidatedR96/P55Closed.lean",
+      "line": 604,
+      "column": 6,
+      "old": "dif_pos",
+      "new": "dite_eq_left",
+      "kind": "deprecated"
+    },
+    {
+      "path": "Interfaces/LocalGlobalBridge/ConsolidatedR96/P55Closed.lean",
+      "line": 610,
+      "column": 9,
+      "old": "dif_pos",
+      "new": "dite_eq_left",
+      "kind": "deprecated"
+    },
+    {
+      "path": "Interfaces/LocalGlobalBridge/Rootless_Global/G735GreenMedianReconstruction.lean",
+      "line": 48,
+      "column": 37,
+      "old": "if_pos",
+      "new": "ite_eq_left",
+      "kind": "deprecated"
+    },
+    {
+      "path": "Interfaces/LocalGlobalBridge/Rootless_Global/G735GreenMedianReconstruction.lean",
+      "line": 49,
+      "column": 37,
+      "old": "if_neg",
+      "new": "ite_eq_right",
+      "kind": "deprecated"
+    },
+    {
+      "path": "Interfaces/LocalGlobalBridge/Rootless_Global/G735GreenMedianReconstruction.lean",
+      "line": 57,
+      "column": 51,
+      "old": "if_pos",
+      "new": "ite_eq_left",
+      "kind": "deprecated"
+    },
+    {
+      "path": "Interfaces/LocalGlobalBridge/Rootless_Global/G735GreenMedianReconstruction.lean",
+      "line": 60,
+      "column": 51,
+      "old": "if_neg",
+      "new": "ite_eq_right",
+      "kind": "deprecated"
+    },
+    {
+      "path": "PHASE_II/RESEARCH_R228_P55_CLASSIFICATION/R228_SectorFiniteDensity.lean",
+      "line": 207,
+      "column": 10,
+      "old": "if_pos",
+      "new": "ite_eq_left",
+      "kind": "deprecated"
+    },
+    {
+      "path": "PHASE_II/RESEARCH_R228_P55_CLASSIFICATION/R228_SectorFiniteDensity.lean",
+      "line": 212,
+      "column": 12,
+      "old": "if_pos",
+      "new": "ite_eq_left",
+      "kind": "deprecated"
+    },
+    {
+      "path": "PHASE_II/RESEARCH_R228_P55_CLASSIFICATION/R228_SectorFiniteDensity.lean",
+      "line": 213,
+      "column": 10,
+      "old": "if_neg",
+      "new": "ite_eq_right",
+      "kind": "deprecated"
+    },
+    {
+      "path": "PHASE_II/RESEARCH_R228_P55_CLASSIFICATION/R228_SectorFiniteDensity.lean",
+      "line": 217,
+      "column": 30,
+      "old": "if_neg",
+      "new": "ite_eq_right",
+      "kind": "deprecated"
+    },
+    {
+      "path": "PHASE_II/RESEARCH_R228_P55_CLASSIFICATION/R228_SectorFiniteDensity.lean",
+      "line": 234,
+      "column": 10,
+      "old": "if_pos",
+      "new": "ite_eq_left",
+      "kind": "deprecated"
+    },
+    {
+      "path": "PHASE_II/RESEARCH_R228_P55_CLASSIFICATION/R228_SectorFiniteDensity.lean",
+      "line": 235,
+      "column": 10,
+      "old": "if_neg",
+      "new": "ite_eq_right",
+      "kind": "deprecated"
+    },
+    {
+      "path": "PHASE_II/RESEARCH_R228_P55_CLASSIFICATION/R228_P55Classification.lean",
+      "line": 28,
+      "column": 10,
+      "old": "if_pos",
+      "new": "ite_eq_left",
+      "kind": "deprecated"
+    },
+    {
+      "path": "PHASE_II/RESEARCH_R228_P55_CLASSIFICATION/R228_P55Classification.lean",
+      "line": 32,
+      "column": 10,
+      "old": "if_neg",
+      "new": "ite_eq_right",
+      "kind": "deprecated"
+    },
+    {
+      "path": "PHASE_II/RESEARCH_R228_P55_CLASSIFICATION/R228_P55Classification.lean",
+      "line": 38,
+      "column": 8,
+      "old": "dif_pos",
+      "new": "dite_eq_left",
+      "kind": "deprecated"
+    },
+    {
+      "path": "PHASE_II/RESEARCH_R228_P55_CLASSIFICATION/R228_P55Classification.lean",
+      "line": 38,
+      "column": 21,
+      "old": "dif_pos",
+      "new": "dite_eq_left",
+      "kind": "deprecated"
+    },
+    {
+      "path": "PHASE_II/RESEARCH_R228_P55_CLASSIFICATION/R228_P55Classification.lean",
+      "line": 42,
+      "column": 8,
+      "old": "dif_neg",
+      "new": "dite_eq_right",
+      "kind": "deprecated"
+    },
+    {
+      "path": "PHASE_II/RESEARCH_R228_P55_CLASSIFICATION/R228_P55Classification.lean",
+      "line": 42,
+      "column": 21,
+      "old": "dif_neg",
+      "new": "dite_eq_right",
+      "kind": "deprecated"
+    },
+    {
+      "path": "PHASE_II/RESEARCH_R229_P55_SPECTRAL_CLASSIFICATION/R229_SpectralProjectors.lean",
+      "line": 269,
+      "column": 4,
+      "old": "omegaHaarCompletion_zero_add",
+      "new": "",
+      "kind": "simp"
+    },
+    {
+      "path": "PHASE_II/RESEARCH_R226_P55_SPECTRAL_PROJECTORS/R226_P55SpectralProjectorLaws.lean",
+      "line": 123,
+      "column": 67,
+      "old": "neg_neg",
+      "new": "",
+      "kind": "simp"
+    },
+    {
+      "path": "PHASE_II/RESEARCH_R231_GLOBAL_COMPLEX_SPECTRUM/R231_GlobalComplexSpectrum.lean",
+      "line": 306,
+      "column": 71,
+      "old": "neg_zero",
+      "new": "",
+      "kind": "simp"
+    },
+    {
+      "path": "PHASE_II/RESEARCH_R231_GLOBAL_COMPLEX_SPECTRUM/R231_GlobalComplexSpectrum.lean",
+      "line": 317,
+      "column": 64,
+      "old": "mul_neg",
+      "new": "",
+      "kind": "simp"
+    },
+    {
+      "path": "PHASE_II/RESEARCH_R231_GLOBAL_COMPLEX_SPECTRUM/R231_GlobalComplexSpectrum.lean",
+      "line": 317,
+      "column": 72,
+      "old": "neg_zero",
+      "new": "",
+      "kind": "simp"
+    },
+    {
+      "path": "PHASE_II/RESEARCH_R241_Q_STAGE_BRIDGE/R241_StageBridge.lean",
+      "line": 218,
+      "column": 10,
+      "old": "if_neg",
+      "new": "ite_eq_right",
+      "kind": "deprecated"
+    },
+    {
+      "path": "PHASE_II/RESEARCH_R241_Q_STAGE_BRIDGE/R241_StageBridge.lean",
+      "line": 236,
+      "column": 10,
+      "old": "if_pos",
+      "new": "ite_eq_left",
+      "kind": "deprecated"
+    },
+    {
+      "path": "PHASE_II/RESEARCH_R241_Q_STAGE_BRIDGE/R241_StageBridge.lean",
+      "line": 237,
+      "column": 10,
+      "old": "if_neg",
+      "new": "ite_eq_right",
+      "kind": "deprecated"
+    },
+    {
+      "path": "PHASE_II/RESEARCH_R247_GLOBAL_ORDER/R247_CompressionAlgebra.lean",
+      "line": 152,
+      "column": 4,
+      "old": "omegaHaarCompletion_zero_add",
+      "new": "",
+      "kind": "simp"
+    },
+    {
+      "path": "PHASE_II/RESEARCH_R242_BINARY_RETURN/R242_ReturnProfiles.lean",
+      "line": 222,
+      "column": 51,
+      "old": "if_pos",
+      "new": "ite_eq_left",
+      "kind": "deprecated"
+    },
+    {
+      "path": "PHASE_II/RESEARCH_R242_BINARY_RETURN/R242_ReturnProfiles.lean",
+      "line": 244,
+      "column": 54,
+      "old": "if_pos",
+      "new": "ite_eq_left",
+      "kind": "deprecated"
+    },
+    {
+      "path": "PHASE_II/RESEARCH_R242_BINARY_RETURN/R242_ReturnProfiles.lean",
+      "line": 252,
+      "column": 54,
+      "old": "if_pos",
+      "new": "ite_eq_left",
+      "kind": "deprecated"
+    },
+    {
+      "path": "PHASE_II/RESEARCH_R242_BINARY_RETURN/R242C_QLift.lean",
+      "line": 250,
+      "column": 10,
+      "old": "if_pos",
+      "new": "ite_eq_left",
+      "kind": "deprecated"
+    },
+    {
+      "path": "PHASE_II/RESEARCH_R242_BINARY_RETURN/R242C_QLift.lean",
+      "line": 255,
+      "column": 12,
+      "old": "if_pos",
+      "new": "ite_eq_left",
+      "kind": "deprecated"
+    },
+    {
+      "path": "PHASE_II/RESEARCH_R242_BINARY_RETURN/R242C_QLift.lean",
+      "line": 256,
+      "column": 10,
+      "old": "if_neg",
+      "new": "ite_eq_right",
+      "kind": "deprecated"
+    },
+    {
+      "path": "PHASE_II/RESEARCH_R242_BINARY_RETURN/R242C_QLift.lean",
+      "line": 260,
+      "column": 30,
+      "old": "if_neg",
+      "new": "ite_eq_right",
+      "kind": "deprecated"
+    },
+    {
+      "path": "PHASE_II/RESEARCH_R242_BINARY_RETURN/R242C_QLift.lean",
+      "line": 277,
+      "column": 10,
+      "old": "if_pos",
+      "new": "ite_eq_left",
+      "kind": "deprecated"
+    },
+    {
+      "path": "PHASE_II/RESEARCH_R242_BINARY_RETURN/R242C_QLift.lean",
+      "line": 278,
+      "column": 10,
+      "old": "if_neg",
+      "new": "ite_eq_right",
+      "kind": "deprecated"
+    },
+    {
+      "path": "PHASE_II/RESEARCH_R244_BINARY_Q/R244C_FamilyNull.lean",
+      "line": 57,
+      "column": 48,
+      "old": "if_pos",
+      "new": "ite_eq_left",
+      "kind": "deprecated"
+    },
+    {
+      "path": "PHASE_II/RESEARCH_R245_BINARY_Q_RANK/R245C_EndpointProjectors.lean",
+      "line": 289,
+      "column": 4,
+      "old": "omegaHaarCompletion_zero_add",
+      "new": "",
+      "kind": "simp"
+    },
+    {
+      "path": "PHASE_III/Phase3_0006/ComplexLie.lean",
+      "line": 85,
+      "column": 77,
+      "old": "mul_zero",
+      "new": "",
+      "kind": "simp"
+    },
+    {
+      "path": "PHASE_II/RESEARCH_R222_HISTORY_LORENTZ/R222_HistoricalLorentzBridge.lean",
+      "line": 124,
+      "column": 17,
+      "old": "x",
+      "new": "_x",
+      "kind": "binder"
+    },
+    {
+      "path": "PHASE_II/RESEARCH_R222_HISTORY_LORENTZ/R222_HistoricalLorentzBridge.lean",
+      "line": 125,
+      "column": 17,
+      "old": "x",
+      "new": "_x",
+      "kind": "binder"
+    },
+    {
+      "path": "PHASE_II/RESEARCH_R222_HISTORY_LORENTZ/R222_HistoricalLorentzBridge.lean",
+      "line": 126,
+      "column": 16,
+      "old": "x",
+      "new": "_x",
+      "kind": "binder"
+    },
+    {
+      "path": "PHASE_II/RESEARCH_R251_GEOMETRIC_CLASSIFICATION/R253_TwoInvolutions.lean",
+      "line": 457,
+      "column": 8,
+      "old": "if_pos",
+      "new": "ite_eq_left",
+      "kind": "deprecated"
+    },
+    {
+      "path": "PHASE_II/RESEARCH_R251_GEOMETRIC_CLASSIFICATION/R253_TwoInvolutions.lean",
+      "line": 460,
+      "column": 8,
+      "old": "if_neg",
+      "new": "ite_eq_right",
+      "kind": "deprecated"
+    },
+    {
+      "path": "PHASE_II/RESEARCH_R251_GEOMETRIC_CLASSIFICATION/R253_TwoInvolutions.lean",
+      "line": 475,
+      "column": 6,
+      "old": "if_neg",
+      "new": "ite_eq_right",
+      "kind": "deprecated"
+    },
+    {
+      "path": "PHASE_II/RESEARCH_R251_GEOMETRIC_CLASSIFICATION/R253_TwoInvolutions.lean",
+      "line": 520,
+      "column": 8,
+      "old": "if_pos",
+      "new": "ite_eq_left",
+      "kind": "deprecated"
+    },
+    {
+      "path": "PHASE_II/RESEARCH_R251_GEOMETRIC_CLASSIFICATION/R253_TwoInvolutions.lean",
+      "line": 523,
+      "column": 8,
+      "old": "if_neg",
+      "new": "ite_eq_right",
+      "kind": "deprecated"
+    },
+    {
+      "path": "PHASE_II/RESEARCH_R252_GENERAL_COMPLEX_SUPPORT/R252C_ReflectionInjectivity.lean",
+      "line": 439,
+      "column": 10,
+      "old": "if_pos",
+      "new": "ite_eq_left",
+      "kind": "deprecated"
+    },
+    {
+      "path": "PHASE_II/RESEARCH_R252_GENERAL_COMPLEX_SUPPORT/R252C_ReflectionInjectivity.lean",
+      "line": 445,
+      "column": 10,
+      "old": "if_neg",
+      "new": "ite_eq_right",
+      "kind": "deprecated"
+    },
+    {
+      "path": "Interfaces/LocalGlobalBridge/Rootless_Global/G704HaarPointFormBound.lean",
+      "line": 43,
+      "column": 27,
+      "old": "zero_mul",
+      "new": "",
+      "kind": "simp"
+    }
+  ]
+}

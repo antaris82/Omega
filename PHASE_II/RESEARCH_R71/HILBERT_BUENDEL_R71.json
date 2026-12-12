@@ -1,0 +1,95 @@
+{
+  "schema": "cnna.hilbert_bundle.review_r71/1",
+  "bundle_id": "H-HILBERT-R71",
+  "is_new_registry_thread": false,
+  "existing_related_faeden": [
+    "T07",
+    "T27",
+    "T30",
+    "T33",
+    "T34",
+    "T66"
+  ],
+  "meaning": "reviewed thematic union (not a proof or equality of carriers; non-disjoint membership)",
+  "all_6_G551_to_G556": [
+    {
+      "id": "R71-HILBERT-G551",
+      "module": "Rootless_Global.G551HaarCompletionReminimization",
+      "path": "Interfaces/LocalGlobalBridge/Rootless_Global/G551HaarCompletionReminimization.lean",
+      "sha256": "6bc4f882dafbfbab5f94d743459a8a985993d749dc6caab2592d08deba96fe93",
+      "current_member_thread_ids": [
+        "T34"
+      ],
+      "broad_bundle": "H-HILBERT-R71",
+      "status": "source_checked; included in R71 Hilbert bundle; legacy membership unchanged",
+      "needs_T34_review": false
+    },
+    {
+      "id": "R71-HILBERT-G552",
+      "module": "Rootless_Global.G552HaarCompletionProjectionLaws",
+      "path": "Interfaces/LocalGlobalBridge/Rootless_Global/G552HaarCompletionProjectionLaws.lean",
+      "sha256": "2a58a413ba7083b9b774b2f75ebcb84f23b36ba7e57a91ffc0212949f21a8c2e",
+      "current_member_thread_ids": [
+        "T33",
+        "T34"
+      ],
+      "broad_bundle": "H-HILBERT-R71",
+      "status": "source_checked; included in R71 Hilbert bundle; legacy membership unchanged",
+      "needs_T34_review": false
+    },
+    {
+      "id": "R71-HILBERT-G553",
+      "module": "Rootless_Global.G553HaarCompletionRealScaling",
+      "path": "Interfaces/LocalGlobalBridge/Rootless_Global/G553HaarCompletionRealScaling.lean",
+      "sha256": "5e2b8d863dab2f3353249ebb663a77b4b0f8fa9ece518714165c33c66702814f",
+      "current_member_thread_ids": [
+        "T34"
+      ],
+      "broad_bundle": "H-HILBERT-R71",
+      "status": "source_checked; included in R71 Hilbert bundle; legacy membership unchanged",
+      "needs_T34_review": false
+    },
+    {
+      "id": "R71-HILBERT-G554",
+      "module": "Rootless_Global.G554HaarCompletionScalarPairing",
+      "path": "Interfaces/LocalGlobalBridge/Rootless_Global/G554HaarCompletionScalarPairing.lean",
+      "sha256": "2844461caefc233510edb06ac5b76643cdea7cf31cd7acbb377014e76d0e780f",
+      "current_member_thread_ids": [],
+      "broad_bundle": "H-HILBERT-R71",
+      "status": "source_checked; included in R71 Hilbert bundle; legacy membership unchanged",
+      "needs_T34_review": true
+    },
+    {
+      "id": "R71-HILBERT-G555",
+      "module": "Rootless_Global.G555HaarCompletionExactOrthogonality",
+      "path": "Interfaces/LocalGlobalBridge/Rootless_Global/G555HaarCompletionExactOrthogonality.lean",
+      "sha256": "d5e4f02a2c634858abb88f5c5185d42e218cb2a7ef8b34f99e27e3ee3ae166c6",
+      "current_member_thread_ids": [],
+      "broad_bundle": "H-HILBERT-R71",
+      "status": "source_checked; included in R71 Hilbert bundle; legacy membership unchanged",
+      "needs_T34_review": true
+    },
+    {
+      "id": "R71-HILBERT-G556",
+      "module": "Rootless_Global.G556HaarCompletionProjectionGeometry",
+      "path": "Interfaces/LocalGlobalBridge/Rootless_Global/G556HaarCompletionProjectionGeometry.lean",
+      "sha256": "f6f7868c14dac87b6f4297114168a741fd08a3453fe7143ad08e76b342f08f86",
+      "current_member_thread_ids": [
+        "T34"
+      ],
+      "broad_bundle": "H-HILBERT-R71",
+      "status": "source_checked; included in R71 Hilbert bundle; legacy membership unchanged",
+      "needs_T34_review": false
+    }
+  ],
+  "memberships_review": "source_checked, thread changes NOT auto-approved",
+  "r67_dag": {
+    "graph_sha256": "072fa25c96671dfbd0d191d88496fa68310c452d5814f8c04d7ae109d1ec6ef2",
+    "N": 26325,
+    "T": 261471,
+    "V": 546367,
+    "source": "R67_RELEASE_HOST_LOGS.zip/R67_RELEASE_HOST_LOGS/fadenkarte/graph.tsv",
+    "scope": "R67, not R70 or R71"
+  },
+  "future_frontier": "after a NEW full environment export only (R70 incremental does not update DAG)"
+}

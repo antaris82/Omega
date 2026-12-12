@@ -1,0 +1,42 @@
+{
+  "schema": "cnna.r54.integrity-diff.v1",
+  "reference_zip": "CNNA_R188_R53_PARALLELANGRIFF_VOLLPROJEKT.zip",
+  "reference_zip_sha256": "f0b4e574e1d8b5dd7fcb0f88efe657e68b8e2dae79e0473441112ffb2a034673",
+  "previous_file_count": 2055,
+  "unchanged_previous_files": 2037,
+  "modified_previous_paths": [
+    "CLEAN_MANIFEST.tsv",
+    "CLEAN_VERIFY.py",
+    "PHASE_II/CONSOLIDATION_R50/OPEN_PROOF_OBLIGATIONS.tsv",
+    "PHASE_II/CONSOLIDATION_R50/RESULT_STATUS.tsv",
+    "PHASE_II/CONSOLIDATION_R50/check_consolidation.py",
+    "PHASE_II/CONSOLIDATION_R52/check_r52.py",
+    "PHASE_II/KNOWLEDGE_BASE_REV43/GENERATED/KNOWLEDGE_PROJECTION.json",
+    "PHASE_II/KNOWLEDGE_BASE_REV43/GENERATED/VALIDATION_REPORT.json",
+    "PHASE_II/KNOWLEDGE_BASE_REV43/README.md",
+    "PHASE_II/KNOWLEDGE_BASE_REV43/knowledge.py",
+    "PHASE_II/RESEARCH_R53/FINDINGS.json",
+    "PHASE_II/RESEARCH_R53/R53_CANDIDATES.json",
+    "PHASE_II/RESEARCH_R53/R53_PROOF_OBLIGATIONS.tsv",
+    "PHASE_II/RESEARCH_R53/check_prehost.py",
+    "RESEARCH_REGISTRY.json",
+    "lakefile.toml",
+    "tools/export/ExportDeps_All.lean",
+    "tools/export/PROJECT_MODULES.tsv"
+  ],
+  "original_mathematical_lean_source_modifications": 0,
+  "original_lean_exporter_modifications": 1,
+  "added_new_productive_lean_paths": [
+    "Interfaces/LocalGlobalBridge/ConsolidatedR53/CyclicOrderFive.lean",
+    "Interfaces/LocalGlobalBridge/ConsolidatedR53/FiveEdgeOperatorLaws.lean",
+    "Interfaces/LocalGlobalBridge/ConsolidatedR53/HaarReflectionIsometry.lean",
+    "Interfaces/LocalGlobalBridge/ConsolidatedR53/PinnedCompletionExactStrength.lean"
+  ],
+  "added_staged_untested_lean_count": 3,
+  "removed_original_paths": [],
+  "added_total_before_metadata": 29,
+  "last_green_combined_host": "R52",
+  "individual_r53_r53c_host_confirmed": true,
+  "r54_combined_kernel_not_performed_locally": true,
+  "r54_staged_kernel_not_performed_locally": true
+}

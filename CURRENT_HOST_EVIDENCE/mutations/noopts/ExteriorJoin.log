@@ -1,0 +1,2 @@
+'LocalStar.Rootless.p3ex_actual_step' depends on axioms: [propext, Quot.sound]
+'LocalStar.Rootless.p3ex_actual_fold' depends on axioms: [propext, Quot.sound]

@@ -1,0 +1,8 @@
+Phase 3.0189 host controls (against /tmp/CNNA_0189_HOSTLOGS/delta/olean plus integration build, Lean 4.35.0).
+Rejection of a mutant is not a refutation of its statement.
+W1_tilt       tilt identity with e*(b*b) instead of (e+e)*(b*b)            -> REJECTED (unsolved goals)
+W2_approx     approximation bound claimed (e+e)*(b*b) <= 0                 -> REJECTED (type mismatch)
+W3_quad       axis ensemble claimed to differ by 1 in second moments       -> REJECTED (unsolved goals)
+W4_interval   separated interval without the d-term in the gap condition   -> REJECTED (application type mismatch)
+C1_em         Classical.em probe -> ACCEPTED, profile shows Classical.choice (detector live)
+P_unchanged   p1 tilt_identity, p2 ensemble_same_quadratics, p3 separated_interval -> ACCEPTED [propext, Quot.sound]

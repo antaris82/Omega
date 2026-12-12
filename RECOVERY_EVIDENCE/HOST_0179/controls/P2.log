@@ -1,0 +1,6 @@
+'LocalStar.Rootless.ff_probe_adjacent_projection' depends on axioms: [propext, Quot.sound]
+'LocalStar.Rootless.ff_probe_adjacent_gram' depends on axioms: [propext, Quot.sound]
+'LocalStar.Rootless.ff_probe_adjacent_reflection_pair' depends on axioms: [propext, Quot.sound]
+'LocalStar.Rootless.ffRegionalPrimitiveProbe' does not depend on any axioms
+'LocalStar.Rootless.ff_probe_actual_site_pair' depends on axioms: [propext, Quot.sound]
+'LocalStar.Rootless.ff_probe_delayed_read' depends on axioms: [propext, Quot.sound]

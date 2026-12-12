@@ -1,0 +1,18 @@
+{
+  "base": "CNNA_R188_R84_SQRT_TOTAL_VOLLPROJEKT.zip",
+  "base_sha256": "f98cfe6c199ddfecddaa88dc81d51ac203a38a293442780a58efe578b52176b5",
+  "new_integrated_module": "ConsolidatedR85.HaarEnergyNorm",
+  "sha256": "30eda136ab6c2c30c630232151702a1f3122d09903caabec17d70e312e08ad0a",
+  "source_reference": "R85D_SqrtLawsHaarNorm.lean upload",
+  "host_status": "11 theorems isolated Lean PASS; integrated R212 not tested",
+  "kernel_host_logs": "ORIGINAL_HOSTLOGS_R84_R85D.zip",
+  "old_kernel_graph": "R78 and historical R72 unchanged",
+  "new_candidates_uncompiled": [
+    "R86C_HaarMetric",
+    "R86D_ComplexUpperRoot"
+  ],
+  "allowed_axioms": [
+    "propext",
+    "Quot.sound"
+  ]
+}

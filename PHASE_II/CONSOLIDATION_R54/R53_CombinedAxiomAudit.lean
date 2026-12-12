@@ -1,0 +1,17 @@
+import ConsolidatedR53.CyclicOrderFive
+import ConsolidatedR53.HaarReflectionIsometry
+import ConsolidatedR53.PinnedCompletionExactStrength
+import ConsolidatedR53.FiveEdgeOperatorLaws
+
+#print axioms LocalStar.Cliff.r53_neg_lift_exact_order_five
+#print axioms LocalStar.Rootless.r53_projector_reflection_pair_isometry
+#print axioms LocalStar.Rootless.r53_finite_edge_reflection_pair_isometry
+#print axioms LocalStar.Rootless.r53_global_pinned_complete_iff_scalar_and_assembly
+#print axioms LocalStar.Rootless.R53.readFive_writeFive
+#print axioms LocalStar.Rootless.R53.ambient_coord_out
+#print axioms LocalStar.Rootless.R53.readFive_ambient
+#print axioms LocalStar.Rootless.R53.ambientSignedCycle_fifth
+#print axioms LocalStar.Rootless.R53.ambient_writeFive
+#print axioms LocalStar.Rootless.R53.ambientSignedCycle_isometry
+#print axioms LocalStar.Rootless.R53.ambient_markedShellChart
+#print axioms LocalStar.Rootless.R53.embed_intertwines_coxeter

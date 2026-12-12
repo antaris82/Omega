@@ -1,0 +1,21 @@
+{
+  "host_checked": [
+    "G575 nonzero and fixed",
+    "G590 normalizer conditional lemmas",
+    "G771 zero witness",
+    "R90 six bridge theorems"
+  ],
+  "P55": "OPEN",
+  "missing_equation": "P_a P_d U = lambda U",
+  "U": "omegaHaarBinarySpectralVector o",
+  "lambda": "omegaHaarBinarySpectralLambda",
+  "nondegenerate": "U != omegaHaarCompletion_zero o",
+  "source_paths": [
+    "Interfaces/LocalGlobalBridge/Rootless_Global/G569HaarAngleCompression.lean",
+    "Interfaces/LocalGlobalBridge/Rootless_Global/G570HaarAngleEigenplane.lean",
+    "Interfaces/LocalGlobalBridge/Rootless_Global/G575HaarBinarySpectralTarget.lean",
+    "Interfaces/LocalGlobalBridge/Rootless_Global/G590HaarConcreteNormalizerBridge.lean",
+    "Interfaces/LocalGlobalBridge/Rootless_Global/G771AngleModeZeroWitness.lean"
+  ],
+  "host_logs_sha256": "7cb8a89f91492c20993a354b95a7ccd8db0260a58a79523aff8d8d8072058606"
+}

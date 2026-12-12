@@ -1,0 +1,23 @@
+{
+  "scope": "Whole retained source lexical scan; selected actual source/graph/registry inspection. Not full semantic exhaustion.",
+  "lean_files": 1998,
+  "lean_lines": 305835,
+  "lexical_hits": 560,
+  "reuse": [
+    "G747/G749 gradient integration",
+    "G507/G544/G545/G546 truncation recovery",
+    "G550/G593 coordinate and pairing",
+    "3.0071/72 normal equations and nested Pythagoras",
+    "3.0079 conditional noncommutation",
+    "3.0086 real projection",
+    "3.0088 closure and estimate",
+    "G444/G449/G690/G698 Haar spectrum",
+    "3.0056/57 shell series",
+    "3.0061/62 spectral remainder",
+    "CompletenessStrength and G745/746 logical limits"
+  ],
+  "host_baseline": "6eba9f7e9b57c3d54b8f07226cef18f960b40f3c2d2409689fbf6c29e4593f66",
+  "host_log": "677e52a7a9043d0f46cbb607359702df396ba778dadca23670042cf84eaa45df",
+  "fr_ari_007_v2_sha256": "603ebc889338f78a523b9fe51a686b8cefe91238738846529ce259a114d04b49",
+  "candidate_count": 48
+}

@@ -1,0 +1,23 @@
+Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)
+df52240352e26175ff23902cd195cefff90646a29c3a6dbcf3ce83f49d612595  drp-homo/CNNA_Phase_3.0177_OutletGeometry_FullProject.zip
+daf2e0359fbde054bad960c77e42fd6aa8053fc49759e5c9479fa81d86feddf4  drp-homo/GenesisDRPFivePulse.lean
+93cb0f2c729fa784ae1614b766f41dfbdb29b1d8b245487a400486ca86e615fd  drp-homo/GenesisDRPFixedLag.lean
+62d5c817d221beb3dbe5649ed1a3c22ba22ae4ca8a0d9919b085af34970b328c  drp-homo/GenesisDRPStationaryPort.lean
+3b1d7a594de08b6b777925f34c2b4e7f0d4f8d0096eb9518d7b7bcca8d66e2e3  drp-homo/GenesisMixedRecord.lean
+aaf67b82a534dd71d921258bee5071966a04c4f41b018983f21ea34a0cbae29b  drp-homo/GenesisRecordAperture.lean
+855f28cfacb0d070e0972ec5db2d4aa588c5d785a905ed2738103564512eaad1  drp-homo/send/GenesisDRPHomometric.lean
+Targeted detached Lean check; no full Lake build.
+'LocalStar.Rootless.ff_drp_lag_all_bank' depends on axioms: [propext, Quot.sound]
+'LocalStar.Rootless.ff_drp_lag_all_invariant' depends on axioms: [propext, Quot.sound]
+'LocalStar.Rootless.ff_drp_lag_all_train' depends on axioms: [propext, Quot.sound]
+'LocalStar.Rootless.ff_drp_homometric_source_all_lags' depends on axioms: [propext, Quot.sound]
+'LocalStar.Rootless.ff_drp_homometric_load' depends on axioms: [propext, Quot.sound]
+'LocalStar.Rootless.ff_drp_homometric_mouth' depends on axioms: [propext, Quot.sound]
+'LocalStar.Rootless.ff_drp_homometric_read' depends on axioms: [propext, Quot.sound]
+'LocalStar.Rootless.ff_drp_homometric_cancel' depends on axioms: [propext, Quot.sound]
+'LocalStar.Rootless.ff_drp_homometric_read_difference' depends on axioms: [propext, Quot.sound]
+'LocalStar.Rootless.ff_drp_homometric_quiet_bright' depends on axioms: [propext, Quot.sound]
+'LocalStar.Rootless.ff_drp_homometric_no_lag_predictor' depends on axioms: [propext, Quot.sound]
+'LocalStar.Rootless.ff_drp_homometric_binary_contrast_nonzero' depends on axioms: [propext, Quot.sound]
+'LocalStar.Rootless.ff_drp_homometric_binary_no_lag_predictor' depends on axioms: [propext, Quot.sound]
+PASS: identical complete stationary lag signature, distinct marked slot, 182 exact lag/defect cases

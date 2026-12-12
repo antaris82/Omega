@@ -1,0 +1,5 @@
+'LocalStar.Rootless.ff_drp_word_reflection_tests' depends on axioms: [propext, Quot.sound]
+'LocalStar.Rootless.ff_drp_primitive_square_tests' depends on axioms: [propext, Quot.sound]
+'LocalStar.Rootless.ff_drp_primitive_even_tests' depends on axioms: [propext, Quot.sound]
+'LocalStar.Rootless.ff_drp_primitive_even_dark' depends on axioms: [propext, Quot.sound]
+'LocalStar.Rootless.ff_drp_primitive_defect_tests' depends on axioms: [propext, Quot.sound]

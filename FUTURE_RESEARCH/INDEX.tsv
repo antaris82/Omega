@@ -1,0 +1,7 @@
+id	title	status	area	priority	file	threads	premises
+FR-LOG-001	LPO → Bool-Σ₁-Komprehension?	offen_zurueckgestellt	konstruktive Arithmetik	hoch_bei_neuem_beweisansatz	cards/FR-LOG-001_LPO_SIGMA1.md	T01;T06;T26	P01;P03
+FR-LOG-002	LPO → SequenceLifting K?	offen_zurueckgestellt	Quotientenkonstruktion / Analysis	hoch_bei_neuem_beweisansatz	cards/FR-LOG-002_LPO_LIFTING.md	T06;T27;T66	P01;P39;P89
+FR-LOG-003	LPO / Σ₁ → UniqueBinaryChoice?	offen_zurueckgestellt	Prop-zu-Bool Auswahl	hoch_bei_neuem_beweisansatz	cards/FR-LOG-003_UNIQUE_BINARY.md	T01;T06;T26	P01;P03
+FR-LOG-004	Unbedingte ComparisonChoice und ihre Minimalität	offen_zurueckgestellt	lokalisierte Vergleichsauswahl	mittel	cards/FR-LOG-004_COMPARISON_CHOICE.md	T06;T26;T30	P01;P03
+FR-META-005	Metatheoretische Separation / relative Unabhängigkeit	offen_zurueckgestellt	Modelltheorie	niedrig_bis_modell_vorliegt	cards/FR-META-005_SEPARATION.md	T01;T06	P01;P03
+FR-ANA-006	Minimale Daten für globalen reellen Energie-/Haar-Abschluss	offen_zurueckgestellt	globale konstruktive Analysis	hoch_bei_response_anschluss	cards/FR-ANA-006_ENERGY_SCOPE.md	T06;T26;T27;T30;T31;T66	P01;P03;P04;P37;P39

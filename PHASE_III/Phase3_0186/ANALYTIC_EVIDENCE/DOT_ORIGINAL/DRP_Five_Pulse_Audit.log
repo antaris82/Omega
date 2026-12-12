@@ -1,0 +1,23 @@
+Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)
+df52240352e26175ff23902cd195cefff90646a29c3a6dbcf3ce83f49d612595  drp-five/CNNA_Phase_3.0177_OutletGeometry_FullProject.zip
+62d5c817d221beb3dbe5649ed1a3c22ba22ae4ca8a0d9919b085af34970b328c  drp-five/GenesisDRPStationaryPort.lean
+3b1d7a594de08b6b777925f34c2b4e7f0d4f8d0096eb9518d7b7bcca8d66e2e3  drp-five/GenesisMixedRecord.lean
+aaf67b82a534dd71d921258bee5071966a04c4f41b018983f21ea34a0cbae29b  drp-five/GenesisRecordAperture.lean
+daf2e0359fbde054bad960c77e42fd6aa8053fc49759e5c9479fa81d86feddf4  drp-five/send/GenesisDRPFivePulse.lean
+Targeted detached Lean check; no full Lake build.
+'LocalStar.Rootless.ff_drp_train_pair' depends on axioms: [propext, Quot.sound]
+'LocalStar.Rootless.ff_drp_five_neutral_prefix' depends on axioms: [Quot.sound]
+'LocalStar.Rootless.ff_drp_five_opposite_phase' depends on axioms: [propext, Quot.sound]
+'LocalStar.Rootless.ff_drp_train_pure_load' depends on axioms: [propext, Quot.sound]
+'LocalStar.Rootless.ff_drp_five_history' depends on axioms: [propext, Quot.sound]
+'LocalStar.Rootless.ff_drp_five_read' depends on axioms: [propext, Quot.sound]
+'LocalStar.Rootless.ff_drp_five_quiet_contrast' depends on axioms: [propext, Quot.sound]
+'LocalStar.Rootless.ff_drp_state_mouth_aperture' depends on axioms: [propext, Quot.sound]
+'LocalStar.Rootless.ff_drp_five_aperture' depends on axioms: [propext, Quot.sound]
+'LocalStar.Rootless.ff_drp_five_binary_orthogonal' depends on axioms: [propext, Quot.sound]
+'LocalStar.Rootless.ff_drp_five_binary_read' depends on axioms: [propext, Quot.sound]
+'LocalStar.Rootless.ff_drp_five_binary_apertures' depends on axioms: [propext, Quot.sound]
+'LocalStar.Rootless.ff_drp_five_packet_keeps_signed_amplitude' depends on axioms: [propext, Quot.sound]
+'LocalStar.Rootless.ff_drp_train_dark_at_outcut' depends on axioms: [propext, Quot.sound]
+'LocalStar.Rootless.ff_drp_five_binary_followup' depends on axioms: [propext, Quot.sound]
+PASS: orthogonality, neutral active prefix, exact endpoint, balance and 32 no-inlet contrasts

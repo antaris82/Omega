@@ -1,0 +1,126 @@
+{
+  "layers": [
+    {
+      "constructs": [
+        "Sort",
+        "Type",
+        "Prop",
+        "induction",
+        "dependent function types",
+        "quotients via Quot/Quotient"
+      ],
+      "evidence": "Lean 4.35 kernel and project base imports; not a project-generated theorem",
+      "graph_role": "explicit meta-foundation; not a project declaration",
+      "id": "G0",
+      "kind": "explicit_kernel_meta_foundation",
+      "name": "Lean core dependent type theory"
+    },
+    {
+      "constructs": [
+        "List",
+        "Word α := List α",
+        "ListOps.appL",
+        "Word.depth"
+      ],
+      "graph_role": "List is Lean core; Word and ListOps are project declarations where exported",
+      "id": "G1",
+      "kind": "mixed_builtin_and_project",
+      "name": "Built-in finite lists / local Word and ListOps",
+      "source_paths": [
+        "Foundation/Words/PrimitiveTree/ListOps.lean",
+        "Foundation/Words/PrimitiveTree/UnaryPaths.lean",
+        "Foundation/FiniteTree/PrimitiveTree/FiniteWords.lean"
+      ]
+    },
+    {
+      "constructs": [
+        "TreeN",
+        "TreeZ",
+        "TreeQ",
+        "TreeR",
+        "QStar"
+      ],
+      "graph_role": "formal nodes and import closure",
+      "id": "G2",
+      "kind": "formal_dependent",
+      "name": "Custom natural/rational/real carriers",
+      "source_paths": [
+        "Foundation/Numbers/TreeNumbers/PathNaturals.lean",
+        "Foundation/Completions/TreeAnalysis/RealQuotient.lean"
+      ]
+    },
+    {
+      "constructs": [
+        "OmegaNode",
+        "OmegaHaarAnchorIndex",
+        "OmegaHaarAnchorLE"
+      ],
+      "graph_role": "formal nodes",
+      "id": "G3",
+      "kind": "formal_dependent",
+      "name": "OmegaNode primitive orientation and selected edges",
+      "source_paths": [
+        "GlobalOmega/Primitive/Rootless_F0_A0/PrimitiveOmegaCore.lean",
+        "GlobalOmega/FreeResponse/Rootless_Global/G259SelectedWordSector.lean",
+        "Interfaces/LocalGlobalBridge/Rootless_Global/G537HaarAnchoredStageOrder.lean"
+      ]
+    },
+    {
+      "constructs": [
+        "OmegaPinnedRealEnergyCarrier",
+        "OmegaHaarNamedEnergyCompletion",
+        "omegaHaarCompletion_energy"
+      ],
+      "graph_role": "formal nodes",
+      "id": "G4",
+      "kind": "formal_dependent",
+      "name": "Energy, pinned potentials, named Haar quotient",
+      "source_paths": [
+        "Interfaces/LocalGlobalBridge/Rootless_Global/G546HaarTrackedEnergyCompletion.lean"
+      ]
+    },
+    {
+      "constructs": [
+        "OmegaHaarCompletion",
+        "OmegaRealCylinderTraceOf"
+      ],
+      "graph_role": "parallel support, not identity of carriers",
+      "id": "G5",
+      "kind": "not_unified_carriers",
+      "name": "Local Haar Comp and separate trace",
+      "source_paths": [
+        "Interfaces/LocalGlobalBridge/Rootless_Global/G425CylinderCompletionEmbedding.lean",
+        "Interfaces/LocalGlobalBridge/Rootless_Global/G480HaarRealCylinderTrace.lean"
+      ]
+    },
+    {
+      "constructs": [
+        "P_a",
+        "G551..G556",
+        "G707"
+      ],
+      "graph_role": "current exported T/V closure where present",
+      "id": "G6",
+      "kind": "formal_dependent",
+      "name": "Pairing, projections, orthogonality, directed approximation"
+    },
+    {
+      "constructs": [
+        "R78HaarCompleteWithRepresentatives",
+        "R78RepresentedFamily",
+        "R77CofinalSchedule"
+      ],
+      "graph_role": "see current T/V graph for integrated declarations; isolated evidence separate",
+      "id": "G7",
+      "kind": "conditional_new",
+      "name": "Represented completeness and projective reconstruction"
+    }
+  ],
+  "relation_warning": "Layer sequence is thematic, NOT a chain of proof edges. Use CURRENT_KERNEL/graph.tsv for exact host T/V dependencies and R218_SOURCE_CURRENT/R218_ALL_MODULE_IMPORTS.tsv for current module imports.",
+  "interpretation_3_0045": {
+    "arrow": "Konstruktive Abhängigkeit, keine Zeitentwicklung und keine Ersetzung des Ausgangsträgers.",
+    "primitive": "Omega selbst konstruiert; primitiv nur relativ zur Response.",
+    "orientation": "Referenz aus geordneten Konstruktionsdaten, keine allgemeine Eindeutigkeit aus unmarkiertem Omega; Alternativen zulässig.",
+    "reduction": "Globale Außenwirkung und Randbedingung explizit erhalten oder als Defekt dokumentieren."
+  }
+}

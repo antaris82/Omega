@@ -1,0 +1,6 @@
+'LocalStar.Rootless.p3ed_parity_write' depends on axioms: [propext, Quot.sound]
+'LocalStar.Rootless.p3ed_parity_exchanges_actions' depends on axioms: [propext, Quot.sound]
+'LocalStar.Rootless.p3ed_transport_embed' depends on axioms: [propext, Quot.sound]
+'LocalStar.Rootless.p3ed_moving_chart_identity' depends on axioms: [propext, Quot.sound]
+'LocalStar.Rootless.p3ed_transport_left_hamilton' depends on axioms: [propext, Quot.sound]
+'LocalStar.Rootless.p3ed_two_spine_cells_orthogonal' depends on axioms: [propext, Quot.sound]

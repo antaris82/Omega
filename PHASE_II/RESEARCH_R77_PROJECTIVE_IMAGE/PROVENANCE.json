@@ -1,0 +1,12 @@
+{
+  "status": "integration_candidate",
+  "last_full_release": "R72",
+  "r75_delta": "hostconfirmed",
+  "r76c_isolated": "hostconfirmed",
+  "r77_new": "NOT_RUN",
+  "modules_expected": 1545,
+  "libs_expected": 250,
+  "sha256_r76_source": "8fb1d5ad84d1d60a5c3563308f6ee5c78c5d5b6e4f781b73912d1d9b2bfb8d79",
+  "sha256_r75delta_logs": "4ba4e6b5ad0d89d9ddc00855a92fddeb6496216c024671b271d5591fe36526bd",
+  "knowledge_gate": "NOT_READY"
+}

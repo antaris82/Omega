@@ -1,0 +1,6 @@
+WaveVariation.lean: 4 + 4 = 8 expanded monomials
+WaveVariation.lean: 8 + 8 = 16 expanded monomials
+WaveVariation.lean: 12 + 8 = 20 expanded monomials
+WaveVariation.lean: 32 + 32 = 64 expanded monomials
+WaveVariation.lean: 8 + 8 = 16 expanded monomials
+PASS: 5 certificates in 1 files within threshold 512

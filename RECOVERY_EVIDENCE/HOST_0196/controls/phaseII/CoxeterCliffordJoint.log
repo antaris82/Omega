@@ -1,0 +1,2 @@
+'LocalStar.Cliff.r50CoxeterCliffordJoint' depends on axioms: [propext, Quot.sound]
+'LocalStar.Cliff.r50OppositeLiftFifth' depends on axioms: [propext, Quot.sound]

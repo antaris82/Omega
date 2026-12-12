@@ -1,0 +1,7 @@
+'LocalStar.Rootless.ff_aut_dual_precursor_gram' depends on axioms: [propext, Quot.sound]
+'LocalStar.Rootless.ff_hist_observed' depends on axioms: [propext, Quot.sound]
+'LocalStar.Rootless.ff_hist_exact_energy' depends on axioms: [propext, Quot.sound]
+'LocalStar.Rootless.ff_hist_minimum_energy' depends on axioms: [propext, Quot.sound]
+'LocalStar.Rootless.ff_hist_bank_dark' depends on axioms: [propext, Quot.sound]
+'LocalStar.Rootless.ff_hist_unique_minimizer' depends on axioms: [propext, Quot.sound]
+'LocalStar.Rootless.ff_hist_cut_dark_cost' depends on axioms: [propext, Quot.sound]

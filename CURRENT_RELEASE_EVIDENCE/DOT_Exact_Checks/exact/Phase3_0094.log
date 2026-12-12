@@ -1,0 +1,11 @@
+complete-cut mass: 18 PASS
+scaled telescope: 18 PASS
+direct scaled Green norm: 18 PASS
+direct finite residual: 18 PASS
+orthogonality of retained and omitted kernel: 18 PASS
+local weighted block balance: 390 PASS
+iterated cylinder mean: 752 PASS
+contrast coordinate trace: 65 PASS
+contrast inverse entry: 272 PASS
+nonuniform counterexample: 1 PASS
+TOTAL: 1570 PASS

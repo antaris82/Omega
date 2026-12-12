@@ -1,0 +1,9 @@
+/home/claude/p3gt/controls/W3_line_same_point.lean:19:45: error: Application type mismatch: The argument
+  rfl
+has type
+  ?m.6 = ?m.6
+but is expected to have type
+  a ≠ a
+in the application
+  ff_foil_affine_line_two_zeros p r vv a a rfl
+'LocalStar.Rootless.w3_line' depends on axioms: [propext, sorryAx, Quot.sound]

@@ -1,0 +1,47 @@
+{
+  "FP-COMP-02": {
+    "entry_criterion": "Any attempt requires a construction for arbitrary untracked input and cannot be reduced to a fixed representative/modulus.",
+    "evidence": [
+      "LocalStar.CompCompleteness",
+      "LocalStar.FormClosedness"
+    ],
+    "related_existing_FR": [
+      "FR-ANA-006"
+    ],
+    "rev48_astra_permission": "May investigate and attempt closure if promising; retain Future Research if not verified.",
+    "rev48_research_status": "deferred_by_default_may_be_reopened_by_astra",
+    "scope": "Analyze global completeness/form-closedness versus explicit tracked representative data.",
+    "title": "Unrestricted completeness beyond explicit Cauchy names"
+  },
+  "FP-LOG-01": {
+    "entry_criterion": "Requires a proof-theoretic model, new semantics or a theorem independent of the current local Ω geometry.",
+    "evidence": [
+      "G746",
+      "G751",
+      "G760",
+      "G765"
+    ],
+    "related_existing_FR": [
+      "FR-LOG-001",
+      "FR-LOG-002",
+      "FR-LOG-003",
+      "FR-LOG-004",
+      "FR-META-005"
+    ],
+    "rev48_astra_permission": "May investigate and attempt closure if promising; retain Future Research if not verified.",
+    "rev48_research_status": "deferred_by_default_may_be_reopened_by_astra",
+    "scope": "Build a model or derivation for the LPO / Sigma1 / UBC / ChoiceNN / lifting boundary; no unrestricted Prop-to-Bool elimination.",
+    "title": "Constructive logical strengths and separation models"
+  },
+  "FP-TOPO-03": {
+    "entry_criterion": "Requires new general topology/constructive logical semantics beyond a concrete finite graph.",
+    "evidence": [
+      "LocalStar.PrefixUniformCompletion"
+    ],
+    "related_existing_FR": [],
+    "rev48_astra_permission": "May investigate and attempt closure if promising; retain Future Research if not verified.",
+    "rev48_research_status": "deferred_by_default_may_be_reopened_by_astra",
+    "scope": "Determine which topological uniformity and connectedness principles follow from existing path topology.",
+    "title": "Constructive fan and interval topological strength"
+  }
+}

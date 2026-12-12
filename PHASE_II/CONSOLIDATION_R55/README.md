@@ -1,0 +1,5 @@
+# R55 — Integration and layer separation
+
+**Historical stage:** This describes the work at this revision, not the current host status. See the [current project overview](../../README.md). Historical commands below are reference information, not required routine validation.
+
+R54 host evidence covered 1,516 modules, full build/check, four audits, 17 queries and the separate R54C exact two-element kernel. R55 configured three files in `R192_R54CoverAndChoice`, selecting the complete R54C source instead of duplicating its shorter predecessor. Twenty-four public profiles were targeted. Primitive Ω acyclicity, effective DtN coupling cycles and chosen q-word charts are distinct layers: `FTree.starTree_center_elim`, `twoStar_clique` and `K3_eq_freeResp` concern effective finite couplings; transfer to G173 required separate work. The original release command was `bash PHASE_II/CONSOLIDATION_R55/host_release.sh /tmp/cnna_r55_release`; PB01/PB04/PB11 staged checks were separate. The 1,519-module export was not inferred from the old Rev38 index.

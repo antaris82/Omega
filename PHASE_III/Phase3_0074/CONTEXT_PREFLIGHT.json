@@ -1,0 +1,34 @@
+{
+  "phase": "3.0074",
+  "source_inventory_lean_files": 1961,
+  "inventory_scope": "lexical file inventory; targeted source/interface read, not exhaustive semantic review",
+  "reused": [
+    "G230",
+    "G0j46",
+    "G550",
+    "G593",
+    "G596",
+    "Phase3_0065.AdjacentDefect",
+    "Phase3_0067.CoupledElimination",
+    "Phase3_0068.OutgoingCoherence",
+    "Phase3_0071.NormalGalerkin",
+    "Phase3_0053.FiniteDensity",
+    "G429",
+    "G430",
+    "G432",
+    "Phase3_0073.WiredOptimizer"
+  ],
+  "new_candidates": 23,
+  "local_kernel": false,
+  "baseline_modules": 1876,
+  "host_log_hashes": 86,
+  "host_profiles": 25,
+  "graph": {
+    "N": 30904,
+    "T": 325436,
+    "V": 687785
+  },
+  "exact_assertions": 57889,
+  "prior_exact_log": "byte-identical",
+  "clean_verify_exitcode": 0
+}

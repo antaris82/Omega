@@ -1,0 +1,12 @@
+{
+  "last_joint_green": "R67",
+  "host_green_evidence_sha256": "87852dca3b04dc450250e60da85af8ea4be5577f058944784394947dc0491c81",
+  "new_sources": {
+    "ConsolidatedR68.PinnedLimitRepresentationCriterion": "5dc360f2722cc3ed59563d14e5f537d806eb2937b97dd48144bcafcff223f996",
+    "ConsolidatedR68.PinnedLimitTail": "e487281af75f89be34029bf0d9627044294dd4cd52088ceafc70c3b1e79aeafc"
+  },
+  "joint_r68_build": "NOT_RUN",
+  "audit_scope": "exactly five theorems in two new modules, one lean process",
+  "candidate_R68D": "UNTESTED",
+  "editorial": "NOT_READY"
+}

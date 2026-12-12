@@ -1,0 +1,36 @@
+{
+  "host_manifest_anchor": "8129d35dbb7fa1287ddb8a74993e110b0a2ebe94910d1bccc10913cf3ceb220e",
+  "native": {
+    "GenesisDRPCountBridge.lean": "cf28b285590b06cb4b26d31316d304964d7f03b0ae56be2bb8dee157f56dc803",
+    "GenesisDRPRecordBridge.lean": "7faa8c170b2c0aea995df89e6ea89c9a0dae40a55970a2f3be5f11b106d893fc",
+    "GenesisDRPSerialCounter.lean": "ccf8d3b2f4057c4b2f4e2fa952a4679a4086abefd61c1ef38aa68cf71b9da778",
+    "GenesisDRPStationaryPort.lean": "7230588340a392da9ba154c0448ece2e417bfc226c2b88cdeebb7cb149888e98",
+    "GenesisDRPTwoChannel.lean": "09e9904bf86b56a9df396e91df40c05a2054a07f163e8c9f0eb0bc54656cc6e8",
+    "GenesisRationalQuotientStability.lean": "27de56a10a1d04dc329eb4b1455a2a60597966dd381c58ad9ec0e4aad5927010"
+  },
+  "changes": {
+    "GenesisDRPCountBridge.lean": "Host patch 3.0183; technical elaboration corrections; statement unchanged",
+    "GenesisDRPRecordBridge.lean": "Host patch 3.0183; technical elaboration corrections; statement unchanged",
+    "GenesisDRPSerialCounter.lean": "Host patch 3.0183; technical elaboration corrections; statement unchanged",
+    "GenesisDRPStationaryPort.lean": "Dot original isolated against 0177 import closure; imports, print-axiom qualifiers and native TreeN/countL horizon adaptation (not kernel-rechecked). Original source and audit retained separately.",
+    "GenesisDRPTwoChannel.lean": "Dot original isolated against 0177 import closure; imports, print-axiom qualifiers and native TreeN/countL horizon adaptation (not kernel-rechecked). Original source and audit retained separately.",
+    "GenesisRationalQuotientStability.lean": "Claude host contribution; byte-identical to audited source; isolated check against fresh 0182 integration"
+  },
+  "upstream": {
+    "GenesisDRPStationaryPort.lean": {
+      "source_sha256": "62d5c817d221beb3dbe5649ed1a3c22ba22ae4ca8a0d9919b085af34970b328c",
+      "audit_sha256": "29ac41461dd12dc331a0a8a5ae03253a8c1f1d02a5cc630b4ff4d005f9ed9112",
+      "findings_sha256": "5448c4e1bc2b190eeb2922e06ca492fed74944405f3001869456b7c6e421a951"
+    },
+    "GenesisDRPTwoChannel.lean": {
+      "source_sha256": "4bd57cf17c595452c2dc8ae6e282b90f39b02388cd69e506137b15ea8ae72155",
+      "audit_sha256": "fad0ebd6f9df86d1c742e78ae7f1ae8dc08e8d361f0b9880d7efa563b9f93a7a",
+      "findings_sha256": "e83a7b0ce05b6ab5bb60fa2d2dbf8e8f16452fefe2cb556d71d6f919058a3b21"
+    },
+    "GenesisRationalQuotientStability.lean": {
+      "source_sha256": "27de56a10a1d04dc329eb4b1455a2a60597966dd381c58ad9ec0e4aad5927010",
+      "audit_sha256": "f79623f47d90cf143aa47920719563f8f4cdaf0617532d325e50ce1368c93193"
+    }
+  },
+  "status": "No new local kernel check; detached upstream checks are not a combined build. Scalar companions use Std and Classical.choice, retained only as non-importable evidence."
+}

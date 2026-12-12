@@ -1,0 +1,23 @@
+Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)
+NATIVE
+'LocalStar.Rootless.ff_drp_inlet_transport' depends on axioms: [propext, Quot.sound]
+'LocalStar.Rootless.ff_drp_train_advance' depends on axioms: [propext, Quot.sound]
+'LocalStar.Rootless.ff_drp_train_at_mouth' depends on axioms: [propext, Quot.sound]
+'LocalStar.Rootless.ff_drp_port_step' depends on axioms: [propext, Quot.sound]
+'LocalStar.Rootless.ff_drp_bank_advance' depends on axioms: [propext, Quot.sound]
+'LocalStar.Rootless.ff_drp_autonomous_round' depends on axioms: [propext, Quot.sound]
+'LocalStar.Rootless.ff_drp_fixed_readout' depends on axioms: [propext, Quot.sound]
+'LocalStar.Rootless.ff_drp_binary_ternary_coeffs' depends on axioms: [propext, Quot.sound]
+'LocalStar.Rootless.ff_drp_same_local_initial' depends on axioms: [propext, Quot.sound]
+'LocalStar.Rootless.ff_drp_run_train' depends on axioms: [propext, Quot.sound]
+SCALAR
+'GenesisDRPStationary.balance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenesisDRPStationary.dc_fixed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenesisDRPStationary.evolve_closed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenesisDRPStationary.contrast_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenesisDRPStationary.running_contrast_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenesisDRPStationary.phase_initial_test' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenesisDRPStationary.finite_flux_balance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenesisDRPStationary.opposite_phase_flux_difference' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenesisDRPStationary.arbitrary_common_train_memory' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenesisDRPStationary.running_contrast_bounded' depends on axioms: [propext, Classical.choice, Quot.sound]

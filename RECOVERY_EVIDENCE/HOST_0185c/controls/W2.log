@@ -1,0 +1,17 @@
+/tmp/p3gm_ctl/W2.lean:153:78: error: unsolved goals
+p : N
+g : FFLateralSite
+⊢ ffDRPPhaseRecord p g (s o) = ffDRPPhaseReady p g
+'LocalStar.Rootless.ff_drp_phase_release_gram' depends on axioms: [propext, Quot.sound]
+'LocalStar.Rootless.ff_drp_phase_release_gate_pair' depends on axioms: [propext, Quot.sound]
+'LocalStar.Rootless.ff_drp_phase_release_gate_exact' depends on axioms: [propext, Quot.sound]
+'LocalStar.Rootless.ff_drp_phase_release_initial_same' depends on axioms: [propext, Quot.sound]
+'LocalStar.Rootless.ff_drp_phase_release_old_record_pass' depends on axioms: [propext, Quot.sound]
+'LocalStar.Rootless.ff_drp_phase_release_round_pair' depends on axioms: [propext, Quot.sound]
+'LocalStar.Rootless.ff_drp_phase_release_round_armed' depends on axioms: [propext, sorryAx, Quot.sound]
+'LocalStar.Rootless.ff_drp_phase_release_round_old' depends on axioms: [propext, Quot.sound]
+'LocalStar.Rootless.ff_drp_phase_release_concrete_delay' depends on axioms: [propext, Quot.sound]
+'LocalStar.Rootless.ff_drp_phase_release_round_ready' depends on axioms: [propext, Quot.sound]
+'LocalStar.Rootless.ff_drp_phase_release_record_cut' depends on axioms: [propext, Quot.sound]
+'LocalStar.Rootless.ff_drp_phase_release_initial_dark' depends on axioms: [propext, Quot.sound]
+'LocalStar.Rootless.ff_drp_phase_release_energy_read' depends on axioms: [propext, Quot.sound]

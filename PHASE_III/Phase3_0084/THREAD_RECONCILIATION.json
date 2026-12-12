@@ -1,0 +1,19 @@
+{
+  "graph": {
+    "N": 31073,
+    "T": 328330,
+    "V": 694287
+  },
+  "actual_delta": {
+    "N": 7,
+    "T": 120,
+    "V": 375
+  },
+  "order_endpoints": 445,
+  "hilbert_endpoints": 504,
+  "note": "Actual T/V only, no candidate edges.",
+  "open": [
+    "New proofs not locally kernel checked.",
+    "Identify the finite Omega normal Gram action with the root-grounded finite Green operator; represent rational Galerkin witnesses and frontier Haar lift; arbitrary labels, bilateral/global T19, Rev48, N6 literal k=0, B4, Sigma1, SequenceLifting and Fan remain open."
+  ]
+}

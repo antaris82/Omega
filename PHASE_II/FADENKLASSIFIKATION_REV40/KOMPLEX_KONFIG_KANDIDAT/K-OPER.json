@@ -1,0 +1,79 @@
+{
+  "hinweis": "REDAKTIONELLER KANDIDAT – KEINE ASTRA FREIGABE. Die Ziele sind Environment-bestätigt, aber noch nicht semantisch freigegeben.",
+  "ausgeschlossene_schichten": [
+    "Verification",
+    "Pending"
+  ],
+  "basisschichten": [
+    "Foundation"
+  ],
+  "kantenschwelle": 50,
+  "hauptfaeden": [
+    {
+      "id": "T34",
+      "name": "Globale Projektionen, Paarung und Nichtkommutation",
+      "ziele": [
+        "LocalStar.Rootless.omegaHaarCompletion_responseStep_square_fixed_iff",
+        "LocalStar.Rootless.omegaHaarCompletion_commutator_square_zero_iff",
+        "LocalStar.Rootless.r195Cut_cross_zero_iff_disjoint",
+        "LocalStar.Rootless.r195Cut_idempotent_iff_nodup"
+      ]
+    },
+    {
+      "id": "T36",
+      "name": "Globale Algebra und Kommutant",
+      "ziele": [
+        "LocalStar.Rootless.r185Algebra_no_global_complex",
+        "LocalStar.Rootless.r181SectorCommutant_iff",
+        "LocalStar.Rootless.r182Commutant_no_finiteRange_complex",
+        "LocalStar.Rootless.r181SectorCommutant_has_nonmember"
+      ]
+    },
+    {
+      "id": "T37",
+      "name": "Komplexe Teilträgersysteme, Parität und Überdeckung",
+      "ziele": [
+        "LocalStar.Rootless.omegaHaarLocalPlaneMap_intertwines",
+        "LocalStar.Rootless.r179Marked_clifford_form",
+        "LocalStar.Rootless.r165ShellPlane_clifford",
+        "LocalStar.Rootless.r188Complex_intertwine"
+      ]
+    },
+    {
+      "id": "T38",
+      "name": "Ternäre Spektralkorrektur",
+      "ziele": [
+        "LocalStar.Rootless.omegaHaarLocalPlaneMap_intertwines",
+        "LocalStar.Rootless.r165ShellPlane_clifford",
+        "LocalStar.ttS_PP_zero_iff_class",
+        "LocalStar.ttS_RR_zero_iff"
+      ]
+    },
+    {
+      "id": "T62",
+      "name": "Basis- und Koordinatenträger, finite Operatoren",
+      "ziele": [
+        "LocalStar.LinPre.decomposition_unique_all",
+        "LocalStar.respR_grounded_eig_iff",
+        "LocalStar.GlobalOp.center_scalar_unique",
+        "TreeR.rcauchy_iff_repDiag"
+      ]
+    }
+  ],
+  "komplex": "K-OPER",
+  "nebenfaeden_als_kontext": [
+    {
+      "id": "T35",
+      "rolle": "neben"
+    },
+    {
+      "id": "T43",
+      "rolle": "neben"
+    },
+    {
+      "id": "T52",
+      "rolle": "neben"
+    }
+  ],
+  "binderexport": "binders.tsv"
+}

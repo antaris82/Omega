@@ -1,0 +1,55 @@
+{
+  "hinweis": "REDAKTIONELLER KANDIDAT – KEINE ASTRA FREIGABE. Die Ziele sind Environment-bestätigt, aber noch nicht semantisch freigegeben.",
+  "ausgeschlossene_schichten": [
+    "Verification",
+    "Pending"
+  ],
+  "basisschichten": [
+    "Foundation"
+  ],
+  "kantenschwelle": 50,
+  "hauptfaeden": [
+    {
+      "id": "T57",
+      "name": "Statistische/Quanten-Rekonstruktion und Messung",
+      "ziele": [
+        "LocalStar.Rootless.omegaFiniteCrossEnergy_self_gauge_invariant",
+        "LocalStar.Rootless.omegaProcessStepEnergy_not_state_function",
+        "LocalStar.Rootless.r187BinaryTernary_union_duality_strict",
+        "LocalStar.Rootless.r186History_cone_incoming_coordinate"
+      ]
+    },
+    {
+      "id": "T58",
+      "name": "Physikalische Skalen, Signatur und Zeitkalibrierung",
+      "ziele": [
+        "LocalStar.Rootless.omegaTwoContextEnergy_not_unique_reversible_transition",
+        "LocalStar.Rootless.r161OmegaShell_clifford_square",
+        "LocalStar.Rootless.r161OmegaShell_clifford_polar",
+        "LocalStar.Rootless.omegaActiveHistory_not_response_energy_DtN_histJ_factor"
+      ]
+    },
+    {
+      "id": "T65",
+      "name": "Nichtlokale Kopplung und physikalische Vergleichstheorie",
+      "ziele": [
+        "LocalStar.Rootless.r188Complex_intertwine",
+        "LocalStar.Rootless.r187BinaryTernary_union_duality_strict",
+        "LocalStar.Rootless.r187CriticalShell_sum_lower",
+        "LocalStar.Rootless.r188ComplexSquare_rebase"
+      ]
+    }
+  ],
+  "komplex": "K-PHYS",
+  "nebenfaeden_als_kontext": [
+    {
+      "id": "T47",
+      "rolle": "neben"
+    },
+    {
+      "id": "T48",
+      "rolle": "neben"
+    }
+  ],
+  "binderexport": "binders.tsv"
+}

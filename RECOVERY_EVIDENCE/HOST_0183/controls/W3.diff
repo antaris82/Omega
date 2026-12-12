@@ -1,0 +1,11 @@
+--- /tmp/p3gj_ctl/P4.lean	2026-12-09 15:09:29.949267989 +0100
++++ /tmp/p3gj_ctl/W3.lean	2026-12-09 15:09:29.959242339 +0100
+@@ -75,7 +75,7 @@
+       omegaHaarCompletion_zero_add]
+ 
+ theorem ff_drp_record_packet_energy (p : N) (g : FFLateralSite) (n : TreeN) :
+-    E p (W p g n 𝟙) = 𝟙 + 𝟙 := by
++    E p (W p g n 𝟙) = 𝟙 := by
+   have hg := ff_buffer_arm_gram p g.node g.arity g.out
+   have hne : n ≠ s n := fun h => TreeN.lt_irrefl (s n) (h ▸ TreeN.lt_succ_self n)
+   have h1 : ∀ m, B p (ffLateralOut p g m) (ffLateralOut p g m) = 𝟙 := fun m => hg.1 m

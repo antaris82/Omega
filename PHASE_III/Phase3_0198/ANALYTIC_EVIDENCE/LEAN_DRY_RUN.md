@@ -1,0 +1,2 @@
+# Static review 3.0198
+Read actual p3cuCoreRead, p3cu_core_iterate_read, p3cy_adjacent_angle_mode, p3cy_adjacent_angle_unit, ff_spectral_cross_paired, ff_spectral_cross_mode, omegaHaarCompletion_pair_scale_left/right, ffGapAdjacent. No new induction, polyCheck certificate, dsimp or classical proof. Fibre proof uses explicit section, not choice. Check the scaled pairing association and definitional equality of depth [c] and TreeN.one in host. No Lean executable in local runtime.

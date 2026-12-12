@@ -1,0 +1,8 @@
+'LocalStar.Rootless.ff_genesis_project_cut_sum' depends on axioms: [propext, Quot.sound]
+'LocalStar.Rootless.ff_genesis_correction_dark' depends on axioms: [propext, Quot.sound]
+'LocalStar.Rootless.ff_genesis_correction_realizes_same_history' depends on axioms: [propext, Quot.sound]
+'LocalStar.Rootless.ff_genesis_shadow_bank_dark' depends on axioms: [propext, Quot.sound]
+'LocalStar.Rootless.ff_genesis_escape_bank_dark' depends on axioms: [propext, Quot.sound]
+'LocalStar.Rootless.ff_genesis_corrected_bank_dark' depends on axioms: [propext, Quot.sound]
+'LocalStar.Rootless.ff_genesis_corrected_escape_fully_silent' depends on axioms: [propext, Quot.sound]
+'LocalStar.Rootless.ff_genesis_corrected_full_initial_dark' depends on axioms: [propext, Quot.sound]

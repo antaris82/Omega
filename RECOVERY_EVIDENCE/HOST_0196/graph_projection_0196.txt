@@ -1,0 +1,7 @@
+Graph projection (N unique by name; T, V unique by (src,dst)).
+Inputs: PHASE_II/HAUPTFADEN_HILBERT_R79/CURRENT_KERNEL/graph.tsv
+        + CURRENT_KERNEL_OVERLAY/ACTUAL_KERNEL_DELTA.tsv
+        + RECOVERY_EVIDENCE/HOST_01*/{,run/}integration/graph_delta/graph.tsv (19 files)
+current (through HOST_0195 evidence):     N 36952  T 409621  V 882905  (equals ChatGPT's 3.0196 report)
+this run delta (Phase3_0195 integration): N 13     T 245     V 467     (0 name overlap)
+projected after this integration:         N 36965  T 409866  V 883372

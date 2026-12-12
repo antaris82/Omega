@@ -1,0 +1,19 @@
+{
+  "baseline": "incremental:ad7955ba5ceda533",
+  "last_full_release": "3.0004",
+  "changed": [
+    "Phase3_0192.GenesisFoilExteriorBudget"
+  ],
+  "affected": [
+    "Phase3_0192.GenesisFoilExteriorBudget"
+  ],
+  "optional_libraries": [],
+  "math_audit": [
+    "Phase3_0192.GenesisFoilExteriorBudget"
+  ],
+  "technical_audits": [],
+  "scope": "source delta plus reverse import closure; no fresh global premise/T/V export",
+  "baseline_sha256": "f0bc794976d4e8179d79715873eb94212d92807508109fc16e670f25fde726c1",
+  "premise_export_requested": true,
+  "graph_export_requested": true
+}

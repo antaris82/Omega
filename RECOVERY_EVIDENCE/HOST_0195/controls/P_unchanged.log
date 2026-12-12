@@ -1,0 +1,6 @@
+'LocalStar.Rootless.ff_foil_pair_quadratic_read' depends on axioms: [propext, Quot.sound]
+'LocalStar.Rootless.ff_foil_linear_read_quadratic' depends on axioms: [propext, Quot.sound]
+'LocalStar.Rootless.ff_foil_response_expr_calibrated_quadratic' depends on axioms: [propext, Quot.sound]
+'LocalStar.Rootless.ff_foil_projective_margin_no_go' depends on axioms: [propext, Quot.sound]
+'LocalStar.Rootless.ff_foil_cross_product_source_add' depends on axioms: [propext, Quot.sound]
+'LocalStar.Rootless.ff_foil_copy_pair_obstruction' depends on axioms: [propext, Quot.sound]

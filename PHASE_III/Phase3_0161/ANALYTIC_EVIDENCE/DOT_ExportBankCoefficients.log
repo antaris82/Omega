@@ -1,0 +1,1 @@
+build.log:'LocalStar.Rootless.ff_bank_converter_coefficients' depends on axioms: [propext, Quot.sound]

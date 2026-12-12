@@ -1,0 +1,3 @@
+{"T16":"^(Clifford|EvenClifford|QuaternionLie|TransverseQuaternion|ResponseFullLie|ResponsePLie|ResponseLie$|HistLieImage)",
+ "T17":"^ResponseLorentz",
+ "T18":"^Zorn"}

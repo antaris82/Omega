@@ -1,0 +1,8 @@
+import Phase3_0194.GenesisFoilOutgoingOrientation
+import Phase3_0158.SharedRecordBankShadow
+#print axioms LocalStar.Rootless.ff_foil_drain_orbit
+#print axioms LocalStar.Rootless.ff_foil_drain_opposite_orbits
+#print axioms LocalStar.Rootless.ff_foil_drain_senary_opposite
+#print axioms LocalStar.Rootless.ff_foil_fixed_state_no_entry
+#print axioms LocalStar.Rootless.ff_bank_converter_self_shadow
+#print axioms LocalStar.Rootless.ff_bank_converter_binary_dark

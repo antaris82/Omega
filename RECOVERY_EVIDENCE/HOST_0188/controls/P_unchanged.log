@@ -1,0 +1,3 @@
+'LocalStar.Rootless.p1_home' depends on axioms: [propext, Quot.sound]
+'LocalStar.Rootless.p2_reverse_blind' depends on axioms: [propext, Quot.sound]
+'LocalStar.Rootless.p3_budget' depends on axioms: [propext, Quot.sound]

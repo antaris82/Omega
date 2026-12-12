@@ -1,0 +1,23 @@
+{
+ "knoten": 25092,
+ "konstruktionen": 7359,
+ "fadenabdeckung": 0.672,
+ "unzugeordnet_nach_bibliothek": [
+  [
+   "LocalStar",
+   4702
+  ],
+  [
+   "Rootless_Global",
+   3446
+  ],
+  [
+   "Rootless_F2",
+   45
+  ],
+  [
+   "LocalGlobalBridge",
+   32
+  ]
+ ]
+}

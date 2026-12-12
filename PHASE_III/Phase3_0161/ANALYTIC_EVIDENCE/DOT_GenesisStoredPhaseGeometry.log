@@ -1,0 +1,4 @@
+'LocalStar.Rootless.ff_stored_front_fixed' depends on axioms: [propext, Quot.sound]
+'LocalStar.Rootless.ff_stored_cut_axes' depends on axioms: [propext, Quot.sound]
+'LocalStar.Rootless.ff_stored_deep_pair' depends on axioms: [propext, Quot.sound]
+'LocalStar.Rootless.ff_stored_deep_self' depends on axioms: [propext, Quot.sound]

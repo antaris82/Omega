@@ -1,0 +1,31 @@
+{
+  "schema": "cnna.r60.faden-frontier.v1",
+  "status": "MECHANISCH_ABGELEITET_NICHT_REDAKTIONELL_FREIGEGEBEN",
+  "source_sha256": {
+    "environment.tsv": "608c7bba88498a3bd7d5168171dea919c01e8bb5e3d8be6436651f558b64c466",
+    "graph.tsv": "2d7ac1ac591b8f27ebcfb3c4cecbfa849a33e2321bd2e148b277934fcb000c21",
+    "registry.json": "89b4579a9621dd289cea364a57c26a6eddf27cef79665483a748002ecdb68e1b"
+  },
+  "evidence": {
+    "modules": 1521,
+    "environment_constants": 33176,
+    "graph_nodes": 26231,
+    "type_edges": 260499,
+    "value_edges": 544507,
+    "project_induced_graph_is_dag": true,
+    "external_edge_references": 187023
+  },
+  "method": "A module-register member is an old thematic candidate. A frontier is a member with no STRICT transitive consumer among candidate members under V or T/V. Old memberships and inferred frontiers are NOT approved goals or theorem equivalences.",
+  "counts": {
+    "thread_count": 70,
+    "old_memberships": 1481,
+    "candidate_frontier_rows": 6760,
+    "focus_anchors_matched": 17
+  },
+  "outputs": {
+    "PROVISORISCHE_FRONTIER_70.tsv": "43696c450f8aa83d2c2a92f8143e07b7e1a5a19706ae8a6c10886e325f063d11",
+    "FADEN_STATUS_70.tsv": "3a7c5be627979a2a1974582c03ce6b1f656b2dae6cd1fdca72aca529e626d158",
+    "FADEN_KREUZUNGEN_DIREKT.tsv": "e61fb69e7cdd1105d74c2cc7a751b5f071cb09a914c3eb34ba9b9d5c3c2b00a6",
+    "ENERGIE_HAAR_ANCHORS.tsv": "30a73a5daaf768c7f6e4604eeaceb39a56282a3d5a4947e8c35cadf721111813"
+  }
+}

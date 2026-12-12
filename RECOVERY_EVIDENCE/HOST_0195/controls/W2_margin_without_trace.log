@@ -1,0 +1,8 @@
+/home/claude/p3gx/controls/W2_margin_without_trace.lean:14:30: error: Application type mismatch: The argument
+  hgap
+has type
+  d * t < r
+but is expected to have type
+  d * t * (l + m) < r * (l + m)
+in the application
+  TreeR.not_lt_of_le hh hgap

@@ -1,0 +1,53 @@
+COMPACTION VALIDATION
+Combined CLEAN_VERIFY: interrupted by execution time limit (120 s); not a full PASS.
+Reached stages:
+PASS research endpoints: 3397 mathematical anchors; 894 order targets; 817 Hilbert targets; 21 validation anchors retained in actual graph
+PASS order main thread: 3418 anchors; 911 endpoints; 11874 internal T/V dependencies; 9364 shared with H-HILBERT
+PrimitiveFront
+TranslatedPackets
+ConverterWord
+PacketPassage
+ChannelStep
+HoldingApply
+RecordApply
+GlobalOutput
+PASS latest host baseline 3.0144 2131 modules; 0 pending integration modules
+PASS current graph and latest exact append {'N': 32806, 'T': 353471, 'V': 749127} ; no historical chain replay
+PASS latest host status and current candidate census 27 isolated; 134 static candidates; no new kernel claim
+PASS checkpoint + exact graph append: 135 links; historic payloads manifest-bound (not opened in standard mode); {'N': 32806, 'T': 353471, 'V': 749127}
+
+VALIDATE_THREAD.log
+PASS H-CONTINUUM: 1792 source anchors; 1631 productive graph references; 33937 actual selected transitive relationships; 501 selected structural endpoints
+PASS isolated/candidate evidence, source hash bindings, index, exact finite model reproduction. No new Lean test.
+RC=0
+
+VALIDATE_UNIFIED_THREAD.log
+PASS unified thread: 70 existing threads, 32 source module anchors, 488 migrated code-only experiment files, acyclic upstream import graph, one-way package boundary. No Lean test.
+RC=0
+
+check_consolidation.log
+PASS run23 consolidation: 30 byte-verified modules, 19+13 scoped findings, >=1521 Lake modules (historical baseline), 236 historic minimum libraries (current count checked independently), R51 staged kernel hostconfirmed; R52 combined build hostconfirmed; R53 individually hostchecked; R54 combined hostconfirmed; R55 combined hostconfirmed (separate external log); R58 joint host release attested separately (this is only a static source check)
+RC=0
+
+compact_chain.log
+PASS 4 nonvacuous compact-chain mutation controls and unchanged positive control
+Command returned successfully.
+
+knowledge.log
+PASS deterministic knowledge projection: 70 threads; 85 reviewed theorem evidence records; 1481 historical membership records; NOT_READY
+PASS byte-for-byte rebuild (projection and report)
+Command returned successfully.
+
+prepare.log
+PASS staged census: 2 phases; core boundary: 2196 Lean source files
+PASS staged census: 2 phases; core boundary: 2196 Lean source files
+PREPARED /tmp/compact145-prepared: 3 real Lake modules, 2134 total. No kernel or production promotion claimed.
+Command returned successfully.
+
+verify_phase_ii.log
+INFO external Rev10 host export not rechecked; source manifest checks retained
+PASS comparison with Rev10 manifest. 1509 input files checked.
+RC=0
+
+Staged census and negative controls F/G: PASS (direct execution); sources and index restored.
+All removed paths recovered by SHA-256 from the cold archive.

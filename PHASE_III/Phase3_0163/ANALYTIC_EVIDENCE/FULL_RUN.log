@@ -1,0 +1,164 @@
+Exact ranks 30 30
+{
+  "source_consistency_cases": 392,
+  "profile_edge_checks": 7802,
+  "family_size": 38,
+  "unordered_pairs": 703,
+  "nonzero_pairs": 318,
+  "nonzero_pairs_with_multiple_cross_terms": 136,
+  "max_cross_terms": 3,
+  "exact_gram_rank": 30,
+  "exact_centered_rank": 30,
+  "zero_distance_pairs": 1,
+  "two_dimensional_variance_fraction": 0.33342964008851644,
+  "two_dimensional_distance_stress": 0.5184812726001695,
+  "maximum_HS_squared_exact": "1047/2048",
+  "minimum_positive_HS_squared_exact": "49143/134217728",
+  "finite_dirichlet_checks": [
+    {
+      "H": 3,
+      "a": "(2, (), (0,))",
+      "b": "(3, (), (0,))",
+      "finite_HS_squared": 0.1593600403124209,
+      "full_exact": "7/32",
+      "absolute_error": 0.0593899596875791
+    },
+    {
+      "H": 3,
+      "a": "(2, (), (1,))",
+      "b": "(3, (), (0, 0))",
+      "finite_HS_squared": 0.12581884605694105,
+      "full_exact": "135/512",
+      "absolute_error": 0.13785302894305895
+    },
+    {
+      "H": 3,
+      "a": "(2, (), (0,))",
+      "b": "(3, (), (0, 0))",
+      "finite_HS_squared": 0.023526077097505583,
+      "full_exact": "31/512",
+      "absolute_error": 0.03702079790249442
+    },
+    {
+      "H": 3,
+      "a": "(2, (0,), (0, 1))",
+      "b": "(3, (), (0,))",
+      "finite_HS_squared": 5.36419549651082e-31,
+      "full_exact": "0",
+      "absolute_error": 5.36419549651082e-31
+    },
+    {
+      "H": 3,
+      "a": "(2, (), (0, 0))",
+      "b": "(3, (0,), (0, 1))",
+      "finite_HS_squared": 0.24171705719324735,
+      "full_exact": "191/512",
+      "absolute_error": 0.13132981780675265
+    },
+    {
+      "H": 3,
+      "a": "(2, (), (0,))",
+      "b": "(3, (), (2,))",
+      "finite_HS_squared": 1.4421769312739447e-30,
+      "full_exact": "0",
+      "absolute_error": 1.4421769312739447e-30
+    },
+    {
+      "H": 4,
+      "a": "(2, (), (0,))",
+      "b": "(3, (), (0,))",
+      "finite_HS_squared": 0.1878524615150135,
+      "full_exact": "7/32",
+      "absolute_error": 0.030897538484986498
+    },
+    {
+      "H": 4,
+      "a": "(2, (), (1,))",
+      "b": "(3, (), (0, 0))",
+      "finite_HS_squared": 0.19215741440609171,
+      "full_exact": "135/512",
+      "absolute_error": 0.07151446059390829
+    },
+    {
+      "H": 4,
+      "a": "(2, (), (0,))",
+      "b": "(3, (), (0, 0))",
+      "finite_HS_squared": 0.03991083676268868,
+      "full_exact": "31/512",
+      "absolute_error": 0.02063603823731132
+    },
+    {
+      "H": 4,
+      "a": "(2, (0,), (0, 1))",
+      "b": "(3, (), (0,))",
+      "finite_HS_squared": 6.35407615023172e-30,
+      "full_exact": "0",
+      "absolute_error": 6.35407615023172e-30
+    },
+    {
+      "H": 4,
+      "a": "(2, (), (0, 0))",
+      "b": "(3, (0,), (0, 1))",
+      "finite_HS_squared": 0.30707892027409966,
+      "full_exact": "191/512",
+      "absolute_error": 0.06596795472590034
+    },
+    {
+      "H": 4,
+      "a": "(2, (), (0,))",
+      "b": "(3, (), (2,))",
+      "finite_HS_squared": 1.5583061618616548e-29,
+      "full_exact": "0",
+      "absolute_error": 1.5583061618616548e-29
+    },
+    {
+      "H": 5,
+      "a": "(2, (), (0,))",
+      "b": "(3, (), (0,))",
+      "finite_HS_squared": 0.20277366604066774,
+      "full_exact": "7/32",
+      "absolute_error": 0.015976333959332262
+    },
+    {
+      "H": 5,
+      "a": "(2, (), (1,))",
+      "b": "(3, (), (0, 0))",
+      "finite_HS_squared": 0.22668310013400345,
+      "full_exact": "135/512",
+      "absolute_error": 0.036988774865996554
+    },
+    {
+      "H": 5,
+      "a": "(2, (), (0,))",
+      "b": "(3, (), (0, 0))",
+      "finite_HS_squared": 0.04948745234231106,
+      "full_exact": "31/512",
+      "absolute_error": 0.011059422657688937
+    },
+    {
+      "H": 5,
+      "a": "(2, (0,), (0, 1))",
+      "b": "(3, (), (0,))",
+      "finite_HS_squared": 4.688988494642918e-28,
+      "full_exact": "0",
+      "absolute_error": 4.688988494642918e-28
+    },
+    {
+      "H": 5,
+      "a": "(2, (), (0, 0))",
+      "b": "(3, (0,), (0, 1))",
+      "finite_HS_squared": 0.3395310534088087,
+      "full_exact": "191/512",
+      "absolute_error": 0.03351582159119132
+    },
+    {
+      "H": 5,
+      "a": "(2, (), (0,))",
+      "b": "(3, (), (2,))",
+      "finite_HS_squared": 9.794186967737666e-28,
+      "full_exact": "0",
+      "absolute_error": 9.794186967737666e-28
+    }
+  ],
+  "status": "Analytic full-tail reconstruction; exact rational scalar calculations; finite Dirichlet projection check floating-point after exact harmonic elimination. No Lean execution."
+}

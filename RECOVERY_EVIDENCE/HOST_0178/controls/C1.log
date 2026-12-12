@@ -1,0 +1,8 @@
+'LocalStar.Rootless.c1_probe' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalStar.Rootless.ff_cell_nested_complement_idem' depends on axioms: [propext, Quot.sound]
+'LocalStar.Rootless.ff_cell_complement_word' depends on axioms: [propext, Quot.sound]
+'LocalStar.Rootless.ff_cell_cross_intertwine' depends on axioms: [propext, Quot.sound]
+'LocalStar.Rootless.ff_cell_dark_two_cycle' depends on axioms: [propext, Quot.sound]
+'LocalStar.Rootless.ff_cell_dark_full_orbit' depends on axioms: [propext, Quot.sound]
+'LocalStar.Rootless.ff_cell_dark_projected_orbit' depends on axioms: [propext, Quot.sound]
+'LocalStar.Rootless.ff_cell_dark_no_fresh_emission' depends on axioms: [propext, Quot.sound]

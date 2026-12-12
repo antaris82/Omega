@@ -1,0 +1,3 @@
+PASS threshold and all-anchor fixed-stage darkness (finite address model)
+PASS noncommuting rank-two projection example (rational matrix)
+PASS reversed nesting versus disjointness (finite cut model)

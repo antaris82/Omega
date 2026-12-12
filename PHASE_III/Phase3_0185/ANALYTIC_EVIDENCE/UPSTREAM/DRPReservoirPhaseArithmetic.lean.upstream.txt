@@ -1,0 +1,26 @@
+import Init
+
+namespace DRPReservoirPhaseArithmetic
+
+def outputTimes32 (a t : Int) : Int := -24*a+7*t
+def memoryTimes4 (a t : Int) : Int := -8*a-3*t
+def reserveTimes64 (t : Int) : Int := 7*t*t
+
+theorem twoOutputs :
+    outputTimes32 7 24 = 0 ∧ outputTimes32 7 (-24) = -336 := by decide
+
+theorem twoResidualMemories :
+    memoryTimes4 7 24 = -128 ∧ memoryTimes4 7 (-24) = 16 := by decide
+
+theorem reserveLedger :
+    reserveTimes64 24 = 64*63 ∧ reserveTimes64 (-32) = 64*112 ∧
+        reserveTimes64 4 = 16*7 ∧ reserveTimes64 24 - reserveTimes64 4 = 16*245 := by decide
+
+theorem phasePreparationEnergyDifference :
+    reserveTimes64 (24-(-24)) = 64*252 := by decide
+
+#print axioms twoOutputs
+#print axioms twoResidualMemories
+#print axioms reserveLedger
+#print axioms phasePreparationEnergyDifference
+end DRPReservoirPhaseArithmetic

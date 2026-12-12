@@ -1,0 +1,6 @@
+'LocalStar.Rootless.ff_affine_response_probe_expand' depends on axioms: [propext, Quot.sound]
+'LocalStar.Rootless.ff_affine_response_antipodes' depends on axioms: [propext, Quot.sound]
+'LocalStar.Rootless.ff_affine_response_four_gain_zero' depends on axioms: [propext, Quot.sound]
+'LocalStar.Rootless.ff_affine_response_product_gain_zero' depends on axioms: [propext, Quot.sound]
+'LocalStar.Rootless.ff_affine_native_bank_head' depends on axioms: [propext, Quot.sound]
+'LocalStar.Rootless.ff_affine_native_bank_head_no_go' depends on axioms: [propext, Quot.sound]

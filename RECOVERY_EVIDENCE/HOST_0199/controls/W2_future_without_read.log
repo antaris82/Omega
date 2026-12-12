@@ -1,0 +1,12 @@
+/home/claude/p3hc/controls/W2_future_without_read.lean:10:67: error: Tactic `assumption` failed
+
+X Y Z : Type
+read : X → Y
+step : X → X
+encode : X → Z
+top : Z → Z
+observe : Z → Y
+hstep : ∀ (x : X), encode (step x) = top (encode x)
+x y : X
+h : encode x = encode y
+⊢ ∀ (x : X), read x = observe (encode x)

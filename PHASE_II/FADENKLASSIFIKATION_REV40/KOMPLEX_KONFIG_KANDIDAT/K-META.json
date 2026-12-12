@@ -1,0 +1,36 @@
+{
+  "hinweis": "REDAKTIONELLER KANDIDAT – KEINE ASTRA FREIGABE. Die Ziele sind Environment-bestätigt, aber noch nicht semantisch freigegeben.",
+  "ausgeschlossene_schichten": [
+    "Verification",
+    "Pending"
+  ],
+  "basisschichten": [
+    "Foundation"
+  ],
+  "kantenschwelle": 50,
+  "hauptfaeden": [
+    {
+      "id": "T59",
+      "name": "Quellenabdeckung, historische Alternativen und Audit",
+      "ziele": [
+        "LocalStar.Rootless.omegaWordAncestors_mem_iff",
+        "LocalStar.Rootless.omegaSpineCone_iff_base_le",
+        "LocalStar.Rootless.omegaSideCone_iff",
+        "LocalStar.Rootless.omegaPrimitiveCutPotential_global_minimal"
+      ]
+    },
+    {
+      "id": "T70",
+      "name": "Gleichnamige Parallelbegriffe und Kanonizität",
+      "ziele": [
+        "LocalStar.SComplex.constB_equiv_iff",
+        "LocalStar.sigmaR_exchange_ne_iff",
+        "LocalStar.response_iff_endpoint",
+        "LocalStar.sigmaR_refine_ne_iff"
+      ]
+    }
+  ],
+  "komplex": "K-META",
+  "nebenfaeden_als_kontext": [],
+  "binderexport": "binders.tsv"
+}

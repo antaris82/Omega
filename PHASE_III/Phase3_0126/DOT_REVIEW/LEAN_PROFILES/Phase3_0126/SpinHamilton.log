@@ -1,0 +1,7 @@
+'LocalStar.Rootless.p3ebHamiltonLift' depends on axioms: [Quot.sound]
+'LocalStar.Rootless.p3eb_hamilton_lift_mul' depends on axioms: [propext, Quot.sound]
+'LocalStar.Rootless.p3ebHamiltonConj' depends on axioms: [Quot.sound]
+'LocalStar.Rootless.p3eb_hamilton_conj_A' depends on axioms: [propext, Quot.sound]
+'LocalStar.Rootless.p3eb_hamilton_conj_B' depends on axioms: [propext, Quot.sound]
+'LocalStar.Rootless.p3eb_response_hamilton_A' depends on axioms: [propext, Quot.sound]
+'LocalStar.Rootless.p3eb_response_hamilton_B' depends on axioms: [propext, Quot.sound]

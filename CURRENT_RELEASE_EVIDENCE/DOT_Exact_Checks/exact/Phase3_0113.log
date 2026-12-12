@@ -1,0 +1,2 @@
+Trace match only (not operator synthesis): 2 [(1, 10)]
+PASS 3048 {'fixed axis polynomial': 1, 'axis norm polynomial': 1, 'trace polynomial': 1, 'prefix axis x': 17, 'prefix axis y': 17, 'positive orientation polynomial': 1, 'axis nonzero': 24, 'trace range': 24, 'uniform rational envelope': 24, 'prefix axis tilt domination': 408, 'all-vector prefix sample': 2040, 'target denominator': 63, 'primitive denominator': 182, 'power denominator': 182, 'bounded trace comparison': 63}

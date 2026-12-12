@@ -1,0 +1,8 @@
+import Phase3_0195.GenesisFoilProjectiveBoundary
+import Phase3_0195.GenesisFoilProductBoundary
+#print axioms LocalStar.Rootless.ff_foil_pair_quadratic_read
+#print axioms LocalStar.Rootless.ff_foil_linear_read_quadratic
+#print axioms LocalStar.Rootless.ff_foil_response_expr_calibrated_quadratic
+#print axioms LocalStar.Rootless.ff_foil_projective_margin_no_go
+#print axioms LocalStar.Rootless.ff_foil_cross_product_source_add
+#print axioms LocalStar.Rootless.ff_foil_copy_pair_obstruction

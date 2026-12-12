@@ -1,0 +1,16 @@
+r249_range: 80 PASS
+projector_idempotence: 2000 PASS
+projector_selfadjoint: 2000 PASS
+compression_eigen: 2000 PASS
+normalized_weight: 9600 PASS
+branch_error: 9600 PASS
+normalized_dynamics: 9600 PASS
+monotonicity: 9600 PASS
+nonuniform_diagonal: 560 PASS
+pure_second: 560 PASS
+autonomous_reserve: 1573 PASS
+autonomous_energy: 1573 PASS
+autonomous_normalization: 1560 PASS
+finite_label_chain: 139 PASS
+rational_time_root_bracket: 1920 PASS
+TOTAL: 52365 PASS; exact rational coordinate checks only

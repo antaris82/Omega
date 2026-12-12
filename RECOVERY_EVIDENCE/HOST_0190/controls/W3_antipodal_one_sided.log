@@ -1,0 +1,9 @@
+/home/claude/p3gs/controls/W3_antipodal_one_sided.lean:18:41: error: Application type mismatch: The last
+  hp
+argument has type
+  r + v = 𝟘
+but is expected to have type
+  r + -v = 𝟘
+in the application
+  ff_foil_affine_antipodal_dark r v hp hp
+'LocalStar.Rootless.w3_one_sided' depends on axioms: [propext, sorryAx, Quot.sound]

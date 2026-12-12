@@ -1,0 +1,3 @@
+'LocalStar.Rootless.p3ed_visible_one_probe' depends on axioms: [propext, Quot.sound]
+'LocalStar.Rootless.p3ed_actual_action_kernel' depends on axioms: [propext, Quot.sound]
+'LocalStar.Rootless.p3ed_left_distinguishes_center' depends on axioms: [propext, Quot.sound]

@@ -1,0 +1,38 @@
+{
+  "quelle_registry_rev": 38,
+  "disziplinen": 16,
+  "komplexe": 25,
+  "registerfaeden": 70,
+  "unterfaeden_provisorisch": 60,
+  "unterfaeden_ohne_modulnamen_anker": 0,
+  "module": 1472,
+  "module_mit_alter_Registermitgliedschaft": 860,
+  "verifikationsmodule_ohne_Thread": 136,
+  "mathematische_module_ausserhalb_alter_registry": 476,
+  "zuordnungsauswertung": {
+    "proposals": 459,
+    "quellgepruefte_17": 17
+  },
+  "nicht_kanonische_praemissenkoepfe": 47,
+  "ungeklaerte_praemissenkoepfe": 26,
+  "futureresearch_praemissenakten": 73,
+  "relationsarten": {
+    "teil_von": 60,
+    "kreuzt": 353,
+    "benutzt": 1083,
+    "analog_kandidat": 38
+  },
+  "environment_graph": {
+    "knoten": 25909,
+    "typenkanten": 257394,
+    "rumpfkanten": 539623
+  },
+  "vorlaeufig": "Astra NOT_READY bis redaktioneller Prüfung der Module/Zielsätze und Hauptfaden-Praemissen",
+  "quellen_sha256": {
+    "rev39_registry": "77545a3907f005ca159771771779361210f6e15f7a9f34628fa85a9abbb8cfed",
+    "lean_graph": "e52706073a893fe0717393c3c1b2319b58fbf3c7b218b54cc166d39d7ad78f6e",
+    "binder_export": "8afc6ce7d32b001567a33ee28316733e23f38e5e9d0fce3fb5d5119d1a648ea3",
+    "taxonomy_seed": "48f06c9f0422aa88330a398026dd76696b91d00cf1e3c55d9161b8d218d57a88",
+    "cluster_r3": "8c9d9f495d8158a7b0ddbc626dfa116ea94103f45f29d9d5b13c5a07b6640601"
+  }
+}

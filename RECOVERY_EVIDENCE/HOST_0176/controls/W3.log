@@ -1,0 +1,14 @@
+/tmp/p3gb_mut/W3.lean:113:69: error: unsolved goals
+p : N
+g : FFLateralSite
+n : TreeN
+x : H p
+⊢ En p (P p (C g) (cnnaMemory_iter p (U p g false) n x)) + B p (ffLateralIn p g n) x * B p (ffLateralIn p g n) x =
+    En p (P p (C g) (cnnaMemory_iter p (U p g false) n x)) + B p (ffLateralIn p g (s n)) x * B p (ffLateralIn p g n) x
+'LocalStar.Rootless.ff_stationarity_flat_fixed' depends on axioms: [propext, Quot.sound]
+'LocalStar.Rootless.ff_stationarity_flat_defect_effect' depends on axioms: [propext, Quot.sound]
+'LocalStar.Rootless.ff_stationarity_flat_effect_balance' depends on axioms: [propext, Quot.sound]
+'LocalStar.Rootless.ff_stationarity_cross_age' depends on axioms: [propext, Quot.sound]
+'LocalStar.Rootless.ff_stationarity_no_sharp_cut' depends on axioms: [propext, Quot.sound]
+'LocalStar.Rootless.ff_stationarity_inlet_pullback' depends on axioms: [propext, Quot.sound]
+'LocalStar.Rootless.ff_stationarity_capture_step' depends on axioms: [propext, sorryAx, Quot.sound]

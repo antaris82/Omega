@@ -1,0 +1,35 @@
+{
+  "integration_phases": [
+    "Phase3_0175",
+    "Phase3_0176",
+    "Phase3_0177",
+    "Phase3_0178",
+    "Phase3_0179",
+    "Phase3_0180",
+    "Phase3_0181",
+    "Phase3_0182",
+    "Phase3_0183",
+    "Phase3_0184",
+    "Phase3_0185",
+    "Phase3_0186",
+    "Phase3_0187",
+    "Phase3_0188",
+    "Phase3_0189",
+    "Phase3_0190",
+    "Phase3_0191",
+    "Phase3_0192",
+    "Phase3_0193",
+    "Phase3_0194",
+    "Phase3_0195",
+    "Phase3_0196",
+    "Phase3_0197",
+    "Phase3_0198"
+  ],
+  "new_detached_phases": [
+    "Phase3_0199"
+  ],
+  "integration_named_targets": 1163,
+  "new_detached_named_targets": 21,
+  "baseline": "RECOVERY_EVIDENCE/HOST_0175/integration/HOST_BASELINE.json",
+  "status": "Historical staged delta census (schema retained): all 21 Phase3_0199 goals HOST_INTEGRATED in HOST_0199R; no continuum integration backlog. Current baseline RECOVERY_EVIDENCE/HOST_0199R/run/integration/HOST_BASELINE.json."
+}

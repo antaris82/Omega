@@ -1,0 +1,16 @@
+{
+  "host_manifest_anchor": "b9330ee5e9c9e6e1bf945fa016e3937fdf4b71ce561acd8ab2701f6af74ae2bd",
+  "native": {
+    "GenesisOutletBlock.lean": "d9acb920bb932aefc02ddee85294bf581d78fcdd10b0763a5daebacc81134a95",
+    "GenesisOutletReturnFree.lean": "1e318ca7dde4aefa6ffcb02703f684c39e0a7a269ba47760a097e2703ac3bc4b",
+    "GenesisPhaseRouting.lean": "3231e19ab28a5f7cabe5679e645247b69aae660536067b0cff3a49e9828ce9c2",
+    "GenesisOutletInformationRank.lean": "7977e56afe13e8949ad2bbcba2a62b7289054b071e4ce6d0b654ffaa21b81458"
+  },
+  "changes": {
+    "GenesisOutletBlock.lean": "Host patch 3.0177",
+    "GenesisOutletReturnFree.lean": "Byte-identical Dot source; upstream isolated audit against patched 0175",
+    "GenesisPhaseRouting.lean": "Host patch 3.0177",
+    "GenesisOutletInformationRank.lean": "Host patch 3.0177"
+  },
+  "status": "No new local kernel check"
+}

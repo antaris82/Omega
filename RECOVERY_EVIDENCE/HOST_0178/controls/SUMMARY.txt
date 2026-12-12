@@ -1,0 +1,6 @@
+W1 ff_cell_dark_two_cycle U(Ux)=x -> Ux=x: rejected (change failed).
+W2 ff_cell_complement_word factor 2 dropped: rejected (rewrite failed; non-semantic rejection).
+W3 ff_cell_cross_intertwine right side Q(U(Q(Ux))) -> Q(U(P(U(Px)))): rejected (rewrite failed; non-semantic rejection).
+C1 Classical.em probe appended to GenesisCellObservability: compiles, Classical.choice reported -> audit fails.
+P2 unchanged GenesisCellObservability: clean, 7 x [propext, Quot.sound].
+Compiled against the fresh integration with the delta oleans on LEAN_PATH. Rejection of a mutant is not a refutation.

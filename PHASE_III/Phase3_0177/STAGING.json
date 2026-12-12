@@ -1,0 +1,13 @@
+{
+  "integration_phases": [
+    "Phase3_0175",
+    "Phase3_0176"
+  ],
+  "new_detached_phases": [
+    "Phase3_0177"
+  ],
+  "integration_named_targets": 67,
+  "new_detached_named_targets": 39,
+  "baseline": "RECOVERY_EVIDENCE/HOST_0175/integration/HOST_BASELINE.json",
+  "status": "Frozen release 0174; host integrated 0175 and isolated 0176; staged registration of both; 0177 detached; no canonical promotion."
+}

@@ -1,0 +1,15 @@
+# Phase 3.0129 — spine cofinality and two-sided exhaustion
+
+The host-confirmed 3.0127 module is now in the release inventory. All 2083 module hashes and Lake settings agree with the 3.0128 host baseline. The six 3.0128 declarations are isolated host-checked, not yet integrated. The three host-test declarations are adopted as new source candidates, with the original host test preserved verbatim as evidence; their proof bodies and statements are unchanged. The comparison bridge still requires a separate rebuild.
+
+## Derived mathematical route
+
+The existing OmegaHaarAnchorLE definition already includes the arity order. At a fixed root, reflexive selected reach establishes the anchor order immediately. G556HaarCompletionProjectionGeometry and G707HaarDirectedResponseConvergence give the nested projector and decreasing residual energy laws. No new carrier or scalar axiom is needed.
+
+The existing proof of omegaHaarAnchorLE_common (G537) explicitly constructs a spine root. The new stronger existential statement p3eg_spine_common exposes that witness without modifying the previously checked declaration. A finite list of edge source bases has an upper bound by induction using TreeZ.le_total. Its successor is strictly above every base. The already checked p3ef_spine_past_energy_bound and p3bc_finite_density imply that the inner remainder is arbitrarily small uniformly in arity beyond the upper base bound. The existing r185Directed_response_energy provides an anchor with small outer remainder at every larger anchor. The common spine anchor simultaneously dominates that anchor and the inner spine anchor with an arbitrary minimum arity. Retain the common arity at both endpoints: the reach proof in the anchor order already has the larger arity. Combining p3ed_window_error with TreeR.add_le_add bounds the error energy by eps(k)+eps(k).
+
+This is state-dependent existential approximation for every precision and minimum arity; it is not a constructed global diagonal sequence, an operator-norm approximation, or a selection of physical dynamics. Arity monotonicity alone does not guarantee cofinality. The fixed-arity dark unit remains a counterexample to global exhaustion, but does not obstruct strong convergence when the omitted edge changes with the resolution. A further objective is an explicit, state-independent schedule cofinal in the existing anchor order, with the inner endpoint tending to positive infinity and the outer endpoint to negative infinity. Monotonicity of the resulting windows as arity changes must be established separately, not inferred from monotonicity of either endpoint alone.
+
+## Lean status
+
+Six new public cofinality/approximation targets and three adopted host-test targets are staged. No Lean executable is available in this environment. No new elaboration or axiom audit is claimed. Historical host evidence and actual T/V exports are retained without invented edges. The three restored UTF-8 paths now record their exact 3.0126 archive spellings as well as the intermediate escaped names.

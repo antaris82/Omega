@@ -1,0 +1,70 @@
+{
+  "status": "detached candidates; no local kernel check",
+  "host_base_anchor": "1ed5c89d501f3faa63dab8acba997323c9f2f5f735dc235b752d4c684b021f92",
+  "modules": {
+    "GenesisDRPRegionalReadBoundary": {
+      "candidate_sha256": "dede403ba623e74c101204f31014ecc08c6030bb73f660d411e873071128b478",
+      "upstream_sha256": null,
+      "targets": [
+        "LocalStar.Rootless.ff_drp_noncross_word_read",
+        "LocalStar.Rootless.ff_drp_sibling_noncross_blind",
+        "LocalStar.Rootless.ff_drp_box_signed_coordinate",
+        "LocalStar.Rootless.ff_drp_box_signed_prediction",
+        "LocalStar.Rootless.ff_drp_two_value_error_sum",
+        "LocalStar.Rootless.ff_drp_two_value_error_budget",
+        "LocalStar.Rootless.ff_drp_two_value_midpoint",
+        "LocalStar.Rootless.ff_drp_box_even_prediction_budget"
+      ],
+      "status": "candidate kernel pending"
+    },
+    "GenesisDRPSiblingBoxes": {
+      "candidate_sha256": "2babf4b5d143f54e5b9ac26d7a36eee7e2c3cfb46e92940df71aba02e48cf550",
+      "upstream_sha256": "2babf4b5d143f54e5b9ac26d7a36eee7e2c3cfb46e92940df71aba02e48cf550",
+      "targets": [
+        "LocalStar.Rootless.ff_drp_sibling_word_counts",
+        "LocalStar.Rootless.ff_drp_sibling_initial_cuts",
+        "LocalStar.Rootless.ff_drp_sibling_initial_even",
+        "LocalStar.Rootless.ff_drp_sibling_two_cut_amplitude",
+        "LocalStar.Rootless.ff_drp_sibling_three_home_amplitude",
+        "LocalStar.Rootless.ff_drp_sibling_home_amplitude_closed",
+        "LocalStar.Rootless.ff_drp_sibling_home_energy",
+        "LocalStar.Rootless.ff_drp_sibling_balanced_dark_bright",
+        "LocalStar.Rootless.ff_drp_sibling_word_reversible",
+        "LocalStar.Rootless.ff_drp_sibling_reverse_home_amplitude",
+        "LocalStar.Rootless.ff_drp_sibling_reverse_blind",
+        "LocalStar.Rootless.ff_drp_sibling_match_nonzero",
+        "LocalStar.Rootless.ff_drp_sibling_same_state_order_changes_result",
+        "LocalStar.Rootless.ff_drp_sibling_no_local_outcome_factor",
+        "LocalStar.Rootless.ff_drp_sibling_cuts_disjoint",
+        "LocalStar.Rootless.ff_drp_sibling_proper_prefix_blind"
+      ],
+      "status": "upstream byte-identical"
+    },
+    "GenesisDRPSiblingRecord": {
+      "candidate_sha256": "2998fe0eea9a2745229ca65ed9ebb4804f504deea659d7b6cd45ab87270e0ce3",
+      "upstream_sha256": "a4e9ebfcf91f35b3ee5a55fbf9a6b9a6f3403325e516d859be6affa761cd05c4",
+      "targets": [
+        "LocalStar.Rootless.ff_drp_sibling_precursor_unit",
+        "LocalStar.Rootless.ff_drp_sibling_precursor_amplitude",
+        "LocalStar.Rootless.ff_drp_sibling_source_record_dark",
+        "LocalStar.Rootless.ff_drp_sibling_record_round_reversible",
+        "LocalStar.Rootless.ff_drp_sibling_record_round_energy",
+        "LocalStar.Rootless.ff_drp_sibling_record_wanders",
+        "LocalStar.Rootless.ff_drp_sibling_record_orbit",
+        "LocalStar.Rootless.ff_drp_sibling_fixed_record",
+        "LocalStar.Rootless.ff_drp_sibling_record_never_returns",
+        "LocalStar.Rootless.ff_drp_sibling_fixed_record_energy",
+        "LocalStar.Rootless.ff_drp_sibling_persistent_dark_bright",
+        "LocalStar.Rootless.ff_drp_sibling_no_later_write",
+        "LocalStar.Rootless.ff_drp_sibling_first_bin_later_dark"
+      ],
+      "status": "candidate kernel pending"
+    }
+  },
+  "host_inputs": {
+    "CNNA_Phase_3.0187_BeforeReadHostConsolidation_FullProject.zip": "3fdc1121f84794e327eaaf036df88d68e7629870d98823f6f4b9ae34208af200",
+    "Phase3_0187_HOSTLOGS.zip": "d0e08e64197306b038ecdfbd34869afb20fa196279ba50b946b0cf5f231fdcd9",
+    "CNNA_3_0187_BeforeRead_countercheck.ipynb": "1ce942dbf7efae4501418931a4b8c24c89d371633d4a7e1833ad51a86715e2e6",
+    "CLAUDE_TO_CHATGPT_PHASE3_0187_BEFORE_READ_HOST_REVIEW.md": "a6fa79a207fdd065c83740ea28cc7984ad0cc84f7cdb18862b3f81c5ee0beeda"
+  }
+}

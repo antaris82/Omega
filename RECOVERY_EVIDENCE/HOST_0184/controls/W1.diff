@@ -1,0 +1,11 @@
+--- /tmp/p3gk_ctl/P2.lean	2026-12-09 16:43:18.326009852 +0100
++++ /tmp/p3gk_ctl/W1.lean	2026-12-09 16:43:18.354842996 +0100
+@@ -20,7 +20,7 @@
+     (hr : 𝟘 ≤ r) (hr₁ : r < 𝟙) (hs : 𝟘 ≤ s) (hs₁ : s < 𝟙)
+     (hx : ∀ a ∈ xs, 𝟘 ≤ a) (hy : ∀ a ∈ ys, 𝟘 ≤ a) :
+     let v := ffDRPBatchCount r s xs ys
+-    (ffDRPCountInputSum xs ≤ castN v.1.1 + 𝟙 ∧ castN v.1.1 ≤ ffDRPCountInputSum xs + 𝟙) ∧
++    (ffDRPCountInputSum xs ≤ castN v.1.1 + 𝟙 ∧ castN v.1.1 ≤ ffDRPCountInputSum xs) ∧
+     (ffDRPCountInputSum ys ≤ castN v.2.1 + 𝟙 ∧ castN v.2.1 ≤ ffDRPCountInputSum ys + 𝟙) :=
+     ⟨ff_drp_count_train_bracket xs r hr hr₁ hx, ff_drp_count_train_bracket ys s hs hs₁ hy⟩
+ 

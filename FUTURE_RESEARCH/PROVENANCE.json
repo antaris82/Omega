@@ -1,0 +1,10 @@
+{
+  "archive_base_name": "CNNA_R188_PHASE_II_REV36_KANDIDAT_VOLLPROJEKT.zip",
+  "archive_base_sha256": "148909b66548869d98e45e87f7fffc46e6efbb16a5134823b28a22efca670bbe",
+  "host_log_archive_sha256": "321a50e33a6c2a7c5585eea49a6985b9e21cbc55306532c5e61abb34a2039e58",
+  "host_audit": "PHASE II REV36 FAIL-CLOSED PASS: 3 modules, 70 constants",
+  "host_main_new_theorems": 14,
+  "host_build_jobs": 1585,
+  "provenance_note": "User-provided host logs externally confirm the unmodified Rev36 input ZIP; documentation-only extension not host-built.",
+  "math_source_changes": 0
+}

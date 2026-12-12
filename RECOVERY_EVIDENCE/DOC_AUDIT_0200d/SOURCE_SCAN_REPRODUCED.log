@@ -1,0 +1,12 @@
+registered native Lean files: 2463
+noncomputable        total     0  by area {}
+partial def          total     0  by area {}
+unsafe               total     6  by area {'Verification/Audit': 6}
+implemented_by       total     4  by area {'Verification/Audit': 4}
+axiom declaration    total     0  by area {}
+sorry                total     0  by area {}
+native_decide        total     0  by area {}
+import Mathlib       total     0  by area {}
+Classical. (code)    total     0  by area {}
+Nat/Int/Rat/Fin      total    36  by area {'Verification/Audit': 36}
+opaque               total     0  by area {}

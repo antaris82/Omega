@@ -1,0 +1,31 @@
+{
+  "hinweis": "REDAKTIONELLER KANDIDAT – KEINE ASTRA FREIGABE. Die Ziele sind Environment-bestätigt, aber noch nicht semantisch freigegeben.",
+  "ausgeschlossene_schichten": [
+    "Verification",
+    "Pending"
+  ],
+  "basisschichten": [
+    "Foundation"
+  ],
+  "kantenschwelle": 50,
+  "hauptfaeden": [
+    {
+      "id": "T01",
+      "name": "Typentheorie und logische Basis",
+      "ziele": [
+        "LocalStar.Rootless.r31BMC_iff_lpo_of_uniqueBinary",
+        "LocalStar.Rootless.r31ModulusSelection_of_lpo_uniqueBinary",
+        "LocalStar.Rootless.r31ComparisonChoice_of_lpo_uniqueBinary",
+        "LocalStar.Rootless.r31EnergySupData_of_lpo_uniqueBinary"
+      ]
+    }
+  ],
+  "komplex": "K-LOG",
+  "nebenfaeden_als_kontext": [
+    {
+      "id": "T06",
+      "rolle": "neben"
+    }
+  ],
+  "binderexport": "binders.tsv"
+}

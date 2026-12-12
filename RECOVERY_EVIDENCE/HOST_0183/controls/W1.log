@@ -1,0 +1,27 @@
+/tmp/p3gj_ctl/W1.lean:53:44: error: Application type mismatch: The argument
+  ha
+has type
+  a.fst + a.snd ≤ 𝟙 + 𝟙
+but is expected to have type
+  a.fst + a.snd ≤ 𝟙
+in the application
+  add_lt_add_of_lt_of_le hr ha
+/tmp/p3gj_ctl/W1.lean:85:61: error: Application type mismatch: The argument
+  h₃
+has type
+  a.fst + a.snd ≤ 𝟙
+but is expected to have type
+  a.fst + a.snd ≤ 𝟙 + 𝟙
+in the application
+  ff_drp_serial_step_bound r a hr₁ hr₂ hr h₁ h₂ h₃
+'LocalStar.Rootless.ffDRPSerialStep' depends on axioms: [Quot.sound]
+'LocalStar.Rootless.ffDRPSerialLabel' depends on axioms: [propext, Quot.sound]
+'LocalStar.Rootless.ff_drp_serial_step_balance' depends on axioms: [propext, Quot.sound]
+'LocalStar.Rootless.ff_drp_serial_step_bound' depends on axioms: [propext, sorryAx, Quot.sound]
+'LocalStar.Rootless.ffDRPSerialRun' depends on axioms: [Quot.sound]
+'LocalStar.Rootless.ff_drp_serial_run_bound' depends on axioms: [propext, sorryAx, Quot.sound]
+'LocalStar.Rootless.ffDRPSerialEventSum' depends on axioms: [propext, Quot.sound]
+'LocalStar.Rootless.ffDRPSerialInputSum' depends on axioms: [Quot.sound]
+'LocalStar.Rootless.ff_drp_serial_run_balance' depends on axioms: [propext, Quot.sound]
+'LocalStar.Rootless.ffDRPSerialCount' depends on axioms: [propext]
+'LocalStar.Rootless.ff_drp_serial_count_cast' depends on axioms: [propext, Quot.sound]

@@ -1,0 +1,34 @@
+{
+  "baseline": "incremental:5f42bf6cf6ee3cc1",
+  "last_full_release": "3.0004",
+  "changed": [
+    "Phase3_0183.GenesisDRPCountBridge",
+    "Phase3_0183.GenesisDRPRecordBridge",
+    "Phase3_0183.GenesisDRPSerialCounter",
+    "Phase3_0183.GenesisDRPStationaryPort",
+    "Phase3_0183.GenesisDRPTwoChannel",
+    "Phase3_0183.GenesisRationalQuotientStability"
+  ],
+  "affected": [
+    "Phase3_0183.GenesisDRPCountBridge",
+    "Phase3_0183.GenesisDRPRecordBridge",
+    "Phase3_0183.GenesisDRPSerialCounter",
+    "Phase3_0183.GenesisDRPStationaryPort",
+    "Phase3_0183.GenesisDRPTwoChannel",
+    "Phase3_0183.GenesisRationalQuotientStability"
+  ],
+  "optional_libraries": [],
+  "math_audit": [
+    "Phase3_0183.GenesisDRPCountBridge",
+    "Phase3_0183.GenesisDRPRecordBridge",
+    "Phase3_0183.GenesisDRPSerialCounter",
+    "Phase3_0183.GenesisDRPStationaryPort",
+    "Phase3_0183.GenesisDRPTwoChannel",
+    "Phase3_0183.GenesisRationalQuotientStability"
+  ],
+  "technical_audits": [],
+  "scope": "source delta plus reverse import closure; no fresh global premise/T/V export",
+  "baseline_sha256": "90ca0516722e3afc9463369986cc399c4a990c86687cb41a3c4817fa14aa01ef",
+  "premise_export_requested": true,
+  "graph_export_requested": true
+}

@@ -1,0 +1,16 @@
+Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)
+442ef22c77d2fa897c6cf649e619d2bc4c6def9a098052888af4812846e33c5f  GenesisDRPDarkReserve.lean
+7bfa448c58ea2c0140b99d17573a2fe82329978ef973cbd8a071b5887d9c1ad4  GenesisDRPLoadOptimality.lean
+df52240352e26175ff23902cd195cefff90646a29c3a6dbcf3ce83f49d612595  CNNA_Phase_3.0177_OutletGeometry_FullProject.zip
+'LocalStar.Rootless.ff_drp_dark_backward_step' depends on axioms: [propext, Quot.sound]
+'LocalStar.Rootless.ff_drp_dark_prefix_memory' depends on axioms: [propext, Quot.sound]
+'LocalStar.Rootless.ff_drp_dark_matched_history' depends on axioms: [propext, Quot.sound]
+'LocalStar.Rootless.ff_drp_dark_prefix_unique' depends on axioms: [propext, Quot.sound]
+'LocalStar.Rootless.ff_drp_dark_prefix_input_cost' depends on axioms: [propext, Quot.sound]
+'LocalStar.Rootless.ff_drp_dark_prefix_cost_scaled' depends on axioms: [propext, Quot.sound]
+'LocalStar.Rootless.ff_drp_actual_dark_trace' depends on axioms: [propext, Quot.sound]
+'LocalStar.Rootless.ff_drp_dark_beyond_feed_trivial' depends on axioms: [propext, Quot.sound]
+'LocalStar.Rootless.ff_drp_dark_binary_ternary_trivial' depends on axioms: [propext, Quot.sound]
+'LocalStar.Rootless.ff_drp_dark_register_pair_exact' depends on axioms: [propext, Quot.sound]
+'LocalStar.Rootless.ff_drp_dark_writer_joint_iff' depends on axioms: [propext, Quot.sound]
+'LocalStar.Rootless.ff_drp_dark_prefix_iff_matched' depends on axioms: [propext, Quot.sound]

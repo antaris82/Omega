@@ -1,0 +1,12 @@
+{
+  "status": "R65_UNCHECKED_INTEGRATION_CANDIDATE",
+  "last_joint_host_release": "R64",
+  "base_project_sha256": "f63b9ac5877a40ee934222d06496ad78d43cd75a03eec5883541fbca4aefa0c0",
+  "host_logs_sha256": "9c40fbce50f5fd556a0528d0e96cad5df2524b3725c73544ac7beb72ec51edc5",
+  "R64_R197_source_status": "HOST_STANDALONE_PASS_COMBINED_NOT_RUN",
+  "R64_host_environment_modules": 1529,
+  "new_inventory_modules": 1531,
+  "new_inventory_libraries": 240,
+  "editorial": "NOT_READY",
+  "R65_6_new_theorems": "NOT_KERNEL_RUN"
+}

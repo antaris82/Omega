@@ -1,0 +1,14 @@
+Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)
+Archive: CNNA 3.0171 (detached build)
+Archive SHA-256: 00695e1de0fc4d7c3bf63457b09052523cb1e38abf2b6753ac00bef18c5b9311
+Source SHA-256: b59e487c6538ed63d4e4fc6c3b58c233a22211b2d1659fd4ce42e5ea475c8f1b
+'LocalStar.Rootless.ff_joint_spine_word_append' does not depend on any axioms
+'LocalStar.Rootless.ff_joint_depth_cut_fixed' depends on axioms: [propext, Quot.sound]
+'LocalStar.Rootless.ff_joint_depth_cut_dark' depends on axioms: [propext, Quot.sound]
+'LocalStar.Rootless.ff_joint_depth_word_energy' depends on axioms: [propext, Quot.sound]
+'LocalStar.Rootless.ff_joint_depth_read_injective' depends on axioms: [propext, Quot.sound]
+'LocalStar.Rootless.ff_joint_depth_no_relabel' depends on axioms: [propext, Quot.sound]
+'LocalStar.Rootless.ff_joint_shifted_cut_covariance' depends on axioms: [propext, Quot.sound]
+'LocalStar.Rootless.ff_joint_shifted_cut_energy' depends on axioms: [propext, Quot.sound]
+'LocalStar.Rootless.ff_joint_same_layer_geometric_contrast' depends on axioms: [propext, Quot.sound]
+'LocalStar.Rootless.ff_joint_depth_phase_exact' depends on axioms: [propext, Quot.sound]

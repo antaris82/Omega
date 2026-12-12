@@ -1,0 +1,29 @@
+{
+  "phase": "3.0076",
+  "source_inventory_lean_files": 1967,
+  "inventory_scope": "Lexical declaration and targeted interfaces; not exhaustive semantic review.",
+  "reused": [
+    "G432",
+    "G548",
+    "G591",
+    "G593",
+    "G596",
+    "Phase3_0074.FixedMarking",
+    "Phase3_0074.RadialEnergyTransfer",
+    "Phase3_0075.AncestorMarking",
+    "Phase3_0075.RadialCauchy",
+    "Rootless_Ends.H1bBackwardEnd",
+    "LocalStar.Classification",
+    "LocalStar.BarycentricRealFlow"
+  ],
+  "new_candidates": 29,
+  "local_kernel": false,
+  "baseline_modules": 1882,
+  "host_log_hashes": 93,
+  "host_profiles": 8,
+  "graph": {
+    "N": 30958,
+    "T": 326386,
+    "V": 689615
+  }
+}

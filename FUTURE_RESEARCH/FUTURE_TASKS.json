@@ -1,0 +1,312 @@
+{
+  "schema": "cnna.future-research.v1",
+  "created": "2026-11-21",
+  "root_project_rev": 36,
+  "archive_revision": "FR-01",
+  "authority": {
+    "archive_base_name": "CNNA_R188_PHASE_II_REV36_KANDIDAT_VOLLPROJEKT.zip",
+    "archive_base_sha256": "148909b66548869d98e45e87f7fffc46e6efbb16a5134823b28a22efca670bbe",
+    "host_log_archive_sha256": "321a50e33a6c2a7c5585eea49a6985b9e21cbc55306532c5e61abb34a2039e58",
+    "host_audit": "PHASE II REV36 FAIL-CLOSED PASS: 3 modules, 70 constants",
+    "host_main_new_theorems": 14,
+    "host_build_jobs": 1585,
+    "provenance_note": "User-provided host logs externally confirm the unmodified Rev36 input ZIP; documentation-only extension not host-built.",
+    "math_source_changes": 0
+  },
+  "policy": {
+    "unresolved_not_equivalent_to_false": true,
+    "new_lean_axioms_allowed": false,
+    "only_conditional_characterizations_no_premise_elimination": false,
+    "freeze_all_questions_as_of_rev36": true,
+    "reopen_only_on_new_evidence": true
+  },
+  "tasks": [
+    {
+      "id": "FR-LOG-001",
+      "title": "LPO → Bool-Σ₁-Komprehension?",
+      "file": "cards/FR-LOG-001_LPO_SIGMA1.md",
+      "status": "offen_zurueckgestellt",
+      "area": "konstruktive Arithmetik",
+      "priority": "hoch_bei_neuem_beweisansatz",
+      "questions": [
+        "TreeR.LPO → r35SigmaOneComprehension"
+      ],
+      "dependencies": [
+        "TreeR.LPO"
+      ],
+      "required_scope": [
+        "TreeN",
+        "Bool"
+      ],
+      "proved": [
+        "r35LPO_of_sigmaOneComprehension",
+        "r35SigmaOneComprehension_of_lpo_uniqueBinary",
+        "r36ArithFormula_comprehension"
+      ],
+      "open_limit": "Punktweise Prop-Entscheidung liefert nicht automatisch einen simultanen Bool-Selektor.",
+      "nonclaims": [
+        "Keine Ableitung aus LPO",
+        "Keine Unabhängigkeit"
+      ],
+      "strategies": [
+        "Uniformer Bool-Datenextraktor für alle t",
+        "Semantisches Gegenmodell des tatsächlichen Lean-Kerns"
+      ],
+      "reopen": [
+        "Neuer Prop→Bool-Term",
+        "Passendes formales Gegenmodell"
+      ],
+      "threads": [
+        "T01",
+        "T06",
+        "T26"
+      ],
+      "premises": [
+        "P01",
+        "P03"
+      ]
+    },
+    {
+      "id": "FR-LOG-002",
+      "title": "LPO → SequenceLifting K?",
+      "file": "cards/FR-LOG-002_LPO_LIFTING.md",
+      "status": "offen_zurueckgestellt",
+      "area": "Quotientenkonstruktion / Analysis",
+      "priority": "hoch_bei_neuem_beweisansatz",
+      "questions": [
+        "TreeR.LPO → TreeR.SequenceLifting QStar",
+        "∀ K [TOField K], TreeR.LPO → TreeR.SequenceLifting K"
+      ],
+      "dependencies": [
+        "TreeR.LPO"
+      ],
+      "required_scope": [
+        "TreeR K",
+        "CSeq K",
+        "TOField K"
+      ],
+      "proved": [
+        "r29SequenceLifting_of_lpo_uniqueBinary",
+        "r31SequenceLifting_of_comparisonChoice",
+        "r35ComparisonChoice_iff_sigmaOne_lifting"
+      ],
+      "open_limit": "Prop-weise Existenz von Quotientenrepräsentanten ist nicht dieselbe wie eine Folge von Datenrepräsentanten.",
+      "nonclaims": [
+        "Keine unbedingte Quotientenauswahl",
+        "Kein Nachweis logischer Unabhängigkeit"
+      ],
+      "strategies": [
+        "Kanonische projektinterne Quotienten-Normalform",
+        "Modelle mit LPO ohne simultane Repräsentanten"
+      ],
+      "reopen": [
+        "Neuer TreeR-Decoder",
+        "Notwendigkeit für eine konkrete globale Responseklasse"
+      ],
+      "threads": [
+        "T06",
+        "T27",
+        "T66"
+      ],
+      "premises": [
+        "P01",
+        "P39",
+        "P89"
+      ]
+    },
+    {
+      "id": "FR-LOG-003",
+      "title": "LPO / Σ₁ → UniqueBinaryChoice?",
+      "file": "cards/FR-LOG-003_UNIQUE_BINARY.md",
+      "status": "offen_zurueckgestellt",
+      "area": "Prop-zu-Bool Auswahl",
+      "priority": "hoch_bei_neuem_beweisansatz",
+      "questions": [
+        "TreeR.LPO → r29UniqueBinaryChoice",
+        "r35SigmaOneComprehension → r29UniqueBinaryChoice"
+      ],
+      "dependencies": [
+        "TreeR.LPO",
+        "r35SigmaOneComprehension"
+      ],
+      "required_scope": [
+        "TreeN → Prop",
+        "TreeN → Bool"
+      ],
+      "proved": [
+        "r32DecidedChoice_iff_uniqueBinary",
+        "r36UniqueBinary_iff_sigmaOnePresentability_of_sigmaOne",
+        "r29SequenceLifting_of_lpo_uniqueBinary"
+      ],
+      "open_limit": "Eindeutigkeit einer Bool-Charakteristik pro Index liefert in Lean nicht automatisch ihre gemeinsame Datenfunktion.",
+      "nonclaims": [
+        "Nicht voraussetzungslos bewiesen",
+        "Nicht als striktere/schwächere logische Stärke quantifiziert"
+      ],
+      "strategies": [
+        "Uniforme Prop→Bool-Extraktion",
+        "Σ₁-Darstellbarkeit nach G765",
+        "Getreues semantisches Modell"
+      ],
+      "reopen": [
+        "Neues Quotienten-/Typentheoriewerkzeug",
+        "Modelle für Entscheidbarkeit ohne Funktionsauswahl"
+      ],
+      "threads": [
+        "T01",
+        "T06",
+        "T26"
+      ],
+      "premises": [
+        "P01",
+        "P03"
+      ]
+    },
+    {
+      "id": "FR-LOG-004",
+      "title": "Unbedingte ComparisonChoice und ihre Minimalität",
+      "file": "cards/FR-LOG-004_COMPARISON_CHOICE.md",
+      "status": "offen_zurueckgestellt",
+      "area": "lokalisierte Vergleichsauswahl",
+      "priority": "mittel",
+      "questions": [
+        "TreeR.LPO → r31ComparisonChoice QStar",
+        "∀ K [TOField K], TreeR.LPO → r31ComparisonChoice K"
+      ],
+      "dependencies": [
+        "TreeR.LPO"
+      ],
+      "required_scope": [
+        "TreeN → TreeR K",
+        "TreeN → K",
+        "TOField K"
+      ],
+      "proved": [
+        "r35ComparisonChoice_iff_sigmaOne_lifting",
+        "r34LPO_of_comparisonChoice",
+        "r36ComparisonChoice_iff_lifting_of_sigmaOne"
+      ],
+      "open_limit": "Zerlegung ist bewiesen; beide Teilprinzipien sind als Behauptungen nicht entschieden oder als unabhängig nachgewiesen.",
+      "nonclaims": [
+        "Keine Unabhängigkeit der Teilbedingungen",
+        "Keine automatische Vergleichsspurauswahl ohne Daten"
+      ],
+      "strategies": [
+        "PositiveTraceChoice und selektierbare Unterklassen",
+        "Verbindungen zwischen Σ₁ und Lifting"
+      ],
+      "reopen": [
+        "Teilfrage FR-LOG-001/002 gelöst",
+        "Neue Vergleichsfamilie aus globalen Responses"
+      ],
+      "threads": [
+        "T06",
+        "T26",
+        "T30"
+      ],
+      "premises": [
+        "P01",
+        "P03"
+      ]
+    },
+    {
+      "id": "FR-META-005",
+      "title": "Metatheoretische Separation / relative Unabhängigkeit",
+      "file": "cards/FR-META-005_SEPARATION.md",
+      "status": "offen_zurueckgestellt",
+      "area": "Modelltheorie",
+      "priority": "niedrig_bis_modell_vorliegt",
+      "questions": [
+        "Ist LPO ⇒ Σ₁ im tatsächlichen Lean-Kern unabhängig?",
+        "Ist LPO ⇒ SequenceLifting QStar unabhängig?",
+        "Sind die Teilprinzipien relativ unabhängig?"
+      ],
+      "dependencies": [
+        "Impredicative Prop",
+        "Quot.sound",
+        "propext"
+      ],
+      "required_scope": [
+        "Lean-4-Typentheorie",
+        "projektinterne NumberFoundation"
+      ],
+      "proved": [],
+      "open_limit": "Weder fehlender Beweis noch fremde arithmetische Unabhängigkeitssätze liefern ein Lean-Gegenmodell.",
+      "nonclaims": [
+        "Kein fertiges Modell",
+        "Keine ungeprüfte Übertragung eines Topos-/HA-Satzes"
+      ],
+      "strategies": [
+        "Getreues realizability-/Kripke-/toposartiges Modell mit direktem Semantiknachweis"
+      ],
+      "reopen": [
+        "Konkrete Modellreferenz für den verwendeten Kern",
+        "Erforderlichkeit einer Nichtableitbarkeitsaussage"
+      ],
+      "threads": [
+        "T01",
+        "T06"
+      ],
+      "premises": [
+        "P01",
+        "P03"
+      ]
+    },
+    {
+      "id": "FR-ANA-006",
+      "title": "Minimale Daten für globalen reellen Energie-/Haar-Abschluss",
+      "file": "cards/FR-ANA-006_ENERGY_SCOPE.md",
+      "status": "offen_zurueckgestellt",
+      "area": "globale konstruktive Analysis",
+      "priority": "hoch_bei_response_anschluss",
+      "questions": [
+        "Für welche intrinsisch definierte Unterklasse globaler Ω-Responses sind benötigte Namen, Supremumsdaten und Tail-Moduli aus dem Bauverfahren ableitbar?"
+      ],
+      "dependencies": [
+        "OmegaRealBoundedEnergy",
+        "OmegaRealTailTight",
+        "r26EdgeNaming"
+      ],
+      "required_scope": [
+        "globaler Ω-Response",
+        "Anker",
+        "Kantenerschöpfung",
+        "reelle Energie"
+      ],
+      "proved": [
+        "r27RationalTailTight_iff_LPO",
+        "r27LPO_of_realTailTight",
+        "r36TailTight_of_namedEnergies_lpo"
+      ],
+      "open_limit": "Universelle beschränkte Energie garantiert TailTight nicht konstruktiv ohne mindestens LPO-Stärke. Lokale Daten dürfen nicht ungeprüft globalisiert werden.",
+      "nonclaims": [
+        "Keine bedingungsfreie universelle Haar-Repräsentierbarkeit",
+        "Keine automatische Gleichheit verschiedener Completion-Träger"
+      ],
+      "strategies": [
+        "Globale Responsekonstruktion auf namens- und modulusliefernde Algorithmen prüfen",
+        "DtN/Green/Haar Trägervergleich mit realem Geltungsbereich"
+      ],
+      "reopen": [
+        "Neue globale Ω-Responseklasse",
+        "Neue intrinsische Datenkonstruktion"
+      ],
+      "threads": [
+        "T06",
+        "T26",
+        "T27",
+        "T30",
+        "T31",
+        "T66"
+      ],
+      "premises": [
+        "P01",
+        "P03",
+        "P04",
+        "P37",
+        "P39"
+      ]
+    }
+  ],
+  "anchors": "FUTURE_RESEARCH/SOURCE_ANCHORS.tsv"
+}

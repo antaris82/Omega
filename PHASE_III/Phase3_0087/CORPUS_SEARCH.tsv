@@ -1,0 +1,347 @@
+file	line	declaration_head
+PHASE_III/Phase3_0072/WiredGreenBridge.lean	62	theorem p3bv_radial_factor_network (hb : TreeN.PathLT TreeN.one b) :
+PHASE_III/Phase3_0072/WiredGreenBridge.lean	67	theorem p3bv_radial_factor_scaled (hb : TreeN.PathLT TreeN.one b) :
+PHASE_III/Phase3_0072/WiredGreenBridge.lean	84	theorem p3bv_radial_resistance_measured (hb : TreeN.PathLT TreeN.one b) (d : TreeN) :
+PHASE_III/Phase3_0077/RadialCapacity.lean	45	theorem p3ca_radial_stage_capacity_energy (H : TreeN) :
+PHASE_III/Phase3_0077/RadialCapacity.lean	76	theorem p3ca_radial_residual_converges : OmegaHaarCompletionConverges p (fun H => D C (X H)) (D C L) := by
+PHASE_III/Phase3_0077/RadialCapacity.lean	84	theorem p3ca_radial_capacity_scalar_limit : TreeR.ConvergesTo (fun H => TreeR.ofQ (c + t H)) (TreeR.ofQ c) := by
+PHASE_III/Phase3_0077/RadialCapacity.lean	92	theorem p3ca_radial_capacity_attained : E (D C L) = TreeR.ofQ c := by
+PHASE_III/Phase3_0075/RadialCauchy.lean	108	theorem p3by_radial_cauchy (root : OmegaNode TreeN.zero) (b : TreeN) :
+PHASE_III/Phase3_0075/RadialCauchy.lean	142	theorem p3by_radial_named_cauchy (p root : OmegaNode TreeN.zero) (b k H K : TreeN)
+PHASE_III/Phase3_0053/FiniteDensity.lean	14	theorem p3bc_edge_projection_support (F : List (OmegaOrientedEdge TreeN.zero)) (hF : NodupL F) (X : H) :
+PHASE_III/Phase3_0053/FiniteDensity.lean	32	theorem p3bc_edge_projection_error (F : List (OmegaOrientedEdge TreeN.zero)) (hF : NodupL F) (X : H) (r : QStar)
+PHASE_III/Phase3_0082/SectorFlowCharacterization.lean	158	theorem p3cf_reminimize_fixed_iff_flow (X : H) : P X = X ↔
+PHASE_III/Phase3_0071/RadialGreen.lean	8	def p3buRadialFactor (a : QStar) : QStar := inv ((a+𝟙)*(𝟙 + -inv a))
+PHASE_III/Phase3_0071/RadialGreen.lean	10	def p3buRadialGreen (a : QStar) (d : TreeN) : QStar := p3buRadialFactor a * pw (inv a) d
+PHASE_III/Phase3_0071/RadialGreen.lean	12	theorem p3bu_radial_zero (a : QStar) : p3buRadialGreen a TreeN.zero = p3buRadialFactor a := by
+PHASE_III/Phase3_0071/RadialGreen.lean	16	theorem p3bu_radial_succ (a : QStar) (d : TreeN) :
+PHASE_III/Phase3_0071/RadialGreen.lean	21	theorem p3bu_radial_laplace_zero (a : QStar) (ha : a ≠ 𝟘) (d : TreeN) :
+PHASE_III/Phase3_0071/RadialGreen.lean	32	theorem p3bu_radial_root_source (a : QStar) (h : (a+𝟙)*(𝟙 + -inv a) ≠ 𝟘) :
+PHASE_III/Phase3_0071/RadialGreen.lean	39	def p3buRadialResistance (a : QStar) (d : TreeN) : QStar :=
+PHASE_III/Phase3_0071/RadialGreen.lean	42	theorem p3bu_radial_resistance_zero (a : QStar) : p3buRadialResistance a TreeN.zero = 𝟘 := by
+PHASE_III/Phase3_0071/RadialGreen.lean	46	theorem p3bu_radial_resistance_neighbor (a : QStar) (h : (a+𝟙)*(𝟙 + -inv a) ≠ 𝟘) :
+PHASE_III/Phase3_0078/RadialVariational.lean	69	theorem p3cb_radial_stage_moves (n : TreeN) : X n = p3cbMovesVector p (omegaRadialMoves root j n P) := by
+PHASE_III/Phase3_0078/RadialVariational.lean	75	theorem p3cb_radial_residual_moves (ms : List OmegaCoMovingMove)
+PHASE_III/Phase3_0078/RadialVariational.lean	84	theorem p3cb_radial_residual_stage (n : TreeN) : E R (X n) = 𝟘 := by
+PHASE_III/Phase3_0078/RadialVariational.lean	89	theorem p3cb_radial_residual_limit : E R L = 𝟘 :=
+PHASE_III/Phase3_0078/RadialVariational.lean	92	theorem p3cb_radial_residual_closed (Y : H) (ms : TreeN → List OmegaCoMovingMove)
+PHASE_III/Phase3_0078/RadialVariational.lean	102	theorem p3cb_radial_limit_energy : E L L = TreeR.ofQ r := by
+PHASE_III/Phase3_0078/RadialVariational.lean	118	theorem p3cb_radial_exact_tail (n : TreeN) : E (D L (X n)) (D L (X n)) =
+PHASE_III/Phase3_0078/RadialVariational.lean	129	theorem p3cb_radial_projection_energy (Y : H) (ms : TreeN → List OmegaCoMovingMove)
+PHASE_III/Phase3_0078/RadialVariational.lean	140	theorem p3cb_radial_projection_unique (Y : H) (ms : TreeN → List OmegaCoMovingMove)
+PHASE_III/Phase3_0078/RadialProjection.lean	49	theorem p3cb_radial_limit_incoming : coord L e = TreeR.ofQ (-r) :=
+PHASE_III/Phase3_0078/RadialProjection.lean	52	theorem p3cb_radial_limit_selected (w : Word (Child (TreeN.succ j))) (a : Child (TreeN.succ j)) :
+PHASE_III/Phase3_0078/RadialProjection.lean	99	theorem p3cb_radial_residual_word_normal (w : Word (Child (TreeN.succ j))) :
+PHASE_III/Phase3_0078/RadialProjection.lean	115	theorem p3cb_radial_residual_selected_normal (v : OmegaNode TreeN.zero)
+PHASE_III/Phase3_0073/UnrestrictedVariation.lean	38	theorem p3bw_unrestricted_normal_annihilator (p : OmegaNode TreeN.zero) (X : OmegaHaarNamedEnergyCompletion p)
+PHASE_III/Phase3_0085/GalerkinWitness.lean	11	def p3ciGalerkinPotential (j : Word (Child q) → QStar) : FinPot q :=
+PHASE_III/Phase3_0085/GalerkinWitness.lean	14	theorem p3ci_galerkin_potential_vanish (j : Word (Child q) → QStar) :
+PHASE_III/Phase3_0085/GalerkinWitness.lean	35	theorem p3ci_galerkin_potential_depth (j : Word (Child q) → QStar) :
+PHASE_III/Phase3_0085/GalerkinWitness.lean	40	theorem p3ci_galerkin_potential_solve (hq : TreeN.PathLT TreeN.zero q)
+PHASE_III/Phase3_0085/GalerkinWitness.lean	100	def p3ciGalerkinVector (j : Word (Child (TreeN.succ b)) → QStar) : OmegaHaarNamedEnergyCompletion p :=
+PHASE_III/Phase3_0085/GalerkinWitness.lean	103	theorem p3ci_galerkin_pair (j : Word (Child (TreeN.succ b)) → QStar) (w : Word (Child (TreeN.succ b)))
+PHASE_III/Phase3_0085/GalerkinWitness.lean	110	theorem p3ci_galerkin_vector_sum (j : Word (Child (TreeN.succ b)) → QStar) :
+PHASE_III/Phase3_0085/GalerkinWitness.lean	115	theorem p3ci_galerkin_equation (j : Word (Child (TreeN.succ b)) → QStar) (X : OmegaHaarNamedEnergyCompletion p)
+PHASE_III/Phase3_0085/GalerkinWitness.lean	125	theorem p3ci_galerkin_moves_equation (ms : List OmegaCoMovingMove) :
+PHASE_III/Phase3_0085/GalerkinWitness.lean	134	theorem p3ci_galerkin_residual_span (j : Word (Child (TreeN.succ b)) → QStar) (X : OmegaHaarNamedEnergyCompletion p)
+PHASE_III/Phase3_0074/FixedMarking.lean	16	theorem p3bx_marked_pair_formula (v : OmegaNode TreeN.zero) (cs : List TreeN) (X : H) :
+PHASE_III/Phase3_0074/FixedMarking.lean	70	theorem p3bx_fixed_positive_marking_annihilator (X : H) (q : TreeN)
+PHASE_III/Phase3_0074/FixedMarking.lean	82	theorem p3bx_disjoint_marked_pair (v : OmegaNode TreeN.zero) (cs ds : List TreeN)
+PHASE_III/Phase3_0074/RadialEnergyTransfer.lean	15	def p3bxRadialVector (H : TreeN) : OmegaHaarNamedEnergyCompletion p :=
+PHASE_III/Phase3_0074/RadialEnergyTransfer.lean	18	theorem p3bx_radial_vector_coordinate (H : TreeN) (e : OmegaOrientedEdge TreeN.zero) :
+PHASE_III/Phase3_0074/RadialEnergyTransfer.lean	26	theorem p3bx_radial_difference_drop (H K : TreeN) (e : OmegaOrientedEdge TreeN.zero) :
+PHASE_III/Phase3_0074/RadialEnergyTransfer.lean	36	theorem p3bx_radial_difference_energy (H K : TreeN) (F : List (OmegaOrientedEdge TreeN.zero)) :
+PHASE_III/Phase3_0074/RadialEnergyTransfer.lean	47	theorem p3bx_radial_difference_bound (H K : TreeN) (r : QStar)
+PHASE_III/Phase3_0074/RadialEnergyTransfer.lean	59	theorem p3bx_radial_named_cauchy (μ : TreeN → TreeN) (hμ : OmegaGeneralEnergyCauchy V μ)
+PHASE_III/Phase3_0083/SectorCutModulus.lean	14	def p3cgSectorCut (n : TreeN) : List (OmegaOrientedEdge TreeN.zero) := e0 :: cut n
+PHASE_III/Phase3_0083/SectorCutModulus.lean	16	theorem p3cg_sector_cut_nodup (n : TreeN) : NodupL (p3cgSectorCut root b n) :=
+PHASE_III/Phase3_0083/SectorCutModulus.lean	81	theorem p3cg_named_sector_cut_error (A : OmegaHaarNamedEnergyCauchy p) (k n : TreeN)
+PHASE_III/Phase3_0083/SectorAnnihilator.lean	26	def P3cgNormalAnnihilator (X : H) : Prop :=
+PHASE_III/Phase3_0083/SectorAnnihilator.lean	34	theorem p3cg_zero_incoming_annihilator_fixed (X : H) (hS : P3cgSupported p root b X)
+PHASE_III/Phase3_0083/SectorAnnihilator.lean	101	def p3cgRadialCoeff (X : H) : TreeR QStar := TreeR.ofQ (inv (-k)) * coord X e0
+PHASE_III/Phase3_0083/SectorAnnihilator.lean	112	theorem p3cg_radial_coeff_matches (X : H) : coord (S (p3cgRadialCoeff p root b X) R) e0 = coord X e0 := by
+PHASE_III/Phase3_0083/SectorAnnihilator.lean	118	theorem p3cg_annihilator_split (X : H) (hS : P3cgSupported p root b X)
+PHASE_III/Phase3_0083/SectorAnnihilator.lean	159	theorem p3cg_kernel_annihilator_line (X : H) (hS : P3cgSupported p root b X)
+PHASE_III/Phase3_0083/SectorAnnihilator.lean	166	theorem p3cg_kernel_annihilator_zero (X : H) (hS : P3cgSupported p root b X)
+PHASE_III/Phase3_0001/FiniteObservation.lean	88	theorem p3_edge_coord_energy_le (p : OmegaNode TreeN.zero) (U : OmegaHaarNamedEnergyCompletion p)
+PHASE_III/Phase3_0001/CompletionContracts.lean	12	theorem p3_edge_projection_energy (p : OmegaNode TreeN.zero) (F : List (OmegaOrientedEdge TreeN.zero))
+PHASE_III/Phase3_0002/Independence.lean	28	theorem p3b_orthogonal_coefficient (p : OmegaNode TreeN.zero) {ι : Type} [DecidableEq ι]
+PHASE_III/Phase3_0076/RadialLimit.lean	15	def p3bzRadialName (n : TreeN) : OmegaHaarNamedEnergyCauchy p :=
+PHASE_III/Phase3_0076/RadialLimit.lean	21	theorem p3bz_radial_name_class (n : TreeN) : omegaHaarNamedEnergy_class p (p3bzRadialName p root b n) = X n := by
+PHASE_III/Phase3_0076/RadialLimit.lean	28	theorem p3bz_radial_stage_cauchy : OmegaPinnedRealEnergyCauchy
+PHASE_III/Phase3_0076/RadialLimit.lean	34	theorem p3bz_radial_names_cauchy : OmegaPinnedRealEnergyCauchy
+PHASE_III/Phase3_0076/RadialLimit.lean	43	def p3bzRadialLimit : OmegaHaarNamedEnergyCompletion p :=
+PHASE_III/Phase3_0076/RadialLimit.lean	47	theorem p3bz_radial_limit_converges : OmegaHaarCompletionConverges p X (p3bzRadialLimit p root b) := by
+PHASE_III/Phase3_0076/RadialLimit.lean	56	theorem p3bz_radial_limit_unique (L : OmegaHaarNamedEnergyCompletion p) (hL : OmegaHaarCompletionConverges p X L) :
+PHASE_III/Phase3_0065/AdjacentDefect.lean	19	theorem p3bo_marked_normal_coord_in (v : OmegaNode TreeN.zero) (cs : List TreeN)
+PHASE_III/Phase3_0065/AdjacentDefect.lean	24	theorem p3bo_marked_normal_coord_out (v : OmegaNode TreeN.zero) (cs : List TreeN)
+PHASE_III/Phase3_0079/SectorOverlap.lean	57	theorem p3cc_radial_in_sector : P3ccSectorClosure p root A L := by
+PHASE_III/Phase3_0079/SectorOverlap.lean	92	theorem p3cc_radial_residual_larger_normal (v : OmegaNode TreeN.zero)
+PHASE_III/Phase3_0079/SectorOverlap.lean	133	theorem p3cc_radial_residual_larger_closed (Y : H) (hY : P3ccSectorClosure p root B Y) : E R Y = 𝟘 := by
+PHASE_III/Phase3_0079/SectorOverlap.lean	143	theorem p3cc_radial_nested_pair : E L M = TreeR.ofQ s := by
+PHASE_III/Phase3_0079/SectorOverlap.lean	151	theorem p3cc_radial_larger_not_smaller : ¬ P3ccSectorClosure p root A M := by
+PHASE_III/Phase3_0079/SectorOverlap.lean	164	theorem p3cc_radial_sector_noncommuting (PA PB : H → H)
+PHASE_III/Phase3_0081/SectorTraceKernel.lean	78	theorem p3ce_radial_reminimize_zero : P L = O :=
+Interfaces/LocalGlobalBridge/ConsolidatedR64/HaarRepresentableLimits.lean	47	theorem r64_haarRepresentable_direct_cauchySchwarz
+Interfaces/LocalGlobalBridge/Rootless_Global/G432RadialCapacitySharpness.lean	67	theorem omegaRadialCutCost_congr_below (b n : TreeN) (p r : TreeN → QStar)
+Interfaces/LocalGlobalBridge/Rootless_Global/G492RealSectorFluxLimit.lean	59	theorem omegaRealSectorCut_energy_step (q n : TreeN) (root : OmegaNode TreeN.zero) (U : OmegaNode TreeN.zero → TreeR QStar) :
+Interfaces/LocalGlobalBridge/Rootless_Global/G318CertifiedCutFiniteDtN.lean	61	theorem omegaBalancedSectorCutFiniteDtNEnergy_converges
+Interfaces/LocalGlobalBridge/Rootless_Global/G593HaarFiniteEdgeProjection.lean	12	def r164EdgeCoord (p : OmegaNode TreeN.zero) (U : OmegaHaarNamedEnergyCompletion p) (e : OmegaOrientedEdge TreeN.zero) : TreeR QStar :=
+Interfaces/LocalGlobalBridge/Rootless_Global/G593HaarFiniteEdgeProjection.lean	15	theorem r164EdgeCoord_drop (p : OmegaNode TreeN.zero) (U : OmegaHaarNamedEnergyCompletion p) (e : OmegaOrientedEdge TreeN.zero) :
+Interfaces/LocalGlobalBridge/Rootless_Global/G593HaarFiniteEdgeProjection.lean	31	theorem r164EdgeSum_coord (p : OmegaNode TreeN.zero) (F : List (OmegaOrientedEdge TreeN.zero)) (hF : NodupL F)
+Interfaces/LocalGlobalBridge/Rootless_Global/G593HaarFiniteEdgeProjection.lean	47	theorem r164EdgeSum_coord_in (p : OmegaNode TreeN.zero) (F : List (OmegaOrientedEdge TreeN.zero)) (hF : NodupL F)
+Interfaces/LocalGlobalBridge/Rootless_Global/G593HaarFiniteEdgeProjection.lean	52	theorem r164EdgeSum_coord_out (p : OmegaNode TreeN.zero) (F : List (OmegaOrientedEdge TreeN.zero)) (hF : NodupL F)
+Interfaces/LocalGlobalBridge/Rootless_Global/G593HaarFiniteEdgeProjection.lean	64	def r164EdgeProjection (p : OmegaNode TreeN.zero) (F : List (OmegaOrientedEdge TreeN.zero)) (U : OmegaHaarNamedEnergyCompletion p) : OmegaHaarNamedEnergyCompletion p :=
+Interfaces/LocalGlobalBridge/Rootless_Global/G593HaarFiniteEdgeProjection.lean	67	theorem r164EdgeProjection_idem (p : OmegaNode TreeN.zero) (F : List (OmegaOrientedEdge TreeN.zero)) (hF : NodupL F) (U : OmegaHaarNamedEnergyCompletion p) :
+Interfaces/LocalGlobalBridge/Rootless_Global/G593HaarFiniteEdgeProjection.lean	74	theorem r164EdgeProjection_selfAdjoint (p : OmegaNode TreeN.zero) (F : List (OmegaOrientedEdge TreeN.zero)) (U V : OmegaHaarNamedEnergyCompletion p) :
+Interfaces/LocalGlobalBridge/Rootless_Global/G593HaarFiniteEdgeProjection.lean	80	theorem r164EdgeCoord_ext (p : OmegaNode TreeN.zero) (U V : OmegaHaarNamedEnergyCompletion p)
+Interfaces/LocalGlobalBridge/Rootless_Global/G593HaarFiniteEdgeProjection.lean	87	theorem r164EdgeProjection_fixed_iff (p : OmegaNode TreeN.zero) (F : List (OmegaOrientedEdge TreeN.zero))
+Interfaces/LocalGlobalBridge/Rootless_Global/G367SectorCapacity.lean	78	theorem omegaSectorCapacity_cut_bound (axis : TreeN) (root : OmegaNode axis)
+Interfaces/LocalGlobalBridge/Rootless_Global/G367SectorCapacity.lean	95	theorem omegaSectorCapacity_cut (axis : TreeN) (root : OmegaNode axis)
+Interfaces/LocalGlobalBridge/Rootless_Global/G440SelectedConeLaminarity.lean	39	theorem omegaSelectedCone_iff_suffix (axis : TreeN) (root : OmegaNode axis) {q : TreeN} (u v : Word (Child q)) :
+Interfaces/LocalGlobalBridge/Rootless_Global/G440SelectedConeLaminarity.lean	54	theorem omegaSelectedCone_overlap_comparable (axis : TreeN) (root : OmegaNode axis) {q : TreeN}
+Interfaces/LocalGlobalBridge/Rootless_Global/G410ConeDistanceLower.lean	9	theorem omegaSectorCut_incoming_not_mem (root : OmegaNode TreeN.zero) (b n : TreeN) :
+Interfaces/LocalGlobalBridge/Rootless_Global/G431SectorResponseStrictness.lean	9	theorem omegaSectorCut_exact_energy_order (axis : TreeN) (root : OmegaNode axis)
+Interfaces/LocalGlobalBridge/Rootless_Global/G429RadialVariationCarrier.lean	14	def omegaRadialCenters (root : OmegaNode TreeN.zero) (b H : TreeN) : List (OmegaNode TreeN.zero) :=
+Interfaces/LocalGlobalBridge/Rootless_Global/G429RadialVariationCarrier.lean	17	theorem omegaRadialCenters_nodup (root : OmegaNode TreeN.zero) (b H : TreeN) : NodupL (omegaRadialCenters root b H) :=
+Interfaces/LocalGlobalBridge/Rootless_Global/G429RadialVariationCarrier.lean	20	theorem omegaRadialCenters_selected (root : OmegaNode TreeN.zero) (b H : TreeN) (v : OmegaNode TreeN.zero)
+Interfaces/LocalGlobalBridge/Rootless_Global/G429RadialVariationCarrier.lean	26	theorem omegaRadialCenters_mem_iff (root : OmegaNode TreeN.zero) (b H : TreeN) (w : Word (Child (TreeN.succ b))) :
+Interfaces/LocalGlobalBridge/Rootless_Global/G429RadialVariationCarrier.lean	37	def omegaRadialTarget (root : OmegaNode TreeN.zero) (p : TreeN → QStar) (v : OmegaNode TreeN.zero) : QStar :=
+Interfaces/LocalGlobalBridge/Rootless_Global/G429RadialVariationCarrier.lean	40	def omegaRadialMoves (root : OmegaNode TreeN.zero) (b H : TreeN) (p : TreeN → QStar) : List OmegaCoMovingMove :=
+Interfaces/LocalGlobalBridge/Rootless_Global/G429RadialVariationCarrier.lean	43	def omegaRadialVariation (root : OmegaNode TreeN.zero) (b H : TreeN) (p : TreeN → QStar) : OmegaNode TreeN.zero → QStar :=
+Interfaces/LocalGlobalBridge/Rootless_Global/G429RadialVariationCarrier.lean	46	theorem omegaRadialVariation_valid (root : OmegaNode TreeN.zero) (b H : TreeN) (p : TreeN → QStar) :
+Interfaces/LocalGlobalBridge/Rootless_Global/G429RadialVariationCarrier.lean	50	theorem omegaRadialVariation_selected_value (root : OmegaNode TreeN.zero) (b H : TreeN) (p : TreeN → QStar)
+Interfaces/LocalGlobalBridge/Rootless_Global/G429RadialVariationCarrier.lean	60	theorem omegaRadialVariation_selected_off (root : OmegaNode TreeN.zero) (b H : TreeN) (p : TreeN → QStar)
+Interfaces/LocalGlobalBridge/Rootless_Global/G429RadialVariationCarrier.lean	66	def omegaRadialCarrier (root : OmegaNode TreeN.zero) (b H : TreeN) : List (OmegaOrientedEdge TreeN.zero) :=
+Interfaces/LocalGlobalBridge/Rootless_Global/G429RadialVariationCarrier.lean	69	theorem omegaRadialCarrier_nodup (root : OmegaNode TreeN.zero) (b H : TreeN) : NodupL (omegaRadialCarrier root b H) :=
+Interfaces/LocalGlobalBridge/Rootless_Global/G429RadialVariationCarrier.lean	72	theorem omegaRadialMove_edges_covered (root : OmegaNode TreeN.zero) (b H : TreeN) (p : TreeN → QStar)
+Interfaces/LocalGlobalBridge/Rootless_Global/G429RadialVariationCarrier.lean	100	theorem omegaRadialVariation_drop_off_carrier (root : OmegaNode TreeN.zero) (b H : TreeN) (p : TreeN → QStar)
+Interfaces/LocalGlobalBridge/Rootless_Global/G429RadialVariationCarrier.lean	106	theorem omegaRadialConeError_exact_carrier (root : OmegaNode TreeN.zero) (b H : TreeN) (p : TreeN → QStar) :
+Interfaces/LocalGlobalBridge/Rootless_Global/G370SectorCylinderCauchy.lean	166	theorem omegaSectorWindowEdges_in_cut (q : TreeN) (axis : TreeN) (root : OmegaNode axis) (n k : TreeN)
+Interfaces/LocalGlobalBridge/Rootless_Global/G594HaarBalancedShellProjection.lean	73	theorem r164ShellProjection_edgeProjection_fixed (p : OmegaNode TreeN.zero) (F : List (OmegaOrientedEdge TreeN.zero)) (hF : NodupL F)
+Interfaces/LocalGlobalBridge/Rootless_Global/G497RealFixedLeafDirichlet.lean	26	theorem omegaRealSector_cut_cross_eq_boundaryFlux (b : TreeN) (root : OmegaNode TreeN.zero)
+Interfaces/LocalGlobalBridge/Rootless_Global/G497RealFixedLeafDirichlet.lean	33	theorem omegaRealSector_cut_fixedLeaves_exact (b : TreeN) (root : OmegaNode TreeN.zero)
+Interfaces/LocalGlobalBridge/Rootless_Global/G497RealFixedLeafDirichlet.lean	59	theorem omegaRealSector_cut_fixedLeaves_minimum (b : TreeN) (root : OmegaNode TreeN.zero)
+Interfaces/LocalGlobalBridge/Rootless_Global/G493RealSectorGlobalOrthogonality.lean	37	theorem omegaRealSectorCutCross_null (b : TreeN) (root : OmegaNode TreeN.zero)
+Interfaces/LocalGlobalBridge/Rootless_Global/G493RealSectorGlobalOrthogonality.lean	81	theorem omegaRealSectorCoverProbe_contains_cut (q : TreeN) (root : OmegaNode TreeN.zero)
+Interfaces/LocalGlobalBridge/Rootless_Global/G336ExplicitEdgeExhaustion.lean	224	def omegaSectorDipoleCertifiedCut (b : TreeN) (z : TreeZ) (label : TreeN)
+Interfaces/LocalGlobalBridge/Rootless_Global/G313SectorFluxPairing.lean	10	def omegaSectorRootInflow (b : TreeN) (z : TreeZ) (label : TreeN)
+Interfaces/LocalGlobalBridge/Rootless_Global/G313SectorFluxPairing.lean	15	theorem omegaSectorRootInflow_exact (b : TreeN) (z : TreeZ) (label : TreeN)
+Interfaces/LocalGlobalBridge/Rootless_Global/G430RadialEnergyAccounting.lean	9	def omegaRadialTruncatedProfile (H : TreeN) (p : TreeN → QStar) (n : TreeN) : QStar :=
+Interfaces/LocalGlobalBridge/Rootless_Global/G430RadialEnergyAccounting.lean	12	theorem omegaRadialVariation_selected_profile (root : OmegaNode TreeN.zero) (b H : TreeN) (p : TreeN → QStar)
+Interfaces/LocalGlobalBridge/Rootless_Global/G430RadialEnergyAccounting.lean	22	theorem omegaRadialVariation_selected_drop (root : OmegaNode TreeN.zero) (b H : TreeN) (p : TreeN → QStar)
+Interfaces/LocalGlobalBridge/Rootless_Global/G430RadialEnergyAccounting.lean	31	def omegaRadialLayerCost (b n : TreeN) (p : TreeN → QStar) : QStar :=
+Interfaces/LocalGlobalBridge/Rootless_Global/G430RadialEnergyAccounting.lean	34	theorem omegaRadialVariation_shell_energy (root : OmegaNode TreeN.zero) (b H n : TreeN) (p : TreeN → QStar) :
+Interfaces/LocalGlobalBridge/Rootless_Global/G430RadialEnergyAccounting.lean	55	def omegaRadialCutCost (b : TreeN) (p : TreeN → QStar) : TreeN → QStar
+Interfaces/LocalGlobalBridge/Rootless_Global/G430RadialEnergyAccounting.lean	59	theorem omegaRadialVariation_cut_energy (root : OmegaNode TreeN.zero) (b H n : TreeN) (p : TreeN → QStar) :
+Interfaces/LocalGlobalBridge/Rootless_Global/G430RadialEnergyAccounting.lean	74	theorem omegaRadialConeError_energy_exact (root : OmegaNode TreeN.zero) (b H : TreeN) (p : TreeN → QStar) :
+Interfaces/LocalGlobalBridge/Rootless_Global/G350SectorDtNLimitOperator.lean	16	theorem omegaSectorDtNLimitOperator_is_rootInflow (b : TreeN) (z : TreeZ)
+Interfaces/LocalGlobalBridge/Rootless_Global/G592HaarEdgeCoordinatePair.lean	11	theorem r163Completion_pair_singleEdge (p : OmegaNode TreeN.zero)
+Interfaces/LocalGlobalBridge/Rootless_Global/G418SectorPrimitiveEnergyInclusion.lean	26	theorem omegaSectorEdgeCut_embedding (axis : TreeN) (root : OmegaNode axis)
+Interfaces/LocalGlobalBridge/Rootless_Global/G490RealSectorGreenIdentity.lean	73	theorem omegaRealSector_cut_green (b : TreeN) (root : OmegaNode TreeN.zero)
+Interfaces/LocalGlobalBridge/ConsolidatedR66/TruncationDataEnergy.lean	52	theorem r66C_truncationData_direct_cauchySchwarz (p : OmegaNode TreeN.zero)
+Interfaces/LocalGlobalBridge/ConsolidatedR65/ChoiceDirectCauchySchwarz.lean	9	theorem r65_tailTight_direct_cauchySchwarz_of_choice
+Interfaces/LocalGlobalBridge/ConsolidatedR62/EnergyLimitCross.lean	56	theorem r62_directEnergy_cauchySchwarz
+Interfaces/LocalGlobalBridge/ConsolidatedR61/HaarCauchySchwarz.lean	112	theorem r61C_sumRL_cauchySchwarz {α : Type} (f g : α → TreeR QStar) (l : List α) :
+Interfaces/LocalGlobalBridge/ConsolidatedR61/HaarCauchySchwarz.lean	163	theorem r61C_primitiveCross_cauchySchwarz
+Interfaces/LocalGlobalBridge/ConsolidatedR61/HaarCauchySchwarz.lean	171	theorem r61C_haarPair_cauchySchwarz
+Verification/Tests/LocalStar/Task32ATests.lean	67	theorem test_b1_chain_outflow : sumC TreeN.one (fun c => realize (vertexPt [u1, u1]) (c :: [u1])) = 𝟙 := by
+Verification/Tests/LocalStar/Task32ATests.lean	113	theorem test_b2_mid_root_outflow : sumC TreeN.two (fun c => realize midB2 [c]) = 𝟙 := by
+Verification/Tests/LocalStar/Task32ATests.lean	159	theorem test_b4_strict_outflow :
+LocalStars/Completions/LocalStar/BarycentricTrackedFlowData.lean	31	theorem adv_trackedFlowData (b : TreeN) : TrackedFlowData b := by
+LocalStars/Completions/LocalStar/BarycentricRealFlow.lean	212	structure RealFlow (b : TreeN) where
+LocalStars/Completions/LocalStar/BarycentricRealFlow.lean	394	theorem coefRealize_flow {S : List (Word (Child b))} (hS : NodupL S) (c : Word (Child b) → TreeR QStar)
+LocalStars/Completions/LocalStar/BarycentricRealFlow.lean	406	theorem coefRealize_root_flow {S : List (Word (Child b))} (hS : NodupL S)
+LocalStars/Completions/LocalStar/BarycentricRealFlow.lean	512	theorem truncRealize_flow (F : Word (Child b) → TreeR QStar) (N : TreeN) {v : Word (Child b)}
+LocalStars/Completions/LocalStar/BarycentricRealFlow.lean	729	theorem realFlow_rat_approx (F : RealFlow b) {N k : TreeN}
+LocalStars/Completions/LocalStar/BarycentricRealFlow.lean	762	theorem realFlow_rat_dense (F : RealFlow b) (hT : RealTailCond F.fn) (k : TreeN) :
+LocalStars/Completions/LocalStar/BarycentricRealFlow.lean	786	def coefFlow {S : List (Word (Child b))} (hS : NodupL S) (c : Word (Child b) → TreeR QStar)
+LocalStars/Completions/LocalStar/BarycentricRealFlow.lean	975	structure RealFlowRep (F : RealFlow b) where
+LocalStars/Completions/LocalStar/BarycentricRealFlow.lean	1129	abbrev SummableRealFlow (b : TreeN) : Type := {F : RealFlow b // RealTailCond F.fn}
+LocalStars/Completions/LocalStar/BarycentricRealFlow.lean	1136	theorem realFlow_ext {F G : RealFlow b} (h : F.fn = G.fn) : F = G := by
+LocalStars/Completions/LocalStar/BarycentricRealFlow.lean	1143	theorem summableRealFlow_ext {F G : SummableRealFlow b} (h : F.val.fn = G.val.fn) : F = G :=
+LocalStars/Completions/LocalStar/BarycentricRealFlow.lean	1150	def FlowDistN (F G : Word (Child b) → TreeR QStar) (N : TreeN) : TreeR QStar :=
+LocalStars/Completions/LocalStar/BarycentricRealFlow.lean	1154	theorem flowDistN_nonneg (F G : Word (Child b) → TreeR QStar) (N : TreeN) : 𝟘 ≤ FlowDistN F G N :=
+LocalStars/Completions/LocalStar/BarycentricRealFlow.lean	1158	theorem flowDistN_symm (F G : Word (Child b) → TreeR QStar) (N : TreeN) :
+LocalStars/Completions/LocalStar/BarycentricRealFlow.lean	1163	theorem flowDistN_self (F : Word (Child b) → TreeR QStar) (N : TreeN) : FlowDistN F F N = 𝟘 :=
+LocalStars/Completions/LocalStar/BarycentricRealFlow.lean	1167	theorem flowDistN_triangle (F G H : Word (Child b) → TreeR QStar) (N : TreeN) :
+LocalStars/Completions/LocalStar/BarycentricRealFlow.lean	1183	theorem flowDistN_mono (F G : Word (Child b) → TreeR QStar) {N M : TreeN} (h : PathLE N M) :
+LocalStars/Completions/LocalStar/BarycentricRealFlow.lean	1210	def FlowL1Distance (F G : Word (Child b) → TreeR QStar) (r : TreeR QStar) : Prop :=
+LocalStars/Completions/LocalStar/BarycentricRealFlow.lean	1214	theorem flowL1Distance_iff_dyadic (F G : Word (Child b) → TreeR QStar) (r : TreeR QStar) :
+LocalStars/Completions/LocalStar/BarycentricRealFlow.lean	1218	theorem flowL1Distance_le_add_eps {F G : Word (Child b) → TreeR QStar} {r s : TreeR QStar}
+LocalStars/Completions/LocalStar/BarycentricRealFlow.lean	1225	theorem flowL1Distance_unique {F G : Word (Child b) → TreeR QStar} {r s : TreeR QStar}
+LocalStars/Completions/LocalStar/BarycentricRealFlow.lean	1230	theorem flowL1Distance_nonneg {F G : Word (Child b) → TreeR QStar} {r : TreeR QStar}
+LocalStars/Completions/LocalStar/BarycentricRealFlow.lean	1235	theorem flowL1Distance_symm {F G : Word (Child b) → TreeR QStar} {r : TreeR QStar}
+LocalStars/Completions/LocalStar/BarycentricRealFlow.lean	1243	theorem flowL1Distance_self (F : Word (Child b) → TreeR QStar) : FlowL1Distance F F 𝟘 :=
+LocalStars/Completions/LocalStar/BarycentricRealFlow.lean	1250	theorem flowL1Distance_triangle {F G H : Word (Child b) → TreeR QStar} {r s t : TreeR QStar}
+LocalStars/Completions/LocalStar/BarycentricRealFlow.lean	1259	theorem absR_le_flowDistN (F G : Word (Child b) → TreeR QStar) (c : Child b) (w : Word (Child b)) :
+LocalStars/Completions/LocalStar/BarycentricRealFlow.lean	1275	theorem absR_le_of_flowL1Distance {F G : Word (Child b) → TreeR QStar} {r : TreeR QStar}
+LocalStars/Completions/LocalStar/BarycentricRealFlow.lean	1281	theorem flowL1Distance_zero_coord {F G : Word (Child b) → TreeR QStar}
+LocalStars/Completions/LocalStar/BarycentricRealFlow.lean	1290	theorem flowL1Distance_of_eq {F G : Word (Child b) → TreeR QStar} (h : ∀ e, F e = G e) :
+LocalStars/Completions/LocalStar/BarycentricFlowFinite.lean	70	theorem flow_realize_root (e : Word (Child b)) : realize (vertexPt ([] : Word (Child b))) e = 𝟘 := by
+LocalStars/Completions/LocalStar/BarycentricFlowFinite.lean	75	theorem flow_realize_nonneg (p : BaryPt b) (e : Word (Child b)) : 𝟘 ≤ realize p e :=
+LocalStars/Completions/LocalStar/BarycentricFlowFinite.lean	78	theorem flow_sub_eps_le (m n : TreeN) : eps (K := QStar) m + -eps n ≤ eps m := by
+LocalStars/Completions/LocalStar/BarycentricFlowFinite.lean	165	theorem realize_flow (p : BaryPt b) {v : Word (Child b)} (hv : v ≠ []) :
+LocalStars/Completions/LocalStar/BarycentricFlowFinite.lean	174	theorem realize_root_flow (p : BaryPt b) :
+LocalStars/Completions/LocalStar/BarycentricFlowFinite.lean	204	structure RatFlow (b : TreeN) where
+LocalStars/Completions/LocalStar/BarycentricFlowFinite.lean	258	def flowOfPt (p : BaryPt b) : RatFlow b where
+LocalStars/Completions/LocalStar/BarycentricFlowFinite.lean	266	theorem weightQ_flowOfPt (p : BaryPt b) : (v : Word (Child b)) → weightQ (realize p) v = p.coef.fn v
+LocalStars/Completions/LocalStar/BarycentricFlowFinite.lean	409	theorem trunc_flowOfPt (p : BaryPt b) {N : TreeN} (hN : ∀ u, PathLT N (depth u) → p.coef.fn u = 𝟘) :
+LocalStars/Completions/LocalStar/BarycentricFlowFinite.lean	540	def geoFlow (c : Child b) : RatFlow b where
+LocalStars/Completions/LocalStar/BarycentricFlowFinite.lean	651	theorem realize_flow_eqv {p q : BaryPt b} (h : BaryPt.Eqv p q) {v : Word (Child b)} (hv : v ≠ []) :
+LocalStars/Completions/LocalStar/BarycentricFlowFinite.lean	657	theorem realize_root_flow_eqv {p q : BaryPt b} (h : BaryPt.Eqv p q) :
+LocalStars/Completions/LocalStar/BarycentricFlowFinite.lean	663	theorem flowOfPt_eqv {p q : BaryPt b} (h : BaryPt.Eqv p q) (e : Word (Child b)) :
+LocalStars/Completions/LocalStar/BarycentricFlowFinite.lean	693	theorem RatFlow.out_le (F : RatFlow b) : {v : Word (Child b)} → v ≠ [] → childQ F.fn v ≤ F.fn v
+LocalStars/Completions/LocalStar/BarycentricFlowCauchy.lean	137	def ratFlowPoint (F : RatFlow b) (μ : TreeN → TreeN) (h : RatTailMod F μ) : BaryComplete b :=
+LocalStars/Completions/LocalStar/BarycentricFlowCauchy.lean	141	theorem ratFlowPoint_mod_indep (F : RatFlow b) {μ ν : TreeN → TreeN} (hμ : RatTailMod F μ)
+LocalStars/Completions/LocalStar/BarycentricFlowCauchy.lean	159	theorem ratFlowPoint_of_finite (F : RatFlow b) {N : TreeN} (hF : ∀ e, PathLT N (depth e) → F.fn e = 𝟘) :
+LocalStars/Completions/LocalStar/BarycentricFlowCauchy.lean	168	theorem ratFlowPoint_flowOfPt (p : BaryPt b) {N : TreeN}
+LocalStars/Completions/LocalStar/BarycentricFlowCauchy.lean	199	theorem coordC_ratFlowPoint (F : RatFlow b) (μ : TreeN → TreeN) (h : RatTailMod F μ)
+LocalStars/Completions/LocalStar/BarycentricFlowCauchy.lean	204	theorem coordC_ratFlowPoint_mod_indep (F : RatFlow b) {μ ν : TreeN → TreeN} (hμ : RatTailMod F μ)
+LocalStars/Completions/LocalStar/BarycentricFlowCauchy.lean	210	theorem coordC_ratFlowPoint_root (F : RatFlow b) (μ : TreeN → TreeN) (h : RatTailMod F μ) :
+LocalStars/Completions/LocalStar/BarycentricFlowCauchy.lean	218	theorem coordC_ratFlowPoint_flowOfPt (p : BaryPt b) {N : TreeN}
+LocalStars/Completions/LocalStar/BarycentricFlowCauchy.lean	263	theorem flow_coordC_nonneg (x : BaryComplete b) (e : Word (Child b)) : 𝟘 ≤ coordC x e := by
+LocalStars/Completions/LocalStar/BarycentricFlowCauchy.lean	460	theorem shellMass_ratFlowPoint (F : RatFlow b) (μ : TreeN → TreeN) (h : RatTailMod F μ)
+LocalStars/Completions/LocalStar/BarycentricFlowCauchy.lean	467	theorem coordTailMod_ratFlowPoint (F : RatFlow b) (μ : TreeN → TreeN) (h : RatTailMod F μ) :
+LocalStars/Completions/LocalStar/BarycentricFlowCauchy.lean	594	theorem RatFlow.ext_fn {F G : RatFlow b} (h : ∀ e, F.fn e = G.fn e) : F = G := by
+LocalStars/Completions/LocalStar/BarycentricFlowCauchy.lean	604	theorem ratFlowPoint_eq_of_fn (F G : RatFlow b) {μ ν : TreeN → TreeN} (hF : RatTailMod F μ)
+LocalStars/Completions/LocalStar/BarycentricFlowCauchy.lean	609	theorem fn_eq_of_ratFlowPoint_eq (F G : RatFlow b) {μ ν : TreeN → TreeN} (hF : RatTailMod F μ)
+LocalStars/Completions/LocalStar/BarycentricFlowCauchy.lean	615	theorem ratFlowPoint_eq_iff (F G : RatFlow b) {μ ν : TreeN → TreeN} (hF : RatTailMod F μ)
+LocalStars/Completions/LocalStar/BarycentricFlowCauchy.lean	643	theorem test_b0_root_flow_coords (e : Word (Child TreeN.zero)) :
+LocalStars/Completions/LocalStar/BarycentricFlowCauchy.lean	840	theorem flow_coordC_root (x : BaryComplete b) : coordC x [] = 𝟘 := by
+LocalStars/Completions/LocalStar/BarycentricFlowCauchy.lean	848	def flowOfC (x : BaryComplete b) : RealFlow b where
+LocalStars/Completions/LocalStar/BarycentricFlowCauchy.lean	855	theorem flowOfC_fn (x : BaryComplete b) (e : Word (Child b)) : (flowOfC x).fn e = coordC x e := rfl
+LocalStars/Completions/LocalStar/BarycentricFlowCauchy.lean	877	def RatFlow.toRealFlow (F : RatFlow b) : RealFlow b where
+LocalStars/Completions/LocalStar/BarycentricFlowCauchy.lean	891	theorem RatFlow.toRealFlow_fn (F : RatFlow b) (e : Word (Child b)) :
+LocalStars/Completions/LocalStar/BarycentricFlowCauchy.lean	902	theorem weightR_toRealFlow (F : RatFlow b) : (v : Word (Child b)) →
+LocalStars/Completions/LocalStar/BarycentricFlowCauchy.lean	1080	theorem reconstructTracked_ratFlow (F : RatFlow b) {μ : TreeN → TreeN} (hμ : RatTailMod F μ)
+LocalStars/Completions/LocalStar/BarycentricFlowCauchy.lean	1086	theorem coordC_ratFlowPoint_fn (F : RatFlow b) {μ : TreeN → TreeN} (hμ : RatTailMod F μ) :
+LocalStars/Completions/LocalStar/BarycentricFlowCauchy.lean	1092	theorem tracked_ratFlow (F : RatFlow b) {μ : TreeN → TreeN} (hμ : RatTailMod F μ) :
+LocalStars/Completions/LocalStar/BarycentricFlowCauchy.lean	1103	theorem completion_point_flow (x : BaryComplete b) :
+LocalStars/Completions/LocalStar/BarycentricFlowCauchy.lean	1110	theorem realFlow_of_tracked {F : Word (Child b) → TreeR QStar} {a : TreeN → BaryPtE b}
+LocalStars/Completions/LocalStar/BarycentricFlowCauchy.lean	1123	theorem realFlow_tracked_point (F : RealFlow b) {a : TreeN → BaryPtE b}
+LocalStars/Completions/LocalStar/BarycentricFlowCauchy.lean	1136	theorem realFlow_approx_each (F : RealFlow b) (hT : RealTailCond F.fn) (k : TreeN) :
+LocalStars/Completions/LocalStar/BarycentricFlowCauchy.lean	1143	theorem realFlow_surj_of_choice (hC : BaryChoice b) (F : RealFlow b) (hT : RealTailCond F.fn) :
+LocalStars/Completions/LocalStar/BarycentricFlowCauchy.lean	1152	theorem realFlow_image_iff_tail_of_choice (hC : BaryChoice b) (F : RealFlow b) :
+LocalStars/Completions/LocalStar/BarycentricFlowCauchy.lean	1161	def realFlowOfPtR (p : BaryPtR b) : RealFlow b :=
+LocalStars/Completions/LocalStar/BarycentricFlowCauchy.lean	1164	theorem realFlowOfPtR_fn (p : BaryPtR b) (e : Word (Child b)) :
+LocalStars/Completions/LocalStar/BarycentricFlowCauchy.lean	1171	theorem realFlowOfPtR_tailMod (p : BaryPtR b) :
+LocalStars/Completions/LocalStar/BarycentricFlowCauchy.lean	1176	theorem realFlowOfPtR_deep (p : BaryPtR b) {e : Word (Child b)}
+LocalStars/Completions/LocalStar/BarycentricFlowCauchy.lean	1181	theorem weightR_realFlowOfPtR (p : BaryPtR b) (v : Word (Child b)) :
+LocalStars/Completions/LocalStar/BarycentricFlowCauchy.lean	1187	theorem truncCoefR_realFlowOfPtR (p : BaryPtR b) {N : TreeN}
+LocalStars/Completions/LocalStar/BarycentricFlowCauchy.lean	1194	theorem realFlowOfPtR_toReal (p : BaryPt b) (e : Word (Child b)) :
+LocalStars/Completions/LocalStar/BarycentricFlowCauchy.lean	1253	def rayFlow (c : Child b) : RatFlow b where
+LocalStars/Completions/LocalStar/BarycentricFlowCauchy.lean	1263	theorem weightR_rayFlow (c : Child b) (v : Word (Child b)) :
+LocalStars/Completions/LocalStar/BarycentricFlowCauchy.lean	1279	theorem levelR_rayFlow (c : Child b) (N : TreeN) : levelR (rayFlow c).toRealFlow.fn (succ N) = 𝟙 := by
+LocalStars/Completions/LocalStar/BarycentricFlowCauchy.lean	1286	theorem not_realTailCond_rayFlow (c : Child b) : ¬ RealTailCond (rayFlow c).toRealFlow.fn := by
+LocalStars/Completions/LocalStar/BarycentricFlowCauchy.lean	1298	theorem rayFlow_not_point (c : Child b) :
+LocalStars/Completions/LocalStar/BarycentricFlowCauchy.lean	1305	theorem rayFlow_not_tracked (c : Child b) (a : TreeN → BaryPtE b) :
+LocalStars/Completions/LocalStar/BarycentricFlowCauchy.lean	1320	theorem test_E1_flow (e : Word (Child TreeN.zero)) :
+LocalStars/Completions/LocalStar/BarycentricFlowCauchy.lean	1437	theorem realFlow_surj_of_choiceNN (hN : TreeR.ChoiceNN) (F : RealFlow b) (hT : RealTailCond F.fn) :
+LocalStars/Completions/LocalStar/BarycentricFlowCauchy.lean	1443	theorem realFlow_image_iff_tail_of_choiceNN (hN : TreeR.ChoiceNN) (F : RealFlow b) :
+LocalStars/Completions/LocalStar/BarycentricFlowCauchy.lean	1448	theorem realFlow_exists_unique_of_choiceNN (hN : TreeR.ChoiceNN) (F : RealFlow b)
+LocalStars/Completions/LocalStar/BarycentricFlowCauchy.lean	1504	theorem realFlow_point_of_rep {F : RealFlow b} (R : RealFlowRep F) {μ : TreeN → TreeN}
+LocalStars/Completions/LocalStar/BarycentricFlowCauchy.lean	1511	def ratFlowRep (F : RatFlow b) : RealFlowRep F.toRealFlow :=
+LocalStars/Completions/LocalStar/BarycentricFlowCauchy.lean	1515	theorem reconstructRep_ratFlow (F : RatFlow b) {μ : TreeN → TreeN} (hμ : RatTailMod F μ) :
+LocalStars/Completions/LocalStar/BarycentricFlowCauchy.lean	1539	theorem realFlow_point_of_nonempty_rep (F : RealFlow b) (hR : Nonempty (RealFlowRep F))
+LocalStars/Completions/LocalStar/BarycentricFlowCauchy.lean	1548	theorem realFlow_point_of_rep_choiceNN (hN : TreeR.ChoiceNN) (F : RealFlow b)
+LocalStars/Completions/LocalStar/BarycentricFlowCauchy.lean	1556	theorem realFlowRep_of_lifting (hl : TreeR.SequenceLifting QStar) (F : RealFlow b) :
+LocalStars/Completions/LocalStar/BarycentricFlowCauchy.lean	1563	theorem realFlow_surj_of_lifting_choiceNN (hl : TreeR.SequenceLifting QStar) (hN : TreeR.ChoiceNN)
+LocalStars/Completions/LocalStar/BarycentricFlowCauchy.lean	1771	def toSummableFlow (x : BaryComplete b) : SummableRealFlow b :=
+LocalStars/Completions/LocalStar/BarycentricFlowCauchy.lean	1775	theorem toSummableFlow_fn (x : BaryComplete b) (e : Word (Child b)) :
+LocalStars/Completions/LocalStar/BarycentricFlowCauchy.lean	1779	theorem toSummableFlow_val (x : BaryComplete b) : (toSummableFlow x).val = flowOfC x := rfl
+LocalStars/Completions/LocalStar/BarycentricFlowCauchy.lean	1782	theorem toSummableFlow_tail (x : BaryComplete b) : RealTailCond (toSummableFlow x).val.fn :=
+LocalStars/Completions/LocalStar/BarycentricFlowCauchy.lean	1786	theorem toSummableFlow_injective : Function.Injective (toSummableFlow (b := b)) := fun _ _ h =>
+LocalStars/Completions/LocalStar/BarycentricFlowCauchy.lean	1789	theorem toSummableFlow_eq_iff (x y : BaryComplete b) : toSummableFlow x = toSummableFlow y ↔ x = y :=
+LocalStars/Completions/LocalStar/BarycentricFlowCauchy.lean	1793	theorem toSummableFlow_zero_arity (x : BaryComplete TreeN.zero) (e : Word (Child TreeN.zero)) :
+LocalStars/Completions/LocalStar/BarycentricFlowCauchy.lean	1804	theorem toSummableFlow_embed (p : BaryPtE b) (e : Word (Child b)) :
+LocalStars/Completions/LocalStar/BarycentricFlowCauchy.lean	1809	theorem toSummableFlow_ratFlowPoint (F : RatFlow b) (μ : TreeN → TreeN) (h : RatTailMod F μ) :
+LocalStars/Completions/LocalStar/BarycentricFlowCauchy.lean	1816	theorem flowDistN_coordC (x y : BaryComplete b) (N : TreeN) :
+LocalStars/Completions/LocalStar/BarycentricFlowCauchy.lean	1823	theorem completedDist_flowL1 (x y : BaryComplete b) :
+LocalStars/Completions/LocalStar/BarycentricFlowCauchy.lean	1828	theorem flowL1Distance_coordC_iff (x y : BaryComplete b) (r : TreeR QStar) :
+LocalStars/Completions/LocalStar/BarycentricFlowCauchy.lean	1834	theorem toSummableFlow_flowL1 (x y : BaryComplete b) :
+LocalStars/Completions/LocalStar/BarycentricFlowCauchy.lean	1838	theorem toSummableFlow_flowL1_iff (x y : BaryComplete b) (r : TreeR QStar) :
+LocalStars/Completions/LocalStar/BarycentricFlowCauchy.lean	1843	theorem flowL1Distance_embed (p q : BaryPtE b) :
+LocalStars/Completions/LocalStar/BarycentricFlowCauchy.lean	1849	theorem completedDist_eq_zero_iff_flow (x y : BaryComplete b) :
+LocalStars/Completions/LocalStar/BarycentricFlowCauchy.lean	1864	theorem toSummableFlow_surj_of_choiceNN (hN : TreeR.ChoiceNN) :
+LocalStars/Completions/LocalStar/BarycentricFlowCauchy.lean	1870	theorem toSummableFlow_bijective_of_choiceNN (hN : TreeR.ChoiceNN) :
+LocalStars/Completions/LocalStar/BarycentricFlowCauchy.lean	1876	theorem summableFlow_dist_exists_unique_of_choiceNN (hN : TreeR.ChoiceNN) (F G : SummableRealFlow b) :
+LocalStars/Completions/LocalStar/BarycentricFlowCauchy.lean	1886	theorem summableFlow_dist_iff_of_choiceNN (hN : TreeR.ChoiceNN) (F G : SummableRealFlow b)
+LocalStars/Completions/LocalStar/BarycentricFlowCauchy.lean	1915	theorem toSummableFlow_reconstructRep {F : RealFlow b} (R : RealFlowRep F) {μ : TreeN → TreeN}
+LocalStars/Completions/LocalStar/BarycentricFlowCauchy.lean	1921	theorem reconstructRep_flowL1 {F G : RealFlow b} (R : RealFlowRep F) {μ : TreeN → TreeN}
+LocalStars/Completions/LocalStar/BarycentricFlowCauchy.lean	1929	theorem reconstructRep_flowL1_iff {F G : RealFlow b} (R : RealFlowRep F) {μ : TreeN → TreeN}
+LocalStars/Completions/LocalStar/BarycentricFlowCauchy.lean	1937	theorem reconstructRep_flowL1_point {F : RealFlow b} (R : RealFlowRep F) {μ : TreeN → TreeN}
+LocalStars/Completions/LocalStar/BarycentricFlowCauchy.lean	1948	structure TrackedSummableFlow (b : TreeN) where
+LocalStars/Completions/LocalStar/BarycentricFlowCauchy.lean	1955	def TrackedSummableFlow.toSummable (T : TrackedSummableFlow b) : SummableRealFlow b :=
+LocalStars/Completions/LocalStar/BarycentricFlowCauchy.lean	1959	def TrackedSummableFlow.point (T : TrackedSummableFlow b) : BaryComplete b :=
+LocalStars/Completions/LocalStar/BarycentricFlowCauchy.lean	1964	def trackedFlowDist (T U : TrackedSummableFlow b) : TreeR QStar :=
+LocalStars/Completions/LocalStar/BarycentricFlowCauchy.lean	1967	theorem toSummableFlow_point (T : TrackedSummableFlow b) : toSummableFlow T.point = T.toSummable :=
+LocalStars/Completions/LocalStar/BarycentricFlowCauchy.lean	1971	theorem trackedFlowDist_flowL1 (T U : TrackedSummableFlow b) :
+LocalStars/Completions/LocalStar/BarycentricFlowCauchy.lean	1975	theorem trackedFlowDist_iff (T U : TrackedSummableFlow b) (r : TreeR QStar) :
+LocalStars/Completions/LocalStar/BarycentricFlowCauchy.lean	1980	theorem trackedFlowDist_indep {T T' U U' : TrackedSummableFlow b} (hT : T.flow.fn = T'.flow.fn)
+LocalStars/Completions/LocalStar/BarycentricFlowCauchy.lean	1986	theorem trackedFlowDist_nonneg (T U : TrackedSummableFlow b) : 𝟘 ≤ trackedFlowDist T U :=
+LocalStars/Completions/LocalStar/BarycentricFlowCauchy.lean	1989	theorem trackedFlowDist_symm (T U : TrackedSummableFlow b) : trackedFlowDist T U = trackedFlowDist U T :=
+LocalStars/Completions/LocalStar/BarycentricFlowCauchy.lean	1992	theorem trackedFlowDist_self (T : TrackedSummableFlow b) : trackedFlowDist T T = 𝟘 :=
+LocalStars/Completions/LocalStar/BarycentricFlowCauchy.lean	1995	theorem trackedFlowDist_triangle (T U V : TrackedSummableFlow b) :
+LocalStars/Completions/LocalStar/BarycentricFlowCauchy.lean	2000	theorem trackedFlowDist_eq_zero_iff (T U : TrackedSummableFlow b) :
+LocalStars/Completions/LocalStar/BarycentricFlowCauchy.lean	2020	theorem test_b0_zero_flow (x : BaryComplete TreeN.zero) :
+LocalStars/Completions/LocalStar/BarycentricFlowCauchy.lean	2134	theorem test_geo_flow : (toSummableFlow (geoPoint h0)).val = (geoFlow h0).toRealFlow :=
+LocalStars/Completions/LocalStar/BarycentricFlowCauchy.lean	2212	theorem trackedFlowDist_pseudometric :
+LocalStars/Completions/LocalStar/BarycentricFlowCauchy.lean	2221	def TrackedFlowEqv (T U : TrackedSummableFlow b) : Prop := T.flow.fn = U.flow.fn
+LocalStars/Completions/LocalStar/BarycentricFlowCauchy.lean	2224	def TrackedFlowQ (b : TreeN) : Type := Quot (@TrackedFlowEqv b)
+LocalStars/Completions/LocalStar/BarycentricFlowCauchy.lean	2226	def TrackedFlowQ.mk (T : TrackedSummableFlow b) : TrackedFlowQ b := Quot.mk _ T
+LocalStars/Completions/LocalStar/BarycentricFlowCauchy.lean	2229	def trackedFlowQDist : TrackedFlowQ b → TrackedFlowQ b → TreeR QStar :=
+LocalStars/Completions/LocalStar/BarycentricFlowCauchy.lean	2234	theorem trackedFlowQDist_mk (T U : TrackedSummableFlow b) :
+LocalStars/Completions/LocalStar/BarycentricFlowCauchy.lean	2237	theorem trackedFlowQDist_nonneg (x y : TrackedFlowQ b) : 𝟘 ≤ trackedFlowQDist x y := by
+LocalStars/Completions/LocalStar/BarycentricFlowCauchy.lean	2242	theorem trackedFlowQDist_symm (x y : TrackedFlowQ b) : trackedFlowQDist x y = trackedFlowQDist y x := by
+LocalStars/Completions/LocalStar/BarycentricFlowCauchy.lean	2247	theorem trackedFlowQDist_self (x : TrackedFlowQ b) : trackedFlowQDist x x = 𝟘 := by
+LocalStars/Completions/LocalStar/BarycentricFlowCauchy.lean	2251	theorem trackedFlowQDist_triangle (x y z : TrackedFlowQ b) :
+LocalStars/Completions/LocalStar/BarycentricFlowCauchy.lean	2259	theorem trackedFlowQDist_eq_zero_iff (x y : TrackedFlowQ b) : trackedFlowQDist x y = 𝟘 ↔ x = y := by
+LocalStars/Completions/LocalStar/BarycentricFlowCauchy.lean	2270	theorem trackedFlowQDist_metric :
+LocalStars/Completions/LocalStar/BarycentricFlowCauchy.lean	2400	theorem trackedApproxQDist_flowL1_iff (T U : TrackedApproxData b) (r : TreeR QStar) :
+LocalStars/Completions/LocalStar/BarycentricFlowCauchy.lean	2406	theorem trackedApproxQDist_flowL1 (T U : TrackedApproxData b) :
+LocalStars/Completions/LocalStar/BarycentricFlowCauchy.lean	2420	def TrackedFlowQ.toPoint : TrackedFlowQ b → BaryComplete b :=
+LocalStars/Completions/LocalStar/BarycentricFlowCauchy.lean	2426	theorem TrackedFlowQ.coordC_toPoint (T : TrackedSummableFlow b) (e : Word (Child b)) :
+LocalStars/Completions/LocalStar/BarycentricFlowCauchy.lean	2432	theorem TrackedFlowQ.toPoint_isometry (x y : TrackedFlowQ b) :
+LocalStars/Completions/LocalStar/BarycentricFlowCauchy.lean	2439	theorem TrackedFlowQ.toPoint_injective : Function.Injective (TrackedFlowQ.toPoint (b := b)) :=
+LocalStars/Completions/LocalStar/BarycentricFlowCauchy.lean	2445	def TrackedSummableFlow.toApproxData (T : TrackedSummableFlow b) : TrackedApproxData b :=
+LocalStars/Completions/LocalStar/BarycentricFlowCauchy.lean	2448	def TrackedFlowQ.toApproxQ : TrackedFlowQ b → TrackedApproxQ b :=
+LocalStars/Completions/LocalStar/BarycentricFlowCauchy.lean	2452	theorem TrackedFlowQ.toApproxQ_toPoint (x : TrackedFlowQ b) : x.toApproxQ.toPoint = x.toPoint := by
+LocalStars/Completions/LocalStar/BarycentricFlowCauchy.lean	2457	theorem TrackedFlowQ.toApproxQ_injective : Function.Injective (TrackedFlowQ.toApproxQ (b := b)) :=
+LocalStars/Completions/LocalStar/BarycentricFlowCauchy.lean	2462	theorem TrackedFlowQ.toApproxQ_isometry (x y : TrackedFlowQ b) :
+LocalStars/Completions/LocalStar/BarycentricFlowCauchy.lean	2470	def TrackedFlowData (b : TreeN) : Prop :=
+LocalStars/Completions/LocalStar/BarycentricFlowCauchy.lean	2475	theorem TrackedFlowQ.mem_range_iff (x : BaryComplete b) :
+LocalStars/Completions/LocalStar/BarycentricFlowCauchy.lean	2494	theorem TrackedFlowQ.toPoint_surjective_iff :
+LocalStars/Completions/LocalStar/BarycentricFlowCauchy.lean	2500	theorem TrackedFlowQ.toApproxQ_surjective_iff :
+LocalStars/Completions/LocalStar/BarycentricFlowCauchy.lean	2513	theorem trackedFlowData_of_lifting_choiceNN (hl : TreeR.SequenceLifting QStar) (hN : TreeR.ChoiceNN) :
+LocalStars/Completions/LocalStar/BarycentricFlowCauchy.lean	2522	def TrackedSummableFlow.ofRat (p : BaryPt b) : TrackedSummableFlow b :=
+LocalStars/Completions/LocalStar/BarycentricFlowCauchy.lean	2527	theorem TrackedSummableFlow.ofRat_point (p : BaryPt b) :
+LocalStars/Completions/LocalStar/BarycentricFlowCauchy.lean	2535	theorem trackedFlowQ_range_embedded (p : BaryPtE b) : ∃ q : TrackedFlowQ b, q.toPoint = embedBary p := by
+LocalStars/Completions/LocalStar/BarycentricFlowCauchy.lean	2541	theorem trackedFlowData_at_embedded (p : BaryPtE b) :
+LocalStars/Completions/LocalStar/BarycentricFlowCauchy.lean	2546	theorem trackedFlowData_zero : TrackedFlowData TreeN.zero := fun x =>
+LocalStars/Completions/LocalStar/BarycentricFlowCauchy.lean	2552	theorem trackedFlowQ_toPoint_surjective_zero : Function.Surjective (TrackedFlowQ.toPoint (b := TreeN.zero)) :=
+LocalStars/Completions/LocalStar/BarycentricFlowCauchy.lean	2557	theorem trackedFlowQ_range_dense {U : BaryComplete b → Prop} (hU : (completionTopology b).IsOpen U)
+LocalStars/Completions/LocalStar/BarycentricFlowCauchy.lean	2617	theorem test_geo_trackedFlow : (TrackedFlowQ.mk geoTracked).toPoint = geoPoint h0 :=
+LocalStars/Completions/LocalStar/BarycentricFlowCauchy.lean	2637	theorem test_trackedFlowData_arities (hl : TreeR.SequenceLifting QStar) (hN : TreeR.ChoiceNN) :
+LocalStars/Completions/LocalStar/BarycentricMetric.lean	834	theorem flow_depth_le_appL : (k e : Word (Child b)) → PathLE (depth e) (depth (appL k e))
+LocalStars/Completions/LocalStar/BarycentricMetric.lean	838	theorem flow_depth_le_of_mem_sufs {u e : Word (Child b)} (h : InL e (sufs u)) :
+LocalStars/Completions/LocalStar/BarycentricMetric.lean	845	theorem flow_ecoord_zero_of_depth_lt {u e : Word (Child b)} (h : PathLT (depth u) (depth e)) :
+LocalStars/Completions/LocalStar/BarycentricMetric.lean	849	theorem flow_ecoord_nonneg (u e : Word (Child b)) : 𝟘 ≤ ecoord u e := by
+LocalStars/Completions/LocalStar/BarycentricMetric.lean	875	theorem ecoord_flow {v : Word (Child b)} (hv : v ≠ []) : (u : Word (Child b)) →
+LocalStars/Completions/LocalStar/BarycentricMetric.lean	889	theorem ecoord_root_flow : (u : Word (Child b)) → (𝟙 : QStar) = pt [] u + sumC b (fun c => ecoord u [c])
+PHASE_II/RESEARCH_R246_ANCESTOR_MATRIX/R246C_AncestorInvariance.lean	65	theorem r246C_pair_disjoint (o : OmegaNode TreeN.zero) (x y : OmegaHaarAnchorIndex) (X Y : R174Vector o)
+PHASE_II/RESEARCH_R234_RESPONSE_STEP/R234_ResponseStepCore.lean	298	theorem r234_response_annihilator (o : OmegaNode TreeN.zero) (X : R174Vector o) :
+Foundation/PathRationals/TreeNumbers/DepthQuotient.lean	123	theorem depth_appL (w v : Word α) : depth (appL w v) = depth w + depth v := by
+Foundation/Shared/Foundation/RealListSums.lean	128	theorem sumRL_pt_mem {l : List α} (hl : NodupL l) {a : α} (ha : InL a l) (g : α → TreeR QStar) :
+Foundation/Shared/Foundation/RealListSums.lean	133	theorem sumRL_sub_carrier {l m : List α} (hl : NodupL l) (hm : NodupL m)
+Foundation/Shared/Foundation/RealListSums.lean	153	theorem sumRL_le_carrier {l m : List α} (hl : NodupL l) (hm : NodupL m) {f : α → TreeR QStar}
+Foundation/Shared/Foundation/RealListSums.lean	170	theorem sumRL_le_of_subset {l m : List α} (hl : NodupL l) (hm : NodupL m)
+Foundation/Shared/Foundation/WordAlgebra.lean	68	theorem depth_appL (u v : Word α) : depth (appL u v) = depth u + depth v := by
+GlobalOmega/FreeResponse/Rootless_Global/G266PrimitiveSectorLevels.lean	208	def omegaSectorEdgeCut (axis : TreeN) (root : OmegaNode axis) (b : TreeN) :
+GlobalOmega/FreeResponse/Rootless_Global/G266PrimitiveSectorLevels.lean	213	theorem omegaSectorEdgeCut_member (axis : TreeN) (root : OmegaNode axis) (b n : TreeN)
+GlobalOmega/FreeResponse/Rootless_Global/G266PrimitiveSectorLevels.lean	233	theorem omegaSectorEdgeCut_nodup (axis : TreeN) (root : OmegaNode axis) (b n : TreeN) :
+GlobalOmega/FreeResponse/Rootless_Global/G266PrimitiveSectorLevels.lean	248	theorem omegaSectorEdgeCut_contains (axis : TreeN) (root : OmegaNode axis) (b n : TreeN)
+GlobalOmega/FreeResponse/Rootless_Global/G266PrimitiveSectorLevels.lean	266	theorem omegaSectorEdgeCut_nested (axis : TreeN) (root : OmegaNode axis) (b n m : TreeN)
+GlobalOmega/FreeResponse/Rootless_Global/G75HullBranchSeparation.lean	68	theorem omegaPairHull_distinct_child_branches_disjoint
+GlobalOmega/FreeResponse/Rootless_Global/G77ParentBranch.lean	44	theorem omegaPairHull_child_outside_disjoint
+Interdisciplinary/B10_B14/LocalStar/GroundLevels.lean	51	theorem depth_eq_zero {w : Word (Child b)} (h : depth w = TreeN.zero) : w = [] := by

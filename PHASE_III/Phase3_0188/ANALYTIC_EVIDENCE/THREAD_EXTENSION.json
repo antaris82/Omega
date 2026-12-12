@@ -1,0 +1,33 @@
+{
+  "status": "staged; native candidates pending",
+  "actual_host_graph": {
+    "T": 405473,
+    "V": 872395,
+    "N": 36696
+  },
+  "positive": [
+    "edge-disjoint sibling phase access by three primitive reflections",
+    "protected record of pulled-back amplitude",
+    "signed BeforeRead pair prediction"
+  ],
+  "obstructions": [
+    "sign-even observation nonfactorization only relative to the stated observation class",
+    "noncrossing word endpoint independence",
+    "reverse order blindness",
+    "no single event selection"
+  ],
+  "dependencies": [
+    "Phase3_0154.ExteriorCutBank",
+    "Phase3_0154.ExteriorPackets",
+    "Phase3_0154.ExteriorClear",
+    "Phase3_0175.GenesisExteriorOutlet",
+    "Phase3_0173.GenesisLateralCaptureLaws",
+    "Phase3_0118.RegionalAccess",
+    "Phase3_0187.GenesisDRPBeforeRead"
+  ],
+  "resource_settings": [
+    "Phase3_0187.GenesisDRPBeforeRead file-wide maxHeartbeats 1500000 (host verified; retained)",
+    "Phase3_0186.GenesisDRPFivePulse maxRecDepth 8192",
+    "Phase3_0186.GenesisDRPFixedLag maxRecDepth 8192"
+  ]
+}

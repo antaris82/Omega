@@ -1,0 +1,27 @@
+{
+  "forbidden_promotions": [
+    "proposed subthread to proven theorem",
+    "import overlap to mathematical isomorphism",
+    "candidate theorem to host-confirmed",
+    "vacuous structure inhabitant to nontrivial realization"
+  ],
+  "ignore_translation_as_readiness_gate": true,
+  "input_documentation_language": "any",
+  "output_language": "en",
+  "policy_replacement_rev48": "PHASE_II/PREMISE_ATTACK_REV45/ASTRA_PREMISE_SCOPE.json",
+  "protected_future_premise_policy": "PHASE_II/PREMISE_ATTACK_REV45/ASTRA_PREMISE_SCOPE.json",
+  "ready": false,
+  "requirements": [
+    "Use explicit theorem/source witnesses",
+    "Separate T/V and editorial relation edges",
+    "Preserve conditional hypotheses and scope",
+    "Classify discovery vs known vs rejected",
+    "Record absent proof as open; never infer from terminology",
+    "Avoid temporal tree growth claims",
+    "Astra is allowed to investigate any registered mathematical head globally or locally; former Future Research protection is now a review priority only.",
+    "When a proposed proof converges, report Lean type, assumptions, actual kernel check, dependency provenance and permitted axioms; otherwise preserve open Future Research.",
+    "Do not claim that absence of a library derivation establishes nonderivability or logical independence.",
+    "Treat ChoiceNN implication to UBC, the comparison/positive-trace collapse and conditional completeness chain with exact Lean scope."
+  ],
+  "schema": "cnna.astra-output-contract.v1"
+}

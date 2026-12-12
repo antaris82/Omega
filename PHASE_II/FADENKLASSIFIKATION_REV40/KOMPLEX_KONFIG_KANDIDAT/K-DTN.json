@@ -1,0 +1,69 @@
+{
+  "hinweis": "REDAKTIONELLER KANDIDAT – KEINE ASTRA FREIGABE. Die Ziele sind Environment-bestätigt, aber noch nicht semantisch freigegeben.",
+  "ausgeschlossene_schichten": [
+    "Verification",
+    "Pending"
+  ],
+  "basisschichten": [
+    "Foundation"
+  ],
+  "kantenschwelle": 50,
+  "hauptfaeden": [
+    {
+      "id": "T24",
+      "name": "Eichquotient, Green und Stromdualität",
+      "ziele": [
+        "LocalStar.Rootless.omegaGreenDipoleQuadratic_distance_reconstruction",
+        "LocalStar.Rootless.omegaRepresentedResponse_split_fixed_iff_current",
+        "LocalStar.Rootless.omegaRelativeBoundary_positive_if_nontrivial",
+        "LocalStar.Rootless.omegaRelativeBoundary_radical_iff_zeroGauge"
+      ]
+    },
+    {
+      "id": "T25",
+      "name": "Green-Geometrie der wirklichen Ends",
+      "ziele": [
+        "LocalStar.Rootless.omegaGreenDipoleQuadratic_distance_reconstruction",
+        "LocalStar.Rootless.r197DtN_agreement_iff_terminal_distances",
+        "LocalStar.Rootless.r196LabelRealizations_unique_isometry",
+        "LocalStar.Rootless.r196LabelRealizations_unique_match"
+      ]
+    },
+    {
+      "id": "T32",
+      "name": "Endliche DtN-Grenzen und Operator-Konvergenz",
+      "ziele": [
+        "LocalStar.Rootless.omegaBalancedPairCutFiniteDtNEnergy_converges_closed",
+        "LocalStar.Rootless.omegaHaarRealLift_boundaryFlux_sameTrace_operator",
+        "LocalStar.Rootless.omegaHaarRealLift_boundaryFlux_operator_converges",
+        "LocalStar.Rootless.omegaHaarRealLift_boundaryFlux_form_converges"
+      ]
+    },
+    {
+      "id": "T51",
+      "name": "Green-Widerstand und Punktkapazität",
+      "ziele": [
+        "LocalStar.Wired.path_unique",
+        "LocalStar.Rootless.omegaUnitEnergyRayGrowth_arbitrarilyLarge",
+        "LocalStar.Rootless.r185Dipole_variational_attained",
+        "LocalStar.Rootless.r184PointCylinder_variational"
+      ]
+    }
+  ],
+  "komplex": "K-DTN",
+  "nebenfaeden_als_kontext": [
+    {
+      "id": "T31",
+      "rolle": "neben"
+    },
+    {
+      "id": "T46",
+      "rolle": "neben"
+    },
+    {
+      "id": "T56",
+      "rolle": "neben"
+    }
+  ],
+  "binderexport": "binders.tsv"
+}

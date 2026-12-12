@@ -1,0 +1,45 @@
+import Phase3_0039.UnitMetricBridge
+
+/-! Host-Kontrollen 3.0039 (Claude). Praefix `p3apHost`. Keine Promotion. -/
+
+open CSR CRing TField TOField
+namespace LocalStar.Rootless
+open FTree
+
+/-- Ungleiche Tiefe: gespeicherte Woerter [d,c] (Kind von [c]) und [c].
+    r165 liefert 0, waehrend der gemeinsame Vorfahre [c] Tiefe 1 hat und globalR = 1 ist. -/
+theorem p3apHostNEG_unequal_depth {q : TreeN} (c d : Child q) :
+    r165CommonPrefixDepth [d, c] [c] = TreeN.zero ∧ Word.depth [c] = TreeN.succ TreeN.zero ∧
+      globalR [c] [d, c] = 𝟙 := by
+  refine ⟨?_, rfl, globalR_parent_child [c] d⟩
+  have hn : d :: [c] ≠ c :: [] := fun e => by cases e
+  rw [r165CommonPrefixDepth_step d c _ _ hn]
+  rfl
+
+/-- Diagonale: der Green-Widerstand verschwindet, die Offdiagonal-Formel waere falsch. -/
+theorem p3apHostNEG_green_diagonal (b n : TreeN) (a : Word (Child (TreeN.succ b))) :
+    r182Resistance b n a a = 𝟘 ∧
+      natCast b * r182Resistance b n a a ≠ natCast b * globalR a a + (𝟙+𝟙) := by
+  have h0 : r182Resistance b n a a = 𝟘 := by
+    unfold r182Resistance r182ScaledResistance
+    rw [add_neg_cancel, mul_zero]
+  refine ⟨h0, ?_⟩
+  rw [h0, globalR_self, mul_zero, zero_add]
+  exact fun h => two_ne_zero' h.symm
+
+/-- Einheitliche Form: b·R_Green = b·R_unit + 2·[a ≠ c] auf der ganzen Tiefenschicht. -/
+theorem p3apHostPOS_green_unit_discrete {b : TreeN} (n : TreeN) (hb : TreeN.PathLT TreeN.zero b)
+    (a c : Word (Child (TreeN.succ b))) (ha : Word.depth a = n) (hc : Word.depth c = n) :
+    natCast b * r182Resistance b n a c =
+      natCast b * globalR a c + (𝟙+𝟙) * (if a = c then 𝟘 else 𝟙) := by
+  by_cases h : a = c
+  · subst h
+    rw [ite_eq_left rfl, (p3apHostNEG_green_diagonal b n a).1, globalR_self, mul_zero, mul_zero, add_zero]
+  · rw [ite_eq_right h, mul_one]
+    exact p3ao_green_resistance_unit n hb a c ha hc h
+
+end LocalStar.Rootless
+
+#print axioms LocalStar.Rootless.p3apHostNEG_unequal_depth
+#print axioms LocalStar.Rootless.p3apHostNEG_green_diagonal
+#print axioms LocalStar.Rootless.p3apHostPOS_green_unit_discrete

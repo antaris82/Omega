@@ -1,0 +1,28 @@
+{
+  "baseline": "incremental:eee2e3c9d6223e3e",
+  "last_full_release": "3.0004",
+  "changed": [
+    "Phase3_0180.GenesisAtlasReturnSpectrum",
+    "Phase3_0180.GenesisPrimitivePhaseProbeFixed",
+    "Phase3_0180.GenesisRegionPreservingPhase",
+    "Phase3_0180.GenesisResponseComplementAtlas"
+  ],
+  "affected": [
+    "Phase3_0180.GenesisAtlasReturnSpectrum",
+    "Phase3_0180.GenesisPrimitivePhaseProbeFixed",
+    "Phase3_0180.GenesisRegionPreservingPhase",
+    "Phase3_0180.GenesisResponseComplementAtlas"
+  ],
+  "optional_libraries": [],
+  "math_audit": [
+    "Phase3_0180.GenesisAtlasReturnSpectrum",
+    "Phase3_0180.GenesisPrimitivePhaseProbeFixed",
+    "Phase3_0180.GenesisRegionPreservingPhase",
+    "Phase3_0180.GenesisResponseComplementAtlas"
+  ],
+  "technical_audits": [],
+  "scope": "source delta plus reverse import closure; no fresh global premise/T/V export",
+  "baseline_sha256": "93c850d5e6803d668531466176d952df773f83ef5e28380661dd1e6dc0e9b2e9",
+  "premise_export_requested": true,
+  "graph_export_requested": true
+}

@@ -1,0 +1,11 @@
+--- /tmp/p3gh_ctl/P2.lean	2026-12-09 14:07:26.804320066 +0100
++++ /tmp/p3gh_ctl/W1.lean	2026-12-09 14:07:26.814462080 +0100
+@@ -31,7 +31,7 @@
+     exact ff_record_tail_contains_age p g j n hj
+ 
+ theorem ff_atlas_tail_later_full (p : N) (g : FFLateralSite) (n j : TreeN)
+-    (hj : TreeN.PathLT n j) : ffAtlasTailRead p g (ffLateralOut p g n) j = ffLateralOut p g n := by
++    (hj : TreeN.PathLE n j) : ffAtlasTailRead p g (ffLateralOut p g n) j = ffLateralOut p g n := by
+   change D p (ffLateralOut p g n) (P p (ffAtlasTailCut g j) (ffLateralOut p g n)) = ffLateralOut p g n
+   rw [show P p (ffAtlasTailCut g j) (ffLateralOut p g n) = Z p from
+     ff_record_tail_before_age_dark p g j n hj,p3gp_difference_zero_right]

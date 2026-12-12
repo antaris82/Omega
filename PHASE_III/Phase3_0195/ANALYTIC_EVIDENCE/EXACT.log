@@ -1,0 +1,6 @@
+PASS: 25600 exact quadratic-read, margin and product identities
+PASS: 3774 exact count-partition, mean, variance, integrated mass and tail-bound checks
+N=4: L=0.684720866198, R=0.118024170799, tie=0.197254963003, total exactly one
+N=16: L=0.926677668663, R=0.035421201586, tie=0.037901129751, total exactly one
+N=64: L=0.999184004366, R=0.000437374647, tie=0.000378620987, total exactly one
+N=256: L=0.999999999934, R=0.000000000037, tie=0.000000000030, total exactly one

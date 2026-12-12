@@ -1,0 +1,15 @@
+'LocalStar.Rootless.ff_xor_inflationary_translation' does not depend on any axioms
+'LocalStar.Rootless.ff_xor_swap_fixed' does not depend on any axioms
+'LocalStar.Rootless.ff_xor_left_priority_sound' does not depend on any axioms
+'LocalStar.Rootless.ff_xor_left_priority_live' does not depend on any axioms
+'LocalStar.Rootless.ff_xor_right_priority_sound' does not depend on any axioms
+'LocalStar.Rootless.ff_xor_right_priority_live' does not depend on any axioms
+'LocalStar.Rootless.ff_xor_lost_positive' does not depend on any axioms
+'LocalStar.Rootless.ff_xor_native_truth_table' depends on axioms: [propext, Quot.sound]
+'LocalStar.Rootless.ff_xor_native_both_survive_translation' depends on axioms: [propext, Quot.sound]
+'LocalStar.Rootless.ff_xor_native_context_free_obstruction' depends on axioms: [propext, Quot.sound]
+'LocalStar.Rootless.ff_xor_native_swap_obstruction' depends on axioms: [propext, Quot.sound]
+'LocalStar.Rootless.ff_xor_no_monotone_completion' does not depend on any axioms
+'LocalStar.Rootless.ff_xor_native_no_monotone_resolution' depends on axioms: [propext, Quot.sound]
+'LocalStar.Rootless.ff_xor_native_energy_bits' depends on axioms: [propext, Quot.sound]
+'LocalStar.Rootless.ff_xor_native_energy_monotone_obstruction' depends on axioms: [propext, Quot.sound]

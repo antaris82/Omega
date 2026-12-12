@@ -1,0 +1,107 @@
+{
+  "comparison": "Unpatched Phase 3.0143 host-confirmed source; actual scoped 3.0143 graph and premise exports",
+  "original_zip_sha256": "22187f54fcfede8a54cbdec786c843c3e2f13f20aa141a83af89030202ebe798",
+  "baseline_sha256": "b466fe77a2e52b446cef3909a3bb6c3add977c4ada9c2f8256e1a27e7b99a680",
+  "added": {
+    "PHASE_III/Phase3_0144/CANDIDATE_INDEX.tsv": "622762d266ae50ef5941822ec3ba87f081801e44aadc02e07b978d3edf1fdcb8",
+    "PHASE_III/Phase3_0144/EXACT_CHECK.log": "9c3a2a016f12eada5bed8b59e673d22cefe1d89dbd8a82663cc939ac1ea23d30",
+    "PHASE_III/Phase3_0144/EXACT_CHECK.py": "a5ccc422a17635367124ebdae18def21f69d195c318f9e0a7fce7899539f6ca7",
+    "PHASE_III/Phase3_0144/FrontOperators.lean": "5589450bd81b09a3924475f88c6da2ad5f76e8406ba7db4f19735ad6f5901ba4",
+    "PHASE_III/Phase3_0144/FrontPackets.lean": "948e4bc7ac99e58026ba8b38dcee671183e8079a561271830206a8489f8f80ec",
+    "PHASE_III/Phase3_0144/HOST_EVIDENCE/CLAUDE_TO_CHATGPT_PHASE3_0143_PROTECTED_RECORD_REVIEW.md": "1b55306c648979a2559ff2285464d502605ca7fb8b3bd5a7a4d8207eacee68a7",
+    "PHASE_III/Phase3_0144/HOST_EVIDENCE/CNNA_3_0143_ProtectedRecord_countercheck.ipynb": "7d58588a1dbcb8d138284bce429c851a0ed7f0bd85534d62bdf4379d92839a91",
+    "PHASE_III/Phase3_0144/HOST_EVIDENCE/HOST_BASELINE_3.0143.json": "b466fe77a2e52b446cef3909a3bb6c3add977c4ada9c2f8256e1a27e7b99a680",
+    "PHASE_III/Phase3_0144/HOST_EVIDENCE/HOST_PASS.txt": "b5d09cdea5207988ec443075fdbd23035377180962e862bad32c1cda0c25cd0b",
+    "PHASE_III/Phase3_0144/HOST_EVIDENCE/HOST_STATUS_3.0143.tsv": "fa138b01469aae5418fa6257072e9e2c0bf4e8db40053ae2279954f3430c9827",
+    "PHASE_III/Phase3_0144/HOST_EVIDENCE/INTEGRATION_PLAN.json": "7bf28a746b03b9d8faacb728542e7b9afe4fc3e4961dee2baeae7cc2a1fa1366",
+    "PHASE_III/Phase3_0144/HOST_EVIDENCE/ISOLATED_CANDIDATE_INDEX_3.0143.tsv": "dfe9340c80edeb4b7153208b359284b510e18525532c3430a273d615b60ca154",
+    "PHASE_III/Phase3_0144/HOST_EVIDENCE/KNOWLEDGE_MERGE.json": "e2a055adf84cd51d27a4be2f0f279ac77285ddb6fb36f25e0126cd168b12b9e7",
+    "PHASE_III/Phase3_0144/HOST_EVIDENCE/Phase3_0143_HOSTLOGS.zip": "5569c5b2bf7c420c300ebf2331253245a3812f1ba1e1c3ef109f068b46e59cd5",
+    "PHASE_III/Phase3_0144/HOST_EVIDENCE/delta_premises.log": "08779fc1208b260f7f928290c3eab11916522c1b338a036a283f9849b04a8b02",
+    "PHASE_III/Phase3_0144/HOST_EVIDENCE/graph.tsv": "bb104e14698122b51431f714ee73e729e2dacf97fd1184e256a553436f398986",
+    "PHASE_III/Phase3_0144/OutputTransport.lean": "4477497f8c41bc58f7a53ed2e015269905b1d630b71606e76af1550b451b4cf3",
+    "PHASE_III/Phase3_0144/RESEARCH_FINDINGS.md": "68f7eac2ac66b4466d7ad443e48198a124d5fb95e1a252e78ecf040475247df7",
+    "PHASE_III/Phase3_0144/STAGING.json": "9ecc4ece2e81738e16e405d7300c644fc29808b4a1d8673ff97c763528e303f9",
+    "tools/host/integrate_0144.sh": "8d4b3ac6621ee38ee2006ab1a90524572eaa051f2c666d72579d3aa61b2c0f07",
+    "tools/host/prepare_0144.py": "b3d8f6093d36d1bba21fc925c195b3bb2593d8092f874c341bf85ec0c07bdd6f"
+  },
+  "changed": {
+    "CONTINUUM_RESEARCH/MAIN_THREAD.json": {
+      "old": "9febf3731675c40d4b01d8695717950f9706e9e4fea75bb61fd4e2b6344ee2c5",
+      "new": "80b4a058a096553f3ee70868687e0f7b70896fdf8b9b20d60aa0ac316d91b24e"
+    },
+    "CONTINUUM_RESEARCH/SOURCE_ANCHORS.tsv": {
+      "old": "d14c63fc7bd1a007bcfe919979a28b6ce39a66eae93b525d2e76d85c99af1b94",
+      "new": "6f4fe843ed40e97b822af51802d94ed78d435a0b04790dd38258896819618cfc"
+    },
+    "CONTINUUM_RESEARCH/STRUCTURE_INDEX.tsv": {
+      "old": "59f1d04a091ac23cb6c37aa3ec4175921c680c7abe808165ce1fa0e0ef4e4eb4",
+      "new": "8795a22b46b5bc30554b74875081aaf3b279a06fe97b899ad6504dda028b8faa"
+    },
+    "CONTINUUM_RESEARCH/UNIFIED_THREAD.json": {
+      "old": "c249e7e074a79c8321df5e17cc1fcc49323bcf4ab1e1509b523760756a882bc0",
+      "new": "706db31569dd8a2e7a8a50915acf4c9d11babcadb5e08badc0c8f040014e99d8"
+    },
+    "PHASE_II/HAUPTFADEN_HILBERT_R79/CURRENT_KERNEL/PROVENANCE.json": {
+      "old": "8e196fe6314f2828e875b8fd29649c22aa29e3694fc50d4f1ada3ca4d6b6c3dd",
+      "new": "8336c4fc965456bc15bbd2f797c2f0bce4bce9b39baafd4b5c0f46d61bcaa1b3"
+    },
+    "PHASE_II/HAUPTFADEN_HILBERT_R79/CURRENT_KERNEL/graph.tsv": {
+      "old": "17accd6cceb1e73686992acb35a0ca60b577ede8ed099b49b54813dad01e28a4",
+      "new": "5d73d4eb14ebefdbc4675daba9635ba5e5d24152d2fa225267c87cb436dfc094"
+    },
+    "PHASE_II/HAUPTFADEN_HILBERT_R79/HAUPTFADEN_HILBERT.json": {
+      "old": "7e11edda45a7f11b9a2fddd41f585d927aff2bf30a7b68420dc829817f4f3dee",
+      "new": "b8ee39d6025e5b70f510bb591f52834ff57e0444a7c942838604c6d0d624129f"
+    },
+    "PHASE_II/KNOWLEDGE_BASE_REV43/GENERATED/KNOWLEDGE_PROJECTION.json": {
+      "old": "1170d1214759b52a9bdef2e4ca6052bf6fb99a2cb7c3dd299547d7f19f9af5a5",
+      "new": "ebc04269c989c148a1acc60b5cb179bf8cd6e5621086ce2292d108f12ec381e9"
+    },
+    "PHASE_II/KNOWLEDGE_BASE_REV43/GENERATED/VALIDATION_REPORT.json": {
+      "old": "96150744f1ceb4092f2583596e87c0567c60a078d95ffe97ad72ac7dc3f1f5dd",
+      "new": "2319ec789cbee59fbf1eb4b1b89897b0a9f6c6609f55b260eaa609096e5754b9"
+    },
+    "PHASE_II/KNOWLEDGE_CHAIN_ARCHIVES.json": {
+      "old": "f744651b9acfafb4db8011fe137d70fbe802d0c05bbd4d16d82c8784917de19d",
+      "new": "9be6e3815dc391bbd32ce2aad46842646dbbd8547c2fa67b705d43c8d122841a"
+    },
+    "PHASE_III/Phase3_0125/ENDPOINT_POLICY.json": {
+      "old": "447e18b69b83c902bb1e9d54e5ef406d2ce5c84eb8cc5ed9e339b6e9840ab41f",
+      "new": "df694f959e6c82d5fe01bbaeb2697d2259c034fcc5bdef047b366d09189733e0"
+    },
+    "RESEARCH_REGISTRY.json": {
+      "old": "281099577c8a1c7d11645aba57f8065115d9a51a883bceae1e4ab7f345ba2fb3",
+      "new": "1d51089799855820993b132779d9fb0fbeb5f03604108e8fd55a77356a5efc57"
+    },
+    "lakefile.toml": {
+      "old": "0b3df4e57bf4e3316acd8ed04a8635ce7b822984abf03eaf7a0bbb07d028147f",
+      "new": "b9dad80b8b0cf27059337c13c637da8c1b9a7877b0c152de0bf453ee1ad9b89a"
+    },
+    "tools/export/ExportDeps_All.lean": {
+      "old": "5dadc9a1c8a81775040ec8482b15117c7289dc937d5b46d71910fcfed4edf907",
+      "new": "5e3dc998c69d7ddb0be873c96f64bb93f579e6683074191801c4124a4d8c8e86"
+    },
+    "tools/export/PROJECT_MODULES.tsv": {
+      "old": "2f56f1bc8aa3e67e35632fd34ca9b0c24a344362c2f25bb7c2c5184ba927f99b",
+      "new": "4199bb224131f0081e4b14b4d5f0305fd56e6f14a02427a9e58ece121df7322a"
+    },
+    "tools/fadenkarte/FAEDEN_KONFIG.json": {
+      "old": "c6e9c5d2baeb8835a6239c4fa014f7139e02bbeabc96bd9cc66669b31f4078e5",
+      "new": "470be1d269875b8346f329c0c7d932f1a2a6353beaf3dc2a61831c648d19f91c"
+    },
+    "tools/host/check_staged.py": {
+      "old": "e5f496782ef12b163e9e8fff63675108f6ab9696744a7d4623e1228f3ddc86e1",
+      "new": "933271695a57ae172caf1d9987f2ebf67b7ab76b813f9ddf9093ae3078a51b41"
+    },
+    "tools/host/test_staged_gate.py": {
+      "old": "3c9c0395b3005b99f132b54ad72126feefccc01dbb5d8002cfa11072e9d3e482",
+      "new": "2adbd11c4f0e565dc2d2ed42da451428c7bf1e05e984f0d766c24cda8be6c7db"
+    }
+  },
+  "removed": {},
+  "excludes": [
+    "CLEAN_MANIFEST.tsv",
+    "PHASE_III/Phase3_0144/DELIVERY_DELTA.json"
+  ]
+}

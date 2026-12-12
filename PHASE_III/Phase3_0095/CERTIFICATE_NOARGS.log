@@ -1,0 +1,2 @@
+usage: CERTIFICATE_PREFLIGHT.py [-h] [--threshold THRESHOLD] paths [paths ...]
+CERTIFICATE_PREFLIGHT.py: error: the following arguments are required: paths

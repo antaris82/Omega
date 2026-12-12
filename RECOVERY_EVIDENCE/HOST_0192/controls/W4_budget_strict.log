@@ -1,0 +1,7 @@
+/home/claude/p3gu/controls/W4_budget_strict.lean:22:4: error: Type mismatch
+  ff_foil_fresh_prefix_budget p g x n
+has type
+  E p (P p (ffPhaseOutput g) x) + ffFoilFreshEnergy p g x n ≤ E p x
+but is expected to have type
+  E p (P p (ffPhaseOutput g) x) + ffFoilFreshEnergy p g x n < E p x
+'LocalStar.Rootless.w4' depends on axioms: [propext, sorryAx, Quot.sound]

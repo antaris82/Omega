@@ -1,0 +1,11 @@
+{
+  "host_basis": "R68 incremental delta PASS, R67 full release",
+  "new_productive_module": "ConsolidatedR69.PinnedCompleteLowerBound",
+  "new_productive_source_sha256": "9df520cd231ed9abf139792a13e726a6b7a838318189baacbaa9c45ad480410e",
+  "isolated_host_axioms": "[propext, Quot.sound]",
+  "new_candidate": "RestrictedHaarAssembly.lean",
+  "new_candidate_status": "NOT_RUN",
+  "r69_delta_status": "NOT_RUN",
+  "editorial_gate": "NOT_READY",
+  "full_release": "NOT_RUN"
+}

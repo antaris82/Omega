@@ -1,0 +1,67 @@
+{
+  "inputs": [
+    {
+      "name": "CNNA_Word_List_Complement_Lean_Review.zip",
+      "sha256": "b9a8740dd275e79a832239bb3c0549885804821bd1507b00780ea5638d4c7666",
+      "members": {
+        "README.md": "3b877aabc60973a6849891f07246c52dfdc02105d523f55a033e60032eadb25e",
+        "VERIFY.sh": "c2709d1f0cbc2b056da0e0c1d50515febc1c234c4a5482a543e50f449fbd22b6",
+        "VALIDATION.log": "22178117823a8e872dc04655a357faf3f26a0f5d18692fc0f2d44cbd75fd853b",
+        "ComplementReflectionWords.lean": "c8f347d85c9b101ba1f5eeac35c83dfeb9e5284cafd74bb6c4704ae47f7a712a",
+        "ComplementWordGenesis.lean": "a180e744026701a762a6aa17ed3a1d8d09697ca702d55c18f8520db97c4e3f3e",
+        "ComplementWordResponse.lean": "5929fb7d2c785f090584a19c51ee15f86dcc4f5622408e1d56ccfbf4155d0a33",
+        "GenesisEdgePreparation.lean": "78bd85c31692267ddafe800dcc5cf2aaf0dda9a9e976a11884164eea6df4f01e",
+        "GenesisResponseOrder.lean": "42d0543b44e062d6ffdd66d74e0cbc2d568a83b90c706252f0523cb07885af4b",
+        "ResponseComplementNet.lean": "99102ecea1daa1947171da2e9bfa023c040c08aac556291fedf335543a0dbac2",
+        "ResponseCoreResolution.lean": "374cec522e5202b02d983d54b8fc68ed89d0f1864cf57a9d816818825fca4773"
+      }
+    },
+    {
+      "name": "CNNA_Fork_Mixed_Response_Words_Lean_Review.zip",
+      "sha256": "d02878169bbdd424021da24e061e98dbed3bc04c7966d9578b3347149a692e11",
+      "members": {
+        "README.md": "83f8e00b7e846c39cbe1094c2d115e0601714ed46bad19a98f5b96fe4798ea14",
+        "VERIFY.sh": "756a453dc092aa0dcd1c91106272df64d61f78aeb5709597cb26a9c4d87e43fb",
+        "VALIDATION.log": "2fa7e82ac1ba507afff00bfbeb4c95d183b2cccd11de3cd4ba4f5c31eb432868",
+        "BinaryTernaryMixedReadout.lean": "9c330069dfdfd5832f21286d638440c04fbabba90683c638fdb9c627db1ca62f",
+        "ComplementForkDynamics.lean": "73665282055a9f5b3dcd1787748c30dc5e13d60370873902ed2ddfa2e35e6e5c",
+        "ComplementMixedEdge.lean": "de4f1c71d1d545f8ca87364c2da0d0929e03e79820c4c065df943e3cccd2eba3",
+        "ComplementPhaseRecovery.lean": "c4a03e4b2fe3d7fc32e4f3df40ceccbf65199611a20b3a0f177c09b3ecca9f33",
+        "ComplementReflectionWords.lean": "c8f347d85c9b101ba1f5eeac35c83dfeb9e5284cafd74bb6c4704ae47f7a712a",
+        "ComplementWordGenesis.lean": "a180e744026701a762a6aa17ed3a1d8d09697ca702d55c18f8520db97c4e3f3e",
+        "ComplementWordResponse.lean": "5929fb7d2c785f090584a19c51ee15f86dcc4f5622408e1d56ccfbf4155d0a33",
+        "GenesisEdgePreparation.lean": "78bd85c31692267ddafe800dcc5cf2aaf0dda9a9e976a11884164eea6df4f01e",
+        "GenesisResponseOrder.lean": "42d0543b44e062d6ffdd66d74e0cbc2d568a83b90c706252f0523cb07885af4b",
+        "ResponseComplementNet.lean": "99102ecea1daa1947171da2e9bfa023c040c08aac556291fedf335543a0dbac2",
+        "ResponseCoreResolution.lean": "374cec522e5202b02d983d54b8fc68ed89d0f1864cf57a9d816818825fca4773"
+      }
+    },
+    {
+      "name": "CNNA_Adjoint_Words_Complement_Response_Lean_Review.zip",
+      "sha256": "24e08382d6750de5444d85c9c473026fa720e9a4f7f2d6fad73d83c4faf183f9",
+      "members": {
+        "README.md": "1b941c956e546453bf2f08d164a17509f2c3c2630f0873efafcc9440c7dbf61a",
+        "VERIFY.sh": "0c2403266a0e0712fd8b2c012adaa2877d8826955c2cc27d01c0e77dafd4f498",
+        "VALIDATION.log": "2bdf1fb5bbcbcef2b842200df907d95b0cd2f0e1d015d359225ff0488dd2fb1d",
+        "AdjointComplementResponse.lean": "676a72373438bbff48d96d9804483d5631026ecbdbe9618945bfbf7abc216685",
+        "AdjointHaarPackets.lean": "9d2d32f0d1652c89b580248387f65d92bfc4dc7847bba904411478bfaf22a264",
+        "AdjointLayerOscillation.lean": "f92c83be4cac7fd9138210670e653d29293c0adac99452729a939180b4a3cf2f",
+        "AdjointPrimitiveBoundary.lean": "944b938e2af843212719a3f71f0cd49e79471366306671e350658c23940d8d56",
+        "AdjointWordPair.lean": "ee018dd79f44e9bb561cdb083ae0a15c0fb0e789e4d5f64d973e0c9cb5aea78f",
+        "ComplementForkDynamics.lean": "73665282055a9f5b3dcd1787748c30dc5e13d60370873902ed2ddfa2e35e6e5c",
+        "ComplementReflectionWords.lean": "c8f347d85c9b101ba1f5eeac35c83dfeb9e5284cafd74bb6c4704ae47f7a712a",
+        "ComplementWordGenesis.lean": "a180e744026701a762a6aa17ed3a1d8d09697ca702d55c18f8520db97c4e3f3e",
+        "ComplementWordResponse.lean": "5929fb7d2c785f090584a19c51ee15f86dcc4f5622408e1d56ccfbf4155d0a33",
+        "GenesisEdgePreparation.lean": "78bd85c31692267ddafe800dcc5cf2aaf0dda9a9e976a11884164eea6df4f01e",
+        "GenesisResponseOrder.lean": "42d0543b44e062d6ffdd66d74e0cbc2d568a83b90c706252f0523cb07885af4b",
+        "ResponseComplementNet.lean": "99102ecea1daa1947171da2e9bfa023c040c08aac556291fedf335543a0dbac2",
+        "ResponseCoreResolution.lean": "374cec522e5202b02d983d54b8fc68ed89d0f1864cf57a9d816818825fca4773"
+      }
+    }
+  ],
+  "notes": [
+    "Identical dependency sources are reused once; GenesisResponseOrder has only a corrected end/print newline.",
+    "All staged sources are uncompiled after import alignment and removal of file-wide resource options.",
+    "Review builds were detached against 3.0125; they are not current canonical builds."
+  ]
+}

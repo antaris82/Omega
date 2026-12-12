@@ -1,0 +1,3 @@
+PASS verified baseline 1946 modules; host log profiles 66 isolated and 12 integrated; graph append {'N': 12, 'T': 172, 'V': 422} totals {'N': 31418, 'T': 333364, 'V': 706560}
+PASS imported premises 11
+PASS prepared Lake inventory 1952 static candidates 20 continuum anchors 392 productive 306 reachability 4135 chain 87

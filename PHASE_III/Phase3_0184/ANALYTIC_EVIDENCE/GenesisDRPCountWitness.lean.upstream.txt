@@ -1,0 +1,45 @@
+import Std
+namespace GenesisDRPCountWitness
+set_option autoImplicit false
+
+def outA : List Int := [-2,1,-2,1,-2,-2]
+def outB : List Int := [2,-2,-1,-2,-1,-2]
+def driveA : List Rat := ([-238,638,-49,386,287,1862] : List Rat).map (· / 481)
+def driveB : List Rat := ([62,238,1286,49,1538,-287] : List Rat).map (· / 481)
+def hA : Rat := 18248/3367
+def hB : Rat := -16136/3367
+
+def evolve (h : Rat) : List Rat → List Rat × Rat
+    | [] => ([],h)
+    | a :: xs =>
+        let q := evolve (a - 3/4*h) xs
+        ((-3/4*a - 7/16*h) :: q.1,q.2)
+
+def acorr (n : Nat) (xs : List Rat) : List Rat :=
+    (List.range n).map (fun k => ((List.range n).map
+      (fun i => xs[i]?.getD 0 * xs[(i+k)%n]?.getD 0)).foldl (· + ·) 0)
+
+def branchCounts (parity : Nat) (xs : List Int) : Nat × Nat :=
+    let ii := (List.range 3).map (fun n => (2*n+parity)%6)
+    let pair := ii.map (fun i => (xs[i]?.getD 0,xs[(i+1)%6]?.getD 0))
+    ((pair.filter (fun (u,v) => u+v != 0)).length,
+      (pair.filter (fun (u,v) => u-v != 0)).length)
+
+theorem periodic_realization :
+    evolve hA driveA = (outA.map (fun (z : Int) => (z : Rat)),hA) ∧
+    evolve hB driveB = (outB.map (fun (z : Int) => (z : Rat)),hB) := by
+    decide +kernel
+
+theorem same_complete_periodic_source_moments :
+    acorr 6 driveA = [18,0,9,0,9,0] ∧ acorr 6 driveB = [18,0,9,0,9,0] := by
+    decide +kernel
+
+theorem opposite_support_counts_both_origins :
+    branchCounts 0 outA = (3,2) ∧ branchCounts 1 outA = (3,2) ∧
+    branchCounts 0 outB = (2,3) ∧ branchCounts 1 outB = (2,3) := by
+    decide +kernel
+
+#print axioms periodic_realization
+#print axioms same_complete_periodic_source_moments
+#print axioms opposite_support_counts_both_origins
+end GenesisDRPCountWitness

@@ -1,0 +1,28 @@
+{
+  "baseline": "incremental:768b3b13cbd55328",
+  "last_full_release": "3.0004",
+  "changed": [
+    "Phase3_0191.GenesisFoilAffineSegment",
+    "Phase3_0191.GenesisFoilCellMixing",
+    "Phase3_0191.GenesisFoilRaceBudget",
+    "Phase3_0191.GenesisFoilRotationMoments"
+  ],
+  "affected": [
+    "Phase3_0191.GenesisFoilAffineSegment",
+    "Phase3_0191.GenesisFoilCellMixing",
+    "Phase3_0191.GenesisFoilRaceBudget",
+    "Phase3_0191.GenesisFoilRotationMoments"
+  ],
+  "optional_libraries": [],
+  "math_audit": [
+    "Phase3_0191.GenesisFoilAffineSegment",
+    "Phase3_0191.GenesisFoilCellMixing",
+    "Phase3_0191.GenesisFoilRaceBudget",
+    "Phase3_0191.GenesisFoilRotationMoments"
+  ],
+  "technical_audits": [],
+  "scope": "source delta plus reverse import closure; no fresh global premise/T/V export",
+  "baseline_sha256": "24daace9111b581e9295fefeafb63c22afdf4d8e5aefbb0fee4e9e2aa3217c6d",
+  "premise_export_requested": true,
+  "graph_export_requested": true
+}

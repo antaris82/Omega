@@ -1,0 +1,2391 @@
+START 2026-12-05T10:43:35+00:00
+TARGET Kinematics
+⚠ [3549/3720] Replayed Kinematics.Herm2
+warning: Kinematics/Herm2.lean:67:71: Unused tactic linter: `<;>` should be replaced with `;` or be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: Kinematics/Herm2.lean:67:71: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: Kinematics/Herm2.lean:76:40: Unused tactic linter: `<;>` should be replaced with `;` or be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: Kinematics/Herm2.lean:76:44: Unused tactic linter: `ring` does nothing.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: Kinematics/Herm2.lean:76:44: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+warning: Kinematics/Herm2.lean:144:25: This simp argument is unused:
+  ← Complex.ofReal_pow
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [Complex.ext_iff]
+
+Note: Simp arguments with `←` have the additional effect of removing the other direction from the simp set, even if the simp argument itself is unused. If the hint above does not work, try replacing `←` with `-` to only get that effect and silence this warning.
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Kinematics/Herm2.lean:172:8: This simp argument is unused:
+  Complex.star_def
+
+Hint: Omit it from the simp argument list.
+  [apply] simp at h2
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Kinematics/Herm2.lean:194:57: This simp argument is unused:
+  Matrix.one_apply
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [PP, PM]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Kinematics/Herm2.lean:216:67: This simp argument is unused:
+  Matrix.one_apply
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [D]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Kinematics/Herm2.lean:219:45: This simp argument is unused:
+  Complex.ext_iff
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [D, mul_apply, Fin.sum_univ_succ]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Kinematics/Herm2.lean:221:71: This simp argument is unused:
+  Complex.ext_iff
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [D]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Kinematics/Herm2.lean:224:47: This simp argument is unused:
+  Matrix.one_apply
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [D, Algebra.algebraMap_eq_smul_one]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Kinematics/Herm2.lean:219:62: Unused tactic linter: `<;>` should be replaced with `;` or be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: Kinematics/Herm2.lean:219:66: Unused tactic linter: `ring` does nothing.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: Kinematics/Herm2.lean:219:66: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+warning: Kinematics/Herm2.lean:296:43: This simp argument is unused:
+  Complex.ext_iff
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [hMat, PP, PM, offDiag, E12, E21]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Kinematics/Herm2.lean:320:57: This simp argument is unused:
+  Matrix.one_apply
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [sigma0, Matrix.conjTranspose_apply]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Kinematics/Herm2.lean:341:48: This simp argument is unused:
+  Matrix.one_apply
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [sigma3, mul_apply, Fin.sum_univ_succ]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Kinematics/Herm2.lean:348:48: This simp argument is unused:
+  Matrix.one_apply
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [hMat, sigma0, sigma1, sigma2, sigma3, Complex.ext_iff, Complex.real_smul]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Kinematics/Herm2.lean:349:25: Unused tactic linter: `<;>` should be replaced with `;` or be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: Kinematics/Herm2.lean:349:25: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: Kinematics/Herm2.lean:366:68: This simp argument is unused:
+  Matrix.one_apply
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [sigmaH, sigmaF, sigma0, sigma1, sigma2, sigma3, hMat, Pi.basisFun_apply, Complex.ext_iff]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Kinematics/Herm2.lean:367:29: This simp argument is unused:
+  Complex.ext_iff
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [sigmaH, sigmaF, sigma0, sigma1, sigma2, sigma3, hMat, Matrix.one_apply, Pi.basisFun_apply]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Kinematics/Herm2.lean:376:46: This simp argument is unused:
+  mul_apply
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [sigmaF, sigma1, sigma2, sigma3, Fin.sum_univ_succ, Matrix.one_apply, Complex.ext_iff]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Kinematics/Herm2.lean:376:57: This simp argument is unused:
+  Fin.sum_univ_succ
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [sigmaF, sigma1, sigma2, sigma3, mul_apply, Matrix.one_apply, Complex.ext_iff]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Kinematics/Herm2.lean:376:76: This simp argument is unused:
+  Matrix.one_apply
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [sigmaF, sigma1, sigma2, sigma3, mul_apply, Fin.sum_univ_succ, Complex.ext_iff]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Kinematics/Herm2.lean:383:76: This simp argument is unused:
+  Matrix.one_apply
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [sigmaF, sigma1, sigma2, sigma3, mul_apply, Fin.sum_univ_succ, Complex.ext_iff]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Kinematics/Herm2.lean:384:10: This simp argument is unused:
+  Complex.ext_iff
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [sigmaF, sigma1, sigma2, sigma3, mul_apply, Fin.sum_univ_succ, Matrix.one_apply]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Kinematics/Herm2.lean:384:27: Unused tactic linter: `<;>` should be replaced with `;` or be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: Kinematics/Herm2.lean:384:31: Unused tactic linter: `ring` does nothing.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: Kinematics/Herm2.lean:384:31: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+warning: Kinematics/Herm2.lean:389:6: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: Kinematics/Herm2.lean:425:34: This simp argument is unused:
+  Pi.smul_apply
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [a, b, Pi.sub_apply] at this
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+⚠ [3551/3720] Replayed Kinematics.Minkowski4
+warning: Kinematics/Minkowski4.lean:40:53: This simp argument is unused:
+  Matrix.diagonal_apply
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [J4]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Kinematics/Minkowski4.lean:45:32: This simp argument is unused:
+  Fin.sum_univ_succ
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [J4, Matrix.mul_apply, Matrix.diagonal_apply, Matrix.one_apply]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Kinematics/Minkowski4.lean:45:74: This simp argument is unused:
+  Matrix.one_apply
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [J4, Matrix.mul_apply, Fin.sum_univ_succ, Matrix.diagonal_apply]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Kinematics/Minkowski4.lean:175:4: This simp argument is unused:
+  Matrix.one_apply
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [Matrix.mul_apply, Fin.sum_univ_succ, J4, Matrix.diagonal_apply, Matrix.transpose_apply] at this
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Kinematics/Minkowski4.lean:182:4: This simp argument is unused:
+  Matrix.one_apply
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [Matrix.mul_apply, Fin.sum_univ_succ, J4, Matrix.diagonal_apply, Matrix.transpose_apply] at this
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Kinematics/Minkowski4.lean:210:2: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+warning: Kinematics/Minkowski4.lean:227:30: This simp argument is unused:
+  Fin.sum_univ_succ
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [Matrix.mul_apply, J4, Matrix.diagonal_apply, Matrix.transpose_apply]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Kinematics/Minkowski4.lean:284:79: This simp argument is unused:
+  Matrix.one_apply
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [rotZ, Matrix.mul_apply, Fin.sum_univ_succ, Matrix.transpose_apply]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Kinematics/Minkowski4.lean:293:79: This simp argument is unused:
+  Matrix.one_apply
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [rotY, Matrix.mul_apply, Fin.sum_univ_succ, Matrix.transpose_apply]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+⚠ [3593/3720] Replayed Kinematics.Task6Cone
+warning: Kinematics/Task6Cone.lean:30:4: This simp argument is unused:
+  ← Complex.ofReal_pow
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [dotProduct, mulVec, Fin.sum_univ_two, Herm2.hMat, Complex.ext_iff, Pi.star_apply]
+
+Note: Simp arguments with `←` have the additional effect of removing the other direction from the simp set, even if the simp argument itself is unused. If the hint above does not work, try replacing `←` with `-` to only get that effect and silence this warning.
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Kinematics/Task6Cone.lean:178:6: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+⚠ [3594/3720] Replayed Kinematics.Task6Jordan
+warning: Kinematics/Task6Jordan.lean:71:45: Variable name `hH` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hH
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+⚠ [3595/3720] Replayed Kinematics.Task7Trace
+warning: Kinematics/Task7Trace.lean:144:59: This simp argument is unused:
+  Matrix.one_apply
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [E00, E11]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+⚠ [3598/3720] Replayed Kinematics.Task7Jordan
+warning: Kinematics/Task7Jordan.lean:41:32: Unused tactic linter: `trivial` does nothing.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+⚠ [3601/3720] Replayed Kinematics.SpinLorentz
+warning: Kinematics/SpinLorentz.lean:138:60: This simp argument is unused:
+  Pi.single_apply
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [hMat, sigmaF, sigma0, sigma1, sigma2, sigma3, Matrix.one_apply]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Kinematics/SpinLorentz.lean:138:77: This simp argument is unused:
+  Matrix.one_apply
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [hMat, sigmaF, sigma0, sigma1, sigma2, sigma3, Pi.single_apply]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Kinematics/SpinLorentz.lean:216:4: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+warning: Kinematics/SpinLorentz.lean:258:25: Unused tactic linter: `<;>` should be replaced with `;` or be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: Kinematics/SpinLorentz.lean:258:25: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: Kinematics/SpinLorentz.lean:267:25: Unused tactic linter: `<;>` should be replaced with `;` or be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: Kinematics/SpinLorentz.lean:267:25: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: Kinematics/SpinLorentz.lean:301:52: Unused tactic linter: `<;>` should be replaced with `;` or be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: Kinematics/SpinLorentz.lean:303:8: Unused tactic linter: `ring` does nothing.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: Kinematics/SpinLorentz.lean:301:52: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+⚠ [3604/3720] Replayed Kinematics.SectorAlgebra
+warning: Kinematics/SectorAlgebra.lean:462:15: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+
+Hint: Replace the deprecated name:
+  S̵e̵t̵.̵m̵e̵m̵_̵s̵e̵t̵O̵f̵_̵e̵q̵S̲e̲t̲.̲m̲e̲m̲_̲o̲f̲P̲r̲e̲d̲_̲e̲q̲
+warning: Kinematics/SectorAlgebra.lean:467:15: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+
+Hint: Replace the deprecated name:
+  S̵e̵t̵.̵m̵e̵m̵_̵s̵e̵t̵O̵f̵_̵e̵q̵S̲e̲t̲.̲m̲e̲m̲_̲o̲f̲P̲r̲e̲d̲_̲e̲q̲
+⚠ [3606/3720] Replayed Kinematics.CarrierEquivalence
+warning: Kinematics/CarrierEquivalence.lean:51:4: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+warning: Kinematics/CarrierEquivalence.lean:88:0: Definition `Sector.commRingOfFinrankTwo` of class type is semireducible. Most type class instances should be instance-reducible, so consider marking this
+definition with `@[instance_reducible]`. If it is intentionally semireducible, this warning can be disabled with `set_option warn.classDefReducibility false`.
+⚠ [3607/3720] Replayed Kinematics.SectorLorentzGroup
+warning: Kinematics/SectorLorentzGroup.lean:443:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+⚠ [3609/3720] Replayed Kinematics.SpinFinal
+warning: Kinematics/SpinFinal.lean:34:14: This simp argument is unused:
+  Matrix.SpecialLinearGroup.coe_mul
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [Matrix.mul_apply, Fin.sum_univ_succ, Matrix.one_apply]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Kinematics/SpinFinal.lean:34:49: This simp argument is unused:
+  Matrix.mul_apply
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [Matrix.SpecialLinearGroup.coe_mul, Fin.sum_univ_succ, Matrix.one_apply]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Kinematics/SpinFinal.lean:34:67: This simp argument is unused:
+  Fin.sum_univ_succ
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [Matrix.SpecialLinearGroup.coe_mul, Matrix.mul_apply, Matrix.one_apply]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Kinematics/SpinFinal.lean:35:10: This simp argument is unused:
+  Matrix.one_apply
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [Matrix.SpecialLinearGroup.coe_mul, Matrix.mul_apply, Fin.sum_univ_succ]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Kinematics/SpinFinal.lean:44:16: This simp argument is unused:
+  Matrix.SpecialLinearGroup.coe_mul
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [Matrix.SpecialLinearGroup.coe_neg]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Kinematics/SpinFinal.lean:44:51: This simp argument is unused:
+  Matrix.SpecialLinearGroup.coe_neg
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [Matrix.SpecialLinearGroup.coe_mul]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+info: Kinematics/SpinFinal.lean:79:0: 'Herm2.hermCoordEquiv' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Kinematics/SpinFinal.lean:80:0: 'Herm2.det_coords' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Kinematics/SpinFinal.lean:81:0: 'Herm2.pauliBasis' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Kinematics/SpinFinal.lean:82:0: 'Herm2.pauli_anticommute' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Kinematics/SpinFinal.lean:83:0: 'Herm2.sigma3_eq_PP_sub_PM' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Kinematics/SpinFinal.lean:84:0: 'SpinLorentz.congruence_preserves_hermitian' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Kinematics/SpinFinal.lean:85:0: 'SpinLorentz.congruence_preserves_det' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Kinematics/SpinFinal.lean:86:0: 'SpinLorentz.rep_preserves_minkowski' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Kinematics/SpinFinal.lean:87:0: 'SpinLorentz.rep_isSO13Plus' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Kinematics/SpinFinal.lean:88:0: 'SpinLorentz.rep_kernel' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Kinematics/SpinFinal.lean:89:0: 'SpinLorentz.rep_surjective' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Kinematics/SpinFinal.lean:90:0: 'SpinLorentz.quotient_mulEquiv_SO13Plus' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Kinematics/SpinFinal.lean:91:0: 'SpinLorentz.psl2C_mulEquiv_SO13Plus' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Kinematics/SpinFinal.lean:92:0: 'SpinLorentz.v3_diagonal_restriction' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Kinematics/SpinFinal.lean:93:0: 'SpinLorentz.spin_lorentz_double_cover' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [3671/3720] Replayed Kinematics.DetPreserving
+warning: Kinematics/DetPreserving.lean:422:2: Unused tactic linter: `push_cast` does nothing.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+ℹ [3673/3720] Replayed Kinematics.DetPreservingQuotient
+info: Kinematics/DetPreservingQuotient.lean:348:0: 'SpinLorentz.mem_detPreserving_iff_norm_det_eq_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Kinematics/DetPreservingQuotient.lean:349:0: 'SpinLorentz.detPreserving_rep_kernel' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Kinematics/DetPreservingQuotient.lean:350:0: 'SpinLorentz.exists_SL_representative' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Kinematics/DetPreservingQuotient.lean:351:0: 'SpinLorentz.SL_representative_ambiguity' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Kinematics/DetPreservingQuotient.lean:352:0: 'SpinLorentz.detPreservingQuotient_mulEquiv_SO13Plus' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Kinematics/DetPreservingQuotient.lean:353:0: 'SpinLorentz.detPreservingQuotient_mulEquiv_SLQuotient' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Kinematics/DetPreservingQuotient.lean:354:0: 'SpinLorentz.exists_unit_phase_det_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Kinematics/DetPreservingQuotient.lean:355:0: 'SpinLorentz.SL_representative_pm' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Kinematics/DetPreservingQuotient.lean:356:0: 'SpinLorentz.twoGL_not_detPreserving' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Kinematics/DetPreservingQuotient.lean:357:0: 'SpinLorentz.circle_exists_square_root' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Kinematics/DetPreservingQuotient.lean:358:0: 'SpinLorentz.SL_lt_detPreserving' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Kinematics/DetPreservingQuotient.lean:359:0: 'SpinLorentz.v4_action_depends_only_on_phase_class' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Kinematics/DetPreservingQuotient.lean:360:0: 'SpinLorentz.group_dependency_theorem_v5' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [3674/3720] Replayed Kinematics.Task6Aut
+warning: Kinematics/Task6Aut.lean:262:2: `LinearEquiv.ofLinear` has been deprecated: Use `LinearEquiv.ofLinearMap` instead
+
+Hint: Replace the deprecated name:
+  LinearEquiv.ofLinearM̲a̲p̲
+⚠ [3679/3720] Replayed Kinematics.Task9Wide
+warning: Kinematics/Task9Wide.lean:121:8: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+⚠ [3681/3720] Replayed Kinematics.Task10Hyperbolic
+warning: Kinematics/Task10Hyperbolic.lean:160:2: `LinearEquiv.ofLinear` has been deprecated: Use `LinearEquiv.ofLinearMap` instead
+
+Hint: Replace the deprecated name:
+  LinearEquiv.ofLinearM̲a̲p̲
+⚠ [3700/3720] Replayed Kinematics.Task11SmoothShell
+warning: Kinematics/Task11SmoothShell.lean:101:15: `ContinuousLinearMap.smul_apply` has been deprecated: Use `smul_apply` instead
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.smul_apply` to `smul_apply x`).
+
+Hint: Replace the deprecated name:
+  C̵o̵n̵t̵i̵n̵u̵o̵u̵s̵L̵i̵n̵e̵a̵r̵M̵a̵p̵.̵s̵m̵u̵l̵_̵a̵p̵p̵l̵y̵s̲m̲u̲l̲_̲a̲p̲p̲l̲y̲
+warning: Kinematics/Task11SmoothShell.lean:101:60: `ContinuousLinearMap.zero_apply` has been deprecated: Use `zero_apply` instead
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.zero_apply` to `zero_apply x`).
+
+Hint: Replace the deprecated name:
+  C̵o̵n̵t̵i̵n̵u̵o̵u̵s̵L̵i̵n̵e̵a̵r̵M̵a̵p̵.̵zero_apply
+⚠ [3702/3720] Replayed Kinematics.Task11HyperbolicMetric
+warning: Kinematics/Task11HyperbolicMetric.lean:88:2: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+warning: Kinematics/Task11HyperbolicMetric.lean:127:6: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+⚠ [3706/3720] Replayed Kinematics.Task20ShellCurve
+warning: Kinematics/Task20ShellCurve.lean:167:4: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+⚠ [3707/3720] Replayed Kinematics.Task20ShellConnection
+warning: Kinematics/Task20ShellConnection.lean:48:28: `ContinuousLinearMap.add_apply` has been deprecated: Use `add_apply` instead
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.add_apply` to `add_apply x`).
+
+Hint: Replace the deprecated name:
+  C̵o̵n̵t̵i̵n̵u̵o̵u̵s̵L̵i̵n̵e̵a̵r̵M̵a̵p̵.̵a̵d̵d̵_̵a̵p̵p̵l̵y̵a̲d̲d̲_̲a̲p̲p̲l̲y̲
+warning: Kinematics/Task20ShellConnection.lean:50:28: `ContinuousLinearMap.smul_apply` has been deprecated: Use `smul_apply` instead
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.smul_apply` to `smul_apply x`).
+
+Hint: Replace the deprecated name:
+  C̵o̵n̵t̵i̵n̵u̵o̵u̵s̵L̵i̵n̵e̵a̵r̵M̵a̵p̵.̵s̵m̵u̵l̵_̵a̵p̵p̵l̵y̵s̲m̲u̲l̲_̲a̲p̲p̲l̲y̲
+warning: Kinematics/Task20ShellConnection.lean:95:34: `ContinuousLinearMap.add_apply` has been deprecated: Use `add_apply` instead
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.add_apply` to `add_apply x`).
+
+Hint: Replace the deprecated name:
+  C̵o̵n̵t̵i̵n̵u̵o̵u̵s̵L̵i̵n̵e̵a̵r̵M̵a̵p̵.̵a̵d̵d̵_̵a̵p̵p̵l̵y̵a̲d̲d̲_̲a̲p̲p̲l̲y̲
+warning: Kinematics/Task20ShellConnection.lean:103:28: `ContinuousLinearMap.smul_apply` has been deprecated: Use `smul_apply` instead
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.smul_apply` to `smul_apply x`).
+
+Hint: Replace the deprecated name:
+  C̵o̵n̵t̵i̵n̵u̵o̵u̵s̵L̵i̵n̵e̵a̵r̵M̵a̵p̵.̵s̵m̵u̵l̵_̵a̵p̵p̵l̵y̵s̲m̲u̲l̲_̲a̲p̲p̲l̲y̲
+warning: Kinematics/Task20ShellConnection.lean:126:13: `ContinuousLinearMap.add_apply` has been deprecated: Use `add_apply` instead
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.add_apply` to `add_apply x`).
+
+Hint: Replace the deprecated name:
+  C̵o̵n̵t̵i̵n̵u̵o̵u̵s̵L̵i̵n̵e̵a̵r̵M̵a̵p̵.̵a̵d̵d̵_̵a̵p̵p̵l̵y̵a̲d̲d̲_̲a̲p̲p̲l̲y̲
+warning: Kinematics/Task20ShellConnection.lean:126:44: `ContinuousLinearMap.smul_apply` has been deprecated: Use `smul_apply` instead
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.smul_apply` to `smul_apply x`).
+
+Hint: Replace the deprecated name:
+  C̵o̵n̵t̵i̵n̵u̵o̵u̵s̵L̵i̵n̵e̵a̵r̵M̵a̵p̵.̵s̵m̵u̵l̵_̵a̵p̵p̵l̵y̵s̲m̲u̲l̲_̲a̲p̲p̲l̲y̲
+warning: Kinematics/Task20ShellConnection.lean:146:13: `ContinuousLinearMap.neg_apply` has been deprecated: Use `neg_apply` instead
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.neg_apply` to `neg_apply x`).
+
+Hint: Replace the deprecated name:
+  C̵o̵n̵t̵i̵n̵u̵o̵u̵s̵L̵i̵n̵e̵a̵r̵M̵a̵p̵.̵n̵e̵g̵_̵a̵p̵p̵l̵y̵n̲e̲g̲_̲a̲p̲p̲l̲y̲
+warning: Kinematics/Task20ShellConnection.lean:146:44: `ContinuousLinearMap.add_apply` has been deprecated: Use `add_apply` instead
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.add_apply` to `add_apply x`).
+
+Hint: Replace the deprecated name:
+  C̵o̵n̵t̵i̵n̵u̵o̵u̵s̵L̵i̵n̵e̵a̵r̵M̵a̵p̵.̵a̵d̵d̵_̵a̵p̵p̵l̵y̵a̲d̲d̲_̲a̲p̲p̲l̲y̲
+warning: Kinematics/Task20ShellConnection.lean:147:4: `ContinuousLinearMap.coe_comp'` has been deprecated: Use `ContinuousLinearMap.coe_comp` instead
+
+Hint: Replace the deprecated name:
+  ContinuousLinearMap.coe_comp'̵
+warning: Kinematics/Task20ShellConnection.lean:192:13: `fderiv_id'` has been deprecated: Use `fderiv_fun_id` instead
+
+Hint: Replace the deprecated name:
+  f̵d̵e̵r̵i̵v̵_̵i̵d̵'̵f̲d̲e̲r̲i̲v̲_̲f̲u̲n̲_̲i̲d̲
+⚠ [3709/3720] Replayed Kinematics.Task10Shell
+warning: Kinematics/Task10Shell.lean:41:37: Unused tactic linter: `<;>` should be replaced with `;` or be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: Kinematics/Task10Shell.lean:41:37: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: Kinematics/Task10Shell.lean:293:2: `LinearEquiv.ofLinear` has been deprecated: Use `LinearEquiv.ofLinearMap` instead
+
+Hint: Replace the deprecated name:
+  LinearEquiv.ofLinearM̲a̲p̲
+warning: Kinematics/Task10Shell.lean:392:2: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+warning: Kinematics/Task10Shell.lean:445:31: Unused tactic linter: `<;>` should be replaced with `;` or be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: Kinematics/Task10Shell.lean:445:46: Unused tactic linter: `<;>` should be replaced with `;` or be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: Kinematics/Task10Shell.lean:445:31: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: Kinematics/Task10Shell.lean:445:46: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+⚠ [3714/3720] Replayed Kinematics.Task10Causal
+warning: Kinematics/Task10Causal.lean:61:0: Definition `Task10.causalPartialOrder` of class type is semireducible. Most type class instances should be instance-reducible, so consider marking this
+definition with `@[instance_reducible]`. If it is intentionally semireducible, this warning can be disabled with `set_option warn.classDefReducibility false`.
+⚠ [3716/3720] Replayed Kinematics.Task10Affine
+warning: Kinematics/Task10Affine.lean:61:0: Definition `Task10.eventTorsor` of class type is semireducible. Most type class instances should be instance-reducible, so consider marking this
+definition with `@[instance_reducible]`. If it is intentionally semireducible, this warning can be disabled with `set_option warn.classDefReducibility false`.
+ℹ [3718/3720] Replayed Kinematics.Task10Audit
+info: Kinematics/Task10Audit.lean:89:0: control OK: comparison declaration Task10.glorMulEquivSO13Plus does mention Mink4.SO13Plus
+info: Kinematics/Task10Audit.lean:89:0: control OK: comparison declaration Task10.gpMulEquivPoincare does mention Task10.PoincarePlus
+info: Kinematics/Task10Audit.lean:89:0: control OK: comparison declaration Task10.gBEquivSo13 does mention Task10.so13Mat
+info: Kinematics/Task10Audit.lean:89:0: control OK: comparison declaration Task10.gBEquivSo13 does mention Mink4.J4
+info: Kinematics/Task10Audit.lean:89:0: control OK: comparison declaration Task10.endToMat does mention Task9.spinToVec
+info: Kinematics/Task10Audit.lean:89:0: control OK: comparison declaration Task10.spinHermConj does mention Herm2.Herm
+info: Kinematics/Task10Audit.lean:89:0: audit OK: Task10.IntFuture (project-level closure of size 50) avoids 22 forbidden constants
+info: Kinematics/Task10Audit.lean:89:0: audit OK: Task10.IsGLorWide (project-level closure of size 61) avoids 22 forbidden constants
+info: Kinematics/Task10Audit.lean:89:0: audit OK: Task10.IsGLor (project-level closure of size 80) avoids 22 forbidden constants
+info: Kinematics/Task10Audit.lean:89:0: audit OK: Task10.GLor (project-level closure of size 99) avoids 22 forbidden constants
+info: Kinematics/Task10Audit.lean:89:0: audit OK: Task10.Transl (project-level closure of size 9) avoids 22 forbidden constants
+info: Kinematics/Task10Audit.lean:89:0: audit OK: Task10.linMulAut (project-level closure of size 42) avoids 22 forbidden constants
+info: Kinematics/Task10Audit.lean:89:0: audit OK: Task10.glorAct (project-level closure of size 132) avoids 22 forbidden constants
+info: Kinematics/Task10Audit.lean:89:0: audit OK: Task10.GP (project-level closure of size 139) avoids 22 forbidden constants
+info: Kinematics/Task10Audit.lean:89:0: audit OK: Task10.eventTorsor (project-level closure of size 28) avoids 22 forbidden constants
+info: Kinematics/Task10Audit.lean:89:0: audit OK: Task10.pact (project-level closure of size 144) avoids 22 forbidden constants
+info: Kinematics/Task10Audit.lean:89:0: audit OK: Task10.CLe (project-level closure of size 41) avoids 22 forbidden constants
+info: Kinematics/Task10Audit.lean:89:0: audit OK: Task10.CLt (project-level closure of size 53) avoids 22 forbidden constants
+info: Kinematics/Task10Audit.lean:89:0: audit OK: Task10.RelClassPos (project-level closure of size 37) avoids 22 forbidden constants
+info: Kinematics/Task10Audit.lean:89:0: audit OK: Task10.RelClassZero (project-level closure of size 36) avoids 22 forbidden constants
+info: Kinematics/Task10Audit.lean:89:0: audit OK: Task10.RelClassNeg (project-level closure of size 37) avoids 22 forbidden constants
+info: Kinematics/Task10Audit.lean:89:0: audit OK: Task10.AlexandrovInterval (project-level closure of size 54) avoids 22 forbidden constants
+info: Kinematics/Task10Audit.lean:89:0: audit OK: Task10.Shell (project-level closure of size 48) avoids 22 forbidden constants
+info: Kinematics/Task10Audit.lean:89:0: audit OK: Task10.boostFun (project-level closure of size 34) avoids 22 forbidden constants
+info: Kinematics/Task10Audit.lean:89:0: audit OK: Task10.boostLin (project-level closure of size 65) avoids 22 forbidden constants
+info: Kinematics/Task10Audit.lean:89:0: audit OK: Task10.StabOne (project-level closure of size 112) avoids 22 forbidden constants
+info: Kinematics/Task10Audit.lean:89:0: audit OK: Task10.RotV (project-level closure of size 71) avoids 22 forbidden constants
+info: Kinematics/Task10Audit.lean:89:0: audit OK: Task10.rotToSpin (project-level closure of size 21) avoids 22 forbidden constants
+info: Kinematics/Task10Audit.lean:89:0: audit OK: Task10.spinToRot (project-level closure of size 50) avoids 22 forbidden constants
+info: Kinematics/Task10Audit.lean:89:0: audit OK: Task10.rapidityPoint (project-level closure of size 15) avoids 22 forbidden constants
+info: Kinematics/Task10Audit.lean:89:0: audit OK: Task10.wedge (project-level closure of size 43) avoids 22 forbidden constants
+info: Kinematics/Task10Audit.lean:89:0: audit OK: Task10.Kend (project-level closure of size 79) avoids 22 forbidden constants
+info: Kinematics/Task10Audit.lean:89:0: audit OK: Task10.Kalt (project-level closure of size 105) avoids 22 forbidden constants
+info: Kinematics/Task10Audit.lean:89:0: audit OK: Task10.gB (project-level closure of size 95) avoids 22 forbidden constants
+info: Kinematics/Task10Audit.lean:89:0: audit OK: Task10.gBLie (project-level closure of size 124) avoids 22 forbidden constants
+info: Kinematics/Task10Audit.lean:89:0: audit OK: Task10.Phi0 (project-level closure of size 141) avoids 22 forbidden constants
+info: Kinematics/Task10Audit.lean:89:0: audit OK: Task10.Phi (project-level closure of size 157) avoids 22 forbidden constants
+info: Kinematics/Task10Audit.lean:89:0: audit OK: Task10.bvec (project-level closure of size 17) avoids 22 forbidden constants
+info: Kinematics/Task10Audit.lean:89:0: audit OK: Task10.zmap (project-level closure of size 110) avoids 22 forbidden constants
+info: Kinematics/Task10Audit.lean:89:0: audit OK: Task10.psi (project-level closure of size 50) avoids 22 forbidden constants
+info: Kinematics/Task10Audit.lean:89:0: audit OK: Task10.bivectorEquivSkew (project-level closure of size 165) avoids 22 forbidden constants
+info: Kinematics/Task10Audit.lean:89:0: audit OK: Task10.volS (project-level closure of size 24) avoids 22 forbidden constants
+info: Kinematics/Task10Audit.lean:89:0: audit OK: Task10.volAlt (project-level closure of size 58) avoids 22 forbidden constants
+info: Kinematics/Task10Audit.lean:89:0: audit OK: Task10.volPair (project-level closure of size 104) avoids 22 forbidden constants
+info: Kinematics/Task10Audit.lean:89:0: audit OK: Task10.hodgeFun (project-level closure of size 104) avoids 22 forbidden constants
+info: Kinematics/Task10Audit.lean:89:0: audit OK: Task10.hodgeAlt (project-level closure of size 125) avoids 22 forbidden constants
+info: Kinematics/Task10Audit.lean:89:0: audit OK: Task10.hodgeStar (project-level closure of size 144) avoids 22 forbidden constants
+⚠ [3719/3720] Replayed Kinematics.Task25AffineIntrinsicBase
+warning: Kinematics/Task25AffineIntrinsicBase.lean:45:0: Definition `Task25.carrier_chartedSpace` of class type is semireducible. Most type class instances should be instance-reducible, so consider marking this
+definition with `@[instance_reducible]`. If it is intentionally semireducible, this warning can be disabled with `set_option warn.classDefReducibility false`.
+warning: Kinematics/Task25AffineIntrinsicBase.lean:48:0: Definition `Task25.carrier_isManifold` of class type is semireducible. Most type class instances should be instance-reducible, so consider marking this
+definition with `@[instance_reducible]`. If it is intentionally semireducible, this warning can be disabled with `set_option warn.classDefReducibility false`.
+warning: Kinematics/Task25AffineIntrinsicBase.lean:48:0: Definition `carrier_isManifold` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+warning: Kinematics/Task25AffineIntrinsicBase.lean:51:0: Definition `Task25.carrier_lieAddGroup` of class type is semireducible. Most type class instances should be instance-reducible, so consider marking this
+definition with `@[instance_reducible]`. If it is intentionally semireducible, this warning can be disabled with `set_option warn.classDefReducibility false`.
+warning: Kinematics/Task25AffineIntrinsicBase.lean:51:0: Definition `carrier_lieAddGroup` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+warning: Kinematics/Task25AffineIntrinsicBase.lean:54:0: Definition `Task25.carrier_finiteDimensional` of class type is semireducible. Most type class instances should be instance-reducible, so consider marking this
+definition with `@[instance_reducible]`. If it is intentionally semireducible, this warning can be disabled with `set_option warn.classDefReducibility false`.
+warning: Kinematics/Task25AffineIntrinsicBase.lean:54:0: Definition `carrier_finiteDimensional` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+warning: Kinematics/Task25AffineIntrinsicBase.lean:56:0: Definition `Task25.carrier_completeSpace` of class type is semireducible. Most type class instances should be instance-reducible, so consider marking this
+definition with `@[instance_reducible]`. If it is intentionally semireducible, this warning can be disabled with `set_option warn.classDefReducibility false`.
+warning: Kinematics/Task25AffineIntrinsicBase.lean:56:0: Definition `carrier_completeSpace` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+warning: Kinematics/Task25AffineIntrinsicBase.lean:83:0: Definition `Task25.eventTorsor` of class type is semireducible. Most type class instances should be instance-reducible, so consider marking this
+definition with `@[instance_reducible]`. If it is intentionally semireducible, this warning can be disabled with `set_option warn.classDefReducibility false`.
+⚠ [3723/3857] Replayed Kinematics.Task25GLorTopology
+warning: Kinematics/Task25GLorTopology.lean:272:0: Definition `Task25.GLc_topologicalGroup` of class type is semireducible. Most type class instances should be instance-reducible, so consider marking this
+definition with `@[instance_reducible]`. If it is intentionally semireducible, this warning can be disabled with `set_option warn.classDefReducibility false`.
+warning: Kinematics/Task25GLorTopology.lean:272:0: Definition `GLc_topologicalGroup` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+⚠ [3724/3857] Replayed Kinematics.Task25GLorCayley
+warning: Kinematics/Task25GLorCayley.lean:172:4: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+warning: Kinematics/Task25GLorCayley.lean:525:2: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+⚠ [3726/3857] Replayed Kinematics.Task25GLorSmooth
+warning: Kinematics/Task25GLorSmooth.lean:96:84: `dif_pos` has been deprecated: Use `dite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  d̵i̵f̵_̵p̵o̵s̵d̲i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: Kinematics/Task25GLorSmooth.lean:293:2: Try this: 
+  haveI̵
+
+The goal is a proposition, so `have` is preferred over `haveI`.
+The difference between `have` and `haveI` is that `haveI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+⚠ [3728/3857] Replayed Kinematics.Task9Clifford
+warning: Kinematics/Task9Clifford.lean:79:16: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: Kinematics/Task9Clifford.lean:117:63: This simp argument is unused:
+  algebraMap_mul_ι
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [spinToCl_apply, sJ_fst, sJ_snd, add_mul, mul_add, ι_mul_algebraMap, Algebra.algebraMap_eq_smul_one,
+    smul_mul_assoc, mul_smul_comm, one_mul, mul_one, smul_smul, map_add, map_smul, smul_add]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Kinematics/Task9Clifford.lean:118:4: This simp argument is unused:
+  ι_mul_algebraMap
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [spinToCl_apply, sJ_fst, sJ_snd, add_mul, mul_add, algebraMap_mul_ι, Algebra.algebraMap_eq_smul_one,
+    smul_mul_assoc, mul_smul_comm, one_mul, mul_one, smul_smul, map_add, map_smul, smul_add]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Kinematics/Task9Clifford.lean:182:39: This simp argument is unused:
+  t10
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [mul_assoc, s10, s20, s21, t20, t21, cle_sq_mul, cle_sq, mul_neg, neg_neg, neg_mul, mul_one,
+    one_mul]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Kinematics/Task9Clifford.lean:182:44: This simp argument is unused:
+  t20
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [mul_assoc, s10, s20, s21, t10, t21, cle_sq_mul, cle_sq, mul_neg, neg_neg, neg_mul, mul_one,
+    one_mul]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Kinematics/Task9Clifford.lean:182:49: This simp argument is unused:
+  t21
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [mul_assoc, s10, s20, s21, t10, t20, cle_sq_mul, cle_sq, mul_neg, neg_neg, neg_mul, mul_one,
+    one_mul]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Kinematics/Task9Clifford.lean:182:54: This simp argument is unused:
+  cle_sq_mul
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [mul_assoc, s10, s20, s21, t10, t20, t21, cle_sq, mul_neg, neg_neg, neg_mul, mul_one, one_mul]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Kinematics/Task9Clifford.lean:183:4: This simp argument is unused:
+  neg_mul
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [mul_assoc, s10, s20, s21, t10, t20, t21, cle_sq_mul, cle_sq, mul_neg, neg_neg, mul_one, one_mul]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Kinematics/Task9Clifford.lean:183:22: This simp argument is unused:
+  one_mul
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [mul_assoc, s10, s20, s21, t10, t20, t21, cle_sq_mul, cle_sq, mul_neg, neg_neg, neg_mul, mul_one]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Kinematics/Task9Clifford.lean:188:44: This simp argument is unused:
+  s20
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [omega_assoc, mul_assoc, s10, s21, t10, t20, t21, cle_sq_mul, cle_sq, mul_neg, neg_neg, neg_mul,
+    mul_one, one_mul]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Kinematics/Task9Clifford.lean:188:49: This simp argument is unused:
+  s21
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [omega_assoc, mul_assoc, s10, s20, t10, t20, t21, cle_sq_mul, cle_sq, mul_neg, neg_neg, neg_mul,
+    mul_one, one_mul]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Kinematics/Task9Clifford.lean:188:54: This simp argument is unused:
+  t10
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [omega_assoc, mul_assoc, s10, s20, s21, t20, t21, cle_sq_mul, cle_sq, mul_neg, neg_neg, neg_mul,
+    mul_one, one_mul]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Kinematics/Task9Clifford.lean:188:64: This simp argument is unused:
+  t21
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [omega_assoc, mul_assoc, s10, s20, s21, t10, t20, cle_sq_mul, cle_sq, mul_neg, neg_neg, neg_mul,
+    mul_one, one_mul]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Kinematics/Task9Clifford.lean:188:81: This simp argument is unused:
+  cle_sq
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [omega_assoc, mul_assoc, s10, s20, s21, t10, t20, t21, cle_sq_mul, mul_neg, neg_neg, neg_mul,
+    mul_one, one_mul]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Kinematics/Task9Clifford.lean:189:24: This simp argument is unused:
+  neg_mul
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [omega_assoc, mul_assoc, s10, s20, s21, t10, t20, t21, cle_sq_mul, cle_sq, mul_neg, neg_neg,
+    mul_one, one_mul]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Kinematics/Task9Clifford.lean:189:33: This simp argument is unused:
+  mul_one
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [omega_assoc, mul_assoc, s10, s20, s21, t10, t20, t21, cle_sq_mul, cle_sq, mul_neg, neg_neg,
+    neg_mul, one_mul]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Kinematics/Task9Clifford.lean:189:42: This simp argument is unused:
+  one_mul
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [omega_assoc, mul_assoc, s10, s20, s21, t10, t20, t21, cle_sq_mul, cle_sq, mul_neg, neg_neg,
+    neg_mul, mul_one]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Kinematics/Task9Clifford.lean:191:44: This simp argument is unused:
+  s20
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [omega_assoc, mul_assoc, s10, s21, t10, t20, t21, cle_sq_mul, cle_sq, mul_neg, neg_neg, neg_mul,
+    mul_one, one_mul]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Kinematics/Task9Clifford.lean:191:49: This simp argument is unused:
+  s21
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [omega_assoc, mul_assoc, s10, s20, t10, t20, t21, cle_sq_mul, cle_sq, mul_neg, neg_neg, neg_mul,
+    mul_one, one_mul]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Kinematics/Task9Clifford.lean:191:54: This simp argument is unused:
+  t10
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [omega_assoc, mul_assoc, s10, s20, s21, t20, t21, cle_sq_mul, cle_sq, mul_neg, neg_neg, neg_mul,
+    mul_one, one_mul]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Kinematics/Task9Clifford.lean:191:59: This simp argument is unused:
+  t20
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [omega_assoc, mul_assoc, s10, s20, s21, t10, t21, cle_sq_mul, cle_sq, mul_neg, neg_neg, neg_mul,
+    mul_one, one_mul]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Kinematics/Task9Clifford.lean:191:81: This simp argument is unused:
+  cle_sq
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [omega_assoc, mul_assoc, s10, s20, s21, t10, t20, t21, cle_sq_mul, mul_neg, neg_neg, neg_mul,
+    mul_one, one_mul]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Kinematics/Task9Clifford.lean:192:15: This simp argument is unused:
+  neg_neg
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [omega_assoc, mul_assoc, s10, s20, s21, t10, t20, t21, cle_sq_mul, cle_sq, mul_neg, neg_mul,
+    mul_one, one_mul]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Kinematics/Task9Clifford.lean:192:24: This simp argument is unused:
+  neg_mul
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [omega_assoc, mul_assoc, s10, s20, s21, t10, t20, t21, cle_sq_mul, cle_sq, mul_neg, neg_neg,
+    mul_one, one_mul]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Kinematics/Task9Clifford.lean:192:33: This simp argument is unused:
+  mul_one
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [omega_assoc, mul_assoc, s10, s20, s21, t10, t20, t21, cle_sq_mul, cle_sq, mul_neg, neg_neg,
+    neg_mul, one_mul]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Kinematics/Task9Clifford.lean:192:42: This simp argument is unused:
+  one_mul
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [omega_assoc, mul_assoc, s10, s20, s21, t10, t20, t21, cle_sq_mul, cle_sq, mul_neg, neg_neg,
+    neg_mul, mul_one]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Kinematics/Task9Clifford.lean:194:39: This simp argument is unused:
+  s10
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [omega_assoc, mul_assoc, s20, s21, t10, t20, t21, cle_sq_mul, cle_sq, mul_neg, neg_neg, neg_mul,
+    mul_one, one_mul]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Kinematics/Task9Clifford.lean:194:54: This simp argument is unused:
+  t10
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [omega_assoc, mul_assoc, s10, s20, s21, t20, t21, cle_sq_mul, cle_sq, mul_neg, neg_neg, neg_mul,
+    mul_one, one_mul]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Kinematics/Task9Clifford.lean:194:59: This simp argument is unused:
+  t20
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [omega_assoc, mul_assoc, s10, s20, s21, t10, t21, cle_sq_mul, cle_sq, mul_neg, neg_neg, neg_mul,
+    mul_one, one_mul]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Kinematics/Task9Clifford.lean:194:64: This simp argument is unused:
+  t21
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [omega_assoc, mul_assoc, s10, s20, s21, t10, t20, cle_sq_mul, cle_sq, mul_neg, neg_neg, neg_mul,
+    mul_one, one_mul]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Kinematics/Task9Clifford.lean:194:69: This simp argument is unused:
+  cle_sq_mul
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [omega_assoc, mul_assoc, s10, s20, s21, t10, t20, t21, cle_sq, mul_neg, neg_neg, neg_mul, mul_one,
+    one_mul]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Kinematics/Task9Clifford.lean:195:24: This simp argument is unused:
+  neg_mul
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [omega_assoc, mul_assoc, s10, s20, s21, t10, t20, t21, cle_sq_mul, cle_sq, mul_neg, neg_neg,
+    mul_one, one_mul]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Kinematics/Task9Clifford.lean:195:42: This simp argument is unused:
+  one_mul
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [omega_assoc, mul_assoc, s10, s20, s21, t10, t20, t21, cle_sq_mul, cle_sq, mul_neg, neg_neg,
+    neg_mul, mul_one]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Kinematics/Task9Clifford.lean:227:13: This simp argument is unused:
+  mul_assoc
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [s10, s20, s21, t10, t20, t21, cle_sq_mul, cle_sq, mul_neg, neg_neg, neg_mul, mul_one, one_mul]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Kinematics/Task9Clifford.lean:227:24: This simp argument is unused:
+  s10
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [mul_assoc, s20, s21, t10, t20, t21, cle_sq_mul, cle_sq, mul_neg, neg_neg, neg_mul, mul_one,
+    one_mul]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Kinematics/Task9Clifford.lean:227:34: This simp argument is unused:
+  s21
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [mul_assoc, s10, s20, t10, t20, t21, cle_sq_mul, cle_sq, mul_neg, neg_neg, neg_mul, mul_one,
+    one_mul]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Kinematics/Task9Clifford.lean:227:44: This simp argument is unused:
+  t20
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [mul_assoc, s10, s20, s21, t10, t21, cle_sq_mul, cle_sq, mul_neg, neg_neg, neg_mul, mul_one,
+    one_mul]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Kinematics/Task9Clifford.lean:227:54: This simp argument is unused:
+  cle_sq_mul
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [mul_assoc, s10, s20, s21, t10, t20, t21, cle_sq, mul_neg, neg_neg, neg_mul, mul_one, one_mul]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Kinematics/Task9Clifford.lean:227:66: This simp argument is unused:
+  cle_sq
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [mul_assoc, s10, s20, s21, t10, t20, t21, cle_sq_mul, mul_neg, neg_neg, neg_mul, mul_one, one_mul]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Kinematics/Task9Clifford.lean:228:4: This simp argument is unused:
+  neg_mul
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [mul_assoc, s10, s20, s21, t10, t20, t21, cle_sq_mul, cle_sq, mul_neg, neg_neg, mul_one, one_mul]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Kinematics/Task9Clifford.lean:228:13: This simp argument is unused:
+  mul_one
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [mul_assoc, s10, s20, s21, t10, t20, t21, cle_sq_mul, cle_sq, mul_neg, neg_neg, neg_mul, one_mul]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Kinematics/Task9Clifford.lean:228:22: This simp argument is unused:
+  one_mul
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [mul_assoc, s10, s20, s21, t10, t20, t21, cle_sq_mul, cle_sq, mul_neg, neg_neg, neg_mul, mul_one]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+⚠ [3729/3857] Replayed Kinematics.Task11HodgeSplit
+warning: Kinematics/Task11HodgeSplit.lean:97:20: `TensorProduct.induction_on` has been deprecated: Use `TensorProduct.inductionOn` instead
+
+Note: The updated constant has a different type:
+  ∀ {R : Type u_1} [inst : CommSemiring R] {M : Type u_5} {N : Type u_6} [inst_1 : AddCommMonoid M]
+    [inst_2 : AddCommMonoid N] [inst_3 : Module R M] [inst_4 : Module R N] {motive : M ⊗[R] N → Prop} (z : M ⊗[R] N),
+    (∀ (x : M) (y : N), motive (x ⊗ₜ[R] y)) → (∀ (x y : M ⊗[R] N), motive x → motive y → motive (x + y)) → motive z
+instead of
+  ∀ {R : Type u_1} [inst : CommSemiring R] {M : Type u_5} {N : Type u_6} [inst_1 : AddCommMonoid M]
+    [inst_2 : AddCommMonoid N] [inst_3 : Module R M] [inst_4 : Module R N] {motive : M ⊗[R] N → Prop} (z : M ⊗[R] N),
+    motive 0 →
+      (∀ (x : M) (y : N), motive (x ⊗ₜ[R] y)) → (∀ (x y : M ⊗[R] N), motive x → motive y → motive (x + y)) → motive z
+⚠ [3735/3857] Replayed Kinematics.Task27HodgeLieSectors
+warning: Kinematics/Task27HodgeLieSectors.lean:140:20: `TensorProduct.induction_on` has been deprecated: Use `TensorProduct.inductionOn` instead
+
+Note: The updated constant has a different type:
+  ∀ {R : Type u_1} [inst : CommSemiring R] {M : Type u_5} {N : Type u_6} [inst_1 : AddCommMonoid M]
+    [inst_2 : AddCommMonoid N] [inst_3 : Module R M] [inst_4 : Module R N] {motive : M ⊗[R] N → Prop} (z : M ⊗[R] N),
+    (∀ (x : M) (y : N), motive (x ⊗ₜ[R] y)) → (∀ (x y : M ⊗[R] N), motive x → motive y → motive (x + y)) → motive z
+instead of
+  ∀ {R : Type u_1} [inst : CommSemiring R] {M : Type u_5} {N : Type u_6} [inst_1 : AddCommMonoid M]
+    [inst_2 : AddCommMonoid N] [inst_3 : Module R M] [inst_4 : Module R N] {motive : M ⊗[R] N → Prop} (z : M ⊗[R] N),
+    motive 0 →
+      (∀ (x : M) (y : N), motive (x ⊗ₜ[R] y)) → (∀ (x y : M ⊗[R] N), motive x → motive y → motive (x + y)) → motive z
+warning: Kinematics/Task27HodgeLieSectors.lean:143:24: `TensorProduct.induction_on` has been deprecated: Use `TensorProduct.inductionOn` instead
+
+Note: The updated constant has a different type:
+  ∀ {R : Type u_1} [inst : CommSemiring R] {M : Type u_5} {N : Type u_6} [inst_1 : AddCommMonoid M]
+    [inst_2 : AddCommMonoid N] [inst_3 : Module R M] [inst_4 : Module R N] {motive : M ⊗[R] N → Prop} (z : M ⊗[R] N),
+    (∀ (x : M) (y : N), motive (x ⊗ₜ[R] y)) → (∀ (x y : M ⊗[R] N), motive x → motive y → motive (x + y)) → motive z
+instead of
+  ∀ {R : Type u_1} [inst : CommSemiring R] {M : Type u_5} {N : Type u_6} [inst_1 : AddCommMonoid M]
+    [inst_2 : AddCommMonoid N] [inst_3 : Module R M] [inst_4 : Module R N] {motive : M ⊗[R] N → Prop} (z : M ⊗[R] N),
+    motive 0 →
+      (∀ (x : M) (y : N), motive (x ⊗ₜ[R] y)) → (∀ (x y : M ⊗[R] N), motive x → motive y → motive (x + y)) → motive z
+warning: Kinematics/Task27HodgeLieSectors.lean:153:20: `TensorProduct.induction_on` has been deprecated: Use `TensorProduct.inductionOn` instead
+
+Note: The updated constant has a different type:
+  ∀ {R : Type u_1} [inst : CommSemiring R] {M : Type u_5} {N : Type u_6} [inst_1 : AddCommMonoid M]
+    [inst_2 : AddCommMonoid N] [inst_3 : Module R M] [inst_4 : Module R N] {motive : M ⊗[R] N → Prop} (z : M ⊗[R] N),
+    (∀ (x : M) (y : N), motive (x ⊗ₜ[R] y)) → (∀ (x y : M ⊗[R] N), motive x → motive y → motive (x + y)) → motive z
+instead of
+  ∀ {R : Type u_1} [inst : CommSemiring R] {M : Type u_5} {N : Type u_6} [inst_1 : AddCommMonoid M]
+    [inst_2 : AddCommMonoid N] [inst_3 : Module R M] [inst_4 : Module R N] {motive : M ⊗[R] N → Prop} (z : M ⊗[R] N),
+    motive 0 →
+      (∀ (x : M) (y : N), motive (x ⊗ₜ[R] y)) → (∀ (x y : M ⊗[R] N), motive x → motive y → motive (x + y)) → motive z
+warning: Kinematics/Task27HodgeLieSectors.lean:156:24: `TensorProduct.induction_on` has been deprecated: Use `TensorProduct.inductionOn` instead
+
+Note: The updated constant has a different type:
+  ∀ {R : Type u_1} [inst : CommSemiring R] {M : Type u_5} {N : Type u_6} [inst_1 : AddCommMonoid M]
+    [inst_2 : AddCommMonoid N] [inst_3 : Module R M] [inst_4 : Module R N] {motive : M ⊗[R] N → Prop} (z : M ⊗[R] N),
+    (∀ (x : M) (y : N), motive (x ⊗ₜ[R] y)) → (∀ (x y : M ⊗[R] N), motive x → motive y → motive (x + y)) → motive z
+instead of
+  ∀ {R : Type u_1} [inst : CommSemiring R] {M : Type u_5} {N : Type u_6} [inst_1 : AddCommMonoid M]
+    [inst_2 : AddCommMonoid N] [inst_3 : Module R M] [inst_4 : Module R N] {motive : M ⊗[R] N → Prop} (z : M ⊗[R] N),
+    motive 0 →
+      (∀ (x : M) (y : N), motive (x ⊗ₜ[R] y)) → (∀ (x y : M ⊗[R] N), motive x → motive y → motive (x + y)) → motive z
+ℹ [3736/3857] Replayed Kinematics.Task27Final
+info: Kinematics/Task27Final.lean:130:0: Task 27 dependency audit — project modules in the proof closure:
+Kinematics.Task10Bivector
+Kinematics.Task10Hodge
+Kinematics.Task10Lie
+Kinematics.Task11BivectorLie
+Kinematics.Task11HodgeSplit
+Kinematics.Task27Final
+Kinematics.Task9SpinFactor
+info: Kinematics/Task27Final.lean:147:0: 'Task27.Phi0_zmap_apply_explicit' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Kinematics/Task27Final.lean:148:0: 'Task27.bracketL_zmap' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Kinematics/Task27Final.lean:149:0: 'Task27.hodgeStar_lie_left' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Kinematics/Task27Final.lean:150:0: 'Task27.hodgeStar_lie_right' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Kinematics/Task27Final.lean:151:0: 'Task27.hodgeC_lie_left' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Kinematics/Task27Final.lean:152:0: 'Task27.hodgeC_lie_right' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Kinematics/Task27Final.lean:153:0: 'Task27.lamPlus_lie_mem' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Kinematics/Task27Final.lean:154:0: 'Task27.lamMinus_lie_mem' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Kinematics/Task27Final.lean:155:0: 'Task27.lamPlus_lamMinus_lie_eq_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Kinematics/Task27Final.lean:156:0: 'Task27.LamPlusLie' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Kinematics/Task27Final.lean:157:0: 'Task27.LamMinusLie' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Kinematics/Task27Final.lean:158:0: 'Task27.LamPlusIdeal' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Kinematics/Task27Final.lean:159:0: 'Task27.LamMinusIdeal' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Kinematics/Task27Final.lean:160:0: 'Task27.task27_hodge_lie_centroid' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Kinematics/Task27Final.lean:161:0: 'Task27.task27_hodge_sector_lie_split' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Kinematics/Task27Final.lean:162:0: 'Task27.orientation_reversal_swaps_sectors' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [3738/3857] Replayed Kinematics.Task24AlexandrovOpen
+warning: Kinematics/Task24AlexandrovOpen.lean:116:0: Definition `Task24.alexandrovTopology` of class type is semireducible. Most type class instances should be instance-reducible, so consider marking this
+definition with `@[instance_reducible]`. If it is intentionally semireducible, this warning can be disabled with `set_option warn.classDefReducibility false`.
+ℹ [3739/3857] Replayed Kinematics.Task21Final
+info: Kinematics/Task21Final.lean:203:0: 'Task21.BS_ge_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Kinematics/Task21Final.lean:204:0: 'Task21.BS_eq_one_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Kinematics/Task21Final.lean:205:0: 'Task21.shellSep_is_metric' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Kinematics/Task21Final.lean:206:0: 'Task21.joinGeo_shellSep' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Kinematics/Task21Final.lean:207:0: 'Task21.length_joinGeo' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Kinematics/Task21Final.lean:208:0: 'Task21.shellCurve_length_ge' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Kinematics/Task21Final.lean:209:0: 'Task21.shellPath_isLeast' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Kinematics/Task21Final.lean:210:0: 'Task21.shellPathDist_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Kinematics/Task21Final.lean:211:0: 'Task21.joinGeo_minimizing' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Kinematics/Task21Final.lean:212:0: 'Task21.rapidity_shellPathDist' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Kinematics/Task21Final.lean:213:0: 'Task21.task21_shell_path_distance' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [3742/3857] Replayed Kinematics.Task22ShellTopologyBridge
+warning: Kinematics/Task22ShellTopologyBridge.lean:208:24: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+
+Hint: Replace the deprecated name:
+  S̵e̵t̵.̵m̵e̵m̵_̵s̵e̵t̵O̵f̵_̵e̵q̵S̲e̲t̲.̲m̲e̲m̲_̲o̲f̲P̲r̲e̲d̲_̲e̲q̲
+⚠ [3743/3857] Replayed Kinematics.Task22Final
+warning: Kinematics/Task22Final.lean:68:13: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+
+Hint: Replace the deprecated name:
+  S̵e̵t̵.̵m̵e̵m̵_̵s̵e̵t̵O̵f̵_̵e̵q̵S̲e̲t̲.̲m̲e̲m̲_̲o̲f̲P̲r̲e̲d̲_̲e̲q̲
+info: Kinematics/Task22Final.lean:160:0: 'Task22.shellSep_GLor' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Kinematics/Task22Final.lean:161:0: 'Task22.metricIsometry' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Kinematics/Task22Final.lean:162:0: 'Task22.ambientHomeomorph' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Kinematics/Task22Final.lean:163:0: 'Task22.BS_sOne_left' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Kinematics/Task22Final.lean:164:0: 'Task22.shellSep_sOne' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Kinematics/Task22Final.lean:165:0: 'Task22.euclidSq_sub_sOne' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Kinematics/Task22Final.lean:166:0: 'Task22.norm_sub_sOne_two_sided' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Kinematics/Task22Final.lean:167:0: 'Task22.ambient_dist_ne_shellSep' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Kinematics/Task22Final.lean:168:0: 'Task22.continuous_toMetricShell' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Kinematics/Task22Final.lean:169:0: 'Task22.continuous_toAmbientShell' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Kinematics/Task22Final.lean:170:0: 'Task22.shellSep_transport' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Kinematics/Task22Final.lean:171:0: 'Task22.shellMetricHomeomorph' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Kinematics/Task22Final.lean:172:0: 'Task22.shellAmb_topology_eq_induced' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Kinematics/Task22Final.lean:173:0: 'Task22.shellMet_topology_eq_induced' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Kinematics/Task22Final.lean:174:0: 'Task22.deltaBall_nhds_basis' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Kinematics/Task22Final.lean:175:0: 'Task22.shellPathDist_nhds_basis' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Kinematics/Task22Final.lean:176:0: 'Task22.rapidityMet_isometry' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Kinematics/Task22Final.lean:177:0: 'Task22.rapidity_isEmbedding' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Kinematics/Task22Final.lean:178:0: 'Task22.task22_shell_topology_bridge' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [3762/3857] Replayed Kinematics.Task15Maxwell
+warning: Kinematics/Task15Maxwell.lean:112:83: This simp argument is unused:
+  Fin.lt_def
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [Fex, linForm, om0, tCoord, alpha1, Fin.removeNth, Fin.tail, Fin.succAbove]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+⚠ [3766/3857] Replayed Kinematics.Task16Phase
+warning: Kinematics/Task16Phase.lean:121:13: `ContinuousLinearMap.add_apply` has been deprecated: Use `add_apply` instead
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.add_apply` to `add_apply x`).
+
+Hint: Replace the deprecated name:
+  C̵o̵n̵t̵i̵n̵u̵o̵u̵s̵L̵i̵n̵e̵a̵r̵M̵a̵p̵.̵a̵d̵d̵_̵a̵p̵p̵l̵y̵a̲d̲d̲_̲a̲p̲p̲l̲y̲
+warning: Kinematics/Task16Phase.lean:121:44: `ContinuousLinearMap.smul_apply` has been deprecated: Use `smul_apply` instead
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.smul_apply` to `smul_apply x`).
+
+Hint: Replace the deprecated name:
+  C̵o̵n̵t̵i̵n̵u̵o̵u̵s̵L̵i̵n̵e̵a̵r̵M̵a̵p̵.̵s̵m̵u̵l̵_̵a̵p̵p̵l̵y̵s̲m̲u̲l̲_̲a̲p̲p̲l̲y̲
+warning: Kinematics/Task16Phase.lean:122:41: `ContinuousLinearMap.coe_comp'` has been deprecated: Use `ContinuousLinearMap.coe_comp` instead
+
+Hint: Replace the deprecated name:
+  ContinuousLinearMap.coe_comp'̵
+warning: Kinematics/Task16Phase.lean:123:42: This simp argument is unused:
+  neg_smul
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [ContinuousLinearMap.add_apply, ContinuousLinearMap.smul_apply, ContinuousLinearMap.smulRight_apply,
+    ContinuousLinearMap.coe_comp', Function.comp_apply, phaseOp_apply, map_add, map_smul, hJ, smul_neg, smul_add,
+    smul_smul, smul_eq_mul]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Kinematics/Task16Phase.lean:186:13: `ContinuousLinearMap.sub_apply` has been deprecated: Use `sub_apply` instead
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.sub_apply` to `sub_apply x`).
+
+Hint: Replace the deprecated name:
+  C̵o̵n̵t̵i̵n̵u̵o̵u̵s̵L̵i̵n̵e̵a̵r̵M̵a̵p̵.̵s̵u̵b̵_̵a̵p̵p̵l̵y̵s̲u̲b̲_̲a̲p̲p̲l̲y̲
+warning: Kinematics/Task16Phase.lean:186:44: `ContinuousLinearMap.coe_comp'` has been deprecated: Use `ContinuousLinearMap.coe_comp` instead
+
+Hint: Replace the deprecated name:
+  ContinuousLinearMap.coe_comp'̵
+warning: Kinematics/Task16Phase.lean:187:25: `ContinuousLinearMap.smul_apply` has been deprecated: Use `smul_apply` instead
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.smul_apply` to `smul_apply x`).
+
+Hint: Replace the deprecated name:
+  C̵o̵n̵t̵i̵n̵u̵o̵u̵s̵L̵i̵n̵e̵a̵r̵M̵a̵p̵.̵s̵m̵u̵l̵_̵a̵p̵p̵l̵y̵s̲m̲u̲l̲_̲a̲p̲p̲l̲y̲
+⚠ [3767/3857] Replayed Kinematics.Task6Actions
+warning: Kinematics/Task6Actions.lean:203:4: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+⚠ [3768/3857] Replayed Kinematics.Task6Complex
+warning: Kinematics/Task6Complex.lean:38:15: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+
+Hint: Replace the deprecated name:
+  S̵e̵t̵.̵m̵e̵m̵_̵s̵e̵t̵O̵f̵_̵e̵q̵S̲e̲t̲.̲m̲e̲m̲_̲o̲f̲P̲r̲e̲d̲_̲e̲q̲
+warning: Kinematics/Task6Complex.lean:40:24: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+
+Hint: Replace the deprecated name:
+  S̵e̵t̵.̵m̵e̵m̵_̵s̵e̵t̵O̵f̵_̵e̵q̵S̲e̲t̲.̲m̲e̲m̲_̲o̲f̲P̲r̲e̲d̲_̲e̲q̲
+warning: Kinematics/Task6Complex.lean:42:15: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+
+Hint: Replace the deprecated name:
+  S̵e̵t̵.̵m̵e̵m̵_̵s̵e̵t̵O̵f̵_̵e̵q̵S̲e̲t̲.̲m̲e̲m̲_̲o̲f̲P̲r̲e̲d̲_̲e̲q̲
+warning: Kinematics/Task6Complex.lean:40:24: This simp argument is unused:
+  Set.mem_setOf_eq
+
+Hint: Omit it from the simp argument list.
+  [apply] simp
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+ℹ [3773/3857] Replayed Kinematics.Task30ConventionProbe
+info: Kinematics/Task30ConventionProbe.lean:90:0: 'Task30.iotaStd_one_bvec' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Kinematics/Task30ConventionProbe.lean:91:0: 'Task30.iotaStd_bvec_bvec' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Kinematics/Task30ConventionProbe.lean:92:0: 'Task30.iotaStd_hodgeStar' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Kinematics/Task30ConventionProbe.lean:93:0: 'Task30.iota_hodgeStar_right' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Kinematics/Task30ConventionProbe.lean:94:0: 'Task30.iota_negHodgeStar' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Kinematics/Task30ConventionProbe.lean:95:0: 'Task30.iotaStd_negHodgeStar' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [3774/3857] Replayed Kinematics.Task18Connection
+warning: Kinematics/Task18Connection.lean:76:45: `ContinuousLinearMap.add_apply` has been deprecated: Use `add_apply` instead
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.add_apply` to `add_apply x`).
+
+Hint: Replace the deprecated name:
+  C̵o̵n̵t̵i̵n̵u̵o̵u̵s̵L̵i̵n̵e̵a̵r̵M̵a̵p̵.̵a̵d̵d̵_̵a̵p̵p̵l̵y̵a̲d̲d̲_̲a̲p̲p̲l̲y̲
+warning: Kinematics/Task18Connection.lean:79:47: `ContinuousLinearMap.smul_apply` has been deprecated: Use `smul_apply` instead
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.smul_apply` to `smul_apply x`).
+
+Hint: Replace the deprecated name:
+  C̵o̵n̵t̵i̵n̵u̵o̵u̵s̵L̵i̵n̵e̵a̵r̵M̵a̵p̵.̵s̵m̵u̵l̵_̵a̵p̵p̵l̵y̵s̲m̲u̲l̲_̲a̲p̲p̲l̲y̲
+warning: Kinematics/Task18Connection.lean:154:34: `ContinuousLinearMap.add_apply` has been deprecated: Use `add_apply` instead
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.add_apply` to `add_apply x`).
+
+Hint: Replace the deprecated name:
+  C̵o̵n̵t̵i̵n̵u̵o̵u̵s̵L̵i̵n̵e̵a̵r̵M̵a̵p̵.̵a̵d̵d̵_̵a̵p̵p̵l̵y̵a̲d̲d̲_̲a̲p̲p̲l̲y̲
+warning: Kinematics/Task18Connection.lean:155:4: `ContinuousLinearMap.smul_apply` has been deprecated: Use `smul_apply` instead
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.smul_apply` to `smul_apply x`).
+
+Hint: Replace the deprecated name:
+  C̵o̵n̵t̵i̵n̵u̵o̵u̵s̵L̵i̵n̵e̵a̵r̵M̵a̵p̵.̵s̵m̵u̵l̵_̵a̵p̵p̵l̵y̵s̲m̲u̲l̲_̲a̲p̲p̲l̲y̲
+warning: Kinematics/Task18Connection.lean:162:49: `ContinuousLinearMap.add_apply` has been deprecated: Use `add_apply` instead
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.add_apply` to `add_apply x`).
+
+Hint: Replace the deprecated name:
+  C̵o̵n̵t̵i̵n̵u̵o̵u̵s̵L̵i̵n̵e̵a̵r̵M̵a̵p̵.̵a̵d̵d̵_̵a̵p̵p̵l̵y̵a̲d̲d̲_̲a̲p̲p̲l̲y̲
+warning: Kinematics/Task18Connection.lean:272:6: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: Kinematics/Task18Connection.lean:272:18: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: Kinematics/Task18Connection.lean:274:43: `ContinuousLinearMap.smul_apply` has been deprecated: Use `smul_apply` instead
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.smul_apply` to `smul_apply x`).
+
+Hint: Replace the deprecated name:
+  C̵o̵n̵t̵i̵n̵u̵o̵u̵s̵L̵i̵n̵e̵a̵r̵M̵a̵p̵.̵s̵m̵u̵l̵_̵a̵p̵p̵l̵y̵s̲m̲u̲l̲_̲a̲p̲p̲l̲y̲
+⚠ [3777/3857] Replayed Kinematics.Task11HodgeEquivariance
+warning: Kinematics/Task11HodgeEquivariance.lean:88:2: `LinearEquiv.ofLinear` has been deprecated: Use `LinearEquiv.ofLinearMap` instead
+
+Hint: Replace the deprecated name:
+  LinearEquiv.ofLinearM̲a̲p̲
+⚠ [3780/3857] Replayed Kinematics.Task11HodgeDim
+warning: Kinematics/Task11HodgeDim.lean:63:20: `TensorProduct.induction_on` has been deprecated: Use `TensorProduct.inductionOn` instead
+
+Note: The updated constant has a different type:
+  ∀ {R : Type u_1} [inst : CommSemiring R] {M : Type u_5} {N : Type u_6} [inst_1 : AddCommMonoid M]
+    [inst_2 : AddCommMonoid N] [inst_3 : Module R M] [inst_4 : Module R N] {motive : M ⊗[R] N → Prop} (z : M ⊗[R] N),
+    (∀ (x : M) (y : N), motive (x ⊗ₜ[R] y)) → (∀ (x y : M ⊗[R] N), motive x → motive y → motive (x + y)) → motive z
+instead of
+  ∀ {R : Type u_1} [inst : CommSemiring R] {M : Type u_5} {N : Type u_6} [inst_1 : AddCommMonoid M]
+    [inst_2 : AddCommMonoid N] [inst_3 : Module R M] [inst_4 : Module R N] {motive : M ⊗[R] N → Prop} (z : M ⊗[R] N),
+    motive 0 →
+      (∀ (x : M) (y : N), motive (x ⊗ₜ[R] y)) → (∀ (x y : M ⊗[R] N), motive x → motive y → motive (x + y)) → motive z
+warning: Kinematics/Task11HodgeDim.lean:70:20: `TensorProduct.induction_on` has been deprecated: Use `TensorProduct.inductionOn` instead
+
+Note: The updated constant has a different type:
+  ∀ {R : Type u_1} [inst : CommSemiring R] {M : Type u_5} {N : Type u_6} [inst_1 : AddCommMonoid M]
+    [inst_2 : AddCommMonoid N] [inst_3 : Module R M] [inst_4 : Module R N] {motive : M ⊗[R] N → Prop} (z : M ⊗[R] N),
+    (∀ (x : M) (y : N), motive (x ⊗ₜ[R] y)) → (∀ (x y : M ⊗[R] N), motive x → motive y → motive (x + y)) → motive z
+instead of
+  ∀ {R : Type u_1} [inst : CommSemiring R] {M : Type u_5} {N : Type u_6} [inst_1 : AddCommMonoid M]
+    [inst_2 : AddCommMonoid N] [inst_3 : Module R M] [inst_4 : Module R N] {motive : M ⊗[R] N → Prop} (z : M ⊗[R] N),
+    motive 0 →
+      (∀ (x : M) (y : N), motive (x ⊗ₜ[R] y)) → (∀ (x y : M ⊗[R] N), motive x → motive y → motive (x + y)) → motive z
+warning: Kinematics/Task11HodgeDim.lean:80:20: `TensorProduct.induction_on` has been deprecated: Use `TensorProduct.inductionOn` instead
+
+Note: The updated constant has a different type:
+  ∀ {R : Type u_1} [inst : CommSemiring R] {M : Type u_5} {N : Type u_6} [inst_1 : AddCommMonoid M]
+    [inst_2 : AddCommMonoid N] [inst_3 : Module R M] [inst_4 : Module R N] {motive : M ⊗[R] N → Prop} (z : M ⊗[R] N),
+    (∀ (x : M) (y : N), motive (x ⊗ₜ[R] y)) → (∀ (x y : M ⊗[R] N), motive x → motive y → motive (x + y)) → motive z
+instead of
+  ∀ {R : Type u_1} [inst : CommSemiring R] {M : Type u_5} {N : Type u_6} [inst_1 : AddCommMonoid M]
+    [inst_2 : AddCommMonoid N] [inst_3 : Module R M] [inst_4 : Module R N] {motive : M ⊗[R] N → Prop} (z : M ⊗[R] N),
+    motive 0 →
+      (∀ (x : M) (y : N), motive (x ⊗ₜ[R] y)) → (∀ (x y : M ⊗[R] N), motive x → motive y → motive (x + y)) → motive z
+warning: Kinematics/Task11HodgeDim.lean:100:2: `LinearEquiv.ofLinear` has been deprecated: Use `LinearEquiv.ofLinearMap` instead
+
+Hint: Replace the deprecated name:
+  LinearEquiv.ofLinearM̲a̲p̲
+⚠ [3782/3857] Replayed Kinematics.Task9Pauli
+warning: Kinematics/Task9Pauli.lean:51:48: This simp argument is unused:
+  Matrix.one_apply
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [hMat, Algebra.algebraMap_eq_smul_one, Complex.ext_iff]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Kinematics/Task9Pauli.lean:51:66: This simp argument is unused:
+  Complex.ext_iff
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [hMat, Algebra.algebraMap_eq_smul_one, Matrix.one_apply]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Kinematics/Task9Pauli.lean:85:53: This simp argument is unused:
+  Matrix.one_apply
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [hMat, Matrix.mul_apply, Fin.sum_univ_succ, Complex.ext_iff]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Kinematics/Task9Pauli.lean:85:71: This simp argument is unused:
+  Complex.ext_iff
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [hMat, Matrix.mul_apply, Fin.sum_univ_succ, Matrix.one_apply]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Kinematics/Task9Pauli.lean:214:16: This simp argument is unused:
+  Matrix.mul_apply
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [hMat, Fin.sum_univ_succ, Matrix.one_apply, Complex.ext_iff]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Kinematics/Task9Pauli.lean:214:34: This simp argument is unused:
+  Fin.sum_univ_succ
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [hMat, Matrix.mul_apply, Matrix.one_apply, Complex.ext_iff]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Kinematics/Task9Pauli.lean:214:53: This simp argument is unused:
+  Matrix.one_apply
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [hMat, Matrix.mul_apply, Fin.sum_univ_succ, Complex.ext_iff]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Kinematics/Task9Pauli.lean:284:42: This simp argument is unused:
+  Matrix.one_apply
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [Complex.ext_iff]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Kinematics/Task9Pauli.lean:284:60: This simp argument is unused:
+  Complex.ext_iff
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [Matrix.one_apply]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Kinematics/Task9Pauli.lean:295:57: This simp argument is unused:
+  smul_add
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Complex.mul_re, Complex.mul_im, add_smul, mul_add, add_mul, smul_mul_smul_comm, one_mul, mul_one,
+    smul_smul, sub_smul, hsq]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Kinematics/Task9Pauli.lean:296:44: This simp argument is unused:
+  smul_smul
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Complex.mul_re, Complex.mul_im, add_smul, smul_add, mul_add, add_mul, smul_mul_smul_comm, one_mul,
+    mul_one, sub_smul, hsq]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Kinematics/Task9Pauli.lean:310:40: This simp argument is unused:
+  Matrix.one_apply
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [Complex.ext_iff]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Kinematics/Task9Pauli.lean:310:58: This simp argument is unused:
+  Complex.ext_iff
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [Matrix.one_apply]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Kinematics/Task9Pauli.lean:341:46: This simp argument is unused:
+  Matrix.one_apply
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [Algebra.algebraMap_eq_smul_one, Matrix.conjTranspose_apply, Complex.ext_iff]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Kinematics/Task9Pauli.lean:342:10: This simp argument is unused:
+  Complex.ext_iff
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [Algebra.algebraMap_eq_smul_one, Matrix.one_apply, Matrix.conjTranspose_apply]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+⚠ [3783/3857] Replayed Kinematics.Task11Paravector
+warning: Kinematics/Task11Paravector.lean:312:2: `LinearEquiv.ofLinear` has been deprecated: Use `LinearEquiv.ofLinearMap` instead
+
+Hint: Replace the deprecated name:
+  LinearEquiv.ofLinearM̲a̲p̲
+⚠ [3785/3857] Replayed Kinematics.Task11SpinSurj
+warning: Kinematics/Task11SpinSurj.lean:178:13: `ContinuousLinearMap.coe_sub'` has been deprecated: Use `FunLike.coe_sub` instead
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.coe_sub'` to `FunLike.coe_sub x`).
+
+Hint: Replace the deprecated name:
+  C̵o̵n̵t̵i̵n̵u̵o̵u̵s̵L̵i̵n̵e̵a̵r̵M̵a̵p̵.̵c̵o̵e̵_̵s̵u̵b̵'̵F̲u̲n̲L̲i̲k̲e̲.̲c̲o̲e̲_̲s̲u̲b̲
+⚠ [3786/3857] Replayed Kinematics.Task11SL2
+info: Kinematics/Task11SL2.lean:84:57: Try this:
+  [apply] ring_nf
+  
+  The `ring` tactic failed to close the goal. Use `ring_nf` to obtain a normal form.
+    
+  Note that `ring` works primarily in *commutative* rings. If you have a noncommutative ring, abelian group or module, consider using `noncomm_ring`, `abel` or `module` instead.
+info: Kinematics/Task11SL2.lean:84:57: Try this:
+  [apply] ring_nf
+  
+  The `ring` tactic failed to close the goal. Use `ring_nf` to obtain a normal form.
+    
+  Note that `ring` works primarily in *commutative* rings. If you have a noncommutative ring, abelian group or module, consider using `noncomm_ring`, `abel` or `module` instead.
+info: Kinematics/Task11SL2.lean:84:57: Try this:
+  [apply] ring_nf
+  
+  The `ring` tactic failed to close the goal. Use `ring_nf` to obtain a normal form.
+    
+  Note that `ring` works primarily in *commutative* rings. If you have a noncommutative ring, abelian group or module, consider using `noncomm_ring`, `abel` or `module` instead.
+warning: Kinematics/Task11SL2.lean:127:8: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+
+Hint: Replace the deprecated name:
+  S̵e̵t̵.̵m̵e̵m̵_̵s̵e̵t̵O̵f̵_̵e̵q̵S̲e̲t̲.̲m̲e̲m̲_̲o̲f̲P̲r̲e̲d̲_̲e̲q̲
+ℹ [3788/3857] Replayed Kinematics.Task11IntrinsicDependencyAudit
+info: Kinematics/Task11IntrinsicDependencyAudit.lean:167:0: control OK: comparison declaration Task10.spatialRefl_det does depend on Herm2.Herm
+info: Kinematics/Task11IntrinsicDependencyAudit.lean:167:0: control OK: comparison declaration Task10.spatialRefl_det does depend on Task8.reflY_det
+info: Kinematics/Task11IntrinsicDependencyAudit.lean:167:0: control OK: comparison declaration Task10.shell_transitive does depend on Task10.det_sq_of_GLorWide
+info: Kinematics/Task11IntrinsicDependencyAudit.lean:167:0: control OK: comparison declaration Task11.spatialRefl_det_crosscheck does depend on Task10.spatialRefl
+info: Kinematics/Task11IntrinsicDependencyAudit.lean:167:0: control OK: comparison declaration Task11.det_sq_crosscheck does depend on Task10.det_sq_of_GLorWide
+info: Kinematics/Task11IntrinsicDependencyAudit.lean:167:0: control OK: comparison module Kinematics.Task11Compare does import Kinematics.Task10Compare
+info: Kinematics/Task11IntrinsicDependencyAudit.lean:167:0: control OK: comparison module Kinematics.Task11Compare does import Kinematics.Task10Shell
+info: Kinematics/Task11IntrinsicDependencyAudit.lean:167:0: control OK: comparison module Kinematics.Task10Shell does import Kinematics.Task10Compare
+info: Kinematics/Task11IntrinsicDependencyAudit.lean:167:0: proof-closure OK: Task11.CStrict (closure size 45) avoids 21 comparison constants
+info: Kinematics/Task11IntrinsicDependencyAudit.lean:167:0: proof-closure OK: Task11.Chron (closure size 55) avoids 21 comparison constants
+info: Kinematics/Task11IntrinsicDependencyAudit.lean:167:0: proof-closure OK: Task11.NullSep (closure size 54) avoids 21 comparison constants
+info: Kinematics/Task11IntrinsicDependencyAudit.lean:167:0: proof-closure OK: Task11.cstrict_of_chron (closure size 105) avoids 21 comparison constants
+info: Kinematics/Task11IntrinsicDependencyAudit.lean:167:0: proof-closure OK: Task11.cstrict_not_imp_chron (closure size 459) avoids 21 comparison constants
+info: Kinematics/Task11IntrinsicDependencyAudit.lean:167:0: proof-closure OK: Task11.cstrict_iff_chron_or_null (closure size 451) avoids 21 comparison constants
+info: Kinematics/Task11IntrinsicDependencyAudit.lean:167:0: proof-closure OK: Task11.chron_nullSep_disjoint (closure size 67) avoids 21 comparison constants
+info: Kinematics/Task11IntrinsicDependencyAudit.lean:167:0: proof-closure OK: Task11.chron_of_chron_of_cle (closure size 473) avoids 21 comparison constants
+info: Kinematics/Task11IntrinsicDependencyAudit.lean:167:0: proof-closure OK: Task11.cstrict_GLor (closure size 176) avoids 21 comparison constants
+info: Kinematics/Task11IntrinsicDependencyAudit.lean:167:0: proof-closure OK: Task11.coordEquiv (closure size 89) avoids 21 comparison constants
+info: Kinematics/Task11IntrinsicDependencyAudit.lean:167:0: proof-closure OK: Task11.matOf (closure size 121) avoids 21 comparison constants
+info: Kinematics/Task11IntrinsicDependencyAudit.lean:167:0: proof-closure OK: Task11.det_matOf (closure size 144) avoids 21 comparison constants
+info: Kinematics/Task11IntrinsicDependencyAudit.lean:167:0: proof-closure OK: Task11.gramB (closure size 20) avoids 21 comparison constants
+info: Kinematics/Task11IntrinsicDependencyAudit.lean:167:0: proof-closure OK: Task11.BS_coord (closure size 224) avoids 21 comparison constants
+info: Kinematics/Task11IntrinsicDependencyAudit.lean:167:0: proof-closure OK: Task11.gram_relation (closure size 347) avoids 21 comparison constants
+info: Kinematics/Task11IntrinsicDependencyAudit.lean:167:0: proof-closure OK: Task11.det_sq_of_BS_preserving (closure size 452) avoids 21 comparison constants
+info: Kinematics/Task11IntrinsicDependencyAudit.lean:167:0: proof-closure OK: Task11.det_sq_of_NS_preserving (closure size 457) avoids 21 comparison constants
+info: Kinematics/Task11IntrinsicDependencyAudit.lean:167:0: proof-closure OK: Task11.volS_eq_det (closure size 229) avoids 21 comparison constants
+info: Kinematics/Task11IntrinsicDependencyAudit.lean:167:0: proof-closure OK: Task11.volS_comp_linear (closure size 340) avoids 21 comparison constants
+info: Kinematics/Task11IntrinsicDependencyAudit.lean:167:0: proof-closure OK: Task11.spatialReflI (closure size 136) avoids 21 comparison constants
+info: Kinematics/Task11IntrinsicDependencyAudit.lean:167:0: proof-closure OK: Task11.spatialReflI_det (closure size 305) avoids 21 comparison constants
+info: Kinematics/Task11IntrinsicDependencyAudit.lean:167:0: proof-closure OK: Task11.exists_GLor_map_oneI (closure size 758) avoids 21 comparison constants
+info: Kinematics/Task11IntrinsicDependencyAudit.lean:167:0: proof-closure OK: Task11.shell_transitiveI (closure size 761) avoids 21 comparison constants
+info: Kinematics/Task11IntrinsicDependencyAudit.lean:167:0: proof-closure OK: Task11.shell_eq_orbitI (closure size 771) avoids 21 comparison constants
+info: Kinematics/Task11IntrinsicDependencyAudit.lean:167:0: proof-closure OK: Task11.Kend_commutator (closure size 344) avoids 21 comparison constants
+info: Kinematics/Task11IntrinsicDependencyAudit.lean:167:0: proof-closure OK: Task11.bracketL (closure size 707) avoids 21 comparison constants
+info: Kinematics/Task11IntrinsicDependencyAudit.lean:167:0: proof-closure OK: Task11.bracketL_leibniz (closure size 737) avoids 21 comparison constants
+info: Kinematics/Task11IntrinsicDependencyAudit.lean:167:0: proof-closure OK: Task11.bracketL_wedge (closure size 725) avoids 21 comparison constants
+info: Kinematics/Task11IntrinsicDependencyAudit.lean:167:0: proof-closure OK: Task11.bivectorLieEquiv (closure size 794) avoids 21 comparison constants
+info: Kinematics/Task11IntrinsicDependencyAudit.lean:167:0: proof-closure OK: Task11.bivector_lie_branch (closure size 805) avoids 21 comparison constants
+info: Kinematics/Task11IntrinsicDependencyAudit.lean:167:0: proof-closure OK: Task11.coordHomeomorph (closure size 167) avoids 21 comparison constants
+info: Kinematics/Task11IntrinsicDependencyAudit.lean:167:0: proof-closure OK: Task11.carrier_isManifold (closure size 47) avoids 21 comparison constants
+info: Kinematics/Task11IntrinsicDependencyAudit.lean:167:0: proof-closure OK: Task11.hasFDerivAt_NS (closure size 412) avoids 21 comparison constants
+info: Kinematics/Task11IntrinsicDependencyAudit.lean:167:0: proof-closure OK: Task11.dN_ne_zero_of_mem_shell (closure size 574) avoids 21 comparison constants
+info: Kinematics/Task11IntrinsicDependencyAudit.lean:167:0: proof-closure OK: Task11.shellHomeomorph (closure size 486) avoids 21 comparison constants
+info: Kinematics/Task11IntrinsicDependencyAudit.lean:167:0: proof-closure OK: Task11.shell_isManifold (closure size 535) avoids 21 comparison constants
+info: Kinematics/Task11IntrinsicDependencyAudit.lean:167:0: proof-closure OK: Task11.TangentAt (closure size 233) avoids 21 comparison constants
+info: Kinematics/Task11IntrinsicDependencyAudit.lean:167:0: proof-closure OK: Task11.tangent_pos_definite (closure size 494) avoids 21 comparison constants
+info: Kinematics/Task11IntrinsicDependencyAudit.lean:167:0: proof-closure OK: Task11.finrank_tangentAt (closure size 587) avoids 21 comparison constants
+info: Kinematics/Task11IntrinsicDependencyAudit.lean:167:0: proof-closure OK: Task11.shellEquivQuotient (closure size 813) avoids 21 comparison constants
+info: Kinematics/Task11IntrinsicDependencyAudit.lean:167:0: proof-closure OK: Task10.stabOne_iff (closure size 567) avoids 21 comparison constants
+info: Kinematics/Task11IntrinsicDependencyAudit.lean:167:0: proof-closure OK: Task11.wedgeMap (closure size 43) avoids 21 comparison constants
+info: Kinematics/Task11IntrinsicDependencyAudit.lean:167:0: proof-closure OK: Task11.volPair_wedgeMap (closure size 718) avoids 21 comparison constants
+info: Kinematics/Task11IntrinsicDependencyAudit.lean:167:0: proof-closure OK: Task11.volS_unit_slice (closure size 63) avoids 21 comparison constants
+info: Kinematics/Task11IntrinsicDependencyAudit.lean:167:0: proof-closure OK: Task11.hodgeStar_neg_of_neg_vol (closure size 676) avoids 21 comparison constants
+info: Kinematics/Task11IntrinsicDependencyAudit.lean:167:0: proof-closure OK: Task11.timeRefl_det (closure size 295) avoids 21 comparison constants
+info: Kinematics/Task11IntrinsicDependencyAudit.lean:167:0: proof-closure OK: Task11.timeRefl_not_cone_preserving (closure size 487) avoids 21 comparison constants
+info: Kinematics/Task11IntrinsicDependencyAudit.lean:167:0: proof-closure OK: Task11.hodge_equivariant (closure size 837) avoids 21 comparison constants
+info: Kinematics/Task11IntrinsicDependencyAudit.lean:167:0: proof-closure OK: Task11.hodge_anti_equivariant (closure size 800) avoids 21 comparison constants
+info: Kinematics/Task11IntrinsicDependencyAudit.lean:167:0: proof-closure OK: Task11.hodge_equivariance_needs_orientation (closure size 821) avoids 21 comparison constants
+info: Kinematics/Task11IntrinsicDependencyAudit.lean:167:0: proof-closure OK (scalar-extension layer): Task11.hodgeC (closure size 345) avoids 20 comparison constants
+info: Kinematics/Task11IntrinsicDependencyAudit.lean:167:0: proof-closure OK (scalar-extension layer): Task11.isCompl_eigenspaces_of_sq_neg_one (closure size 355) avoids 20 comparison constants
+info: Kinematics/Task11IntrinsicDependencyAudit.lean:167:0: proof-closure OK (scalar-extension layer): Task11.hodge_complex_split (closure size 798) avoids 20 comparison constants
+info: Kinematics/Task11IntrinsicDependencyAudit.lean:167:0: proof-closure OK (scalar-extension layer): Task11.omegaComplex (closure size 323) avoids 20 comparison constants
+info: Kinematics/Task11IntrinsicDependencyAudit.lean:167:0: proof-closure OK: Task11.qN (closure size 207) avoids 21 comparison constants
+info: Kinematics/Task11IntrinsicDependencyAudit.lean:167:0: proof-closure OK: Task11.evenToCl3 (closure size 374) avoids 21 comparison constants
+info: Kinematics/Task11IntrinsicDependencyAudit.lean:167:0: proof-closure OK: Task11.evenToCl3_surjective (closure size 425) avoids 21 comparison constants
+info: Kinematics/Task11IntrinsicDependencyAudit.lean:167:0: proof-closure OK: Task11.iota (closure size 393) avoids 21 comparison constants
+info: Kinematics/Task11IntrinsicDependencyAudit.lean:167:0: proof-closure OK: Task11.iota_wedge_eq_even (closure size 515) avoids 21 comparison constants
+info: Kinematics/Task11IntrinsicDependencyAudit.lean:167:0: proof-closure OK: Task11.iota_injective (closure size 837) avoids 21 comparison constants
+info: Kinematics/Task11IntrinsicDependencyAudit.lean:167:0: proof-closure OK: Task11.iota_hodgeStar (closure size 780) avoids 21 comparison constants
+info: Kinematics/Task11IntrinsicDependencyAudit.lean:167:0: proof-closure OK: Task11.clRefl_omega (closure size 243) avoids 21 comparison constants
+info: Kinematics/Task11IntrinsicDependencyAudit.lean:167:0: proof-closure OK: Task11.orientation_z2_comparison (closure size 890) avoids 21 comparison constants
+info: Kinematics/Task11IntrinsicDependencyAudit.lean:167:0: proof-closure OK (scalar-extension layer): Task11.finrank_LamC (closure size 121) avoids 20 comparison constants
+info: Kinematics/Task11IntrinsicDependencyAudit.lean:167:0: proof-closure OK (scalar-extension layer): Task11.conjC (closure size 67) avoids 20 comparison constants
+info: Kinematics/Task11IntrinsicDependencyAudit.lean:167:0: proof-closure OK (scalar-extension layer): Task11.conjEquivPlusMinus (closure size 457) avoids 20 comparison constants
+info: Kinematics/Task11IntrinsicDependencyAudit.lean:167:0: proof-closure OK (scalar-extension layer): Task11.finrank_LamPlus (closure size 936) avoids 20 comparison constants
+info: Kinematics/Task11IntrinsicDependencyAudit.lean:167:0: proof-closure OK (scalar-extension layer): Task11.finrank_LamMinus (closure size 937) avoids 20 comparison constants
+info: Kinematics/Task11IntrinsicDependencyAudit.lean:167:0: proof-closure OK: Task11.clAsp (closure size 261) avoids 21 comparison constants
+info: Kinematics/Task11IntrinsicDependencyAudit.lean:167:0: proof-closure OK: Task11.cl3ToEven (closure size 392) avoids 21 comparison constants
+info: Kinematics/Task11IntrinsicDependencyAudit.lean:167:0: proof-closure OK: Task11.cl3ToEven_evenToCl3 (closure size 500) avoids 21 comparison constants
+info: Kinematics/Task11IntrinsicDependencyAudit.lean:167:0: proof-closure OK: Task11.evenToCl3_injective (closure size 503) avoids 21 comparison constants
+info: Kinematics/Task11IntrinsicDependencyAudit.lean:167:0: proof-closure OK: Task11.evenEquivCl3 (closure size 540) avoids 21 comparison constants
+info: Kinematics/Task11IntrinsicDependencyAudit.lean:167:0: proof-closure OK: Task11.ParaSum (closure size 217) avoids 21 comparison constants
+info: Kinematics/Task11IntrinsicDependencyAudit.lean:167:0: proof-closure OK: Task11.exists_para_decomp (closure size 508) avoids 21 comparison constants
+info: Kinematics/Task11IntrinsicDependencyAudit.lean:167:0: proof-closure OK: Task11.reverse_fixed_iff_para (closure size 558) avoids 21 comparison constants
+info: Kinematics/Task11IntrinsicDependencyAudit.lean:167:0: proof-closure OK: Task11.spinAct_mem_para (closure size 562) avoids 21 comparison constants
+info: Kinematics/Task11IntrinsicDependencyAudit.lean:167:0: proof-closure OK: Task11.spinLor (closure size 564) avoids 21 comparison constants
+info: Kinematics/Task11IntrinsicDependencyAudit.lean:167:0: proof-closure OK: Task11.spinLor_mul (closure size 693) avoids 21 comparison constants
+info: Kinematics/Task11IntrinsicDependencyAudit.lean:167:0: proof-closure OK: Task11.NS_spinLor (closure size 681) avoids 21 comparison constants
+info: Kinematics/Task11IntrinsicDependencyAudit.lean:167:0: proof-closure OK: Task11.repCl_reverse (closure size 360) avoids 21 comparison constants
+info: Kinematics/Task11IntrinsicDependencyAudit.lean:167:0: proof-closure OK: Task11.spinLor_mem_coneS (closure size 922) avoids 21 comparison constants
+info: Kinematics/Task11IntrinsicDependencyAudit.lean:167:0: proof-closure OK: Task11.spinLorEquiv_mem_GLorWide (closure size 980) avoids 21 comparison constants
+info: Kinematics/Task11IntrinsicDependencyAudit.lean:167:0: proof-closure OK: Task11.spinToCl_sq (closure size 244) avoids 21 comparison constants
+info: Kinematics/Task11IntrinsicDependencyAudit.lean:167:0: proof-closure OK: Task11.paraSqrt_sq (closure size 478) avoids 21 comparison constants
+info: Kinematics/Task11IntrinsicDependencyAudit.lean:167:0: proof-closure OK: Task11.even_decomp (closure size 707) avoids 21 comparison constants
+info: Kinematics/Task11IntrinsicDependencyAudit.lean:167:0: proof-closure OK: Task11.rotor_is_square (closure size 600) avoids 21 comparison constants
+info: Kinematics/Task11IntrinsicDependencyAudit.lean:167:0: proof-closure OK: Task11.spin_eq_product_of_squares (closure size 977) avoids 21 comparison constants
+info: Kinematics/Task11IntrinsicDependencyAudit.lean:167:0: proof-closure OK: Task11.det_spinLorLin_nonneg (closure size 1001) avoids 21 comparison constants
+info: Kinematics/Task11IntrinsicDependencyAudit.lean:167:0: proof-closure OK: Task11.spinLorEquiv_det (closure size 1122) avoids 21 comparison constants
+info: Kinematics/Task11IntrinsicDependencyAudit.lean:167:0: proof-closure OK: Task11.spinLorEquiv_mem_GLor (closure size 1183) avoids 21 comparison constants
+info: Kinematics/Task11IntrinsicDependencyAudit.lean:167:0: proof-closure OK: Task11.det_hyperRefl (closure size 372) avoids 21 comparison constants
+info: Kinematics/Task11IntrinsicDependencyAudit.lean:167:0: proof-closure OK: Task11.spinLor_iota_vec (closure size 701) avoids 21 comparison constants
+info: Kinematics/Task11IntrinsicDependencyAudit.lean:167:0: proof-closure OK: Task11.exists_versor_of_list (closure size 764) avoids 21 comparison constants
+info: Kinematics/Task11IntrinsicDependencyAudit.lean:167:0: proof-closure OK: Task11.exists_reflList (closure size 544) avoids 21 comparison constants
+info: Kinematics/Task11IntrinsicDependencyAudit.lean:167:0: proof-closure OK: Task11.exists_spin_of_rot (closure size 1074) avoids 21 comparison constants
+info: Kinematics/Task11IntrinsicDependencyAudit.lean:167:0: proof-closure OK: Task11.exists_spin_boost (closure size 863) avoids 21 comparison constants
+info: Kinematics/Task11IntrinsicDependencyAudit.lean:167:0: proof-closure OK: Task11.spinLor_surjective_onto_GLor (closure size 1443) avoids 21 comparison constants
+info: Kinematics/Task11IntrinsicDependencyAudit.lean:167:0: proof-closure OK: Task11.mem_GLor_iff_spinLor (closure size 1444) avoids 21 comparison constants
+info: Kinematics/Task11IntrinsicDependencyAudit.lean:167:0: proof-closure OK: Task11.SpinGrp (closure size 182) avoids 21 comparison constants
+info: Kinematics/Task11IntrinsicDependencyAudit.lean:167:0: proof-closure OK: Task11.spinCover (closure size 1224) avoids 21 comparison constants
+info: Kinematics/Task11IntrinsicDependencyAudit.lean:167:0: proof-closure OK: Task11.spinCover_surjective (closure size 1488) avoids 21 comparison constants
+info: Kinematics/Task11IntrinsicDependencyAudit.lean:167:0: control OK: comparison declaration Task11.isSpinElem_iff_det does depend on Complex
+info: Kinematics/Task11IntrinsicDependencyAudit.lean:167:0: control OK: comparison declaration Task11.spinEquivSL2 does depend on Complex
+info: Kinematics/Task11IntrinsicDependencyAudit.lean:167:0: import-boundary OK: Kinematics.Task11CausalIntrinsic (import closure size 5327) imports none of 5 comparison modules
+info: Kinematics/Task11IntrinsicDependencyAudit.lean:167:0: import-boundary OK: Kinematics.Task11Coords (import closure size 5342) imports none of 5 comparison modules
+info: Kinematics/Task11IntrinsicDependencyAudit.lean:167:0: import-boundary OK: Kinematics.Task11ShellIntrinsic (import closure size 5344) imports none of 5 comparison modules
+info: Kinematics/Task11IntrinsicDependencyAudit.lean:167:0: import-boundary OK: Kinematics.Task11BivectorLie (import closure size 5341) imports none of 5 comparison modules
+info: Kinematics/Task11IntrinsicDependencyAudit.lean:167:0: import-boundary OK: Kinematics.Task11Topology (import closure size 5343) imports none of 5 comparison modules
+info: Kinematics/Task11IntrinsicDependencyAudit.lean:167:0: import-boundary OK: Kinematics.Task11SmoothShell (import closure size 5345) imports none of 5 comparison modules
+info: Kinematics/Task11IntrinsicDependencyAudit.lean:167:0: import-boundary OK: Kinematics.Task11HyperbolicMetric (import closure size 5347) imports none of 5 comparison modules
+info: Kinematics/Task11IntrinsicDependencyAudit.lean:167:0: import-boundary OK: Kinematics.Task11HodgeEquivariance (import closure size 5343) imports none of 5 comparison modules
+info: Kinematics/Task11IntrinsicDependencyAudit.lean:167:0: import-boundary OK: Kinematics.Task11HodgeSplit (import closure size 5343) imports none of 5 comparison modules
+info: Kinematics/Task11IntrinsicDependencyAudit.lean:167:0: import-boundary OK: Kinematics.Task11LorentzClifford (import closure size 5343) imports none of 5 comparison modules
+info: Kinematics/Task11IntrinsicDependencyAudit.lean:167:0: import-boundary OK: Kinematics.Task11CliffordHodgeBridge (import closure size 5344) imports none of 5 comparison modules
+info: Kinematics/Task11IntrinsicDependencyAudit.lean:167:0: import-boundary OK: Kinematics.Task11OrientationBridge (import closure size 5349) imports none of 5 comparison modules
+ℹ [3789/3857] Replayed Kinematics.Task11Final
+info: Kinematics/Task11Final.lean:132:0: 'Task11.cstrict_of_chron' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Kinematics/Task11Final.lean:133:0: 'Task11.cstrict_not_imp_chron' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Kinematics/Task11Final.lean:134:0: 'Task11.cstrict_iff_chron_or_null' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Kinematics/Task11Final.lean:135:0: 'Task11.spatialReflI_det' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Kinematics/Task11Final.lean:136:0: 'Task11.shell_transitiveI' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Kinematics/Task11Final.lean:137:0: 'Task11.bivectorLieEquiv' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Kinematics/Task11Final.lean:138:0: 'Task11.bracketL_wedge' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Kinematics/Task11Final.lean:139:0: 'Task11.task10ClosureStatus_ne_exhaustive' does not depend on any axioms
+info: Kinematics/Task11Final.lean:142:0: 'Task11.carrier_isManifold' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Kinematics/Task11Final.lean:143:0: 'Task11.hasFDerivAt_NS' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Kinematics/Task11Final.lean:144:0: 'Task11.shell_isManifold' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Kinematics/Task11Final.lean:145:0: 'Task11.tangent_pos_definite' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Kinematics/Task11Final.lean:146:0: 'Task11.finrank_tangentAt' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Kinematics/Task11Final.lean:147:0: 'Task11.shellEquivQuotient' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Kinematics/Task11Final.lean:150:0: 'Task11.hodge_equivariant' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Kinematics/Task11Final.lean:151:0: 'Task11.hodge_anti_equivariant' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Kinematics/Task11Final.lean:152:0: 'Task11.hodge_equivariance_needs_orientation' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Kinematics/Task11Final.lean:153:0: 'Task11.hodge_complex_split' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Kinematics/Task11Final.lean:156:0: 'Task11.evenToCl3_surjective' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Kinematics/Task11Final.lean:157:0: 'Task11.iota_injective' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Kinematics/Task11Final.lean:158:0: 'Task11.iota_hodgeStar' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Kinematics/Task11Final.lean:159:0: 'Task11.orientation_z2_comparison' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Kinematics/Task11Final.lean:162:0: 'Task11.finrank_LamPlus' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Kinematics/Task11Final.lean:163:0: 'Task11.finrank_LamMinus' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Kinematics/Task11Final.lean:166:0: 'Task11.evenToCl3_injective' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Kinematics/Task11Final.lean:167:0: 'Task11.evenEquivCl3' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Kinematics/Task11Final.lean:170:0: 'Task11.spinAct_norm' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Kinematics/Task11Final.lean:171:0: 'Task11.exists_para_decomp' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Kinematics/Task11Final.lean:172:0: 'Task11.reverse_fixed_iff_para' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Kinematics/Task11Final.lean:173:0: 'Task11.NS_spinLor' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Kinematics/Task11Final.lean:174:0: 'Task11.spinLor_mem_coneS' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Kinematics/Task11Final.lean:175:0: 'Task11.spinLorEquiv_mem_GLorWide' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Kinematics/Task11Final.lean:176:0: 'Task11.spin_eq_product_of_squares' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Kinematics/Task11Final.lean:177:0: 'Task11.spinLorEquiv_det' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Kinematics/Task11Final.lean:178:0: 'Task11.spinLorEquiv_mem_GLor' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Kinematics/Task11Final.lean:179:0: 'Task11.spinLor_surjective_onto_GLor' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Kinematics/Task11Final.lean:180:0: 'Task11.mem_GLor_iff_spinLor' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Kinematics/Task11Final.lean:181:0: 'Task11.kernel_exactly_pm_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Kinematics/Task11Final.lean:182:0: 'Task11.isSpinElem_iff_det' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Kinematics/Task11Final.lean:183:0: 'Task11.spinEquivSL2' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Kinematics/Task11Final.lean:184:0: 'Task11.spinCover_surjective' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Kinematics/Task11Final.lean:185:0: 'Task11.spinCover_kernel' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Kinematics/Task11Final.lean:186:0: 'Task11.task11_V5' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Kinematics/Task11Final.lean:187:0: 'Task11.task11_V5_obligation' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Kinematics/Task11Final.lean:188:0: 'Task11.task11_refined_obligations' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Kinematics/Task11Final.lean:191:0: 'Task11.task11_closed_obligations' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [3790/3857] Replayed Kinematics.Task9WideSplit
+warning: Kinematics/Task9WideSplit.lean:85:6: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: Kinematics/Task9WideSplit.lean:90:6: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+info: Kinematics/Task9WideSplit.lean:166:0: 'Task9.reflY_mul_self' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Kinematics/Task9WideSplit.lean:167:0: 'Task9.eps_wideSection' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Kinematics/Task9WideSplit.lean:168:0: 'Task9.orderOf_reflYW' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Kinematics/Task9WideSplit.lean:169:0: 'Task9.card_reflSubgroup' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Kinematics/Task9WideSplit.lean:170:0: 'Task9.proper_isComplement_refl' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Kinematics/Task9WideSplit.lean:171:0: 'Task9.wideEquivSemidirect' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3797/3857] Replayed Kinematics.Task25Final
+info: Kinematics/Task25Final.lean:106:0: 'Task25.isManifoldGLc' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Kinematics/Task25Final.lean:107:0: 'Task25.lieGroup_GLc' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Kinematics/Task25Final.lean:108:0: 'Task25.contMDiff_glEval' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Kinematics/Task25Final.lean:109:0: 'Task25.GP25.contMDiff_mul_GP' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Kinematics/Task25Final.lean:110:0: 'Task25.GP25.contMDiff_inv_GP' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Kinematics/Task25Final.lean:111:0: 'Task25.GP25.contMDiff_pact' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Kinematics/Task25Final.lean:112:0: 'Task25.GP25.pactDiffeo' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Kinematics/Task25Final.lean:113:0: 'Task25.gp25MulEquivGP' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Kinematics/Task25Final.lean:114:0: 'Task25.affine_poincare_smooth_closure' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3799/3857] Replayed Kinematics.Task6Final
+info: Kinematics/Task6Final.lean:200:0: 'Carrier.hermitian_decomposition' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Kinematics/Task6Final.lean:201:0: 'Carrier.star_unique_from_realForm' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Kinematics/Task6Final.lean:202:0: 'Carrier.psd_iff_futureCone' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Kinematics/Task6Final.lean:203:0: 'Carrier.posDef_iff_futureTimelike' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Kinematics/Task6Final.lean:204:0: 'Carrier.orthochronous_iff_preserves_futureCone' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Kinematics/Task6Final.lean:205:0: 'Carrier.detConeAut_mulEquiv_SO13Plus' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Kinematics/Task6Final.lean:206:0: 'Carrier.effectiveCongruence_mulEquiv_detConeAut' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Kinematics/Task6Final.lean:207:0: 'Action.twoSided_hermitian_forces_star_rightFactor' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Kinematics/Task6Final.lean:208:0: 'Action.twoSided_action_scalar_character' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Kinematics/Task6Final.lean:209:0: 'Action.congruence_unique_among_twoSided_det_cone_actions' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Kinematics/Task6Final.lean:210:0: 'Carrier.invariant_bilinear_unique_up_to_scale' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Kinematics/Task6Final.lean:211:0: 'Carrier.cayleyHamilton_selfAdjoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Kinematics/Task6Final.lean:212:0: 'Carrier.det_polarization' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Kinematics/Task6Final.lean:213:0: 'MatrixUnits.Data.matrixUnit_relations' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Kinematics/Task6Final.lean:214:0: 'MatrixUnits.Data.linearIndependent' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Kinematics/Task6Final.lean:215:0: 'MatrixUnits.Data.generatedSubalg_algEquiv_matrix' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Kinematics/Task6Final.lean:216:0: 'MatrixUnits.Data.hermitian_coordinates' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Kinematics/Task6Final.lean:217:0: 'MatrixUnits.matrixData' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Kinematics/Task6Final.lean:218:0: 'Carrier.realSym2_det_signature' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Kinematics/Task6Final.lean:219:0: 'Carrier.center_eq_complexScalars' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Kinematics/Task6Final.lean:220:0: 'Carrier.central_sq_eq_neg_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Kinematics/Task6Final.lean:221:0: 'Task6.dependency_theorem' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [3801/3857] Replayed Kinematics.Task7Sectors
+warning: Kinematics/Task7Sectors.lean:38:0: automatically included section variable(s) unused in theorem `Task7.Sectors.q_idem_of_complementary`:
+  [Algebra ℂ B]
+  [StarRing B]
+  [StarModule ℂ B]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Algebra ℂ B] [StarRing B] [StarModule ℂ B] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: Kinematics/Task7Sectors.lean:47:0: automatically included section variable(s) unused in theorem `Task7.Sectors.star_q_of_complementary`:
+  [Algebra ℂ B]
+  [StarModule ℂ B]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Algebra ℂ B] [StarModule ℂ B] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: Kinematics/Task7Sectors.lean:53:0: automatically included section variable(s) unused in theorem `Task7.Sectors.orthogonal_of_complementary`:
+  [Algebra ℂ B]
+  [StarRing B]
+  [StarModule ℂ B]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Algebra ℂ B] [StarRing B] [StarModule ℂ B] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: Kinematics/Task7Sectors.lean:63:0: automatically included section variable(s) unused in theorem `Task7.Sectors.cross_support`:
+  [Algebra ℂ B]
+  [StarRing B]
+  [StarModule ℂ B]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Algebra ℂ B] [StarRing B] [StarModule ℂ B] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: Kinematics/Task7Sectors.lean:106:0: automatically included section variable(s) unused in theorem `Task7.Sectors.ee_star_selfAdjoint`:
+  [Algebra ℂ B]
+  [StarModule ℂ B]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Algebra ℂ B] [StarModule ℂ B] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: Kinematics/Task7Sectors.lean:119:0: automatically included section variable(s) unused in theorem `Task7.Sectors.alpha_eq_beta`:
+  [StarModule ℂ B]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [StarModule ℂ B] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+⚠ [3803/3857] Replayed Kinematics.Task7ComplexStructure
+warning: Kinematics/Task7ComplexStructure.lean:67:0: Definition `Task7.ComplexStructure.cxAlgebra` of class type is semireducible. Most type class instances should be instance-reducible, so consider marking this
+definition with `@[instance_reducible]`. If it is intentionally semireducible, this warning can be disabled with `set_option warn.classDefReducibility false`.
+ℹ [3804/3857] Replayed Kinematics.Task7Final
+info: Kinematics/Task7Final.lean:127:0: 'Task7.trace_from_jordan' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Kinematics/Task7Final.lean:128:0: 'Task7.existsUnique_NJ' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Kinematics/Task7Final.lean:129:0: 'Task7.det_eq_trace_formula_jordan' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Kinematics/Task7Final.lean:130:0: 'Task7.trace_unique_of_normalized' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Kinematics/Task7Final.lean:131:0: 'Task7.BJ_gram' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Kinematics/Task7Final.lean:132:0: 'Task7.BJ_nondegenerate' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Kinematics/Task7Final.lean:133:0: 'Task7.squareCone_eq_psd' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Kinematics/Task7Final.lean:134:0: 'Task7.psd_iff_trace_and_norm_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Kinematics/Task7Final.lean:135:0: 'Task7.orientation_canonical_from_jordan' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Kinematics/Task7Final.lean:136:0: 'Task7.Sectors.orthogonal_of_complementary' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Kinematics/Task7Final.lean:137:0: 'Task7.Sectors.alpha_eq_beta' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Kinematics/Task7Final.lean:138:0: 'Task7.Sectors.algEquiv_matrix_of_corners' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Kinematics/Task7Final.lean:139:0: 'Task7.Counterexample.Deg.not_starAlgEquiv_matrix' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Kinematics/Task7Final.lean:140:0: 'Task7.ComplexStructure.central_sqrt_neg_one_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Kinematics/Task7Final.lean:141:0: 'Task7.ComplexStructure.quaternion_relations' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Kinematics/Task7Final.lean:142:0: 'Task7.StarRecon.RealForm.sigma_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Kinematics/Task7Final.lean:143:0: 'Task7.StarRecon.star_determined_by_matrixUnits' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Kinematics/Task7Final.lean:144:0: 'Task7.adjoin_hermitian_eq_top' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Kinematics/Task7Final.lean:145:0: 'Task7.jordan_not_determining_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Kinematics/Task7Final.lean:146:0: 'Task7.reconstruction_chain' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Kinematics/Task7Final.lean:147:0: 'Task7.negative_ledger' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Kinematics/Task7Final.lean:148:0: 'Task7.reformulation_ledger' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3807/3857] Replayed Kinematics.Task24Final
+info: Kinematics/Task24Final.lean:118:0: 'Task24.continuous_NS' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Kinematics/Task24Final.lean:119:0: 'Task24.mem_intFuture_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Kinematics/Task24Final.lean:120:0: 'Task24.isOpen_intFuture' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Kinematics/Task24Final.lean:121:0: 'Task24.isOpen_chronFuture' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Kinematics/Task24Final.lean:122:0: 'Task24.isOpen_chronPast' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Kinematics/Task24Final.lean:123:0: 'Task24.isOpen_alexandrovInterval' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Kinematics/Task24Final.lean:124:0: 'Task24.alexandrovInterval_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Kinematics/Task24Final.lean:125:0: 'Task24.canonical_le_alexandrovTopology' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Kinematics/Task24Final.lean:126:0: 'Task24.norm_sq_le_Equad' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Kinematics/Task24Final.lean:127:0: 'Task24.mem_symmetric_diamond' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Kinematics/Task24Final.lean:128:0: 'Task24.symmetric_diamond_subset_ball' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Kinematics/Task24Final.lean:129:0: 'Task24.exists_alexandrovInterval_subset_ball' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Kinematics/Task24Final.lean:130:0: 'Task24.exists_alexandrovInterval_subset_of_isOpen' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Kinematics/Task24Final.lean:131:0: 'Task24.isOpen_alexandrov_of_isOpen' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Kinematics/Task24Final.lean:132:0: 'Task24.alexandrovTopology_le_canonical' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Kinematics/Task24Final.lean:133:0: 'Task24.alexandrovTopology_eq_canonical' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Kinematics/Task24Final.lean:134:0: 'Task24.isOpen_alexandrov_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Kinematics/Task24Final.lean:135:0: 'Task24.task24_alexandrov_topology_recovered' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [3809/3857] Replayed Kinematics.Task28HodgeGL
+warning: Kinematics/Task28HodgeGL.lean:115:20: `TensorProduct.induction_on` has been deprecated: Use `TensorProduct.inductionOn` instead
+
+Note: The updated constant has a different type:
+  ∀ {R : Type u_1} [inst : CommSemiring R] {M : Type u_5} {N : Type u_6} [inst_1 : AddCommMonoid M]
+    [inst_2 : AddCommMonoid N] [inst_3 : Module R M] [inst_4 : Module R N] {motive : M ⊗[R] N → Prop} (z : M ⊗[R] N),
+    (∀ (x : M) (y : N), motive (x ⊗ₜ[R] y)) → (∀ (x y : M ⊗[R] N), motive x → motive y → motive (x + y)) → motive z
+instead of
+  ∀ {R : Type u_1} [inst : CommSemiring R] {M : Type u_5} {N : Type u_6} [inst_1 : AddCommMonoid M]
+    [inst_2 : AddCommMonoid N] [inst_3 : Module R M] [inst_4 : Module R N] {motive : M ⊗[R] N → Prop} (z : M ⊗[R] N),
+    motive 0 →
+      (∀ (x : M) (y : N), motive (x ⊗ₜ[R] y)) → (∀ (x y : M ⊗[R] N), motive x → motive y → motive (x + y)) → motive z
+warning: Kinematics/Task28HodgeGL.lean:118:24: `TensorProduct.induction_on` has been deprecated: Use `TensorProduct.inductionOn` instead
+
+Note: The updated constant has a different type:
+  ∀ {R : Type u_1} [inst : CommSemiring R] {M : Type u_5} {N : Type u_6} [inst_1 : AddCommMonoid M]
+    [inst_2 : AddCommMonoid N] [inst_3 : Module R M] [inst_4 : Module R N] {motive : M ⊗[R] N → Prop} (z : M ⊗[R] N),
+    (∀ (x : M) (y : N), motive (x ⊗ₜ[R] y)) → (∀ (x y : M ⊗[R] N), motive x → motive y → motive (x + y)) → motive z
+instead of
+  ∀ {R : Type u_1} [inst : CommSemiring R] {M : Type u_5} {N : Type u_6} [inst_1 : AddCommMonoid M]
+    [inst_2 : AddCommMonoid N] [inst_3 : Module R M] [inst_4 : Module R N] {motive : M ⊗[R] N → Prop} (z : M ⊗[R] N),
+    motive 0 →
+      (∀ (x : M) (y : N), motive (x ⊗ₜ[R] y)) → (∀ (x y : M ⊗[R] N), motive x → motive y → motive (x + y)) → motive z
+warning: Kinematics/Task28HodgeGL.lean:132:20: `TensorProduct.induction_on` has been deprecated: Use `TensorProduct.inductionOn` instead
+
+Note: The updated constant has a different type:
+  ∀ {R : Type u_1} [inst : CommSemiring R] {M : Type u_5} {N : Type u_6} [inst_1 : AddCommMonoid M]
+    [inst_2 : AddCommMonoid N] [inst_3 : Module R M] [inst_4 : Module R N] {motive : M ⊗[R] N → Prop} (z : M ⊗[R] N),
+    (∀ (x : M) (y : N), motive (x ⊗ₜ[R] y)) → (∀ (x y : M ⊗[R] N), motive x → motive y → motive (x + y)) → motive z
+instead of
+  ∀ {R : Type u_1} [inst : CommSemiring R] {M : Type u_5} {N : Type u_6} [inst_1 : AddCommMonoid M]
+    [inst_2 : AddCommMonoid N] [inst_3 : Module R M] [inst_4 : Module R N] {motive : M ⊗[R] N → Prop} (z : M ⊗[R] N),
+    motive 0 →
+      (∀ (x : M) (y : N), motive (x ⊗ₜ[R] y)) → (∀ (x y : M ⊗[R] N), motive x → motive y → motive (x + y)) → motive z
+warning: Kinematics/Task28HodgeGL.lean:144:20: `TensorProduct.induction_on` has been deprecated: Use `TensorProduct.inductionOn` instead
+
+Note: The updated constant has a different type:
+  ∀ {R : Type u_1} [inst : CommSemiring R] {M : Type u_5} {N : Type u_6} [inst_1 : AddCommMonoid M]
+    [inst_2 : AddCommMonoid N] [inst_3 : Module R M] [inst_4 : Module R N] {motive : M ⊗[R] N → Prop} (z : M ⊗[R] N),
+    (∀ (x : M) (y : N), motive (x ⊗ₜ[R] y)) → (∀ (x y : M ⊗[R] N), motive x → motive y → motive (x + y)) → motive z
+instead of
+  ∀ {R : Type u_1} [inst : CommSemiring R] {M : Type u_5} {N : Type u_6} [inst_1 : AddCommMonoid M]
+    [inst_2 : AddCommMonoid N] [inst_3 : Module R M] [inst_4 : Module R N] {motive : M ⊗[R] N → Prop} (z : M ⊗[R] N),
+    motive 0 →
+      (∀ (x : M) (y : N), motive (x ⊗ₜ[R] y)) → (∀ (x y : M ⊗[R] N), motive x → motive y → motive (x + y)) → motive z
+⚠ [3821/3857] Replayed Kinematics.Task26GLorLieAlgebra
+warning: Kinematics/Task26GLorLieAlgebra.lean:192:13: `ContinuousLinearMap.add_apply` has been deprecated: Use `add_apply` instead
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.add_apply` to `add_apply x`).
+
+Hint: Replace the deprecated name:
+  C̵o̵n̵t̵i̵n̵u̵o̵u̵s̵L̵i̵n̵e̵a̵r̵M̵a̵p̵.̵a̵d̵d̵_̵a̵p̵p̵l̵y̵a̲d̲d̲_̲a̲p̲p̲l̲y̲
+warning: Kinematics/Task26GLorLieAlgebra.lean:192:44: `ContinuousLinearMap.coe_smul'` has been deprecated: Use `FunLike.coe_smul` instead
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.coe_smul'` to `FunLike.coe_smul x`).
+
+Hint: Replace the deprecated name:
+  C̵o̵n̵t̵i̵n̵u̵o̵u̵s̵L̵i̵n̵e̵a̵r̵M̵a̵p̵.̵c̵o̵e̵_̵s̵m̵u̵l̵'̵F̲u̲n̲L̲i̲k̲e̲.̲c̲o̲e̲_̲s̲m̲u̲l̲
+warning: Kinematics/Task26GLorLieAlgebra.lean:193:4: `ContinuousLinearMap.zero_apply` has been deprecated: Use `zero_apply` instead
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.zero_apply` to `zero_apply x`).
+
+Hint: Replace the deprecated name:
+  C̵o̵n̵t̵i̵n̵u̵o̵u̵s̵L̵i̵n̵e̵a̵r̵M̵a̵p̵.̵zero_apply
+warning: Kinematics/Task26GLorLieAlgebra.lean:194:4: `ContinuousLinearMap.neg_apply` has been deprecated: Use `neg_apply` instead
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.neg_apply` to `neg_apply x`).
+
+Hint: Replace the deprecated name:
+  C̵o̵n̵t̵i̵n̵u̵o̵u̵s̵L̵i̵n̵e̵a̵r̵M̵a̵p̵.̵n̵e̵g̵_̵a̵p̵p̵l̵y̵n̲e̲g̲_̲a̲p̲p̲l̲y̲
+warning: Kinematics/Task26GLorLieAlgebra.lean:240:15: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: Kinematics/Task26GLorLieAlgebra.lean:248:15: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: Kinematics/Task26GLorLieAlgebra.lean:265:41: `fderiv_id'` has been deprecated: Use `fderiv_fun_id` instead
+
+Hint: Replace the deprecated name:
+  f̵d̵e̵r̵i̵v̵_̵i̵d̵'̵f̲d̲e̲r̲i̲v̲_̲f̲u̲n̲_̲i̲d̲
+warning: Kinematics/Task26GLorLieAlgebra.lean:282:41: `fderiv_id'` has been deprecated: Use `fderiv_fun_id` instead
+
+Hint: Replace the deprecated name:
+  f̵d̵e̵r̵i̵v̵_̵i̵d̵'̵f̲d̲e̲r̲i̲v̲_̲f̲u̲n̲_̲i̲d̲
+warning: Kinematics/Task26GLorLieAlgebra.lean:445:13: `ContinuousLinearMap.add_apply` has been deprecated: Use `add_apply` instead
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.add_apply` to `add_apply x`).
+
+Hint: Replace the deprecated name:
+  C̵o̵n̵t̵i̵n̵u̵o̵u̵s̵L̵i̵n̵e̵a̵r̵M̵a̵p̵.̵a̵d̵d̵_̵a̵p̵p̵l̵y̵a̲d̲d̲_̲a̲p̲p̲l̲y̲
+warning: Kinematics/Task26GLorLieAlgebra.lean:445:44: `ContinuousLinearMap.sub_apply` has been deprecated: Use `sub_apply` instead
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.sub_apply` to `sub_apply x`).
+
+Hint: Replace the deprecated name:
+  C̵o̵n̵t̵i̵n̵u̵o̵u̵s̵L̵i̵n̵e̵a̵r̵M̵a̵p̵.̵s̵u̵b̵_̵a̵p̵p̵l̵y̵s̲u̲b̲_̲a̲p̲p̲l̲y̲
+warning: Kinematics/Task26GLorLieAlgebra.lean:446:4: `ContinuousLinearMap.coe_smul'` has been deprecated: Use `FunLike.coe_smul` instead
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.coe_smul'` to `FunLike.coe_smul x`).
+
+Hint: Replace the deprecated name:
+  C̵o̵n̵t̵i̵n̵u̵o̵u̵s̵L̵i̵n̵e̵a̵r̵M̵a̵p̵.̵c̵o̵e̵_̵s̵m̵u̵l̵'̵F̲u̲n̲L̲i̲k̲e̲.̲c̲o̲e̲_̲s̲m̲u̲l̲
+warning: Kinematics/Task26GLorLieAlgebra.lean:446:50: `ContinuousLinearMap.zero_apply` has been deprecated: Use `zero_apply` instead
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.zero_apply` to `zero_apply x`).
+
+Hint: Replace the deprecated name:
+  C̵o̵n̵t̵i̵n̵u̵o̵u̵s̵L̵i̵n̵e̵a̵r̵M̵a̵p̵.̵zero_apply
+warning: Kinematics/Task26GLorLieAlgebra.lean:447:4: `ContinuousLinearMap.neg_apply` has been deprecated: Use `neg_apply` instead
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.neg_apply` to `neg_apply x`).
+
+Hint: Replace the deprecated name:
+  C̵o̵n̵t̵i̵n̵u̵o̵u̵s̵L̵i̵n̵e̵a̵r̵M̵a̵p̵.̵n̵e̵g̵_̵a̵p̵p̵l̵y̵n̲e̲g̲_̲a̲p̲p̲l̲y̲
+ℹ [3823/3857] Replayed Kinematics.Task28Final
+info: Kinematics/Task28Final.lean:62:0: 'Task28.pact_image_alexandrovInterval' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Kinematics/Task28Final.lean:63:0: 'Task28.pact_continuous_alexandrov' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Kinematics/Task28Final.lean:64:0: 'Task28.pact_continuous_of_causal' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Kinematics/Task28Final.lean:65:0: 'Task28.pactHomeo' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Kinematics/Task28Final.lean:66:0: 'Task28.task28_affine_causal_continuity' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Kinematics/Task28Final.lean:67:0: 'Task28.Kend_map' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Kinematics/Task28Final.lean:68:0: 'Task28.Phi0_wedgeMap_conj' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Kinematics/Task28Final.lean:69:0: 'Task28.wedgeMap_bracketL' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Kinematics/Task28Final.lean:70:0: 'Task28.lamCMap_lie' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Kinematics/Task28Final.lean:71:0: 'Task28.lamCMap_mem_lamPlus' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Kinematics/Task28Final.lean:72:0: 'Task28.lamCMap_mem_lamMinus' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Kinematics/Task28Final.lean:73:0: 'Task28.lamCMap_lamPlus_to_lamMinus' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Kinematics/Task28Final.lean:74:0: 'Task28.lamCMap_lamMinus_to_lamPlus' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Kinematics/Task28Final.lean:75:0: 'Task28.task28_GL_acts_on_hodge_sectors' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Kinematics/Task28Final.lean:76:0: 'Task28.hodgeLie_sq' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Kinematics/Task28Final.lean:77:0: 'Task28.hodgeLie_lie_left' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Kinematics/Task28Final.lean:78:0: 'Task28.hodgeLie_lie_right' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Kinematics/Task28Final.lean:79:0: 'Task28.task28_lieGL_complex_structure' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3824/3857] Replayed Kinematics.Task10Final
+info: Kinematics/Task10Final.lean:119:0: 'Task10.J1_affine_branch' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Kinematics/Task10Final.lean:120:0: 'Task10.J2_causal_branch' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Kinematics/Task10Final.lean:121:0: 'Task10.J3_shell_branch' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Kinematics/Task10Final.lean:122:0: 'Task10.J4_lie_branch' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Kinematics/Task10Final.lean:123:0: 'Task10.J5_hodge_branch' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Kinematics/Task10Final.lean:124:0: 'Task10.gpMulEquivPoincare' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Kinematics/Task10Final.lean:125:0: 'Task10.causalPartialOrder' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Kinematics/Task10Final.lean:126:0: 'Task10.shell_eq_orbit' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Kinematics/Task10Final.lean:127:0: 'Task10.bivectorEquivSkew' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Kinematics/Task10Final.lean:128:0: 'Task10.gBEquivSo13' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Kinematics/Task10Final.lean:129:0: 'Task10.hodgeStar_star' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3825/3857] Replayed Kinematics.Task9Final
+info: Kinematics/Task9Final.lean:157:0: 'Task9.frozen_chain' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Kinematics/Task9Final.lean:158:0: 'Task9.orientation_is_a_C2_choice' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Kinematics/Task9Final.lean:159:0: 'Task9.wideQuotientEquivC2' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Kinematics/Task9Final.lean:160:0: 'Task9.real_lorentz_carrier_chain' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Kinematics/Task9Final.lean:161:0: 'Task9.spin_jordan_equiv_herm' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Kinematics/Task9Final.lean:162:0: 'Task9.complex_scalars_not_needed_for_carrier' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Kinematics/Task9Final.lean:163:0: 'Task9.centroid_eq_scalars' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Kinematics/Task9Final.lean:164:0: 'Task9.no_complex_structure_in_centroid' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Kinematics/Task9Final.lean:165:0: 'Task9.real_clifford_complex_chain' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Kinematics/Task9Final.lean:166:0: 'Task9.clifford_jordan' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Kinematics/Task9Final.lean:167:0: 'Task9.omega_sq' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Kinematics/Task9Final.lean:168:0: 'Task9.omega_central' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Kinematics/Task9Final.lean:169:0: 'Task9.center_Cl3' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Kinematics/Task9Final.lean:170:0: 'Task9.center_isomorphic_complex' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Kinematics/Task9Final.lean:171:0: 'Task9.cliffordEquivM2' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Kinematics/Task9Final.lean:172:0: 'Task9.rho_omega' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Kinematics/Task9Final.lean:173:0: 'Task9.rho_reverse' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Kinematics/Task9Final.lean:174:0: 'Task9.star_definite' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Kinematics/Task9Final.lean:175:0: 'Task9.central_sq_neg_one_eq_pm_omega' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Kinematics/Task9Final.lean:176:0: 'Task9.sectors_from_orthonormal_data' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Kinematics/Task9Final.lean:177:0: 'Task9.clifford_universal' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [3826/3857] Replayed Kinematics.Task8Positivity
+warning: Kinematics/Task8Positivity.lean:246:2: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+⚠ [3827/3857] Replayed Kinematics.Ledger
+warning: Kinematics/Ledger.lean:32:38: This simp argument is unused:
+  Complex.ext_iff
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [hMat, D, offDiag, E12, E21]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+ℹ [3830/3857] Replayed Kinematics.Task15Final
+info: Kinematics/Task15Final.lean:195:0: 'Task15.finrank_carrier_split' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Kinematics/Task15Final.lean:196:0: 'Task15.carrier_isManifold' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Kinematics/Task15Final.lean:197:0: 'Task15.tangentBundle_trivial' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Kinematics/Task15Final.lean:198:0: 'Task15.causal_le_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Kinematics/Task15Final.lean:199:0: 'Task15.causal_lt_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Kinematics/Task15Final.lean:200:0: 'Task15.dilation_changes_norm' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Kinematics/Task15Final.lean:203:0: 'Task15.dd_eq_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Kinematics/Task15Final.lean:204:0: 'Task15.extDeriv_potential' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Kinematics/Task15Final.lean:205:0: 'Task15.gauge_redundancy' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Kinematics/Task15Final.lean:208:0: 'Task15.musEquiv' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Kinematics/Task15Final.lean:209:0: 'Task15.starForm_mus' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Kinematics/Task15Final.lean:210:0: 'Task15.starForm_starForm' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Kinematics/Task15Final.lean:211:0: 'Task15.starForm_opposite_orientation' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Kinematics/Task15Final.lean:214:0: 'Task15.dF_zero_of_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Kinematics/Task15Final.lean:215:0: 'Task15.second_equation_independent' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Kinematics/Task15Final.lean:218:0: 'Task15.pairB_GLor_wedge' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Kinematics/Task15Final.lean:219:0: 'Task15.quadratic_density_not_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Kinematics/Task15Final.lean:222:0: 'Task15.phaseRot_add' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Kinematics/Task15Final.lean:223:0: 'Task15.phaseRot_opposite_orientation' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Kinematics/Task15Final.lean:224:0: 'Task15.local_phase_needs_comparison' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Kinematics/Task15Final.lean:227:0: 'Task15.weylAction' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Kinematics/Task15Final.lean:228:0: 'Task15.weyl_chirality' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Kinematics/Task15Final.lean:229:0: 'Task15.dirac_dilation' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Kinematics/Task15Final.lean:230:0: 'Task15.dirac_mass_rescales' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Kinematics/Task15Final.lean:233:0: 'Task15.coupling_absorb' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Kinematics/Task15Final.lean:236:0: 'Task15.nullFuture_GLor' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Kinematics/Task15Final.lean:237:0: 'Task15.finrank_perp' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Kinematics/Task15Final.lean:238:0: 'Task15.finrank_transverse' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Kinematics/Task15Final.lean:241:0: 'Task15.conj_sq_neg_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Kinematics/Task15Final.lean:242:0: 'Task15.two_complex_structures_on_plane' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Kinematics/Task15Final.lean:243:0: 'Task15.hodgeStar_ne_neg' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Kinematics/Task15Final.lean:246:0: 'Task15.task15_no_new_input' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Kinematics/Task15Final.lean:247:0: 'Task15.task15_obstructions' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Kinematics/Task15Final.lean:248:0: 'Task15.task15_mass_has_no_provenance' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Kinematics/Task15Final.lean:249:0: 'Task15.three_candidate_primitives_are_not_primitive' does not depend on any axioms
+info: Kinematics/Task15Final.lean:250:0: 'Task15.not_formalized_ne_new_input' does not depend on any axioms
+info: Kinematics/Task15Final.lean:251:0: 'Task15.frontier_is_nontrivial' does not depend on any axioms
+ℹ [3832/3857] Replayed Kinematics.Task23Final
+info: Kinematics/Task23Final.lean:107:0: 'Task23.fst_le_cosh_of_shellSep_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Kinematics/Task23Final.lean:108:0: 'Task23.sip_le_sinh_sq_of_shellSep_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Kinematics/Task23Final.lean:109:0: 'Task23.norm_le_of_shellSep_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Kinematics/Task23Final.lean:110:0: 'Task23.cauchySeq_shellSep_sOne_bdd' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Kinematics/Task23Final.lean:111:0: 'Task23.continuous_NS' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Kinematics/Task23Final.lean:112:0: 'Task23.exists_ambient_subseq_of_bdd' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Kinematics/Task23Final.lean:113:0: 'Task23.mem_shell_of_tendsto' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Kinematics/Task23Final.lean:114:0: 'Task23.tendsto_shellMet_of_tendsto_ambient' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Kinematics/Task23Final.lean:115:0: 'Task23.shell_cauchySeq_converges' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Kinematics/Task23Final.lean:116:0: 'Task23.shell_cauchySeq_shellSep_tendsto_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Kinematics/Task23Final.lean:117:0: 'Task23.shellSpace_completeSpace' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Kinematics/Task23Final.lean:118:0: 'Task23.shell_metric_complete' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Kinematics/Task23Final.lean:119:0: 'Task23.shellSep_ball_subset_ambient_ball' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Kinematics/Task23Final.lean:120:0: 'Task23.task23_shell_metric_completeness' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3834/3857] Replayed Kinematics.Task20Final
+info: Kinematics/Task20Final.lean:90:0: 'Task20.task20_shell_geodesics' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Kinematics/Task20Final.lean:91:0: 'Task20.shell_explicit_geodesic' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Kinematics/Task20Final.lean:92:0: 'Task20.shell_geodesic_existence' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Kinematics/Task20Final.lean:93:0: 'Task20.shell_plane_geodesic_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Kinematics/Task20Final.lean:94:0: 'Task20.shell_induced_connection_is_levi_civita' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Kinematics/Task20Final.lean:95:0: 'Task20.badCurve_not_geodesic' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [3835/3857] Replayed Kinematics.Task16PositiveFrequency
+warning: Kinematics/Task16PositiveFrequency.lean:71:26: `ContinuousLinearMap.add_apply` has been deprecated: Use `add_apply` instead
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.add_apply` to `add_apply x`).
+
+Hint: Replace the deprecated name:
+  C̵o̵n̵t̵i̵n̵u̵o̵u̵s̵L̵i̵n̵e̵a̵r̵M̵a̵p̵.̵a̵d̵d̵_̵a̵p̵p̵l̵y̵a̲d̲d̲_̲a̲p̲p̲l̲y̲
+warning: Kinematics/Task16PositiveFrequency.lean:79:26: `ContinuousLinearMap.smul_apply` has been deprecated: Use `smul_apply` instead
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.smul_apply` to `smul_apply x`).
+
+Hint: Replace the deprecated name:
+  C̵o̵n̵t̵i̵n̵u̵o̵u̵s̵L̵i̵n̵e̵a̵r̵M̵a̵p̵.̵s̵m̵u̵l̵_̵a̵p̵p̵l̵y̵s̲m̲u̲l̲_̲a̲p̲p̲l̲y̲
+ℹ [3836/3857] Replayed Kinematics.Task16Final
+info: Kinematics/Task16Final.lean:192:0: 'Task16.jordanAut_fixes_unit' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Kinematics/Task16Final.lean:193:0: 'Task16.dilation_jordan_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Kinematics/Task16Final.lean:194:0: 'Task16.dilation_not_mem_GLorWide' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Kinematics/Task16Final.lean:195:0: 'Task16.frozen_data_determine_a_nonzero_invariant_scalar' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Kinematics/Task16Final.lean:196:0: 'Task16.diracOp_expProfile' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Kinematics/Task16Final.lean:197:0: 'Task16.mass_solution_exists' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Kinematics/Task16Final.lean:198:0: 'Task16.task16_mass_statement' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Kinematics/Task16Final.lean:201:0: 'Task16.fderiv_local_phase' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Kinematics/Task16Final.lean:202:0: 'Task16.no_fixed_comparison_data_is_locally_covariant' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Kinematics/Task16Final.lean:203:0: 'Task16.gauge_restores_covariance' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Kinematics/Task16Final.lean:204:0: 'Task16.id_not_smul_J' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Kinematics/Task16Final.lean:205:0: 'Task16.compensator_not_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Kinematics/Task16Final.lean:206:0: 'Task16.task16_phase_statement' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Kinematics/Task16Final.lean:209:0: 'Task16.sq_neg_one_underdetermined_on_bivectors' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Kinematics/Task16Final.lean:210:0: 'Task16.solSpace' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Kinematics/Task16Final.lean:211:0: 'Task16.translate_mem_solSpace' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Kinematics/Task16Final.lean:212:0: 'Task16.task16_positive_frequency_statement' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Kinematics/Task16Final.lean:215:0: 'Task16.depClass_all_distinct' does not depend on any axioms
+info: Kinematics/Task16Final.lean:216:0: 'Task16.mass_classification_downgraded' does not depend on any axioms
+info: Kinematics/Task16Final.lean:217:0: 'Task16.positive_frequency_classification_downgraded' does not depend on any axioms
+info: Kinematics/Task16Final.lean:218:0: 'Task16.phase_verdicts_distinct' does not depend on any axioms
+info: Kinematics/Task16Final.lean:219:0: 'Task16.task16_frontier_hardening' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3839/3857] Replayed Kinematics.Task8Final
+info: Kinematics/Task8Final.lean:173:0: 'Task8.trJ_eq_matrix_trace' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Kinematics/Task8Final.lean:174:0: 'Task8.Nintr_eq_det' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Kinematics/Task8Final.lean:175:0: 'Task8.jordan_cayleyHamilton_intr' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Kinematics/Task8Final.lean:176:0: 'Task8.Nintr_unique_of_cayleyHamilton' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Kinematics/Task8Final.lean:177:0: 'Task8.Bintr_signature' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Kinematics/Task8Final.lean:178:0: 'Task8.mem_coneJ_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Kinematics/Task8Final.lean:179:0: 'Task8.coneJ_eq_psd' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Kinematics/Task8Final.lean:180:0: 'Task8.orientation_not_derived' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Kinematics/Task8Final.lean:181:0: 'Task8.boostAut_not_jordan_multiplicative' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Kinematics/Task8Final.lean:182:0: 'Task8.orthochronous_of_mem_wide' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Kinematics/Task8Final.lean:183:0: 'Task8.jordanConeAut_eq_detConeAut' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Kinematics/Task8Final.lean:184:0: 'Task8.jordanConeAut_mulEquiv_SO13Plus' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Kinematics/Task8Final.lean:185:0: 'Task8.effectiveCongruence_mulEquiv_jordanConeAut' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Kinematics/Task8Final.lean:186:0: 'Task8.Positivity.alpha_pos_of_star_definite' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Kinematics/Task8Final.lean:187:0: 'Task8.Positivity.algEquiv_matrix_of_corners_of_star_definite' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: Kinematics/Task8Final.lean:188:0: 'Task8.StarForm.sigma_antimul_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Kinematics/Task8Final.lean:189:0: 'Task8.ComplexObstruction.sector_complex_structures_noncentral' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: Kinematics/Task8Final.lean:190:0: 'Task8.intrinsic_chain' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Kinematics/Task8Final.lean:191:0: 'Task8.standard_comparison_layer' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3842/3857] Replayed Kinematics.Task8Audit
+info: Kinematics/Task8Audit.lean:78:0: control OK: comparison theorem Task8.Nintr_eq_det does mention Matrix.det
+info: Kinematics/Task8Audit.lean:78:0: control OK: comparison theorem Task8.coneJ_eq_psd does mention Matrix.PosSemidef
+info: Kinematics/Task8Audit.lean:78:0: control OK: comparison theorem Task8.trJ_eq_matrix_trace does mention Matrix.trace
+info: Kinematics/Task8Audit.lean:78:0: audit OK: Task8.trJ (project-level closure of size 137) avoids 16 forbidden constants
+info: Kinematics/Task8Audit.lean:78:0: audit OK: Task8.Nintr (project-level closure of size 146) avoids 16 forbidden constants
+info: Kinematics/Task8Audit.lean:78:0: audit OK: Task8.Bintr (project-level closure of size 148) avoids 16 forbidden constants
+info: Kinematics/Task8Audit.lean:78:0: audit OK: Task8.ConeJ (project-level closure of size 61) avoids 15 forbidden constants
+info: Kinematics/Task8Audit.lean:78:0: audit OK: Task8.IsJordanConeAutWide (project-level closure of size 160) avoids 15 forbidden constants
+info: Kinematics/Task8Audit.lean:78:0: audit OK: Task8.IsJordanConeAut (project-level closure of size 174) avoids 15 forbidden constants
+info: Kinematics/Task8Audit.lean:78:0: audit OK: Task8.JordanConeAut (project-level closure of size 193) avoids 15 forbidden constants
+ℹ [3843/3857] Replayed Kinematics.Task9Audit
+info: Kinematics/Task9Audit.lean:83:0: control OK: comparison theorem Task9.spin_jordan_equiv_herm does mention Herm2.hMat
+info: Kinematics/Task9Audit.lean:83:0: control OK: comparison theorem Task9.rho_omega does mention Complex.I
+info: Kinematics/Task9Audit.lean:83:0: control OK: comparison theorem Task9.cliffordEquivM2 does mention Matrix
+info: Kinematics/Task9Audit.lean:83:0: audit OK: Task9.Spin (project-level closure of size 7) avoids 25 forbidden constants
+info: Kinematics/Task9Audit.lean:83:0: audit OK: Task9.sip (project-level closure of size 18) avoids 25 forbidden constants
+info: Kinematics/Task9Audit.lean:83:0: audit OK: Task9.sJ (project-level closure of size 29) avoids 25 forbidden constants
+info: Kinematics/Task9Audit.lean:83:0: audit OK: Task9.sOne (project-level closure of size 14) avoids 25 forbidden constants
+info: Kinematics/Task9Audit.lean:83:0: audit OK: Task9.strS (project-level closure of size 21) avoids 25 forbidden constants
+info: Kinematics/Task9Audit.lean:83:0: audit OK: Task9.NS (project-level closure of size 31) avoids 25 forbidden constants
+info: Kinematics/Task9Audit.lean:83:0: audit OK: Task9.BS (project-level closure of size 43) avoids 25 forbidden constants
+info: Kinematics/Task9Audit.lean:83:0: audit OK: Task9.ConeS (project-level closure of size 34) avoids 25 forbidden constants
+info: Kinematics/Task9Audit.lean:83:0: audit OK: Task9.IsCentroid (project-level closure of size 44) avoids 25 forbidden constants
+info: Kinematics/Task9Audit.lean:83:0: audit OK: Task9.evec (project-level closure of size 13) avoids 25 forbidden constants
+info: Kinematics/Task9Audit.lean:83:0: audit OK: Task9.bil3 (project-level closure of size 85) avoids 25 forbidden constants
+info: Kinematics/Task9Audit.lean:83:0: audit OK: Task9.q3 (project-level closure of size 89) avoids 25 forbidden constants
+info: Kinematics/Task9Audit.lean:83:0: audit OK: Task9.Cl3 (project-level closure of size 94) avoids 25 forbidden constants
+info: Kinematics/Task9Audit.lean:83:0: audit OK: Task9.cle (project-level closure of size 112) avoids 25 forbidden constants
+info: Kinematics/Task9Audit.lean:83:0: audit OK: Task9.omega (project-level closure of size 113) avoids 25 forbidden constants
+info: Kinematics/Task9Audit.lean:83:0: audit OK: Task9.spinToCl (project-level closure of size 113) avoids 25 forbidden constants
+info: Kinematics/Task9Audit.lean:83:0: audit OK: Task9.pSec (project-level closure of size 138) avoids 25 forbidden constants
+info: Kinematics/Task9Audit.lean:83:0: audit OK: Task9.qSec (project-level closure of size 143) avoids 25 forbidden constants
+info: Kinematics/Task9Audit.lean:83:0: audit OK: Task9.eCross (project-level closure of size 144) avoids 25 forbidden constants
+⚠ [3844/3857] Replayed Kinematics.Task29RepresentationProbe
+warning: Kinematics/Task29RepresentationProbe.lean:40:20: `TensorProduct.induction_on` has been deprecated: Use `TensorProduct.inductionOn` instead
+
+Note: The updated constant has a different type:
+  ∀ {R : Type u_1} [inst : CommSemiring R] {M : Type u_5} {N : Type u_6} [inst_1 : AddCommMonoid M]
+    [inst_2 : AddCommMonoid N] [inst_3 : Module R M] [inst_4 : Module R N] {motive : TensorProduct R M N → Prop}
+    (z : TensorProduct R M N),
+    (∀ (x : M) (y : N), motive (x ⊗ₜ[R] y)) →
+      (∀ (x y : TensorProduct R M N), motive x → motive y → motive (x + y)) → motive z
+instead of
+  ∀ {R : Type u_1} [inst : CommSemiring R] {M : Type u_5} {N : Type u_6} [inst_1 : AddCommMonoid M]
+    [inst_2 : AddCommMonoid N] [inst_3 : Module R M] [inst_4 : Module R N] {motive : TensorProduct R M N → Prop}
+    (z : TensorProduct R M N),
+    motive 0 →
+      (∀ (x : M) (y : N), motive (x ⊗ₜ[R] y)) →
+        (∀ (x y : TensorProduct R M N), motive x → motive y → motive (x + y)) → motive z
+warning: Kinematics/Task29RepresentationProbe.lean:49:20: `TensorProduct.induction_on` has been deprecated: Use `TensorProduct.inductionOn` instead
+
+Note: The updated constant has a different type:
+  ∀ {R : Type u_1} [inst : CommSemiring R] {M : Type u_5} {N : Type u_6} [inst_1 : AddCommMonoid M]
+    [inst_2 : AddCommMonoid N] [inst_3 : Module R M] [inst_4 : Module R N] {motive : TensorProduct R M N → Prop}
+    (z : TensorProduct R M N),
+    (∀ (x : M) (y : N), motive (x ⊗ₜ[R] y)) →
+      (∀ (x y : TensorProduct R M N), motive x → motive y → motive (x + y)) → motive z
+instead of
+  ∀ {R : Type u_1} [inst : CommSemiring R] {M : Type u_5} {N : Type u_6} [inst_1 : AddCommMonoid M]
+    [inst_2 : AddCommMonoid N] [inst_3 : Module R M] [inst_4 : Module R N] {motive : TensorProduct R M N → Prop}
+    (z : TensorProduct R M N),
+    motive 0 →
+      (∀ (x : M) (y : N), motive (x ⊗ₜ[R] y)) →
+        (∀ (x y : TensorProduct R M N), motive x → motive y → motive (x + y)) → motive z
+warning: Kinematics/Task29RepresentationProbe.lean:85:2: `LinearEquiv.ofLinear` has been deprecated: Use `LinearEquiv.ofLinearMap` instead
+
+Hint: Replace the deprecated name:
+  LinearEquiv.ofLinearM̲a̲p̲
+warning: Kinematics/Task29RepresentationProbe.lean:157:7: Variable name `L` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _L
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: Kinematics/Task29RepresentationProbe.lean:157:9: Variable name `x` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _x
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: Kinematics/Task29RepresentationProbe.lean:157:23: Variable name `L` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _L
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: Kinematics/Task29RepresentationProbe.lean:157:25: Variable name `x` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _x
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+ℹ [3845/3857] Replayed Kinematics.Task29Final
+info: Kinematics/Task29Final.lean:60:0: 'Task29.task29_scale_and_cone_levels' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Kinematics/Task29Final.lean:61:0: 'Task29.order_does_not_determine_the_form' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Kinematics/Task29Final.lean:62:0: 'Task29.cone_not_determined_by_norm' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Kinematics/Task29Final.lean:63:0: 'Task29.task29_shell_distance_determines_BS' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Kinematics/Task29Final.lean:64:0: 'Task29.span_shell_eq_top' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Kinematics/Task29Final.lean:65:0: 'Task29.BS_determined_by_shell_distance' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Kinematics/Task29Final.lean:66:0: 'Task29.nijenhuis_eq_zero_of_centroid' depends on axioms: [propext]
+info: Kinematics/Task29Final.lean:67:0: 'Task29.hodgeLie_nijenhuis_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Kinematics/Task29Final.lean:68:0: 'Task29.conj_independent_of_scaling' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Kinematics/Task29Final.lean:69:0: 'Task29.task29_sector_representations' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Kinematics/Task29Final.lean:70:0: 'Task29.repPlus' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Kinematics/Task29Final.lean:71:0: 'Task29.repMinus' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Kinematics/Task29Final.lean:72:0: 'Task29.task29_third_complex_structure' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Kinematics/Task29Final.lean:73:0: 'Task29.task29_audit_endpoints' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3847/3857] Replayed Kinematics.Task26Final
+info: Kinematics/Task26Final.lean:70:0: Task 26 dependency audit — project modules in the proof closure:
+Kinematics.Task10Base
+Kinematics.Task10Bivector
+Kinematics.Task25GLorCayley
+Kinematics.Task25GLorSmooth
+Kinematics.Task25GLorTopology
+Kinematics.Task26GLorLieAlgebra
+Kinematics.Task9SpinFactor
+info: Kinematics/Task26Final.lean:86:0: 'Task26.glAlgLinearEquivGB' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Kinematics/Task26Final.lean:87:0: 'Task26.icayE_cayE_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Kinematics/Task26Final.lean:88:0: 'Task26.hasFDerivAt_psiE' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Kinematics/Task26Final.lean:89:0: 'Task26.mfderiv_cayGLtot_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Kinematics/Task26Final.lean:90:0: 'Task26.mulInvariantVectorField_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Kinematics/Task26Final.lean:91:0: 'Task26.inverse_mfderiv_cayGLtot' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Kinematics/Task26Final.lean:92:0: 'Task26.lieBracket_lvfGA' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Kinematics/Task26Final.lean:93:0: 'Task26.groupLieBracket_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Kinematics/Task26Final.lean:94:0: 'Task26.ambG_bracket' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Kinematics/Task26Final.lean:95:0: 'Task26.PhiLin_map_lie' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Kinematics/Task26Final.lean:96:0: 'Task26.groupLieAlgebraEquiv_gBLie' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [3848/3857] Built Kinematics.Task18PhaseConnection (4.8s)
+warning: Kinematics/Task18PhaseConnection.lean:88:13: `ContinuousLinearMap.add_apply` has been deprecated: Use `add_apply` instead
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.add_apply` to `add_apply x`).
+
+Hint: Replace the deprecated name:
+  C̵o̵n̵t̵i̵n̵u̵o̵u̵s̵L̵i̵n̵e̵a̵r̵M̵a̵p̵.̵a̵d̵d̵_̵a̵p̵p̵l̵y̵a̲d̲d̲_̲a̲p̲p̲l̲y̲
+warning: Kinematics/Task18PhaseConnection.lean:89:4: `ContinuousLinearMap.smul_apply` has been deprecated: Use `smul_apply` instead
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.smul_apply` to `smul_apply x`).
+
+Hint: Replace the deprecated name:
+  C̵o̵n̵t̵i̵n̵u̵o̵u̵s̵L̵i̵n̵e̵a̵r̵M̵a̵p̵.̵s̵m̵u̵l̵_̵a̵p̵p̵l̵y̵s̲m̲u̲l̲_̲a̲p̲p̲l̲y̲
+warning: Kinematics/Task18PhaseConnection.lean:89:36: `ContinuousLinearMap.coe_comp'` has been deprecated: Use `ContinuousLinearMap.coe_comp` instead
+
+Hint: Replace the deprecated name:
+  ContinuousLinearMap.coe_comp'̵
+warning: Kinematics/Task18PhaseConnection.lean:92:13: `ContinuousLinearMap.neg_apply` has been deprecated: Use `neg_apply` instead
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.neg_apply` to `neg_apply x`).
+
+Hint: Replace the deprecated name:
+  C̵o̵n̵t̵i̵n̵u̵o̵u̵s̵L̵i̵n̵e̵a̵r̵M̵a̵p̵.̵n̵e̵g̵_̵a̵p̵p̵l̵y̵n̲e̲g̲_̲a̲p̲p̲l̲y̲
+warning: Kinematics/Task18PhaseConnection.lean:92:44: `ContinuousLinearMap.smul_apply` has been deprecated: Use `smul_apply` instead
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.smul_apply` to `smul_apply x`).
+
+Hint: Replace the deprecated name:
+  C̵o̵n̵t̵i̵n̵u̵o̵u̵s̵L̵i̵n̵e̵a̵r̵M̵a̵p̵.̵s̵m̵u̵l̵_̵a̵p̵p̵l̵y̵s̲m̲u̲l̲_̲a̲p̲p̲l̲y̲
+warning: Kinematics/Task18PhaseConnection.lean:103:13: `ContinuousLinearMap.smul_apply` has been deprecated: Use `smul_apply` instead
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.smul_apply` to `smul_apply x`).
+
+Hint: Replace the deprecated name:
+  C̵o̵n̵t̵i̵n̵u̵o̵u̵s̵L̵i̵n̵e̵a̵r̵M̵a̵p̵.̵s̵m̵u̵l̵_̵a̵p̵p̵l̵y̵s̲m̲u̲l̲_̲a̲p̲p̲l̲y̲
+warning: Kinematics/Task18PhaseConnection.lean:136:34: `ContinuousLinearMap.coe_comp'` has been deprecated: Use `ContinuousLinearMap.coe_comp` instead
+
+Hint: Replace the deprecated name:
+  ContinuousLinearMap.coe_comp'̵
+warning: Kinematics/Task18PhaseConnection.lean:137:13: `ContinuousLinearMap.coe_comp'` has been deprecated: Use `ContinuousLinearMap.coe_comp` instead
+
+Hint: Replace the deprecated name:
+  ContinuousLinearMap.coe_comp'̵
+warning: Kinematics/Task18PhaseConnection.lean:271:15: `ContinuousLinearMap.coe_comp'` has been deprecated: Use `ContinuousLinearMap.coe_comp` instead
+
+Hint: Replace the deprecated name:
+  ContinuousLinearMap.coe_comp'̵
+warning: Kinematics/Task18PhaseConnection.lean:272:6: `ContinuousLinearMap.smul_apply` has been deprecated: Use `smul_apply` instead
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.smul_apply` to `smul_apply x`).
+
+Hint: Replace the deprecated name:
+  C̵o̵n̵t̵i̵n̵u̵o̵u̵s̵L̵i̵n̵e̵a̵r̵M̵a̵p̵.̵s̵m̵u̵l̵_̵a̵p̵p̵l̵y̵s̲m̲u̲l̲_̲a̲p̲p̲l̲y̲
+warning: Kinematics/Task18PhaseConnection.lean:273:45: `ContinuousLinearMap.sub_apply` has been deprecated: Use `sub_apply` instead
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.sub_apply` to `sub_apply x`).
+
+Hint: Replace the deprecated name:
+  C̵o̵n̵t̵i̵n̵u̵o̵u̵s̵L̵i̵n̵e̵a̵r̵M̵a̵p̵.̵s̵u̵b̵_̵a̵p̵p̵l̵y̵s̲u̲b̲_̲a̲p̲p̲l̲y̲
+⚠ [3849/3857] Built Kinematics.Task19Centralizer (4.2s)
+warning: Kinematics/Task19Centralizer.lean:107:10: `ContinuousLinearMap.smul_apply` has been deprecated: Use `smul_apply` instead
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.smul_apply` to `smul_apply x`).
+
+Hint: Replace the deprecated name:
+  C̵o̵n̵t̵i̵n̵u̵o̵u̵s̵L̵i̵n̵e̵a̵r̵M̵a̵p̵.̵s̵m̵u̵l̵_̵a̵p̵p̵l̵y̵s̲m̲u̲l̲_̲a̲p̲p̲l̲y̲
+warning: Kinematics/Task19Centralizer.lean:109:10: `ContinuousLinearMap.smul_apply` has been deprecated: Use `smul_apply` instead
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.smul_apply` to `smul_apply x`).
+
+Hint: Replace the deprecated name:
+  C̵o̵n̵t̵i̵n̵u̵o̵u̵s̵L̵i̵n̵e̵a̵r̵M̵a̵p̵.̵s̵m̵u̵l̵_̵a̵p̵p̵l̵y̵s̲m̲u̲l̲_̲a̲p̲p̲l̲y̲
+warning: Kinematics/Task19Centralizer.lean:107:10: This simp argument is unused:
+  ContinuousLinearMap.smul_apply
+
+Hint: Omit it from the simp argument list.
+  [apply] simp
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Kinematics/Task19Centralizer.lean:109:10: This simp argument is unused:
+  ContinuousLinearMap.smul_apply
+
+Hint: Omit it from the simp argument list.
+  [apply] simp
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Kinematics/Task19Centralizer.lean:199:23: `ContinuousLinearMap.smul_apply` has been deprecated: Use `smul_apply` instead
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.smul_apply` to `smul_apply x`).
+
+Hint: Replace the deprecated name:
+  C̵o̵n̵t̵i̵n̵u̵o̵u̵s̵L̵i̵n̵e̵a̵r̵M̵a̵p̵.̵s̵m̵u̵l̵_̵a̵p̵p̵l̵y̵s̲m̲u̲l̲_̲a̲p̲p̲l̲y̲
+⚠ [3850/3857] Built Kinematics.Task18Curvature (4.3s)
+warning: Kinematics/Task18Curvature.lean:129:13: `ContinuousLinearMap.sub_apply` has been deprecated: Use `sub_apply` instead
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.sub_apply` to `sub_apply x`).
+
+Hint: Replace the deprecated name:
+  C̵o̵n̵t̵i̵n̵u̵o̵u̵s̵L̵i̵n̵e̵a̵r̵M̵a̵p̵.̵s̵u̵b̵_̵a̵p̵p̵l̵y̵s̲u̲b̲_̲a̲p̲p̲l̲y̲
+⚠ [3851/3857] Built Kinematics.Task19MetricConnection (2.9s)
+warning: Kinematics/Task19MetricConnection.lean:77:24: `ContinuousLinearMap.add_apply` has been deprecated: Use `add_apply` instead
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.add_apply` to `add_apply x`).
+
+Hint: Replace the deprecated name:
+  C̵o̵n̵t̵i̵n̵u̵o̵u̵s̵L̵i̵n̵e̵a̵r̵M̵a̵p̵.̵a̵d̵d̵_̵a̵p̵p̵l̵y̵a̲d̲d̲_̲a̲p̲p̲l̲y̲
+warning: Kinematics/Task19MetricConnection.lean:87:56: `ContinuousLinearMap.smul_apply` has been deprecated: Use `smul_apply` instead
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.smul_apply` to `smul_apply x`).
+
+Hint: Replace the deprecated name:
+  C̵o̵n̵t̵i̵n̵u̵o̵u̵s̵L̵i̵n̵e̵a̵r̵M̵a̵p̵.̵s̵m̵u̵l̵_̵a̵p̵p̵l̵y̵s̲m̲u̲l̲_̲a̲p̲p̲l̲y̲
+warning: Kinematics/Task19MetricConnection.lean:88:56: `ContinuousLinearMap.smul_apply` has been deprecated: Use `smul_apply` instead
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.smul_apply` to `smul_apply x`).
+
+Hint: Replace the deprecated name:
+  C̵o̵n̵t̵i̵n̵u̵o̵u̵s̵L̵i̵n̵e̵a̵r̵M̵a̵p̵.̵s̵m̵u̵l̵_̵a̵p̵p̵l̵y̵s̲m̲u̲l̲_̲a̲p̲p̲l̲y̲
+warning: Kinematics/Task19MetricConnection.lean:87:56: This simp argument is unused:
+  ContinuousLinearMap.smul_apply
+
+Hint: Omit it from the simp argument list.
+  [apply] simp
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Kinematics/Task19MetricConnection.lean:88:56: This simp argument is unused:
+  ContinuousLinearMap.smul_apply
+
+Hint: Omit it from the simp argument list.
+  [apply] simp
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+✔ [3852/3857] Built Kinematics.Task18FieldBridge (2.8s)
+ℹ [3853/3857] Built Kinematics.Task18Final (2.0s)
+info: Kinematics/Task18Final.lean:224:0: 'Task18.dirLinearAt_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Kinematics/Task18Final.lean:225:0: 'Task18.dirLinear_iff_isKoszulConn' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Kinematics/Task18Final.lean:226:0: 'Task18.covDeriv_leibniz' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Kinematics/Task18Final.lean:227:0: 'Task18.covariance_does_not_force_direction_linearity' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Kinematics/Task18Final.lean:228:0: 'Task18.dirLinear_gaugeT' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Kinematics/Task18Final.lean:229:0: 'Task18.gaugeT_contDiff' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Kinematics/Task18Final.lean:230:0: 'Task18.gaugeT_eq_conj_sub_dg' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Kinematics/Task18Final.lean:231:0: 'Task18.fderiv_phaseOp_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Kinematics/Task18Final.lean:232:0: 'Task18.covDeriv_J_compat_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Kinematics/Task18Final.lean:233:0: 'Task18.J_compat_does_not_force_phase_valued' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Kinematics/Task18Final.lean:234:0: 'Task18.phase_valued_is_proper_subclass' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Kinematics/Task18Final.lean:235:0: 'Task18.gaugeT_phaseConn' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Kinematics/Task18Final.lean:236:0: 'Task18.gaugeT_connOfForm' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Kinematics/Task18Final.lean:237:0: 'Task18.curv_gauge_invariant' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Kinematics/Task18Final.lean:238:0: 'Task18.curv_closed' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Kinematics/Task18Final.lean:239:0: 'Task18.task18_abelian_curvature' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Kinematics/Task18Final.lean:240:0: 'Task18.task18_curvature_eq_task15_exact_sector' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Kinematics/Task18Final.lean:241:0: 'Task18.exact_sector_is_proper' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Kinematics/Task18Final.lean:242:0: 'Task18.gaugeRel18_iff_gaugeRel15' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Kinematics/Task18Final.lean:243:0: 'Task18.hodge_phase_is_instance_of_generic_J_phase' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Kinematics/Task18Final.lean:244:0: 'Task18.task18_connection_curvature' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Kinematics/Task18Final.lean:245:0: 'Task18.connVerdict_not_local_phase_forces' does not depend on any axioms
+info: Kinematics/Task18Final.lean:246:0: 'Task18.jCompatVerdict_not_forcing' does not depend on any axioms
+info: Kinematics/Task18Final.lean:247:0: 'Task18.curvSectorVerdict_not_all_F' does not depend on any axioms
+info: Kinematics/Task18Final.lean:248:0: 'Task18.statuses_distinct' does not depend on any axioms
+✔ [3854/3857] Built Kinematics.Task19PairingAudit (4.4s)
+⚠ [3855/3857] Built Kinematics.Task19Reduction (7.0s)
+warning: Kinematics/Task19Reduction.lean:251:13: `ContinuousLinearMap.coe_comp'` has been deprecated: Use `ContinuousLinearMap.coe_comp` instead
+
+Hint: Replace the deprecated name:
+  ContinuousLinearMap.coe_comp'̵
+warning: Kinematics/Task19Reduction.lean:252:4: `ContinuousLinearMap.smul_apply` has been deprecated: Use `smul_apply` instead
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.smul_apply` to `smul_apply x`).
+
+Hint: Replace the deprecated name:
+  C̵o̵n̵t̵i̵n̵u̵o̵u̵s̵L̵i̵n̵e̵a̵r̵M̵a̵p̵.̵s̵m̵u̵l̵_̵a̵p̵p̵l̵y̵s̲m̲u̲l̲_̲a̲p̲p̲l̲y̲
+ℹ [3856/3857] Built Kinematics.Task19Final (3.5s)
+info: Kinematics/Task19Final.lean:290:0: 'Task19.finrank_TwoForm' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Kinematics/Task19Final.lean:291:0: 'Task19.gForm_frame' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Kinematics/Task19Final.lean:292:0: 'Task19.gForm_symm' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Kinematics/Task19Final.lean:293:0: 'Task19.gForm_nondeg' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Kinematics/Task19Final.lean:294:0: 'Task19.starFormL_selfAdj_gForm' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Kinematics/Task19Final.lean:295:0: 'Task19.starFormL_skew_eForm' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Kinematics/Task19Final.lean:296:0: 'Task19.metricCompat_iff_skew' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Kinematics/Task19Final.lean:297:0: 'Task19.cent_skew_eq_phase_of_finrank_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Kinematics/Task19Final.lean:298:0: 'Task19.smul_J_skew_eq_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Kinematics/Task19Final.lean:299:0: 'Task19.witnessOp_mem_cent' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Kinematics/Task19Final.lean:300:0: 'Task19.witnessOp_skew_gForm' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Kinematics/Task19Final.lean:301:0: 'Task19.witnessOp_skew_eForm' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Kinematics/Task19Final.lean:302:0: 'Task19.witnessOp_not_phaseAlg' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Kinematics/Task19Final.lean:303:0: 'Task19.witnessOp_not_phaseLine' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Kinematics/Task19Final.lean:304:0: 'Task19.phaseLine_meets_gForm_skew_trivially' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Kinematics/Task19Final.lean:305:0: 'Task19.cent_inter_skew_gForm_strictly_larger' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Kinematics/Task19Final.lean:306:0: 'Task19.cent_inter_skew_eForm_strictly_larger' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Kinematics/Task19Final.lean:307:0: 'Task19.metric_and_J_compat_does_not_force_phase_valued' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Kinematics/Task19Final.lean:308:0: 'Task19.euclidean_metric_and_J_compat_does_not_force_phase_valued' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: Kinematics/Task19Final.lean:309:0: 'Task19.planeA_ne_planeB' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Kinematics/Task19Final.lean:310:0: 'Task19.coefficient_one_form_not_selected' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Kinematics/Task19Final.lean:311:0: 'Task19.task19_phase_reduction_fails' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Kinematics/Task19Final.lean:312:0: 'Task19.task19_conditional_two_dimensional' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Kinematics/Task19Final.lean:313:0: 'Task19.centVerdict_not_two_dimensional' does not depend on any axioms
+info: Kinematics/Task19Final.lean:314:0: 'Task19.intersectionVerdictCanonical_not_exactly_RJ' does not depend on any axioms
+info: Kinematics/Task19Final.lean:315:0: 'Task19.intersectionVerdictEuclidean_not_exactly_RJ' does not depend on any axioms
+info: Kinematics/Task19Final.lean:316:0: 'Task19.reductionVerdict_not_yes' does not depend on any axioms
+Build completed successfully (3857 jobs).
+EXIT 0 2026-12-05T10:44:06+00:00

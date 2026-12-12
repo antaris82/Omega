@@ -1,0 +1,15 @@
+id	field	claim	status	evidence_and_next_check
+R80-B01	metric	TreeR sqrt defined on all nonnegative reals	OPEN	G632 only ∃ positive rational root in TreeR; needs function-level uniform approximant including zero; inspect TreeAnalysis.CompletionCharacterization extendR type before coding
+R80-B02	metric	global sqrt-energy norm and triangle	OPEN	r73HaarSqDist is quadratic distance; the metric triangle for square root needs full TreeR root laws + constructive Cauchy Schwarz
+R80-B03	metric	HaarBoundaryUltrametric is complete boundary metric	NOT_DERIVED	G687 defines r181CylinderDistance on finite words, not automatically infinite rays or completed boundary; verify codomain q>1
+R80-B04	metric	other Barycentric metrics identify with Haar-energy metric	NOT_DERIVED	Different carriers BaryPt and OmegaHaarNamedEnergyCompletion; no canonical isometry found in inspected definitions
+R80-B05	operator	R78 global Haar projections are selfadjoint nonexpansive	EXISTING_PROVEN_HOST_SOURCE	G551-G556; scope OmegaHaarNamedEnergyCompletion p, fixed AnchorIndex; nested only if OmegaHaarAnchorLE
+R80-B06	operator	every local Haar multiplier acts on named global Haar classes	NOT_DERIVED	G452/G453 local OmegaHaarCompletion q hq; G546 global named p; no general transport
+R80-B07	operator	global operator norm and boundedness for all linear endomorphisms	NOT_DERIVED	Special operator energy bounds exist; general global norm calculus not established by lexical search
+R80-B08	operator	selfadjoint local tracked graph is globally selfadjoint	NOT_DERIVED	G453-G474 provide local operator graph/form/resolvent statements; global domain extension unproven
+R80-B09	spectrum	spectral theorem for arbitrary global selfadjoint operators	NOT_DERIVED	Finite eigen classifications and named global mode operators are not general theorem; require operator domain, functional calculus, completeness, measure
+R80-B10	spectrum	resolvent exists on local completed Haar carrier	SOURCE_PROVEN_HOST	G453 defines omegaHaarResolvent on OmegaHaarCompletion q hq with positivity premises; inspect exact conditions for further claims
+R80-B11	spectrum	spectral counting implies spectrum of global Ω Dirac	NOT_DERIVED	G690 zeta partial sums/count, G719 R186DiracCore = FinPot×FinPot; different objects and arity
+R80-B12	spectrum	global canonical complex Hilbert operator calculus	OBSTRUCTED_OR_OPEN	G571 complex structure on specified spectral modes with normalization; G708 no-global-complex context must be checked before globalization
+R80-B13	infrastructure	R78 graph plus source metadata is authoritative current host scan	HOST_DATA_VERIFIED_LOCALLY	Host-export SHA checked; no new Lean kernel run in this environment
+R80-B14	infrastructure	zero direct bad-axiom edges means no transitive axioms	FALSE_INFERENCE	Graph edges do not replace #print axioms. Historical individual host checks available.

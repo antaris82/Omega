@@ -1,0 +1,11 @@
+# Hostauftrag 3.0061B
+
+Basis: Host 3.0060, c4c2c1f1, 1829 Module. Alle vier Hostpatchteile übernommen. 28 öffentliche 3.0059-Deklarationen produktiv; 20 aus 3.0060 isoliert bestätigt, jetzt zur Integration konfiguriert. 33 neue öffentliche Kandidaten in sechs Modulen, nicht in Lake. Keine neue globale Releasebehauptung.
+
+1. A separat: 3.0061A enthält die gepatchte Basis und ausschließlich Archiv-/Wissensbasishygiene. 302 zusätzliche Pfade archiviert, bytegenau in originaler 3.0060 wiederherstellbar. ARCHIV_INDEX.tsv umfasst 713 Pfade. Kein neues Kaltarchiv. Historische Referenzen nicht vollständig aufgelöst; Zielgröße 19 MB nicht erreicht. FR-ARI-007 v2 entpackt und unverändert. Registry pro Satzindexeintrag eine Zeile. Alte Tiefenprüfung bleibt an altes Kaltarchiv gebunden; nicht erneut ausgeführt.
+2. B: `python -B CLEAN_VERIFY.py`, `python -B PHASE_II/KNOWLEDGE_BASE_REV43/knowledge.py validate`, `python -B PHASE_II/test_knowledge_chain_archives.py` (ohne -I oder Skriptpfad explizit setzen).
+3. `bash tools/host/host_incremental.sh /tmp/p3bk_integration --baseline PHASE_III/Phase3_0061/HOST_EVIDENCE/HOST_BASELINE_3.0060.json --graph --premises`. Erwarteter Deltaumfang: DefectTransport und OmegaDefectBridge. Tatsächliche Exporte zurückgeben.
+4. `bash tools/host/isolated_delta.sh Phase3_0061 /tmp/p3bk_delta` (frisches Verzeichnis). 33 Axiomprofile; nur propext, Quot.sound zulässig. Keine Kandidatenpromotion vor Hostnachweis. Kandidatenindex und Forschungsbefund beachten.
+5. Gegenprüfung: finite Kurve zunächst ohne Wurzel; Kontrast auf Ebene, nicht global; chartrelativer Transport hat triviale Schleifenwirkung auf W, keine intrinsische Holonomie behauptet; N6 literal k=0 offen, stückweiser Modulus getrennt; Spektralmomente endlich, uniformer Rest bisher mathematisch. Insbesondere Rewrite-Normalformen, Binder/Notationen und Potenzinduktion kontrollieren. Keine aufwendige QStar-Entscheidung.
+
+EXACT_CHECK: 5197 exakte algebraische Modellassertionen, kein Ω-Kerneltest. Kein lokaler Lean/Lake vorhanden. T19, Rev48 weiterhin offen; 196/289 zwei historische Inventarzahlen. THREAD_RECONCILIATION.json enthält nur wirkliche T/V-Pfade oder explizit fehlende Pfade, keine hypothetischen Kanten.

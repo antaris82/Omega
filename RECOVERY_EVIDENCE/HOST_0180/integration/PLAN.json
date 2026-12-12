@@ -1,0 +1,25 @@
+{
+  "baseline": "incremental:4f34f2b27b377596",
+  "last_full_release": "3.0004",
+  "changed": [
+    "Phase3_0179.GenesisObservationFactor",
+    "Phase3_0179.GenesisPrimitivePhaseProbe",
+    "Phase3_0179.GenesisRegionalSeparation"
+  ],
+  "affected": [
+    "Phase3_0179.GenesisObservationFactor",
+    "Phase3_0179.GenesisPrimitivePhaseProbe",
+    "Phase3_0179.GenesisRegionalSeparation"
+  ],
+  "optional_libraries": [],
+  "math_audit": [
+    "Phase3_0179.GenesisObservationFactor",
+    "Phase3_0179.GenesisPrimitivePhaseProbe",
+    "Phase3_0179.GenesisRegionalSeparation"
+  ],
+  "technical_audits": [],
+  "scope": "source delta plus reverse import closure; no fresh global premise/T/V export",
+  "baseline_sha256": "32b2166f25889312b2b576ef2ce2acce4d198a0756c99f1d86856aa9cee22c47",
+  "premise_export_requested": true,
+  "graph_export_requested": true
+}

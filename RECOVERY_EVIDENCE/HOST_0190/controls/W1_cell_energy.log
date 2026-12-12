@@ -1,0 +1,7 @@
+/home/claude/p3gs/controls/W1_cell_energy.lean:18:54: error: unsolved goals
+p v : N
+b : TreeN
+c : Child (r248Arity b)
+a d : F
+⊢ a * a + d * d = a * a + d * d + a * d
+'LocalStar.Rootless.w1_cell_energy' depends on axioms: [propext, sorryAx, Quot.sound]

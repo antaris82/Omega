@@ -1,0 +1,12 @@
+/home/claude/p3ha/controls/W1_fibre_without_intertwining.lean:7:51: error: Tactic `rfl` failed: The left-hand side
+  read (step z)
+is not definitionally equal to the right-hand side
+  id (read z)
+
+X Y : Type
+read : X → Y
+step : X → X
+x y : X
+he : read x = read y
+z : X
+⊢ read (step z) = id (read z)

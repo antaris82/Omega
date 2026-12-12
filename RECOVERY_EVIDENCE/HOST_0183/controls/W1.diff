@@ -1,0 +1,11 @@
+--- /tmp/p3gj_ctl/P2.lean	2026-12-09 15:09:29.946517161 +0100
++++ /tmp/p3gj_ctl/W1.lean	2026-12-09 15:09:29.959198373 +0100
+@@ -42,7 +42,7 @@
+ 
+ theorem ff_drp_serial_step_bound (r a : K × K)
+     (hr₁ : 𝟘 ≤ r.1) (hr₂ : 𝟘 ≤ r.2) (hr : r.1+r.2 < two)
+-    (ha₁ : 𝟘 ≤ a.1) (ha₂ : 𝟘 ≤ a.2) (ha : a.1+a.2 ≤ 𝟙) :
++    (ha₁ : 𝟘 ≤ a.1) (ha₂ : 𝟘 ≤ a.2) (ha : a.1+a.2 ≤ two) :
+     let t := (ffDRPSerialStep r a).1
+     𝟘 ≤ t.1 ∧ 𝟘 ≤ t.2 ∧ t.1+t.2 < two := by
+   dsimp only

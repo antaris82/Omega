@@ -1,0 +1,3 @@
+PASS R21 LAYER BOUNDARY: total 2457 LocalStar 384 GlobalOmega independent 251 Foundation 56 Interfaces/Bridges 733
+PASS: zero transitive LocalStar→GlobalOmega/Interfaces, GlobalOmega→LocalStar/Interfaces, Foundation→either
+NOTE: import separation is a syntactic architecture invariant, NOT a theorem about tree/response equivalence

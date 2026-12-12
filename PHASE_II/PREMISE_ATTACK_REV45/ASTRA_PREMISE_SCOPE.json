@@ -1,0 +1,1036 @@
+{
+  "allowed_kinds": [
+    "attempt_global_derivation",
+    "attempt_local_discharge",
+    "audit_todo",
+    "explore_relation",
+    "recommend_defer_future",
+    "recommend_merge_dossiers",
+    "recommend_reopen_future",
+    "report_existing_proof",
+    "report_inconsistency"
+  ],
+  "astra_ready": false,
+  "basis": "Rev47 host-reviewed source; Rev48 editorial policy amendment; G774 externally kernel-checked, staged only.",
+  "certification_limit": "Action proposal validation is structural, not semantic or proof-theoretic; exact result certification requires Lean and editorial review.",
+  "certified_closed_corollaries_staged": [
+    "LocalStar.Rootless.r46NestedResponseModulus_lpo",
+    "LocalStar.Rootless.r46SquareCauchy_lpo",
+    "LocalStar.Rootless.r46Pi1Choice_uniqueBinary",
+    "LocalStar.Rootless.r46Pi2Choice_uniqueBinary",
+    "LocalStar.Rootless.r46Sigma2Choice_uniqueBinary",
+    "LocalStar.Energy.r46CompModFree_unrestricted",
+    "LocalStar.Scalar.r46CauchyPointApprox_unrestricted",
+    "LocalStar.Scalar.r46CauchyPointApprox_formClosed"
+  ],
+  "certified_implication_witnesses": [
+    {
+      "axioms_reported_by_claude": "keine",
+      "id": "WIT-01",
+      "lean_type_reported_by_claude": "LocalStar.Rootless.r32DecidedCountableChoice ↔ LocalStar.Rootless.r29UniqueBinaryChoice",
+      "module": "Rootless_Global.G754DecidedChoiceExactStrength",
+      "project": "FP-LOG-01",
+      "provenance": "Claude Rev45 host trace, not newly kernel-tested in Rev46",
+      "relation": "↔",
+      "relation_kind": "equivalence",
+      "scope_condition": "Quantifiers and typeclass parameters of Lean theorem must be preserved.",
+      "source_head": "LocalStar.Rootless.r32DecidedCountableChoice",
+      "source_line": 51,
+      "source_path": "Interfaces/LocalGlobalBridge/Rootless_Global/G754DecidedChoiceExactStrength.lean",
+      "source_sha256": "c0c02236fe92913bf93e67ea221af0f84e10c72dac9828c9324d91afa7898ce9",
+      "target_head": "LocalStar.Rootless.r29UniqueBinaryChoice",
+      "theorem": "LocalStar.Rootless.r32DecidedChoice_iff_uniqueBinary"
+    },
+    {
+      "axioms_reported_by_claude": "propext, Quot.sound",
+      "id": "WIT-02",
+      "lean_type_reported_by_claude": "∀ {K : Type} [inst : TOField K], TreeR.Trichotomy K ↔ TreeR.LPO",
+      "module": "TreeAnalysis.FoundationsClosure",
+      "project": "FP-LOG-01",
+      "provenance": "Claude Rev45 host trace, not newly kernel-tested in Rev46",
+      "relation": "↔",
+      "relation_kind": "equivalence",
+      "scope_condition": "Quantifiers and typeclass parameters of Lean theorem must be preserved.",
+      "source_head": "TreeR.Trichotomy",
+      "source_line": 230,
+      "source_path": "Research/Integration/TreeAnalysis/FoundationsClosure.lean",
+      "source_sha256": "3d31f76ce813c0506b15b228a7e8f6f018862c77c3240509c89d3eba19ce8e93",
+      "target_head": "TreeR.LPO",
+      "theorem": "TreeR.trichotomy_iff_lpo"
+    },
+    {
+      "axioms_reported_by_claude": "propext, Quot.sound",
+      "id": "WIT-03",
+      "lean_type_reported_by_claude": "∀ {K : Type} [inst : TOField K], TreeR.ZeroOrApart K ↔ TreeR.LPO",
+      "module": "TreeAnalysis.ApartnessStrength",
+      "project": "FP-LOG-01",
+      "provenance": "Claude Rev45 host trace, not newly kernel-tested in Rev46",
+      "relation": "↔",
+      "relation_kind": "equivalence",
+      "scope_condition": "Quantifiers and typeclass parameters of Lean theorem must be preserved.",
+      "source_head": "TreeR.ZeroOrApart",
+      "source_line": 369,
+      "source_path": "Foundation/Completions/TreeAnalysis/ApartnessStrength.lean",
+      "source_sha256": "09c31ec0e7f0d356123c766e67f4299153b50b07b2dc6de1ac3a3a5a736ac12a",
+      "target_head": "TreeR.LPO",
+      "theorem": "TreeR.zeroOrApart_iff_lpo"
+    },
+    {
+      "axioms_reported_by_claude": "propext, Quot.sound",
+      "id": "WIT-04",
+      "lean_type_reported_by_claude": "∀ {b : TreeN} (c : Child b), LocalStar.SComplex.BaryChoice b ↔ TreeR.ChoiceNN",
+      "module": "LocalStar.BarycentricChoiceRetract",
+      "project": "FP-LOG-01",
+      "provenance": "Claude Rev45 host trace, not newly kernel-tested in Rev46",
+      "relation": "↔",
+      "relation_kind": "equivalence",
+      "scope_condition": "Requires a given c : Child b; no claim for empty-arity b without a child.",
+      "source_head": "LocalStar.SComplex.BaryChoice",
+      "source_line": 48,
+      "source_path": "LocalStars/Completions/LocalStar/BarycentricChoiceRetract.lean",
+      "source_sha256": "245f27f437fc81fc96363624494bdbcc82ec8596e3601d03ab4300c20ff62890",
+      "target_head": "TreeR.ChoiceNN",
+      "theorem": "LocalStar.SComplex.adv_baryChoice_iff_choiceNN"
+    },
+    {
+      "axioms_reported_by_claude": "keine",
+      "id": "WIT-05",
+      "lean_type_reported_by_claude": "TreeR.ChoiceNN ↔ LocalStar.SComplex.ChoiceInto TreeN",
+      "module": "LocalStar.BarycentricChoiceCodes",
+      "project": "FP-LOG-01",
+      "provenance": "Claude Rev45 host trace, not newly kernel-tested in Rev46",
+      "relation": "↔ (Instanz TreeN)",
+      "relation_kind": "equivalence",
+      "scope_condition": "Only the specialized codomain TreeN, not ChoiceInto X for arbitrary X. Witness statement has the following explicitly restricted relation: ↔ (Instanz TreeN).",
+      "source_head": "LocalStar.SComplex.ChoiceInto",
+      "source_line": 57,
+      "source_path": "LocalStars/Completions/LocalStar/BarycentricChoiceCodes.lean",
+      "source_sha256": "5c921cd9bfae06b2498eb48f6a78105719b24d3c1ec6da8ffac9fadaa869e469",
+      "target_head": "TreeR.ChoiceNN",
+      "theorem": "LocalStar.SComplex.choiceNN_iff"
+    },
+    {
+      "axioms_reported_by_claude": "Quot.sound",
+      "id": "WIT-06",
+      "lean_type_reported_by_claude": "∀ (b : TreeN), LocalStar.Energy.FinPotChoice b ↔ TreeR.ChoiceNN",
+      "module": "LocalStar.FinPotChoiceRetract",
+      "project": "FP-LOG-01",
+      "provenance": "Claude Rev45 host trace, not newly kernel-tested in Rev46",
+      "relation": "↔",
+      "relation_kind": "equivalence",
+      "scope_condition": "For each b, FinPotChoice b implies ChoiceNN; proof over all b is at least as strong.",
+      "source_head": "LocalStar.Energy.FinPotChoice",
+      "source_line": 67,
+      "source_path": "LocalStars/Completions/LocalStar/FinPotChoiceRetract.lean",
+      "source_sha256": "93589307ed5d9d7a4aff0a7043462d990b643573750c68c6c1f046637bcc34fd",
+      "target_head": "TreeR.ChoiceNN",
+      "theorem": "LocalStar.SComplex.r25FinPotChoice_iff_choiceNN"
+    },
+    {
+      "axioms_reported_by_claude": "propext, Quot.sound",
+      "id": "WIT-07",
+      "lean_type_reported_by_claude": "∀ {K : Type} [inst : TOField K], LocalStar.Scalar.BinaryChoice → TreeR.UnrestrictedCompleteness K",
+      "module": "LocalStar.ScalarApprox",
+      "project": "FP-COMP-02",
+      "provenance": "Claude Rev45 host trace, not newly kernel-tested in Rev46",
+      "relation": "→",
+      "relation_kind": "implication",
+      "scope_condition": "Implication to unrestricted completeness is for a type K with a TOField K instance.",
+      "source_head": "LocalStar.Scalar.BinaryChoice",
+      "source_line": 399,
+      "source_path": "LocalStars/NumberBridges/LocalStar/ScalarApprox.lean",
+      "source_sha256": "105bac7d04d1d92475798eb54d270824f24f01bf23dcb53084907a282cfed35f",
+      "target_head": "TreeR.UnrestrictedCompleteness",
+      "theorem": "LocalStar.Scalar.complete_of_binaryChoice"
+    },
+    {
+      "axioms_reported_by_claude": "propext, Quot.sound",
+      "id": "WIT-08",
+      "lean_type_reported_by_claude": "∀ {b : TreeN}, LocalStar.Scalar.BinaryChoice → LocalStar.Energy.FormClosed b",
+      "module": "LocalStar.L2Codes",
+      "project": "FP-COMP-02",
+      "provenance": "Claude Rev45 host trace, not newly kernel-tested in Rev46",
+      "relation": "→",
+      "relation_kind": "implication",
+      "scope_condition": "For every b : TreeN, BinaryChoice (unparametrised) implies FormClosed b; no K and no TOField instance involved.",
+      "source_head": "LocalStar.Scalar.BinaryChoice",
+      "source_line": 201,
+      "source_path": "LocalStars/Completions/LocalStar/L2Codes.lean",
+      "source_sha256": "f3be3e8bae24b4d14d956117ed3e5c6e21cb1617f39ef61a5a357a01691b320c",
+      "target_head": "LocalStar.Energy.FormClosed",
+      "theorem": "LocalStar.Energy.formClosed_of_binaryChoice"
+    },
+    {
+      "axioms_reported_by_claude": "propext, Quot.sound",
+      "id": "WIT-09",
+      "lean_type_reported_by_claude": "∀ {K : Type} [inst : TOField K], TreeR.BoundedMonotoneConvergence K → TreeR.LPO",
+      "module": "TreeAnalysis.SupremumScope",
+      "project": "FP-LOG-01",
+      "provenance": "Claude Rev45 host trace, not newly kernel-tested in Rev46",
+      "relation": "→",
+      "relation_kind": "implication",
+      "scope_condition": "Quantifiers and typeclass parameters of Lean theorem must be preserved.",
+      "source_head": "TreeR.BoundedMonotoneConvergence",
+      "source_line": 312,
+      "source_path": "Foundation/Completions/TreeAnalysis/SupremumScope.lean",
+      "source_sha256": "f21bd0aaa5eec2739ca0ed38bc73fd53d8182ecc733e61d2fecbc2f34566ebd6",
+      "target_head": "TreeR.LPO",
+      "theorem": "TreeR.lpo_of_bmc"
+    },
+    {
+      "axioms_reported_by_claude": "propext, Quot.sound",
+      "id": "WIT-10",
+      "lean_type_reported_by_claude": "∀ {K : Type} [inst : TOField K], TreeR.CauchyApprox K → TreeR.UnrestrictedCompleteness K",
+      "module": "TreeAnalysis.LiftingPrinciples",
+      "project": "FP-COMP-02",
+      "provenance": "Claude Rev45 host trace, not newly kernel-tested in Rev46",
+      "relation": "→",
+      "relation_kind": "implication",
+      "scope_condition": "Quantifiers and typeclass parameters of Lean theorem must be preserved.",
+      "source_head": "TreeR.CauchyApprox",
+      "source_line": 105,
+      "source_path": "Foundation/Completions/TreeAnalysis/LiftingPrinciples.lean",
+      "source_sha256": "099fc35315ad0523a0aec8a069b0a77d9b2177de61de066b7e80614c480c47f9",
+      "target_head": "TreeR.UnrestrictedCompleteness",
+      "theorem": "TreeR.complete_of_cauchyApprox"
+    },
+    {
+      "axioms_reported_by_claude": "propext, Quot.sound",
+      "id": "WIT-11",
+      "lean_type_reported_by_claude": "∀ {K : Type} [inst : TOField K], TreeR.CauchySequenceLifting K → TreeR.UnrestrictedCompleteness K",
+      "module": "TreeAnalysis.LiftingPrinciples",
+      "project": "FP-COMP-02",
+      "provenance": "Claude Rev45 host trace, not newly kernel-tested in Rev46",
+      "relation": "→",
+      "relation_kind": "implication",
+      "scope_condition": "Quantifiers and typeclass parameters of Lean theorem must be preserved.",
+      "source_head": "TreeR.CauchySequenceLifting",
+      "source_line": 129,
+      "source_path": "Foundation/Completions/TreeAnalysis/LiftingPrinciples.lean",
+      "source_sha256": "099fc35315ad0523a0aec8a069b0a77d9b2177de61de066b7e80614c480c47f9",
+      "target_head": "TreeR.UnrestrictedCompleteness",
+      "theorem": "TreeR.complete_of_cauchyLifting"
+    },
+    {
+      "axioms_reported_by_claude": "propext, Quot.sound",
+      "id": "WIT-12",
+      "lean_type_reported_by_claude": "∀ {b : TreeN}, TreeN.one.PathLT b → LocalStar.Energy.CompComplete (LocalStar.Energy.energyForm b) → TreeR.UnrestrictedCompleteness QStar",
+      "module": "LocalStar.FormClosedness",
+      "project": "FP-COMP-02",
+      "provenance": "Claude Rev45 host trace, not newly kernel-tested in Rev46",
+      "relation": "→ (für energyForm b, b>1)",
+      "relation_kind": "implication",
+      "scope_condition": "Only energyForm b with TreeN.one.PathLT b; general CompComplete of arbitrary form not inferred. Witness statement has the following explicitly restricted relation: → (für energyForm b, b>1).",
+      "source_head": "LocalStar.Energy.CompComplete",
+      "source_line": 134,
+      "source_path": "LocalStars/Core/LocalStar/FormClosedness.lean",
+      "source_sha256": "63a271dd39da087a40f59a09dabd8456e1ad0d1288226c91feb677b44b0fd08b",
+      "target_head": "TreeR.UnrestrictedCompleteness",
+      "theorem": "LocalStar.Energy.he_scalar"
+    },
+    {
+      "axioms_reported_by_claude": "propext, Quot.sound",
+      "id": "WIT-13",
+      "lean_type_reported_by_claude": "∀ {K : Type} [inst : TOField K], LocalStar.Scalar.LocatedChoice K → TreeR.UnrestrictedCompleteness K",
+      "module": "LocalStar.ScalarApprox",
+      "project": "FP-COMP-02",
+      "provenance": "Claude Rev45 host trace, not newly kernel-tested in Rev46",
+      "relation": "→",
+      "relation_kind": "implication",
+      "scope_condition": "Scalar Lifting/UnrestrictedCompleteness is for matching K (or QStar in the FormClosed route).",
+      "source_head": "LocalStar.Scalar.LocatedChoice",
+      "source_line": 395,
+      "source_path": "LocalStars/NumberBridges/LocalStar/ScalarApprox.lean",
+      "source_sha256": "105bac7d04d1d92475798eb54d270824f24f01bf23dcb53084907a282cfed35f",
+      "target_head": "TreeR.UnrestrictedCompleteness",
+      "theorem": "LocalStar.Scalar.complete_of_locatedChoice"
+    },
+    {
+      "axioms_reported_by_claude": "propext, Quot.sound",
+      "id": "WIT-14",
+      "lean_type_reported_by_claude": "∀ {b : TreeN}, LocalStar.Scalar.LocatedChoice QStar → LocalStar.Energy.FormClosed b",
+      "module": "LocalStar.L2Codes",
+      "project": "FP-COMP-02",
+      "provenance": "Claude Rev45 host trace, not newly kernel-tested in Rev46",
+      "relation": "→",
+      "relation_kind": "implication",
+      "scope_condition": "Scalar Lifting/UnrestrictedCompleteness is for matching K (or QStar in the FormClosed route).",
+      "source_head": "LocalStar.Scalar.LocatedChoice",
+      "source_line": 189,
+      "source_path": "LocalStars/Completions/LocalStar/L2Codes.lean",
+      "source_sha256": "f3be3e8bae24b4d14d956117ed3e5c6e21cb1617f39ef61a5a357a01691b320c",
+      "target_head": "LocalStar.Energy.FormClosed",
+      "theorem": "LocalStar.Energy.formClosed_of_locatedChoice'"
+    },
+    {
+      "axioms_reported_by_claude": "Quot.sound",
+      "id": "WIT-15",
+      "lean_type_reported_by_claude": "∀ {K : Type} [inst : TOField K], TreeR.ModulusFreeCompleteness K → TreeR.UnrestrictedCompleteness K",
+      "module": "TreeAnalysis.LiftingPrinciples",
+      "project": "FP-COMP-02",
+      "provenance": "Claude Rev45 host trace, not newly kernel-tested in Rev46",
+      "relation": "→",
+      "relation_kind": "implication",
+      "scope_condition": "Quantifiers and typeclass parameters of Lean theorem must be preserved.",
+      "source_head": "TreeR.ModulusFreeCompleteness",
+      "source_line": 156,
+      "source_path": "Foundation/Completions/TreeAnalysis/LiftingPrinciples.lean",
+      "source_sha256": "099fc35315ad0523a0aec8a069b0a77d9b2177de61de066b7e80614c480c47f9",
+      "target_head": "TreeR.UnrestrictedCompleteness",
+      "theorem": "TreeR.complete_of_modulusFree"
+    },
+    {
+      "axioms_reported_by_claude": "propext, Quot.sound",
+      "corollary": "LocalStar.Rootless.r46NestedResponseModulus_lpo",
+      "id": "WIT-16",
+      "lean_type_reported_by_claude": "LocalStar.Rootless.OmegaNestedBoundedResponseModulus → ∀ (v : LocalStar.Rootless.OmegaNode TreeN.zero) (c : TreeN), TreeR.LPO",
+      "module": "Rootless_Global.G206MonotoneModulusScope",
+      "project": "FP-LOG-01",
+      "provenance": "Claude Rev45 host trace, not newly kernel-tested in Rev46",
+      "relation": "→",
+      "relation_kind": "implication",
+      "scope_condition": "Conclusion is ∀ v : OmegaNode TreeN.zero, ∀ c : TreeN, LPO; the vertex type is inhabited (OmegaNode.spine), closed form r46NestedResponseModulus_lpo is kernel-checked.",
+      "source_head": "LocalStar.Rootless.OmegaNestedBoundedResponseModulus",
+      "source_line": 230,
+      "source_path": "Interfaces/LocalGlobalBridge/Rootless_Global/G206MonotoneModulusScope.lean",
+      "source_sha256": "18a4ade5091aeac42ed1b5c9d308108e148e01df32876f9b8079020a82dc6d34",
+      "target_head": "TreeR.LPO",
+      "theorem": "LocalStar.Rootless.omega_lpo_of_all_nested_bounded_response_moduli"
+    },
+    {
+      "axioms_reported_by_claude": "Quot.sound",
+      "id": "WIT-17",
+      "lean_type_reported_by_claude": "LocalStar.Rootless.OmegaRationalBoundedMonotoneHasModulus → TreeR.LPO",
+      "module": "Rootless_Global.G206MonotoneModulusScope",
+      "project": "FP-LOG-01",
+      "provenance": "Claude Rev45 host trace, not newly kernel-tested in Rev46",
+      "relation": "→",
+      "relation_kind": "implication",
+      "scope_condition": "Quantifiers and typeclass parameters of Lean theorem must be preserved.",
+      "source_head": "LocalStar.Rootless.OmegaRationalBoundedMonotoneHasModulus",
+      "source_line": 16,
+      "source_path": "Interfaces/LocalGlobalBridge/Rootless_Global/G206MonotoneModulusScope.lean",
+      "source_sha256": "18a4ade5091aeac42ed1b5c9d308108e148e01df32876f9b8079020a82dc6d34",
+      "target_head": "TreeR.LPO",
+      "theorem": "LocalStar.Rootless.omega_lpo_of_rational_bounded_monotone_modulus"
+    },
+    {
+      "axioms_reported_by_claude": "propext, Quot.sound",
+      "id": "WIT-18",
+      "lean_type_reported_by_claude": "∀ {K : Type} [inst : TOField K], TreeR.SequenceApprox K → TreeR.SequenceLifting K",
+      "module": "LocalStar.ScalarApprox",
+      "project": "FP-LOG-01",
+      "provenance": "Claude Rev45 host trace, not newly kernel-tested in Rev46",
+      "relation": "→",
+      "relation_kind": "implication",
+      "scope_condition": "Implication to SequenceLifting or UnrestrictedCompleteness is for matching K.",
+      "source_head": "TreeR.SequenceApprox",
+      "source_line": 300,
+      "source_path": "LocalStars/NumberBridges/LocalStar/ScalarApprox.lean",
+      "source_sha256": "105bac7d04d1d92475798eb54d270824f24f01bf23dcb53084907a282cfed35f",
+      "target_head": "TreeR.SequenceLifting",
+      "theorem": "LocalStar.Scalar.seqLifting_of_seqApprox"
+    },
+    {
+      "axioms_reported_by_claude": "propext, Quot.sound",
+      "id": "WIT-19",
+      "lean_type_reported_by_claude": "∀ {K : Type} [inst : TOField K], TreeR.SequenceApprox K → TreeR.UnrestrictedCompleteness K",
+      "module": "TreeAnalysis.LiftingPrinciples",
+      "project": "FP-COMP-02",
+      "provenance": "Claude Rev45 host trace, not newly kernel-tested in Rev46",
+      "relation": "→",
+      "relation_kind": "implication",
+      "scope_condition": "Implication to SequenceLifting or UnrestrictedCompleteness is for matching K.",
+      "source_head": "TreeR.SequenceApprox",
+      "source_line": 132,
+      "source_path": "Foundation/Completions/TreeAnalysis/LiftingPrinciples.lean",
+      "source_sha256": "099fc35315ad0523a0aec8a069b0a77d9b2177de61de066b7e80614c480c47f9",
+      "target_head": "TreeR.UnrestrictedCompleteness",
+      "theorem": "TreeR.complete_of_seqApprox"
+    },
+    {
+      "axioms_reported_by_claude": "propext, Quot.sound",
+      "id": "WIT-20",
+      "lean_type_reported_by_claude": "∀ {K : Type} [inst : TOField K], TreeR.ZeroOrApart K → TreeR.LPO",
+      "module": "TreeAnalysis.ApartnessStrength",
+      "project": "FP-LOG-01",
+      "provenance": "Claude Rev45 host trace, not newly kernel-tested in Rev46",
+      "relation": "→",
+      "relation_kind": "implication",
+      "scope_condition": "Quantifiers and typeclass parameters of Lean theorem must be preserved.",
+      "source_head": "TreeR.ZeroOrApart",
+      "source_line": 362,
+      "source_path": "Foundation/Completions/TreeAnalysis/ApartnessStrength.lean",
+      "source_sha256": "09c31ec0e7f0d356123c766e67f4299153b50b07b2dc6de1ac3a3a5a736ac12a",
+      "target_head": "TreeR.LPO",
+      "theorem": "TreeR.lpo_of_zeroOrApart"
+    },
+    {
+      "axioms_reported_by_claude": "Quot.sound",
+      "chain_to_locked_head": "CompModFreeComplete(energyForm b) → CompComplete(energyForm b) → UnrestrictedCompleteness QStar [WIT-12]",
+      "id": "WIT-21",
+      "lean_type_reported_by_claude": "∀ {b} {Q : PosForm b}, CompModFreeComplete Q → CompComplete Q",
+      "module": "LocalStar.CompCompleteness",
+      "project": "FP-COMP-02",
+      "provenance": "Claude Rev46 08_six_witnesses.log and 11_G773.log",
+      "relation": "→",
+      "relation_kind": "implication",
+      "review_status": "kernelgeprueft_externally_reported_not_newly_compiled",
+      "scope_condition": "Same scope as WIT-12: lock only for Q = energyForm b with TreeN.one.PathLT b.",
+      "source_head": "LocalStar.Energy.CompModFreeComplete",
+      "source_line": 294,
+      "source_path": "LocalStars/Core/LocalStar/CompCompleteness.lean",
+      "source_sha256": "7521b2257a6864e8e96621252f537cd96248e859a0e1b54ebf90bf5c7bff986d",
+      "target_head": "LocalStar.Energy.CompComplete",
+      "theorem": "LocalStar.Energy.complete_of_modFree"
+    },
+    {
+      "axioms_reported_by_claude": "propext, Quot.sound",
+      "chain_to_locked_head": "direct (LPO is a direct project head)",
+      "id": "WIT-22",
+      "lean_type_reported_by_claude": "r28SquareCauchyPrinciple → TreeR.LPO",
+      "module": "Rootless_Global.G747UnrestrictedRealGradientIntegration",
+      "project": "FP-LOG-01",
+      "provenance": "Claude Rev46 08_six_witnesses.log and 11_G773.log",
+      "relation": "→",
+      "relation_kind": "implication",
+      "review_status": "kernelgeprueft_externally_reported_not_newly_compiled",
+      "scope_condition": "Closed, no parameters.",
+      "source_head": "LocalStar.Rootless.r28SquareCauchyPrinciple",
+      "source_line": 155,
+      "source_path": "Interfaces/LocalGlobalBridge/Rootless_Global/G747UnrestrictedRealGradientIntegration.lean",
+      "source_sha256": "b725754f7be1c4731a6d1ffb106dac638749835f02c82641fc46cef0788684f7",
+      "target_head": "TreeR.LPO",
+      "theorem": "LocalStar.Rootless.r28SquareCauchy_implies_lpo"
+    },
+    {
+      "axioms_reported_by_claude": "none",
+      "chain_to_locked_head": "→ r32DecidedCountableChoice ↔ r29UniqueBinaryChoice [WIT-01]",
+      "id": "WIT-23",
+      "lean_type_reported_by_claude": "r32Pi1CountableChoice → r32DecidedCountableChoice",
+      "module": "Rootless_Global.G754DecidedChoiceExactStrength",
+      "project": "FP-LOG-01",
+      "provenance": "Claude Rev46 08_six_witnesses.log and 11_G773.log",
+      "relation": "→",
+      "relation_kind": "implication",
+      "review_status": "kernelgeprueft_externally_reported_not_newly_compiled",
+      "scope_condition": "Closed, no parameters.",
+      "source_head": "LocalStar.Rootless.r32Pi1CountableChoice",
+      "source_line": 66,
+      "source_path": "Interfaces/LocalGlobalBridge/Rootless_Global/G754DecidedChoiceExactStrength.lean",
+      "source_sha256": "c0c02236fe92913bf93e67ea221af0f84e10c72dac9828c9324d91afa7898ce9",
+      "target_head": "LocalStar.Rootless.r32DecidedCountableChoice",
+      "theorem": "LocalStar.Rootless.r32DecidedChoice_of_pi1Choice"
+    },
+    {
+      "axioms_reported_by_claude": "none",
+      "chain_to_locked_head": "→ r32DecidedCountableChoice ↔ r29UniqueBinaryChoice [WIT-01]",
+      "id": "WIT-24",
+      "lean_type_reported_by_claude": "r33Pi2CountableChoice → r32DecidedCountableChoice",
+      "module": "Rootless_Global.G756FiniteArithChoiceStrength",
+      "project": "FP-LOG-01",
+      "provenance": "Claude Rev46 08_six_witnesses.log and 11_G773.log",
+      "relation": "→",
+      "relation_kind": "implication",
+      "review_status": "kernelgeprueft_externally_reported_not_newly_compiled",
+      "scope_condition": "Closed, no parameters.",
+      "source_head": "LocalStar.Rootless.r33Pi2CountableChoice",
+      "source_line": 23,
+      "source_path": "Interfaces/LocalGlobalBridge/Rootless_Global/G756FiniteArithChoiceStrength.lean",
+      "source_sha256": "b4ba6506f8015df1163d0fab2982b451816ea1c7919b05c7156188f029c6dcd3",
+      "target_head": "LocalStar.Rootless.r32DecidedCountableChoice",
+      "theorem": "LocalStar.Rootless.r33DecidedChoice_of_pi2Choice"
+    },
+    {
+      "axioms_reported_by_claude": "none",
+      "chain_to_locked_head": "→ r32DecidedCountableChoice ↔ r29UniqueBinaryChoice [WIT-01]",
+      "id": "WIT-25",
+      "lean_type_reported_by_claude": "r33Sigma2CountableChoice → r32DecidedCountableChoice",
+      "module": "Rootless_Global.G756FiniteArithChoiceStrength",
+      "project": "FP-LOG-01",
+      "provenance": "Claude Rev46 08_six_witnesses.log and 11_G773.log",
+      "relation": "→",
+      "relation_kind": "implication",
+      "review_status": "kernelgeprueft_externally_reported_not_newly_compiled",
+      "scope_condition": "Closed, no parameters.",
+      "source_head": "LocalStar.Rootless.r33Sigma2CountableChoice",
+      "source_line": 34,
+      "source_path": "Interfaces/LocalGlobalBridge/Rootless_Global/G756FiniteArithChoiceStrength.lean",
+      "source_sha256": "b4ba6506f8015df1163d0fab2982b451816ea1c7919b05c7156188f029c6dcd3",
+      "target_head": "LocalStar.Rootless.r32DecidedCountableChoice",
+      "theorem": "LocalStar.Rootless.r33DecidedChoice_of_sigma2Choice"
+    },
+    {
+      "axioms_reported_by_claude": "propext, Quot.sound",
+      "chain_to_locked_head": "→ LocatedChoice QStar → UnrestrictedCompleteness QStar [WIT-13], FormClosed b [WIT-14]",
+      "id": "WIT-26",
+      "lean_type_reported_by_claude": "CauchyPointApprox QStar → LocatedChoice QStar",
+      "module": "LocalStar.ScalarStrength",
+      "project": "FP-COMP-02",
+      "provenance": "Claude Rev46 08_six_witnesses.log and 11_G773.log",
+      "relation": "→",
+      "relation_kind": "implication",
+      "review_status": "kernelgeprueft_externally_reported_not_newly_compiled",
+      "scope_condition": "Lock only for the instance QStar.",
+      "source_head": "LocalStar.Scalar.CauchyPointApprox",
+      "source_line": 536,
+      "source_path": "LocalStars/NumberBridges/LocalStar/ScalarStrength.lean",
+      "source_sha256": "7b2ea8e4c62c9d5e2ef3f24eecea45b3416002a0dcd520a42637e1c436277fb0",
+      "target_head": "LocalStar.Scalar.LocatedChoice",
+      "theorem": "LocalStar.Scalar.scalar_locatedChoice_of_cauchyPointApprox"
+    }
+  ],
+  "default_for_unlisted_premises": "do_not_assume_truth; investigate only if part of selected active research thread",
+  "direct_future_project_heads": [
+    {
+      "head": "LocalStar.Energy.FormClosed",
+      "project": "FP-COMP-02"
+    },
+    {
+      "head": "LocalStar.Rootless.r29UniqueBinaryChoice",
+      "project": "FP-LOG-01"
+    },
+    {
+      "head": "LocalStar.Rootless.r31ComparisonChoice",
+      "project": "FP-LOG-01"
+    },
+    {
+      "head": "LocalStar.Rootless.r34PositiveTraceChoice",
+      "project": "FP-LOG-01"
+    },
+    {
+      "head": "LocalStar.Rootless.r35SigmaOneComprehension",
+      "project": "FP-LOG-01"
+    },
+    {
+      "head": "RayUniform.FanPrinciple",
+      "project": "FP-TOPO-03"
+    },
+    {
+      "head": "TreeR.ChoiceNN",
+      "project": "FP-LOG-01"
+    },
+    {
+      "head": "TreeR.LPO",
+      "project": "FP-LOG-01"
+    },
+    {
+      "head": "TreeR.SequenceLifting",
+      "project": "FP-LOG-01"
+    },
+    {
+      "head": "TreeR.UnrestrictedCompleteness",
+      "project": "FP-COMP-02"
+    }
+  ],
+  "future_projects": [
+    "FP-LOG-01",
+    "FP-COMP-02",
+    "FP-TOPO-03"
+  ],
+  "future_research_decisions": {
+    "decision_criteria": [
+      "Plausible mathematically precise obligation and a noncircular proof strategy",
+      "Explicit distinction between exact Lean scope and intended generalized claim",
+      "Reuse of existing proofs and avoidance of redundant lemma re-proving",
+      "Expected connection/convergence benefit relative to work cost",
+      "Preserve all unsuccessful attempts and counterexamples as research evidence"
+    ],
+    "default": "Dossiers remain recorded Future Research until the agent finds a concrete promising, justified path and acts on it or recommends reopening.",
+    "if_proof_found": "Register exact theorem statement, module, binder assumptions, axiom profile, compile/kernel result; do not change baseline status before verified integration.",
+    "if_unresolved": "Retain Future Research status; record strongest established partial result, failed assumption and smallest next proof obligation.",
+    "new_project_creation": "Only when substantial independent program is justified; seven basis questions are not automatically seven projects.",
+    "recommendations": "Astra may independently recommend merging, deprioritizing, or reopening a dossier, with reasons and sources.",
+    "research_autonomy": "Astra may investigate, propose, attempt proofs, explore countermodels, and recommend priority changes even for former locked heads."
+  },
+  "global_derivation": {
+    "historical_head_grouping_not_a_block": true,
+    "instance_scope_rule": "Preserve actual binder and instance hypotheses when constructing new implications or paper claims.",
+    "justification_required": "Use the existing Lean source/type and exact premise graph, distinguish new proof from conditional strength relation and conjecture.",
+    "no_unproved_independence_claims": true,
+    "permission": "allowed_for_all_registered_heads",
+    "review_finalization": "Automatic proposals and experiments allowed; a result is formal only after actual Lean kernel check and permitted-axiom audit.",
+    "witness_paths_to_historical_projects": {
+      "LocalStar.Energy.CompComplete": {
+        "kernel_status": "witness_components_kernel_checked_externally; chain_parameters_require_semantic_scope_review",
+        "path_heads": [
+          "LocalStar.Energy.CompComplete",
+          "TreeR.UnrestrictedCompleteness"
+        ],
+        "project": "FP-COMP-02",
+        "scope_conditions": [
+          "Only energyForm b with TreeN.one.PathLT b; general CompComplete of arbitrary form not inferred. Witness statement has the following explicitly restricted relation: → (für energyForm b, b>1)."
+        ],
+        "terminal_protected_head": "TreeR.UnrestrictedCompleteness",
+        "witness_chain": [
+          "WIT-12"
+        ]
+      },
+      "LocalStar.Energy.CompModFreeComplete": {
+        "kernel_status": "witness_components_kernel_checked_externally; chain_parameters_require_semantic_scope_review",
+        "path_heads": [
+          "LocalStar.Energy.CompModFreeComplete",
+          "LocalStar.Energy.CompComplete",
+          "TreeR.UnrestrictedCompleteness"
+        ],
+        "project": "FP-COMP-02",
+        "scope_conditions": [
+          "Same scope as WIT-12: lock only for Q = energyForm b with TreeN.one.PathLT b.",
+          "Only energyForm b with TreeN.one.PathLT b; general CompComplete of arbitrary form not inferred. Witness statement has the following explicitly restricted relation: → (für energyForm b, b>1)."
+        ],
+        "terminal_protected_head": "TreeR.UnrestrictedCompleteness",
+        "witness_chain": [
+          "WIT-21",
+          "WIT-12"
+        ]
+      },
+      "LocalStar.Energy.FinPotChoice": {
+        "kernel_status": "witness_components_kernel_checked_externally; chain_parameters_require_semantic_scope_review",
+        "path_heads": [
+          "LocalStar.Energy.FinPotChoice",
+          "TreeR.ChoiceNN"
+        ],
+        "project": "FP-LOG-01",
+        "scope_conditions": [
+          "For each b, FinPotChoice b implies ChoiceNN; proof over all b is at least as strong."
+        ],
+        "terminal_protected_head": "TreeR.ChoiceNN",
+        "witness_chain": [
+          "WIT-06"
+        ]
+      },
+      "LocalStar.Rootless.OmegaNestedBoundedResponseModulus": {
+        "kernel_status": "witness_components_kernel_checked_externally; chain_parameters_require_semantic_scope_review",
+        "path_heads": [
+          "LocalStar.Rootless.OmegaNestedBoundedResponseModulus",
+          "TreeR.LPO"
+        ],
+        "project": "FP-LOG-01",
+        "scope_conditions": [
+          "Conclusion is ∀ v : OmegaNode TreeN.zero, ∀ c : TreeN, LPO; the vertex type is inhabited (OmegaNode.spine), closed form r46NestedResponseModulus_lpo is kernel-checked."
+        ],
+        "terminal_protected_head": "TreeR.LPO",
+        "witness_chain": [
+          "WIT-16"
+        ]
+      },
+      "LocalStar.Rootless.OmegaRationalBoundedMonotoneHasModulus": {
+        "kernel_status": "witness_components_kernel_checked_externally; chain_parameters_require_semantic_scope_review",
+        "path_heads": [
+          "LocalStar.Rootless.OmegaRationalBoundedMonotoneHasModulus",
+          "TreeR.LPO"
+        ],
+        "project": "FP-LOG-01",
+        "scope_conditions": [
+          "Quantifiers and typeclass parameters of Lean theorem must be preserved."
+        ],
+        "terminal_protected_head": "TreeR.LPO",
+        "witness_chain": [
+          "WIT-17"
+        ]
+      },
+      "LocalStar.Rootless.r28SquareCauchyPrinciple": {
+        "kernel_status": "witness_components_kernel_checked_externally; chain_parameters_require_semantic_scope_review",
+        "path_heads": [
+          "LocalStar.Rootless.r28SquareCauchyPrinciple",
+          "TreeR.LPO"
+        ],
+        "project": "FP-LOG-01",
+        "scope_conditions": [
+          "Closed, no parameters."
+        ],
+        "terminal_protected_head": "TreeR.LPO",
+        "witness_chain": [
+          "WIT-22"
+        ]
+      },
+      "LocalStar.Rootless.r32DecidedCountableChoice": {
+        "kernel_status": "witness_components_kernel_checked_externally; chain_parameters_require_semantic_scope_review",
+        "path_heads": [
+          "LocalStar.Rootless.r32DecidedCountableChoice",
+          "LocalStar.Rootless.r29UniqueBinaryChoice"
+        ],
+        "project": "FP-LOG-01",
+        "scope_conditions": [
+          "Quantifiers and typeclass parameters of Lean theorem must be preserved."
+        ],
+        "terminal_protected_head": "LocalStar.Rootless.r29UniqueBinaryChoice",
+        "witness_chain": [
+          "WIT-01"
+        ]
+      },
+      "LocalStar.Rootless.r32Pi1CountableChoice": {
+        "kernel_status": "witness_components_kernel_checked_externally; chain_parameters_require_semantic_scope_review",
+        "path_heads": [
+          "LocalStar.Rootless.r32Pi1CountableChoice",
+          "LocalStar.Rootless.r32DecidedCountableChoice",
+          "LocalStar.Rootless.r29UniqueBinaryChoice"
+        ],
+        "project": "FP-LOG-01",
+        "scope_conditions": [
+          "Closed, no parameters.",
+          "Quantifiers and typeclass parameters of Lean theorem must be preserved."
+        ],
+        "terminal_protected_head": "LocalStar.Rootless.r29UniqueBinaryChoice",
+        "witness_chain": [
+          "WIT-23",
+          "WIT-01"
+        ]
+      },
+      "LocalStar.Rootless.r33Pi2CountableChoice": {
+        "kernel_status": "witness_components_kernel_checked_externally; chain_parameters_require_semantic_scope_review",
+        "path_heads": [
+          "LocalStar.Rootless.r33Pi2CountableChoice",
+          "LocalStar.Rootless.r32DecidedCountableChoice",
+          "LocalStar.Rootless.r29UniqueBinaryChoice"
+        ],
+        "project": "FP-LOG-01",
+        "scope_conditions": [
+          "Closed, no parameters.",
+          "Quantifiers and typeclass parameters of Lean theorem must be preserved."
+        ],
+        "terminal_protected_head": "LocalStar.Rootless.r29UniqueBinaryChoice",
+        "witness_chain": [
+          "WIT-24",
+          "WIT-01"
+        ]
+      },
+      "LocalStar.Rootless.r33Sigma2CountableChoice": {
+        "kernel_status": "witness_components_kernel_checked_externally; chain_parameters_require_semantic_scope_review",
+        "path_heads": [
+          "LocalStar.Rootless.r33Sigma2CountableChoice",
+          "LocalStar.Rootless.r32DecidedCountableChoice",
+          "LocalStar.Rootless.r29UniqueBinaryChoice"
+        ],
+        "project": "FP-LOG-01",
+        "scope_conditions": [
+          "Closed, no parameters.",
+          "Quantifiers and typeclass parameters of Lean theorem must be preserved."
+        ],
+        "terminal_protected_head": "LocalStar.Rootless.r29UniqueBinaryChoice",
+        "witness_chain": [
+          "WIT-25",
+          "WIT-01"
+        ]
+      },
+      "LocalStar.SComplex.BaryChoice": {
+        "kernel_status": "witness_components_kernel_checked_externally; chain_parameters_require_semantic_scope_review",
+        "path_heads": [
+          "LocalStar.SComplex.BaryChoice",
+          "TreeR.ChoiceNN"
+        ],
+        "project": "FP-LOG-01",
+        "scope_conditions": [
+          "Requires a given c : Child b; no claim for empty-arity b without a child."
+        ],
+        "terminal_protected_head": "TreeR.ChoiceNN",
+        "witness_chain": [
+          "WIT-04"
+        ]
+      },
+      "LocalStar.SComplex.ChoiceInto": {
+        "kernel_status": "witness_components_kernel_checked_externally; chain_parameters_require_semantic_scope_review",
+        "path_heads": [
+          "LocalStar.SComplex.ChoiceInto",
+          "TreeR.ChoiceNN"
+        ],
+        "project": "FP-LOG-01",
+        "scope_conditions": [
+          "Only the specialized codomain TreeN, not ChoiceInto X for arbitrary X. Witness statement has the following explicitly restricted relation: ↔ (Instanz TreeN)."
+        ],
+        "terminal_protected_head": "TreeR.ChoiceNN",
+        "witness_chain": [
+          "WIT-05"
+        ]
+      },
+      "LocalStar.Scalar.BinaryChoice": {
+        "kernel_status": "witness_components_kernel_checked_externally; chain_parameters_require_semantic_scope_review",
+        "path_heads": [
+          "LocalStar.Scalar.BinaryChoice",
+          "TreeR.UnrestrictedCompleteness"
+        ],
+        "project": "FP-COMP-02",
+        "scope_conditions": [
+          "Implication to unrestricted completeness is for a type K with a TOField K instance."
+        ],
+        "terminal_protected_head": "TreeR.UnrestrictedCompleteness",
+        "witness_chain": [
+          "WIT-07"
+        ]
+      },
+      "LocalStar.Scalar.CauchyPointApprox": {
+        "kernel_status": "witness_components_kernel_checked_externally; chain_parameters_require_semantic_scope_review",
+        "path_heads": [
+          "LocalStar.Scalar.CauchyPointApprox",
+          "LocalStar.Scalar.LocatedChoice",
+          "TreeR.UnrestrictedCompleteness"
+        ],
+        "project": "FP-COMP-02",
+        "scope_conditions": [
+          "Lock only for the instance QStar.",
+          "Scalar Lifting/UnrestrictedCompleteness is for matching K (or QStar in the FormClosed route)."
+        ],
+        "terminal_protected_head": "TreeR.UnrestrictedCompleteness",
+        "witness_chain": [
+          "WIT-26",
+          "WIT-13"
+        ]
+      },
+      "LocalStar.Scalar.LocatedChoice": {
+        "kernel_status": "witness_components_kernel_checked_externally; chain_parameters_require_semantic_scope_review",
+        "path_heads": [
+          "LocalStar.Scalar.LocatedChoice",
+          "TreeR.UnrestrictedCompleteness"
+        ],
+        "project": "FP-COMP-02",
+        "scope_conditions": [
+          "Scalar Lifting/UnrestrictedCompleteness is for matching K (or QStar in the FormClosed route)."
+        ],
+        "terminal_protected_head": "TreeR.UnrestrictedCompleteness",
+        "witness_chain": [
+          "WIT-13"
+        ]
+      },
+      "TreeR.BoundedMonotoneConvergence": {
+        "kernel_status": "witness_components_kernel_checked_externally; chain_parameters_require_semantic_scope_review",
+        "path_heads": [
+          "TreeR.BoundedMonotoneConvergence",
+          "TreeR.LPO"
+        ],
+        "project": "FP-LOG-01",
+        "scope_conditions": [
+          "Quantifiers and typeclass parameters of Lean theorem must be preserved."
+        ],
+        "terminal_protected_head": "TreeR.LPO",
+        "witness_chain": [
+          "WIT-09"
+        ]
+      },
+      "TreeR.CauchyApprox": {
+        "kernel_status": "witness_components_kernel_checked_externally; chain_parameters_require_semantic_scope_review",
+        "path_heads": [
+          "TreeR.CauchyApprox",
+          "TreeR.UnrestrictedCompleteness"
+        ],
+        "project": "FP-COMP-02",
+        "scope_conditions": [
+          "Quantifiers and typeclass parameters of Lean theorem must be preserved."
+        ],
+        "terminal_protected_head": "TreeR.UnrestrictedCompleteness",
+        "witness_chain": [
+          "WIT-10"
+        ]
+      },
+      "TreeR.CauchySequenceLifting": {
+        "kernel_status": "witness_components_kernel_checked_externally; chain_parameters_require_semantic_scope_review",
+        "path_heads": [
+          "TreeR.CauchySequenceLifting",
+          "TreeR.UnrestrictedCompleteness"
+        ],
+        "project": "FP-COMP-02",
+        "scope_conditions": [
+          "Quantifiers and typeclass parameters of Lean theorem must be preserved."
+        ],
+        "terminal_protected_head": "TreeR.UnrestrictedCompleteness",
+        "witness_chain": [
+          "WIT-11"
+        ]
+      },
+      "TreeR.ModulusFreeCompleteness": {
+        "kernel_status": "witness_components_kernel_checked_externally; chain_parameters_require_semantic_scope_review",
+        "path_heads": [
+          "TreeR.ModulusFreeCompleteness",
+          "TreeR.UnrestrictedCompleteness"
+        ],
+        "project": "FP-COMP-02",
+        "scope_conditions": [
+          "Quantifiers and typeclass parameters of Lean theorem must be preserved."
+        ],
+        "terminal_protected_head": "TreeR.UnrestrictedCompleteness",
+        "witness_chain": [
+          "WIT-15"
+        ]
+      },
+      "TreeR.SequenceApprox": {
+        "kernel_status": "witness_components_kernel_checked_externally; chain_parameters_require_semantic_scope_review",
+        "path_heads": [
+          "TreeR.SequenceApprox",
+          "TreeR.SequenceLifting"
+        ],
+        "project": "FP-LOG-01",
+        "scope_conditions": [
+          "Implication to SequenceLifting or UnrestrictedCompleteness is for matching K."
+        ],
+        "terminal_protected_head": "TreeR.SequenceLifting",
+        "witness_chain": [
+          "WIT-18"
+        ]
+      },
+      "TreeR.Trichotomy": {
+        "kernel_status": "witness_components_kernel_checked_externally; chain_parameters_require_semantic_scope_review",
+        "path_heads": [
+          "TreeR.Trichotomy",
+          "TreeR.LPO"
+        ],
+        "project": "FP-LOG-01",
+        "scope_conditions": [
+          "Quantifiers and typeclass parameters of Lean theorem must be preserved."
+        ],
+        "terminal_protected_head": "TreeR.LPO",
+        "witness_chain": [
+          "WIT-02"
+        ]
+      },
+      "TreeR.ZeroOrApart": {
+        "kernel_status": "witness_components_kernel_checked_externally; chain_parameters_require_semantic_scope_review",
+        "path_heads": [
+          "TreeR.ZeroOrApart",
+          "TreeR.LPO"
+        ],
+        "project": "FP-LOG-01",
+        "scope_conditions": [
+          "Quantifiers and typeclass parameters of Lean theorem must be preserved."
+        ],
+        "terminal_protected_head": "TreeR.LPO",
+        "witness_chain": [
+          "WIT-03"
+        ]
+      }
+    }
+  },
+  "historical_strength_classification": {
+    "former_direct_project_heads": [
+      "LocalStar.Energy.FormClosed",
+      "LocalStar.Rootless.r29UniqueBinaryChoice",
+      "LocalStar.Rootless.r31ComparisonChoice",
+      "LocalStar.Rootless.r34PositiveTraceChoice",
+      "LocalStar.Rootless.r35SigmaOneComprehension",
+      "RayUniform.FanPrinciple",
+      "TreeR.ChoiceNN",
+      "TreeR.LPO",
+      "TreeR.SequenceLifting",
+      "TreeR.UnrestrictedCompleteness"
+    ],
+    "former_head_count": 32,
+    "former_indirect_project_heads": [
+      "LocalStar.Energy.CompComplete",
+      "LocalStar.Energy.CompModFreeComplete",
+      "LocalStar.Energy.FinPotChoice",
+      "LocalStar.Rootless.OmegaNestedBoundedResponseModulus",
+      "LocalStar.Rootless.OmegaRationalBoundedMonotoneHasModulus",
+      "LocalStar.Rootless.r28SquareCauchyPrinciple",
+      "LocalStar.Rootless.r32DecidedCountableChoice",
+      "LocalStar.Rootless.r32Pi1CountableChoice",
+      "LocalStar.Rootless.r33Pi2CountableChoice",
+      "LocalStar.Rootless.r33Sigma2CountableChoice",
+      "LocalStar.SComplex.BaryChoice",
+      "LocalStar.SComplex.ChoiceInto",
+      "LocalStar.Scalar.BinaryChoice",
+      "LocalStar.Scalar.CauchyPointApprox",
+      "LocalStar.Scalar.LocatedChoice",
+      "TreeR.BoundedMonotoneConvergence",
+      "TreeR.CauchyApprox",
+      "TreeR.CauchySequenceLifting",
+      "TreeR.ModulusFreeCompleteness",
+      "TreeR.SequenceApprox",
+      "TreeR.Trichotomy",
+      "TreeR.ZeroOrApart"
+    ],
+    "meaning": "Historical review prioritization only. This is neither a proof of independence nor an action prohibition.",
+    "other_heads_not_reached_in_recorded_graph": [
+      "LocalStar.Energy.CompCauchyApprox",
+      "LocalStar.Energy.CompCauchyLifting",
+      "LocalStar.Energy.CompSeqApprox",
+      "LocalStar.Energy.CompSeqLifting",
+      "LocalStar.Rootless.r36ComparisonSigmaOnePresentability",
+      "LocalStar.Rootless.r36DecidedSigmaOnePresentability",
+      "LocalStar.SComplex.BaryLifting",
+      "NeImpliesApart",
+      "TreeR.DecidableZero",
+      "TreeR.IntervalsConnected",
+      "TreeR.MarkovPrinciple",
+      "TreeR.ModulusSelection",
+      "TreeR.RatModulusSelection",
+      "TreeR.UnrestrictedLUB",
+      "TreeR.WLPO"
+    ],
+    "rev47_snapshot": "PHASE_II/PREMISE_ATTACK_REV45/LOCK_BASIS_REV48/REV47_HISTORICAL_BLOCK_POLICY.json"
+  },
+  "local_discharge_required_review": true,
+  "no_auto_future_todo_from_implication": true,
+  "occurrence_discharge": {
+    "eligible_heads": [
+      "LocalStar.Energy.CompCauchyApprox",
+      "LocalStar.Energy.CompCauchyLifting",
+      "LocalStar.Energy.CompComplete",
+      "LocalStar.Energy.CompModFreeComplete",
+      "LocalStar.Energy.CompSeqApprox",
+      "LocalStar.Energy.CompSeqLifting",
+      "LocalStar.Energy.FinPotChoice",
+      "LocalStar.Energy.FormClosed",
+      "LocalStar.Rootless.OmegaNestedBoundedResponseModulus",
+      "LocalStar.Rootless.OmegaRationalBoundedMonotoneHasModulus",
+      "LocalStar.Rootless.r28SquareCauchyPrinciple",
+      "LocalStar.Rootless.r29UniqueBinaryChoice",
+      "LocalStar.Rootless.r31ComparisonChoice",
+      "LocalStar.Rootless.r32DecidedCountableChoice",
+      "LocalStar.Rootless.r32Pi1CountableChoice",
+      "LocalStar.Rootless.r33Pi2CountableChoice",
+      "LocalStar.Rootless.r33Sigma2CountableChoice",
+      "LocalStar.Rootless.r34PositiveTraceChoice",
+      "LocalStar.Rootless.r35SigmaOneComprehension",
+      "LocalStar.Rootless.r36ComparisonSigmaOnePresentability",
+      "LocalStar.Rootless.r36DecidedSigmaOnePresentability",
+      "LocalStar.SComplex.BaryChoice",
+      "LocalStar.SComplex.BaryLifting",
+      "LocalStar.SComplex.ChoiceInto",
+      "LocalStar.Scalar.BinaryChoice",
+      "LocalStar.Scalar.CauchyPointApprox",
+      "LocalStar.Scalar.LocatedChoice",
+      "NeImpliesApart",
+      "RayUniform.FanPrinciple",
+      "TreeR.BoundedMonotoneConvergence",
+      "TreeR.CauchyApprox",
+      "TreeR.CauchySequenceLifting",
+      "TreeR.ChoiceNN",
+      "TreeR.DecidableZero",
+      "TreeR.IntervalsConnected",
+      "TreeR.LPO",
+      "TreeR.MarkovPrinciple",
+      "TreeR.ModulusFreeCompleteness",
+      "TreeR.ModulusSelection",
+      "TreeR.RatModulusSelection",
+      "TreeR.SequenceApprox",
+      "TreeR.SequenceLifting",
+      "TreeR.Trichotomy",
+      "TreeR.UnrestrictedCompleteness",
+      "TreeR.UnrestrictedLUB",
+      "TreeR.WLPO",
+      "TreeR.ZeroOrApart"
+    ],
+    "fail_closed": "A target that itself proves a globally protected principle is NOT a local discharge. Human review checks conclusion and hidden prerequisites.",
+    "mandatory_action_fields": [
+      "target_declaration",
+      "local_scope",
+      "replacement_inputs"
+    ],
+    "rule": "All 47 heads may have premise occurrences eliminated in specific theorem statements. No silent change of conclusion or scope."
+  },
+  "research_programme_structure": {
+    "ongoing_dossiers": [
+      "FP-LOG-01",
+      "FP-COMP-02",
+      "FP-TOPO-03"
+    ],
+    "seven_questions_not_independent_atoms": true,
+    "status": "research_decision_open",
+    "synthesis": "PHASE_II/PREMISE_ATTACK_REV45/LOCK_BASIS_REV48/BASIS_REDUCTION.json"
+  },
+  "review_only_kinds": [
+    "audit_todo",
+    "report_existing_proof",
+    "report_inconsistency"
+  ],
+  "schema": "cnna.astra-premise-scope.v3",
+  "supersedes_schema": "cnna.astra-premise-scope.v2 (research ban revoked by user 2026-11-21)"
+}

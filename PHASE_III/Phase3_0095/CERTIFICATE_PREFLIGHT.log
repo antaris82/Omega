@@ -1,0 +1,20 @@
+WaveCore.lean: 8 + 4 = 12 expanded monomials
+WaveCore.lean: 8 + 4 = 12 expanded monomials
+WaveCore.lean: 8 + 4 = 12 expanded monomials
+WaveDifference.lean: 32 + 16 = 48 expanded monomials
+AdaptiveGreenBlock.lean: 4 + 4 = 8 expanded monomials
+AdaptiveGreenBlock.lean: 4 + 2 = 6 expanded monomials
+DynamicSchur.lean: 5 + 1 = 6 expanded monomials
+DynamicSchur.lean: 6 + 4 = 10 expanded monomials
+WaveClosedDifference.lean: 128 + 64 = 192 expanded monomials
+WaveClosedDifference.lean: 60 + 24 = 84 expanded monomials
+WaveClosedDifference.lean: 56 + 24 = 80 expanded monomials
+WaveClosedDifference.lean: 72 + 20 = 92 expanded monomials
+AdaptiveGreenBudget.lean: 3 + 1 = 4 expanded monomials
+ShellWaveTransport.lean: 4 + 4 = 8 expanded monomials
+ShellWaveTransport.lean: 4 + 4 = 8 expanded monomials
+ShellWaveTransport.lean: 32 + 16 = 48 expanded monomials
+ShellWaveTransport.lean: 2 + 4 = 6 expanded monomials
+WaveChartBridge.lean: 2 + 2 = 4 expanded monomials
+WaveChartBridge.lean: 2 + 2 = 4 expanded monomials
+PASS: 19 certificates in 8 files within threshold 512

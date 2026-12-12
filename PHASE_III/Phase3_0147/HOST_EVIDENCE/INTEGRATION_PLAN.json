@@ -1,0 +1,40 @@
+{
+  "baseline": "incremental:d3ae98bf7d7bd8bf",
+  "last_full_release": "3.0004",
+  "changed": [
+    "Phase3_0145.ChannelStep",
+    "Phase3_0145.ConverterWord",
+    "Phase3_0145.GlobalOutput",
+    "Phase3_0145.HoldingApply",
+    "Phase3_0145.PacketPassage",
+    "Phase3_0145.PrimitiveFront",
+    "Phase3_0145.RecordApply",
+    "Phase3_0145.TranslatedPackets"
+  ],
+  "affected": [
+    "Phase3_0145.ChannelStep",
+    "Phase3_0145.ConverterWord",
+    "Phase3_0145.GlobalOutput",
+    "Phase3_0145.HoldingApply",
+    "Phase3_0145.PacketPassage",
+    "Phase3_0145.PrimitiveFront",
+    "Phase3_0145.RecordApply",
+    "Phase3_0145.TranslatedPackets"
+  ],
+  "optional_libraries": [],
+  "math_audit": [
+    "Phase3_0145.ChannelStep",
+    "Phase3_0145.ConverterWord",
+    "Phase3_0145.GlobalOutput",
+    "Phase3_0145.HoldingApply",
+    "Phase3_0145.PacketPassage",
+    "Phase3_0145.PrimitiveFront",
+    "Phase3_0145.RecordApply",
+    "Phase3_0145.TranslatedPackets"
+  ],
+  "technical_audits": [],
+  "scope": "source delta plus reverse import closure; no fresh global premise/T/V export",
+  "baseline_sha256": "92babe61b51bcfd73df9b3a8324667c92a54c9e7a2a4ea217b9240e464c9e161",
+  "premise_export_requested": true,
+  "graph_export_requested": true
+}

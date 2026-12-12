@@ -1,0 +1,11 @@
+'LocalStar.Rootless.ff_foil_angle_add' depends on axioms: [propext, Quot.sound]
+'LocalStar.Rootless.ff_foil_angle_scale' depends on axioms: [propext, Quot.sound]
+'LocalStar.Rootless.ff_foil_angle_two_mode_orbit' depends on axioms: [propext, Quot.sound]
+'LocalStar.Rootless.ff_foil_r249_modes' depends on axioms: [propext, Quot.sound]
+'LocalStar.Rootless.ff_foil_r249_spectral_orbit' depends on axioms: [propext, Quot.sound]
+'LocalStar.Rootless.ff_foil_r249_damping_range' depends on axioms: [propext, Quot.sound]
+'LocalStar.Rootless.ff_foil_normalized_weight_complement' depends on axioms: [Quot.sound]
+
+real	0m0.895s
+user	0m0.801s
+sys	0m0.127s

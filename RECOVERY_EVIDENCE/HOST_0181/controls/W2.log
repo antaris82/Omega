@@ -1,0 +1,18 @@
+/tmp/p3gh_ctl/W2.lean:31:46: error: Application type mismatch: The argument
+  hj
+has type
+  n.PathLE j
+but is expected to have type
+  j.PathLE n
+in the application
+  ff_record_tail_contains_age p g j n hj
+'LocalStar.Rootless.ffAtlasTailCut' does not depend on any axioms
+'LocalStar.Rootless.ffAtlasTailRead' depends on axioms: [propext, Quot.sound]
+'LocalStar.Rootless.ff_atlas_tail_prefix_blind' depends on axioms: [propext, sorryAx, Quot.sound]
+'LocalStar.Rootless.ff_atlas_tail_later_full' depends on axioms: [propext, Quot.sound]
+'LocalStar.Rootless.ff_atlas_tail_all_zero' depends on axioms: [propext, Quot.sound]
+'LocalStar.Rootless.ff_atlas_tail_read_injective' depends on axioms: [propext, Quot.sound]
+'LocalStar.Rootless.ff_atlas_tail_fixed_energy_gap' depends on axioms: [propext, Quot.sound]
+'LocalStar.Rootless.ff_atlas_generic_visible_factor' depends on axioms: [propext, Quot.sound]
+'LocalStar.Rootless.ff_atlas_generic_visible_factor_iff' depends on axioms: [propext, Quot.sound]
+'LocalStar.Rootless.ff_atlas_word_hidden_budget' depends on axioms: [propext, Quot.sound]

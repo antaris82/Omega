@@ -1,0 +1,19 @@
+--- a/PHASE_III/Phase3_0158/SharedRecordBankShadow.lean
++++ b/PHASE_III/Phase3_0158/SharedRecordBankShadow.lean
+@@ -264,8 +264,16 @@
+       ← h,show B o (e o w) x = 𝟘 from ff_bank_converter_self_shadow o w,
+       omegaHaarCompletion_scale_zero]
+ 
++theorem ff_bank_converter_coefficients (o : N) (w : W) :
++    B o (e o w) (p3cvA o w (e o w)) = C n3 n4 ∧
++    B o (e o w) (p3cvB o w (e o w)) = C n1 n2 ∧
++    B o (p3cvB o w (e o w)) (p3cvA o w (e o w)) = C n5 n12 :=
++    ⟨alpha o w,beta o w,gamma o w⟩
++
+ end LocalStar.Rootless
+ 
+ #print axioms LocalStar.Rootless.ff_bank_converter_self_shadow
+ #print axioms LocalStar.Rootless.ff_bank_converter_binary_dark
+ 
++
++#print axioms LocalStar.Rootless.ff_bank_converter_coefficients

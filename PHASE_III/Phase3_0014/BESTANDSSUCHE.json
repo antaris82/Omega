@@ -1,0 +1,538 @@
+{
+  "kind": "LEXICAL_SOURCE_AND_REGISTERED_TYPE_SEARCH_NOT_KERNEL_CHECK",
+  "registry_sha256": "72092e79e08870127d0da6fb6b12df3b1e85dcfed14326f97d522ddc6b79753a",
+  "modules_scanned": 1696,
+  "terms": {
+    "exchange|rearrang|weight.*match|matching|bandwidth|increment.*decreas|residual.*rank|det_pc_vol": 29
+  },
+  "hits": [
+    {
+      "module": "LocalStar.BarycentricFlowCauchy",
+      "source": "LocalStars/Completions/LocalStar/BarycentricFlowCauchy.lean",
+      "line": 497,
+      "name": "add_four_rearrange",
+      "kind": "theorem",
+      "scope": "D",
+      "module_status": "kernelgeprueft",
+      "sha256": "4cc354cf98cdbb88e0b98488b5787ddf766932be4ddd10e01c95347c47cff7c3",
+      "registered_names": [
+        "LocalStar.SComplex.add_four_rearrange"
+      ],
+      "registered_types": [
+        "∀ (ε D : QStar), ε + (ε + (D + ε) + ε) = D + (ε + ε + (ε + ε))"
+      ],
+      "matched_terms": [
+        "exchange|rearrang|weight.*match|matching|bandwidth|increment.*decreas|residual.*rank|det_pc_vol"
+      ]
+    },
+    {
+      "module": "LocalStar.HistoryCore",
+      "source": "LocalStars/History/LocalStar/HistoryCore.lean",
+      "line": 165,
+      "name": "sigmaC_exchange",
+      "kind": "theorem",
+      "scope": "D",
+      "module_status": "kernelgeprueft",
+      "sha256": "d17e73f6e90ffd0c19eb3e8537d3473436aaa507a46c8296216f84bc1e34645a",
+      "registered_names": [
+        "LocalStar.sigmaC_exchange"
+      ],
+      "registered_types": [
+        "∀ {b : TreeN} {α : Type} (resp : α → LocalStar.Op b) (x m₁ m₂ y : α) (l : List α) (u w : LocalStar.LV b),   LocalStar.sigmaC resp x (m₁ :: y :: l) u w +       LocalStar.comm (LocalStar.opSub (resp x) (resp m₂)) (LocalStar.opSub (resp m₂) (resp y)) u w =     LocalStar.sigmaC resp x (m₂ :: y :: l) u w +       LocalStar.comm (LocalStar.opSub (resp x) (resp m₁)) (LocalStar.opSub (resp m₁) (resp y)) u w"
+      ],
+      "matched_terms": [
+        "exchange|rearrang|weight.*match|matching|bandwidth|increment.*decreas|residual.*rank|det_pc_vol"
+      ]
+    },
+    {
+      "module": "LocalStar.HistoryIncrements",
+      "source": "LocalStars/History/LocalStar/HistoryIncrements.lean",
+      "line": 258,
+      "name": "omega_exchange_head",
+      "kind": "theorem",
+      "scope": "D",
+      "module_status": "kernelgeprueft",
+      "sha256": "81960ab47802db66bc61d3c0db6dd6e04332387900df176eb23964137354c136",
+      "registered_names": [
+        "LocalStar.omega_exchange_head"
+      ],
+      "registered_types": [
+        "∀ {b : TreeN} (A B : LocalStar.Op b) (Q : List (LocalStar.Op b)) (u w : LocalStar.LV b),   LocalStar.omegaH (B :: A :: Q) u w =     LocalStar.omegaH (A :: B :: Q) u w + (LocalStar.comm B A u w + LocalStar.comm B A u w)"
+      ],
+      "matched_terms": [
+        "exchange|rearrang|weight.*match|matching|bandwidth|increment.*decreas|residual.*rank|det_pc_vol"
+      ]
+    },
+    {
+      "module": "LocalStar.HistoryIncrements",
+      "source": "LocalStars/History/LocalStar/HistoryIncrements.lean",
+      "line": 270,
+      "name": "omega_exchange",
+      "kind": "theorem",
+      "scope": "D",
+      "module_status": "kernelgeprueft",
+      "sha256": "81960ab47802db66bc61d3c0db6dd6e04332387900df176eb23964137354c136",
+      "registered_names": [
+        "LocalStar.omega_exchange"
+      ],
+      "registered_types": [
+        "∀ {b : TreeN} (P : List (LocalStar.Op b)) (A B : LocalStar.Op b) (Q : List (LocalStar.Op b)) (u w : LocalStar.LV b),   LocalStar.omegaH (ListOps.appL P (B :: A :: Q)) u w =     LocalStar.omegaH (ListOps.appL P (A :: B :: Q)) u w + (LocalStar.comm B A u w + LocalStar.comm B A u w)"
+      ],
+      "matched_terms": [
+        "exchange|rearrang|weight.*match|matching|bandwidth|increment.*decreas|residual.*rank|det_pc_vol"
+      ]
+    },
+    {
+      "module": "LocalStar.HistoryIncrements",
+      "source": "LocalStars/History/LocalStar/HistoryIncrements.lean",
+      "line": 281,
+      "name": "sigmaC_exchange_incr",
+      "kind": "theorem",
+      "scope": "D",
+      "module_status": "kernelgeprueft",
+      "sha256": "81960ab47802db66bc61d3c0db6dd6e04332387900df176eb23964137354c136",
+      "registered_names": [
+        "LocalStar.sigmaC_exchange_incr"
+      ],
+      "registered_types": [
+        "∀ {b : TreeN} {α : Type} (resp : α → LocalStar.Op b) (x₁ : α) (l₁ : List α) (x₂ : α) (l₂ : List α),   resp x₁ = resp x₂ →     resp (LocalStar.oldest x₁ l₁) = resp (LocalStar.oldest x₂ l₂) →       ∀ (P : List (LocalStar.Op b)) (A B : LocalStar.Op b) (Q : List (LocalStar.Op b)),         LocalStar.incs resp x₁ l₁ = ListOps.appL P (B :: A :: Q) →           LocalStar.incs resp x₂ l₂ = ListOps.appL P (A :: B :: Q) →             ∀ (u w : LocalStar.LV b),               LocalStar.sigmaC resp x₁ l₁ u w =                 LocalStar.sigmaC resp x₂ l₂ u w + (LocalStar.comm B A u w + LocalStar.comm B A u w)"
+      ],
+      "matched_terms": [
+        "exchange|rearrang|weight.*match|matching|bandwidth|increment.*decreas|residual.*rank|det_pc_vol"
+      ]
+    },
+    {
+      "module": "LocalStar.HistorySecondOrder",
+      "source": "LocalStars/History/LocalStar/HistorySecondOrder.lean",
+      "line": 110,
+      "name": "sigmaR_exchange_via_increments",
+      "kind": "theorem",
+      "scope": "D",
+      "module_status": "kernelgeprueft",
+      "sha256": "b92782f936390a8b002d1e5076ef1d40f8386ab54af99c0f611e91e0296affb7",
+      "registered_names": [
+        "LocalStar.sigmaR_exchange_via_increments"
+      ],
+      "registered_types": [
+        "∀ {b : TreeN} {A X Y : LocalStar.Sel b},   (∀ (i : Child b), A i = Bool.true → X i = Bool.false) →     (∀ (i : Child b), A i = Bool.true → Y i = Bool.false) →       (∀ (i : Child b), X i = Bool.true → Y i = Bool.false) →         ∀ (l : List (LocalStar.Sel b)) (u w : LocalStar.LV b),           LocalStar.sigmaC LocalStar.respR (LocalStar.unionSel (LocalStar.unionSel A X) Y)               (LocalStar.unionSel A X :: A :: l) u w =             LocalStar.sigmaC LocalStar.respR (LocalStar.unionSel (LocalStar.unionSel A X) Y)                 (LocalStar.unionSel A Y :: A :: l) u w +               (LocalStar.comm (LocalStar.respR Y) (LocalStar.respR X) u w +                 LocalStar.comm (LocalStar.respR Y) (LocalStar.respR X) u w)"
+      ],
+      "matched_terms": [
+        "exchange|rearrang|weight.*match|matching|bandwidth|increment.*decreas|residual.*rank|det_pc_vol"
+      ]
+    },
+    {
+      "module": "LocalStar.LocalHistory",
+      "source": "LocalStars/History/LocalStar/LocalHistory.lean",
+      "line": 261,
+      "name": "sigmaR_exchange",
+      "kind": "theorem",
+      "scope": "D",
+      "module_status": "kernelgeprueft",
+      "sha256": "98a93a9d12f90fab9a58bc461545b9daa26c9d08a05424d2ce7cb8a0641b5142",
+      "registered_names": [
+        "LocalStar.sigmaR_exchange"
+      ],
+      "registered_types": [
+        "∀ {b : TreeN} {A X Y : LocalStar.Sel b},   (∀ (i : Child b), A i = Bool.true → X i = Bool.false) →     (∀ (i : Child b), A i = Bool.true → Y i = Bool.false) →       (∀ (i : Child b), X i = Bool.true → Y i = Bool.false) →         ∀ (l : List (LocalStar.Sel b)) (u w : LocalStar.LV b),           LocalStar.sigmaC LocalStar.respR (LocalStar.unionSel (LocalStar.unionSel A X) Y)               (LocalStar.unionSel A X :: A :: l) u w =             LocalStar.sigmaC LocalStar.respR (LocalStar.unionSel (LocalStar.unionSel A X) Y)                 (LocalStar.unionSel A Y :: A :: l) u w +               (LocalStar.comm (LocalStar.respR Y) (LocalStar.respR X) u w +                 LocalStar.comm (LocalStar.respR Y) (LocalStar.respR X) u w)"
+      ],
+      "matched_terms": [
+        "exchange|rearrang|weight.*match|matching|bandwidth|increment.*decreas|residual.*rank|det_pc_vol"
+      ]
+    },
+    {
+      "module": "LocalStar.LocalHistory",
+      "source": "LocalStars/History/LocalStar/LocalHistory.lean",
+      "line": 286,
+      "name": "sigmaR_exchange_ne_iff",
+      "kind": "theorem",
+      "scope": "D",
+      "module_status": "kernelgeprueft",
+      "sha256": "98a93a9d12f90fab9a58bc461545b9daa26c9d08a05424d2ce7cb8a0641b5142",
+      "registered_names": [
+        "LocalStar.sigmaR_exchange_ne_iff"
+      ],
+      "registered_types": [
+        "∀ {b : TreeN} {A X Y : LocalStar.Sel b},   (∀ (i : Child b), A i = Bool.true → X i = Bool.false) →     (∀ (i : Child b), A i = Bool.true → Y i = Bool.false) →       (∀ (i : Child b), X i = Bool.true → Y i = Bool.false) →         ∀ (l : List (LocalStar.Sel b)),           (∃ u w,               LocalStar.sigmaC LocalStar.respR (LocalStar.unionSel (LocalStar.unionSel A X) Y)                   (LocalStar.unionSel A X :: A :: l) u w ≠                 LocalStar.sigmaC LocalStar.respR (LocalStar.unionSel (LocalStar.unionSel A X) Y)                   (LocalStar.unionSel A Y :: A :: l) u w) ↔             (∃ i, X i = Bool.true) ∧ ∃ i, Y i = Bool.true"
+      ],
+      "matched_terms": [
+        "exchange|rearrang|weight.*match|matching|bandwidth|increment.*decreas|residual.*rank|det_pc_vol"
+      ]
+    },
+    {
+      "module": "LocalStar.TransverseQuaternion",
+      "source": "LocalStars/Core/LocalStar/TransverseQuaternion.lean",
+      "line": 384,
+      "name": "det_pc_vol",
+      "kind": "theorem",
+      "scope": "D",
+      "module_status": "kernelgeprueft",
+      "sha256": "4796860a8cefe6e98cbb62bbbefd161f858e3fa31876b6046f7fbdac970ce832",
+      "registered_names": [
+        "LocalStar.Quat.det_pc_vol"
+      ],
+      "registered_types": [
+        "∀ (x y z : LocalStar.Zorn.TT),   LocalStar.Zorn.det3 (LocalStar.Quat.pc1 x) (LocalStar.Quat.pc2 x) (LocalStar.Quat.pc3 x) (LocalStar.Quat.pc1 y)       (LocalStar.Quat.pc2 y) (LocalStar.Quat.pc3 y) (LocalStar.Quat.pc1 z) (LocalStar.Quat.pc2 z)       (LocalStar.Quat.pc3 z) =     -((𝟙 + 𝟙) * LocalStar.Zorn.vol x y z)"
+      ],
+      "matched_terms": [
+        "exchange|rearrang|weight.*match|matching|bandwidth|increment.*decreas|residual.*rank|det_pc_vol"
+      ]
+    },
+    {
+      "module": "Rootless_Global.G212ObserverGreenMetric",
+      "source": "GlobalOmega/FreeResponse/Rootless_Global/G212ObserverGreenMetric.lean",
+      "line": 67,
+      "name": "omegaGreen_exchange_sub_add",
+      "kind": "theorem",
+      "scope": "D",
+      "module_status": "kernelgeprueft",
+      "sha256": "2cc686f1697d0c0873a8405056a19c9643c8d30c4c4276cc27560e98b65e2394",
+      "registered_names": [
+        "_private.Rootless_Global.G212ObserverGreenMetric.0.LocalStar.Rootless.omegaGreen_exchange_sub_add"
+      ],
+      "registered_types": [
+        "∀ (A B C : QStar), A + -C + B = B + -C + A"
+      ],
+      "matched_terms": [
+        "exchange|rearrang|weight.*match|matching|bandwidth|increment.*decreas|residual.*rank|det_pc_vol"
+      ]
+    },
+    {
+      "module": "Rootless_Global.G301CertifiedEnergyExchange",
+      "source": "Interfaces/LocalGlobalBridge/Rootless_Global/G301CertifiedEnergyExchange.lean",
+      "line": 8,
+      "name": "omegaFiniteCutTruncation_energy_isLUB",
+      "kind": "theorem",
+      "scope": "D",
+      "module_status": "kernelgeprueft",
+      "sha256": "202a3369530e5195bacd598fcc552ea2d0a83fbe9aa6aea7c742795ad385a7c0",
+      "registered_names": [
+        "LocalStar.Rootless.omegaFiniteCutTruncation_energy_isLUB"
+      ],
+      "registered_types": [
+        "∀ (a : LocalStar.Rootless.OmegaNode TreeN.zero) (U : LocalStar.Rootless.OmegaNode TreeN.zero → QStar)   (F : List (LocalStar.Rootless.OmegaOrientedEdge TreeN.zero)),   ListOps.NodupL F →     TreeR.IsLUB       (LocalStar.Rootless.OmegaRealSampleEnergySet fun v =>         TreeR.ofQ (LocalStar.Rootless.omegaFiniteCutTruncation a F U v))       (TreeR.ofQ (LocalStar.Rootless.omegaEnergyOn TreeN.zero U F))"
+      ],
+      "matched_terms": [
+        "exchange|rearrang|weight.*match|matching|bandwidth|increment.*decreas|residual.*rank|det_pc_vol"
+      ]
+    },
+    {
+      "module": "Rootless_Global.G301CertifiedEnergyExchange",
+      "source": "Interfaces/LocalGlobalBridge/Rootless_Global/G301CertifiedEnergyExchange.lean",
+      "line": 24,
+      "name": "omegaCertifiedCut_bounded",
+      "kind": "theorem",
+      "scope": "D",
+      "module_status": "kernelgeprueft",
+      "sha256": "202a3369530e5195bacd598fcc552ea2d0a83fbe9aa6aea7c742795ad385a7c0",
+      "registered_names": [
+        "LocalStar.Rootless.omegaCertifiedCut_bounded"
+      ],
+      "registered_types": [
+        "∀ (U : LocalStar.Rootless.OmegaNode TreeN.zero → QStar) (C : LocalStar.Rootless.OmegaCertifiedCut U),   LocalStar.Rootless.omegaBoundedEnergy TreeN.zero U"
+      ],
+      "matched_terms": [
+        "exchange|rearrang|weight.*match|matching|bandwidth|increment.*decreas|residual.*rank|det_pc_vol"
+      ]
+    },
+    {
+      "module": "Rootless_Global.G301CertifiedEnergyExchange",
+      "source": "Interfaces/LocalGlobalBridge/Rootless_Global/G301CertifiedEnergyExchange.lean",
+      "line": 32,
+      "name": "omegaCertifiedCutLimit_energy_isLUB",
+      "kind": "theorem",
+      "scope": "D",
+      "module_status": "kernelgeprueft",
+      "sha256": "202a3369530e5195bacd598fcc552ea2d0a83fbe9aa6aea7c742795ad385a7c0",
+      "registered_names": [
+        "LocalStar.Rootless.omegaCertifiedCutLimit_energy_isLUB"
+      ],
+      "registered_types": [
+        "∀ (a : LocalStar.Rootless.OmegaNode TreeN.zero) (U : LocalStar.Rootless.OmegaNode TreeN.zero → QStar),   LocalStar.Rootless.omegaBoundedEnergy TreeN.zero U →     ∀ (C : LocalStar.Rootless.OmegaCertifiedCut U),       TreeR.IsLUB         (LocalStar.Rootless.OmegaRealSampleEnergySet (LocalStar.Rootless.omegaCertifiedCutLimit a U C).potential)         (LocalStar.Rootless.omegaCertifiedCutEnergySupData U C).sup"
+      ],
+      "matched_terms": [
+        "exchange|rearrang|weight.*match|matching|bandwidth|increment.*decreas|residual.*rank|det_pc_vol"
+      ]
+    },
+    {
+      "module": "Rootless_Global.G301CertifiedEnergyExchange",
+      "source": "Interfaces/LocalGlobalBridge/Rootless_Global/G301CertifiedEnergyExchange.lean",
+      "line": 40,
+      "name": "omegaCertifiedCutLimit_energy_isLUB_unconditional",
+      "kind": "theorem",
+      "scope": "D",
+      "module_status": "kernelgeprueft",
+      "sha256": "202a3369530e5195bacd598fcc552ea2d0a83fbe9aa6aea7c742795ad385a7c0",
+      "registered_names": [
+        "LocalStar.Rootless.omegaCertifiedCutLimit_energy_isLUB_unconditional"
+      ],
+      "registered_types": [
+        "∀ (a : LocalStar.Rootless.OmegaNode TreeN.zero) (U : LocalStar.Rootless.OmegaNode TreeN.zero → QStar)   (C : LocalStar.Rootless.OmegaCertifiedCut U),   TreeR.IsLUB (LocalStar.Rootless.OmegaRealSampleEnergySet (LocalStar.Rootless.omegaCertifiedCutLimit a U C).potential)     (LocalStar.Rootless.omegaCertifiedCutEnergySupData U C).sup"
+      ],
+      "matched_terms": [
+        "exchange|rearrang|weight.*match|matching|bandwidth|increment.*decreas|residual.*rank|det_pc_vol"
+      ]
+    },
+    {
+      "module": "Rootless_Global.G301CertifiedEnergyExchange",
+      "source": "Interfaces/LocalGlobalBridge/Rootless_Global/G301CertifiedEnergyExchange.lean",
+      "line": 47,
+      "name": "omegaCertifiedCut_stage_globalEnergies_converge",
+      "kind": "theorem",
+      "scope": "D",
+      "module_status": "kernelgeprueft",
+      "sha256": "202a3369530e5195bacd598fcc552ea2d0a83fbe9aa6aea7c742795ad385a7c0",
+      "registered_names": [
+        "LocalStar.Rootless.omegaCertifiedCut_stage_globalEnergies_converge"
+      ],
+      "registered_types": [
+        "∀ (a : LocalStar.Rootless.OmegaNode TreeN.zero) (U : LocalStar.Rootless.OmegaNode TreeN.zero → QStar)   (C : LocalStar.Rootless.OmegaCertifiedCut U),   (∀ (k : TreeN),       TreeR.IsLUB         (LocalStar.Rootless.OmegaRealSampleEnergySet fun v =>           TreeR.ofQ (LocalStar.Rootless.omegaFiniteCutTruncation a (C.cuts (C.modulus k)) U v))         (TreeR.ofQ (LocalStar.Rootless.omegaEnergyOn TreeN.zero U (C.cuts (C.modulus k))))) ∧     TreeR.ConvergesTo (fun k => TreeR.ofQ (LocalStar.Rootless.omegaEnergyOn TreeN.zero U (C.cuts (C.modulus k))))       (LocalStar.Rootless.omegaCertifiedCutEnergySupData U C).sup"
+      ],
+      "matched_terms": [
+        "exchange|rearrang|weight.*match|matching|bandwidth|increment.*decreas|residual.*rank|det_pc_vol"
+      ]
+    },
+    {
+      "module": "Rootless_Global.G337FiniteSupportExhaustionCoherence",
+      "source": "Interfaces/LocalGlobalBridge/Rootless_Global/G337FiniteSupportExhaustionCoherence.lean",
+      "line": 73,
+      "name": "omegaFiniteSupportedExhaustion_has_matching_integral",
+      "kind": "theorem",
+      "scope": "D",
+      "module_status": "kernelgeprueft",
+      "sha256": "12370796c6a61a9cf2f77bda9dc757ef57306f0ca582781d73eabf7a1f298b20",
+      "registered_names": [
+        "LocalStar.Rootless.omegaFiniteSupportedExhaustion_has_matching_integral"
+      ],
+      "registered_types": [
+        "∀ (a : LocalStar.Rootless.OmegaNode TreeN.zero) (F : List (LocalStar.Rootless.OmegaOrientedEdge TreeN.zero)),   ListOps.NodupL F →     ∀ (f : LocalStar.Rootless.OmegaOrientedEdge TreeN.zero → TreeR QStar),       (∀ (e : LocalStar.Rootless.OmegaOrientedEdge TreeN.zero), ¬ListOps.InL e F → f e = 𝟘) →         ∃ C,           LocalStar.Rootless.omegaNestedRealIntegratedLimit a (LocalStar.Rootless.omegaExhaustionEdgeData f) C =             LocalStar.Rootless.omegaFiniteRealEdgeIntegral a F f"
+      ],
+      "matched_terms": [
+        "exchange|rearrang|weight.*match|matching|bandwidth|increment.*decreas|residual.*rank|det_pc_vol"
+      ]
+    },
+    {
+      "module": "Rootless_Global.G567HaarSkewOperatorBracket",
+      "source": "Interfaces/LocalGlobalBridge/Rootless_Global/G567HaarSkewOperatorBracket.lean",
+      "line": 69,
+      "name": "omegaHaarScalar_jacobi_rearrange",
+      "kind": "theorem",
+      "scope": "D",
+      "module_status": "kernelgeprueft",
+      "sha256": "74f308f717a93fa28b4201db29c0fe8e96b4317c637b76d277cfb0ee716c645e",
+      "registered_names": [
+        "LocalStar.Rootless.omegaHaarScalar_jacobi_rearrange"
+      ],
+      "registered_types": [
+        "∀ (x y z w : TreeR QStar), x + -y + -(z + -w) = x + -z + (w + -y)"
+      ],
+      "matched_terms": [
+        "exchange|rearrang|weight.*match|matching|bandwidth|increment.*decreas|residual.*rank|det_pc_vol"
+      ]
+    },
+    {
+      "module": "TreeAnalysis.CauchyData",
+      "source": "Foundation/Completions/TreeAnalysis/CauchyData.lean",
+      "line": 186,
+      "name": "rearrange4",
+      "kind": "theorem",
+      "scope": "D",
+      "module_status": "kernelgeprueft",
+      "sha256": "8cac3820e39e22b6f5e453b17bff2345d0efaca0907384cf2b31139eaf01f623",
+      "registered_names": [
+        "TOField.rearrange4"
+      ],
+      "registered_types": [
+        "∀ {α : Type} [inst : CSR α] (a b c : α), a + b + c + (b + a) = a + a + (b + b + c)"
+      ],
+      "matched_terms": [
+        "exchange|rearrang|weight.*match|matching|bandwidth|increment.*decreas|residual.*rank|det_pc_vol"
+      ]
+    },
+    {
+      "module": "Phase3_0012.ResidualRank",
+      "source": "PHASE_III/Phase3_0012/ResidualRank.lean",
+      "line": 43,
+      "name": "p3lResidualCutExpr",
+      "kind": "def",
+      "scope": "D",
+      "module_status": "HOST_KERNEL_CHECKED_PRODUCTIVE",
+      "sha256": "93a050b9f757d9ba4eeb321208a3c71234b43d1f0185e91a6c5f82ff99f5e275",
+      "registered_names": [],
+      "registered_types": [],
+      "matched_terms": [
+        "exchange|rearrang|weight.*match|matching|bandwidth|increment.*decreas|residual.*rank|det_pc_vol"
+      ]
+    },
+    {
+      "module": "Phase3_0012.ResidualRank",
+      "source": "PHASE_III/Phase3_0012/ResidualRank.lean",
+      "line": 46,
+      "name": "p3l_eval_residual_cut",
+      "kind": "theorem",
+      "scope": "D",
+      "module_status": "HOST_KERNEL_CHECKED_PRODUCTIVE",
+      "sha256": "93a050b9f757d9ba4eeb321208a3c71234b43d1f0185e91a6c5f82ff99f5e275",
+      "registered_names": [
+        "LocalStar.Rootless.p3l_eval_residual_cut"
+      ],
+      "registered_types": [
+        "∀ (o : LocalStar.Rootless.OmegaNode TreeN.zero) (b : TreeN) (x : Child (LocalStar.Rootless.r248Arity b))   (ρ : LocalStar.Rootless.R248Word b) (n : TreeN) (X : LocalStar.Rootless.R174Vector o),   LocalStar.Rootless.r181ResponseEval o (LocalStar.Rootless.p3lResidualCutExpr o b x ρ n) X =     LocalStar.Rootless.omegaHaarCompletion_difference o X (LocalStar.Rootless.p3dProjector o b (x :: ρ) n X)"
+      ],
+      "matched_terms": [
+        "exchange|rearrang|weight.*match|matching|bandwidth|increment.*decreas|residual.*rank|det_pc_vol"
+      ]
+    },
+    {
+      "module": "Phase3_0012.ResidualRank",
+      "source": "PHASE_III/Phase3_0012/ResidualRank.lean",
+      "line": 52,
+      "name": "p3l_residual_cut_selfAdjoint",
+      "kind": "theorem",
+      "scope": "D",
+      "module_status": "HOST_KERNEL_CHECKED_PRODUCTIVE",
+      "sha256": "93a050b9f757d9ba4eeb321208a3c71234b43d1f0185e91a6c5f82ff99f5e275",
+      "registered_names": [
+        "LocalStar.Rootless.p3l_residual_cut_selfAdjoint"
+      ],
+      "registered_types": [
+        "∀ (o : LocalStar.Rootless.OmegaNode TreeN.zero) (b : TreeN) (x : Child (LocalStar.Rootless.r248Arity b))   (ρ : LocalStar.Rootless.R248Word b) (n : TreeN),   LocalStar.Rootless.R165SelfAdjoint o     (LocalStar.Rootless.r181ResponseEval o (LocalStar.Rootless.p3lResidualCutExpr o b x ρ n))"
+      ],
+      "matched_terms": [
+        "exchange|rearrang|weight.*match|matching|bandwidth|increment.*decreas|residual.*rank|det_pc_vol"
+      ]
+    },
+    {
+      "module": "Phase3_0012.ResidualRank",
+      "source": "PHASE_III/Phase3_0012/ResidualRank.lean",
+      "line": 58,
+      "name": "p3lResidualRankExpr",
+      "kind": "def",
+      "scope": "D",
+      "module_status": "HOST_KERNEL_CHECKED_PRODUCTIVE",
+      "sha256": "93a050b9f757d9ba4eeb321208a3c71234b43d1f0185e91a6c5f82ff99f5e275",
+      "registered_names": [],
+      "registered_types": [],
+      "matched_terms": [
+        "exchange|rearrang|weight.*match|matching|bandwidth|increment.*decreas|residual.*rank|det_pc_vol"
+      ]
+    },
+    {
+      "module": "Phase3_0012.ResidualRank",
+      "source": "PHASE_III/Phase3_0012/ResidualRank.lean",
+      "line": 61,
+      "name": "p3l_eval_residual_rank",
+      "kind": "theorem",
+      "scope": "D",
+      "module_status": "HOST_KERNEL_CHECKED_PRODUCTIVE",
+      "sha256": "93a050b9f757d9ba4eeb321208a3c71234b43d1f0185e91a6c5f82ff99f5e275",
+      "registered_names": [
+        "LocalStar.Rootless.p3l_eval_residual_rank"
+      ],
+      "registered_types": [
+        "∀ (o : LocalStar.Rootless.OmegaNode TreeN.zero) (b : TreeN) (x : Child (LocalStar.Rootless.r248Arity b))   (ρ : LocalStar.Rootless.R248Word b) (n : TreeN) (X : LocalStar.Rootless.R174Vector o),   LocalStar.Rootless.r181ResponseEval o (LocalStar.Rootless.p3lResidualRankExpr o b x ρ n) X =     LocalStar.Rootless.r184Outer o       (LocalStar.Rootless.omegaHaarCompletion_difference o (LocalStar.Rootless.r249Eta o b (x :: ρ))         (LocalStar.Rootless.p3dStage o b (x :: ρ) n))       (LocalStar.Rootless.omegaHaarCompletion_difference o (LocalStar.Rootless.r249Eta o b (x :: ρ))         (LocalStar.Rootless.p3dStage o b (x :: ρ) n))       X"
+      ],
+      "matched_terms": [
+        "exchange|rearrang|weight.*match|matching|bandwidth|increment.*decreas|residual.*rank|det_pc_vol"
+      ]
+    },
+    {
+      "module": "Phase3_0012.ResidualRank",
+      "source": "PHASE_III/Phase3_0012/ResidualRank.lean",
+      "line": 70,
+      "name": "p3l_residual_tail_orthogonal",
+      "kind": "theorem",
+      "scope": "D",
+      "module_status": "HOST_KERNEL_CHECKED_PRODUCTIVE",
+      "sha256": "93a050b9f757d9ba4eeb321208a3c71234b43d1f0185e91a6c5f82ff99f5e275",
+      "registered_names": [
+        "LocalStar.Rootless.p3l_residual_tail_orthogonal"
+      ],
+      "registered_types": [
+        "∀ (o : LocalStar.Rootless.OmegaNode TreeN.zero) (b : TreeN) (x : Child (LocalStar.Rootless.r248Arity b))   (ρ : LocalStar.Rootless.R248Word b) (n : TreeN),   LocalStar.Rootless.omegaHaarCompletion_pair o       (LocalStar.Rootless.omegaHaarCompletion_difference o (LocalStar.Rootless.r249Eta o b (x :: ρ))         (LocalStar.Rootless.p3cArityLimit o b (x :: ρ)))       (LocalStar.Rootless.omegaHaarCompletion_difference o (LocalStar.Rootless.p3cArityLimit o b (x :: ρ))         (LocalStar.Rootless.p3dStage o b (x :: ρ) n)) =     𝟘"
+      ],
+      "matched_terms": [
+        "exchange|rearrang|weight.*match|matching|bandwidth|increment.*decreas|residual.*rank|det_pc_vol"
+      ]
+    },
+    {
+      "module": "Phase3_0012.ResidualRank",
+      "source": "PHASE_III/Phase3_0012/ResidualRank.lean",
+      "line": 73,
+      "name": "p3l_residual_distance",
+      "kind": "theorem",
+      "scope": "D",
+      "module_status": "HOST_KERNEL_CHECKED_PRODUCTIVE",
+      "sha256": "93a050b9f757d9ba4eeb321208a3c71234b43d1f0185e91a6c5f82ff99f5e275",
+      "registered_names": [
+        "LocalStar.Rootless.p3l_residual_distance"
+      ],
+      "registered_types": [
+        "∀ (o : LocalStar.Rootless.OmegaNode TreeN.zero) (b : TreeN) (x : Child (LocalStar.Rootless.r248Arity b))   (ρ : LocalStar.Rootless.R248Word b) (n : TreeN),   LocalStar.Rootless.r73HaarSqDist o       (LocalStar.Rootless.omegaHaarCompletion_difference o (LocalStar.Rootless.r249Eta o b (x :: ρ))         (LocalStar.Rootless.p3cArityLimit o b (x :: ρ)))       (LocalStar.Rootless.omegaHaarCompletion_difference o (LocalStar.Rootless.r249Eta o b (x :: ρ))         (LocalStar.Rootless.p3dStage o b (x :: ρ) n)) =     TreeR.ofQ (LocalStar.Rootless.p3cTailQ b (Word.depth (x :: ρ)) (b + n))"
+      ],
+      "matched_terms": [
+        "exchange|rearrang|weight.*match|matching|bandwidth|increment.*decreas|residual.*rank|det_pc_vol"
+      ]
+    },
+    {
+      "module": "Phase3_0013.AdjacentPairing",
+      "source": "PHASE_III/Phase3_0013/AdjacentPairing.lean",
+      "line": 8,
+      "name": "p3mAdjacentMatching",
+      "kind": "def",
+      "scope": "D",
+      "module_status": "ISOLATED_KERNEL_CHECKED_INTEGRATION_PENDING",
+      "sha256": "106c42437f33c26953d93f23325113889f7f45f240ca461dd343dc27a597d9a7",
+      "registered_names": [],
+      "registered_types": [],
+      "matched_terms": [
+        "exchange|rearrang|weight.*match|matching|bandwidth|increment.*decreas|residual.*rank|det_pc_vol"
+      ]
+    },
+    {
+      "module": "Phase3_0013.AdjacentPairing",
+      "source": "PHASE_III/Phase3_0013/AdjacentPairing.lean",
+      "line": 11,
+      "name": "p3m_adjacent_matching_even",
+      "kind": "theorem",
+      "scope": "D",
+      "module_status": "ISOLATED_KERNEL_CHECKED_INTEGRATION_PENDING",
+      "sha256": "106c42437f33c26953d93f23325113889f7f45f240ca461dd343dc27a597d9a7",
+      "registered_names": [],
+      "registered_types": [],
+      "matched_terms": [
+        "exchange|rearrang|weight.*match|matching|bandwidth|increment.*decreas|residual.*rank|det_pc_vol"
+      ]
+    },
+    {
+      "module": "Phase3_0013.AdjacentPairing",
+      "source": "PHASE_III/Phase3_0013/AdjacentPairing.lean",
+      "line": 33,
+      "name": "p3m_adjacent_matching_odd",
+      "kind": "theorem",
+      "scope": "D",
+      "module_status": "ISOLATED_KERNEL_CHECKED_INTEGRATION_PENDING",
+      "sha256": "106c42437f33c26953d93f23325113889f7f45f240ca461dd343dc27a597d9a7",
+      "registered_names": [],
+      "registered_types": [],
+      "matched_terms": [
+        "exchange|rearrang|weight.*match|matching|bandwidth|increment.*decreas|residual.*rank|det_pc_vol"
+      ]
+    },
+    {
+      "module": "Phase3_0013.AdjacentPairing",
+      "source": "PHASE_III/Phase3_0013/AdjacentPairing.lean",
+      "line": 37,
+      "name": "p3m_adjacent_matching_unique",
+      "kind": "theorem",
+      "scope": "D",
+      "module_status": "ISOLATED_KERNEL_CHECKED_INTEGRATION_PENDING",
+      "sha256": "106c42437f33c26953d93f23325113889f7f45f240ca461dd343dc27a597d9a7",
+      "registered_names": [],
+      "registered_types": [],
+      "matched_terms": [
+        "exchange|rearrang|weight.*match|matching|bandwidth|increment.*decreas|residual.*rank|det_pc_vol"
+      ]
+    }
+  ],
+  "limitations": "No match is not proof of absence. Scope/status is copied from registry, not independently established. Read actual definitions and graph separately. Includes only registered modules."
+}

@@ -1,0 +1,8 @@
+Phase 3.0191 host controls (against the patched run's delta oleans plus integration build, Lean 4.35.0).
+Rejection of a mutant is not a refutation of its statement.
+W1_budget_nonstrict  race budget with s <= l+r (equality case admits double trigger)  -> REJECTED (application type mismatch)
+W2_cross_sign        cell-mixing cross amplitude claimed +2ab                         -> REJECTED (unsolved goals)
+W3_line_same_point   affine line darkness from one zero (a = b)                       -> REJECTED (application type mismatch)
+W4_unnormalized      reflection pairing preserved without a^2+b^2 = 1                 -> REJECTED (application type mismatch)
+C1_em                Classical.em probe -> ACCEPTED, profile shows Classical.choice (detector live)
+P_unchanged          p1 no_double_before_total, p2 cell_reflect_cross, p3 cell_reflect_pair -> ACCEPTED [propext, Quot.sound]

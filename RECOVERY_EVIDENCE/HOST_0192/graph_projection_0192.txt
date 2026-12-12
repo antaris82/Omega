@@ -1,0 +1,4 @@
+Projected actual kernel graph (N by name; T, V by (src,dst)); base + overlay + 15 pending host deltas (incl. HOST_0191).
+  pending (36870, 408323, 880198, 15)
+  projected (36897, 408739, 881078, 15)
+this run integration/graph_delta (Phase3_0191, 4 modules): N 27 / T 416 / V 880; all new.

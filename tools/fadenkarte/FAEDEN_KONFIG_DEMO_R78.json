@@ -1,0 +1,29 @@
+{
+ "hinweis": "VORLAGE/DEMO: Hauptfäden sind Platzhalter. Zielsätze redaktionell festlegen (siehe README).",
+ "ausgeschlossene_schichten": [
+  "Verification",
+  "Pending"
+ ],
+ "basisschichten": [
+  "Foundation"
+ ],
+ "kantenschwelle": 50,
+ "hauptfaeden": [
+  {
+   "id": "H-DEMO-1",
+   "name": "Globale Energievervollständigung (Demo)",
+   "ziel_faeden": [
+    "T27",
+    "T30"
+   ]
+  },
+  {
+   "id": "H-DEMO-2",
+   "name": "Lokale Lie-/Clifford-Strukturen (Demo)",
+   "ziel_faeden": [
+    "T16"
+   ]
+  }
+ ],
+ "binderexport": "binders.tsv"
+}

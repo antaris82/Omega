@@ -1,0 +1,4 @@
+'LocalStar.Rootless.ff_phase_cut_distance_budget' depends on axioms: [propext, Quot.sound]
+'LocalStar.Rootless.ff_phase_residual_difference' depends on axioms: [propext, Quot.sound]
+'LocalStar.Rootless.ff_phase_cut_preservation_no_residual_contrast' depends on axioms: [propext, Quot.sound]
+'LocalStar.Rootless.ff_phase_first_coordinate_not_autonomous' depends on axioms: [propext, Quot.sound]

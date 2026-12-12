@@ -1,0 +1,37 @@
+import ConsolidatedR67.HaarCompletenessSandwich
+
+#print axioms LocalStar.Rootless.r67C_X0
+#print axioms LocalStar.Rootless.r67C_X1
+#print axioms LocalStar.Rootless.r67C_X2
+#print axioms LocalStar.Rootless.r67C_X3
+#print axioms LocalStar.Rootless.r67C_X4
+#print axioms LocalStar.Rootless.r67C_c1
+#print axioms LocalStar.Rootless.r67C_c2
+#print axioms LocalStar.Rootless.r67C_c3
+#print axioms LocalStar.Rootless.r67C_c4
+#print axioms LocalStar.Rootless.r67C_c5
+#print axioms LocalStar.Rootless.r67C_c6
+#print axioms LocalStar.Rootless.r67C_c7
+#print axioms LocalStar.Rootless.r67C_id1
+#print axioms LocalStar.Rootless.r67C_id2
+#print axioms LocalStar.Rootless.r67C_id3
+#print axioms LocalStar.Rootless.r67C_id4
+#print axioms LocalStar.Rootless.r67C_id5
+#print axioms LocalStar.Rootless.r67C_id6
+#print axioms LocalStar.Rootless.r67C_id7
+#print axioms LocalStar.Rootless.r67C_sq_le_of_abs_le
+#print axioms LocalStar.Rootless.r67C_le_of_sq_le
+#print axioms LocalStar.Rootless.r67C_abs_le_of_sq_le
+#print axioms LocalStar.Rootless.r67C_nodup_single
+#print axioms LocalStar.Rootless.r67C_edge
+#print axioms LocalStar.Rootless.r67C_g
+#print axioms LocalStar.Rootless.r67C_g_energy_le
+#print axioms LocalStar.Rootless.r67C_g_squareBound
+#print axioms LocalStar.Rootless.r67C_U0
+#print axioms LocalStar.Rootless.r67C_U0_drop
+#print axioms LocalStar.Rootless.r67C_U0_energy_le
+#print axioms LocalStar.Rootless.r67C_U0_haarRep
+#print axioms LocalStar.Rootless.r67C_HaarClassComplete
+#print axioms LocalStar.Rootless.r67C_haarClassComplete_of_choice
+#print axioms LocalStar.Rootless.r67C_unrestrictedCompleteness_of_haarClassComplete
+#print axioms LocalStar.Rootless.r67C_haarClassComplete_sandwich

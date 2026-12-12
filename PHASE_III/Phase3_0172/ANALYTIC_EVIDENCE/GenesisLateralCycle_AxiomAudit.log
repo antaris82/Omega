@@ -1,0 +1,25 @@
+Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)
+Archive: CNNA 3.0171 (detached build)
+Archive SHA-256: 00695e1de0fc4d7c3bf63457b09052523cb1e38abf2b6753ac00bef18c5b9311
+Source SHA-256: 96802ddda26f7c69f47c55f3c8c6f8163e68b231266db6eb0e86a89b2ac5ce82
+'LocalStar.Rootless.ff_cycle_external' depends on axioms: [propext, Quot.sound]
+'LocalStar.Rootless.ff_cycle_outside' depends on axioms: [propext, Quot.sound]
+'LocalStar.Rootless.ff_cycle_top' depends on axioms: [propext, Quot.sound]
+'LocalStar.Rootless.ff_cycle_advance' depends on axioms: [propext, Quot.sound]
+'LocalStar.Rootless.ff_cycle_pair_preserved' depends on axioms: [propext, Quot.sound]
+'LocalStar.Rootless.ff_lateral_gram' depends on axioms: [propext, Quot.sound]
+'LocalStar.Rootless.ff_lateral_parent_fixed' depends on axioms: [propext, Quot.sound]
+'LocalStar.Rootless.ff_lateral_initial_dark' depends on axioms: [propext, Quot.sound]
+'LocalStar.Rootless.ff_lateral_written_fixed' depends on axioms: [propext, Quot.sound]
+'LocalStar.Rootless.ff_lateral_cross_pair' depends on axioms: [propext, Quot.sound]
+'LocalStar.Rootless.ff_lateral_cross_read' depends on axioms: [propext, Quot.sound]
+'LocalStar.Rootless.ff_lateral_dual_left' depends on axioms: [propext, Quot.sound]
+'LocalStar.Rootless.ff_lateral_dual_right' depends on axioms: [propext, Quot.sound]
+'LocalStar.Rootless.ff_lateral_two_label_read' depends on axioms: [propext, Quot.sound]
+'LocalStar.Rootless.ff_lateral_both_return' depends on axioms: [propext, Quot.sound]
+'LocalStar.Rootless.ff_lateral_swap_generated' depends on axioms: [propext, Quot.sound]
+'LocalStar.Rootless.ff_lateral_cycle_generated' depends on axioms: [propext, Quot.sound]
+'LocalStar.Rootless.ff_lateral_dual_generated' depends on axioms: [propext, Quot.sound]
+'LocalStar.Rootless.ff_lateral_dual_pair_preserved' depends on axioms: [propext, Quot.sound]
+'LocalStar.Rootless.ff_lateral_branch_inside' depends on axioms: [propext, Quot.sound]
+'LocalStar.Rootless.ff_lateral_nonzero_spine_base' does not depend on any axioms

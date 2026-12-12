@@ -1,0 +1,150 @@
+import Std
+namespace GenesisDRPStationary
+set_option autoImplicit false
+
+def c : Rat := -3/4
+def q : Rat := 7/16
+
+def next (a h : Rat) : Rat := a + c*h
+def emit (a h : Rat) : Rat := c*a - q*h
+
+theorem balance (a h : Rat) : (emit a h)^2 + q*(next a h)^2 = a^2 + q*h^2 := by
+    unfold emit next c q
+    grind
+
+theorem dc_fixed : next 1 (4/7) = 4/7 ∧ emit 1 (4/7) = -1 := by
+    unfold next emit c q
+    grind
+
+def evolve (d : Rat) : Nat → Rat
+    | 0 => d
+    | n+1 => next 1 (evolve d n)
+
+theorem evolve_closed (d : Rat) (n : Nat) :
+    evolve d n = 4/7 + (d-4/7)*c^n := by
+    induction n with
+    | zero => unfold evolve; rw [Rat.pow_zero]; grind
+    | succ n ih =>
+        rw [evolve, ih, Rat.pow_succ]
+        unfold next c
+        grind
+
+def contrast (n : Nat) : Rat := (emit 1 (evolve 1 n))^2 - (emit 1 (evolve (-1) n))^2
+
+theorem contrast_exact (n : Nat) :
+    contrast n = (7/4)*c^n - (7/16)*(c^n)^2 := by
+    unfold contrast
+    rw [evolve_closed, evolve_closed]
+    unfold emit
+    generalize c^n = x
+    unfold c q
+    grind
+
+def runningContrast : Nat → Rat
+    | 0 => 0
+    | n+1 => runningContrast n + contrast n
+
+theorem running_contrast_exact (n : Nat) : runningContrast n = (c^n)^2 - c^n := by
+    induction n with
+    | zero => rw [runningContrast, Rat.pow_zero]; grind
+    | succ n ih =>
+        rw [runningContrast, ih, contrast_exact, Rat.pow_succ c n]
+        suffices ∀ x : Rat, x^2 - x + ((7/4)*x - (7/16)*x^2) = (x*c)^2 - x*c from this (c^n)
+        intro x
+        unfold c
+        grind
+
+theorem phase_initial_test :
+    (emit 1 (evolve 1 0))^2 = (19/16)^2 ∧
+    (emit 1 (evolve (-1) 0))^2 = (5/16)^2 := by
+    unfold emit evolve c q
+    grind
+
+def terminal (h : Rat) : List Rat → Rat
+    | [] => h
+    | a :: xs => terminal (next a h) xs
+
+def emittedEnergy (h : Rat) : List Rat → Rat
+    | [] => 0
+    | a :: xs => (emit a h)^2 + emittedEnergy (next a h) xs
+
+def suppliedEnergy : List Rat → Rat
+    | [] => 0
+    | a :: xs => a^2 + suppliedEnergy xs
+
+theorem finite_flux_balance (h : Rat) (xs : List Rat) :
+    emittedEnergy h xs + q*(terminal h xs)^2 = suppliedEnergy xs + q*h^2 := by
+    induction xs generalizing h with
+    | nil => unfold emittedEnergy terminal suppliedEnergy; grind
+    | cons a xs ih =>
+        rw [emittedEnergy,terminal,suppliedEnergy]
+        have h₁ := ih (next a h)
+        have h₂ := balance a h
+        grind
+
+theorem opposite_phase_flux_difference (h : Rat) (xs : List Rat) :
+    emittedEnergy h xs - emittedEnergy (-h) xs =
+        q * ((terminal (-h) xs)^2 - (terminal h xs)^2) := by
+    have h₁ := finite_flux_balance h xs
+    have h₂ := finite_flux_balance (-h) xs
+    grind
+
+theorem arbitrary_common_train_memory (h k : Rat) (xs : List Rat) :
+    terminal h xs - terminal k xs = c^xs.length * (h-k) := by
+    induction xs generalizing h k with
+    | nil => rw [terminal,terminal,List.length_nil,Rat.pow_zero]; grind
+    | cons a xs ih =>
+        rw [terminal,terminal,ih,List.length_cons,Rat.pow_succ]
+        suffices ∀ x : Rat, x * (next a h - next a k) = (x*c)*(h-k) from this _
+        intro x
+        unfold next
+        grind
+
+private theorem c_power_unit (n : Nat) : -1 ≤ c^n ∧ c^n ≤ 1 := by
+    induction n with
+    | zero => rw [Rat.pow_zero]; grind
+    | succ n ih =>
+        rw [Rat.pow_succ c n]
+        have hc : 0 ≤ -c := by unfold c; grind
+        have h₁ := Rat.mul_le_mul_of_nonneg_right ih.1 hc
+        have h₂ := Rat.mul_le_mul_of_nonneg_right ih.2 hc
+        have h₃ : c ≥ -1 := by unfold c; grind
+        grind
+
+theorem running_contrast_bounded (n : Nat) :
+    -2 ≤ runningContrast n ∧ runningContrast n ≤ 2 := by
+    rw [running_contrast_exact]
+    generalize hg : c^n = x
+    have hu := c_power_unit n
+    rw [hg] at hu
+    have h₀ : 0 ≤ x*x := by
+        by_cases h : 0 ≤ x
+        · exact Rat.mul_nonneg h h
+        · have hh : 0 ≤ -x := by grind
+          have hp := Rat.mul_nonneg hh hh
+          have he : (-x)*(-x) = x*x := by grind
+          rwa [he] at hp
+    have h₁ : x*x ≤ 1 := by
+        by_cases h : 0 ≤ x
+        · have h₂ := Rat.mul_le_mul_of_nonneg_right hu.2 h
+          grind
+        · have hh : 0 ≤ -x := by grind
+          have h₂ : -x ≤ 1 := by grind
+          have h₃ := Rat.mul_le_mul_of_nonneg_right h₂ hh
+          grind
+    have h₂ : x^2 = x*x := by grind
+    rw [h₂]
+    grind
+
+#print axioms balance
+#print axioms dc_fixed
+#print axioms evolve_closed
+#print axioms contrast_exact
+#print axioms running_contrast_exact
+#print axioms phase_initial_test
+#print axioms finite_flux_balance
+#print axioms opposite_phase_flux_difference
+#print axioms arbitrary_common_train_memory
+#print axioms running_contrast_bounded
+
+end GenesisDRPStationary

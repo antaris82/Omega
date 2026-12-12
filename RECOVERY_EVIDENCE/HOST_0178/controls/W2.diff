@@ -1,0 +1,4 @@
+46c46
+<     U p a d x = D p x (S p omegaRealTwo (p3netDelta p a d x)) := by
+---
+>     U p a d x = D p x (p3netDelta p a d x) := by

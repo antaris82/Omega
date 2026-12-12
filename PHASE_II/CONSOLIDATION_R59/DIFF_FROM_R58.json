@@ -1,0 +1,124 @@
+{
+  "schema": "cnna.r59.diff-to-green-r58.v1",
+  "baseline_archive_sha256": "65a6a9685de68c7a230f9b203cb2579668514b07eb21b0ff476cd2f9bf4545d4",
+  "unchanged_lean_source_count": 1582,
+  "changed_math_sources": [],
+  "added_math_sources": [],
+  "removed_math_sources": [],
+  "changed_files": [
+    {
+      "path": "CLEAN_MANIFEST.tsv",
+      "old_sha256": "3f994cf73b17a6d3e4f7b07ba5eae411563018a99bdb0992cd3b5cab4383c452",
+      "new_sha256": "cf8f14dabe0001e264d7a2dcd795b620da8036fe42b47735061f8f40aa463332"
+    },
+    {
+      "path": "PHASE_II/CONSOLIDATION_R50/check_consolidation.py",
+      "old_sha256": "bab2b835b12536a4920391d0d4e9ff0f38a23fd73252392bb0b92fbb09d70deb",
+      "new_sha256": "a67310f9ebd289bca69d2aa0242fcc148375f2efa145ab2d94c464da82b2ca19"
+    },
+    {
+      "path": "PHASE_II/CONSOLIDATION_R58/FINDINGS.json",
+      "old_sha256": "a8c6835f8d1cae80d6fe92f6a939843391454d933c58a379f00466efdac2313b",
+      "new_sha256": "fbd0b2b7f7201236fb5348e6e63f4714126a76bc0fe5807dacfd432feb3bb886"
+    },
+    {
+      "path": "PHASE_II/CONSOLIDATION_R58/HOST_HANDOFF.md",
+      "old_sha256": "67cb2b4af1ac7cd90c465bbef16d0d511cdb834f4333f9a461808299d84c115a",
+      "new_sha256": "63e7b737cb74791a2c2406376d11ef594d473e8a5beb1d4fe92300bacc79bfd3"
+    },
+    {
+      "path": "PHASE_II/CONSOLIDATION_R58/INTEGRATION_INDEX.json",
+      "old_sha256": "a0c4abc4ff8a8170374d854237bc32b489244adf3d7b6d113a28ea696cf17ef1",
+      "new_sha256": "b0dda0619b5ccc229e10c769d820bf3c0f8a278c8371526c806d32ef37327eea"
+    },
+    {
+      "path": "PHASE_II/CONSOLIDATION_R58/OPEN_PROOF_OBLIGATIONS.tsv",
+      "old_sha256": "522d60ec09df16bb385fadd5f1a3690ee4bf1c990e70fa93fbf2bf55c0f8e602",
+      "new_sha256": "98655aa34ce0b86cea8892fde316ce9496cb52a85e8b362afe3406ce92e6e9fb"
+    },
+    {
+      "path": "PHASE_II/CONSOLIDATION_R58/README.md",
+      "old_sha256": "28d17963df5a5e5cc5b6aefadab0507852a6460fbd49ac70ee6a4b62fa6e5a93",
+      "new_sha256": "6451f14ef47995361d5acaa0a4fa3dceab182a08971a89bb2a07de667629aa0d"
+    },
+    {
+      "path": "PHASE_II/CONSOLIDATION_R58/STATUS.json",
+      "old_sha256": "00bacac7eada88b0cf48a68df05823982004d2065862730731ecd76376c6a9aa",
+      "new_sha256": "d22fb5fa64b84caedc66b8256f9d0256938e4bae5f4a681c434b2576f701e9dd"
+    },
+    {
+      "path": "PHASE_II/CONSOLIDATION_R58/check_integration.py",
+      "old_sha256": "6f342a653d1b9d991bbf6a11ee9ee8b886c6f4f4fa485f30fdb1c53118610c94",
+      "new_sha256": "9976079e365640b8e507e03e46e0015b3e0d7ea7b1677f0027307fc86f1a40a9"
+    },
+    {
+      "path": "PHASE_II/KNOWLEDGE_BASE_REV43/GENERATED/KNOWLEDGE_PROJECTION.json",
+      "old_sha256": "e7169a92664ed13a51764e58aed084cf09bf7b430de2afc4af42b1aeeafe42ea",
+      "new_sha256": "3bb13c7cd7748a65c259fc5d110afcf8245e254cbf3af5513ea1c8477524e6b2"
+    },
+    {
+      "path": "PHASE_II/KNOWLEDGE_BASE_REV43/GENERATED/VALIDATION_REPORT.json",
+      "old_sha256": "9d2122ca330c205c63963403f28663f9c58948d1f0c933a9390bd2f9663e92c4",
+      "new_sha256": "e0dd13b021264def37d064421333bc146775ba78138ee8b087e72d92b2000fb6"
+    },
+    {
+      "path": "PHASE_II/KNOWLEDGE_BASE_REV43/knowledge.py",
+      "old_sha256": "4b4ca61ed3636dff796e46f9ae169724fab0009818b05dd5706171f640082342",
+      "new_sha256": "0646963a15d1472d349cf23596a3f6f31182fd0c429159fb3d489aa2f0c2ace5"
+    },
+    {
+      "path": "PHASE_II/RESEARCH_R57/check_prehost.py",
+      "old_sha256": "1e7b24eb609e0abf79311f36c89eb7f071a0e63fc47d0fc1c4add886805e30a6",
+      "new_sha256": "24a2141ad61a1b490271b13ed8c0e85ef17b5bf169de02b991882b702e9a3fa0"
+    },
+    {
+      "path": "RESEARCH_REGISTRY.json",
+      "old_sha256": "5c7a3674bcb8fb89b0845c1bb4531494c4b8dad592dca1bd1beb8ef73486618b",
+      "new_sha256": "682d4d5798387b3f78ec33764f06178fdf483e6579ea45db8e97effa378040ab"
+    }
+  ],
+  "added_files": [
+    {
+      "path": "PHASE_II/CONSOLIDATION_R59/EVIDENCE/faden_rev41_failclosed.log",
+      "sha256": "9a8358f81f99cc574d203d51e036f5b1a4b3e685c6ba1f8a5aff3a135cb05dfc"
+    },
+    {
+      "path": "PHASE_II/CONSOLIDATION_R59/EVIDENCE/faden_synthetic.log",
+      "sha256": "463113ad70764816ec4cae893608ba07fb11d8447e4f7e26122f912b883e89bd"
+    },
+    {
+      "path": "PHASE_II/CONSOLIDATION_R59/EVIDENCE/fadenkarte_attempt_failclosed.log",
+      "sha256": "0791d79e6c3ea6a684bf71d78af16b3b7b268526a37613a64ccd7c6427313bad"
+    },
+    {
+      "path": "PHASE_II/CONSOLIDATION_R59/EVIDENCE/knowledge_regressions.log",
+      "sha256": "d6f8eda248441bb893683a14b23085a53aa77a89f27ef6d59c3b394bcdfd08d6"
+    },
+    {
+      "path": "PHASE_II/CONSOLIDATION_R59/EVIDENCE/missing_kernel_status.txt",
+      "sha256": "3ba24098784a77048f592b11f38d626dba46c99e57f3cd1f66440790d48f641b"
+    },
+    {
+      "path": "PHASE_II/CONSOLIDATION_R59/README.md",
+      "sha256": "be2b4a6c4b59a10be34a7e7d6c1a19fa62638bc270957549cfb5341409f3c24f"
+    },
+    {
+      "path": "PHASE_II/CONSOLIDATION_R59/SOURCE_SCOPE_FINDINGS.json",
+      "sha256": "8e271342d926f753a06baf8de44a82235699b4094fc6f7f22025cb528e85d93b"
+    },
+    {
+      "path": "PHASE_II/CONSOLIDATION_R59/STATUS.json",
+      "sha256": "83d13926751d071af3f67009c3acb0b7b621ff755ff156d396bfd19a9d5a2632"
+    },
+    {
+      "path": "PHASE_II/CONSOLIDATION_R59/check_sources.py",
+      "sha256": "0a6fbd2bc87483fbb3a71ce8a945f62e280133d8b385148268be793c40f407dc"
+    },
+    {
+      "path": "PHASE_II/CONSOLIDATION_R59/host_export_r59.sh",
+      "sha256": "008ff6d88b38f898242ab1e9a464df26493972aa65b103232d7d4df8a425fa77"
+    }
+  ],
+  "removed_files": [],
+  "note": "Excludes self and final CLEAN_MANIFEST.tsv regeneration to avoid self-reference; newly updated metadata and logs only. No Lean files changed."
+}

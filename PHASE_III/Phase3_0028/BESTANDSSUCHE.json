@@ -1,0 +1,3067 @@
+{
+  "kind": "LEXICAL_SOURCE_AND_REGISTERED_TYPE_SEARCH_NOT_KERNEL_CHECK",
+  "registry_sha256": "befbe4d71bfa60f91d87cfac680faf34a9bb1decdc74a4d9799b102ca8ef48f7",
+  "modules_scanned": 1751,
+  "terms": {
+    "sqdist_triangle|signed_distance|prefix.*converge|conjugated_pair_outside|plane_rotation_fixed|score_step|r175Embed|frame_[JI]_apply|rinv|uniqueBit|circle|rotation.*param": 164
+  },
+  "hits": [
+    {
+      "module": "LocalStar.GlobalResistance",
+      "source": "LocalStars/Comparisons/LocalStar/GlobalResistance.lean",
+      "line": 532,
+      "name": "prefix_not_converges",
+      "kind": "theorem",
+      "scope": "D",
+      "module_status": "kernelgeprueft",
+      "sha256": "44e5ca6e098e8f08aed8179f4a7a03256db4aad7dd50cbcb69252db10d179caf",
+      "registered_names": [
+        "LocalStar.FTree.prefix_not_converges"
+      ],
+      "registered_types": [
+        "∀ {b : TreeN} (r : Ray (Child b)) (L : Word (Child b)), ¬LocalStar.FTree.GConverges r.prefixAt L"
+      ],
+      "matched_terms": [
+        "sqdist_triangle|signed_distance|prefix.*converge|conjugated_pair_outside|plane_rotation_fixed|score_step|r175Embed|frame_[JI]_apply|rinv|uniqueBit|circle|rotation.*param"
+      ]
+    },
+    {
+      "module": "LocalStar.GreenSolve",
+      "source": "LocalStars/Green/LocalStar/GreenSolve.lean",
+      "line": 109,
+      "name": "rinv_symm",
+      "kind": "theorem",
+      "scope": "D",
+      "module_status": "kernelgeprueft",
+      "sha256": "790be092dbc5d8d422cc1593a10730e809afb21e8df777f1b57b0adf8395c4e5",
+      "registered_names": [
+        "LocalStar.Green.rinv_symm"
+      ],
+      "registered_types": [
+        "∀ {b : TreeN} {B : LocalStar.Ground.Terminals b} {M G : LocalStar.FTree.WOp b},   LocalStar.Green.SymmOn B M → LocalStar.Green.IsRightInv B M G → LocalStar.Green.SymmOn B G"
+      ],
+      "matched_terms": [
+        "sqdist_triangle|signed_distance|prefix.*converge|conjugated_pair_outside|plane_rotation_fixed|score_step|r175Embed|frame_[JI]_apply|rinv|uniqueBit|circle|rotation.*param"
+      ]
+    },
+    {
+      "module": "LocalStar.GreenSolve",
+      "source": "LocalStars/Green/LocalStar/GreenSolve.lean",
+      "line": 119,
+      "name": "rinv_left",
+      "kind": "theorem",
+      "scope": "D",
+      "module_status": "kernelgeprueft",
+      "sha256": "790be092dbc5d8d422cc1593a10730e809afb21e8df777f1b57b0adf8395c4e5",
+      "registered_names": [
+        "LocalStar.Green.rinv_left"
+      ],
+      "registered_types": [
+        "∀ {b : TreeN} {B : LocalStar.Ground.Terminals b} {M G : LocalStar.FTree.WOp b},   LocalStar.Green.SymmOn B M →     LocalStar.Green.IsRightInv B M G →       ∀ (x y : Word (Child b)),         ListOps.InL x B.list → ListOps.InL y B.list → (LocalStar.sumL B.list fun z => G x z * M z y) = LocalStar.pt y x"
+      ],
+      "matched_terms": [
+        "sqdist_triangle|signed_distance|prefix.*converge|conjugated_pair_outside|plane_rotation_fixed|score_step|r175Embed|frame_[JI]_apply|rinv|uniqueBit|circle|rotation.*param"
+      ]
+    },
+    {
+      "module": "LocalStar.GreenSolve",
+      "source": "LocalStars/Green/LocalStar/GreenSolve.lean",
+      "line": 128,
+      "name": "mv_rinv",
+      "kind": "theorem",
+      "scope": "D",
+      "module_status": "kernelgeprueft",
+      "sha256": "790be092dbc5d8d422cc1593a10730e809afb21e8df777f1b57b0adf8395c4e5",
+      "registered_names": [
+        "LocalStar.Green.mv_rinv"
+      ],
+      "registered_types": [
+        "∀ {b : TreeN} {B : LocalStar.Ground.Terminals b} {M G : LocalStar.FTree.WOp b},   LocalStar.Green.IsRightInv B M G →     ∀ (j : Word (Child b) → QStar) (x : Word (Child b)),       ListOps.InL x B.list → LocalStar.Green.mv B M (LocalStar.Green.mv B G j) x = j x"
+      ],
+      "matched_terms": [
+        "sqdist_triangle|signed_distance|prefix.*converge|conjugated_pair_outside|plane_rotation_fixed|score_step|r175Embed|frame_[JI]_apply|rinv|uniqueBit|circle|rotation.*param"
+      ]
+    },
+    {
+      "module": "LocalStar.GreenSolve",
+      "source": "LocalStars/Green/LocalStar/GreenSolve.lean",
+      "line": 141,
+      "name": "rinv_pos_def",
+      "kind": "theorem",
+      "scope": "D",
+      "module_status": "kernelgeprueft",
+      "sha256": "790be092dbc5d8d422cc1593a10730e809afb21e8df777f1b57b0adf8395c4e5",
+      "registered_names": [
+        "LocalStar.Green.rinv_pos_def"
+      ],
+      "registered_types": [
+        "∀ {b : TreeN} {B : LocalStar.Ground.Terminals b} {M G : LocalStar.FTree.WOp b},   LocalStar.Green.SymmOn B M →     LocalStar.Green.PosDefOn B M → LocalStar.Green.IsRightInv B M G → LocalStar.Green.PosDefOn B G"
+      ],
+      "matched_terms": [
+        "sqdist_triangle|signed_distance|prefix.*converge|conjugated_pair_outside|plane_rotation_fixed|score_step|r175Embed|frame_[JI]_apply|rinv|uniqueBit|circle|rotation.*param"
+      ]
+    },
+    {
+      "module": "LocalStar.GreenSolve",
+      "source": "LocalStars/Green/LocalStar/GreenSolve.lean",
+      "line": 170,
+      "name": "rinv_unique",
+      "kind": "theorem",
+      "scope": "D",
+      "module_status": "kernelgeprueft",
+      "sha256": "790be092dbc5d8d422cc1593a10730e809afb21e8df777f1b57b0adf8395c4e5",
+      "registered_names": [
+        "LocalStar.Green.rinv_unique"
+      ],
+      "registered_types": [
+        "∀ {b : TreeN} {B : LocalStar.Ground.Terminals b} {M G G' : LocalStar.FTree.WOp b},   LocalStar.Green.PosDefOn B M →     LocalStar.Green.IsRightInv B M G →       LocalStar.Green.IsRightInv B M G' →         ∀ (x y : Word (Child b)), ListOps.InL x B.list → ListOps.InL y B.list → G x y = G' x y"
+      ],
+      "matched_terms": [
+        "sqdist_triangle|signed_distance|prefix.*converge|conjugated_pair_outside|plane_rotation_fixed|score_step|r175Embed|frame_[JI]_apply|rinv|uniqueBit|circle|rotation.*param"
+      ]
+    },
+    {
+      "module": "LocalStar.PrefixUniformCompletion",
+      "source": "LocalStars/Completions/LocalStar/PrefixUniformCompletion.lean",
+      "line": 56,
+      "name": "RayConverges",
+      "kind": "def",
+      "scope": "D",
+      "module_status": "kernelgeprueft",
+      "sha256": "f530518f7c1609337e20f71eca2a3933a0a13d68074863a596669f8013c51ee4",
+      "registered_names": [],
+      "registered_types": [],
+      "matched_terms": [
+        "sqdist_triangle|signed_distance|prefix.*converge|conjugated_pair_outside|plane_rotation_fixed|score_step|r175Embed|frame_[JI]_apply|rinv|uniqueBit|circle|rotation.*param"
+      ]
+    },
+    {
+      "module": "LocalStar.PrefixUniformCompletion",
+      "source": "LocalStars/Completions/LocalStar/PrefixUniformCompletion.lean",
+      "line": 72,
+      "name": "modLimit_converges",
+      "kind": "theorem",
+      "scope": "D",
+      "module_status": "kernelgeprueft",
+      "sha256": "f530518f7c1609337e20f71eca2a3933a0a13d68074863a596669f8013c51ee4",
+      "registered_names": [
+        "RayUniform.modLimit_converges"
+      ],
+      "registered_types": [
+        "∀ {α : Type} {s : TreeN → Ray α} {μ : TreeN → TreeN},   RayUniform.RayCauchyMod s μ → RayUniform.RayConverges s (RayUniform.modLimit s μ)"
+      ],
+      "matched_terms": [
+        "sqdist_triangle|signed_distance|prefix.*converge|conjugated_pair_outside|plane_rotation_fixed|score_step|r175Embed|frame_[JI]_apply|rinv|uniqueBit|circle|rotation.*param"
+      ]
+    },
+    {
+      "module": "LocalStar.PrefixUniformCompletion",
+      "source": "LocalStars/Completions/LocalStar/PrefixUniformCompletion.lean",
+      "line": 76,
+      "name": "rayLimit_unique",
+      "kind": "theorem",
+      "scope": "D",
+      "module_status": "kernelgeprueft",
+      "sha256": "f530518f7c1609337e20f71eca2a3933a0a13d68074863a596669f8013c51ee4",
+      "registered_names": [
+        "RayUniform.rayLimit_unique"
+      ],
+      "registered_types": [
+        "∀ {α : Type} {s : TreeN → Ray α} {L L' : Ray α}, RayUniform.RayConverges s L → RayUniform.RayConverges s L' → L = L'"
+      ],
+      "matched_terms": [
+        "sqdist_triangle|signed_distance|prefix.*converge|conjugated_pair_outside|plane_rotation_fixed|score_step|r175Embed|frame_[JI]_apply|rinv|uniqueBit|circle|rotation.*param"
+      ]
+    },
+    {
+      "module": "LocalStar.PrefixUniformCompletion",
+      "source": "LocalStars/Completions/LocalStar/PrefixUniformCompletion.lean",
+      "line": 121,
+      "name": "rayCauchy_of_converges",
+      "kind": "theorem",
+      "scope": "D",
+      "module_status": "kernelgeprueft",
+      "sha256": "f530518f7c1609337e20f71eca2a3933a0a13d68074863a596669f8013c51ee4",
+      "registered_names": [
+        "RayUniform.rayCauchy_of_converges"
+      ],
+      "registered_types": [
+        "∀ {α : Type} {s : TreeN → Ray α} {L : Ray α}, RayUniform.RayConverges s L → RayUniform.RayCauchy s"
+      ],
+      "matched_terms": [
+        "sqdist_triangle|signed_distance|prefix.*converge|conjugated_pair_outside|plane_rotation_fixed|score_step|r175Embed|frame_[JI]_apply|rinv|uniqueBit|circle|rotation.*param"
+      ]
+    },
+    {
+      "module": "LocalStar.PrefixUniformCompletion",
+      "source": "LocalStars/Completions/LocalStar/PrefixUniformCompletion.lean",
+      "line": 129,
+      "name": "rayLimit_of_choice",
+      "kind": "theorem",
+      "scope": "D",
+      "module_status": "kernelgeprueft",
+      "sha256": "f530518f7c1609337e20f71eca2a3933a0a13d68074863a596669f8013c51ee4",
+      "registered_names": [
+        "RayUniform.rayLimit_of_choice"
+      ],
+      "registered_types": [
+        "∀ {α : Type}, TreeR.ChoiceNN → ∀ {s : TreeN → Ray α}, RayUniform.RayCauchy s → ∃ L, RayUniform.RayConverges s L"
+      ],
+      "matched_terms": [
+        "sqdist_triangle|signed_distance|prefix.*converge|conjugated_pair_outside|plane_rotation_fixed|score_step|r175Embed|frame_[JI]_apply|rinv|uniqueBit|circle|rotation.*param"
+      ]
+    },
+    {
+      "module": "LocalStar.PrefixUniformCompletion",
+      "source": "LocalStars/Completions/LocalStar/PrefixUniformCompletion.lean",
+      "line": 136,
+      "name": "converges_of_exists_mod",
+      "kind": "theorem",
+      "scope": "D",
+      "module_status": "kernelgeprueft",
+      "sha256": "f530518f7c1609337e20f71eca2a3933a0a13d68074863a596669f8013c51ee4",
+      "registered_names": [
+        "RayUniform.converges_of_exists_mod"
+      ],
+      "registered_types": [
+        "∀ {α : Type} (s : TreeN → Ray α), (∃ μ, RayUniform.RayCauchyMod s μ) → ∃ L, RayUniform.RayConverges s L"
+      ],
+      "matched_terms": [
+        "sqdist_triangle|signed_distance|prefix.*converge|conjugated_pair_outside|plane_rotation_fixed|score_step|r175Embed|frame_[JI]_apply|rinv|uniqueBit|circle|rotation.*param"
+      ]
+    },
+    {
+      "module": "LocalStar.PrefixUniformCompletion",
+      "source": "LocalStars/Completions/LocalStar/PrefixUniformCompletion.lean",
+      "line": 141,
+      "name": "rayConverges_iff_open",
+      "kind": "theorem",
+      "scope": "D",
+      "module_status": "kernelgeprueft",
+      "sha256": "f530518f7c1609337e20f71eca2a3933a0a13d68074863a596669f8013c51ee4",
+      "registered_names": [
+        "RayUniform.rayConverges_iff_open"
+      ],
+      "registered_types": [
+        "∀ {α : Type} (s : TreeN → Ray α) (L : Ray α),   RayUniform.RayConverges s L ↔ ∀ (U : Ray α → Prop), Ray.PrefixOpen U → U L → ∃ N, ∀ (n : TreeN), N.PathLE n → U (s n)"
+      ],
+      "matched_terms": [
+        "sqdist_triangle|signed_distance|prefix.*converge|conjugated_pair_outside|plane_rotation_fixed|score_step|r175Embed|frame_[JI]_apply|rinv|uniqueBit|circle|rotation.*param"
+      ]
+    },
+    {
+      "module": "LocalStar.ScalarStrength",
+      "source": "LocalStars/NumberBridges/LocalStar/ScalarStrength.lean",
+      "line": 477,
+      "name": "UniqueBitMotive",
+      "kind": "def",
+      "scope": "D",
+      "module_status": "kernelgeprueft",
+      "sha256": "7b2ea8e4c62c9d5e2ef3f24eecea45b3416002a0dcd520a42637e1c436277fb0",
+      "registered_names": [],
+      "registered_types": [],
+      "matched_terms": [
+        "sqdist_triangle|signed_distance|prefix.*converge|conjugated_pair_outside|plane_rotation_fixed|score_step|r175Embed|frame_[JI]_apply|rinv|uniqueBit|circle|rotation.*param"
+      ]
+    },
+    {
+      "module": "LocalStar.ScalarStrength",
+      "source": "LocalStars/NumberBridges/LocalStar/ScalarStrength.lean",
+      "line": 487,
+      "name": "uniqueBit",
+      "kind": "def",
+      "scope": "D",
+      "module_status": "kernelgeprueft",
+      "sha256": "7b2ea8e4c62c9d5e2ef3f24eecea45b3416002a0dcd520a42637e1c436277fb0",
+      "registered_names": [],
+      "registered_types": [],
+      "matched_terms": [
+        "sqdist_triangle|signed_distance|prefix.*converge|conjugated_pair_outside|plane_rotation_fixed|score_step|r175Embed|frame_[JI]_apply|rinv|uniqueBit|circle|rotation.*param"
+      ]
+    },
+    {
+      "module": "LocalStar.Task30Tests",
+      "source": "Verification/Tests/LocalStar/Task30Tests.lean",
+      "line": 72,
+      "name": "test_b2_vertex_vs_ray",
+      "kind": "theorem",
+      "scope": "D",
+      "module_status": "hostgeprueft_rev23_voll",
+      "sha256": "80bf5ffa4221754692003f195b6dca182647f4d0974c75cbce9860fef024abc1",
+      "registered_names": [
+        "LocalStar.Task30Tests.test_b2_vertex_vs_ray"
+      ],
+      "registered_types": [
+        "¬LocalStar.FTree.GCauchy (Ray.const LocalStar.Task30Tests.d0).prefixAt ∧   RayUniform.RayConverges     (LocalStar.VertexRay.prefixRays (Ray.const LocalStar.Task30Tests.d1) (Ray.const LocalStar.Task30Tests.d0))     (Ray.const LocalStar.Task30Tests.d0)"
+      ],
+      "matched_terms": [
+        "sqdist_triangle|signed_distance|prefix.*converge|conjugated_pair_outside|plane_rotation_fixed|score_step|r175Embed|frame_[JI]_apply|rinv|uniqueBit|circle|rotation.*param"
+      ]
+    },
+    {
+      "module": "LocalStar.VertexRayComparison",
+      "source": "LocalStars/Core/LocalStar/VertexRayComparison.lean",
+      "line": 49,
+      "name": "prefixRays_converge",
+      "kind": "theorem",
+      "scope": "D",
+      "module_status": "kernelgeprueft",
+      "sha256": "0b9fd5ed081031cde6b2f0d0511a54908b34942755ba8415558cf501990d6db4",
+      "registered_names": [
+        "LocalStar.VertexRay.prefixRays_converge"
+      ],
+      "registered_types": [
+        "∀ {b : TreeN} (t r : Ray (Child b)), RayUniform.RayConverges (LocalStar.VertexRay.prefixRays t r) r"
+      ],
+      "matched_terms": [
+        "sqdist_triangle|signed_distance|prefix.*converge|conjugated_pair_outside|plane_rotation_fixed|score_step|r175Embed|frame_[JI]_apply|rinv|uniqueBit|circle|rotation.*param"
+      ]
+    },
+    {
+      "module": "LocalStar.VertexRayComparison",
+      "source": "LocalStars/Core/LocalStar/VertexRayComparison.lean",
+      "line": 57,
+      "name": "vertex_vs_ray",
+      "kind": "theorem",
+      "scope": "D",
+      "module_status": "kernelgeprueft",
+      "sha256": "0b9fd5ed081031cde6b2f0d0511a54908b34942755ba8415558cf501990d6db4",
+      "registered_names": [
+        "LocalStar.VertexRay.vertex_vs_ray"
+      ],
+      "registered_types": [
+        "∀ {b : TreeN} (t r : Ray (Child b)),   ¬LocalStar.FTree.GCauchy r.prefixAt ∧     (∀ (L : Word (Child b)), ¬LocalStar.FTree.GConverges r.prefixAt L) ∧       (∀ (n : TreeN), LocalStar.FTree.globalR (r.prefixAt n) (r.prefixAt n.succ) = 𝟙) ∧         (RayUniform.RayCauchyMod (LocalStar.VertexRay.prefixRays t r) fun k => k) ∧           RayUniform.RayConverges (LocalStar.VertexRay.prefixRays t r) r"
+      ],
+      "matched_terms": [
+        "sqdist_triangle|signed_distance|prefix.*converge|conjugated_pair_outside|plane_rotation_fixed|score_step|r175Embed|frame_[JI]_apply|rinv|uniqueBit|circle|rotation.*param"
+      ]
+    },
+    {
+      "module": "Rootless_F0_A0.RootlessPrototype",
+      "source": "Interfaces/FiniteResponse/Rootless_F0_A0/RootlessPrototype.lean",
+      "line": 577,
+      "name": "twoStarInvSecond",
+      "kind": "theorem",
+      "scope": "D",
+      "module_status": "kernelgeprueft",
+      "sha256": "4f5c6169464cf5e1ee078c4b325b495f86819244661743079ac7ad5eff265e85",
+      "registered_names": [
+        "LocalStar.Rootless.twoStarInvSecond"
+      ],
+      "registered_types": [
+        "∀ {b : TreeN} (v : Word (Child b)) (c : Child b),   TField.inv (LocalStar.K2 c LocalStar.UV.left LocalStar.UV.left) =     LocalStar.pivot c * TField.inv (LocalStar.Rootless.twoStarDenom c)"
+      ],
+      "matched_terms": [
+        "sqdist_triangle|signed_distance|prefix.*converge|conjugated_pair_outside|plane_rotation_fixed|score_step|r175Embed|frame_[JI]_apply|rinv|uniqueBit|circle|rotation.*param"
+      ]
+    },
+    {
+      "module": "Rootless_Global.G152OmegaFiniteHaarInverse",
+      "source": "GlobalOmega/FreeResponse/Rootless_Global/G152OmegaFiniteHaarInverse.lean",
+      "line": 11,
+      "name": "omegaHaar_synthesis_mean",
+      "kind": "theorem",
+      "scope": "D",
+      "module_status": "kernelgeprueft",
+      "sha256": "293c66fba4f887dbc6665880114b599a1019eddfec80ae32a6d4993bfa8f8d7d",
+      "registered_names": [
+        "LocalStar.Rootless.omegaHaar_synthesis_mean"
+      ],
+      "registered_types": [
+        "∀ {α : Type} (cs : List α),   (∃ c, ListOps.InL c cs) →     ∀ (t : α → QStar),       LocalStar.sumL cs t = 𝟘 →         ∀ (z ell : QStar), (LocalStar.Rootless.omegaFiniteMean cs fun c => z + ell + t c) = z + ell"
+      ],
+      "matched_terms": [
+        "sqdist_triangle|signed_distance|prefix.*converge|conjugated_pair_outside|plane_rotation_fixed|score_step|r175Embed|frame_[JI]_apply|rinv|uniqueBit|circle|rotation.*param"
+      ]
+    },
+    {
+      "module": "Rootless_Global.G152OmegaFiniteHaarInverse",
+      "source": "GlobalOmega/FreeResponse/Rootless_Global/G152OmegaFiniteHaarInverse.lean",
+      "line": 25,
+      "name": "omegaHaar_synthesis_longitudinal",
+      "kind": "theorem",
+      "scope": "D",
+      "module_status": "kernelgeprueft",
+      "sha256": "293c66fba4f887dbc6665880114b599a1019eddfec80ae32a6d4993bfa8f8d7d",
+      "registered_names": [
+        "LocalStar.Rootless.omegaHaar_synthesis_longitudinal"
+      ],
+      "registered_types": [
+        "∀ {α : Type} (cs : List α),   (∃ c, ListOps.InL c cs) →     ∀ (t : α → QStar),       LocalStar.sumL cs t = 𝟘 →         ∀ (z ell : QStar), LocalStar.Rootless.omegaHaarLongitudinal cs (fun c => z + ell + t c) z = ell"
+      ],
+      "matched_terms": [
+        "sqdist_triangle|signed_distance|prefix.*converge|conjugated_pair_outside|plane_rotation_fixed|score_step|r175Embed|frame_[JI]_apply|rinv|uniqueBit|circle|rotation.*param"
+      ]
+    },
+    {
+      "module": "Rootless_Global.G152OmegaFiniteHaarInverse",
+      "source": "GlobalOmega/FreeResponse/Rootless_Global/G152OmegaFiniteHaarInverse.lean",
+      "line": 40,
+      "name": "omegaHaar_synthesis_transverse",
+      "kind": "theorem",
+      "scope": "D",
+      "module_status": "kernelgeprueft",
+      "sha256": "293c66fba4f887dbc6665880114b599a1019eddfec80ae32a6d4993bfa8f8d7d",
+      "registered_names": [
+        "LocalStar.Rootless.omegaHaar_synthesis_transverse"
+      ],
+      "registered_types": [
+        "∀ {α : Type} (cs : List α),   (∃ c, ListOps.InL c cs) →     ∀ (t : α → QStar),       LocalStar.sumL cs t = 𝟘 →         ∀ (z ell : QStar) (c : α), LocalStar.Rootless.omegaHaarTransverse cs (fun d => z + ell + t d) c = t c"
+      ],
+      "matched_terms": [
+        "sqdist_triangle|signed_distance|prefix.*converge|conjugated_pair_outside|plane_rotation_fixed|score_step|r175Embed|frame_[JI]_apply|rinv|uniqueBit|circle|rotation.*param"
+      ]
+    },
+    {
+      "module": "Rootless_Global.G152OmegaFiniteHaarInverse",
+      "source": "GlobalOmega/FreeResponse/Rootless_Global/G152OmegaFiniteHaarInverse.lean",
+      "line": 57,
+      "name": "omegaHaar_synthesis_reconstruct",
+      "kind": "theorem",
+      "scope": "D",
+      "module_status": "kernelgeprueft",
+      "sha256": "293c66fba4f887dbc6665880114b599a1019eddfec80ae32a6d4993bfa8f8d7d",
+      "registered_names": [
+        "LocalStar.Rootless.omegaHaar_synthesis_reconstruct"
+      ],
+      "registered_types": [
+        "∀ {α : Type} (t : α → QStar) (z ell : QStar) (c : α), z + (ell + t c) = z + ell + t c"
+      ],
+      "matched_terms": [
+        "sqdist_triangle|signed_distance|prefix.*converge|conjugated_pair_outside|plane_rotation_fixed|score_step|r175Embed|frame_[JI]_apply|rinv|uniqueBit|circle|rotation.*param"
+      ]
+    },
+    {
+      "module": "Rootless_Global.G227GreenDipoleAnchorInvariance",
+      "source": "Interfaces/LocalGlobalBridge/Rootless_Global/G227GreenDipoleAnchorInvariance.lean",
+      "line": 11,
+      "name": "omegaGreenDipoleQuadratic",
+      "kind": "def",
+      "scope": "D",
+      "module_status": "kernelgeprueft",
+      "sha256": "26a40aa48709795f00e193982292d17b82e8aeca4ef000d9038759ee79d50515",
+      "registered_names": [],
+      "registered_types": [],
+      "matched_terms": [
+        "sqdist_triangle|signed_distance|prefix.*converge|conjugated_pair_outside|plane_rotation_fixed|score_step|r175Embed|frame_[JI]_apply|rinv|uniqueBit|circle|rotation.*param"
+      ]
+    },
+    {
+      "module": "Rootless_Global.G227GreenDipoleAnchorInvariance",
+      "source": "Interfaces/LocalGlobalBridge/Rootless_Global/G227GreenDipoleAnchorInvariance.lean",
+      "line": 17,
+      "name": "omegaGreenDipoleQuadratic_eq_distance",
+      "kind": "theorem",
+      "scope": "D",
+      "module_status": "kernelgeprueft",
+      "sha256": "26a40aa48709795f00e193982292d17b82e8aeca4ef000d9038759ee79d50515",
+      "registered_names": [
+        "LocalStar.Rootless.omegaGreenDipoleQuadratic_eq_distance"
+      ],
+      "registered_types": [
+        "∀ (a x y : LocalStar.Rootless.OmegaNode TreeN.zero),   LocalStar.Rootless.omegaGreenDipoleQuadratic a x y = TField.natCast (LocalStar.Rootless.omegaComputedDistance x y)"
+      ],
+      "matched_terms": [
+        "sqdist_triangle|signed_distance|prefix.*converge|conjugated_pair_outside|plane_rotation_fixed|score_step|r175Embed|frame_[JI]_apply|rinv|uniqueBit|circle|rotation.*param"
+      ]
+    },
+    {
+      "module": "Rootless_Global.G227GreenDipoleAnchorInvariance",
+      "source": "Interfaces/LocalGlobalBridge/Rootless_Global/G227GreenDipoleAnchorInvariance.lean",
+      "line": 24,
+      "name": "omegaGreenDipoleQuadratic_anchor_independent",
+      "kind": "theorem",
+      "scope": "D",
+      "module_status": "kernelgeprueft",
+      "sha256": "26a40aa48709795f00e193982292d17b82e8aeca4ef000d9038759ee79d50515",
+      "registered_names": [
+        "LocalStar.Rootless.omegaGreenDipoleQuadratic_anchor_independent"
+      ],
+      "registered_types": [
+        "∀ (a p x y : LocalStar.Rootless.OmegaNode TreeN.zero),   LocalStar.Rootless.omegaGreenDipoleQuadratic a x y = LocalStar.Rootless.omegaGreenDipoleQuadratic p x y"
+      ],
+      "matched_terms": [
+        "sqdist_triangle|signed_distance|prefix.*converge|conjugated_pair_outside|plane_rotation_fixed|score_step|r175Embed|frame_[JI]_apply|rinv|uniqueBit|circle|rotation.*param"
+      ]
+    },
+    {
+      "module": "Rootless_Global.G227GreenDipoleAnchorInvariance",
+      "source": "Interfaces/LocalGlobalBridge/Rootless_Global/G227GreenDipoleAnchorInvariance.lean",
+      "line": 36,
+      "name": "omegaGreenDipoleQuadratic_self_zero",
+      "kind": "theorem",
+      "scope": "D",
+      "module_status": "kernelgeprueft",
+      "sha256": "26a40aa48709795f00e193982292d17b82e8aeca4ef000d9038759ee79d50515",
+      "registered_names": [
+        "LocalStar.Rootless.omegaGreenDipoleQuadratic_self_zero"
+      ],
+      "registered_types": [
+        "∀ (a x : LocalStar.Rootless.OmegaNode TreeN.zero), LocalStar.Rootless.omegaGreenDipoleQuadratic a x x = 𝟘"
+      ],
+      "matched_terms": [
+        "sqdist_triangle|signed_distance|prefix.*converge|conjugated_pair_outside|plane_rotation_fixed|score_step|r175Embed|frame_[JI]_apply|rinv|uniqueBit|circle|rotation.*param"
+      ]
+    },
+    {
+      "module": "Rootless_Global.G227GreenDipoleAnchorInvariance",
+      "source": "Interfaces/LocalGlobalBridge/Rootless_Global/G227GreenDipoleAnchorInvariance.lean",
+      "line": 44,
+      "name": "omegaGreenDipoleQuadratic_distance_reconstruction",
+      "kind": "theorem",
+      "scope": "D",
+      "module_status": "kernelgeprueft",
+      "sha256": "26a40aa48709795f00e193982292d17b82e8aeca4ef000d9038759ee79d50515",
+      "registered_names": [
+        "LocalStar.Rootless.omegaGreenDipoleQuadratic_distance_reconstruction"
+      ],
+      "registered_types": [
+        "∀ (a p x y : LocalStar.Rootless.OmegaNode TreeN.zero),   LocalStar.Rootless.omegaGreenDipoleQuadratic a x y = TField.natCast (LocalStar.Rootless.omegaComputedDistance x y) ∧     LocalStar.Rootless.omegaGreenDipoleQuadratic p x y = TField.natCast (LocalStar.Rootless.omegaComputedDistance x y)"
+      ],
+      "matched_terms": [
+        "sqdist_triangle|signed_distance|prefix.*converge|conjugated_pair_outside|plane_rotation_fixed|score_step|r175Embed|frame_[JI]_apply|rinv|uniqueBit|circle|rotation.*param"
+      ]
+    },
+    {
+      "module": "Rootless_Global.G604MarkedShellRationalRotor",
+      "source": "Interfaces/LocalGlobalBridge/Rootless_Global/G604MarkedShellRationalRotor.lean",
+      "line": 13,
+      "name": "r166ShellQuarterInverse",
+      "kind": "def",
+      "scope": "D",
+      "module_status": "kernelgeprueft",
+      "sha256": "9ffede62300fe132d9441ddd893d16ddc10b960e86791d2df7b43234b98673bb",
+      "registered_names": [],
+      "registered_types": [],
+      "matched_terms": [
+        "sqdist_triangle|signed_distance|prefix.*converge|conjugated_pair_outside|plane_rotation_fixed|score_step|r175Embed|frame_[JI]_apply|rinv|uniqueBit|circle|rotation.*param"
+      ]
+    },
+    {
+      "module": "Rootless_Global.G604MarkedShellRationalRotor",
+      "source": "Interfaces/LocalGlobalBridge/Rootless_Global/G604MarkedShellRationalRotor.lean",
+      "line": 23,
+      "name": "r166ShellQuarterInverse_action",
+      "kind": "theorem",
+      "scope": "D",
+      "module_status": "kernelgeprueft",
+      "sha256": "9ffede62300fe132d9441ddd893d16ddc10b960e86791d2df7b43234b98673bb",
+      "registered_names": [
+        "LocalStar.Rootless.r166ShellQuarterInverse_action"
+      ],
+      "registered_types": [
+        "∀ (p v : LocalStar.Rootless.OmegaNode TreeN.zero) (c : TreeN) (cs ds : List TreeN),   ListOps.NodupL cs →     ListOps.NodupL ds →       ListOps.InL c cs →         LocalStar.countL cs = TreeN.one.succ →           LocalStar.countL ds = TreeN.one.succ.succ →             ∀ (x y : TreeR QStar),               LocalStar.Rootless.r166ShellQuarterInverse p v c cs ds                   (LocalStar.Rootless.r165ShellPlane p v c cs ds x y) =                 LocalStar.Rootless.r165ShellPlane p v c cs ds (TreeR.ofQ (TOField.eps TreeN.one) * (x + y))                   (TreeR.ofQ (TOField.eps TreeN.one) * (y + -x))"
+      ],
+      "matched_terms": [
+        "sqdist_triangle|signed_distance|prefix.*converge|conjugated_pair_outside|plane_rotation_fixed|score_step|r175Embed|frame_[JI]_apply|rinv|uniqueBit|circle|rotation.*param"
+      ]
+    },
+    {
+      "module": "Rootless_Global.G604MarkedShellRationalRotor",
+      "source": "Interfaces/LocalGlobalBridge/Rootless_Global/G604MarkedShellRationalRotor.lean",
+      "line": 42,
+      "name": "r166ShellQuarter_inverse_left",
+      "kind": "theorem",
+      "scope": "D",
+      "module_status": "kernelgeprueft",
+      "sha256": "9ffede62300fe132d9441ddd893d16ddc10b960e86791d2df7b43234b98673bb",
+      "registered_names": [
+        "LocalStar.Rootless.r166ShellQuarter_inverse_left"
+      ],
+      "registered_types": [
+        "∀ (p v : LocalStar.Rootless.OmegaNode TreeN.zero) (c : TreeN) (cs ds : List TreeN),   ListOps.NodupL cs →     ListOps.NodupL ds →       ListOps.InL c cs →         LocalStar.countL cs = TreeN.one.succ →           LocalStar.countL ds = TreeN.one.succ.succ →             ∀ (x y : TreeR QStar),               LocalStar.Rootless.r166ShellQuarterInverse p v c cs ds                   (LocalStar.Rootless.r166ShellQuarter p v c cs ds                     (LocalStar.Rootless.r165ShellPlane p v c cs ds x y)) =                 LocalStar.Rootless.r165ShellPlane p v c cs ds x y"
+      ],
+      "matched_terms": [
+        "sqdist_triangle|signed_distance|prefix.*converge|conjugated_pair_outside|plane_rotation_fixed|score_step|r175Embed|frame_[JI]_apply|rinv|uniqueBit|circle|rotation.*param"
+      ]
+    },
+    {
+      "module": "Rootless_Global.G604MarkedShellRationalRotor",
+      "source": "Interfaces/LocalGlobalBridge/Rootless_Global/G604MarkedShellRationalRotor.lean",
+      "line": 48,
+      "name": "r166ShellQuarter_inverse_right",
+      "kind": "theorem",
+      "scope": "D",
+      "module_status": "kernelgeprueft",
+      "sha256": "9ffede62300fe132d9441ddd893d16ddc10b960e86791d2df7b43234b98673bb",
+      "registered_names": [
+        "LocalStar.Rootless.r166ShellQuarter_inverse_right"
+      ],
+      "registered_types": [
+        "∀ (p v : LocalStar.Rootless.OmegaNode TreeN.zero) (c : TreeN) (cs ds : List TreeN),   ListOps.NodupL cs →     ListOps.NodupL ds →       ListOps.InL c cs →         LocalStar.countL cs = TreeN.one.succ →           LocalStar.countL ds = TreeN.one.succ.succ →             ∀ (x y : TreeR QStar),               LocalStar.Rootless.r166ShellQuarter p v c cs ds                   (LocalStar.Rootless.r166ShellQuarterInverse p v c cs ds                     (LocalStar.Rootless.r165ShellPlane p v c cs ds x y)) =                 LocalStar.Rootless.r165ShellPlane p v c cs ds x y"
+      ],
+      "matched_terms": [
+        "sqdist_triangle|signed_distance|prefix.*converge|conjugated_pair_outside|plane_rotation_fixed|score_step|r175Embed|frame_[JI]_apply|rinv|uniqueBit|circle|rotation.*param"
+      ]
+    },
+    {
+      "module": "Rootless_Global.G604MarkedShellRationalRotor",
+      "source": "Interfaces/LocalGlobalBridge/Rootless_Global/G604MarkedShellRationalRotor.lean",
+      "line": 70,
+      "name": "r166ShellQuarter_conjugate_S",
+      "kind": "theorem",
+      "scope": "D",
+      "module_status": "kernelgeprueft",
+      "sha256": "9ffede62300fe132d9441ddd893d16ddc10b960e86791d2df7b43234b98673bb",
+      "registered_names": [
+        "LocalStar.Rootless.r166ShellQuarter_conjugate_S"
+      ],
+      "registered_types": [
+        "∀ (p v : LocalStar.Rootless.OmegaNode TreeN.zero) (c : TreeN) (cs ds : List TreeN),   ListOps.NodupL cs →     ListOps.NodupL ds →       ListOps.InL c cs →         LocalStar.countL cs = TreeN.one.succ →           LocalStar.countL ds = TreeN.one.succ.succ →             ∀ (x y : TreeR QStar),               LocalStar.Rootless.r166ShellQuarter p v c cs ds                   (LocalStar.Rootless.r165ProjectorReflection p (LocalStar.Rootless.r164MarkedShellProjector p v cs)                     (LocalStar.Rootless.r166ShellQuarterInverse p v c cs ds                       (LocalStar.Rootless.r165ShellPlane p v c cs ds x y))) =                 LocalStar.Rootless.r165ShellMixed p v c cs ds (LocalStar.Rootless.r165ShellPlane p v c cs ds x y)"
+      ],
+      "matched_terms": [
+        "sqdist_triangle|signed_distance|prefix.*converge|conjugated_pair_outside|plane_rotation_fixed|score_step|r175Embed|frame_[JI]_apply|rinv|uniqueBit|circle|rotation.*param"
+      ]
+    },
+    {
+      "module": "Rootless_Global.G604MarkedShellRationalRotor",
+      "source": "Interfaces/LocalGlobalBridge/Rootless_Global/G604MarkedShellRationalRotor.lean",
+      "line": 81,
+      "name": "r166ShellQuarter_conjugate_F",
+      "kind": "theorem",
+      "scope": "D",
+      "module_status": "kernelgeprueft",
+      "sha256": "9ffede62300fe132d9441ddd893d16ddc10b960e86791d2df7b43234b98673bb",
+      "registered_names": [
+        "LocalStar.Rootless.r166ShellQuarter_conjugate_F"
+      ],
+      "registered_types": [
+        "∀ (p v : LocalStar.Rootless.OmegaNode TreeN.zero) (c : TreeN) (cs ds : List TreeN),   ListOps.NodupL cs →     ListOps.NodupL ds →       ListOps.InL c cs →         LocalStar.countL cs = TreeN.one.succ →           LocalStar.countL ds = TreeN.one.succ.succ →             ∀ (x y : TreeR QStar),               LocalStar.Rootless.r166ShellQuarter p v c cs ds                   (LocalStar.Rootless.r165ShellMixed p v c cs ds                     (LocalStar.Rootless.r166ShellQuarterInverse p v c cs ds                       (LocalStar.Rootless.r165ShellPlane p v c cs ds x y))) =                 LocalStar.Rootless.omegaHaarCompletion_neg p                   (LocalStar.Rootless.r165ProjectorReflection p (LocalStar.Rootless.r164MarkedShellProjector p v cs)                     (LocalStar.Rootless.r165ShellPlane p v c cs ds x y))"
+      ],
+      "matched_terms": [
+        "sqdist_triangle|signed_distance|prefix.*converge|conjugated_pair_outside|plane_rotation_fixed|score_step|r175Embed|frame_[JI]_apply|rinv|uniqueBit|circle|rotation.*param"
+      ]
+    },
+    {
+      "module": "Rootless_Global.G644HaarBivectorCoordinateBridge",
+      "source": "Interfaces/LocalGlobalBridge/Rootless_Global/G644HaarBivectorCoordinateBridge.lean",
+      "line": 27,
+      "name": "r175Embed",
+      "kind": "def",
+      "scope": "D",
+      "module_status": "kernelgeprueft",
+      "sha256": "bf864989374da6eede97b65b9504c381b79f1c56cfdd7e91661fd6800cc1ba98",
+      "registered_names": [],
+      "registered_types": [],
+      "matched_terms": [
+        "sqdist_triangle|signed_distance|prefix.*converge|conjugated_pair_outside|plane_rotation_fixed|score_step|r175Embed|frame_[JI]_apply|rinv|uniqueBit|circle|rotation.*param"
+      ]
+    },
+    {
+      "module": "Rootless_Global.G644HaarBivectorCoordinateBridge",
+      "source": "Interfaces/LocalGlobalBridge/Rootless_Global/G644HaarBivectorCoordinateBridge.lean",
+      "line": 34,
+      "name": "r175Embed_pair_left",
+      "kind": "theorem",
+      "scope": "D",
+      "module_status": "kernelgeprueft",
+      "sha256": "bf864989374da6eede97b65b9504c381b79f1c56cfdd7e91661fd6800cc1ba98",
+      "registered_names": [
+        "LocalStar.Rootless.r175Embed_pair_left"
+      ],
+      "registered_types": [
+        "∀ (p : LocalStar.Rootless.OmegaNode TreeN.zero) (F : LocalStar.Rootless.R175Frame p)   (x : LocalStar.Rootless.R175Coordinates) (U : LocalStar.Rootless.R174Vector p),   LocalStar.Rootless.omegaHaarCompletion_pair p (LocalStar.Rootless.r175Embed p F x) U =     x.y1 * LocalStar.Rootless.omegaHaarCompletion_pair p F.a U +         x.y2 * LocalStar.Rootless.omegaHaarCompletion_pair p F.b U +       (x.y3 * LocalStar.Rootless.omegaHaarCompletion_pair p F.c U +         x.y4 * LocalStar.Rootless.omegaHaarCompletion_pair p F.d U)"
+      ],
+      "matched_terms": [
+        "sqdist_triangle|signed_distance|prefix.*converge|conjugated_pair_outside|plane_rotation_fixed|score_step|r175Embed|frame_[JI]_apply|rinv|uniqueBit|circle|rotation.*param"
+      ]
+    },
+    {
+      "module": "Rootless_Global.G644HaarBivectorCoordinateBridge",
+      "source": "Interfaces/LocalGlobalBridge/Rootless_Global/G644HaarBivectorCoordinateBridge.lean",
+      "line": 41,
+      "name": "r175Coords_embed",
+      "kind": "theorem",
+      "scope": "D",
+      "module_status": "kernelgeprueft",
+      "sha256": "bf864989374da6eede97b65b9504c381b79f1c56cfdd7e91661fd6800cc1ba98",
+      "registered_names": [
+        "LocalStar.Rootless.r175Coords_embed"
+      ],
+      "registered_types": [
+        "∀ (p : LocalStar.Rootless.OmegaNode TreeN.zero) (F : LocalStar.Rootless.R175Frame p)   (x : LocalStar.Rootless.R175Coordinates), LocalStar.Rootless.r175Coords p F (LocalStar.Rootless.r175Embed p F x) = x"
+      ],
+      "matched_terms": [
+        "sqdist_triangle|signed_distance|prefix.*converge|conjugated_pair_outside|plane_rotation_fixed|score_step|r175Embed|frame_[JI]_apply|rinv|uniqueBit|circle|rotation.*param"
+      ]
+    },
+    {
+      "module": "Rootless_Global.G644HaarBivectorCoordinateBridge",
+      "source": "Interfaces/LocalGlobalBridge/Rootless_Global/G644HaarBivectorCoordinateBridge.lean",
+      "line": 57,
+      "name": "r175Embed_injective",
+      "kind": "theorem",
+      "scope": "D",
+      "module_status": "kernelgeprueft",
+      "sha256": "bf864989374da6eede97b65b9504c381b79f1c56cfdd7e91661fd6800cc1ba98",
+      "registered_names": [
+        "LocalStar.Rootless.r175Embed_injective"
+      ],
+      "registered_types": [
+        "∀ (p : LocalStar.Rootless.OmegaNode TreeN.zero) (F : LocalStar.Rootless.R175Frame p)   (x y : LocalStar.Rootless.R175Coordinates),   LocalStar.Rootless.r175Embed p F x = LocalStar.Rootless.r175Embed p F y → x = y"
+      ],
+      "matched_terms": [
+        "sqdist_triangle|signed_distance|prefix.*converge|conjugated_pair_outside|plane_rotation_fixed|score_step|r175Embed|frame_[JI]_apply|rinv|uniqueBit|circle|rotation.*param"
+      ]
+    },
+    {
+      "module": "Rootless_Global.G644HaarBivectorCoordinateBridge",
+      "source": "Interfaces/LocalGlobalBridge/Rootless_Global/G644HaarBivectorCoordinateBridge.lean",
+      "line": 69,
+      "name": "r175Embed_difference",
+      "kind": "theorem",
+      "scope": "D",
+      "module_status": "kernelgeprueft",
+      "sha256": "bf864989374da6eede97b65b9504c381b79f1c56cfdd7e91661fd6800cc1ba98",
+      "registered_names": [
+        "LocalStar.Rootless.r175Embed_difference"
+      ],
+      "registered_types": [
+        "∀ (p : LocalStar.Rootless.OmegaNode TreeN.zero) (F : LocalStar.Rootless.R175Frame p)   (x y : LocalStar.Rootless.R175Coordinates),   LocalStar.Rootless.omegaHaarCompletion_difference p (LocalStar.Rootless.r175Embed p F x)       (LocalStar.Rootless.r175Embed p F y) =     LocalStar.Rootless.r175Embed p F (LocalStar.Cliff.addV4 x (LocalStar.Cliff.negV4 y))"
+      ],
+      "matched_terms": [
+        "sqdist_triangle|signed_distance|prefix.*converge|conjugated_pair_outside|plane_rotation_fixed|score_step|r175Embed|frame_[JI]_apply|rinv|uniqueBit|circle|rotation.*param"
+      ]
+    },
+    {
+      "module": "Rootless_Global.G645HaarSimpleRotationBivectors",
+      "source": "Interfaces/LocalGlobalBridge/Rootless_Global/G645HaarSimpleRotationBivectors.lean",
+      "line": 32,
+      "name": "r175Embed_dot",
+      "kind": "theorem",
+      "scope": "D",
+      "module_status": "kernelgeprueft",
+      "sha256": "260e55b2cd537c266168917264b6d4ee9cc6edc13d14a5aa836593dbce0bb9b8",
+      "registered_names": [
+        "LocalStar.Rootless.r175Embed_dot"
+      ],
+      "registered_types": [
+        "∀ (p : LocalStar.Rootless.OmegaNode TreeN.zero) (F : LocalStar.Rootless.R175Frame p)   (x : LocalStar.Rootless.R175Coordinates) (U : LocalStar.Rootless.R174Vector p),   LocalStar.Rootless.omegaHaarCompletion_pair p U (LocalStar.Rootless.r175Embed p F x) =     LocalStar.Rootless.r175Dot x (LocalStar.Rootless.r175Coords p F U)"
+      ],
+      "matched_terms": [
+        "sqdist_triangle|signed_distance|prefix.*converge|conjugated_pair_outside|plane_rotation_fixed|score_step|r175Embed|frame_[JI]_apply|rinv|uniqueBit|circle|rotation.*param"
+      ]
+    },
+    {
+      "module": "Rootless_Global.G645HaarSimpleRotationBivectors",
+      "source": "Interfaces/LocalGlobalBridge/Rootless_Global/G645HaarSimpleRotationBivectors.lean",
+      "line": 51,
+      "name": "r175Embed_linearCombination_cert",
+      "kind": "theorem",
+      "scope": "D",
+      "module_status": "kernelgeprueft",
+      "sha256": "260e55b2cd537c266168917264b6d4ee9cc6edc13d14a5aa836593dbce0bb9b8",
+      "registered_names": [
+        "LocalStar.Rootless.r175Embed_linearCombination_cert"
+      ],
+      "registered_types": [
+        "LocalStar.PolyId.polyCheck     ((LocalStar.Zorn.vv LocalStar.Zorn.i0 * LocalStar.Zorn.vv LocalStar.Zorn.i2 +             LocalStar.Zorn.vv LocalStar.Zorn.i1 * LocalStar.Zorn.vv LocalStar.Zorn.i6) *           LocalStar.Zorn.vv LocalStar.Zorn.i10 +         (LocalStar.Zorn.vv LocalStar.Zorn.i0 * LocalStar.Zorn.vv LocalStar.Zorn.i3 +             LocalStar.Zorn.vv LocalStar.Zorn.i1 * LocalStar.Zorn.vv LocalStar.Zorn.i7) *           LocalStar.Zorn.vv LocalStar.Zorn.i11 +       ((LocalStar.Zorn.vv LocalStar.Zorn.i0 * LocalStar.Zorn.vv LocalStar.Zorn.i4 +             LocalStar.Zorn.vv LocalStar.Zorn.i1 * LocalStar.Zorn.vv LocalStar.Zorn.i8) *           LocalStar.Zorn.vv LocalStar.Zorn.i12 +         (LocalStar.Zorn.vv LocalStar.Zorn.i0 * LocalStar.Zorn.vv LocalStar.Zorn.i5 +             LocalStar.Zorn.vv LocalStar.Zorn.i1 * LocalStar.Zorn.vv LocalStar.Zorn.i9) *           LocalStar.Zorn.vv LocalStar.Zorn.i13))     (LocalStar.Zorn.vv LocalStar.Zorn.i0 *         (LocalStar.Zorn.vv LocalStar.Zorn.i2 * LocalStar.Zorn.vv LocalStar.Zorn.i10 +             LocalStar.Zorn.vv LocalStar.Zorn.i3 * LocalStar.Zorn.vv LocalStar.Zorn.i11 +           (LocalStar.Zorn.vv LocalStar.Zorn.i4 * LocalStar.Zorn.vv LocalStar.Zorn.i12 +             LocalStar.Zorn.vv LocalStar.Zorn.i5 * LocalStar.Zorn.vv LocalStar.Zorn.i13)) +       LocalStar.Zorn.vv LocalStar.Zorn.i1 *         (LocalStar.Zorn.vv LocalStar.Zorn.i6 * LocalStar.Zorn.vv LocalStar.Zorn.i10 +             LocalStar.Zorn.vv LocalStar.Zorn.i7 * LocalStar.Zorn.vv LocalStar.Zorn.i11 +           (LocalStar.Zorn.vv LocalStar.Zorn.i8 * LocalStar.Zorn.vv LocalStar.Zorn.i12 +             LocalStar.Zorn.vv LocalStar.Zorn.i9 * LocalStar.Zorn.vv LocalStar.Zorn.i13))) =   Bool.true"
+      ],
+      "matched_terms": [
+        "sqdist_triangle|signed_distance|prefix.*converge|conjugated_pair_outside|plane_rotation_fixed|score_step|r175Embed|frame_[JI]_apply|rinv|uniqueBit|circle|rotation.*param"
+      ]
+    },
+    {
+      "module": "Rootless_Global.G645HaarSimpleRotationBivectors",
+      "source": "Interfaces/LocalGlobalBridge/Rootless_Global/G645HaarSimpleRotationBivectors.lean",
+      "line": 57,
+      "name": "r175Embed_linearCombination",
+      "kind": "theorem",
+      "scope": "D",
+      "module_status": "kernelgeprueft",
+      "sha256": "260e55b2cd537c266168917264b6d4ee9cc6edc13d14a5aa836593dbce0bb9b8",
+      "registered_names": [
+        "LocalStar.Rootless.r175Embed_linearCombination"
+      ],
+      "registered_types": [
+        "∀ (p : LocalStar.Rootless.OmegaNode TreeN.zero) (F : LocalStar.Rootless.R175Frame p)   (x y : LocalStar.Rootless.R175Coordinates) (s t : LocalStar.Rootless.R175Scalar),   LocalStar.Rootless.r175Embed p F (LocalStar.Cliff.addV4 (LocalStar.Cliff.smulV4 s x) (LocalStar.Cliff.smulV4 t y)) =     LocalStar.Rootless.r169Frame p (LocalStar.Rootless.r175Embed p F x) (LocalStar.Rootless.r175Embed p F y) s t"
+      ],
+      "matched_terms": [
+        "sqdist_triangle|signed_distance|prefix.*converge|conjugated_pair_outside|plane_rotation_fixed|score_step|r175Embed|frame_[JI]_apply|rinv|uniqueBit|circle|rotation.*param"
+      ]
+    },
+    {
+      "module": "Rootless_Global.G645HaarSimpleRotationBivectors",
+      "source": "Interfaces/LocalGlobalBridge/Rootless_Global/G645HaarSimpleRotationBivectors.lean",
+      "line": 70,
+      "name": "r175SimpleAction_bridge",
+      "kind": "theorem",
+      "scope": "D",
+      "module_status": "kernelgeprueft",
+      "sha256": "260e55b2cd537c266168917264b6d4ee9cc6edc13d14a5aa836593dbce0bb9b8",
+      "registered_names": [
+        "LocalStar.Rootless.r175SimpleAction_bridge"
+      ],
+      "registered_types": [
+        "∀ (p : LocalStar.Rootless.OmegaNode TreeN.zero) (F : LocalStar.Rootless.R175Frame p)   (x y : LocalStar.Rootless.R175Coordinates) (U : LocalStar.Rootless.R174Vector p),   LocalStar.Rootless.r175BivAction p F (LocalStar.Rootless.r175Wedge x y) U =     LocalStar.Rootless.r175SimpleAction p (LocalStar.Rootless.r175Embed p F x) (LocalStar.Rootless.r175Embed p F y) U"
+      ],
+      "matched_terms": [
+        "sqdist_triangle|signed_distance|prefix.*converge|conjugated_pair_outside|plane_rotation_fixed|score_step|r175Embed|frame_[JI]_apply|rinv|uniqueBit|circle|rotation.*param"
+      ]
+    },
+    {
+      "module": "Rootless_Global.G648HaarAdjacentOrthogonalChart",
+      "source": "Interfaces/LocalGlobalBridge/Rootless_Global/G648HaarAdjacentOrthogonalChart.lean",
+      "line": 43,
+      "name": "r175Frame_coordinates_first",
+      "kind": "theorem",
+      "scope": "D",
+      "module_status": "kernelgeprueft",
+      "sha256": "92363f2aa15da4be70102cdc3e56ecbcdced702745c5d0ab6346ffe1716e443d",
+      "registered_names": [
+        "LocalStar.Rootless.r175Frame_coordinates_first"
+      ],
+      "registered_types": [
+        "∀ (p : LocalStar.Rootless.OmegaNode TreeN.zero) (F : LocalStar.Rootless.R175Frame p),   LocalStar.Rootless.r175Embed p F { y1 := 𝟙, y2 := 𝟘, y3 := 𝟘, y4 := 𝟘 } = F.a"
+      ],
+      "matched_terms": [
+        "sqdist_triangle|signed_distance|prefix.*converge|conjugated_pair_outside|plane_rotation_fixed|score_step|r175Embed|frame_[JI]_apply|rinv|uniqueBit|circle|rotation.*param"
+      ]
+    },
+    {
+      "module": "Rootless_Global.G648HaarAdjacentOrthogonalChart",
+      "source": "Interfaces/LocalGlobalBridge/Rootless_Global/G648HaarAdjacentOrthogonalChart.lean",
+      "line": 48,
+      "name": "r175Frame_coordinates_second",
+      "kind": "theorem",
+      "scope": "D",
+      "module_status": "kernelgeprueft",
+      "sha256": "92363f2aa15da4be70102cdc3e56ecbcdced702745c5d0ab6346ffe1716e443d",
+      "registered_names": [
+        "LocalStar.Rootless.r175Frame_coordinates_second"
+      ],
+      "registered_types": [
+        "∀ (p : LocalStar.Rootless.OmegaNode TreeN.zero) (F : LocalStar.Rootless.R175Frame p),   LocalStar.Rootless.r175Embed p F { y1 := 𝟘, y2 := 𝟙, y3 := 𝟘, y4 := 𝟘 } = F.b"
+      ],
+      "matched_terms": [
+        "sqdist_triangle|signed_distance|prefix.*converge|conjugated_pair_outside|plane_rotation_fixed|score_step|r175Embed|frame_[JI]_apply|rinv|uniqueBit|circle|rotation.*param"
+      ]
+    },
+    {
+      "module": "Rootless_Global.G648HaarAdjacentOrthogonalChart",
+      "source": "Interfaces/LocalGlobalBridge/Rootless_Global/G648HaarAdjacentOrthogonalChart.lean",
+      "line": 53,
+      "name": "r175OrthoFrame_from_cross",
+      "kind": "theorem",
+      "scope": "D",
+      "module_status": "kernelgeprueft",
+      "sha256": "92363f2aa15da4be70102cdc3e56ecbcdced702745c5d0ab6346ffe1716e443d",
+      "registered_names": [
+        "LocalStar.Rootless.r175OrthoFrame_from_cross"
+      ],
+      "registered_types": [
+        "∀ (p : LocalStar.Rootless.OmegaNode TreeN.zero) (A B C D : LocalStar.Rootless.R174Vector p)   (r t k l : LocalStar.Rootless.R175Scalar),   LocalStar.Rootless.r170OrthonormalFrame p A B →     LocalStar.Rootless.r170OrthonormalFrame p C D →       LocalStar.Rootless.omegaHaarCompletion_pair p A C = r →         LocalStar.Rootless.omegaHaarCompletion_pair p B D = t →           LocalStar.Rootless.omegaHaarCompletion_pair p A D = 𝟘 →             LocalStar.Rootless.omegaHaarCompletion_pair p B C = 𝟘 →               k * k * (𝟙 + -(r * r)) = 𝟙 →                 l * l * (𝟙 + -(t * t)) = 𝟙 →                   ∃ F,                     F.a = A ∧                       F.b = B ∧                         have s := k * (𝟙 + -(r * r));                         have w := l * (𝟙 + -(t * t));                         C = LocalStar.Rootless.r175Embed p F { y1 := r, y2 := 𝟘, y3 := s, y4 := 𝟘 } ∧                           D = LocalStar.Rootless.r175Embed p F { y1 := 𝟘, y2 := t, y3 := 𝟘, y4 := w }"
+      ],
+      "matched_terms": [
+        "sqdist_triangle|signed_distance|prefix.*converge|conjugated_pair_outside|plane_rotation_fixed|score_step|r175Embed|frame_[JI]_apply|rinv|uniqueBit|circle|rotation.*param"
+      ]
+    },
+    {
+      "module": "Rootless_Global.G659HaarTwistedLieBridge",
+      "source": "Interfaces/LocalGlobalBridge/Rootless_Global/G659HaarTwistedLieBridge.lean",
+      "line": 121,
+      "name": "r177SignedAction_twist",
+      "kind": "theorem",
+      "scope": "D",
+      "module_status": "kernelgeprueft",
+      "sha256": "300c08ac80c612fdbc8e99e8ccfb7157abed2e1f045603ae91b0a9b9e4848790",
+      "registered_names": [
+        "LocalStar.Rootless.r177SignedAction_twist"
+      ],
+      "registered_types": [
+        "∀ (p : LocalStar.Rootless.OmegaNode TreeN.zero) (F : LocalStar.Rootless.R175Frame p)   (g : LocalStar.Rootless.R175Coordinates) (S : LocalStar.Rootless.R165Endo p) (B : LocalStar.Rootless.r175Biv)   (U : LocalStar.Rootless.R174Vector p),   g.y1 * g.y1 = 𝟙 →     g.y2 * g.y2 = 𝟙 →       g.y3 * g.y3 = 𝟙 →         g.y4 * g.y4 = 𝟙 →           (∀ (x : LocalStar.Rootless.R175Coordinates),               S (LocalStar.Rootless.r175Embed p F x) =                 LocalStar.Rootless.r175Embed p F (LocalStar.Rootless.r177SignVector g x)) →             LocalStar.Rootless.r177SignedAction p F g (LocalStar.Rootless.r177SignBiv g B) U =               S (LocalStar.Rootless.r175BivAction p F B U)"
+      ],
+      "matched_terms": [
+        "sqdist_triangle|signed_distance|prefix.*converge|conjugated_pair_outside|plane_rotation_fixed|score_step|r175Embed|frame_[JI]_apply|rinv|uniqueBit|circle|rotation.*param"
+      ]
+    },
+    {
+      "module": "Rootless_Global.G663HaarSignedFrameReflection",
+      "source": "Interfaces/LocalGlobalBridge/Rootless_Global/G663HaarSignedFrameReflection.lean",
+      "line": 24,
+      "name": "r177Frame_diagonal",
+      "kind": "theorem",
+      "scope": "D",
+      "module_status": "kernelgeprueft",
+      "sha256": "5e6028a7c17d269ed8a1d23ed9172c3001a07f2f60d648dcdcfe9f0fe7b4ca7d",
+      "registered_names": [
+        "LocalStar.Rootless.r177Frame_diagonal"
+      ],
+      "registered_types": [
+        "∀ (p : LocalStar.Rootless.OmegaNode TreeN.zero) (F : LocalStar.Rootless.R175Frame p)   (S : LocalStar.Rootless.R165Endo p),   LocalStar.Rootless.R165SelfAdjoint p S →     ∀ (g : LocalStar.Rootless.R175Coordinates),       S F.a = LocalStar.Rootless.omegaHaarCompletion_scale p g.y1 F.a →         S F.b = LocalStar.Rootless.omegaHaarCompletion_scale p g.y2 F.b →           S F.c = LocalStar.Rootless.omegaHaarCompletion_scale p g.y3 F.c →             S F.d = LocalStar.Rootless.omegaHaarCompletion_scale p g.y4 F.d →               ∀ (x : LocalStar.Rootless.R175Coordinates),                 S (LocalStar.Rootless.r175Embed p F x) =                   LocalStar.Rootless.r175Embed p F (LocalStar.Rootless.r177SignVector g x)"
+      ],
+      "matched_terms": [
+        "sqdist_triangle|signed_distance|prefix.*converge|conjugated_pair_outside|plane_rotation_fixed|score_step|r175Embed|frame_[JI]_apply|rinv|uniqueBit|circle|rotation.*param"
+      ]
+    },
+    {
+      "module": "Rootless_Global.G663HaarSignedFrameReflection",
+      "source": "Interfaces/LocalGlobalBridge/Rootless_Global/G663HaarSignedFrameReflection.lean",
+      "line": 48,
+      "name": "r177Lorentz_frame_diagonal",
+      "kind": "theorem",
+      "scope": "D",
+      "module_status": "kernelgeprueft",
+      "sha256": "5e6028a7c17d269ed8a1d23ed9172c3001a07f2f60d648dcdcfe9f0fe7b4ca7d",
+      "registered_names": [
+        "LocalStar.Rootless.r177Lorentz_frame_diagonal"
+      ],
+      "registered_types": [
+        "∀ (p : LocalStar.Rootless.OmegaNode TreeN.zero) (F : LocalStar.Rootless.R175Frame p)   (P : LocalStar.Rootless.R165Endo p),   LocalStar.Rootless.R165SelfAdjoint p P →     P F.a = F.a →       P F.b = LocalStar.Rootless.omegaHaarCompletion_zero p →         P F.c = LocalStar.Rootless.omegaHaarCompletion_zero p →           P F.d = LocalStar.Rootless.omegaHaarCompletion_zero p →             ∀ (x : LocalStar.Rootless.R175Coordinates),               LocalStar.Rootless.r165ProjectorReflection p P (LocalStar.Rootless.r175Embed p F x) =                 LocalStar.Rootless.r175Embed p F                   (LocalStar.Rootless.r177SignVector LocalStar.Rootless.r177LorentzSigns x)"
+      ],
+      "matched_terms": [
+        "sqdist_triangle|signed_distance|prefix.*converge|conjugated_pair_outside|plane_rotation_fixed|score_step|r175Embed|frame_[JI]_apply|rinv|uniqueBit|circle|rotation.*param"
+      ]
+    },
+    {
+      "module": "Rootless_Global.G663HaarSignedFrameReflection",
+      "source": "Interfaces/LocalGlobalBridge/Rootless_Global/G663HaarSignedFrameReflection.lean",
+      "line": 63,
+      "name": "r177Split_frame_diagonal",
+      "kind": "theorem",
+      "scope": "D",
+      "module_status": "kernelgeprueft",
+      "sha256": "5e6028a7c17d269ed8a1d23ed9172c3001a07f2f60d648dcdcfe9f0fe7b4ca7d",
+      "registered_names": [
+        "LocalStar.Rootless.r177Split_frame_diagonal"
+      ],
+      "registered_types": [
+        "∀ (p : LocalStar.Rootless.OmegaNode TreeN.zero) (F : LocalStar.Rootless.R175Frame p)   (Q : LocalStar.Rootless.R165Endo p),   LocalStar.Rootless.R165SelfAdjoint p Q →     Q F.a = F.a →       Q F.b = LocalStar.Rootless.omegaHaarCompletion_zero p →         Q F.c = F.c →           Q F.d = LocalStar.Rootless.omegaHaarCompletion_zero p →             ∀ (x : LocalStar.Rootless.R175Coordinates),               LocalStar.Rootless.r165ProjectorReflection p Q (LocalStar.Rootless.r175Embed p F x) =                 LocalStar.Rootless.r175Embed p F (LocalStar.Rootless.r177SignVector LocalStar.Rootless.r177SplitSigns x)"
+      ],
+      "matched_terms": [
+        "sqdist_triangle|signed_distance|prefix.*converge|conjugated_pair_outside|plane_rotation_fixed|score_step|r175Embed|frame_[JI]_apply|rinv|uniqueBit|circle|rotation.*param"
+      ]
+    },
+    {
+      "module": "Rootless_Global.G663HaarSignedFrameReflection",
+      "source": "Interfaces/LocalGlobalBridge/Rootless_Global/G663HaarSignedFrameReflection.lean",
+      "line": 109,
+      "name": "r177Embed_13",
+      "kind": "theorem",
+      "scope": "D",
+      "module_status": "kernelgeprueft",
+      "sha256": "5e6028a7c17d269ed8a1d23ed9172c3001a07f2f60d648dcdcfe9f0fe7b4ca7d",
+      "registered_names": [
+        "LocalStar.Rootless.r177Embed_13"
+      ],
+      "registered_types": [
+        "∀ (p : LocalStar.Rootless.OmegaNode TreeN.zero) (F : LocalStar.Rootless.R175Frame p)   (x z : LocalStar.Rootless.R175Scalar),   LocalStar.Rootless.r175Embed p F { y1 := x, y2 := 𝟘, y3 := z, y4 := 𝟘 } = LocalStar.Rootless.r169Frame p F.a F.c x z"
+      ],
+      "matched_terms": [
+        "sqdist_triangle|signed_distance|prefix.*converge|conjugated_pair_outside|plane_rotation_fixed|score_step|r175Embed|frame_[JI]_apply|rinv|uniqueBit|circle|rotation.*param"
+      ]
+    },
+    {
+      "module": "Rootless_Global.G663HaarSignedFrameReflection",
+      "source": "Interfaces/LocalGlobalBridge/Rootless_Global/G663HaarSignedFrameReflection.lean",
+      "line": 117,
+      "name": "r177Embed_24",
+      "kind": "theorem",
+      "scope": "D",
+      "module_status": "kernelgeprueft",
+      "sha256": "5e6028a7c17d269ed8a1d23ed9172c3001a07f2f60d648dcdcfe9f0fe7b4ca7d",
+      "registered_names": [
+        "LocalStar.Rootless.r177Embed_24"
+      ],
+      "registered_types": [
+        "∀ (p : LocalStar.Rootless.OmegaNode TreeN.zero) (F : LocalStar.Rootless.R175Frame p)   (y w : LocalStar.Rootless.R175Scalar),   LocalStar.Rootless.r175Embed p F { y1 := 𝟘, y2 := y, y3 := 𝟘, y4 := w } = LocalStar.Rootless.r169Frame p F.b F.d y w"
+      ],
+      "matched_terms": [
+        "sqdist_triangle|signed_distance|prefix.*converge|conjugated_pair_outside|plane_rotation_fixed|score_step|r175Embed|frame_[JI]_apply|rinv|uniqueBit|circle|rotation.*param"
+      ]
+    },
+    {
+      "module": "Rootless_Global.G664HaarMarkedSignedPrincipalChart",
+      "source": "Interfaces/LocalGlobalBridge/Rootless_Global/G664HaarMarkedSignedPrincipalChart.lean",
+      "line": 10,
+      "name": "r177Marked_principalChart_exists",
+      "kind": "theorem",
+      "scope": "D",
+      "module_status": "kernelgeprueft",
+      "sha256": "09feafb20a89f8e19c1e2b91435d829069a5a8879698fea7da5a2bf6be8da5b0",
+      "registered_names": [
+        "LocalStar.Rootless.r177Marked_principalChart_exists"
+      ],
+      "registered_types": [
+        "∀ (p v : LocalStar.Rootless.OmegaNode TreeN.zero) (c d : TreeN) (cs ds es : List TreeN),   ListOps.NodupL cs →     ListOps.NodupL ds →       ListOps.NodupL es →         ListOps.InL c cs →           ListOps.InL d ds →             TreeN.zero.PathLT (LocalStar.countL cs) →               TreeN.zero.PathLT (LocalStar.countL ds) →                 TreeN.zero.PathLT (LocalStar.countL es) →                   𝟘 < LocalStar.Rootless.r175FirstGapQ ds →                     𝟘 < LocalStar.Rootless.r175SecondGapQ cs ds es →                       have w := LocalStar.Rootless.omegaStep TreeN.zero v c;                       have a := 𝟙 + -LocalStar.Rootless.r164MarkedShellReciprocal cs;                       have z := 𝟙 + -LocalStar.Rootless.r164MarkedShellReciprocal es;                       have B :=                         LocalStar.Rootless.r164MarkedShellProjector p w ds (LocalStar.Rootless.r163EdgeUnit p (v, c));                       have C := LocalStar.Rootless.r165ShellMode p w d ds;                       have X := LocalStar.Rootless.r168Residual p (LocalStar.Rootless.r165ShellMode p v c cs) B a;                       have Y :=                         LocalStar.Rootless.r168Residual p                           (LocalStar.Rootless.r164MarkedShellProjector p (LocalStar.Rootless.omegaStep TreeN.zero w d)                             es (LocalStar.Rootless.r163EdgeUnit p (w, d)))                           C z;                       ∃ r s t,                         𝟘 < r ∧                           𝟘 < s ∧                             𝟘 < t ∧                               ∃ F j k l n,                                 j = TreeR.ofQ (LocalStar.Rootless.r175FirstCrossQ ds) ∧                                   k * k = TreeR.ofQ (LocalStar.Rootless.r175SecondSquareQ cs ds es) ∧                                     l * l = 𝟙 + -(j * j) ∧                                       n * n = 𝟙 + -(k * k) ∧                                         𝟘 < j ∧                                           𝟘 < k ∧                                             𝟘 < l ∧                                               𝟘 < n ∧                                                 F.a = LocalStar.Rootless.omegaHaarCompletion_scale p r B ∧                                                   F.b = LocalStar.Rootless.omegaHaarCompletion_scale p s X ∧                                                     LocalStar.Rootless.omegaHaarCompletion_scale p r C =                                                         LocalStar.Rootless.r175Embed p F                                                           { y1 := j, y2 := 𝟘, y3 := l, y4 := 𝟘 } ∧                                                       LocalStar.Rootless.omegaHaarCompletion_neg p                                                           (LocalStar.Rootless.omegaHaarCompletion_scale p t Y) =                                                         LocalStar.Rootless.r175Embed p F                                                           { y1 := 𝟘, y2 := k, y3 := 𝟘, y4 := n }"
+      ],
+      "matched_terms": [
+        "sqdist_triangle|signed_distance|prefix.*converge|conjugated_pair_outside|plane_rotation_fixed|score_step|r175Embed|frame_[JI]_apply|rinv|uniqueBit|circle|rotation.*param"
+      ]
+    },
+    {
+      "module": "Rootless_Global.G665HaarLorentzFrameAdaptation",
+      "source": "Interfaces/LocalGlobalBridge/Rootless_Global/G665HaarLorentzFrameAdaptation.lean",
+      "line": 32,
+      "name": "r177RotateEmbed",
+      "kind": "theorem",
+      "scope": "D",
+      "module_status": "kernelgeprueft",
+      "sha256": "41d866e64b7ebf2cd66a10fccdf85fb214ef5d751fe4b9452b38305253243944",
+      "registered_names": [
+        "LocalStar.Rootless.r177RotateEmbed"
+      ],
+      "registered_types": [
+        "∀ (p : LocalStar.Rootless.OmegaNode TreeN.zero) (F : LocalStar.Rootless.R175Frame p)   (u v : LocalStar.Rootless.R175Scalar) (hu : u * u + v * v = 𝟙) (x : LocalStar.Rootless.R175Coordinates),   LocalStar.Rootless.r175Embed p (LocalStar.Rootless.r177RotateFrame p F u v hu) x =     LocalStar.Rootless.r175Embed p F (LocalStar.Rootless.r177RotateCoordinates u v x)"
+      ],
+      "matched_terms": [
+        "sqdist_triangle|signed_distance|prefix.*converge|conjugated_pair_outside|plane_rotation_fixed|score_step|r175Embed|frame_[JI]_apply|rinv|uniqueBit|circle|rotation.*param"
+      ]
+    },
+    {
+      "module": "Rootless_Global.G670HaarCompressionDefect",
+      "source": "Interfaces/LocalGlobalBridge/Rootless_Global/G670HaarCompressionDefect.lean",
+      "line": 98,
+      "name": "r179FrameProjection_fixed",
+      "kind": "theorem",
+      "scope": "D",
+      "module_status": "kernelgeprueft",
+      "sha256": "bc5a4164bed3dd370238a1c33f7b9aa8a49401aa0559199b743977232bea69c4",
+      "registered_names": [
+        "LocalStar.Rootless.r179FrameProjection_fixed"
+      ],
+      "registered_types": [
+        "∀ (p : LocalStar.Rootless.OmegaNode TreeN.zero) (F : LocalStar.Rootless.R175Frame p)   (x : LocalStar.Rootless.R175Coordinates),   LocalStar.Rootless.r179FrameProjection p F (LocalStar.Rootless.r175Embed p F x) = LocalStar.Rootless.r175Embed p F x"
+      ],
+      "matched_terms": [
+        "sqdist_triangle|signed_distance|prefix.*converge|conjugated_pair_outside|plane_rotation_fixed|score_step|r175Embed|frame_[JI]_apply|rinv|uniqueBit|circle|rotation.*param"
+      ]
+    },
+    {
+      "module": "Rootless_Global.G670HaarCompressionDefect",
+      "source": "Interfaces/LocalGlobalBridge/Rootless_Global/G670HaarCompressionDefect.lean",
+      "line": 103,
+      "name": "r179Frame_sector_defect",
+      "kind": "theorem",
+      "scope": "D",
+      "module_status": "kernelgeprueft",
+      "sha256": "bc5a4164bed3dd370238a1c33f7b9aa8a49401aa0559199b743977232bea69c4",
+      "registered_names": [
+        "LocalStar.Rootless.r179Frame_sector_defect"
+      ],
+      "registered_types": [
+        "∀ (p : LocalStar.Rootless.OmegaNode TreeN.zero) (F : LocalStar.Rootless.R175Frame p)   (a : LocalStar.Rootless.OmegaHaarAnchorIndex) (x y : LocalStar.Rootless.R175Coordinates),   LocalStar.Rootless.r179Defect p       (LocalStar.Rootless.r179Compression p (LocalStar.Rootless.r179FrameProjection p F)         (LocalStar.Rootless.omegaHaarCompletion_reminimize p a))       (LocalStar.Rootless.r175Embed p F x) (LocalStar.Rootless.r175Embed p F y) =     LocalStar.Rootless.omegaHaarCompletion_pair p       (LocalStar.Rootless.r179Leak p (LocalStar.Rootless.r179FrameProjection p F)         (LocalStar.Rootless.omegaHaarCompletion_reminimize p a) (LocalStar.Rootless.r175Embed p F x))       (LocalStar.Rootless.r179Leak p (LocalStar.Rootless.r179FrameProjection p F)         (LocalStar.Rootless.omegaHaarCompletion_reminimize p a) (LocalStar.Rootless.r175Embed p F y))"
+      ],
+      "matched_terms": [
+        "sqdist_triangle|signed_distance|prefix.*converge|conjugated_pair_outside|plane_rotation_fixed|score_step|r175Embed|frame_[JI]_apply|rinv|uniqueBit|circle|rotation.*param"
+      ]
+    },
+    {
+      "module": "Rootless_Global.G671HaarResponseMixture",
+      "source": "Interfaces/LocalGlobalBridge/Rootless_Global/G671HaarResponseMixture.lean",
+      "line": 88,
+      "name": "r179Frame_sector_mix_defect",
+      "kind": "theorem",
+      "scope": "D",
+      "module_status": "kernelgeprueft",
+      "sha256": "25d4236ec42e8c30e5f77ec574cd91229191aad2c43cbdda0506b5399c75b7d3",
+      "registered_names": [
+        "LocalStar.Rootless.r179Frame_sector_mix_defect"
+      ],
+      "registered_types": [
+        "∀ (p : LocalStar.Rootless.OmegaNode TreeN.zero) (F : LocalStar.Rootless.R175Frame p) (t : LocalStar.Rootless.R175Scalar)   (a d : LocalStar.Rootless.OmegaHaarAnchorIndex) (x y : LocalStar.Rootless.R175Coordinates),   have E := LocalStar.Rootless.r179FrameProjection p F;   have P := LocalStar.Rootless.omegaHaarCompletion_reminimize p a;   have Q := LocalStar.Rootless.omegaHaarCompletion_reminimize p d;   have M := LocalStar.Rootless.r179Mix p t P Q;   have U := LocalStar.Rootless.r175Embed p F x;   have V := LocalStar.Rootless.r175Embed p F y;   LocalStar.Rootless.r179Defect p (LocalStar.Rootless.r179Compression p E M) U V =     t * (𝟙 + -t) *         LocalStar.Rootless.omegaHaarCompletion_pair p (LocalStar.Rootless.omegaHaarProjectorDifference p a d U)           (LocalStar.Rootless.omegaHaarProjectorDifference p a d V) +       LocalStar.Rootless.omegaHaarCompletion_pair p (LocalStar.Rootless.r179Leak p E M U)         (LocalStar.Rootless.r179Leak p E M V)"
+      ],
+      "matched_terms": [
+        "sqdist_triangle|signed_distance|prefix.*converge|conjugated_pair_outside|plane_rotation_fixed|score_step|r175Embed|frame_[JI]_apply|rinv|uniqueBit|circle|rotation.*param"
+      ]
+    },
+    {
+      "module": "TreeAnalysis.RealOrderApartness",
+      "source": "Foundation/Completions/TreeAnalysis/RealOrderApartness.lean",
+      "line": 322,
+      "name": "rinvPos",
+      "kind": "def",
+      "scope": "D",
+      "module_status": "kernelgeprueft",
+      "sha256": "c47067fe1eea5edc71cd8ca9b596da9b2a1023a31f617872c7305336c7943719",
+      "registered_names": [],
+      "registered_types": [],
+      "matched_terms": [
+        "sqdist_triangle|signed_distance|prefix.*converge|conjugated_pair_outside|plane_rotation_fixed|score_step|r175Embed|frame_[JI]_apply|rinv|uniqueBit|circle|rotation.*param"
+      ]
+    },
+    {
+      "module": "TreeAnalysis.RealOrderApartness",
+      "source": "Foundation/Completions/TreeAnalysis/RealOrderApartness.lean",
+      "line": 324,
+      "name": "mul_rinvPos",
+      "kind": "theorem",
+      "scope": "D",
+      "module_status": "kernelgeprueft",
+      "sha256": "c47067fe1eea5edc71cd8ca9b596da9b2a1023a31f617872c7305336c7943719",
+      "registered_names": [
+        "TreeR.mul_rinvPos"
+      ],
+      "registered_types": [
+        "∀ {K : Type} [inst : TOField K] (x : TreeR K) (h : x.RPosW), x * x.rinvPos h = 𝟙"
+      ],
+      "matched_terms": [
+        "sqdist_triangle|signed_distance|prefix.*converge|conjugated_pair_outside|plane_rotation_fixed|score_step|r175Embed|frame_[JI]_apply|rinv|uniqueBit|circle|rotation.*param"
+      ]
+    },
+    {
+      "module": "TreeAnalysis.RealOrderApartness",
+      "source": "Foundation/Completions/TreeAnalysis/RealOrderApartness.lean",
+      "line": 330,
+      "name": "rinv",
+      "kind": "def",
+      "scope": "D",
+      "module_status": "kernelgeprueft",
+      "sha256": "c47067fe1eea5edc71cd8ca9b596da9b2a1023a31f617872c7305336c7943719",
+      "registered_names": [],
+      "registered_types": [],
+      "matched_terms": [
+        "sqdist_triangle|signed_distance|prefix.*converge|conjugated_pair_outside|plane_rotation_fixed|score_step|r175Embed|frame_[JI]_apply|rinv|uniqueBit|circle|rotation.*param"
+      ]
+    },
+    {
+      "module": "TreeAnalysis.RealOrderApartness",
+      "source": "Foundation/Completions/TreeAnalysis/RealOrderApartness.lean",
+      "line": 335,
+      "name": "mul_rinv",
+      "kind": "theorem",
+      "scope": "D",
+      "module_status": "kernelgeprueft",
+      "sha256": "c47067fe1eea5edc71cd8ca9b596da9b2a1023a31f617872c7305336c7943719",
+      "registered_names": [
+        "TreeR.mul_rinv"
+      ],
+      "registered_types": [
+        "∀ {K : Type} [inst : TOField K] (x : TreeR K) (h : x.ApartW), x * x.rinv h = 𝟙"
+      ],
+      "matched_terms": [
+        "sqdist_triangle|signed_distance|prefix.*converge|conjugated_pair_outside|plane_rotation_fixed|score_step|r175Embed|frame_[JI]_apply|rinv|uniqueBit|circle|rotation.*param"
+      ]
+    },
+    {
+      "module": "TreeAnalysis.RealOrderApartness",
+      "source": "Foundation/Completions/TreeAnalysis/RealOrderApartness.lean",
+      "line": 347,
+      "name": "rinv_indep",
+      "kind": "theorem",
+      "scope": "D",
+      "module_status": "kernelgeprueft",
+      "sha256": "c47067fe1eea5edc71cd8ca9b596da9b2a1023a31f617872c7305336c7943719",
+      "registered_names": [
+        "TreeR.rinv_indep"
+      ],
+      "registered_types": [
+        "∀ {K : Type} [inst : TOField K] (x : TreeR K) (h h' : x.ApartW), x.rinv h = x.rinv h'"
+      ],
+      "matched_terms": [
+        "sqdist_triangle|signed_distance|prefix.*converge|conjugated_pair_outside|plane_rotation_fixed|score_step|r175Embed|frame_[JI]_apply|rinv|uniqueBit|circle|rotation.*param"
+      ]
+    },
+    {
+      "module": "Rootless_Global.G741LabelledDtNReconstruction",
+      "source": "Interfaces/LocalGlobalBridge/Rootless_Global/G741LabelledDtNReconstruction.lean",
+      "line": 112,
+      "name": "r197NonanchorInverse_unique",
+      "kind": "theorem",
+      "scope": "D",
+      "module_status": "kernelgeprueft",
+      "sha256": "c04cafdabf2d627be11c52a15ac17cdf9fb6071e586781a8541434bd626a4a11",
+      "registered_names": [
+        "_private.Rootless_Global.G741LabelledDtNReconstruction.0.LocalStar.Rootless.r197NonanchorInverse_unique"
+      ],
+      "registered_types": [
+        "∀ {ι : Type} [inst : DecidableEq ι] (a : ι) (L : List ι),   ListOps.NodupL L →     ∀ (A B C : ι → ι → QStar),       (∀ (s t : ι), ListOps.InL s L → ListOps.InL t L → A s t = A t s) →         (∀ (s t : ι), ListOps.InL s L → ListOps.InL t L → B s t = B t s) →           (∀ (s t : ι),               ListOps.InL s L →                 ListOps.InL t L → t ≠ a → (LocalStar.sumL L fun v => A s v * B v t) = LocalStar.pt t s) →             (∀ (s t : ι),                 ListOps.InL s L →                   ListOps.InL t L → t ≠ a → (LocalStar.sumL L fun v => A s v * C v t) = LocalStar.pt t s) →               ∀ (i j : ι), ListOps.InL i L → ListOps.InL j L → i ≠ a → j ≠ a → B i j = C i j"
+      ],
+      "matched_terms": [
+        "sqdist_triangle|signed_distance|prefix.*converge|conjugated_pair_outside|plane_rotation_fixed|score_step|r175Embed|frame_[JI]_apply|rinv|uniqueBit|circle|rotation.*param"
+      ]
+    },
+    {
+      "module": "ConsolidatedR54.GeneratedCoverKernel",
+      "source": "Interfaces/LocalGlobalBridge/ConsolidatedR54/GeneratedCoverKernel.lean",
+      "line": 139,
+      "name": "r54UPowerInv",
+      "kind": "def",
+      "scope": "D",
+      "module_status": "R54_STANDALONE_KERNEL_HOSTCHECKED",
+      "sha256": "905f7c7cf63b7808e268a84bdcf76b2d18037a0291537d92804de339a46e9e4c",
+      "registered_names": [],
+      "registered_types": [],
+      "matched_terms": [
+        "sqdist_triangle|signed_distance|prefix.*converge|conjugated_pair_outside|plane_rotation_fixed|score_step|r175Embed|frame_[JI]_apply|rinv|uniqueBit|circle|rotation.*param"
+      ]
+    },
+    {
+      "module": "ConsolidatedR54.GeneratedCoverKernel",
+      "source": "Interfaces/LocalGlobalBridge/ConsolidatedR54/GeneratedCoverKernel.lean",
+      "line": 147,
+      "name": "r54UPowerInv_left",
+      "kind": "theorem",
+      "scope": "D",
+      "module_status": "R54_STANDALONE_KERNEL_HOSTCHECKED",
+      "sha256": "905f7c7cf63b7808e268a84bdcf76b2d18037a0291537d92804de339a46e9e4c",
+      "registered_names": [
+        "LocalStar.Cliff.r54UPowerInv_left"
+      ],
+      "registered_types": [
+        "∀ (x : LocalStar.Cliff.r54UPowerCarrier),   LocalStar.Cliff.r54UPowerMul (LocalStar.Cliff.r54UPowerInv x) x = LocalStar.Cliff.r54UPowerUnit"
+      ],
+      "matched_terms": [
+        "sqdist_triangle|signed_distance|prefix.*converge|conjugated_pair_outside|plane_rotation_fixed|score_step|r175Embed|frame_[JI]_apply|rinv|uniqueBit|circle|rotation.*param"
+      ]
+    },
+    {
+      "module": "RESEARCH_R246_ANCESTOR_MATRIX.R246C_AncestorInvariance",
+      "source": "PHASE_II/RESEARCH_R246_ANCESTOR_MATRIX/R246C_AncestorInvariance.lean",
+      "line": 31,
+      "name": "r246CU",
+      "kind": "abbrev",
+      "scope": "D",
+      "module_status": "HOST_CHECKED_PRODUCTIVE_MODULE",
+      "sha256": "e3becd65e9bf1b5d18a3a4e70eee168037022fe42a653c744bd14924ab168f0c",
+      "registered_names": [],
+      "registered_types": [],
+      "matched_terms": [
+        "sqdist_triangle|signed_distance|prefix.*converge|conjugated_pair_outside|plane_rotation_fixed|score_step|r175Embed|frame_[JI]_apply|rinv|uniqueBit|circle|rotation.*param"
+      ]
+    },
+    {
+      "module": "RESEARCH_R246_ANCESTOR_MATRIX.R246C_AncestorInvariance",
+      "source": "PHASE_II/RESEARCH_R246_ANCESTOR_MATRIX/R246C_AncestorInvariance.lean",
+      "line": 34,
+      "name": "r246CV",
+      "kind": "abbrev",
+      "scope": "D",
+      "module_status": "HOST_CHECKED_PRODUCTIVE_MODULE",
+      "sha256": "e3becd65e9bf1b5d18a3a4e70eee168037022fe42a653c744bd14924ab168f0c",
+      "registered_names": [],
+      "registered_types": [],
+      "matched_terms": [
+        "sqdist_triangle|signed_distance|prefix.*converge|conjugated_pair_outside|plane_rotation_fixed|score_step|r175Embed|frame_[JI]_apply|rinv|uniqueBit|circle|rotation.*param"
+      ]
+    },
+    {
+      "module": "RESEARCH_R246_ANCESTOR_MATRIX.R246C_AncestorInvariance",
+      "source": "PHASE_II/RESEARCH_R246_ANCESTOR_MATRIX/R246C_AncestorInvariance.lean",
+      "line": 39,
+      "name": "r246C_root_scale",
+      "kind": "theorem",
+      "scope": "D",
+      "module_status": "HOST_CHECKED_PRODUCTIVE_MODULE",
+      "sha256": "e3becd65e9bf1b5d18a3a4e70eee168037022fe42a653c744bd14924ab168f0c",
+      "registered_names": [
+        "LocalStar.Rootless.r246C_root_scale"
+      ],
+      "registered_types": [
+        "∀ (o : LocalStar.Rootless.OmegaNode TreeN.zero) (w : LocalStar.Rootless.R246BinaryWord) (A : TreeN → QStar),   (FinSum.sumC TreeN.one.succ fun c => A c.idx) = 𝟘 →     LocalStar.Rootless.r246CV o w A =       LocalStar.Rootless.omegaHaarCompletion_scale o (TreeR.ofQ (A TreeN.zero)) (LocalStar.Rootless.r246CU o w)"
+      ],
+      "matched_terms": [
+        "sqdist_triangle|signed_distance|prefix.*converge|conjugated_pair_outside|plane_rotation_fixed|score_step|r175Embed|frame_[JI]_apply|rinv|uniqueBit|circle|rotation.*param"
+      ]
+    },
+    {
+      "module": "RESEARCH_R246_ANCESTOR_MATRIX.R246C_AncestorInvariance",
+      "source": "PHASE_II/RESEARCH_R246_ANCESTOR_MATRIX/R246C_AncestorInvariance.lean",
+      "line": 65,
+      "name": "r246C_pair_disjoint",
+      "kind": "theorem",
+      "scope": "D",
+      "module_status": "HOST_CHECKED_PRODUCTIVE_MODULE",
+      "sha256": "e3becd65e9bf1b5d18a3a4e70eee168037022fe42a653c744bd14924ab168f0c",
+      "registered_names": [
+        "LocalStar.Rootless.r246C_pair_disjoint"
+      ],
+      "registered_types": [
+        "∀ (o : LocalStar.Rootless.OmegaNode TreeN.zero) (x y : LocalStar.Rootless.OmegaHaarAnchorIndex)   (X Y : LocalStar.Rootless.R174Vector o),   LocalStar.Rootless.omegaHaarCompletion_reminimize o x X = X →     LocalStar.Rootless.omegaHaarCompletion_reminimize o y Y = Y →       (∀ (v : LocalStar.Rootless.OmegaNode TreeN.zero),           LocalStar.Rootless.OmegaInCone TreeN.zero x.root v → ¬LocalStar.Rootless.OmegaInCone TreeN.zero y.root v) →         LocalStar.Rootless.omegaHaarCompletion_pair o X Y = 𝟘"
+      ],
+      "matched_terms": [
+        "sqdist_triangle|signed_distance|prefix.*converge|conjugated_pair_outside|plane_rotation_fixed|score_step|r175Embed|frame_[JI]_apply|rinv|uniqueBit|circle|rotation.*param"
+      ]
+    },
+    {
+      "module": "RESEARCH_R246_ANCESTOR_MATRIX.R246C_AncestorInvariance",
+      "source": "PHASE_II/RESEARCH_R246_ANCESTOR_MATRIX/R246C_AncestorInvariance.lean",
+      "line": 84,
+      "name": "r246C_cons_suffix",
+      "kind": "theorem",
+      "scope": "D",
+      "module_status": "HOST_CHECKED_PRODUCTIVE_MODULE",
+      "sha256": "e3becd65e9bf1b5d18a3a4e70eee168037022fe42a653c744bd14924ab168f0c",
+      "registered_names": [
+        "_private.RESEARCH_R246_ANCESTOR_MATRIX.R246C_AncestorInvariance.0.LocalStar.Rootless.r246C_cons_suffix"
+      ],
+      "registered_types": [
+        "∀ (c : Child TreeN.one.succ) (t : LocalStar.Rootless.R246BinaryWord), ∃ s c', c :: t = ListOps.appL s [c']"
+      ],
+      "matched_terms": [
+        "sqdist_triangle|signed_distance|prefix.*converge|conjugated_pair_outside|plane_rotation_fixed|score_step|r175Embed|frame_[JI]_apply|rinv|uniqueBit|circle|rotation.*param"
+      ]
+    },
+    {
+      "module": "RESEARCH_R246_ANCESTOR_MATRIX.R246C_AncestorInvariance",
+      "source": "PHASE_II/RESEARCH_R246_ANCESTOR_MATRIX/R246C_AncestorInvariance.lean",
+      "line": 90,
+      "name": "r246C_ancestor_fixed_bin",
+      "kind": "theorem",
+      "scope": "D",
+      "module_status": "HOST_CHECKED_PRODUCTIVE_MODULE",
+      "sha256": "e3becd65e9bf1b5d18a3a4e70eee168037022fe42a653c744bd14924ab168f0c",
+      "registered_names": [
+        "LocalStar.Rootless.r246C_ancestor_fixed_bin"
+      ],
+      "registered_types": [
+        "∀ (o : LocalStar.Rootless.OmegaNode TreeN.zero) (w : LocalStar.Rootless.R246BinaryWord),   LocalStar.Rootless.omegaHaarCompletion_reminimize o (LocalStar.Rootless.omegaHaarWitnessBinaryIndex o)       (LocalStar.Rootless.r246CU o w) =     LocalStar.Rootless.r246CU o w"
+      ],
+      "matched_terms": [
+        "sqdist_triangle|signed_distance|prefix.*converge|conjugated_pair_outside|plane_rotation_fixed|score_step|r175Embed|frame_[JI]_apply|rinv|uniqueBit|circle|rotation.*param"
+      ]
+    },
+    {
+      "module": "RESEARCH_R246_ANCESTOR_MATRIX.R246C_AncestorInvariance",
+      "source": "PHASE_II/RESEARCH_R246_ANCESTOR_MATRIX/R246C_AncestorInvariance.lean",
+      "line": 94,
+      "name": "r246C_block_fixed_self",
+      "kind": "theorem",
+      "scope": "D",
+      "module_status": "HOST_CHECKED_PRODUCTIVE_MODULE",
+      "sha256": "e3becd65e9bf1b5d18a3a4e70eee168037022fe42a653c744bd14924ab168f0c",
+      "registered_names": [
+        "LocalStar.Rootless.r246C_block_fixed_self"
+      ],
+      "registered_types": [
+        "∀ (o : LocalStar.Rootless.OmegaNode TreeN.zero) (w : LocalStar.Rootless.R246BinaryWord) (A : TreeN → QStar),   (FinSum.sumC TreeN.one.succ fun c => A c.idx) = 𝟘 →     LocalStar.Rootless.omegaHaarCompletion_reminimize o         (LocalStar.Rootless.omegaHaarWitnessBinaryIndex (LocalStar.Rootless.omegaSelectedWordNode TreeN.zero o w))         (LocalStar.Rootless.r246CV o w A) =       LocalStar.Rootless.r246CV o w A"
+      ],
+      "matched_terms": [
+        "sqdist_triangle|signed_distance|prefix.*converge|conjugated_pair_outside|plane_rotation_fixed|score_step|r175Embed|frame_[JI]_apply|rinv|uniqueBit|circle|rotation.*param"
+      ]
+    },
+    {
+      "module": "RESEARCH_R246_ANCESTOR_MATRIX.R246C_AncestorInvariance",
+      "source": "PHASE_II/RESEARCH_R246_ANCESTOR_MATRIX/R246C_AncestorInvariance.lean",
+      "line": 101,
+      "name": "r246C_ancestor_block_zero",
+      "kind": "theorem",
+      "scope": "D",
+      "module_status": "HOST_CHECKED_PRODUCTIVE_MODULE",
+      "sha256": "e3becd65e9bf1b5d18a3a4e70eee168037022fe42a653c744bd14924ab168f0c",
+      "registered_names": [
+        "LocalStar.Rootless.r246C_ancestor_block_zero"
+      ],
+      "registered_types": [
+        "∀ (o : LocalStar.Rootless.OmegaNode TreeN.zero) (w w' : LocalStar.Rootless.R246BinaryWord) (A : TreeN → QStar),   (FinSum.sumC TreeN.one.succ fun c => A c.idx) = 𝟘 →     w ≠ w' →       LocalStar.Rootless.omegaHaarCompletion_pair o (LocalStar.Rootless.r246CU o w') (LocalStar.Rootless.r246CV o w A) =         𝟘"
+      ],
+      "matched_terms": [
+        "sqdist_triangle|signed_distance|prefix.*converge|conjugated_pair_outside|plane_rotation_fixed|score_step|r175Embed|frame_[JI]_apply|rinv|uniqueBit|circle|rotation.*param"
+      ]
+    },
+    {
+      "module": "RESEARCH_R246_ANCESTOR_MATRIX.R246C_AncestorInvariance",
+      "source": "PHASE_II/RESEARCH_R246_ANCESTOR_MATRIX/R246C_AncestorInvariance.lean",
+      "line": 142,
+      "name": "r246C_scale_nil",
+      "kind": "theorem",
+      "scope": "D",
+      "module_status": "HOST_CHECKED_PRODUCTIVE_MODULE",
+      "sha256": "e3becd65e9bf1b5d18a3a4e70eee168037022fe42a653c744bd14924ab168f0c",
+      "registered_names": [
+        "LocalStar.Rootless.r246C_scale_nil"
+      ],
+      "registered_types": [
+        "∀ (c : Child TreeN.one.succ), LocalStar.Rootless.r246Scale c [] = LocalStar.Rootless.omegaHaarWitnessBinaryAmplitude c"
+      ],
+      "matched_terms": [
+        "sqdist_triangle|signed_distance|prefix.*converge|conjugated_pair_outside|plane_rotation_fixed|score_step|r175Embed|frame_[JI]_apply|rinv|uniqueBit|circle|rotation.*param"
+      ]
+    },
+    {
+      "module": "RESEARCH_R246_ANCESTOR_MATRIX.R246C_AncestorInvariance",
+      "source": "PHASE_II/RESEARCH_R246_ANCESTOR_MATRIX/R246C_AncestorInvariance.lean",
+      "line": 147,
+      "name": "r246C_cert_cons",
+      "kind": "theorem",
+      "scope": "D",
+      "module_status": "HOST_CHECKED_PRODUCTIVE_MODULE",
+      "sha256": "e3becd65e9bf1b5d18a3a4e70eee168037022fe42a653c744bd14924ab168f0c",
+      "registered_names": [
+        "_private.RESEARCH_R246_ANCESTOR_MATRIX.R246C_AncestorInvariance.0.LocalStar.Rootless.r246C_cert_cons"
+      ],
+      "registered_types": [
+        "LocalStar.PolyId.polyCheck     (LocalStar.PolyId.PE.var TreeN.zero *         (LocalStar.PolyId.PE.var TreeN.zero.succ * LocalStar.PolyId.PE.var TreeN.zero.succ.succ) +       LocalStar.PolyId.PE.var TreeN.zero *         (LocalStar.PolyId.PE.var TreeN.zero.succ * LocalStar.PolyId.PE.var TreeN.zero.succ.succ))     (LocalStar.PolyId.PE.var TreeN.zero.succ *       (LocalStar.PolyId.PE.var TreeN.zero * LocalStar.PolyId.PE.var TreeN.zero.succ.succ +         LocalStar.PolyId.PE.var TreeN.zero * LocalStar.PolyId.PE.var TreeN.zero.succ.succ)) =   Bool.true"
+      ],
+      "matched_terms": [
+        "sqdist_triangle|signed_distance|prefix.*converge|conjugated_pair_outside|plane_rotation_fixed|score_step|r175Embed|frame_[JI]_apply|rinv|uniqueBit|circle|rotation.*param"
+      ]
+    },
+    {
+      "module": "RESEARCH_R246_ANCESTOR_MATRIX.R246C_AncestorInvariance",
+      "source": "PHASE_II/RESEARCH_R246_ANCESTOR_MATRIX/R246C_AncestorInvariance.lean",
+      "line": 153,
+      "name": "r246C_scale_cons",
+      "kind": "theorem",
+      "scope": "D",
+      "module_status": "HOST_CHECKED_PRODUCTIVE_MODULE",
+      "sha256": "e3becd65e9bf1b5d18a3a4e70eee168037022fe42a653c744bd14924ab168f0c",
+      "registered_names": [
+        "LocalStar.Rootless.r246C_scale_cons"
+      ],
+      "registered_types": [
+        "∀ (c x : Child TreeN.one.succ) (s : LocalStar.Rootless.R246BinaryWord),   LocalStar.Rootless.r246Scale c (x :: s) = LocalStar.Rootless.r242HalfQ * LocalStar.Rootless.r246Scale c s"
+      ],
+      "matched_terms": [
+        "sqdist_triangle|signed_distance|prefix.*converge|conjugated_pair_outside|plane_rotation_fixed|score_step|r175Embed|frame_[JI]_apply|rinv|uniqueBit|circle|rotation.*param"
+      ]
+    },
+    {
+      "module": "RESEARCH_R246_ANCESTOR_MATRIX.R246C_AncestorInvariance",
+      "source": "PHASE_II/RESEARCH_R246_ANCESTOR_MATRIX/R246C_AncestorInvariance.lean",
+      "line": 162,
+      "name": "r246C_amp_sq",
+      "kind": "theorem",
+      "scope": "D",
+      "module_status": "HOST_CHECKED_PRODUCTIVE_MODULE",
+      "sha256": "e3becd65e9bf1b5d18a3a4e70eee168037022fe42a653c744bd14924ab168f0c",
+      "registered_names": [
+        "LocalStar.Rootless.r246C_amp_sq"
+      ],
+      "registered_types": [
+        "∀ (c : Child TreeN.one.succ),   LocalStar.Rootless.omegaHaarWitnessBinaryAmplitude c * LocalStar.Rootless.omegaHaarWitnessBinaryAmplitude c = 𝟙"
+      ],
+      "matched_terms": [
+        "sqdist_triangle|signed_distance|prefix.*converge|conjugated_pair_outside|plane_rotation_fixed|score_step|r175Embed|frame_[JI]_apply|rinv|uniqueBit|circle|rotation.*param"
+      ]
+    },
+    {
+      "module": "RESEARCH_R246_ANCESTOR_MATRIX.R246C_AncestorInvariance",
+      "source": "PHASE_II/RESEARCH_R246_ANCESTOR_MATRIX/R246C_AncestorInvariance.lean",
+      "line": 171,
+      "name": "r246CEta",
+      "kind": "def",
+      "scope": "D",
+      "module_status": "HOST_CHECKED_PRODUCTIVE_MODULE",
+      "sha256": "e3becd65e9bf1b5d18a3a4e70eee168037022fe42a653c744bd14924ab168f0c",
+      "registered_names": [],
+      "registered_types": [],
+      "matched_terms": [
+        "sqdist_triangle|signed_distance|prefix.*converge|conjugated_pair_outside|plane_rotation_fixed|score_step|r175Embed|frame_[JI]_apply|rinv|uniqueBit|circle|rotation.*param"
+      ]
+    },
+    {
+      "module": "RESEARCH_R246_ANCESTOR_MATRIX.R246C_AncestorInvariance",
+      "source": "PHASE_II/RESEARCH_R246_ANCESTOR_MATRIX/R246C_AncestorInvariance.lean",
+      "line": 176,
+      "name": "r246C_eta_cons",
+      "kind": "theorem",
+      "scope": "D",
+      "module_status": "HOST_CHECKED_PRODUCTIVE_MODULE",
+      "sha256": "e3becd65e9bf1b5d18a3a4e70eee168037022fe42a653c744bd14924ab168f0c",
+      "registered_names": [
+        "LocalStar.Rootless.r246C_eta_cons"
+      ],
+      "registered_types": [
+        "∀ (o : LocalStar.Rootless.OmegaNode TreeN.zero) (x : Child TreeN.one.succ) (π : LocalStar.Rootless.R246BinaryWord),   LocalStar.Rootless.r246CEta o (x :: π) =     LocalStar.Rootless.omegaHaarCompletion_add o       (LocalStar.Rootless.omegaHaarCompletion_scale o (TreeR.ofQ LocalStar.Rootless.r242HalfQ)         (LocalStar.Rootless.r246CEta o π))       (LocalStar.Rootless.omegaHaarCompletion_scale o (TreeR.ofQ (LocalStar.Rootless.omegaHaarWitnessBinaryAmplitude x))         (LocalStar.Rootless.r246CU o π))"
+      ],
+      "matched_terms": [
+        "sqdist_triangle|signed_distance|prefix.*converge|conjugated_pair_outside|plane_rotation_fixed|score_step|r175Embed|frame_[JI]_apply|rinv|uniqueBit|circle|rotation.*param"
+      ]
+    },
+    {
+      "module": "RESEARCH_R246_ANCESTOR_MATRIX.R246C_AncestorInvariance",
+      "source": "PHASE_II/RESEARCH_R246_ANCESTOR_MATRIX/R246C_AncestorInvariance.lean",
+      "line": 180,
+      "name": "r246C_eta_fixed",
+      "kind": "theorem",
+      "scope": "D",
+      "module_status": "HOST_CHECKED_PRODUCTIVE_MODULE",
+      "sha256": "e3becd65e9bf1b5d18a3a4e70eee168037022fe42a653c744bd14924ab168f0c",
+      "registered_names": [
+        "LocalStar.Rootless.r246C_eta_fixed"
+      ],
+      "registered_types": [
+        "∀ (o : LocalStar.Rootless.OmegaNode TreeN.zero) (π : LocalStar.Rootless.R246BinaryWord),   LocalStar.Rootless.omegaHaarCompletion_reminimize o (LocalStar.Rootless.omegaHaarWitnessBinaryIndex o)       (LocalStar.Rootless.r246CEta o π) =     LocalStar.Rootless.r246CEta o π"
+      ],
+      "matched_terms": [
+        "sqdist_triangle|signed_distance|prefix.*converge|conjugated_pair_outside|plane_rotation_fixed|score_step|r175Embed|frame_[JI]_apply|rinv|uniqueBit|circle|rotation.*param"
+      ]
+    },
+    {
+      "module": "RESEARCH_R246_ANCESTOR_MATRIX.R246C_AncestorInvariance",
+      "source": "PHASE_II/RESEARCH_R246_ANCESTOR_MATRIX/R246C_AncestorInvariance.lean",
+      "line": 188,
+      "name": "r246C_not_self_anc",
+      "kind": "theorem",
+      "scope": "D",
+      "module_status": "HOST_CHECKED_PRODUCTIVE_MODULE",
+      "sha256": "e3becd65e9bf1b5d18a3a4e70eee168037022fe42a653c744bd14924ab168f0c",
+      "registered_names": [
+        "_private.RESEARCH_R246_ANCESTOR_MATRIX.R246C_AncestorInvariance.0.LocalStar.Rootless.r246C_not_self_anc"
+      ],
+      "registered_types": [
+        "∀ (w : LocalStar.Rootless.R246BinaryWord), ¬∃ s c, w = ListOps.appL (ListOps.appL s [c]) w"
+      ],
+      "matched_terms": [
+        "sqdist_triangle|signed_distance|prefix.*converge|conjugated_pair_outside|plane_rotation_fixed|score_step|r175Embed|frame_[JI]_apply|rinv|uniqueBit|circle|rotation.*param"
+      ]
+    },
+    {
+      "module": "RESEARCH_R246_ANCESTOR_MATRIX.R246C_AncestorInvariance",
+      "source": "PHASE_II/RESEARCH_R246_ANCESTOR_MATRIX/R246C_AncestorInvariance.lean",
+      "line": 198,
+      "name": "r246C_eta_pair_off",
+      "kind": "theorem",
+      "scope": "D",
+      "module_status": "HOST_CHECKED_PRODUCTIVE_MODULE",
+      "sha256": "e3becd65e9bf1b5d18a3a4e70eee168037022fe42a653c744bd14924ab168f0c",
+      "registered_names": [
+        "LocalStar.Rootless.r246C_eta_pair_off"
+      ],
+      "registered_types": [
+        "∀ (o : LocalStar.Rootless.OmegaNode TreeN.zero) (π w : LocalStar.Rootless.R246BinaryWord) (A : TreeN → QStar),   (FinSum.sumC TreeN.one.succ fun c => A c.idx) = 𝟘 →     (¬∃ s c, π = ListOps.appL (ListOps.appL s [c]) w) →       LocalStar.Rootless.omegaHaarCompletion_pair o (LocalStar.Rootless.r246CEta o π)           (LocalStar.Rootless.r246CV o w A) =         𝟘"
+      ],
+      "matched_terms": [
+        "sqdist_triangle|signed_distance|prefix.*converge|conjugated_pair_outside|plane_rotation_fixed|score_step|r175Embed|frame_[JI]_apply|rinv|uniqueBit|circle|rotation.*param"
+      ]
+    },
+    {
+      "module": "RESEARCH_R246_ANCESTOR_MATRIX.R246C_AncestorInvariance",
+      "source": "PHASE_II/RESEARCH_R246_ANCESTOR_MATRIX/R246C_AncestorInvariance.lean",
+      "line": 215,
+      "name": "r246C_cert_anc",
+      "kind": "theorem",
+      "scope": "D",
+      "module_status": "HOST_CHECKED_PRODUCTIVE_MODULE",
+      "sha256": "e3becd65e9bf1b5d18a3a4e70eee168037022fe42a653c744bd14924ab168f0c",
+      "registered_names": [
+        "_private.RESEARCH_R246_ANCESTOR_MATRIX.R246C_AncestorInvariance.0.LocalStar.Rootless.r246C_cert_anc"
+      ],
+      "registered_types": [
+        "LocalStar.PolyId.polyCheck     (LocalStar.PolyId.PE.var TreeN.zero *       (LocalStar.PolyId.PE.var TreeN.zero.succ * LocalStar.PolyId.PE.var TreeN.zero.succ.succ))     (LocalStar.PolyId.PE.var TreeN.zero.succ *       (LocalStar.PolyId.PE.var TreeN.zero * LocalStar.PolyId.PE.var TreeN.zero.succ.succ)) =   Bool.true"
+      ],
+      "matched_terms": [
+        "sqdist_triangle|signed_distance|prefix.*converge|conjugated_pair_outside|plane_rotation_fixed|score_step|r175Embed|frame_[JI]_apply|rinv|uniqueBit|circle|rotation.*param"
+      ]
+    },
+    {
+      "module": "RESEARCH_R246_ANCESTOR_MATRIX.R246C_AncestorInvariance",
+      "source": "PHASE_II/RESEARCH_R246_ANCESTOR_MATRIX/R246C_AncestorInvariance.lean",
+      "line": 219,
+      "name": "r246C_eta_pair_anc",
+      "kind": "theorem",
+      "scope": "D",
+      "module_status": "HOST_CHECKED_PRODUCTIVE_MODULE",
+      "sha256": "e3becd65e9bf1b5d18a3a4e70eee168037022fe42a653c744bd14924ab168f0c",
+      "registered_names": [
+        "LocalStar.Rootless.r246C_eta_pair_anc"
+      ],
+      "registered_types": [
+        "∀ (o : LocalStar.Rootless.OmegaNode TreeN.zero) (s : LocalStar.Rootless.R246BinaryWord) (c : Child TreeN.one.succ)   (w : LocalStar.Rootless.R246BinaryWord) (A : TreeN → QStar),   (FinSum.sumC TreeN.one.succ fun c => A c.idx) = 𝟘 →     LocalStar.Rootless.omegaHaarCompletion_pair o (LocalStar.Rootless.r246CEta o (ListOps.appL (ListOps.appL s [c]) w))         (LocalStar.Rootless.r246CV o w A) =       TreeR.ofQ (A TreeN.zero) * TreeR.ofQ (LocalStar.Rootless.r246Scale c s)"
+      ],
+      "matched_terms": [
+        "sqdist_triangle|signed_distance|prefix.*converge|conjugated_pair_outside|plane_rotation_fixed|score_step|r175Embed|frame_[JI]_apply|rinv|uniqueBit|circle|rotation.*param"
+      ]
+    },
+    {
+      "module": "RESEARCH_R246_ANCESTOR_MATRIX.R246C_AncestorInvariance",
+      "source": "PHASE_II/RESEARCH_R246_ANCESTOR_MATRIX/R246C_AncestorInvariance.lean",
+      "line": 248,
+      "name": "r246C_scale_cancel",
+      "kind": "theorem",
+      "scope": "D",
+      "module_status": "HOST_CHECKED_PRODUCTIVE_MODULE",
+      "sha256": "e3becd65e9bf1b5d18a3a4e70eee168037022fe42a653c744bd14924ab168f0c",
+      "registered_names": [
+        "LocalStar.Rootless.r246C_scale_cancel"
+      ],
+      "registered_types": [
+        "∀ (o : LocalStar.Rootless.OmegaNode TreeN.zero) (r : QStar),   r ≠ 𝟘 →     ∀ (X Y : LocalStar.Rootless.R174Vector o),       LocalStar.Rootless.omegaHaarCompletion_scale o (TreeR.ofQ r) X =           LocalStar.Rootless.omegaHaarCompletion_scale o (TreeR.ofQ r) Y →         X = Y"
+      ],
+      "matched_terms": [
+        "sqdist_triangle|signed_distance|prefix.*converge|conjugated_pair_outside|plane_rotation_fixed|score_step|r175Embed|frame_[JI]_apply|rinv|uniqueBit|circle|rotation.*param"
+      ]
+    },
+    {
+      "module": "RESEARCH_R246_ANCESTOR_MATRIX.R246C_AncestorInvariance",
+      "source": "PHASE_II/RESEARCH_R246_ANCESTOR_MATRIX/R246C_AncestorInvariance.lean",
+      "line": 255,
+      "name": "r246C_real_cancel",
+      "kind": "theorem",
+      "scope": "D",
+      "module_status": "HOST_CHECKED_PRODUCTIVE_MODULE",
+      "sha256": "e3becd65e9bf1b5d18a3a4e70eee168037022fe42a653c744bd14924ab168f0c",
+      "registered_names": [
+        "LocalStar.Rootless.r246C_real_cancel"
+      ],
+      "registered_types": [
+        "∀ (r : QStar), r ≠ 𝟘 → ∀ (x : TreeR QStar), TreeR.ofQ r * x = 𝟘 → x = 𝟘"
+      ],
+      "matched_terms": [
+        "sqdist_triangle|signed_distance|prefix.*converge|conjugated_pair_outside|plane_rotation_fixed|score_step|r175Embed|frame_[JI]_apply|rinv|uniqueBit|circle|rotation.*param"
+      ]
+    },
+    {
+      "module": "RESEARCH_R246_ANCESTOR_MATRIX.R246C_AncestorInvariance",
+      "source": "PHASE_II/RESEARCH_R246_ANCESTOR_MATRIX/R246C_AncestorInvariance.lean",
+      "line": 263,
+      "name": "r246C_Q_ancestor",
+      "kind": "theorem",
+      "scope": "D",
+      "module_status": "HOST_CHECKED_PRODUCTIVE_MODULE",
+      "sha256": "e3becd65e9bf1b5d18a3a4e70eee168037022fe42a653c744bd14924ab168f0c",
+      "registered_names": [
+        "LocalStar.Rootless.r246C_Q_ancestor"
+      ],
+      "registered_types": [
+        "∀ (o : LocalStar.Rootless.OmegaNode TreeN.zero) (s : LocalStar.Rootless.R246BinaryWord) (c : Child TreeN.one.succ)   (w : LocalStar.Rootless.R246BinaryWord) (b : TreeN),   LocalStar.Rootless.omegaHaarCompletion_reminimize o       { root := LocalStar.Rootless.omegaSelectedWordNode TreeN.zero o (ListOps.appL (ListOps.appL s [c]) w),         b := b.succ }       (LocalStar.Rootless.r246CU o w) =     LocalStar.Rootless.omegaHaarCompletion_scale o (TreeR.ofQ (LocalStar.Rootless.r246Scale c s))       (LocalStar.Rootless.r246Profile o         (LocalStar.Rootless.omegaSelectedWordNode TreeN.zero o (ListOps.appL (ListOps.appL s [c]) w)) b)"
+      ],
+      "matched_terms": [
+        "sqdist_triangle|signed_distance|prefix.*converge|conjugated_pair_outside|plane_rotation_fixed|score_step|r175Embed|frame_[JI]_apply|rinv|uniqueBit|circle|rotation.*param"
+      ]
+    },
+    {
+      "module": "RESEARCH_R246_ANCESTOR_MATRIX.R246C_AncestorInvariance",
+      "source": "PHASE_II/RESEARCH_R246_ANCESTOR_MATRIX/R246C_AncestorInvariance.lean",
+      "line": 271,
+      "name": "r246C_Q_profile",
+      "kind": "theorem",
+      "scope": "D",
+      "module_status": "HOST_CHECKED_PRODUCTIVE_MODULE",
+      "sha256": "e3becd65e9bf1b5d18a3a4e70eee168037022fe42a653c744bd14924ab168f0c",
+      "registered_names": [
+        "LocalStar.Rootless.r246C_Q_profile"
+      ],
+      "registered_types": [
+        "∀ (o : LocalStar.Rootless.OmegaNode TreeN.zero) (s : LocalStar.Rootless.R246BinaryWord) (c : Child TreeN.one.succ)   (w : LocalStar.Rootless.R246BinaryWord) (b : TreeN),   LocalStar.Rootless.omegaHaarCompletion_reminimize o       { root := LocalStar.Rootless.omegaSelectedWordNode TreeN.zero o (ListOps.appL (ListOps.appL s [c]) w),         b := b.succ }       (LocalStar.Rootless.r246Profile o         (LocalStar.Rootless.omegaSelectedWordNode TreeN.zero o (ListOps.appL (ListOps.appL s [c]) w)) b) =     LocalStar.Rootless.r246Profile o       (LocalStar.Rootless.omegaSelectedWordNode TreeN.zero o (ListOps.appL (ListOps.appL s [c]) w)) b"
+      ],
+      "matched_terms": [
+        "sqdist_triangle|signed_distance|prefix.*converge|conjugated_pair_outside|plane_rotation_fixed|score_step|r175Embed|frame_[JI]_apply|rinv|uniqueBit|circle|rotation.*param"
+      ]
+    },
+    {
+      "module": "RESEARCH_R246_ANCESTOR_MATRIX.R246C_AncestorInvariance",
+      "source": "PHASE_II/RESEARCH_R246_ANCESTOR_MATRIX/R246C_AncestorInvariance.lean",
+      "line": 281,
+      "name": "r246C_profile_self",
+      "kind": "theorem",
+      "scope": "D",
+      "module_status": "HOST_CHECKED_PRODUCTIVE_MODULE",
+      "sha256": "e3becd65e9bf1b5d18a3a4e70eee168037022fe42a653c744bd14924ab168f0c",
+      "registered_names": [
+        "LocalStar.Rootless.r246C_profile_self"
+      ],
+      "registered_types": [
+        "∀ (o root : LocalStar.Rootless.OmegaNode TreeN.zero) (b : TreeN),   LocalStar.Rootless.omegaHaarCompletion_pair o (LocalStar.Rootless.r246Profile o root b)       (LocalStar.Rootless.r246Profile o root b) =     TreeR.ofQ (LocalStar.Rootless.r244Lambda b)"
+      ],
+      "matched_terms": [
+        "sqdist_triangle|signed_distance|prefix.*converge|conjugated_pair_outside|plane_rotation_fixed|score_step|r175Embed|frame_[JI]_apply|rinv|uniqueBit|circle|rotation.*param"
+      ]
+    },
+    {
+      "module": "RESEARCH_R246_ANCESTOR_MATRIX.R246C_AncestorInvariance",
+      "source": "PHASE_II/RESEARCH_R246_ANCESTOR_MATRIX/R246C_AncestorInvariance.lean",
+      "line": 285,
+      "name": "r246C_profile_ancestor_pair",
+      "kind": "theorem",
+      "scope": "D",
+      "module_status": "HOST_CHECKED_PRODUCTIVE_MODULE",
+      "sha256": "e3becd65e9bf1b5d18a3a4e70eee168037022fe42a653c744bd14924ab168f0c",
+      "registered_names": [
+        "LocalStar.Rootless.r246C_profile_ancestor_pair"
+      ],
+      "registered_types": [
+        "∀ (o : LocalStar.Rootless.OmegaNode TreeN.zero) (s : LocalStar.Rootless.R246BinaryWord) (c : Child TreeN.one.succ)   (w : LocalStar.Rootless.R246BinaryWord) (b : TreeN),   LocalStar.Rootless.omegaHaarCompletion_pair o       (LocalStar.Rootless.r246Profile o         (LocalStar.Rootless.omegaSelectedWordNode TreeN.zero o (ListOps.appL (ListOps.appL s [c]) w)) b)       (LocalStar.Rootless.r246CU o w) =     TreeR.ofQ (LocalStar.Rootless.r246Scale c s) * TreeR.ofQ (LocalStar.Rootless.r244Lambda b)"
+      ],
+      "matched_terms": [
+        "sqdist_triangle|signed_distance|prefix.*converge|conjugated_pair_outside|plane_rotation_fixed|score_step|r175Embed|frame_[JI]_apply|rinv|uniqueBit|circle|rotation.*param"
+      ]
+    },
+    {
+      "module": "RESEARCH_R246_ANCESTOR_MATRIX.R246C_AncestorInvariance",
+      "source": "PHASE_II/RESEARCH_R246_ANCESTOR_MATRIX/R246C_AncestorInvariance.lean",
+      "line": 292,
+      "name": "r246C_ne_of_below",
+      "kind": "theorem",
+      "scope": "D",
+      "module_status": "HOST_CHECKED_PRODUCTIVE_MODULE",
+      "sha256": "e3becd65e9bf1b5d18a3a4e70eee168037022fe42a653c744bd14924ab168f0c",
+      "registered_names": [
+        "_private.RESEARCH_R246_ANCESTOR_MATRIX.R246C_AncestorInvariance.0.LocalStar.Rootless.r246C_ne_of_below"
+      ],
+      "registered_types": [
+        "∀ (w u s : LocalStar.Rootless.R246BinaryWord) (c : Child TreeN.one.succ),   ListOps.appL u (ListOps.appL (ListOps.appL s [c]) w) ≠ w"
+      ],
+      "matched_terms": [
+        "sqdist_triangle|signed_distance|prefix.*converge|conjugated_pair_outside|plane_rotation_fixed|score_step|r175Embed|frame_[JI]_apply|rinv|uniqueBit|circle|rotation.*param"
+      ]
+    },
+    {
+      "module": "RESEARCH_R246_ANCESTOR_MATRIX.R246C_AncestorInvariance",
+      "source": "PHASE_II/RESEARCH_R246_ANCESTOR_MATRIX/R246C_AncestorInvariance.lean",
+      "line": 303,
+      "name": "r246C_ne_ext",
+      "kind": "theorem",
+      "scope": "D",
+      "module_status": "HOST_CHECKED_PRODUCTIVE_MODULE",
+      "sha256": "e3becd65e9bf1b5d18a3a4e70eee168037022fe42a653c744bd14924ab168f0c",
+      "registered_names": [
+        "LocalStar.Rootless.r246C_ne_ext"
+      ],
+      "registered_types": [
+        "∀ (x s : LocalStar.Rootless.R246BinaryWord) (c : Child TreeN.one.succ) (u : LocalStar.Rootless.R246BinaryWord),   ListOps.appL (ListOps.appL s [c]) (ListOps.appL u x) ≠ x"
+      ],
+      "matched_terms": [
+        "sqdist_triangle|signed_distance|prefix.*converge|conjugated_pair_outside|plane_rotation_fixed|score_step|r175Embed|frame_[JI]_apply|rinv|uniqueBit|circle|rotation.*param"
+      ]
+    },
+    {
+      "module": "RESEARCH_R246_ANCESTOR_MATRIX.R246C_AncestorInvariance",
+      "source": "PHASE_II/RESEARCH_R246_ANCESTOR_MATRIX/R246C_AncestorInvariance.lean",
+      "line": 313,
+      "name": "r246C_profile_below_zero",
+      "kind": "theorem",
+      "scope": "D",
+      "module_status": "HOST_CHECKED_PRODUCTIVE_MODULE",
+      "sha256": "e3becd65e9bf1b5d18a3a4e70eee168037022fe42a653c744bd14924ab168f0c",
+      "registered_names": [
+        "LocalStar.Rootless.r246C_profile_below_zero"
+      ],
+      "registered_types": [
+        "∀ (o : LocalStar.Rootless.OmegaNode TreeN.zero) (s : LocalStar.Rootless.R246BinaryWord) (c : Child TreeN.one.succ)   (w : LocalStar.Rootless.R246BinaryWord) (b : TreeN) (u : LocalStar.Rootless.R246BinaryWord) (A : TreeN → QStar),   (FinSum.sumC TreeN.one.succ fun c => A c.idx) = 𝟘 →     LocalStar.Rootless.omegaHaarCompletion_pair o         (LocalStar.Rootless.r246Profile o           (LocalStar.Rootless.omegaSelectedWordNode TreeN.zero o (ListOps.appL (ListOps.appL s [c]) w)) b)         (LocalStar.Rootless.r246CV o (ListOps.appL u (ListOps.appL (ListOps.appL s [c]) w)) A) =       𝟘"
+      ],
+      "matched_terms": [
+        "sqdist_triangle|signed_distance|prefix.*converge|conjugated_pair_outside|plane_rotation_fixed|score_step|r175Embed|frame_[JI]_apply|rinv|uniqueBit|circle|rotation.*param"
+      ]
+    },
+    {
+      "module": "RESEARCH_R246_ANCESTOR_MATRIX.R246C_AncestorInvariance",
+      "source": "PHASE_II/RESEARCH_R246_ANCESTOR_MATRIX/R246C_AncestorInvariance.lean",
+      "line": 333,
+      "name": "r246C_trichotomy",
+      "kind": "theorem",
+      "scope": "D",
+      "module_status": "HOST_CHECKED_PRODUCTIVE_MODULE",
+      "sha256": "e3becd65e9bf1b5d18a3a4e70eee168037022fe42a653c744bd14924ab168f0c",
+      "registered_names": [
+        "LocalStar.Rootless.r246C_trichotomy"
+      ],
+      "registered_types": [
+        "∀ (o : LocalStar.Rootless.OmegaNode TreeN.zero) (π wb : LocalStar.Rootless.R246BinaryWord),   (∃ u, wb = ListOps.appL u π) ∨     (∃ s c, π = ListOps.appL (ListOps.appL s [c]) wb) ∨       ∀ (v : LocalStar.Rootless.OmegaNode TreeN.zero),         LocalStar.Rootless.OmegaInCone TreeN.zero (LocalStar.Rootless.omegaSelectedWordNode TreeN.zero o π) v →           ¬LocalStar.Rootless.OmegaInCone TreeN.zero (LocalStar.Rootless.omegaSelectedWordNode TreeN.zero o wb) v"
+      ],
+      "matched_terms": [
+        "sqdist_triangle|signed_distance|prefix.*converge|conjugated_pair_outside|plane_rotation_fixed|score_step|r175Embed|frame_[JI]_apply|rinv|uniqueBit|circle|rotation.*param"
+      ]
+    },
+    {
+      "module": "RESEARCH_R246_ANCESTOR_MATRIX.R246C_AncestorInvariance",
+      "source": "PHASE_II/RESEARCH_R246_ANCESTOR_MATRIX/R246C_AncestorInvariance.lean",
+      "line": 359,
+      "name": "r246C_cert_cancel",
+      "kind": "theorem",
+      "scope": "D",
+      "module_status": "HOST_CHECKED_PRODUCTIVE_MODULE",
+      "sha256": "e3becd65e9bf1b5d18a3a4e70eee168037022fe42a653c744bd14924ab168f0c",
+      "registered_names": [
+        "_private.RESEARCH_R246_ANCESTOR_MATRIX.R246C_AncestorInvariance.0.LocalStar.Rootless.r246C_cert_cancel"
+      ],
+      "registered_types": [
+        "LocalStar.PolyId.polyCheck     (LocalStar.PolyId.PE.var TreeN.zero *         (LocalStar.PolyId.PE.var TreeN.zero.succ * LocalStar.PolyId.PE.var TreeN.zero.succ.succ) +       -(LocalStar.PolyId.PE.var TreeN.zero.succ.succ *           (LocalStar.PolyId.PE.var TreeN.zero * LocalStar.PolyId.PE.var TreeN.zero.succ)))     LocalStar.PolyId.PE.zero =   Bool.true"
+      ],
+      "matched_terms": [
+        "sqdist_triangle|signed_distance|prefix.*converge|conjugated_pair_outside|plane_rotation_fixed|score_step|r175Embed|frame_[JI]_apply|rinv|uniqueBit|circle|rotation.*param"
+      ]
+    },
+    {
+      "module": "RESEARCH_R246_ANCESTOR_MATRIX.R246C_AncestorInvariance",
+      "source": "PHASE_II/RESEARCH_R246_ANCESTOR_MATRIX/R246C_AncestorInvariance.lean",
+      "line": 365,
+      "name": "r246C_profile_projection",
+      "kind": "theorem",
+      "scope": "D",
+      "module_status": "HOST_CHECKED_PRODUCTIVE_MODULE",
+      "sha256": "e3becd65e9bf1b5d18a3a4e70eee168037022fe42a653c744bd14924ab168f0c",
+      "registered_names": [
+        "LocalStar.Rootless.r246C_profile_projection"
+      ],
+      "registered_types": [
+        "∀ (o : LocalStar.Rootless.OmegaNode TreeN.zero) (s0 : LocalStar.Rootless.R246BinaryWord) (c0 : Child TreeN.one.succ)   (w0 : LocalStar.Rootless.R246BinaryWord) (b : TreeN),   LocalStar.Rootless.omegaHaarCompletion_reminimize o (LocalStar.Rootless.omegaHaarWitnessBinaryIndex o)       (LocalStar.Rootless.r246Profile o         (LocalStar.Rootless.omegaSelectedWordNode TreeN.zero o (ListOps.appL (ListOps.appL s0 [c0]) w0)) b) =     LocalStar.Rootless.omegaHaarCompletion_scale o (TreeR.ofQ (LocalStar.Rootless.r244Lambda b))       (LocalStar.Rootless.r246CEta o (ListOps.appL (ListOps.appL s0 [c0]) w0))"
+      ],
+      "matched_terms": [
+        "sqdist_triangle|signed_distance|prefix.*converge|conjugated_pair_outside|plane_rotation_fixed|score_step|r175Embed|frame_[JI]_apply|rinv|uniqueBit|circle|rotation.*param"
+      ]
+    },
+    {
+      "module": "RESEARCH_R246_ANCESTOR_MATRIX.R246C_AncestorInvariance",
+      "source": "PHASE_II/RESEARCH_R246_ANCESTOR_MATRIX/R246C_AncestorInvariance.lean",
+      "line": 402,
+      "name": "r246C_ancestor_action",
+      "kind": "theorem",
+      "scope": "D",
+      "module_status": "HOST_CHECKED_PRODUCTIVE_MODULE",
+      "sha256": "e3becd65e9bf1b5d18a3a4e70eee168037022fe42a653c744bd14924ab168f0c",
+      "registered_names": [
+        "LocalStar.Rootless.r246C_ancestor_action"
+      ],
+      "registered_types": [
+        "∀ (o : LocalStar.Rootless.OmegaNode TreeN.zero) (s : LocalStar.Rootless.R246BinaryWord) (c : Child TreeN.one.succ)   (w : LocalStar.Rootless.R246BinaryWord) (b : TreeN),   LocalStar.Rootless.omegaHaarAngle o (LocalStar.Rootless.omegaHaarWitnessBinaryIndex o)       { root := LocalStar.Rootless.omegaSelectedWordNode TreeN.zero o (ListOps.appL (ListOps.appL s [c]) w),         b := b.succ }       (LocalStar.Rootless.r246CU o w) =     LocalStar.Rootless.omegaHaarCompletion_scale o       (TreeR.ofQ (LocalStar.Rootless.r246Scale c s) * TreeR.ofQ (LocalStar.Rootless.r244Lambda b))       (LocalStar.Rootless.r246CEta o (ListOps.appL (ListOps.appL s [c]) w))"
+      ],
+      "matched_terms": [
+        "sqdist_triangle|signed_distance|prefix.*converge|conjugated_pair_outside|plane_rotation_fixed|score_step|r175Embed|frame_[JI]_apply|rinv|uniqueBit|circle|rotation.*param"
+      ]
+    },
+    {
+      "module": "RESEARCH_R246_ANCESTOR_MATRIX.R246C_AncestorInvariance",
+      "source": "PHASE_II/RESEARCH_R246_ANCESTOR_MATRIX/R246C_AncestorInvariance.lean",
+      "line": 412,
+      "name": "r246CWitAmp",
+      "kind": "abbrev",
+      "scope": "D",
+      "module_status": "HOST_CHECKED_PRODUCTIVE_MODULE",
+      "sha256": "e3becd65e9bf1b5d18a3a4e70eee168037022fe42a653c744bd14924ab168f0c",
+      "registered_names": [],
+      "registered_types": [],
+      "matched_terms": [
+        "sqdist_triangle|signed_distance|prefix.*converge|conjugated_pair_outside|plane_rotation_fixed|score_step|r175Embed|frame_[JI]_apply|rinv|uniqueBit|circle|rotation.*param"
+      ]
+    },
+    {
+      "module": "RESEARCH_R246_ANCESTOR_MATRIX.R246C_AncestorInvariance",
+      "source": "PHASE_II/RESEARCH_R246_ANCESTOR_MATRIX/R246C_AncestorInvariance.lean",
+      "line": 414,
+      "name": "r246C_witAmp_balanced",
+      "kind": "theorem",
+      "scope": "D",
+      "module_status": "HOST_CHECKED_PRODUCTIVE_MODULE",
+      "sha256": "e3becd65e9bf1b5d18a3a4e70eee168037022fe42a653c744bd14924ab168f0c",
+      "registered_names": [
+        "LocalStar.Rootless.r246C_witAmp_balanced"
+      ],
+      "registered_types": [
+        "(FinSum.sumC TreeN.one.succ fun c => LocalStar.Rootless.r246CWitAmp c.idx) = 𝟘"
+      ],
+      "matched_terms": [
+        "sqdist_triangle|signed_distance|prefix.*converge|conjugated_pair_outside|plane_rotation_fixed|score_step|r175Embed|frame_[JI]_apply|rinv|uniqueBit|circle|rotation.*param"
+      ]
+    },
+    {
+      "module": "RESEARCH_R246_ANCESTOR_MATRIX.R246C_AncestorInvariance",
+      "source": "PHASE_II/RESEARCH_R246_ANCESTOR_MATRIX/R246C_AncestorInvariance.lean",
+      "line": 420,
+      "name": "r246C_witAmp_zero",
+      "kind": "theorem",
+      "scope": "D",
+      "module_status": "HOST_CHECKED_PRODUCTIVE_MODULE",
+      "sha256": "e3becd65e9bf1b5d18a3a4e70eee168037022fe42a653c744bd14924ab168f0c",
+      "registered_names": [
+        "LocalStar.Rootless.r246C_witAmp_zero"
+      ],
+      "registered_types": [
+        "LocalStar.Rootless.r246CWitAmp TreeN.zero = 𝟙"
+      ],
+      "matched_terms": [
+        "sqdist_triangle|signed_distance|prefix.*converge|conjugated_pair_outside|plane_rotation_fixed|score_step|r175Embed|frame_[JI]_apply|rinv|uniqueBit|circle|rotation.*param"
+      ]
+    },
+    {
+      "module": "RESEARCH_R246_ANCESTOR_MATRIX.R246C_AncestorInvariance",
+      "source": "PHASE_II/RESEARCH_R246_ANCESTOR_MATRIX/R246C_AncestorInvariance.lean",
+      "line": 423,
+      "name": "r246C_block_witness",
+      "kind": "theorem",
+      "scope": "D",
+      "module_status": "HOST_CHECKED_PRODUCTIVE_MODULE",
+      "sha256": "e3becd65e9bf1b5d18a3a4e70eee168037022fe42a653c744bd14924ab168f0c",
+      "registered_names": [
+        "LocalStar.Rootless.r246C_block_witness"
+      ],
+      "registered_types": [
+        "∀ (o : LocalStar.Rootless.OmegaNode TreeN.zero) (w : LocalStar.Rootless.R246BinaryWord),   LocalStar.Rootless.r246CV o w LocalStar.Rootless.r246CWitAmp = LocalStar.Rootless.r246CU o w"
+      ],
+      "matched_terms": [
+        "sqdist_triangle|signed_distance|prefix.*converge|conjugated_pair_outside|plane_rotation_fixed|score_step|r175Embed|frame_[JI]_apply|rinv|uniqueBit|circle|rotation.*param"
+      ]
+    },
+    {
+      "module": "RESEARCH_R246_ANCESTOR_MATRIX.R246C_AncestorInvariance",
+      "source": "PHASE_II/RESEARCH_R246_ANCESTOR_MATRIX/R246C_AncestorInvariance.lean",
+      "line": 426,
+      "name": "r246C_eta_pair_U",
+      "kind": "theorem",
+      "scope": "D",
+      "module_status": "HOST_CHECKED_PRODUCTIVE_MODULE",
+      "sha256": "e3becd65e9bf1b5d18a3a4e70eee168037022fe42a653c744bd14924ab168f0c",
+      "registered_names": [
+        "LocalStar.Rootless.r246C_eta_pair_U"
+      ],
+      "registered_types": [
+        "∀ (o : LocalStar.Rootless.OmegaNode TreeN.zero) (s : LocalStar.Rootless.R246BinaryWord) (c : Child TreeN.one.succ)   (w : LocalStar.Rootless.R246BinaryWord),   LocalStar.Rootless.omegaHaarCompletion_pair o (LocalStar.Rootless.r246CEta o (ListOps.appL (ListOps.appL s [c]) w))       (LocalStar.Rootless.r246CU o w) =     TreeR.ofQ (LocalStar.Rootless.r246Scale c s)"
+      ],
+      "matched_terms": [
+        "sqdist_triangle|signed_distance|prefix.*converge|conjugated_pair_outside|plane_rotation_fixed|score_step|r175Embed|frame_[JI]_apply|rinv|uniqueBit|circle|rotation.*param"
+      ]
+    },
+    {
+      "module": "RESEARCH_R246_ANCESTOR_MATRIX.R246C_AncestorInvariance",
+      "source": "PHASE_II/RESEARCH_R246_ANCESTOR_MATRIX/R246C_AncestorInvariance.lean",
+      "line": 433,
+      "name": "r246C_matrix_entry",
+      "kind": "theorem",
+      "scope": "D",
+      "module_status": "HOST_CHECKED_PRODUCTIVE_MODULE",
+      "sha256": "e3becd65e9bf1b5d18a3a4e70eee168037022fe42a653c744bd14924ab168f0c",
+      "registered_names": [
+        "LocalStar.Rootless.r246C_matrix_entry"
+      ],
+      "registered_types": [
+        "∀ (o : LocalStar.Rootless.OmegaNode TreeN.zero) (s : LocalStar.Rootless.R246BinaryWord) (c : Child TreeN.one.succ)   (w s' : LocalStar.Rootless.R246BinaryWord) (c' : Child TreeN.one.succ) (v : LocalStar.Rootless.R246BinaryWord)   (b : TreeN),   ListOps.appL (ListOps.appL s [c]) w = ListOps.appL (ListOps.appL s' [c']) v →     LocalStar.Rootless.omegaHaarCompletion_pair o (LocalStar.Rootless.r246CU o v)         (LocalStar.Rootless.omegaHaarAngle o (LocalStar.Rootless.omegaHaarWitnessBinaryIndex o)           { root := LocalStar.Rootless.omegaSelectedWordNode TreeN.zero o (ListOps.appL (ListOps.appL s [c]) w),             b := b.succ }           (LocalStar.Rootless.r246CU o w)) =       TreeR.ofQ (LocalStar.Rootless.r246Scale c s) * TreeR.ofQ (LocalStar.Rootless.r244Lambda b) *         TreeR.ofQ (LocalStar.Rootless.r246Scale c' s')"
+      ],
+      "matched_terms": [
+        "sqdist_triangle|signed_distance|prefix.*converge|conjugated_pair_outside|plane_rotation_fixed|score_step|r175Embed|frame_[JI]_apply|rinv|uniqueBit|circle|rotation.*param"
+      ]
+    },
+    {
+      "module": "RESEARCH_R246_ANCESTOR_MATRIX.R246C_AncestorInvariance",
+      "source": "PHASE_II/RESEARCH_R246_ANCESTOR_MATRIX/R246C_AncestorInvariance.lean",
+      "line": 444,
+      "name": "r246CLam",
+      "kind": "def",
+      "scope": "D",
+      "module_status": "HOST_CHECKED_PRODUCTIVE_MODULE",
+      "sha256": "e3becd65e9bf1b5d18a3a4e70eee168037022fe42a653c744bd14924ab168f0c",
+      "registered_names": [],
+      "registered_types": [],
+      "matched_terms": [
+        "sqdist_triangle|signed_distance|prefix.*converge|conjugated_pair_outside|plane_rotation_fixed|score_step|r175Embed|frame_[JI]_apply|rinv|uniqueBit|circle|rotation.*param"
+      ]
+    },
+    {
+      "module": "RESEARCH_R246_ANCESTOR_MATRIX.R246C_AncestorInvariance",
+      "source": "PHASE_II/RESEARCH_R246_ANCESTOR_MATRIX/R246C_AncestorInvariance.lean",
+      "line": 448,
+      "name": "r246C_scale_gen",
+      "kind": "theorem",
+      "scope": "D",
+      "module_status": "HOST_CHECKED_PRODUCTIVE_MODULE",
+      "sha256": "e3becd65e9bf1b5d18a3a4e70eee168037022fe42a653c744bd14924ab168f0c",
+      "registered_names": [
+        "LocalStar.Rootless.r246C_scale_gen"
+      ],
+      "registered_types": [
+        "∀ (x : Child TreeN.one.succ) (ρ : LocalStar.Rootless.R246BinaryWord),   LocalStar.Rootless.r246Scale x ρ = LocalStar.Rootless.omegaHaarWitnessBinaryAmplitude x * TOField.eps (Word.depth ρ)"
+      ],
+      "matched_terms": [
+        "sqdist_triangle|signed_distance|prefix.*converge|conjugated_pair_outside|plane_rotation_fixed|score_step|r175Embed|frame_[JI]_apply|rinv|uniqueBit|circle|rotation.*param"
+      ]
+    },
+    {
+      "module": "RESEARCH_R246_ANCESTOR_MATRIX.R246C_AncestorInvariance",
+      "source": "PHASE_II/RESEARCH_R246_ANCESTOR_MATRIX/R246C_AncestorInvariance.lean",
+      "line": 454,
+      "name": "r246C_cert_eig",
+      "kind": "theorem",
+      "scope": "D",
+      "module_status": "HOST_CHECKED_PRODUCTIVE_MODULE",
+      "sha256": "e3becd65e9bf1b5d18a3a4e70eee168037022fe42a653c744bd14924ab168f0c",
+      "registered_names": [
+        "_private.RESEARCH_R246_ANCESTOR_MATRIX.R246C_AncestorInvariance.0.LocalStar.Rootless.r246C_cert_eig"
+      ],
+      "registered_types": [
+        "LocalStar.PolyId.polyCheck     (LocalStar.PolyId.PE.var TreeN.zero *         (LocalStar.PolyId.PE.var TreeN.zero * LocalStar.PolyId.PE.var TreeN.zero.succ *             LocalStar.PolyId.PE.var TreeN.zero.succ.succ *           LocalStar.PolyId.PE.var TreeN.zero.succ.succ.succ) +       LocalStar.PolyId.PE.var LocalStar.Rootless.r242C_i4 *         (LocalStar.PolyId.PE.var LocalStar.Rootless.r242C_i4 * LocalStar.PolyId.PE.var TreeN.zero.succ *           LocalStar.PolyId.PE.var TreeN.zero.succ.succ.succ))     (LocalStar.PolyId.PE.var TreeN.zero.succ *           (LocalStar.PolyId.PE.var TreeN.zero * LocalStar.PolyId.PE.var TreeN.zero *               LocalStar.PolyId.PE.var TreeN.zero.succ.succ +             LocalStar.PolyId.PE.one) *         LocalStar.PolyId.PE.var TreeN.zero.succ.succ.succ +       LocalStar.PolyId.PE.var TreeN.zero.succ * LocalStar.PolyId.PE.var TreeN.zero.succ.succ.succ *         (LocalStar.PolyId.PE.var LocalStar.Rootless.r242C_i4 * LocalStar.PolyId.PE.var LocalStar.Rootless.r242C_i4 +           -LocalStar.PolyId.PE.one)) =   Bool.true"
+      ],
+      "matched_terms": [
+        "sqdist_triangle|signed_distance|prefix.*converge|conjugated_pair_outside|plane_rotation_fixed|score_step|r175Embed|frame_[JI]_apply|rinv|uniqueBit|circle|rotation.*param"
+      ]
+    },
+    {
+      "module": "RESEARCH_R246_ANCESTOR_MATRIX.R246C_AncestorInvariance",
+      "source": "PHASE_II/RESEARCH_R246_ANCESTOR_MATRIX/R246C_AncestorInvariance.lean",
+      "line": 461,
+      "name": "r246C_angle_zero",
+      "kind": "theorem",
+      "scope": "D",
+      "module_status": "HOST_CHECKED_PRODUCTIVE_MODULE",
+      "sha256": "e3becd65e9bf1b5d18a3a4e70eee168037022fe42a653c744bd14924ab168f0c",
+      "registered_names": [
+        "LocalStar.Rootless.r246C_angle_zero"
+      ],
+      "registered_types": [
+        "∀ (o : LocalStar.Rootless.OmegaNode TreeN.zero) (a d : LocalStar.Rootless.OmegaHaarAnchorIndex),   LocalStar.Rootless.omegaHaarAngle o a d (LocalStar.Rootless.omegaHaarCompletion_zero o) =     LocalStar.Rootless.omegaHaarCompletion_zero o"
+      ],
+      "matched_terms": [
+        "sqdist_triangle|signed_distance|prefix.*converge|conjugated_pair_outside|plane_rotation_fixed|score_step|r175Embed|frame_[JI]_apply|rinv|uniqueBit|circle|rotation.*param"
+      ]
+    },
+    {
+      "module": "RESEARCH_R246_ANCESTOR_MATRIX.R246C_AncestorInvariance",
+      "source": "PHASE_II/RESEARCH_R246_ANCESTOR_MATRIX/R246C_AncestorInvariance.lean",
+      "line": 467,
+      "name": "r246C_eta_action_gen",
+      "kind": "theorem",
+      "scope": "D",
+      "module_status": "HOST_CHECKED_PRODUCTIVE_MODULE",
+      "sha256": "e3becd65e9bf1b5d18a3a4e70eee168037022fe42a653c744bd14924ab168f0c",
+      "registered_names": [
+        "LocalStar.Rootless.r246C_eta_action_gen"
+      ],
+      "registered_types": [
+        "∀ (o : LocalStar.Rootless.OmegaNode TreeN.zero) (b : TreeN) (π3 ρ : LocalStar.Rootless.R246BinaryWord),   LocalStar.Rootless.omegaHaarAngle o (LocalStar.Rootless.omegaHaarWitnessBinaryIndex o)       { root := LocalStar.Rootless.omegaSelectedWordNode TreeN.zero o (ListOps.appL ρ π3), b := b.succ }       (LocalStar.Rootless.r246CEta o π3) =     LocalStar.Rootless.omegaHaarCompletion_scale o       (TreeR.ofQ         (TOField.eps (Word.depth ρ) * LocalStar.Rootless.r246CLam (Word.depth π3) * LocalStar.Rootless.r244Lambda b))       (LocalStar.Rootless.r246CEta o (ListOps.appL ρ π3))"
+      ],
+      "matched_terms": [
+        "sqdist_triangle|signed_distance|prefix.*converge|conjugated_pair_outside|plane_rotation_fixed|score_step|r175Embed|frame_[JI]_apply|rinv|uniqueBit|circle|rotation.*param"
+      ]
+    },
+    {
+      "module": "RESEARCH_R246_ANCESTOR_MATRIX.R246C_AncestorInvariance",
+      "source": "PHASE_II/RESEARCH_R246_ANCESTOR_MATRIX/R246C_AncestorInvariance.lean",
+      "line": 500,
+      "name": "r246C_eta_eigen",
+      "kind": "theorem",
+      "scope": "D",
+      "module_status": "HOST_CHECKED_PRODUCTIVE_MODULE",
+      "sha256": "e3becd65e9bf1b5d18a3a4e70eee168037022fe42a653c744bd14924ab168f0c",
+      "registered_names": [
+        "LocalStar.Rootless.r246C_eta_eigen"
+      ],
+      "registered_types": [
+        "∀ (o : LocalStar.Rootless.OmegaNode TreeN.zero) (b : TreeN) (π : LocalStar.Rootless.R246BinaryWord),   LocalStar.Rootless.omegaHaarAngle o (LocalStar.Rootless.omegaHaarWitnessBinaryIndex o)       { root := LocalStar.Rootless.omegaSelectedWordNode TreeN.zero o π, b := b.succ }       (LocalStar.Rootless.r246CEta o π) =     LocalStar.Rootless.omegaHaarCompletion_scale o       (TreeR.ofQ (LocalStar.Rootless.r246CLam (Word.depth π) * LocalStar.Rootless.r244Lambda b))       (LocalStar.Rootless.r246CEta o π)"
+      ],
+      "matched_terms": [
+        "sqdist_triangle|signed_distance|prefix.*converge|conjugated_pair_outside|plane_rotation_fixed|score_step|r175Embed|frame_[JI]_apply|rinv|uniqueBit|circle|rotation.*param"
+      ]
+    },
+    {
+      "module": "RESEARCH_R246_ANCESTOR_MATRIX.R246C_AncestorInvariance",
+      "source": "PHASE_II/RESEARCH_R246_ANCESTOR_MATRIX/R246C_AncestorInvariance.lean",
+      "line": 512,
+      "name": "r246C_cert_lam",
+      "kind": "theorem",
+      "scope": "D",
+      "module_status": "HOST_CHECKED_PRODUCTIVE_MODULE",
+      "sha256": "e3becd65e9bf1b5d18a3a4e70eee168037022fe42a653c744bd14924ab168f0c",
+      "registered_names": [
+        "_private.RESEARCH_R246_ANCESTOR_MATRIX.R246C_AncestorInvariance.0.LocalStar.Rootless.r246C_cert_lam"
+      ],
+      "registered_types": [
+        "LocalStar.PolyId.polyCheck     ((LocalStar.PolyId.PE.one + LocalStar.PolyId.PE.one + LocalStar.PolyId.PE.one) *       (LocalStar.PolyId.PE.var TreeN.zero * LocalStar.PolyId.PE.var TreeN.zero *           LocalStar.PolyId.PE.var TreeN.zero.succ +         LocalStar.PolyId.PE.one))     (LocalStar.PolyId.PE.var TreeN.zero * LocalStar.PolyId.PE.var TreeN.zero *         ((LocalStar.PolyId.PE.one + LocalStar.PolyId.PE.one + LocalStar.PolyId.PE.one) *           LocalStar.PolyId.PE.var TreeN.zero.succ) +       (LocalStar.PolyId.PE.one + LocalStar.PolyId.PE.one + LocalStar.PolyId.PE.one)) =   Bool.true"
+      ],
+      "matched_terms": [
+        "sqdist_triangle|signed_distance|prefix.*converge|conjugated_pair_outside|plane_rotation_fixed|score_step|r175Embed|frame_[JI]_apply|rinv|uniqueBit|circle|rotation.*param"
+      ]
+    },
+    {
+      "module": "RESEARCH_R246_ANCESTOR_MATRIX.R246C_AncestorInvariance",
+      "source": "PHASE_II/RESEARCH_R246_ANCESTOR_MATRIX/R246C_AncestorInvariance.lean",
+      "line": 518,
+      "name": "r246C_cert_lam2",
+      "kind": "theorem",
+      "scope": "D",
+      "module_status": "HOST_CHECKED_PRODUCTIVE_MODULE",
+      "sha256": "e3becd65e9bf1b5d18a3a4e70eee168037022fe42a653c744bd14924ab168f0c",
+      "registered_names": [
+        "_private.RESEARCH_R246_ANCESTOR_MATRIX.R246C_AncestorInvariance.0.LocalStar.Rootless.r246C_cert_lam2"
+      ],
+      "registered_types": [
+        "LocalStar.PolyId.polyCheck     (LocalStar.PolyId.PE.var TreeN.zero * LocalStar.PolyId.PE.var TreeN.zero *         ((LocalStar.PolyId.PE.one + LocalStar.PolyId.PE.one + (LocalStar.PolyId.PE.one + LocalStar.PolyId.PE.one)) *           (LocalStar.PolyId.PE.one + -LocalStar.PolyId.PE.var TreeN.zero.succ)) +       (LocalStar.PolyId.PE.one + LocalStar.PolyId.PE.one + LocalStar.PolyId.PE.one))     ((LocalStar.PolyId.PE.one + LocalStar.PolyId.PE.one + (LocalStar.PolyId.PE.one + LocalStar.PolyId.PE.one)) *         (LocalStar.PolyId.PE.one +           -(LocalStar.PolyId.PE.var TreeN.zero * LocalStar.PolyId.PE.var TreeN.zero *               LocalStar.PolyId.PE.var TreeN.zero.succ)) +       ((LocalStar.PolyId.PE.var TreeN.zero + LocalStar.PolyId.PE.var TreeN.zero) *           (LocalStar.PolyId.PE.var TreeN.zero + LocalStar.PolyId.PE.var TreeN.zero) +         -LocalStar.PolyId.PE.one)) =   Bool.true"
+      ],
+      "matched_terms": [
+        "sqdist_triangle|signed_distance|prefix.*converge|conjugated_pair_outside|plane_rotation_fixed|score_step|r175Embed|frame_[JI]_apply|rinv|uniqueBit|circle|rotation.*param"
+      ]
+    },
+    {
+      "module": "RESEARCH_R246_ANCESTOR_MATRIX.R246C_AncestorInvariance",
+      "source": "PHASE_II/RESEARCH_R246_ANCESTOR_MATRIX/R246C_AncestorInvariance.lean",
+      "line": 524,
+      "name": "r246C_cert_sq4",
+      "kind": "theorem",
+      "scope": "D",
+      "module_status": "HOST_CHECKED_PRODUCTIVE_MODULE",
+      "sha256": "e3becd65e9bf1b5d18a3a4e70eee168037022fe42a653c744bd14924ab168f0c",
+      "registered_names": [
+        "_private.RESEARCH_R246_ANCESTOR_MATRIX.R246C_AncestorInvariance.0.LocalStar.Rootless.r246C_cert_sq4"
+      ],
+      "registered_types": [
+        "LocalStar.PolyId.polyCheck     (LocalStar.PolyId.PE.var TreeN.zero * LocalStar.PolyId.PE.var TreeN.zero *       (LocalStar.PolyId.PE.var TreeN.zero.succ * LocalStar.PolyId.PE.var TreeN.zero.succ))     (LocalStar.PolyId.PE.var TreeN.zero * LocalStar.PolyId.PE.var TreeN.zero.succ *       (LocalStar.PolyId.PE.var TreeN.zero * LocalStar.PolyId.PE.var TreeN.zero.succ)) =   Bool.true"
+      ],
+      "matched_terms": [
+        "sqdist_triangle|signed_distance|prefix.*converge|conjugated_pair_outside|plane_rotation_fixed|score_step|r175Embed|frame_[JI]_apply|rinv|uniqueBit|circle|rotation.*param"
+      ]
+    },
+    {
+      "module": "RESEARCH_R246_ANCESTOR_MATRIX.R246C_AncestorInvariance",
+      "source": "PHASE_II/RESEARCH_R246_ANCESTOR_MATRIX/R246C_AncestorInvariance.lean",
+      "line": 528,
+      "name": "r246C_lam_closed",
+      "kind": "theorem",
+      "scope": "D",
+      "module_status": "HOST_CHECKED_PRODUCTIVE_MODULE",
+      "sha256": "e3becd65e9bf1b5d18a3a4e70eee168037022fe42a653c744bd14924ab168f0c",
+      "registered_names": [
+        "LocalStar.Rootless.r246C_lam_closed"
+      ],
+      "registered_types": [
+        "∀ (k : TreeN), (𝟙 + 𝟙 + 𝟙) * LocalStar.Rootless.r246CLam k = (𝟙 + 𝟙 + (𝟙 + 𝟙)) * (𝟙 + -(TOField.eps k * TOField.eps k))"
+      ],
+      "matched_terms": [
+        "sqdist_triangle|signed_distance|prefix.*converge|conjugated_pair_outside|plane_rotation_fixed|score_step|r175Embed|frame_[JI]_apply|rinv|uniqueBit|circle|rotation.*param"
+      ]
+    },
+    {
+      "module": "RESEARCH_R246_ANCESTOR_MATRIX.R246C_AncestorInvariance",
+      "source": "PHASE_II/RESEARCH_R246_ANCESTOR_MATRIX/R246C_AncestorInvariance.lean",
+      "line": 561,
+      "name": "r246C_ancestor_rank_one",
+      "kind": "theorem",
+      "scope": "D",
+      "module_status": "HOST_CHECKED_PRODUCTIVE_MODULE",
+      "sha256": "e3becd65e9bf1b5d18a3a4e70eee168037022fe42a653c744bd14924ab168f0c",
+      "registered_names": [
+        "LocalStar.Rootless.r246C_ancestor_rank_one"
+      ],
+      "registered_types": [
+        "∀ (o : LocalStar.Rootless.OmegaNode TreeN.zero) (s : LocalStar.Rootless.R246BinaryWord) (c : Child TreeN.one.succ)   (w : LocalStar.Rootless.R246BinaryWord) (b : TreeN),   LocalStar.Rootless.omegaHaarAngle o (LocalStar.Rootless.omegaHaarWitnessBinaryIndex o)       { root := LocalStar.Rootless.omegaSelectedWordNode TreeN.zero o (ListOps.appL (ListOps.appL s [c]) w),         b := b.succ }       (LocalStar.Rootless.r246CU o w) =     LocalStar.Rootless.omegaHaarCompletion_scale o       (LocalStar.Rootless.omegaHaarCompletion_pair o (LocalStar.Rootless.r246CU o w)           (LocalStar.Rootless.r246CEta o (ListOps.appL (ListOps.appL s [c]) w)) *         TreeR.ofQ (LocalStar.Rootless.r244Lambda b))       (LocalStar.Rootless.r246CEta o (ListOps.appL (ListOps.appL s [c]) w))"
+      ],
+      "matched_terms": [
+        "sqdist_triangle|signed_distance|prefix.*converge|conjugated_pair_outside|plane_rotation_fixed|score_step|r175Embed|frame_[JI]_apply|rinv|uniqueBit|circle|rotation.*param"
+      ]
+    },
+    {
+      "module": "RESEARCH_R246_ANCESTOR_MATRIX.R246C_AncestorInvariance",
+      "source": "PHASE_II/RESEARCH_R246_ANCESTOR_MATRIX/R246C_AncestorInvariance.lean",
+      "line": 572,
+      "name": "r246C_block_below_Qfixed",
+      "kind": "theorem",
+      "scope": "D",
+      "module_status": "HOST_CHECKED_PRODUCTIVE_MODULE",
+      "sha256": "e3becd65e9bf1b5d18a3a4e70eee168037022fe42a653c744bd14924ab168f0c",
+      "registered_names": [
+        "LocalStar.Rootless.r246C_block_below_Qfixed"
+      ],
+      "registered_types": [
+        "∀ (o : LocalStar.Rootless.OmegaNode TreeN.zero) (π : LocalStar.Rootless.R246BinaryWord) (b : TreeN)   (u : LocalStar.Rootless.R246BinaryWord) (A : TreeN → QStar),   (FinSum.sumC TreeN.one.succ fun c => A c.idx) = 𝟘 →     LocalStar.Rootless.omegaHaarCompletion_reminimize o         { root := LocalStar.Rootless.omegaSelectedWordNode TreeN.zero o π, b := b.succ }         (LocalStar.Rootless.r246CV o (ListOps.appL u π) A) =       LocalStar.Rootless.r246CV o (ListOps.appL u π) A"
+      ],
+      "matched_terms": [
+        "sqdist_triangle|signed_distance|prefix.*converge|conjugated_pair_outside|plane_rotation_fixed|score_step|r175Embed|frame_[JI]_apply|rinv|uniqueBit|circle|rotation.*param"
+      ]
+    },
+    {
+      "module": "RESEARCH_R246_ANCESTOR_MATRIX.R246C_AncestorInvariance",
+      "source": "PHASE_II/RESEARCH_R246_ANCESTOR_MATRIX/R246C_AncestorInvariance.lean",
+      "line": 581,
+      "name": "r246C_block_disjoint_zero",
+      "kind": "theorem",
+      "scope": "D",
+      "module_status": "HOST_CHECKED_PRODUCTIVE_MODULE",
+      "sha256": "e3becd65e9bf1b5d18a3a4e70eee168037022fe42a653c744bd14924ab168f0c",
+      "registered_names": [
+        "LocalStar.Rootless.r246C_block_disjoint_zero"
+      ],
+      "registered_types": [
+        "∀ (o : LocalStar.Rootless.OmegaNode TreeN.zero) (π : LocalStar.Rootless.R246BinaryWord) (b : TreeN)   (wb : LocalStar.Rootless.R246BinaryWord) (A : TreeN → QStar),   (FinSum.sumC TreeN.one.succ fun c => A c.idx) = 𝟘 →     (∀ (v : LocalStar.Rootless.OmegaNode TreeN.zero),         LocalStar.Rootless.OmegaInCone TreeN.zero (LocalStar.Rootless.omegaSelectedWordNode TreeN.zero o π) v →           ¬LocalStar.Rootless.OmegaInCone TreeN.zero (LocalStar.Rootless.omegaSelectedWordNode TreeN.zero o wb) v) →       LocalStar.Rootless.omegaHaarCompletion_reminimize o           { root := LocalStar.Rootless.omegaSelectedWordNode TreeN.zero o π, b := b.succ }           (LocalStar.Rootless.r246CV o wb A) =         LocalStar.Rootless.omegaHaarCompletion_zero o"
+      ],
+      "matched_terms": [
+        "sqdist_triangle|signed_distance|prefix.*converge|conjugated_pair_outside|plane_rotation_fixed|score_step|r175Embed|frame_[JI]_apply|rinv|uniqueBit|circle|rotation.*param"
+      ]
+    },
+    {
+      "module": "RESEARCH_R246_ANCESTOR_MATRIX.R246C_AncestorInvariance",
+      "source": "PHASE_II/RESEARCH_R246_ANCESTOR_MATRIX/R246C_AncestorInvariance.lean",
+      "line": 601,
+      "name": "r246C_cert_poly",
+      "kind": "theorem",
+      "scope": "D",
+      "module_status": "HOST_CHECKED_PRODUCTIVE_MODULE",
+      "sha256": "e3becd65e9bf1b5d18a3a4e70eee168037022fe42a653c744bd14924ab168f0c",
+      "registered_names": [
+        "_private.RESEARCH_R246_ANCESTOR_MATRIX.R246C_AncestorInvariance.0.LocalStar.Rootless.r246C_cert_poly"
+      ],
+      "registered_types": [
+        "LocalStar.PolyId.polyCheck     (LocalStar.PolyId.PE.var TreeN.zero * LocalStar.PolyId.PE.var TreeN.zero.succ *         LocalStar.PolyId.PE.var TreeN.zero.succ +       (-(LocalStar.PolyId.PE.one + LocalStar.PolyId.PE.var TreeN.zero.succ) *           (LocalStar.PolyId.PE.var TreeN.zero * LocalStar.PolyId.PE.var TreeN.zero.succ) +         LocalStar.PolyId.PE.var TreeN.zero.succ * LocalStar.PolyId.PE.var TreeN.zero))     LocalStar.PolyId.PE.zero =   Bool.true"
+      ],
+      "matched_terms": [
+        "sqdist_triangle|signed_distance|prefix.*converge|conjugated_pair_outside|plane_rotation_fixed|score_step|r175Embed|frame_[JI]_apply|rinv|uniqueBit|circle|rotation.*param"
+      ]
+    },
+    {
+      "module": "RESEARCH_R246_ANCESTOR_MATRIX.R246C_AncestorInvariance",
+      "source": "PHASE_II/RESEARCH_R246_ANCESTOR_MATRIX/R246C_AncestorInvariance.lean",
+      "line": 608,
+      "name": "r246C_poly_of_action",
+      "kind": "theorem",
+      "scope": "D",
+      "module_status": "HOST_CHECKED_PRODUCTIVE_MODULE",
+      "sha256": "e3becd65e9bf1b5d18a3a4e70eee168037022fe42a653c744bd14924ab168f0c",
+      "registered_names": [
+        "LocalStar.Rootless.r246C_poly_of_action"
+      ],
+      "registered_types": [
+        "∀ (p : LocalStar.Rootless.OmegaNode TreeN.zero) (a d : LocalStar.Rootless.OmegaHaarAnchorIndex) (L x : TreeR QStar)   (X E : LocalStar.Rootless.R174Vector p),   LocalStar.Rootless.omegaHaarAngle p a d X = LocalStar.Rootless.omegaHaarCompletion_scale p x E →     LocalStar.Rootless.omegaHaarAngle p a d E = LocalStar.Rootless.omegaHaarCompletion_scale p L E →       LocalStar.Rootless.r228AnglePoly p a d L X = LocalStar.Rootless.omegaHaarCompletion_zero p"
+      ],
+      "matched_terms": [
+        "sqdist_triangle|signed_distance|prefix.*converge|conjugated_pair_outside|plane_rotation_fixed|score_step|r175Embed|frame_[JI]_apply|rinv|uniqueBit|circle|rotation.*param"
+      ]
+    },
+    {
+      "module": "RESEARCH_R246_ANCESTOR_MATRIX.R246C_AncestorInvariance",
+      "source": "PHASE_II/RESEARCH_R246_ANCESTOR_MATRIX/R246C_AncestorInvariance.lean",
+      "line": 624,
+      "name": "r246C_block_poly",
+      "kind": "theorem",
+      "scope": "D",
+      "module_status": "HOST_CHECKED_PRODUCTIVE_MODULE",
+      "sha256": "e3becd65e9bf1b5d18a3a4e70eee168037022fe42a653c744bd14924ab168f0c",
+      "registered_names": [
+        "LocalStar.Rootless.r246C_block_poly"
+      ],
+      "registered_types": [
+        "∀ (o : LocalStar.Rootless.OmegaNode TreeN.zero) (s0 : LocalStar.Rootless.R246BinaryWord) (c0 : Child TreeN.one.succ)   (w0 : LocalStar.Rootless.R246BinaryWord) (b : TreeN) (wb : LocalStar.Rootless.R246BinaryWord) (A : TreeN → QStar),   (FinSum.sumC TreeN.one.succ fun c => A c.idx) = 𝟘 →     LocalStar.Rootless.r228AnglePoly o (LocalStar.Rootless.omegaHaarWitnessBinaryIndex o)         { root := LocalStar.Rootless.omegaSelectedWordNode TreeN.zero o (ListOps.appL (ListOps.appL s0 [c0]) w0),           b := b.succ }         (TreeR.ofQ           (LocalStar.Rootless.r246CLam (Word.depth (ListOps.appL (ListOps.appL s0 [c0]) w0)) *             LocalStar.Rootless.r244Lambda b))         (LocalStar.Rootless.r246CV o wb A) =       LocalStar.Rootless.omegaHaarCompletion_zero o"
+      ],
+      "matched_terms": [
+        "sqdist_triangle|signed_distance|prefix.*converge|conjugated_pair_outside|plane_rotation_fixed|score_step|r175Embed|frame_[JI]_apply|rinv|uniqueBit|circle|rotation.*param"
+      ]
+    },
+    {
+      "module": "RESEARCH_R246_ANCESTOR_MATRIX.R246C_AncestorInvariance",
+      "source": "PHASE_II/RESEARCH_R246_ANCESTOR_MATRIX/R246C_AncestorInvariance.lean",
+      "line": 647,
+      "name": "r246C_blockSum_poly",
+      "kind": "theorem",
+      "scope": "D",
+      "module_status": "HOST_CHECKED_PRODUCTIVE_MODULE",
+      "sha256": "e3becd65e9bf1b5d18a3a4e70eee168037022fe42a653c744bd14924ab168f0c",
+      "registered_names": [
+        "LocalStar.Rootless.r246C_blockSum_poly"
+      ],
+      "registered_types": [
+        "∀ (o : LocalStar.Rootless.OmegaNode TreeN.zero) (s0 : LocalStar.Rootless.R246BinaryWord) (c0 : Child TreeN.one.succ)   (w0 : LocalStar.Rootless.R246BinaryWord) (b : TreeN) (A : Word (Child TreeN.one.succ) → TreeN → QStar)   (L : List (Word (Child TreeN.one.succ))),   (∀ (u : Word (Child TreeN.one.succ)), ListOps.InL u L → (FinSum.sumC TreeN.one.succ fun c => A u c.idx) = 𝟘) →     LocalStar.Rootless.r228AnglePoly o (LocalStar.Rootless.omegaHaarWitnessBinaryIndex o)         { root := LocalStar.Rootless.omegaSelectedWordNode TreeN.zero o (ListOps.appL (ListOps.appL s0 [c0]) w0),           b := b.succ }         (TreeR.ofQ           (LocalStar.Rootless.r246CLam (Word.depth (ListOps.appL (ListOps.appL s0 [c0]) w0)) *             LocalStar.Rootless.r244Lambda b))         (LocalStar.Rootless.r228Finite o (LocalStar.Rootless.omegaHaarWitnessBinaryIndex o)           (LocalStar.Rootless.omegaHaarBlockPotSum ⋯ A L) ⋯) =       LocalStar.Rootless.omegaHaarCompletion_zero o"
+      ],
+      "matched_terms": [
+        "sqdist_triangle|signed_distance|prefix.*converge|conjugated_pair_outside|plane_rotation_fixed|score_step|r175Embed|frame_[JI]_apply|rinv|uniqueBit|circle|rotation.*param"
+      ]
+    },
+    {
+      "module": "RESEARCH_R246_ANCESTOR_MATRIX.R246C_AncestorInvariance",
+      "source": "PHASE_II/RESEARCH_R246_ANCESTOR_MATRIX/R246C_AncestorInvariance.lean",
+      "line": 672,
+      "name": "r246C_finite_poly",
+      "kind": "theorem",
+      "scope": "D",
+      "module_status": "HOST_CHECKED_PRODUCTIVE_MODULE",
+      "sha256": "e3becd65e9bf1b5d18a3a4e70eee168037022fe42a653c744bd14924ab168f0c",
+      "registered_names": [
+        "LocalStar.Rootless.r246C_finite_poly"
+      ],
+      "registered_types": [
+        "∀ (o : LocalStar.Rootless.OmegaNode TreeN.zero) (s0 : LocalStar.Rootless.R246BinaryWord) (c0 : Child TreeN.one.succ)   (w0 : LocalStar.Rootless.R246BinaryWord) (b : TreeN) (f : LocalStar.Energy.FinPot TreeN.one.succ)   (hf : LocalStar.Rootless.OmegaHaarFiniteBalanced f),   LocalStar.Rootless.r228AnglePoly o (LocalStar.Rootless.omegaHaarWitnessBinaryIndex o)       { root := LocalStar.Rootless.omegaSelectedWordNode TreeN.zero o (ListOps.appL (ListOps.appL s0 [c0]) w0),         b := b.succ }       (TreeR.ofQ         (LocalStar.Rootless.r246CLam (Word.depth (ListOps.appL (ListOps.appL s0 [c0]) w0)) *           LocalStar.Rootless.r244Lambda b))       (LocalStar.Rootless.r228Finite o (LocalStar.Rootless.omegaHaarWitnessBinaryIndex o) f hf) =     LocalStar.Rootless.omegaHaarCompletion_zero o"
+      ],
+      "matched_terms": [
+        "sqdist_triangle|signed_distance|prefix.*converge|conjugated_pair_outside|plane_rotation_fixed|score_step|r175Embed|frame_[JI]_apply|rinv|uniqueBit|circle|rotation.*param"
+      ]
+    },
+    {
+      "module": "RESEARCH_R246_ANCESTOR_MATRIX.R246C_AncestorInvariance",
+      "source": "PHASE_II/RESEARCH_R246_ANCESTOR_MATRIX/R246C_AncestorInvariance.lean",
+      "line": 699,
+      "name": "r246C_annihilating_polynomial",
+      "kind": "theorem",
+      "scope": "D",
+      "module_status": "HOST_CHECKED_PRODUCTIVE_MODULE",
+      "sha256": "e3becd65e9bf1b5d18a3a4e70eee168037022fe42a653c744bd14924ab168f0c",
+      "registered_names": [
+        "LocalStar.Rootless.r246C_annihilating_polynomial"
+      ],
+      "registered_types": [
+        "∀ (o : LocalStar.Rootless.OmegaNode TreeN.zero) (s0 : LocalStar.Rootless.R246BinaryWord) (c0 : Child TreeN.one.succ)   (w0 : LocalStar.Rootless.R246BinaryWord) (b : TreeN) (U : LocalStar.Rootless.R174Vector o),   LocalStar.Rootless.r228AnglePoly o (LocalStar.Rootless.omegaHaarWitnessBinaryIndex o)       { root := LocalStar.Rootless.omegaSelectedWordNode TreeN.zero o (ListOps.appL (ListOps.appL s0 [c0]) w0),         b := b.succ }       (TreeR.ofQ         (LocalStar.Rootless.r246CLam (Word.depth (ListOps.appL (ListOps.appL s0 [c0]) w0)) *           LocalStar.Rootless.r244Lambda b))       U =     LocalStar.Rootless.omegaHaarCompletion_zero o"
+      ],
+      "matched_terms": [
+        "sqdist_triangle|signed_distance|prefix.*converge|conjugated_pair_outside|plane_rotation_fixed|score_step|r175Embed|frame_[JI]_apply|rinv|uniqueBit|circle|rotation.*param"
+      ]
+    },
+    {
+      "module": "RESEARCH_R246_ANCESTOR_MATRIX.R246C_AncestorInvariance",
+      "source": "PHASE_II/RESEARCH_R246_ANCESTOR_MATRIX/R246C_AncestorInvariance.lean",
+      "line": 708,
+      "name": "r246C_eta_angleMode",
+      "kind": "theorem",
+      "scope": "D",
+      "module_status": "HOST_CHECKED_PRODUCTIVE_MODULE",
+      "sha256": "e3becd65e9bf1b5d18a3a4e70eee168037022fe42a653c744bd14924ab168f0c",
+      "registered_names": [
+        "LocalStar.Rootless.r246C_eta_angleMode"
+      ],
+      "registered_types": [
+        "∀ (o : LocalStar.Rootless.OmegaNode TreeN.zero) (b : TreeN) (π : LocalStar.Rootless.R246BinaryWord),   LocalStar.Rootless.OmegaHaarAngleMode o (LocalStar.Rootless.omegaHaarWitnessBinaryIndex o)     { root := LocalStar.Rootless.omegaSelectedWordNode TreeN.zero o π, b := b.succ }     (TreeR.ofQ (LocalStar.Rootless.r246CLam (Word.depth π) * LocalStar.Rootless.r244Lambda b))     (LocalStar.Rootless.r246CEta o π)"
+      ],
+      "matched_terms": [
+        "sqdist_triangle|signed_distance|prefix.*converge|conjugated_pair_outside|plane_rotation_fixed|score_step|r175Embed|frame_[JI]_apply|rinv|uniqueBit|circle|rotation.*param"
+      ]
+    },
+    {
+      "module": "RESEARCH_R246_ANCESTOR_MATRIX.R246C_AncestorInvariance",
+      "source": "PHASE_II/RESEARCH_R246_ANCESTOR_MATRIX/R246C_AncestorInvariance.lean",
+      "line": 722,
+      "name": "r246C_cert_norm",
+      "kind": "theorem",
+      "scope": "D",
+      "module_status": "HOST_CHECKED_PRODUCTIVE_MODULE",
+      "sha256": "e3becd65e9bf1b5d18a3a4e70eee168037022fe42a653c744bd14924ab168f0c",
+      "registered_names": [
+        "_private.RESEARCH_R246_ANCESTOR_MATRIX.R246C_AncestorInvariance.0.LocalStar.Rootless.r246C_cert_norm"
+      ],
+      "registered_types": [
+        "LocalStar.PolyId.polyCheck     (LocalStar.PolyId.PE.var TreeN.zero *         (LocalStar.PolyId.PE.var TreeN.zero * LocalStar.PolyId.PE.var TreeN.zero.succ +           LocalStar.PolyId.PE.var TreeN.zero.succ.succ * LocalStar.PolyId.PE.zero) +       LocalStar.PolyId.PE.var TreeN.zero.succ.succ *         (LocalStar.PolyId.PE.var TreeN.zero * LocalStar.PolyId.PE.zero +           LocalStar.PolyId.PE.var TreeN.zero.succ.succ * LocalStar.PolyId.PE.one))     (LocalStar.PolyId.PE.var TreeN.zero * LocalStar.PolyId.PE.var TreeN.zero * LocalStar.PolyId.PE.var TreeN.zero.succ +         LocalStar.PolyId.PE.one +       (LocalStar.PolyId.PE.var TreeN.zero.succ.succ * LocalStar.PolyId.PE.var TreeN.zero.succ.succ +         -LocalStar.PolyId.PE.one)) =   Bool.true"
+      ],
+      "matched_terms": [
+        "sqdist_triangle|signed_distance|prefix.*converge|conjugated_pair_outside|plane_rotation_fixed|score_step|r175Embed|frame_[JI]_apply|rinv|uniqueBit|circle|rotation.*param"
+      ]
+    },
+    {
+      "module": "RESEARCH_R246_ANCESTOR_MATRIX.R246C_AncestorInvariance",
+      "source": "PHASE_II/RESEARCH_R246_ANCESTOR_MATRIX/R246C_AncestorInvariance.lean",
+      "line": 730,
+      "name": "r246C_eta_norm",
+      "kind": "theorem",
+      "scope": "D",
+      "module_status": "HOST_CHECKED_PRODUCTIVE_MODULE",
+      "sha256": "e3becd65e9bf1b5d18a3a4e70eee168037022fe42a653c744bd14924ab168f0c",
+      "registered_names": [
+        "LocalStar.Rootless.r246C_eta_norm"
+      ],
+      "registered_types": [
+        "∀ (o : LocalStar.Rootless.OmegaNode TreeN.zero) (π : LocalStar.Rootless.R246BinaryWord),   LocalStar.Rootless.omegaHaarCompletion_pair o (LocalStar.Rootless.r246CEta o π) (LocalStar.Rootless.r246CEta o π) =     TreeR.ofQ (LocalStar.Rootless.r246CLam (Word.depth π))"
+      ],
+      "matched_terms": [
+        "sqdist_triangle|signed_distance|prefix.*converge|conjugated_pair_outside|plane_rotation_fixed|score_step|r175Embed|frame_[JI]_apply|rinv|uniqueBit|circle|rotation.*param"
+      ]
+    },
+    {
+      "module": "RESEARCH_R249_GENERAL_BLOCKS.R249_AncestorInvariance",
+      "source": "PHASE_II/RESEARCH_R249_GENERAL_BLOCKS/R249_AncestorInvariance.lean",
+      "line": 16,
+      "name": "r249_ne_ext",
+      "kind": "theorem",
+      "scope": "D",
+      "module_status": "HOST_CHECKED_PRODUCTIVE_MODULE",
+      "sha256": "6565bb4800b50aa2d56ba69d802eaffd0603e7622cecaa60438ec2d63d7803cb",
+      "registered_names": [
+        "LocalStar.Rootless.r249_ne_ext"
+      ],
+      "registered_types": [
+        "∀ (b : TreeN) (x s : LocalStar.Rootless.R248Word b) (c : Child (LocalStar.Rootless.r248Arity b))   (u : LocalStar.Rootless.R248Word b), ListOps.appL (ListOps.appL s [c]) (ListOps.appL u x) ≠ x"
+      ],
+      "matched_terms": [
+        "sqdist_triangle|signed_distance|prefix.*converge|conjugated_pair_outside|plane_rotation_fixed|score_step|r175Embed|frame_[JI]_apply|rinv|uniqueBit|circle|rotation.*param"
+      ]
+    },
+    {
+      "module": "RESEARCH_R249_GENERAL_BLOCKS.R249_AncestorInvariance",
+      "source": "PHASE_II/RESEARCH_R249_GENERAL_BLOCKS/R249_AncestorInvariance.lean",
+      "line": 25,
+      "name": "r249Eta",
+      "kind": "def",
+      "scope": "D",
+      "module_status": "HOST_CHECKED_PRODUCTIVE_MODULE",
+      "sha256": "6565bb4800b50aa2d56ba69d802eaffd0603e7622cecaa60438ec2d63d7803cb",
+      "registered_names": [],
+      "registered_types": [],
+      "matched_terms": [
+        "sqdist_triangle|signed_distance|prefix.*converge|conjugated_pair_outside|plane_rotation_fixed|score_step|r175Embed|frame_[JI]_apply|rinv|uniqueBit|circle|rotation.*param"
+      ]
+    },
+    {
+      "module": "RESEARCH_R249_GENERAL_BLOCKS.R249_AncestorInvariance",
+      "source": "PHASE_II/RESEARCH_R249_GENERAL_BLOCKS/R249_AncestorInvariance.lean",
+      "line": 30,
+      "name": "r249_eta_cons",
+      "kind": "theorem",
+      "scope": "D",
+      "module_status": "HOST_CHECKED_PRODUCTIVE_MODULE",
+      "sha256": "6565bb4800b50aa2d56ba69d802eaffd0603e7622cecaa60438ec2d63d7803cb",
+      "registered_names": [
+        "LocalStar.Rootless.r249_eta_cons"
+      ],
+      "registered_types": [
+        "∀ (o : LocalStar.Rootless.OmegaNode TreeN.zero) (b : TreeN) (c : Child (LocalStar.Rootless.r248Arity b))   (π : LocalStar.Rootless.R248Word b),   LocalStar.Rootless.r249Eta o b (c :: π) =     LocalStar.Rootless.omegaHaarCompletion_add o       (LocalStar.Rootless.omegaHaarCompletion_scale o (TreeR.ofQ (TField.inv (LocalStar.Rootless.r249P b)))         (LocalStar.Rootless.r249Eta o b π))       (LocalStar.Rootless.r249Eval o b π c)"
+      ],
+      "matched_terms": [
+        "sqdist_triangle|signed_distance|prefix.*converge|conjugated_pair_outside|plane_rotation_fixed|score_step|r175Embed|frame_[JI]_apply|rinv|uniqueBit|circle|rotation.*param"
+      ]
+    },
+    {
+      "module": "RESEARCH_R249_GENERAL_BLOCKS.R249_AncestorInvariance",
+      "source": "PHASE_II/RESEARCH_R249_GENERAL_BLOCKS/R249_AncestorInvariance.lean",
+      "line": 34,
+      "name": "r249_eta_fixed",
+      "kind": "theorem",
+      "scope": "D",
+      "module_status": "HOST_CHECKED_PRODUCTIVE_MODULE",
+      "sha256": "6565bb4800b50aa2d56ba69d802eaffd0603e7622cecaa60438ec2d63d7803cb",
+      "registered_names": [
+        "LocalStar.Rootless.r249_eta_fixed"
+      ],
+      "registered_types": [
+        "∀ (o : LocalStar.Rootless.OmegaNode TreeN.zero) (b : TreeN) (π : LocalStar.Rootless.R248Word b),   LocalStar.Rootless.omegaHaarCompletion_reminimize o (LocalStar.Rootless.r249Base o b)       (LocalStar.Rootless.r249Eta o b π) =     LocalStar.Rootless.r249Eta o b π"
+      ],
+      "matched_terms": [
+        "sqdist_triangle|signed_distance|prefix.*converge|conjugated_pair_outside|plane_rotation_fixed|score_step|r175Embed|frame_[JI]_apply|rinv|uniqueBit|circle|rotation.*param"
+      ]
+    },
+    {
+      "module": "RESEARCH_R249_GENERAL_BLOCKS.R249_AncestorInvariance",
+      "source": "PHASE_II/RESEARCH_R249_GENERAL_BLOCKS/R249_AncestorInvariance.lean",
+      "line": 41,
+      "name": "r249_not_self_anc",
+      "kind": "theorem",
+      "scope": "D",
+      "module_status": "HOST_CHECKED_PRODUCTIVE_MODULE",
+      "sha256": "6565bb4800b50aa2d56ba69d802eaffd0603e7622cecaa60438ec2d63d7803cb",
+      "registered_names": [
+        "LocalStar.Rootless.r249_not_self_anc"
+      ],
+      "registered_types": [
+        "∀ (b : TreeN) (w : LocalStar.Rootless.R248Word b), ¬∃ s c, w = ListOps.appL (ListOps.appL s [c]) w"
+      ],
+      "matched_terms": [
+        "sqdist_triangle|signed_distance|prefix.*converge|conjugated_pair_outside|plane_rotation_fixed|score_step|r175Embed|frame_[JI]_apply|rinv|uniqueBit|circle|rotation.*param"
+      ]
+    },
+    {
+      "module": "RESEARCH_R249_GENERAL_BLOCKS.R249_AncestorInvariance",
+      "source": "PHASE_II/RESEARCH_R249_GENERAL_BLOCKS/R249_AncestorInvariance.lean",
+      "line": 50,
+      "name": "r249_eval_block_off",
+      "kind": "theorem",
+      "scope": "D",
+      "module_status": "HOST_CHECKED_PRODUCTIVE_MODULE",
+      "sha256": "6565bb4800b50aa2d56ba69d802eaffd0603e7622cecaa60438ec2d63d7803cb",
+      "registered_names": [
+        "LocalStar.Rootless.r249_eval_block_off"
+      ],
+      "registered_types": [
+        "∀ (o : LocalStar.Rootless.OmegaNode TreeN.zero) (b : TreeN) (u w : LocalStar.Rootless.R248Word b)   (c : Child (LocalStar.Rootless.r248Arity b)) (A : TreeN → QStar),   (FinSum.sumC (LocalStar.Rootless.r248Arity b) fun j => A j.idx) = 𝟘 →     u ≠ w →       LocalStar.Rootless.omegaHaarCompletion_pair o (LocalStar.Rootless.r249Eval o b u c)           (LocalStar.Rootless.r249Block o b w A) =         𝟘"
+      ],
+      "matched_terms": [
+        "sqdist_triangle|signed_distance|prefix.*converge|conjugated_pair_outside|plane_rotation_fixed|score_step|r175Embed|frame_[JI]_apply|rinv|uniqueBit|circle|rotation.*param"
+      ]
+    },
+    {
+      "module": "RESEARCH_R249_GENERAL_BLOCKS.R249_AncestorInvariance",
+      "source": "PHASE_II/RESEARCH_R249_GENERAL_BLOCKS/R249_AncestorInvariance.lean",
+      "line": 55,
+      "name": "r249_eta_pair_off",
+      "kind": "theorem",
+      "scope": "D",
+      "module_status": "HOST_CHECKED_PRODUCTIVE_MODULE",
+      "sha256": "6565bb4800b50aa2d56ba69d802eaffd0603e7622cecaa60438ec2d63d7803cb",
+      "registered_names": [
+        "LocalStar.Rootless.r249_eta_pair_off"
+      ],
+      "registered_types": [
+        "∀ (o : LocalStar.Rootless.OmegaNode TreeN.zero) (b : TreeN) (π w : LocalStar.Rootless.R248Word b) (A : TreeN → QStar),   (FinSum.sumC (LocalStar.Rootless.r248Arity b) fun j => A j.idx) = 𝟘 →     (¬∃ s c, π = ListOps.appL (ListOps.appL s [c]) w) →       LocalStar.Rootless.omegaHaarCompletion_pair o (LocalStar.Rootless.r249Eta o b π)           (LocalStar.Rootless.r249Block o b w A) =         𝟘"
+      ],
+      "matched_terms": [
+        "sqdist_triangle|signed_distance|prefix.*converge|conjugated_pair_outside|plane_rotation_fixed|score_step|r175Embed|frame_[JI]_apply|rinv|uniqueBit|circle|rotation.*param"
+      ]
+    },
+    {
+      "module": "RESEARCH_R249_GENERAL_BLOCKS.R249_AncestorInvariance",
+      "source": "PHASE_II/RESEARCH_R249_GENERAL_BLOCKS/R249_AncestorInvariance.lean",
+      "line": 72,
+      "name": "r249_coeff_nil",
+      "kind": "theorem",
+      "scope": "D",
+      "module_status": "HOST_CHECKED_PRODUCTIVE_MODULE",
+      "sha256": "6565bb4800b50aa2d56ba69d802eaffd0603e7622cecaa60438ec2d63d7803cb",
+      "registered_names": [
+        "LocalStar.Rootless.r249_coeff_nil"
+      ],
+      "registered_types": [
+        "∀ (b : TreeN) (A : TreeN → QStar) (c : Child (LocalStar.Rootless.r248Arity b)),   LocalStar.Rootless.r249Coeff b A c [] = A c.idx"
+      ],
+      "matched_terms": [
+        "sqdist_triangle|signed_distance|prefix.*converge|conjugated_pair_outside|plane_rotation_fixed|score_step|r175Embed|frame_[JI]_apply|rinv|uniqueBit|circle|rotation.*param"
+      ]
+    },
+    {
+      "module": "RESEARCH_R249_GENERAL_BLOCKS.R249_AncestorInvariance",
+      "source": "PHASE_II/RESEARCH_R249_GENERAL_BLOCKS/R249_AncestorInvariance.lean",
+      "line": 77,
+      "name": "r249_coeff_cons",
+      "kind": "theorem",
+      "scope": "D",
+      "module_status": "HOST_CHECKED_PRODUCTIVE_MODULE",
+      "sha256": "6565bb4800b50aa2d56ba69d802eaffd0603e7622cecaa60438ec2d63d7803cb",
+      "registered_names": [
+        "LocalStar.Rootless.r249_coeff_cons"
+      ],
+      "registered_types": [
+        "∀ (b : TreeN) (A : TreeN → QStar) (c x : Child (LocalStar.Rootless.r248Arity b)) (s : LocalStar.Rootless.R248Word b),   LocalStar.Rootless.r249Coeff b A c (x :: s) =     TField.inv (LocalStar.Rootless.r249P b) * LocalStar.Rootless.r249Coeff b A c s"
+      ],
+      "matched_terms": [
+        "sqdist_triangle|signed_distance|prefix.*converge|conjugated_pair_outside|plane_rotation_fixed|score_step|r175Embed|frame_[JI]_apply|rinv|uniqueBit|circle|rotation.*param"
+      ]
+    },
+    {
+      "module": "RESEARCH_R249_GENERAL_BLOCKS.R249_AncestorInvariance",
+      "source": "PHASE_II/RESEARCH_R249_GENERAL_BLOCKS/R249_AncestorInvariance.lean",
+      "line": 82,
+      "name": "r249_eta_pair_anc",
+      "kind": "theorem",
+      "scope": "D",
+      "module_status": "HOST_CHECKED_PRODUCTIVE_MODULE",
+      "sha256": "6565bb4800b50aa2d56ba69d802eaffd0603e7622cecaa60438ec2d63d7803cb",
+      "registered_names": [
+        "LocalStar.Rootless.r249_eta_pair_anc"
+      ],
+      "registered_types": [
+        "∀ (o : LocalStar.Rootless.OmegaNode TreeN.zero) (b : TreeN) (s : LocalStar.Rootless.R248Word b)   (c : Child (LocalStar.Rootless.r248Arity b)) (w : LocalStar.Rootless.R248Word b) (A : TreeN → QStar),   (FinSum.sumC (LocalStar.Rootless.r248Arity b) fun j => A j.idx) = 𝟘 →     LocalStar.Rootless.omegaHaarCompletion_pair o (LocalStar.Rootless.r249Eta o b (ListOps.appL (ListOps.appL s [c]) w))         (LocalStar.Rootless.r249Block o b w A) =       TreeR.ofQ (LocalStar.Rootless.r249Coeff b A c s)"
+      ],
+      "matched_terms": [
+        "sqdist_triangle|signed_distance|prefix.*converge|conjugated_pair_outside|plane_rotation_fixed|score_step|r175Embed|frame_[JI]_apply|rinv|uniqueBit|circle|rotation.*param"
+      ]
+    },
+    {
+      "module": "RESEARCH_R249_GENERAL_BLOCKS.R249_AncestorInvariance",
+      "source": "PHASE_II/RESEARCH_R249_GENERAL_BLOCKS/R249_AncestorInvariance.lean",
+      "line": 98,
+      "name": "r249_eta_pair_eval",
+      "kind": "theorem",
+      "scope": "D",
+      "module_status": "HOST_CHECKED_PRODUCTIVE_MODULE",
+      "sha256": "6565bb4800b50aa2d56ba69d802eaffd0603e7622cecaa60438ec2d63d7803cb",
+      "registered_names": [
+        "LocalStar.Rootless.r249_eta_pair_eval"
+      ],
+      "registered_types": [
+        "∀ (o : LocalStar.Rootless.OmegaNode TreeN.zero) (b : TreeN) (s : LocalStar.Rootless.R248Word b)   (c : Child (LocalStar.Rootless.r248Arity b)) (w : LocalStar.Rootless.R248Word b),   LocalStar.Rootless.omegaHaarCompletion_pair o (LocalStar.Rootless.r249Eta o b (ListOps.appL (ListOps.appL s [c]) w))       (LocalStar.Rootless.r249Eval o b w c) =     TreeR.ofQ (LocalStar.Rootless.omegaNoteDecay b.succ (Word.depth s))"
+      ],
+      "matched_terms": [
+        "sqdist_triangle|signed_distance|prefix.*converge|conjugated_pair_outside|plane_rotation_fixed|score_step|r175Embed|frame_[JI]_apply|rinv|uniqueBit|circle|rotation.*param"
+      ]
+    },
+    {
+      "module": "RESEARCH_R249_GENERAL_BLOCKS.R249_AncestorInvariance",
+      "source": "PHASE_II/RESEARCH_R249_GENERAL_BLOCKS/R249_AncestorInvariance.lean",
+      "line": 107,
+      "name": "r249_decay_nonzero",
+      "kind": "theorem",
+      "scope": "D",
+      "module_status": "HOST_CHECKED_PRODUCTIVE_MODULE",
+      "sha256": "6565bb4800b50aa2d56ba69d802eaffd0603e7622cecaa60438ec2d63d7803cb",
+      "registered_names": [
+        "LocalStar.Rootless.r249_decay_nonzero"
+      ],
+      "registered_types": [
+        "∀ (b n : TreeN), LocalStar.Rootless.omegaNoteDecay b.succ n ≠ 𝟘"
+      ],
+      "matched_terms": [
+        "sqdist_triangle|signed_distance|prefix.*converge|conjugated_pair_outside|plane_rotation_fixed|score_step|r175Embed|frame_[JI]_apply|rinv|uniqueBit|circle|rotation.*param"
+      ]
+    },
+    {
+      "module": "RESEARCH_R249_GENERAL_BLOCKS.R249_AncestorInvariance",
+      "source": "PHASE_II/RESEARCH_R249_GENERAL_BLOCKS/R249_AncestorInvariance.lean",
+      "line": 113,
+      "name": "r249_profile_below_zero",
+      "kind": "theorem",
+      "scope": "D",
+      "module_status": "HOST_CHECKED_PRODUCTIVE_MODULE",
+      "sha256": "6565bb4800b50aa2d56ba69d802eaffd0603e7622cecaa60438ec2d63d7803cb",
+      "registered_names": [
+        "LocalStar.Rootless.r249_profile_below_zero"
+      ],
+      "registered_types": [
+        "∀ (o : LocalStar.Rootless.OmegaNode TreeN.zero) (b d : TreeN) (h : b.PathLE d) (s : LocalStar.Rootless.R248Word b)   (c : Child (LocalStar.Rootless.r248Arity b)) (w u : LocalStar.Rootless.R248Word b) (A : TreeN → QStar),   (FinSum.sumC (LocalStar.Rootless.r248Arity b) fun j => A j.idx) = 𝟘 →     LocalStar.Rootless.omegaHaarCompletion_pair o         (LocalStar.Rootless.r249Profile o b d h (ListOps.appL (ListOps.appL s [c]) w))         (LocalStar.Rootless.r249Block o b (ListOps.appL u (ListOps.appL (ListOps.appL s [c]) w)) A) =       𝟘"
+      ],
+      "matched_terms": [
+        "sqdist_triangle|signed_distance|prefix.*converge|conjugated_pair_outside|plane_rotation_fixed|score_step|r175Embed|frame_[JI]_apply|rinv|uniqueBit|circle|rotation.*param"
+      ]
+    },
+    {
+      "module": "RESEARCH_R249_GENERAL_BLOCKS.R249_AncestorInvariance",
+      "source": "PHASE_II/RESEARCH_R249_GENERAL_BLOCKS/R249_AncestorInvariance.lean",
+      "line": 136,
+      "name": "r249_profile_projection",
+      "kind": "theorem",
+      "scope": "D",
+      "module_status": "HOST_CHECKED_PRODUCTIVE_MODULE",
+      "sha256": "6565bb4800b50aa2d56ba69d802eaffd0603e7622cecaa60438ec2d63d7803cb",
+      "registered_names": [
+        "LocalStar.Rootless.r249_profile_projection"
+      ],
+      "registered_types": [
+        "∀ (o : LocalStar.Rootless.OmegaNode TreeN.zero) (b d : TreeN) (h : b.PathLE d) (s0 : LocalStar.Rootless.R248Word b)   (c0 : Child (LocalStar.Rootless.r248Arity b)) (w0 : LocalStar.Rootless.R248Word b),   LocalStar.Rootless.omegaHaarCompletion_reminimize o (LocalStar.Rootless.r249Base o b)       (LocalStar.Rootless.r249Profile o b d h (ListOps.appL (ListOps.appL s0 [c0]) w0)) =     LocalStar.Rootless.omegaHaarCompletion_scale o (TreeR.ofQ (LocalStar.Rootless.r248CEnergy b d))       (LocalStar.Rootless.r249Eta o b (ListOps.appL (ListOps.appL s0 [c0]) w0))"
+      ],
+      "matched_terms": [
+        "sqdist_triangle|signed_distance|prefix.*converge|conjugated_pair_outside|plane_rotation_fixed|score_step|r175Embed|frame_[JI]_apply|rinv|uniqueBit|circle|rotation.*param"
+      ]
+    },
+    {
+      "module": "RESEARCH_R249_GENERAL_BLOCKS.R249_AncestorInvariance",
+      "source": "PHASE_II/RESEARCH_R249_GENERAL_BLOCKS/R249_AncestorInvariance.lean",
+      "line": 165,
+      "name": "r249_ancestor_action",
+      "kind": "theorem",
+      "scope": "D",
+      "module_status": "HOST_CHECKED_PRODUCTIVE_MODULE",
+      "sha256": "6565bb4800b50aa2d56ba69d802eaffd0603e7622cecaa60438ec2d63d7803cb",
+      "registered_names": [
+        "LocalStar.Rootless.r249_ancestor_action"
+      ],
+      "registered_types": [
+        "∀ (o : LocalStar.Rootless.OmegaNode TreeN.zero) (b d : TreeN),   b.PathLE d →     ∀ (s : LocalStar.Rootless.R248Word b) (c : Child (LocalStar.Rootless.r248Arity b))       (w : LocalStar.Rootless.R248Word b) (A : TreeN → QStar),       (FinSum.sumC (LocalStar.Rootless.r248Arity b) fun j => A j.idx) = 𝟘 →         LocalStar.Rootless.omegaHaarAngle o (LocalStar.Rootless.r249Base o b)             (LocalStar.Rootless.r249Deep o b d (ListOps.appL (ListOps.appL s [c]) w))             (LocalStar.Rootless.r249Block o b w A) =           LocalStar.Rootless.omegaHaarCompletion_scale o             (TreeR.ofQ (LocalStar.Rootless.r249Coeff b A c s) * TreeR.ofQ (LocalStar.Rootless.r248CEnergy b d))             (LocalStar.Rootless.r249Eta o b (ListOps.appL (ListOps.appL s [c]) w))"
+      ],
+      "matched_terms": [
+        "sqdist_triangle|signed_distance|prefix.*converge|conjugated_pair_outside|plane_rotation_fixed|score_step|r175Embed|frame_[JI]_apply|rinv|uniqueBit|circle|rotation.*param"
+      ]
+    },
+    {
+      "module": "Phase3_0006.ComplexLie",
+      "source": "PHASE_III/Phase3_0006/ComplexLie.lean",
+      "line": 77,
+      "name": "p3f_frame4_complex_apply",
+      "kind": "theorem",
+      "scope": "D",
+      "module_status": "HOST_KERNEL_CHECKED_PRODUCTIVE",
+      "sha256": "18ab0e0ad254e598754661eaf76c2da0cfec4991a822da13d563d99ec3fd2435",
+      "registered_names": [
+        "LocalStar.Rootless.p3f_frame4_complex_apply"
+      ],
+      "registered_types": [
+        "∀ (o : LocalStar.Rootless.OmegaNode TreeN.zero) (b : TreeN) (x : Child (LocalStar.Rootless.r248Arity b))   (ρ : LocalStar.Rootless.R248Word b) (v : LocalStar.Rootless.R175Coordinates),   LocalStar.Rootless.p3fFrame4Complex o b x ρ       (LocalStar.Rootless.r175Embed o (LocalStar.Rootless.p3fFrame4 o b x ρ) v) =     LocalStar.Rootless.r175Embed o (LocalStar.Rootless.p3fFrame4 o b x ρ)       { y1 := v.y2, y2 := -v.y1, y3 := v.y4, y4 := -v.y3 }"
+      ],
+      "matched_terms": [
+        "sqdist_triangle|signed_distance|prefix.*converge|conjugated_pair_outside|plane_rotation_fixed|score_step|r175Embed|frame_[JI]_apply|rinv|uniqueBit|circle|rotation.*param"
+      ]
+    },
+    {
+      "module": "Phase3_0006.ComplexLie",
+      "source": "PHASE_III/Phase3_0006/ComplexLie.lean",
+      "line": 87,
+      "name": "p3f_frame4_complex_square",
+      "kind": "theorem",
+      "scope": "D",
+      "module_status": "HOST_KERNEL_CHECKED_PRODUCTIVE",
+      "sha256": "18ab0e0ad254e598754661eaf76c2da0cfec4991a822da13d563d99ec3fd2435",
+      "registered_names": [
+        "LocalStar.Rootless.p3f_frame4_complex_square"
+      ],
+      "registered_types": [
+        "∀ (o : LocalStar.Rootless.OmegaNode TreeN.zero) (b : TreeN) (x : Child (LocalStar.Rootless.r248Arity b))   (ρ : LocalStar.Rootless.R248Word b) (v : LocalStar.Rootless.R175Coordinates),   LocalStar.Rootless.p3fFrame4Complex o b x ρ       (LocalStar.Rootless.p3fFrame4Complex o b x ρ         (LocalStar.Rootless.r175Embed o (LocalStar.Rootless.p3fFrame4 o b x ρ) v)) =     LocalStar.Rootless.r175Embed o (LocalStar.Rootless.p3fFrame4 o b x ρ)       { y1 := -v.y1, y2 := -v.y2, y3 := -v.y3, y4 := -v.y4 }"
+      ],
+      "matched_terms": [
+        "sqdist_triangle|signed_distance|prefix.*converge|conjugated_pair_outside|plane_rotation_fixed|score_step|r175Embed|frame_[JI]_apply|rinv|uniqueBit|circle|rotation.*param"
+      ]
+    },
+    {
+      "module": "Phase3_0008.PairSpaceLaws",
+      "source": "PHASE_III/Phase3_0008/PairSpaceLaws.lean",
+      "line": 170,
+      "name": "p3h_pair_prefix_converges",
+      "kind": "theorem",
+      "scope": "D",
+      "module_status": "HOST_KERNEL_CHECKED_PRODUCTIVE",
+      "sha256": "d807ce163d7e773d1946dc5b62d09784c96ad07ea946a20b6298606e54f5bfdd",
+      "registered_names": [
+        "LocalStar.Rootless.p3h_pair_prefix_converges"
+      ],
+      "registered_types": [
+        "∀ (o : LocalStar.Rootless.OmegaNode TreeN.zero) (b : TreeN) (x : Child (LocalStar.Rootless.r248Arity b))   (ρ : LocalStar.Rootless.R248Word b) (A : LocalStar.Rootless.P3hPairSpace o b x ρ),   LocalStar.Rootless.OmegaHaarCompletionConverges o     (fun n =>       LocalStar.Rootless.p3gFiniteProjection o b (x :: ρ) (LocalStar.Rootless.p3gPrefix (LocalStar.Rootless.p3gTwice n))         (LocalStar.Rootless.p3hPairRealize o b x ρ A))     (LocalStar.Rootless.p3hPairRealize o b x ρ A)"
+      ],
+      "matched_terms": [
+        "sqdist_triangle|signed_distance|prefix.*converge|conjugated_pair_outside|plane_rotation_fixed|score_step|r175Embed|frame_[JI]_apply|rinv|uniqueBit|circle|rotation.*param"
+      ]
+    },
+    {
+      "module": "Phase3_0010.PresentedClosure",
+      "source": "PHASE_III/Phase3_0010/PresentedClosure.lean",
+      "line": 66,
+      "name": "p3j_sqdist_triangle_bound",
+      "kind": "theorem",
+      "scope": "D",
+      "module_status": "HOST_KERNEL_CHECKED_PRODUCTIVE",
+      "sha256": "a699cee48ca6c066e69b291bbc55bc0a8335c6a8f71f89e036b33653cc0ddc9d",
+      "registered_names": [
+        "LocalStar.Rootless.p3j_sqdist_triangle_bound"
+      ],
+      "registered_types": [
+        "∀ (o : LocalStar.Rootless.OmegaNode TreeN.zero) (X Y Z : LocalStar.Rootless.R174Vector o),   LocalStar.Rootless.r73HaarSqDist o X Z ≤     LocalStar.Rootless.omegaRealTwo * LocalStar.Rootless.r73HaarSqDist o X Y +       LocalStar.Rootless.omegaRealTwo * LocalStar.Rootless.r73HaarSqDist o Y Z"
+      ],
+      "matched_terms": [
+        "sqdist_triangle|signed_distance|prefix.*converge|conjugated_pair_outside|plane_rotation_fixed|score_step|r175Embed|frame_[JI]_apply|rinv|uniqueBit|circle|rotation.*param"
+      ]
+    },
+    {
+      "module": "Phase3_0010.PresentedClosure",
+      "source": "PHASE_III/Phase3_0010/PresentedClosure.lean",
+      "line": 81,
+      "name": "p3j_presented_limit_prefix",
+      "kind": "theorem",
+      "scope": "D",
+      "module_status": "HOST_KERNEL_CHECKED_PRODUCTIVE",
+      "sha256": "a699cee48ca6c066e69b291bbc55bc0a8335c6a8f71f89e036b33653cc0ddc9d",
+      "registered_names": [
+        "LocalStar.Rootless.p3j_presented_limit_prefix"
+      ],
+      "registered_types": [
+        "∀ (o : LocalStar.Rootless.OmegaNode TreeN.zero) (b : TreeN) (x : Child (LocalStar.Rootless.r248Arity b))   (ρ : LocalStar.Rootless.R248Word b) (D : TreeN → LocalStar.Rootless.P3gBlockData) (μ : TreeN → TreeN)   (L : LocalStar.Rootless.R174Vector o),   LocalStar.Rootless.OmegaHaarCompletionConverges o (fun n => LocalStar.Rootless.p3gBlockLimit o b x ρ (D n)) L →     (∀ (k n m : TreeN),         (μ k).PathLE n →           (μ k).PathLE m →             LocalStar.Rootless.r73HaarSqDist o (LocalStar.Rootless.p3gBlockLimit o b x ρ (D n))                 (LocalStar.Rootless.p3gBlockLimit o b x ρ (D m)) ≤               TreeR.ofQ (TOField.eps k)) →       LocalStar.Rootless.p3iPrefixModulus o b x ρ L fun k => (D (μ k.succ.succ)).modulus k.succ.succ"
+      ],
+      "matched_terms": [
+        "sqdist_triangle|signed_distance|prefix.*converge|conjugated_pair_outside|plane_rotation_fixed|score_step|r175Embed|frame_[JI]_apply|rinv|uniqueBit|circle|rotation.*param"
+      ]
+    },
+    {
+      "module": "Phase3_0012.FrameResponse",
+      "source": "PHASE_III/Phase3_0012/FrameResponse.lean",
+      "line": 68,
+      "name": "p3l_frame_J_apply",
+      "kind": "theorem",
+      "scope": "D",
+      "module_status": "HOST_KERNEL_CHECKED_PRODUCTIVE",
+      "sha256": "7ef140121c92b905ada49b6439400743286538b6ef82a03b178dc0ffc20c2508",
+      "registered_names": [
+        "LocalStar.Rootless.p3l_frame_J_apply"
+      ],
+      "registered_types": [
+        "∀ (o : LocalStar.Rootless.OmegaNode TreeN.zero) (b : TreeN) (x : Child (LocalStar.Rootless.r248Arity b))   (ρ : LocalStar.Rootless.R248Word b) (v : LocalStar.Rootless.R175Coordinates),   LocalStar.Rootless.r181ResponseEval o (LocalStar.Rootless.p3lBivExpr o b x ρ LocalStar.Rootless.p3lQuatJ)       (LocalStar.Rootless.r175Embed o (LocalStar.Rootless.p3fFrame4 o b x ρ) v) =     LocalStar.Rootless.r175Embed o (LocalStar.Rootless.p3fFrame4 o b x ρ)       { y1 := -v.y2, y2 := v.y1, y3 := -v.y4, y4 := v.y3 }"
+      ],
+      "matched_terms": [
+        "sqdist_triangle|signed_distance|prefix.*converge|conjugated_pair_outside|plane_rotation_fixed|score_step|r175Embed|frame_[JI]_apply|rinv|uniqueBit|circle|rotation.*param"
+      ]
+    },
+    {
+      "module": "Phase3_0012.FrameResponse",
+      "source": "PHASE_III/Phase3_0012/FrameResponse.lean",
+      "line": 77,
+      "name": "p3l_frame_I_apply",
+      "kind": "theorem",
+      "scope": "D",
+      "module_status": "HOST_KERNEL_CHECKED_PRODUCTIVE",
+      "sha256": "7ef140121c92b905ada49b6439400743286538b6ef82a03b178dc0ffc20c2508",
+      "registered_names": [
+        "LocalStar.Rootless.p3l_frame_I_apply"
+      ],
+      "registered_types": [
+        "∀ (o : LocalStar.Rootless.OmegaNode TreeN.zero) (b : TreeN) (x : Child (LocalStar.Rootless.r248Arity b))   (ρ : LocalStar.Rootless.R248Word b) (v : LocalStar.Rootless.R175Coordinates),   LocalStar.Rootless.r181ResponseEval o (LocalStar.Rootless.p3lBivExpr o b x ρ LocalStar.Rootless.p3lQuatI)       (LocalStar.Rootless.r175Embed o (LocalStar.Rootless.p3fFrame4 o b x ρ) v) =     LocalStar.Rootless.r175Embed o (LocalStar.Rootless.p3fFrame4 o b x ρ)       { y1 := -v.y3, y2 := v.y4, y3 := v.y1, y4 := -v.y2 }"
+      ],
+      "matched_terms": [
+        "sqdist_triangle|signed_distance|prefix.*converge|conjugated_pair_outside|plane_rotation_fixed|score_step|r175Embed|frame_[JI]_apply|rinv|uniqueBit|circle|rotation.*param"
+      ]
+    },
+    {
+      "module": "Phase3_0012.FrameResponse",
+      "source": "PHASE_III/Phase3_0012/FrameResponse.lean",
+      "line": 86,
+      "name": "p3l_frame_J_square",
+      "kind": "theorem",
+      "scope": "D",
+      "module_status": "HOST_KERNEL_CHECKED_PRODUCTIVE",
+      "sha256": "7ef140121c92b905ada49b6439400743286538b6ef82a03b178dc0ffc20c2508",
+      "registered_names": [
+        "LocalStar.Rootless.p3l_frame_J_square"
+      ],
+      "registered_types": [
+        "∀ (o : LocalStar.Rootless.OmegaNode TreeN.zero) (b : TreeN) (x : Child (LocalStar.Rootless.r248Arity b))   (ρ : LocalStar.Rootless.R248Word b) (v : LocalStar.Rootless.R175Coordinates),   LocalStar.Rootless.r181ResponseEval o (LocalStar.Rootless.p3lBivExpr o b x ρ LocalStar.Rootless.p3lQuatJ)       (LocalStar.Rootless.r181ResponseEval o (LocalStar.Rootless.p3lBivExpr o b x ρ LocalStar.Rootless.p3lQuatJ)         (LocalStar.Rootless.r175Embed o (LocalStar.Rootless.p3fFrame4 o b x ρ) v)) =     LocalStar.Rootless.r175Embed o (LocalStar.Rootless.p3fFrame4 o b x ρ) (LocalStar.Cliff.negV4 v)"
+      ],
+      "matched_terms": [
+        "sqdist_triangle|signed_distance|prefix.*converge|conjugated_pair_outside|plane_rotation_fixed|score_step|r175Embed|frame_[JI]_apply|rinv|uniqueBit|circle|rotation.*param"
+      ]
+    },
+    {
+      "module": "Phase3_0012.FrameResponse",
+      "source": "PHASE_III/Phase3_0012/FrameResponse.lean",
+      "line": 90,
+      "name": "p3l_frame_I_square",
+      "kind": "theorem",
+      "scope": "D",
+      "module_status": "HOST_KERNEL_CHECKED_PRODUCTIVE",
+      "sha256": "7ef140121c92b905ada49b6439400743286538b6ef82a03b178dc0ffc20c2508",
+      "registered_names": [
+        "LocalStar.Rootless.p3l_frame_I_square"
+      ],
+      "registered_types": [
+        "∀ (o : LocalStar.Rootless.OmegaNode TreeN.zero) (b : TreeN) (x : Child (LocalStar.Rootless.r248Arity b))   (ρ : LocalStar.Rootless.R248Word b) (v : LocalStar.Rootless.R175Coordinates),   LocalStar.Rootless.r181ResponseEval o (LocalStar.Rootless.p3lBivExpr o b x ρ LocalStar.Rootless.p3lQuatI)       (LocalStar.Rootless.r181ResponseEval o (LocalStar.Rootless.p3lBivExpr o b x ρ LocalStar.Rootless.p3lQuatI)         (LocalStar.Rootless.r175Embed o (LocalStar.Rootless.p3fFrame4 o b x ρ) v)) =     LocalStar.Rootless.r175Embed o (LocalStar.Rootless.p3fFrame4 o b x ρ) (LocalStar.Cliff.negV4 v)"
+      ],
+      "matched_terms": [
+        "sqdist_triangle|signed_distance|prefix.*converge|conjugated_pair_outside|plane_rotation_fixed|score_step|r175Embed|frame_[JI]_apply|rinv|uniqueBit|circle|rotation.*param"
+      ]
+    },
+    {
+      "module": "Phase3_0012.FrameResponse",
+      "source": "PHASE_III/Phase3_0012/FrameResponse.lean",
+      "line": 94,
+      "name": "p3l_frame_IJ_coordinates",
+      "kind": "theorem",
+      "scope": "D",
+      "module_status": "HOST_KERNEL_CHECKED_PRODUCTIVE",
+      "sha256": "7ef140121c92b905ada49b6439400743286538b6ef82a03b178dc0ffc20c2508",
+      "registered_names": [
+        "LocalStar.Rootless.p3l_frame_IJ_coordinates"
+      ],
+      "registered_types": [
+        "∀ (o : LocalStar.Rootless.OmegaNode TreeN.zero) (b : TreeN) (x : Child (LocalStar.Rootless.r248Arity b))   (ρ : LocalStar.Rootless.R248Word b) (v : LocalStar.Rootless.R175Coordinates),   LocalStar.Rootless.r181ResponseEval o (LocalStar.Rootless.p3lBivExpr o b x ρ LocalStar.Rootless.p3lQuatI)       (LocalStar.Rootless.r181ResponseEval o (LocalStar.Rootless.p3lBivExpr o b x ρ LocalStar.Rootless.p3lQuatJ)         (LocalStar.Rootless.r175Embed o (LocalStar.Rootless.p3fFrame4 o b x ρ) v)) =     LocalStar.Rootless.r175Embed o (LocalStar.Rootless.p3fFrame4 o b x ρ)       { y1 := v.y4, y2 := v.y3, y3 := -v.y2, y4 := -v.y1 }"
+      ],
+      "matched_terms": [
+        "sqdist_triangle|signed_distance|prefix.*converge|conjugated_pair_outside|plane_rotation_fixed|score_step|r175Embed|frame_[JI]_apply|rinv|uniqueBit|circle|rotation.*param"
+      ]
+    },
+    {
+      "module": "Phase3_0012.FrameResponse",
+      "source": "PHASE_III/Phase3_0012/FrameResponse.lean",
+      "line": 98,
+      "name": "p3l_frame_JI_coordinates",
+      "kind": "theorem",
+      "scope": "D",
+      "module_status": "HOST_KERNEL_CHECKED_PRODUCTIVE",
+      "sha256": "7ef140121c92b905ada49b6439400743286538b6ef82a03b178dc0ffc20c2508",
+      "registered_names": [
+        "LocalStar.Rootless.p3l_frame_JI_coordinates"
+      ],
+      "registered_types": [
+        "∀ (o : LocalStar.Rootless.OmegaNode TreeN.zero) (b : TreeN) (x : Child (LocalStar.Rootless.r248Arity b))   (ρ : LocalStar.Rootless.R248Word b) (v : LocalStar.Rootless.R175Coordinates),   LocalStar.Rootless.r181ResponseEval o (LocalStar.Rootless.p3lBivExpr o b x ρ LocalStar.Rootless.p3lQuatJ)       (LocalStar.Rootless.r181ResponseEval o (LocalStar.Rootless.p3lBivExpr o b x ρ LocalStar.Rootless.p3lQuatI)         (LocalStar.Rootless.r175Embed o (LocalStar.Rootless.p3fFrame4 o b x ρ) v)) =     LocalStar.Rootless.r175Embed o (LocalStar.Rootless.p3fFrame4 o b x ρ)       { y1 := -v.y4, y2 := -v.y3, y3 := v.y2, y4 := v.y1 }"
+      ],
+      "matched_terms": [
+        "sqdist_triangle|signed_distance|prefix.*converge|conjugated_pair_outside|plane_rotation_fixed|score_step|r175Embed|frame_[JI]_apply|rinv|uniqueBit|circle|rotation.*param"
+      ]
+    },
+    {
+      "module": "Phase3_0012.FrameResponse",
+      "source": "PHASE_III/Phase3_0012/FrameResponse.lean",
+      "line": 102,
+      "name": "p3l_frame_IJ_square",
+      "kind": "theorem",
+      "scope": "D",
+      "module_status": "HOST_KERNEL_CHECKED_PRODUCTIVE",
+      "sha256": "7ef140121c92b905ada49b6439400743286538b6ef82a03b178dc0ffc20c2508",
+      "registered_names": [
+        "LocalStar.Rootless.p3l_frame_IJ_square"
+      ],
+      "registered_types": [
+        "∀ (o : LocalStar.Rootless.OmegaNode TreeN.zero) (b : TreeN) (x : Child (LocalStar.Rootless.r248Arity b))   (ρ : LocalStar.Rootless.R248Word b) (v : LocalStar.Rootless.R175Coordinates),   LocalStar.Rootless.r181ResponseEval o (LocalStar.Rootless.p3lBivExpr o b x ρ LocalStar.Rootless.p3lQuatI)       (LocalStar.Rootless.r181ResponseEval o (LocalStar.Rootless.p3lBivExpr o b x ρ LocalStar.Rootless.p3lQuatJ)         (LocalStar.Rootless.r181ResponseEval o (LocalStar.Rootless.p3lBivExpr o b x ρ LocalStar.Rootless.p3lQuatI)           (LocalStar.Rootless.r181ResponseEval o (LocalStar.Rootless.p3lBivExpr o b x ρ LocalStar.Rootless.p3lQuatJ)             (LocalStar.Rootless.r175Embed o (LocalStar.Rootless.p3fFrame4 o b x ρ) v)))) =     LocalStar.Rootless.r175Embed o (LocalStar.Rootless.p3fFrame4 o b x ρ) (LocalStar.Cliff.negV4 v)"
+      ],
+      "matched_terms": [
+        "sqdist_triangle|signed_distance|prefix.*converge|conjugated_pair_outside|plane_rotation_fixed|score_step|r175Embed|frame_[JI]_apply|rinv|uniqueBit|circle|rotation.*param"
+      ]
+    },
+    {
+      "module": "Phase3_0015.FullCouplingObstruction",
+      "source": "PHASE_III/Phase3_0015/FullCouplingObstruction.lean",
+      "line": 27,
+      "name": "p3o_weighted_frame_apply",
+      "kind": "theorem",
+      "scope": "D",
+      "module_status": "HOST_KERNEL_CHECKED_PRODUCTIVE",
+      "sha256": "e21a4a7c2014552a0796811bf72c3da87a2c9123db386bbe5de27b168e892c7e",
+      "registered_names": [
+        "LocalStar.Rootless.p3o_weighted_frame_apply"
+      ],
+      "registered_types": [
+        "∀ (o : LocalStar.Rootless.OmegaNode TreeN.zero) (b : TreeN) (x : Child (LocalStar.Rootless.r248Arity b))   (ρ : LocalStar.Rootless.R248Word b) (a c d f g h : TreeR QStar) (v : LocalStar.Rootless.R175Coordinates),   LocalStar.Rootless.r181ResponseEval o       (LocalStar.Rootless.p3lBivExpr o b x ρ (LocalStar.Rootless.p3oWeightedBiv a c d f g h))       (LocalStar.Rootless.r175Embed o (LocalStar.Rootless.p3fFrame4 o b x ρ) v) =     LocalStar.Rootless.r175Embed o (LocalStar.Rootless.p3fFrame4 o b x ρ)       { y1 := -(a * v.y2) + -(c * v.y3) + -(d * v.y4), y2 := a * v.y1 + -(f * v.y3) + -(g * v.y4),         y3 := c * v.y1 + f * v.y2 + -(h * v.y4), y4 := d * v.y1 + g * v.y2 + h * v.y3 }"
+      ],
+      "matched_terms": [
+        "sqdist_triangle|signed_distance|prefix.*converge|conjugated_pair_outside|plane_rotation_fixed|score_step|r175Embed|frame_[JI]_apply|rinv|uniqueBit|circle|rotation.*param"
+      ]
+    },
+    {
+      "module": "Phase3_0015.FullCouplingObstruction",
+      "source": "PHASE_III/Phase3_0015/FullCouplingObstruction.lean",
+      "line": 37,
+      "name": "p3o_weighted_J_obstruction",
+      "kind": "theorem",
+      "scope": "D",
+      "module_status": "HOST_KERNEL_CHECKED_PRODUCTIVE",
+      "sha256": "e21a4a7c2014552a0796811bf72c3da87a2c9123db386bbe5de27b168e892c7e",
+      "registered_names": [
+        "LocalStar.Rootless.p3o_weighted_J_obstruction"
+      ],
+      "registered_types": [
+        "∀ (o : LocalStar.Rootless.OmegaNode TreeN.zero) (b : TreeN) (x : Child (LocalStar.Rootless.r248Arity b))   (ρ : LocalStar.Rootless.R248Word b) (a c d f g h : TreeR QStar),   𝟘 < d →     𝟘 < f →       have A :=         LocalStar.Rootless.r181ResponseEval o           (LocalStar.Rootless.p3lBivExpr o b x ρ (LocalStar.Rootless.p3oWeightedBiv a c d f g h));       have U :=         LocalStar.Rootless.r175Embed o (LocalStar.Rootless.p3fFrame4 o b x ρ) { y1 := 𝟙, y2 := 𝟘, y3 := 𝟘, y4 := 𝟘 };       A (LocalStar.Rootless.r181ResponseEval o (LocalStar.Rootless.p3lBivExpr o b x ρ LocalStar.Rootless.p3lQuatJ) U) ≠         LocalStar.Rootless.r181ResponseEval o (LocalStar.Rootless.p3lBivExpr o b x ρ LocalStar.Rootless.p3lQuatJ) (A U)"
+      ],
+      "matched_terms": [
+        "sqdist_triangle|signed_distance|prefix.*converge|conjugated_pair_outside|plane_rotation_fixed|score_step|r175Embed|frame_[JI]_apply|rinv|uniqueBit|circle|rotation.*param"
+      ]
+    },
+    {
+      "module": "Phase3_0015.FullCouplingObstruction",
+      "source": "PHASE_III/Phase3_0015/FullCouplingObstruction.lean",
+      "line": 71,
+      "name": "p3o_actual_weighted_J_obstruction",
+      "kind": "theorem",
+      "scope": "D",
+      "module_status": "HOST_KERNEL_CHECKED_PRODUCTIVE",
+      "sha256": "e21a4a7c2014552a0796811bf72c3da87a2c9123db386bbe5de27b168e892c7e",
+      "registered_names": [
+        "LocalStar.Rootless.p3o_actual_weighted_J_obstruction"
+      ],
+      "registered_types": [
+        "∀ (o : LocalStar.Rootless.OmegaNode TreeN.zero) (b : TreeN) (x : Child (LocalStar.Rootless.r248Arity b))   (ρ : LocalStar.Rootless.R248Word b),   have A := LocalStar.Rootless.r181ResponseEval o (LocalStar.Rootless.p3oFullWeightedExpr o b x ρ);   have U :=     LocalStar.Rootless.r175Embed o (LocalStar.Rootless.p3fFrame4 o b x ρ) { y1 := 𝟙, y2 := 𝟘, y3 := 𝟘, y4 := 𝟘 };   A (LocalStar.Rootless.r181ResponseEval o (LocalStar.Rootless.p3lBivExpr o b x ρ LocalStar.Rootless.p3lQuatJ) U) ≠     LocalStar.Rootless.r181ResponseEval o (LocalStar.Rootless.p3lBivExpr o b x ρ LocalStar.Rootless.p3lQuatJ) (A U)"
+      ],
+      "matched_terms": [
+        "sqdist_triangle|signed_distance|prefix.*converge|conjugated_pair_outside|plane_rotation_fixed|score_step|r175Embed|frame_[JI]_apply|rinv|uniqueBit|circle|rotation.*param"
+      ]
+    },
+    {
+      "module": "Phase3_0019.TransferTail",
+      "source": "PHASE_III/Phase3_0019/TransferTail.lean",
+      "line": 100,
+      "name": "p3s_score_step",
+      "kind": "theorem",
+      "scope": "D",
+      "module_status": "HOST_KERNEL_CHECKED_PRODUCTIVE",
+      "sha256": "bb8dca975f85bc15871cf2f90d4e9f102d9777ff9b381e09a500d5a0ca0b3cbf",
+      "registered_names": [
+        "LocalStar.Rootless.p3s_score_step"
+      ],
+      "registered_types": [
+        "∀ (o : LocalStar.Rootless.OmegaNode TreeN.zero) (b : TreeN) (x : Child (LocalStar.Rootless.r248Arity b))   (ρ : LocalStar.Rootless.R248Word b)   (T : LocalStar.Rootless.P3hPairSpace o b x ρ → LocalStar.Rootless.P3hPairSpace o b x ρ),   (∀ (X Y : LocalStar.Rootless.P3hPairSpace o b x ρ),       LocalStar.Rootless.p3hPairE o b x ρ (T X) Y = -LocalStar.Rootless.p3hPairE o b x ρ X (T Y)) →     ∀ (n : TreeN),       LocalStar.Rootless.p3sScore o b x ρ T n.succ =         LocalStar.Rootless.p3sScore o b x ρ T n +           ((LocalStar.SComplex.sumRL (LocalStar.Rootless.p3gPrefix n) fun j =>               (fun i => TreeR.ofQ (LocalStar.Rootless.p3fIncrementQ b (x :: ρ) i)) n *                   (fun i => TreeR.ofQ (LocalStar.Rootless.p3fIncrementQ b (x :: ρ) i)) j *                 LocalStar.Rootless.p3pTransfer o b x ρ T n j) +             LocalStar.SComplex.sumRL (LocalStar.Rootless.p3gPrefix n) fun j =>               (fun i => TreeR.ofQ (LocalStar.Rootless.p3fIncrementQ b (x :: ρ) i)) n *                   (fun i => TreeR.ofQ (LocalStar.Rootless.p3fIncrementQ b (x :: ρ) i)) j *                 LocalStar.Rootless.p3pTransfer o b x ρ T n j)"
+      ],
+      "matched_terms": [
+        "sqdist_triangle|signed_distance|prefix.*converge|conjugated_pair_outside|plane_rotation_fixed|score_step|r175Embed|frame_[JI]_apply|rinv|uniqueBit|circle|rotation.*param"
+      ]
+    },
+    {
+      "module": "Phase3_0019.TransferTail",
+      "source": "PHASE_III/Phase3_0019/TransferTail.lean",
+      "line": 107,
+      "name": "p3s_score_step_mono",
+      "kind": "theorem",
+      "scope": "D",
+      "module_status": "HOST_KERNEL_CHECKED_PRODUCTIVE",
+      "sha256": "bb8dca975f85bc15871cf2f90d4e9f102d9777ff9b381e09a500d5a0ca0b3cbf",
+      "registered_names": [
+        "LocalStar.Rootless.p3s_score_step_mono"
+      ],
+      "registered_types": [
+        "∀ (o : LocalStar.Rootless.OmegaNode TreeN.zero) (b : TreeN) (x : Child (LocalStar.Rootless.r248Arity b))   (ρ : LocalStar.Rootless.R248Word b)   (T : LocalStar.Rootless.P3hPairSpace o b x ρ → LocalStar.Rootless.P3hPairSpace o b x ρ),   (∀ (X Y : LocalStar.Rootless.P3hPairSpace o b x ρ),       LocalStar.Rootless.p3hPairE o b x ρ (T X) Y = -LocalStar.Rootless.p3hPairE o b x ρ X (T Y)) →     ∀ (n : TreeN), LocalStar.Rootless.p3sScore o b x ρ T n ≤ LocalStar.Rootless.p3sScore o b x ρ T n.succ"
+      ],
+      "matched_terms": [
+        "sqdist_triangle|signed_distance|prefix.*converge|conjugated_pair_outside|plane_rotation_fixed|score_step|r175Embed|frame_[JI]_apply|rinv|uniqueBit|circle|rotation.*param"
+      ]
+    },
+    {
+      "module": "Phase3_0019.TransferTail",
+      "source": "PHASE_III/Phase3_0019/TransferTail.lean",
+      "line": 124,
+      "name": "p3s_score_step_tail",
+      "kind": "theorem",
+      "scope": "D",
+      "module_status": "HOST_KERNEL_CHECKED_PRODUCTIVE",
+      "sha256": "bb8dca975f85bc15871cf2f90d4e9f102d9777ff9b381e09a500d5a0ca0b3cbf",
+      "registered_names": [
+        "LocalStar.Rootless.p3s_score_step_tail"
+      ],
+      "registered_types": [
+        "∀ (o : LocalStar.Rootless.OmegaNode TreeN.zero) (b : TreeN) (x : Child (LocalStar.Rootless.r248Arity b))   (ρ : LocalStar.Rootless.R248Word b)   (T : LocalStar.Rootless.P3hPairSpace o b x ρ → LocalStar.Rootless.P3hPairSpace o b x ρ),   (∀ (X Y : LocalStar.Rootless.P3hPairSpace o b x ρ),       LocalStar.Rootless.p3hPairE o b x ρ (T X) Y = -LocalStar.Rootless.p3hPairE o b x ρ X (T Y)) →     (∀ (X : LocalStar.Rootless.P3hPairSpace o b x ρ),         LocalStar.Rootless.p3hPairE o b x ρ (T X) (T X) ≤ LocalStar.Rootless.p3hPairE o b x ρ X X) →       ∀ (n : TreeN),         LocalStar.Rootless.p3sScore o b x ρ T n.succ +             ((fun i => TreeR.ofQ (LocalStar.Rootless.p3fIncrementQ b (x :: ρ) i)) TreeN.zero +                 (fun i => TreeR.ofQ (LocalStar.Rootless.p3fIncrementQ b (x :: ρ) i)) TreeN.zero) *               (fun i => TreeR.ofQ (LocalStar.Rootless.p3cTailQ b (Word.depth (x :: ρ)) (b + i))) n.succ ≤           LocalStar.Rootless.p3sScore o b x ρ T n +             ((fun i => TreeR.ofQ (LocalStar.Rootless.p3fIncrementQ b (x :: ρ) i)) TreeN.zero +                 (fun i => TreeR.ofQ (LocalStar.Rootless.p3fIncrementQ b (x :: ρ) i)) TreeN.zero) *               (fun i => TreeR.ofQ (LocalStar.Rootless.p3cTailQ b (Word.depth (x :: ρ)) (b + i))) n"
+      ],
+      "matched_terms": [
+        "sqdist_triangle|signed_distance|prefix.*converge|conjugated_pair_outside|plane_rotation_fixed|score_step|r175Embed|frame_[JI]_apply|rinv|uniqueBit|circle|rotation.*param"
+      ]
+    },
+    {
+      "module": "Phase3_0022.SignedResponse",
+      "source": "PHASE_III/Phase3_0022/SignedResponse.lean",
+      "line": 83,
+      "name": "p3v_signed_distance",
+      "kind": "theorem",
+      "scope": "D",
+      "module_status": "HOST_KERNEL_CHECKED_PRODUCTIVE",
+      "sha256": "22a49ce55a3c4c9d455d5b93dd1f1a491b66f210ef721a807ed87b0138a3bef8",
+      "registered_names": [
+        "LocalStar.Rootless.p3v_signed_distance"
+      ],
+      "registered_types": [
+        "∀ (o : LocalStar.Rootless.OmegaNode TreeN.zero) (b : TreeN) (x : Child (LocalStar.Rootless.r248Arity b))   (ρ : LocalStar.Rootless.R248Word b) (σ : TreeN → Bool) (A B : LocalStar.Rootless.P3hPairSpace o b x ρ),   LocalStar.Rootless.r73HaarSqDist o       (LocalStar.Rootless.p3hPairRealize o b x ρ (LocalStar.Rootless.p3vSignedJ o b x ρ σ A))       (LocalStar.Rootless.p3hPairRealize o b x ρ (LocalStar.Rootless.p3vSignedJ o b x ρ σ B)) =     LocalStar.Rootless.r73HaarSqDist o (LocalStar.Rootless.p3hPairRealize o b x ρ A)       (LocalStar.Rootless.p3hPairRealize o b x ρ B)"
+      ],
+      "matched_terms": [
+        "sqdist_triangle|signed_distance|prefix.*converge|conjugated_pair_outside|plane_rotation_fixed|score_step|r175Embed|frame_[JI]_apply|rinv|uniqueBit|circle|rotation.*param"
+      ]
+    },
+    {
+      "module": "Phase3_0025.SignGeometry",
+      "source": "PHASE_III/Phase3_0025/SignGeometry.lean",
+      "line": 53,
+      "name": "p3y_signed_distance_exact",
+      "kind": "theorem",
+      "scope": "D",
+      "module_status": "HOST_KERNEL_CHECKED_PRODUCTIVE",
+      "sha256": "05aa34b8f4336637c82e64b341822a7536b5b3d4bdef76f421e41918b6ffda65",
+      "registered_names": [
+        "LocalStar.Rootless.p3y_signed_distance_exact"
+      ],
+      "registered_types": [
+        "∀ (o : LocalStar.Rootless.OmegaNode TreeN.zero) (b : TreeN) (x : Child (LocalStar.Rootless.r248Arity b))   (ρ : LocalStar.Rootless.R248Word b) (σ τ : TreeN → Bool) (A : LocalStar.Rootless.P3hPairSpace o b x ρ),   LocalStar.Rootless.r73HaarSqDist o       (LocalStar.Rootless.p3hPairRealize o b x ρ (LocalStar.Rootless.p3vSignedJ o b x ρ σ A))       (LocalStar.Rootless.p3hPairRealize o b x ρ (LocalStar.Rootless.p3vSignedJ o b x ρ τ A)) =     LocalStar.Rootless.omegaRealTwo * LocalStar.Rootless.omegaRealTwo *       LocalStar.Rootless.p3hPairE o b x ρ         (LocalStar.Rootless.p3iPairMask o b x ρ (LocalStar.Rootless.p3yDifferenceMask σ τ) A)         (LocalStar.Rootless.p3iPairMask o b x ρ (LocalStar.Rootless.p3yDifferenceMask σ τ) A)"
+      ],
+      "matched_terms": [
+        "sqdist_triangle|signed_distance|prefix.*converge|conjugated_pair_outside|plane_rotation_fixed|score_step|r175Embed|frame_[JI]_apply|rinv|uniqueBit|circle|rotation.*param"
+      ]
+    },
+    {
+      "module": "Phase3_0025.SignGeometry",
+      "source": "PHASE_III/Phase3_0025/SignGeometry.lean",
+      "line": 60,
+      "name": "p3y_signed_distance_bound",
+      "kind": "theorem",
+      "scope": "D",
+      "module_status": "HOST_KERNEL_CHECKED_PRODUCTIVE",
+      "sha256": "05aa34b8f4336637c82e64b341822a7536b5b3d4bdef76f421e41918b6ffda65",
+      "registered_names": [
+        "LocalStar.Rootless.p3y_signed_distance_bound"
+      ],
+      "registered_types": [
+        "∀ (o : LocalStar.Rootless.OmegaNode TreeN.zero) (b : TreeN) (x : Child (LocalStar.Rootless.r248Arity b))   (ρ : LocalStar.Rootless.R248Word b) (σ τ : TreeN → Bool) (A : LocalStar.Rootless.P3hPairSpace o b x ρ),   LocalStar.Rootless.r73HaarSqDist o       (LocalStar.Rootless.p3hPairRealize o b x ρ (LocalStar.Rootless.p3vSignedJ o b x ρ σ A))       (LocalStar.Rootless.p3hPairRealize o b x ρ (LocalStar.Rootless.p3vSignedJ o b x ρ τ A)) ≤     LocalStar.Rootless.omegaRealTwo * LocalStar.Rootless.omegaRealTwo * LocalStar.Rootless.p3hPairE o b x ρ A A"
+      ],
+      "matched_terms": [
+        "sqdist_triangle|signed_distance|prefix.*converge|conjugated_pair_outside|plane_rotation_fixed|score_step|r175Embed|frame_[JI]_apply|rinv|uniqueBit|circle|rotation.*param"
+      ]
+    },
+    {
+      "module": "Phase3_0025.SignGeometry",
+      "source": "PHASE_III/Phase3_0025/SignGeometry.lean",
+      "line": 133,
+      "name": "p3y_prefix_agreement_strong",
+      "kind": "theorem",
+      "scope": "D",
+      "module_status": "HOST_KERNEL_CHECKED_PRODUCTIVE",
+      "sha256": "05aa34b8f4336637c82e64b341822a7536b5b3d4bdef76f421e41918b6ffda65",
+      "registered_names": [
+        "LocalStar.Rootless.p3y_prefix_agreement_strong"
+      ],
+      "registered_types": [
+        "∀ (o : LocalStar.Rootless.OmegaNode TreeN.zero) (b : TreeN) (x : Child (LocalStar.Rootless.r248Arity b))   (ρ : LocalStar.Rootless.R248Word b) (σ : TreeN → TreeN → Bool) (τ : TreeN → Bool),   (∀ (r : TreeN), ∃ N, ∀ (n : TreeN), N.PathLE n → LocalStar.Rootless.p3yPrefixAgreement (σ n) τ r) →     ∀ (A : LocalStar.Rootless.P3hPairSpace o b x ρ),       LocalStar.Rootless.OmegaHaarCompletionConverges o         (fun n => LocalStar.Rootless.p3hPairRealize o b x ρ (LocalStar.Rootless.p3vSignedJ o b x ρ (σ n) A))         (LocalStar.Rootless.p3hPairRealize o b x ρ (LocalStar.Rootless.p3vSignedJ o b x ρ τ A))"
+      ],
+      "matched_terms": [
+        "sqdist_triangle|signed_distance|prefix.*converge|conjugated_pair_outside|plane_rotation_fixed|score_step|r175Embed|frame_[JI]_apply|rinv|uniqueBit|circle|rotation.*param"
+      ]
+    },
+    {
+      "module": "Phase3_0026.PlaneConjugation",
+      "source": "PHASE_III/Phase3_0026/PlaneConjugation.lean",
+      "line": 164,
+      "name": "p3z_plane_rotation_fixed",
+      "kind": "theorem",
+      "scope": "D",
+      "module_status": "HOST_KERNEL_CHECKED_PRODUCTIVE",
+      "sha256": "e3733b0e0794ba06fe4b30363e118d28df2c591dc69cd6d094013e6eb7ccb5f0",
+      "registered_names": [
+        "LocalStar.Rootless.p3z_plane_rotation_fixed"
+      ],
+      "registered_types": [
+        "∀ (o : LocalStar.Rootless.OmegaNode TreeN.zero) (b : TreeN) (x : Child (LocalStar.Rootless.r248Arity b))   (ρ : LocalStar.Rootless.R248Word b) (i j : TreeN),   i ≠ j →     ∀ (a d : TreeR QStar) (A : LocalStar.Rootless.P3hPairSpace o b x ρ),       LocalStar.Rootless.p3iPairCoefficient o b x ρ A i = 𝟘 →         LocalStar.Rootless.p3iPairCoefficient o b x ρ A j = 𝟘 →           LocalStar.Rootless.p3zPlaneRotation o b x ρ i j a d A = A"
+      ],
+      "matched_terms": [
+        "sqdist_triangle|signed_distance|prefix.*converge|conjugated_pair_outside|plane_rotation_fixed|score_step|r175Embed|frame_[JI]_apply|rinv|uniqueBit|circle|rotation.*param"
+      ]
+    },
+    {
+      "module": "Phase3_0026.QuaternionPath",
+      "source": "PHASE_III/Phase3_0026/QuaternionPath.lean",
+      "line": 134,
+      "name": "p3z_conjugated_pair_outside",
+      "kind": "theorem",
+      "scope": "D",
+      "module_status": "HOST_KERNEL_CHECKED_PRODUCTIVE",
+      "sha256": "ce4cb244bc745d659fca9e12400698184c1a29c274147e0561a4dde508cacb14",
+      "registered_names": [
+        "LocalStar.Rootless.p3z_conjugated_pair_outside"
+      ],
+      "registered_types": [
+        "∀ (o : LocalStar.Rootless.OmegaNode TreeN.zero) (b : TreeN) (x : Child (LocalStar.Rootless.r248Arity b))   (ρ : LocalStar.Rootless.R248Word b) (i j n : TreeN),   LocalStar.Rootless.p3gTwice n ≠ i →     LocalStar.Rootless.p3gTwice n ≠ j →       (LocalStar.Rootless.p3gTwice n).succ ≠ i →         (LocalStar.Rootless.p3gTwice n).succ ≠ j →           ∀ (a d : TreeR QStar) (A : LocalStar.Rootless.P3hPairSpace o b x ρ),             LocalStar.Rootless.p3iPairCoefficient o b x ρ (LocalStar.Rootless.p3zConjugatedJ o b x ρ i j a d A)                   (LocalStar.Rootless.p3gTwice n) =                 LocalStar.Rootless.p3iPairCoefficient o b x ρ (LocalStar.Rootless.p3hPairJ o b x ρ A)                   (LocalStar.Rootless.p3gTwice n) ∧               LocalStar.Rootless.p3iPairCoefficient o b x ρ (LocalStar.Rootless.p3zConjugatedJ o b x ρ i j a d A)                   (LocalStar.Rootless.p3gTwice n).succ =                 LocalStar.Rootless.p3iPairCoefficient o b x ρ (LocalStar.Rootless.p3hPairJ o b x ρ A)                   (LocalStar.Rootless.p3gTwice n).succ"
+      ],
+      "matched_terms": [
+        "sqdist_triangle|signed_distance|prefix.*converge|conjugated_pair_outside|plane_rotation_fixed|score_step|r175Embed|frame_[JI]_apply|rinv|uniqueBit|circle|rotation.*param"
+      ]
+    }
+  ],
+  "limitations": "No match is not proof of absence. Scope/status is copied from registry, not independently established. Read actual definitions and graph separately. Includes only registered modules."
+}

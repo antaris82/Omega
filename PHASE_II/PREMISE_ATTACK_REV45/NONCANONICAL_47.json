@@ -1,0 +1,1854 @@
+[
+  {
+    "id": "NC-001",
+    "head": "LocalStar.Energy.CompCauchyApprox",
+    "registry_status": "nicht_kanonisch",
+    "kind": "globales_zusatzprinzip",
+    "source_path": "LocalStars/Core/LocalStar/CompCompleteness.lean",
+    "source_line": 217,
+    "source_sha256": "7521b2257a6864e8e96621252f537cd96248e859a0e1b54ebf90bf5c7bff986d",
+    "direct_theorems_snapshot": 2,
+    "evidence": "LocalStar.CompCompleteness",
+    "attack": "Reduce global approximate-lifting hypothesis to a given pointwise named Cauchy sequence; compare CompSeqApprox and concrete Cauchy data.",
+    "immediate_resolution": "not_unconditionally_proven",
+    "caution": "Treat conditional strength implication as a theorem, not an axiom of the system; no new dependency may be inferred from a bare head-classification.",
+    "global_derivation": {
+      "status": "research_allowed",
+      "former_guard": "research_allowed",
+      "historical_project_links": [],
+      "recorded_witness_ids": [],
+      "rule": "Astra may investigate globally; proof claims require same Lean scope, kernel verification, and permitted-axiom audit."
+    },
+    "occurrence_discharge": {
+      "status": "active",
+      "rule": "Allowed for a specific named theorem with explicit replacement inputs; never promote to unconditional global statement."
+    },
+    "legacy_rev45_disposition": "attack_or_conditional_use",
+    "future_research_project": "",
+    "strength_dependency_review_rev47": {
+      "status": "research_allowed",
+      "former_guard": "not_blocked_by_current_witness_graph",
+      "historical_project_links": [],
+      "recorded_witness_ids": [],
+      "rule": "Astra may investigate globally; proof claims require same Lean scope, kernel verification, and permitted-axiom audit."
+    },
+    "astra_permission": "research_and_recommendation_allowed",
+    "research_decision_status": "open_for_astra_evaluation",
+    "old_future_todo_status_not_auto_removed": false
+  },
+  {
+    "id": "NC-002",
+    "head": "LocalStar.Energy.CompCauchyLifting",
+    "registry_status": "nicht_kanonisch",
+    "kind": "globales_zusatzprinzip",
+    "source_path": "LocalStars/Core/LocalStar/CompCompleteness.lean",
+    "source_line": 226,
+    "source_sha256": "7521b2257a6864e8e96621252f537cd96248e859a0e1b54ebf90bf5c7bff986d",
+    "direct_theorems_snapshot": 2,
+    "evidence": "LocalStar.CompCompleteness",
+    "attack": "Check if supplied quotient witnesses suffice for the concrete energy-Cauchy sequence; preserve difference between each witness and a global choice function.",
+    "immediate_resolution": "not_unconditionally_proven",
+    "caution": "Treat conditional strength implication as a theorem, not an axiom of the system; no new dependency may be inferred from a bare head-classification.",
+    "global_derivation": {
+      "status": "research_allowed",
+      "former_guard": "research_allowed",
+      "historical_project_links": [],
+      "recorded_witness_ids": [],
+      "rule": "Astra may investigate globally; proof claims require same Lean scope, kernel verification, and permitted-axiom audit."
+    },
+    "occurrence_discharge": {
+      "status": "active",
+      "rule": "Allowed for a specific named theorem with explicit replacement inputs; never promote to unconditional global statement."
+    },
+    "legacy_rev45_disposition": "attack_or_conditional_use",
+    "future_research_project": "",
+    "strength_dependency_review_rev47": {
+      "status": "research_allowed",
+      "former_guard": "not_blocked_by_current_witness_graph",
+      "historical_project_links": [],
+      "recorded_witness_ids": [],
+      "rule": "Astra may investigate globally; proof claims require same Lean scope, kernel verification, and permitted-axiom audit."
+    },
+    "astra_permission": "research_and_recommendation_allowed",
+    "research_decision_status": "open_for_astra_evaluation",
+    "old_future_todo_status_not_auto_removed": false
+  },
+  {
+    "id": "NC-003",
+    "head": "LocalStar.Energy.CompComplete",
+    "registry_status": "nicht_kanonisch",
+    "kind": "globales_zusatzprinzip",
+    "source_path": "LocalStars/Core/LocalStar/CompCompleteness.lean",
+    "source_line": 198,
+    "source_sha256": "7521b2257a6864e8e96621252f537cd96248e859a0e1b54ebf90bf5c7bff986d",
+    "direct_theorems_snapshot": 6,
+    "evidence": "LocalStar.CompCompleteness",
+    "attack": "Distinguish a single fixed positive form from uniform completeness over all forms; use complete_of_exists_lift.",
+    "immediate_resolution": "not_unconditionally_proven",
+    "caution": "Treat conditional strength implication as a theorem, not an axiom of the system; no new dependency may be inferred from a bare head-classification.",
+    "global_derivation": {
+      "status": "research_allowed",
+      "former_guard": "research_allowed",
+      "historical_project_links": [],
+      "recorded_witness_ids": [],
+      "rule": "Astra may investigate globally; proof claims require same Lean scope, kernel verification, and permitted-axiom audit."
+    },
+    "occurrence_discharge": {
+      "status": "active",
+      "rule": "Allowed for a specific named theorem with explicit replacement inputs; never promote to unconditional global statement."
+    },
+    "legacy_rev45_disposition": "attack_or_conditional_use",
+    "future_research_project": "",
+    "strength_dependency_review_rev47": {
+      "status": "research_allowed",
+      "former_guard": "deferred_by_proven_implication",
+      "historical_project_links": [
+        "FP-COMP-02"
+      ],
+      "recorded_witness_ids": [
+        "WIT-12"
+      ],
+      "rule": "Astra may investigate globally; proof claims require same Lean scope, kernel verification, and permitted-axiom audit."
+    },
+    "astra_permission": "research_and_recommendation_allowed",
+    "research_decision_status": "open_for_astra_evaluation",
+    "old_future_todo_status_not_auto_removed": false
+  },
+  {
+    "id": "NC-004",
+    "head": "LocalStar.Energy.CompModFreeComplete",
+    "registry_status": "nicht_kanonisch",
+    "kind": "globales_zusatzprinzip",
+    "source_path": "LocalStars/Core/LocalStar/CompCompleteness.lean",
+    "source_line": 207,
+    "source_sha256": "7521b2257a6864e8e96621252f537cd96248e859a0e1b54ebf90bf5c7bff986d",
+    "direct_theorems_snapshot": 1,
+    "evidence": "G766",
+    "attack": "Use kernel-proved G766 to remove ChoiceNN from the modulus-selection step under LPO + UBC; seek named-modulus alternative.",
+    "immediate_resolution": "not_unconditionally_proven",
+    "caution": "Treat conditional strength implication as a theorem, not an axiom of the system; no new dependency may be inferred from a bare head-classification.",
+    "global_derivation": {
+      "status": "research_allowed",
+      "former_guard": "research_allowed",
+      "historical_project_links": [],
+      "recorded_witness_ids": [],
+      "rule": "Astra may investigate globally; proof claims require same Lean scope, kernel verification, and permitted-axiom audit."
+    },
+    "occurrence_discharge": {
+      "status": "active",
+      "rule": "Allowed for a specific named theorem with explicit replacement inputs; never promote to unconditional global statement."
+    },
+    "legacy_rev45_disposition": "attack_or_conditional_use",
+    "future_research_project": "",
+    "strength_dependency_review_rev47": {
+      "status": "research_allowed",
+      "former_guard": "deferred_by_proven_implication",
+      "historical_project_links": [
+        "FP-COMP-02"
+      ],
+      "recorded_witness_ids": [
+        "WIT-21",
+        "WIT-12"
+      ],
+      "rule": "Astra may investigate globally; proof claims require same Lean scope, kernel verification, and permitted-axiom audit."
+    },
+    "astra_permission": "research_and_recommendation_allowed",
+    "research_decision_status": "open_for_astra_evaluation",
+    "old_future_todo_status_not_auto_removed": false
+  },
+  {
+    "id": "NC-005",
+    "head": "LocalStar.Energy.CompSeqApprox",
+    "registry_status": "nicht_kanonisch",
+    "kind": "globales_zusatzprinzip",
+    "source_path": "LocalStars/Core/LocalStar/CompCompleteness.lean",
+    "source_line": 222,
+    "source_sha256": "7521b2257a6864e8e96621252f537cd96248e859a0e1b54ebf90bf5c7bff986d",
+    "direct_theorems_snapshot": 1,
+    "evidence": "LocalStar.CompCompleteness",
+    "attack": "Construct the approximation for the actual named energy data; test whether direct explicit approximants suffice.",
+    "immediate_resolution": "not_unconditionally_proven",
+    "caution": "Treat conditional strength implication as a theorem, not an axiom of the system; no new dependency may be inferred from a bare head-classification.",
+    "global_derivation": {
+      "status": "research_allowed",
+      "former_guard": "research_allowed",
+      "historical_project_links": [],
+      "recorded_witness_ids": [],
+      "rule": "Astra may investigate globally; proof claims require same Lean scope, kernel verification, and permitted-axiom audit."
+    },
+    "occurrence_discharge": {
+      "status": "active",
+      "rule": "Allowed for a specific named theorem with explicit replacement inputs; never promote to unconditional global statement."
+    },
+    "legacy_rev45_disposition": "attack_or_conditional_use",
+    "future_research_project": "",
+    "strength_dependency_review_rev47": {
+      "status": "research_allowed",
+      "former_guard": "not_blocked_by_current_witness_graph",
+      "historical_project_links": [],
+      "recorded_witness_ids": [],
+      "rule": "Astra may investigate globally; proof claims require same Lean scope, kernel verification, and permitted-axiom audit."
+    },
+    "astra_permission": "research_and_recommendation_allowed",
+    "research_decision_status": "open_for_astra_evaluation",
+    "old_future_todo_status_not_auto_removed": false
+  },
+  {
+    "id": "NC-006",
+    "head": "LocalStar.Energy.CompSeqLifting",
+    "registry_status": "nicht_kanonisch",
+    "kind": "globales_zusatzprinzip",
+    "source_path": "LocalStars/Core/LocalStar/CompCompleteness.lean",
+    "source_line": 231,
+    "source_sha256": "7521b2257a6864e8e96621252f537cd96248e859a0e1b54ebf90bf5c7bff986d",
+    "direct_theorems_snapshot": 1,
+    "evidence": "LocalStar.CompCompleteness",
+    "attack": "Search for a stagewise lift via existing finite-potential embed; do not assume countable simultaneous selection.",
+    "immediate_resolution": "not_unconditionally_proven",
+    "caution": "Treat conditional strength implication as a theorem, not an axiom of the system; no new dependency may be inferred from a bare head-classification.",
+    "global_derivation": {
+      "status": "research_allowed",
+      "former_guard": "research_allowed",
+      "historical_project_links": [],
+      "recorded_witness_ids": [],
+      "rule": "Astra may investigate globally; proof claims require same Lean scope, kernel verification, and permitted-axiom audit."
+    },
+    "occurrence_discharge": {
+      "status": "active",
+      "rule": "Allowed for a specific named theorem with explicit replacement inputs; never promote to unconditional global statement."
+    },
+    "legacy_rev45_disposition": "attack_or_conditional_use",
+    "future_research_project": "",
+    "strength_dependency_review_rev47": {
+      "status": "research_allowed",
+      "former_guard": "not_blocked_by_current_witness_graph",
+      "historical_project_links": [],
+      "recorded_witness_ids": [],
+      "rule": "Astra may investigate globally; proof claims require same Lean scope, kernel verification, and permitted-axiom audit."
+    },
+    "astra_permission": "research_and_recommendation_allowed",
+    "research_decision_status": "open_for_astra_evaluation",
+    "old_future_todo_status_not_auto_removed": false
+  },
+  {
+    "id": "NC-007",
+    "head": "LocalStar.Energy.FinPotChoice",
+    "registry_status": "nicht_kanonisch",
+    "kind": "globales_zusatzprinzip",
+    "source_path": "LocalStars/Core/LocalStar/CompCompleteness.lean",
+    "source_line": 235,
+    "source_sha256": "7521b2257a6864e8e96621252f537cd96248e859a0e1b54ebf90bf5c7bff986d",
+    "direct_theorems_snapshot": 2,
+    "evidence": "LocalStar.CompCompleteness",
+    "attack": "Use the already analyzed equivalence to ChoiceNN to reject a purported unconditional elimination; prove only a fixed-list selection.",
+    "immediate_resolution": "not_unconditionally_proven",
+    "caution": "Treat conditional strength implication as a theorem, not an axiom of the system; no new dependency may be inferred from a bare head-classification.",
+    "global_derivation": {
+      "status": "research_allowed",
+      "former_guard": "research_allowed",
+      "historical_project_links": [],
+      "recorded_witness_ids": [],
+      "rule": "Astra may investigate globally; proof claims require same Lean scope, kernel verification, and permitted-axiom audit."
+    },
+    "occurrence_discharge": {
+      "status": "active",
+      "rule": "Allowed for a specific named theorem with explicit replacement inputs; never promote to unconditional global statement."
+    },
+    "legacy_rev45_disposition": "attack_or_conditional_use",
+    "future_research_project": "",
+    "strength_dependency_review_rev47": {
+      "status": "research_allowed",
+      "former_guard": "deferred_by_proven_implication",
+      "historical_project_links": [
+        "FP-LOG-01"
+      ],
+      "recorded_witness_ids": [
+        "WIT-06"
+      ],
+      "rule": "Astra may investigate globally; proof claims require same Lean scope, kernel verification, and permitted-axiom audit."
+    },
+    "astra_permission": "research_and_recommendation_allowed",
+    "research_decision_status": "open_for_astra_evaluation",
+    "old_future_todo_status_not_auto_removed": false
+  },
+  {
+    "id": "NC-008",
+    "head": "LocalStar.Energy.FormClosed",
+    "registry_status": "nicht_kanonisch",
+    "kind": "energie_grenzbedingung",
+    "source_path": "LocalStars/Core/LocalStar/FormClosedness.lean",
+    "source_line": 102,
+    "source_sha256": "63a271dd39da087a40f59a09dabd8456e1ad0d1288226c91feb677b44b0fd08b",
+    "direct_theorems_snapshot": 1,
+    "evidence": "LocalStar.FormClosedness",
+    "attack": "Compare exact definitional reduction to CompComplete(formForm b) and supplied b; defer unconditional completion if independent project sized.",
+    "immediate_resolution": "not_unconditionally_proven",
+    "caution": "Treat conditional strength implication as a theorem, not an axiom of the system; no new dependency may be inferred from a bare head-classification.",
+    "global_derivation": {
+      "status": "research_allowed",
+      "former_guard": "research_allowed",
+      "historical_project_links": [],
+      "recorded_witness_ids": [],
+      "rule": "Astra may investigate globally; proof claims require same Lean scope, kernel verification, and permitted-axiom audit."
+    },
+    "occurrence_discharge": {
+      "status": "active",
+      "rule": "Allowed for a specific named theorem with explicit replacement inputs; never promote to unconditional global statement."
+    },
+    "legacy_rev45_disposition": "future_project_locked",
+    "future_research_project": "FP-COMP-02",
+    "strength_dependency_review_rev47": {
+      "status": "research_allowed",
+      "former_guard": "deferred_future_project",
+      "historical_project_links": [
+        "FP-COMP-02"
+      ],
+      "recorded_witness_ids": [],
+      "rule": "Astra may investigate globally; proof claims require same Lean scope, kernel verification, and permitted-axiom audit."
+    },
+    "astra_permission": "research_and_recommendation_allowed",
+    "research_decision_status": "open_for_astra_evaluation",
+    "old_future_todo_status_not_auto_removed": true
+  },
+  {
+    "id": "NC-009",
+    "head": "LocalStar.Rootless.OmegaNestedBoundedResponseModulus",
+    "registry_status": "nicht_kanonisch",
+    "kind": "globales_zusatzprinzip",
+    "source_path": "Interfaces/LocalGlobalBridge/Rootless_Global/G206MonotoneModulusScope.lean",
+    "source_line": 220,
+    "source_sha256": "18a4ade5091aeac42ed1b5c9d308108e148e01df32876f9b8079020a82dc6d34",
+    "direct_theorems_snapshot": 1,
+    "evidence": "G206",
+    "attack": "Use G206 strength implication to LPO and known conditional ChoiceNN path; attack only a named sequence with explicit modulus.",
+    "immediate_resolution": "not_unconditionally_proven",
+    "caution": "Treat conditional strength implication as a theorem, not an axiom of the system; no new dependency may be inferred from a bare head-classification.",
+    "global_derivation": {
+      "status": "research_allowed",
+      "former_guard": "research_allowed",
+      "historical_project_links": [],
+      "recorded_witness_ids": [],
+      "rule": "Astra may investigate globally; proof claims require same Lean scope, kernel verification, and permitted-axiom audit."
+    },
+    "occurrence_discharge": {
+      "status": "active",
+      "rule": "Allowed for a specific named theorem with explicit replacement inputs; never promote to unconditional global statement."
+    },
+    "legacy_rev45_disposition": "attack_or_conditional_use",
+    "future_research_project": "",
+    "strength_dependency_review_rev47": {
+      "status": "research_allowed",
+      "former_guard": "deferred_by_proven_implication",
+      "historical_project_links": [
+        "FP-LOG-01"
+      ],
+      "recorded_witness_ids": [
+        "WIT-16"
+      ],
+      "rule": "Astra may investigate globally; proof claims require same Lean scope, kernel verification, and permitted-axiom audit."
+    },
+    "astra_permission": "research_and_recommendation_allowed",
+    "research_decision_status": "open_for_astra_evaluation",
+    "old_future_todo_status_not_auto_removed": false
+  },
+  {
+    "id": "NC-010",
+    "head": "LocalStar.Rootless.OmegaRationalBoundedMonotoneHasModulus",
+    "registry_status": "nicht_kanonisch",
+    "kind": "globales_zusatzprinzip",
+    "source_path": "Interfaces/LocalGlobalBridge/Rootless_Global/G206MonotoneModulusScope.lean",
+    "source_line": 10,
+    "source_sha256": "18a4ade5091aeac42ed1b5c9d308108e148e01df32876f9b8079020a82dc6d34",
+    "direct_theorems_snapshot": 1,
+    "evidence": "G745",
+    "attack": "Separate monotonicity/boundedness from a computable modulus; inspect G745 under explicit selection.",
+    "immediate_resolution": "not_unconditionally_proven",
+    "caution": "Treat conditional strength implication as a theorem, not an axiom of the system; no new dependency may be inferred from a bare head-classification.",
+    "global_derivation": {
+      "status": "research_allowed",
+      "former_guard": "research_allowed",
+      "historical_project_links": [],
+      "recorded_witness_ids": [],
+      "rule": "Astra may investigate globally; proof claims require same Lean scope, kernel verification, and permitted-axiom audit."
+    },
+    "occurrence_discharge": {
+      "status": "active",
+      "rule": "Allowed for a specific named theorem with explicit replacement inputs; never promote to unconditional global statement."
+    },
+    "legacy_rev45_disposition": "attack_or_conditional_use",
+    "future_research_project": "",
+    "strength_dependency_review_rev47": {
+      "status": "research_allowed",
+      "former_guard": "deferred_by_proven_implication",
+      "historical_project_links": [
+        "FP-LOG-01"
+      ],
+      "recorded_witness_ids": [
+        "WIT-17"
+      ],
+      "rule": "Astra may investigate globally; proof claims require same Lean scope, kernel verification, and permitted-axiom audit."
+    },
+    "astra_permission": "research_and_recommendation_allowed",
+    "research_decision_status": "open_for_astra_evaluation",
+    "old_future_todo_status_not_auto_removed": false
+  },
+  {
+    "id": "NC-011",
+    "head": "LocalStar.Rootless.r28SquareCauchyPrinciple",
+    "registry_status": "nicht_kanonisch",
+    "kind": "prinzipkopf_aus_aktuellem_environment",
+    "source_path": "Interfaces/LocalGlobalBridge/Rootless_Global/G747UnrestrictedRealGradientIntegration.lean",
+    "source_line": 114,
+    "source_sha256": "b725754f7be1c4731a6d1ffb106dac638749835f02c82641fc46cef0788684f7",
+    "direct_theorems_snapshot": null,
+    "evidence": "G747",
+    "attack": "G747 universal square-Cauchy strength implies LPO; investigate bounded named profiles only.",
+    "immediate_resolution": "not_unconditionally_proven",
+    "caution": "Treat conditional strength implication as a theorem, not an axiom of the system; no new dependency may be inferred from a bare head-classification.",
+    "global_derivation": {
+      "status": "research_allowed",
+      "former_guard": "research_allowed",
+      "historical_project_links": [],
+      "recorded_witness_ids": [],
+      "rule": "Astra may investigate globally; proof claims require same Lean scope, kernel verification, and permitted-axiom audit."
+    },
+    "occurrence_discharge": {
+      "status": "active",
+      "rule": "Allowed for a specific named theorem with explicit replacement inputs; never promote to unconditional global statement."
+    },
+    "legacy_rev45_disposition": "attack_or_conditional_use",
+    "future_research_project": "",
+    "strength_dependency_review_rev47": {
+      "status": "research_allowed",
+      "former_guard": "deferred_by_proven_implication",
+      "historical_project_links": [
+        "FP-LOG-01"
+      ],
+      "recorded_witness_ids": [
+        "WIT-22"
+      ],
+      "rule": "Astra may investigate globally; proof claims require same Lean scope, kernel verification, and permitted-axiom audit."
+    },
+    "astra_permission": "research_and_recommendation_allowed",
+    "research_decision_status": "open_for_astra_evaluation",
+    "old_future_todo_status_not_auto_removed": false
+  },
+  {
+    "id": "NC-012",
+    "head": "LocalStar.Rootless.r29UniqueBinaryChoice",
+    "registry_status": "nicht_kanonisch",
+    "kind": "zusatzprinzip_eindeutige_binaere_auswahl",
+    "source_path": "Interfaces/LocalGlobalBridge/Rootless_Global/G751LPOUniqueBinaryChoice.lean",
+    "source_line": 30,
+    "source_sha256": "8a07b32f8cd9d2050f90a63fed1aca4d0879a8f9f559894ddabfa7adc350031b",
+    "direct_theorems_snapshot": 0,
+    "evidence": "G754/G765",
+    "attack": "G754 equivalence to decided countable choice; G765 presentability relative to Sigma1; unconditional status open.",
+    "immediate_resolution": "not_unconditionally_proven",
+    "caution": "Treat conditional strength implication as a theorem, not an axiom of the system; no new dependency may be inferred from a bare head-classification.",
+    "global_derivation": {
+      "status": "research_allowed",
+      "former_guard": "research_allowed",
+      "historical_project_links": [],
+      "recorded_witness_ids": [],
+      "rule": "Astra may investigate globally; proof claims require same Lean scope, kernel verification, and permitted-axiom audit."
+    },
+    "occurrence_discharge": {
+      "status": "active",
+      "rule": "Allowed for a specific named theorem with explicit replacement inputs; never promote to unconditional global statement."
+    },
+    "legacy_rev45_disposition": "future_project_locked",
+    "future_research_project": "FP-LOG-01",
+    "strength_dependency_review_rev47": {
+      "status": "research_allowed",
+      "former_guard": "deferred_future_project",
+      "historical_project_links": [
+        "FP-LOG-01"
+      ],
+      "recorded_witness_ids": [],
+      "rule": "Astra may investigate globally; proof claims require same Lean scope, kernel verification, and permitted-axiom audit."
+    },
+    "astra_permission": "research_and_recommendation_allowed",
+    "research_decision_status": "open_for_astra_evaluation",
+    "old_future_todo_status_not_auto_removed": true
+  },
+  {
+    "id": "NC-013",
+    "head": "LocalStar.Rootless.r31ComparisonChoice",
+    "registry_status": "nicht_kanonisch",
+    "kind": "spezielle_exakte_vergleichsauswahl",
+    "source_path": "Interfaces/LocalGlobalBridge/Rootless_Global/G753RestrictedComparisonsAndEnergyModuli.lean",
+    "source_line": 14,
+    "source_sha256": "a8671db7c7358daf9ad679ad7818d1e6ad522e670f292e78a65e19dafa012fb4",
+    "direct_theorems_snapshot": 0,
+    "evidence": "G760",
+    "attack": "G760 decomposes this into Sigma1 comprehension and SequenceLifting; neither conjunct proven from LPO.",
+    "immediate_resolution": "not_unconditionally_proven",
+    "caution": "Treat conditional strength implication as a theorem, not an axiom of the system; no new dependency may be inferred from a bare head-classification.",
+    "global_derivation": {
+      "status": "research_allowed",
+      "former_guard": "research_allowed",
+      "historical_project_links": [],
+      "recorded_witness_ids": [],
+      "rule": "Astra may investigate globally; proof claims require same Lean scope, kernel verification, and permitted-axiom audit."
+    },
+    "occurrence_discharge": {
+      "status": "active",
+      "rule": "Allowed for a specific named theorem with explicit replacement inputs; never promote to unconditional global statement."
+    },
+    "legacy_rev45_disposition": "future_project_locked",
+    "future_research_project": "FP-LOG-01",
+    "strength_dependency_review_rev47": {
+      "status": "research_allowed",
+      "former_guard": "deferred_future_project",
+      "historical_project_links": [
+        "FP-LOG-01"
+      ],
+      "recorded_witness_ids": [],
+      "rule": "Astra may investigate globally; proof claims require same Lean scope, kernel verification, and permitted-axiom audit."
+    },
+    "astra_permission": "research_and_recommendation_allowed",
+    "research_decision_status": "open_for_astra_evaluation",
+    "old_future_todo_status_not_auto_removed": true
+  },
+  {
+    "id": "NC-014",
+    "head": "LocalStar.Rootless.r32DecidedCountableChoice",
+    "registry_status": "nicht_kanonisch",
+    "kind": "prinzipkopf_aus_aktuellem_environment",
+    "source_path": "Interfaces/LocalGlobalBridge/Rootless_Global/G754DecidedChoiceExactStrength.lean",
+    "source_line": 8,
+    "source_sha256": "c0c02236fe92913bf93e67ea221af0f84e10c72dac9828c9324d91afa7898ce9",
+    "direct_theorems_snapshot": null,
+    "evidence": "G754",
+    "attack": "G754 proved equivalent to UBC; no new independent premise class and no unconditional proof.",
+    "immediate_resolution": "not_unconditionally_proven",
+    "caution": "Treat conditional strength implication as a theorem, not an axiom of the system; no new dependency may be inferred from a bare head-classification.",
+    "global_derivation": {
+      "status": "research_allowed",
+      "former_guard": "research_allowed",
+      "historical_project_links": [],
+      "recorded_witness_ids": [],
+      "rule": "Astra may investigate globally; proof claims require same Lean scope, kernel verification, and permitted-axiom audit."
+    },
+    "occurrence_discharge": {
+      "status": "active",
+      "rule": "Allowed for a specific named theorem with explicit replacement inputs; never promote to unconditional global statement."
+    },
+    "legacy_rev45_disposition": "attack_or_conditional_use",
+    "future_research_project": "",
+    "strength_dependency_review_rev47": {
+      "status": "research_allowed",
+      "former_guard": "deferred_by_proven_implication",
+      "historical_project_links": [
+        "FP-LOG-01"
+      ],
+      "recorded_witness_ids": [
+        "WIT-01"
+      ],
+      "rule": "Astra may investigate globally; proof claims require same Lean scope, kernel verification, and permitted-axiom audit."
+    },
+    "astra_permission": "research_and_recommendation_allowed",
+    "research_decision_status": "open_for_astra_evaluation",
+    "old_future_todo_status_not_auto_removed": false
+  },
+  {
+    "id": "NC-015",
+    "head": "LocalStar.Rootless.r32Pi1CountableChoice",
+    "registry_status": "nicht_kanonisch",
+    "kind": "prinzipkopf_aus_aktuellem_environment",
+    "source_path": "Interfaces/LocalGlobalBridge/Rootless_Global/G754DecidedChoiceExactStrength.lean",
+    "source_line": 56,
+    "source_sha256": "c0c02236fe92913bf93e67ea221af0f84e10c72dac9828c9324d91afa7898ce9",
+    "direct_theorems_snapshot": null,
+    "evidence": "G754",
+    "attack": "G754 gives equivalence under LPO to UBC; keep conditional direction exact.",
+    "immediate_resolution": "not_unconditionally_proven",
+    "caution": "Treat conditional strength implication as a theorem, not an axiom of the system; no new dependency may be inferred from a bare head-classification.",
+    "global_derivation": {
+      "status": "research_allowed",
+      "former_guard": "research_allowed",
+      "historical_project_links": [],
+      "recorded_witness_ids": [],
+      "rule": "Astra may investigate globally; proof claims require same Lean scope, kernel verification, and permitted-axiom audit."
+    },
+    "occurrence_discharge": {
+      "status": "active",
+      "rule": "Allowed for a specific named theorem with explicit replacement inputs; never promote to unconditional global statement."
+    },
+    "legacy_rev45_disposition": "attack_or_conditional_use",
+    "future_research_project": "",
+    "strength_dependency_review_rev47": {
+      "status": "research_allowed",
+      "former_guard": "deferred_by_proven_implication",
+      "historical_project_links": [
+        "FP-LOG-01"
+      ],
+      "recorded_witness_ids": [
+        "WIT-23",
+        "WIT-01"
+      ],
+      "rule": "Astra may investigate globally; proof claims require same Lean scope, kernel verification, and permitted-axiom audit."
+    },
+    "astra_permission": "research_and_recommendation_allowed",
+    "research_decision_status": "open_for_astra_evaluation",
+    "old_future_todo_status_not_auto_removed": false
+  },
+  {
+    "id": "NC-016",
+    "head": "LocalStar.Rootless.r33Pi2CountableChoice",
+    "registry_status": "nicht_kanonisch",
+    "kind": "prinzipkopf_aus_aktuellem_environment",
+    "source_path": "Interfaces/LocalGlobalBridge/Rootless_Global/G756FiniteArithChoiceStrength.lean",
+    "source_line": 5,
+    "source_sha256": "b4ba6506f8015df1163d0fab2982b451816ea1c7919b05c7156188f029c6dcd3",
+    "direct_theorems_snapshot": null,
+    "evidence": "G756",
+    "attack": "G756 quantifier-level reduction under LPO; no unconditional Pi2 selection.",
+    "immediate_resolution": "not_unconditionally_proven",
+    "caution": "Treat conditional strength implication as a theorem, not an axiom of the system; no new dependency may be inferred from a bare head-classification.",
+    "global_derivation": {
+      "status": "research_allowed",
+      "former_guard": "research_allowed",
+      "historical_project_links": [],
+      "recorded_witness_ids": [],
+      "rule": "Astra may investigate globally; proof claims require same Lean scope, kernel verification, and permitted-axiom audit."
+    },
+    "occurrence_discharge": {
+      "status": "active",
+      "rule": "Allowed for a specific named theorem with explicit replacement inputs; never promote to unconditional global statement."
+    },
+    "legacy_rev45_disposition": "attack_or_conditional_use",
+    "future_research_project": "",
+    "strength_dependency_review_rev47": {
+      "status": "research_allowed",
+      "former_guard": "deferred_by_proven_implication",
+      "historical_project_links": [
+        "FP-LOG-01"
+      ],
+      "recorded_witness_ids": [
+        "WIT-24",
+        "WIT-01"
+      ],
+      "rule": "Astra may investigate globally; proof claims require same Lean scope, kernel verification, and permitted-axiom audit."
+    },
+    "astra_permission": "research_and_recommendation_allowed",
+    "research_decision_status": "open_for_astra_evaluation",
+    "old_future_todo_status_not_auto_removed": false
+  },
+  {
+    "id": "NC-017",
+    "head": "LocalStar.Rootless.r33Sigma2CountableChoice",
+    "registry_status": "nicht_kanonisch",
+    "kind": "prinzipkopf_aus_aktuellem_environment",
+    "source_path": "Interfaces/LocalGlobalBridge/Rootless_Global/G756FiniteArithChoiceStrength.lean",
+    "source_line": 10,
+    "source_sha256": "b4ba6506f8015df1163d0fab2982b451816ea1c7919b05c7156188f029c6dcd3",
+    "direct_theorems_snapshot": null,
+    "evidence": "G756",
+    "attack": "G756 quantifier-level reduction under LPO; no unconditional Sigma2 selection.",
+    "immediate_resolution": "not_unconditionally_proven",
+    "caution": "Treat conditional strength implication as a theorem, not an axiom of the system; no new dependency may be inferred from a bare head-classification.",
+    "global_derivation": {
+      "status": "research_allowed",
+      "former_guard": "research_allowed",
+      "historical_project_links": [],
+      "recorded_witness_ids": [],
+      "rule": "Astra may investigate globally; proof claims require same Lean scope, kernel verification, and permitted-axiom audit."
+    },
+    "occurrence_discharge": {
+      "status": "active",
+      "rule": "Allowed for a specific named theorem with explicit replacement inputs; never promote to unconditional global statement."
+    },
+    "legacy_rev45_disposition": "attack_or_conditional_use",
+    "future_research_project": "",
+    "strength_dependency_review_rev47": {
+      "status": "research_allowed",
+      "former_guard": "deferred_by_proven_implication",
+      "historical_project_links": [
+        "FP-LOG-01"
+      ],
+      "recorded_witness_ids": [
+        "WIT-25",
+        "WIT-01"
+      ],
+      "rule": "Astra may investigate globally; proof claims require same Lean scope, kernel verification, and permitted-axiom audit."
+    },
+    "astra_permission": "research_and_recommendation_allowed",
+    "research_decision_status": "open_for_astra_evaluation",
+    "old_future_todo_status_not_auto_removed": false
+  },
+  {
+    "id": "NC-018",
+    "head": "LocalStar.Rootless.r34PositiveTraceChoice",
+    "registry_status": "nicht_kanonisch",
+    "kind": "spezielle_simultane_positivitaetsauswahl",
+    "source_path": "Interfaces/LocalGlobalBridge/Rootless_Global/G758PositiveTraceChoice.lean",
+    "source_line": 12,
+    "source_sha256": "bac30eaeeb893400f966433b561e5dcb6699bcfa47b48239def0b3fa7d974ce8",
+    "direct_theorems_snapshot": 0,
+    "evidence": "G760",
+    "attack": "G760 matches ComparisonChoice strength; prefer a single positive trace for concrete results.",
+    "immediate_resolution": "not_unconditionally_proven",
+    "caution": "Treat conditional strength implication as a theorem, not an axiom of the system; no new dependency may be inferred from a bare head-classification.",
+    "global_derivation": {
+      "status": "research_allowed",
+      "former_guard": "research_allowed",
+      "historical_project_links": [],
+      "recorded_witness_ids": [],
+      "rule": "Astra may investigate globally; proof claims require same Lean scope, kernel verification, and permitted-axiom audit."
+    },
+    "occurrence_discharge": {
+      "status": "active",
+      "rule": "Allowed for a specific named theorem with explicit replacement inputs; never promote to unconditional global statement."
+    },
+    "legacy_rev45_disposition": "future_project_locked",
+    "future_research_project": "FP-LOG-01",
+    "strength_dependency_review_rev47": {
+      "status": "research_allowed",
+      "former_guard": "deferred_future_project",
+      "historical_project_links": [
+        "FP-LOG-01"
+      ],
+      "recorded_witness_ids": [],
+      "rule": "Astra may investigate globally; proof claims require same Lean scope, kernel verification, and permitted-axiom audit."
+    },
+    "astra_permission": "research_and_recommendation_allowed",
+    "research_decision_status": "open_for_astra_evaluation",
+    "old_future_todo_status_not_auto_removed": true
+  },
+  {
+    "id": "NC-019",
+    "head": "LocalStar.Rootless.r35SigmaOneComprehension",
+    "registry_status": "nicht_kanonisch",
+    "kind": "arithmetische_bool_komprehension",
+    "source_path": "Interfaces/LocalGlobalBridge/Rootless_Global/G760SigmaOneComprehension.lean",
+    "source_line": 24,
+    "source_sha256": "764155e88e2c0d16a89c21836b05119e24786f5b05bc7d44f413a5fa0b8dce7f",
+    "direct_theorems_snapshot": 0,
+    "evidence": "G760/G761",
+    "attack": "G760 yields LPO, converse unproven; G761 applies only to Bool-coded atomic predicates.",
+    "immediate_resolution": "not_unconditionally_proven",
+    "caution": "Treat conditional strength implication as a theorem, not an axiom of the system; no new dependency may be inferred from a bare head-classification.",
+    "global_derivation": {
+      "status": "research_allowed",
+      "former_guard": "research_allowed",
+      "historical_project_links": [],
+      "recorded_witness_ids": [],
+      "rule": "Astra may investigate globally; proof claims require same Lean scope, kernel verification, and permitted-axiom audit."
+    },
+    "occurrence_discharge": {
+      "status": "active",
+      "rule": "Allowed for a specific named theorem with explicit replacement inputs; never promote to unconditional global statement."
+    },
+    "legacy_rev45_disposition": "future_project_locked",
+    "future_research_project": "FP-LOG-01",
+    "strength_dependency_review_rev47": {
+      "status": "research_allowed",
+      "former_guard": "deferred_future_project",
+      "historical_project_links": [
+        "FP-LOG-01"
+      ],
+      "recorded_witness_ids": [],
+      "rule": "Astra may investigate globally; proof claims require same Lean scope, kernel verification, and permitted-axiom audit."
+    },
+    "astra_permission": "research_and_recommendation_allowed",
+    "research_decision_status": "open_for_astra_evaluation",
+    "old_future_todo_status_not_auto_removed": true
+  },
+  {
+    "id": "NC-020",
+    "head": "LocalStar.Rootless.r36ComparisonSigmaOnePresentability",
+    "registry_status": "nicht_kanonisch",
+    "kind": "explizite_simultane_praesentationsforderung",
+    "source_path": "Interfaces/LocalGlobalBridge/Rootless_Global/G765PresentationBoundaries.lean",
+    "source_line": 38,
+    "source_sha256": "fd1516d873fb896e5729ad79340e2af98d17200b957c5490d38c9e32a985ee50",
+    "direct_theorems_snapshot": 0,
+    "evidence": "G765",
+    "attack": "G765 relative equivalence; avoid treating the presentation assumption as derived.",
+    "immediate_resolution": "not_unconditionally_proven",
+    "caution": "Treat conditional strength implication as a theorem, not an axiom of the system; no new dependency may be inferred from a bare head-classification.",
+    "global_derivation": {
+      "status": "research_allowed",
+      "former_guard": "research_allowed",
+      "historical_project_links": [],
+      "recorded_witness_ids": [],
+      "rule": "Astra may investigate globally; proof claims require same Lean scope, kernel verification, and permitted-axiom audit."
+    },
+    "occurrence_discharge": {
+      "status": "active",
+      "rule": "Allowed for a specific named theorem with explicit replacement inputs; never promote to unconditional global statement."
+    },
+    "legacy_rev45_disposition": "attack_or_conditional_use",
+    "future_research_project": "",
+    "strength_dependency_review_rev47": {
+      "status": "research_allowed",
+      "former_guard": "not_blocked_by_current_witness_graph",
+      "historical_project_links": [],
+      "recorded_witness_ids": [],
+      "rule": "Astra may investigate globally; proof claims require same Lean scope, kernel verification, and permitted-axiom audit."
+    },
+    "astra_permission": "research_and_recommendation_allowed",
+    "research_decision_status": "open_for_astra_evaluation",
+    "old_future_todo_status_not_auto_removed": false
+  },
+  {
+    "id": "NC-021",
+    "head": "LocalStar.Rootless.r36DecidedSigmaOnePresentability",
+    "registry_status": "nicht_kanonisch",
+    "kind": "explizite_simultane_praesentationsforderung",
+    "source_path": "Interfaces/LocalGlobalBridge/Rootless_Global/G765PresentationBoundaries.lean",
+    "source_line": 8,
+    "source_sha256": "fd1516d873fb896e5729ad79340e2af98d17200b957c5490d38c9e32a985ee50",
+    "direct_theorems_snapshot": 0,
+    "evidence": "G765",
+    "attack": "G765 gives relative equivalence to UBC under Sigma1; not a proof of the presentation premise.",
+    "immediate_resolution": "not_unconditionally_proven",
+    "caution": "Treat conditional strength implication as a theorem, not an axiom of the system; no new dependency may be inferred from a bare head-classification.",
+    "global_derivation": {
+      "status": "research_allowed",
+      "former_guard": "research_allowed",
+      "historical_project_links": [],
+      "recorded_witness_ids": [],
+      "rule": "Astra may investigate globally; proof claims require same Lean scope, kernel verification, and permitted-axiom audit."
+    },
+    "occurrence_discharge": {
+      "status": "active",
+      "rule": "Allowed for a specific named theorem with explicit replacement inputs; never promote to unconditional global statement."
+    },
+    "legacy_rev45_disposition": "attack_or_conditional_use",
+    "future_research_project": "",
+    "strength_dependency_review_rev47": {
+      "status": "research_allowed",
+      "former_guard": "not_blocked_by_current_witness_graph",
+      "historical_project_links": [],
+      "recorded_witness_ids": [],
+      "rule": "Astra may investigate globally; proof claims require same Lean scope, kernel verification, and permitted-axiom audit."
+    },
+    "astra_permission": "research_and_recommendation_allowed",
+    "research_decision_status": "open_for_astra_evaluation",
+    "old_future_todo_status_not_auto_removed": false
+  },
+  {
+    "id": "NC-022",
+    "head": "LocalStar.SComplex.BaryChoice",
+    "registry_status": "nicht_kanonisch",
+    "kind": "globales_zusatzprinzip",
+    "source_path": "LocalStars/Completions/LocalStar/BarycentricChoiceCodes.lean",
+    "source_line": 360,
+    "source_sha256": "5c921cd9bfae06b2498eb48f6a78105719b24d3c1ec6da8ffac9fadaa869e469",
+    "direct_theorems_snapshot": 4,
+    "evidence": "LocalStar.BarycentricChoiceCodes",
+    "attack": "Use Child b nonemptiness; test b=0 separately and compare the general case with ChoiceNN rather than deriving it.",
+    "immediate_resolution": "not_unconditionally_proven",
+    "caution": "Treat conditional strength implication as a theorem, not an axiom of the system; no new dependency may be inferred from a bare head-classification.",
+    "global_derivation": {
+      "status": "research_allowed",
+      "former_guard": "research_allowed",
+      "historical_project_links": [],
+      "recorded_witness_ids": [],
+      "rule": "Astra may investigate globally; proof claims require same Lean scope, kernel verification, and permitted-axiom audit."
+    },
+    "occurrence_discharge": {
+      "status": "active",
+      "rule": "Allowed for a specific named theorem with explicit replacement inputs; never promote to unconditional global statement."
+    },
+    "legacy_rev45_disposition": "attack_or_conditional_use",
+    "future_research_project": "",
+    "strength_dependency_review_rev47": {
+      "status": "research_allowed",
+      "former_guard": "deferred_by_proven_implication",
+      "historical_project_links": [
+        "FP-LOG-01"
+      ],
+      "recorded_witness_ids": [
+        "WIT-04"
+      ],
+      "rule": "Astra may investigate globally; proof claims require same Lean scope, kernel verification, and permitted-axiom audit."
+    },
+    "astra_permission": "research_and_recommendation_allowed",
+    "research_decision_status": "open_for_astra_evaluation",
+    "old_future_todo_status_not_auto_removed": false
+  },
+  {
+    "id": "NC-023",
+    "head": "LocalStar.SComplex.BaryLifting",
+    "registry_status": "nicht_kanonisch",
+    "kind": "globales_zusatzprinzip",
+    "source_path": "LocalStars/Completions/LocalStar/BarycentricCompletion.lean",
+    "source_line": 463,
+    "source_sha256": "4c359c06d46b2dfc717a85289710e557e326ada5f122e5055b1d019bc30b2d62",
+    "direct_theorems_snapshot": 1,
+    "evidence": "LocalStar.BarycentricCompletion",
+    "attack": "Give explicit barycentric names for fixed finite support; separate from uniform representative choice.",
+    "immediate_resolution": "not_unconditionally_proven",
+    "caution": "Treat conditional strength implication as a theorem, not an axiom of the system; no new dependency may be inferred from a bare head-classification.",
+    "global_derivation": {
+      "status": "research_allowed",
+      "former_guard": "research_allowed",
+      "historical_project_links": [],
+      "recorded_witness_ids": [],
+      "rule": "Astra may investigate globally; proof claims require same Lean scope, kernel verification, and permitted-axiom audit."
+    },
+    "occurrence_discharge": {
+      "status": "active",
+      "rule": "Allowed for a specific named theorem with explicit replacement inputs; never promote to unconditional global statement."
+    },
+    "legacy_rev45_disposition": "attack_or_conditional_use",
+    "future_research_project": "",
+    "strength_dependency_review_rev47": {
+      "status": "research_allowed",
+      "former_guard": "not_blocked_by_current_witness_graph",
+      "historical_project_links": [],
+      "recorded_witness_ids": [],
+      "rule": "Astra may investigate globally; proof claims require same Lean scope, kernel verification, and permitted-axiom audit."
+    },
+    "astra_permission": "research_and_recommendation_allowed",
+    "research_decision_status": "open_for_astra_evaluation",
+    "old_future_todo_status_not_auto_removed": false
+  },
+  {
+    "id": "NC-024",
+    "head": "LocalStar.SComplex.ChoiceInto",
+    "registry_status": "nicht_kanonisch",
+    "kind": "globales_zusatzprinzip",
+    "source_path": "LocalStars/Completions/LocalStar/BarycentricChoiceCodes.lean",
+    "source_line": 53,
+    "source_sha256": "5c921cd9bfae06b2498eb48f6a78105719b24d3c1ec6da8ffac9fadaa869e469",
+    "direct_theorems_snapshot": 1,
+    "evidence": "LocalStar.BarycentricChoiceCodes",
+    "attack": "Check inhabitedness/decidable actual choice codomain, not an arbitrary globally quantified family.",
+    "immediate_resolution": "not_unconditionally_proven",
+    "caution": "Treat conditional strength implication as a theorem, not an axiom of the system; no new dependency may be inferred from a bare head-classification.",
+    "global_derivation": {
+      "status": "research_allowed",
+      "former_guard": "research_allowed",
+      "historical_project_links": [],
+      "recorded_witness_ids": [],
+      "rule": "Astra may investigate globally; proof claims require same Lean scope, kernel verification, and permitted-axiom audit."
+    },
+    "occurrence_discharge": {
+      "status": "active",
+      "rule": "Allowed for a specific named theorem with explicit replacement inputs; never promote to unconditional global statement."
+    },
+    "legacy_rev45_disposition": "attack_or_conditional_use",
+    "future_research_project": "",
+    "strength_dependency_review_rev47": {
+      "status": "research_allowed",
+      "former_guard": "deferred_by_proven_implication",
+      "historical_project_links": [
+        "FP-LOG-01"
+      ],
+      "recorded_witness_ids": [
+        "WIT-05"
+      ],
+      "rule": "Astra may investigate globally; proof claims require same Lean scope, kernel verification, and permitted-axiom audit."
+    },
+    "astra_permission": "research_and_recommendation_allowed",
+    "research_decision_status": "open_for_astra_evaluation",
+    "old_future_todo_status_not_auto_removed": false
+  },
+  {
+    "id": "NC-025",
+    "head": "LocalStar.Scalar.BinaryChoice",
+    "registry_status": "nicht_kanonisch",
+    "kind": "globales_zusatzprinzip",
+    "source_path": "LocalStars/NumberBridges/LocalStar/ScalarApprox.lean",
+    "source_line": 56,
+    "source_sha256": "105bac7d04d1d92475798eb54d270824f24f01bf23dcb53084907a282cfed35f",
+    "direct_theorems_snapshot": 8,
+    "evidence": "LocalStar.ScalarApprox",
+    "attack": "Examine whether a Boolean relation has explicit decision data; do not promote general Prop choice from finite alternatives.",
+    "immediate_resolution": "not_unconditionally_proven",
+    "caution": "Treat conditional strength implication as a theorem, not an axiom of the system; no new dependency may be inferred from a bare head-classification.",
+    "global_derivation": {
+      "status": "research_allowed",
+      "former_guard": "research_allowed",
+      "historical_project_links": [],
+      "recorded_witness_ids": [],
+      "rule": "Astra may investigate globally; proof claims require same Lean scope, kernel verification, and permitted-axiom audit."
+    },
+    "occurrence_discharge": {
+      "status": "active",
+      "rule": "Allowed for a specific named theorem with explicit replacement inputs; never promote to unconditional global statement."
+    },
+    "legacy_rev45_disposition": "attack_or_conditional_use",
+    "future_research_project": "",
+    "strength_dependency_review_rev47": {
+      "status": "research_allowed",
+      "former_guard": "deferred_by_proven_implication",
+      "historical_project_links": [
+        "FP-COMP-02"
+      ],
+      "recorded_witness_ids": [
+        "WIT-07"
+      ],
+      "rule": "Astra may investigate globally; proof claims require same Lean scope, kernel verification, and permitted-axiom audit."
+    },
+    "astra_permission": "research_and_recommendation_allowed",
+    "research_decision_status": "open_for_astra_evaluation",
+    "old_future_todo_status_not_auto_removed": false
+  },
+  {
+    "id": "NC-026",
+    "head": "LocalStar.Scalar.CauchyPointApprox",
+    "registry_status": "nicht_kanonisch",
+    "kind": "energie_grenzbedingung",
+    "source_path": "LocalStars/NumberBridges/LocalStar/ScalarStrength.lean",
+    "source_line": 255,
+    "source_sha256": "7b2ea8e4c62c9d5e2ef3f24eecea45b3416002a0dcd520a42637e1c436277fb0",
+    "direct_theorems_snapshot": 3,
+    "evidence": "LocalStar.ScalarStrength",
+    "attack": "Track actual Cauchy data at a given scalar point and use constructive search lemmas.",
+    "immediate_resolution": "not_unconditionally_proven",
+    "caution": "Treat conditional strength implication as a theorem, not an axiom of the system; no new dependency may be inferred from a bare head-classification.",
+    "global_derivation": {
+      "status": "research_allowed",
+      "former_guard": "research_allowed",
+      "historical_project_links": [],
+      "recorded_witness_ids": [],
+      "rule": "Astra may investigate globally; proof claims require same Lean scope, kernel verification, and permitted-axiom audit."
+    },
+    "occurrence_discharge": {
+      "status": "active",
+      "rule": "Allowed for a specific named theorem with explicit replacement inputs; never promote to unconditional global statement."
+    },
+    "legacy_rev45_disposition": "attack_or_conditional_use",
+    "future_research_project": "",
+    "strength_dependency_review_rev47": {
+      "status": "research_allowed",
+      "former_guard": "deferred_by_proven_implication",
+      "historical_project_links": [
+        "FP-COMP-02"
+      ],
+      "recorded_witness_ids": [
+        "WIT-26",
+        "WIT-13"
+      ],
+      "rule": "Astra may investigate globally; proof claims require same Lean scope, kernel verification, and permitted-axiom audit."
+    },
+    "astra_permission": "research_and_recommendation_allowed",
+    "research_decision_status": "open_for_astra_evaluation",
+    "old_future_todo_status_not_auto_removed": false
+  },
+  {
+    "id": "NC-027",
+    "head": "LocalStar.Scalar.LocatedChoice",
+    "registry_status": "nicht_kanonisch",
+    "kind": "globales_zusatzprinzip",
+    "source_path": "LocalStars/NumberBridges/LocalStar/ScalarApprox.lean",
+    "source_line": 62,
+    "source_sha256": "105bac7d04d1d92475798eb54d270824f24f01bf23dcb53084907a282cfed35f",
+    "direct_theorems_snapshot": 13,
+    "evidence": "LocalStar.ScalarApprox",
+    "attack": "Separate provided positive/negative certificates from a global locatedness selector.",
+    "immediate_resolution": "not_unconditionally_proven",
+    "caution": "Treat conditional strength implication as a theorem, not an axiom of the system; no new dependency may be inferred from a bare head-classification.",
+    "global_derivation": {
+      "status": "research_allowed",
+      "former_guard": "research_allowed",
+      "historical_project_links": [],
+      "recorded_witness_ids": [],
+      "rule": "Astra may investigate globally; proof claims require same Lean scope, kernel verification, and permitted-axiom audit."
+    },
+    "occurrence_discharge": {
+      "status": "active",
+      "rule": "Allowed for a specific named theorem with explicit replacement inputs; never promote to unconditional global statement."
+    },
+    "legacy_rev45_disposition": "attack_or_conditional_use",
+    "future_research_project": "",
+    "strength_dependency_review_rev47": {
+      "status": "research_allowed",
+      "former_guard": "deferred_by_proven_implication",
+      "historical_project_links": [
+        "FP-COMP-02"
+      ],
+      "recorded_witness_ids": [
+        "WIT-13"
+      ],
+      "rule": "Astra may investigate globally; proof claims require same Lean scope, kernel verification, and permitted-axiom audit."
+    },
+    "astra_permission": "research_and_recommendation_allowed",
+    "research_decision_status": "open_for_astra_evaluation",
+    "old_future_todo_status_not_auto_removed": false
+  },
+  {
+    "id": "NC-028",
+    "head": "NeImpliesApart",
+    "registry_status": "nicht_kanonisch",
+    "kind": "globales_zusatzprinzip",
+    "source_path": "Foundation/Completions/TreeAnalysis/Instances.lean",
+    "source_line": 50,
+    "source_sha256": "6e7f9b36f2ec5142592e750976ef619584705b9be286339e791176fcd5d9be49",
+    "direct_theorems_snapshot": 2,
+    "evidence": "TreeAnalysis.Instances",
+    "attack": "Search for a specific apartness witness where one has only inequality; check nonconstructive gap.",
+    "immediate_resolution": "not_unconditionally_proven",
+    "caution": "Treat conditional strength implication as a theorem, not an axiom of the system; no new dependency may be inferred from a bare head-classification.",
+    "global_derivation": {
+      "status": "research_allowed",
+      "former_guard": "research_allowed",
+      "historical_project_links": [],
+      "recorded_witness_ids": [],
+      "rule": "Astra may investigate globally; proof claims require same Lean scope, kernel verification, and permitted-axiom audit."
+    },
+    "occurrence_discharge": {
+      "status": "active",
+      "rule": "Allowed for a specific named theorem with explicit replacement inputs; never promote to unconditional global statement."
+    },
+    "legacy_rev45_disposition": "attack_or_conditional_use",
+    "future_research_project": "",
+    "strength_dependency_review_rev47": {
+      "status": "research_allowed",
+      "former_guard": "not_blocked_by_current_witness_graph",
+      "historical_project_links": [],
+      "recorded_witness_ids": [],
+      "rule": "Astra may investigate globally; proof claims require same Lean scope, kernel verification, and permitted-axiom audit."
+    },
+    "astra_permission": "research_and_recommendation_allowed",
+    "research_decision_status": "open_for_astra_evaluation",
+    "old_future_todo_status_not_auto_removed": false
+  },
+  {
+    "id": "NC-029",
+    "head": "RayUniform.FanPrinciple",
+    "registry_status": "nicht_kanonisch",
+    "kind": "globales_zusatzprinzip",
+    "source_path": "LocalStars/Completions/LocalStar/PrefixUniformCompletion.lean",
+    "source_line": 162,
+    "source_sha256": "f530518f7c1609337e20f71eca2a3933a0a13d68074863a596669f8013c51ee4",
+    "direct_theorems_snapshot": 2,
+    "evidence": "LocalStar.PrefixUniformCompletion",
+    "attack": "Check restriction to finite uniformly bounded trees; leave general fan compactness to separate proof-theory work.",
+    "immediate_resolution": "not_unconditionally_proven",
+    "caution": "Treat conditional strength implication as a theorem, not an axiom of the system; no new dependency may be inferred from a bare head-classification.",
+    "global_derivation": {
+      "status": "research_allowed",
+      "former_guard": "research_allowed",
+      "historical_project_links": [],
+      "recorded_witness_ids": [],
+      "rule": "Astra may investigate globally; proof claims require same Lean scope, kernel verification, and permitted-axiom audit."
+    },
+    "occurrence_discharge": {
+      "status": "active",
+      "rule": "Allowed for a specific named theorem with explicit replacement inputs; never promote to unconditional global statement."
+    },
+    "legacy_rev45_disposition": "future_project_locked",
+    "future_research_project": "FP-TOPO-03",
+    "strength_dependency_review_rev47": {
+      "status": "research_allowed",
+      "former_guard": "deferred_future_project",
+      "historical_project_links": [
+        "FP-TOPO-03"
+      ],
+      "recorded_witness_ids": [],
+      "rule": "Astra may investigate globally; proof claims require same Lean scope, kernel verification, and permitted-axiom audit."
+    },
+    "astra_permission": "research_and_recommendation_allowed",
+    "research_decision_status": "open_for_astra_evaluation",
+    "old_future_todo_status_not_auto_removed": true
+  },
+  {
+    "id": "NC-030",
+    "head": "TreeR.BoundedMonotoneConvergence",
+    "registry_status": "nicht_kanonisch",
+    "kind": "globales_zusatzprinzip",
+    "source_path": "Foundation/Completions/TreeAnalysis/SupremumScope.lean",
+    "source_line": 238,
+    "source_sha256": "f21bd0aaa5eec2739ca0ed38bc73fd53d8182ecc733e61d2fecbc2f34566ebd6",
+    "direct_theorems_snapshot": 1,
+    "evidence": "TreeAnalysis.SupremumScope",
+    "attack": "Use established implication to LPO; for a fixed named monotone sequence examine explicit modulus.",
+    "immediate_resolution": "not_unconditionally_proven",
+    "caution": "Treat conditional strength implication as a theorem, not an axiom of the system; no new dependency may be inferred from a bare head-classification.",
+    "global_derivation": {
+      "status": "research_allowed",
+      "former_guard": "research_allowed",
+      "historical_project_links": [],
+      "recorded_witness_ids": [],
+      "rule": "Astra may investigate globally; proof claims require same Lean scope, kernel verification, and permitted-axiom audit."
+    },
+    "occurrence_discharge": {
+      "status": "active",
+      "rule": "Allowed for a specific named theorem with explicit replacement inputs; never promote to unconditional global statement."
+    },
+    "legacy_rev45_disposition": "attack_or_conditional_use",
+    "future_research_project": "",
+    "strength_dependency_review_rev47": {
+      "status": "research_allowed",
+      "former_guard": "deferred_by_proven_implication",
+      "historical_project_links": [
+        "FP-LOG-01"
+      ],
+      "recorded_witness_ids": [
+        "WIT-09"
+      ],
+      "rule": "Astra may investigate globally; proof claims require same Lean scope, kernel verification, and permitted-axiom audit."
+    },
+    "astra_permission": "research_and_recommendation_allowed",
+    "research_decision_status": "open_for_astra_evaluation",
+    "old_future_todo_status_not_auto_removed": false
+  },
+  {
+    "id": "NC-031",
+    "head": "TreeR.CauchyApprox",
+    "registry_status": "nicht_kanonisch",
+    "kind": "globales_zusatzprinzip",
+    "source_path": "Foundation/Completions/TreeAnalysis/LiftingPrinciples.lean",
+    "source_line": 61,
+    "source_sha256": "099fc35315ad0523a0aec8a069b0a77d9b2177de61de066b7e80614c480c47f9",
+    "direct_theorems_snapshot": 5,
+    "evidence": "TreeAnalysis.LiftingPrinciples",
+    "attack": "Construct approximation from supplied representative sequence, not from arbitrary quotient representatives.",
+    "immediate_resolution": "not_unconditionally_proven",
+    "caution": "Treat conditional strength implication as a theorem, not an axiom of the system; no new dependency may be inferred from a bare head-classification.",
+    "global_derivation": {
+      "status": "research_allowed",
+      "former_guard": "research_allowed",
+      "historical_project_links": [],
+      "recorded_witness_ids": [],
+      "rule": "Astra may investigate globally; proof claims require same Lean scope, kernel verification, and permitted-axiom audit."
+    },
+    "occurrence_discharge": {
+      "status": "active",
+      "rule": "Allowed for a specific named theorem with explicit replacement inputs; never promote to unconditional global statement."
+    },
+    "legacy_rev45_disposition": "attack_or_conditional_use",
+    "future_research_project": "",
+    "strength_dependency_review_rev47": {
+      "status": "research_allowed",
+      "former_guard": "deferred_by_proven_implication",
+      "historical_project_links": [
+        "FP-COMP-02"
+      ],
+      "recorded_witness_ids": [
+        "WIT-10"
+      ],
+      "rule": "Astra may investigate globally; proof claims require same Lean scope, kernel verification, and permitted-axiom audit."
+    },
+    "astra_permission": "research_and_recommendation_allowed",
+    "research_decision_status": "open_for_astra_evaluation",
+    "old_future_todo_status_not_auto_removed": false
+  },
+  {
+    "id": "NC-032",
+    "head": "TreeR.CauchySequenceLifting",
+    "registry_status": "nicht_kanonisch",
+    "kind": "globales_zusatzprinzip",
+    "source_path": "Foundation/Completions/TreeAnalysis/LiftingPrinciples.lean",
+    "source_line": 52,
+    "source_sha256": "099fc35315ad0523a0aec8a069b0a77d9b2177de61de066b7e80614c480c47f9",
+    "direct_theorems_snapshot": 2,
+    "evidence": "TreeAnalysis.LiftingPrinciples",
+    "attack": "Try a concrete Cauchy input with a pointwise named representative; do not assume arbitrary countable lifts.",
+    "immediate_resolution": "not_unconditionally_proven",
+    "caution": "Treat conditional strength implication as a theorem, not an axiom of the system; no new dependency may be inferred from a bare head-classification.",
+    "global_derivation": {
+      "status": "research_allowed",
+      "former_guard": "research_allowed",
+      "historical_project_links": [],
+      "recorded_witness_ids": [],
+      "rule": "Astra may investigate globally; proof claims require same Lean scope, kernel verification, and permitted-axiom audit."
+    },
+    "occurrence_discharge": {
+      "status": "active",
+      "rule": "Allowed for a specific named theorem with explicit replacement inputs; never promote to unconditional global statement."
+    },
+    "legacy_rev45_disposition": "attack_or_conditional_use",
+    "future_research_project": "",
+    "strength_dependency_review_rev47": {
+      "status": "research_allowed",
+      "former_guard": "deferred_by_proven_implication",
+      "historical_project_links": [
+        "FP-COMP-02"
+      ],
+      "recorded_witness_ids": [
+        "WIT-11"
+      ],
+      "rule": "Astra may investigate globally; proof claims require same Lean scope, kernel verification, and permitted-axiom audit."
+    },
+    "astra_permission": "research_and_recommendation_allowed",
+    "research_decision_status": "open_for_astra_evaluation",
+    "old_future_todo_status_not_auto_removed": false
+  },
+  {
+    "id": "NC-033",
+    "head": "TreeR.ChoiceNN",
+    "registry_status": "nicht_kanonisch",
+    "kind": "globales_zusatzprinzip",
+    "source_path": "Foundation/Completions/TreeAnalysis/CompletenessScope.lean",
+    "source_line": 294,
+    "source_sha256": "3a24762217ce983db3dacfdc557c3197fa3a88f5f6735127b557469190b0ebb7",
+    "direct_theorems_snapshot": 36,
+    "evidence": "TreeAnalysis.CompletenessScope",
+    "attack": "No global derivation from constructive type theory supplied; separate finite selection from unrestricted Prop-valued choice.",
+    "immediate_resolution": "not_unconditionally_proven",
+    "caution": "Treat conditional strength implication as a theorem, not an axiom of the system; no new dependency may be inferred from a bare head-classification.",
+    "global_derivation": {
+      "status": "research_allowed",
+      "former_guard": "research_allowed",
+      "historical_project_links": [],
+      "recorded_witness_ids": [],
+      "rule": "Astra may investigate globally; proof claims require same Lean scope, kernel verification, and permitted-axiom audit."
+    },
+    "occurrence_discharge": {
+      "status": "active",
+      "rule": "Allowed for a specific named theorem with explicit replacement inputs; never promote to unconditional global statement."
+    },
+    "legacy_rev45_disposition": "future_project_locked",
+    "future_research_project": "FP-LOG-01",
+    "strength_dependency_review_rev47": {
+      "status": "research_allowed",
+      "former_guard": "deferred_future_project",
+      "historical_project_links": [
+        "FP-LOG-01"
+      ],
+      "recorded_witness_ids": [],
+      "rule": "Astra may investigate globally; proof claims require same Lean scope, kernel verification, and permitted-axiom audit."
+    },
+    "astra_permission": "research_and_recommendation_allowed",
+    "research_decision_status": "open_for_astra_evaluation",
+    "old_future_todo_status_not_auto_removed": true
+  },
+  {
+    "id": "NC-034",
+    "head": "TreeR.DecidableZero",
+    "registry_status": "nicht_kanonisch",
+    "kind": "globales_zusatzprinzip",
+    "source_path": "Research/Integration/TreeAnalysis/FoundationsClosure.lean",
+    "source_line": 172,
+    "source_sha256": "3d31f76ce813c0506b15b228a7e8f6f018862c77c3240509c89d3eba19ce8e93",
+    "direct_theorems_snapshot": 1,
+    "evidence": "TreeAnalysis.FoundationsClosure",
+    "attack": "Test decidability on concrete finite computations, not arbitrary real quotient classes.",
+    "immediate_resolution": "not_unconditionally_proven",
+    "caution": "Treat conditional strength implication as a theorem, not an axiom of the system; no new dependency may be inferred from a bare head-classification.",
+    "global_derivation": {
+      "status": "research_allowed",
+      "former_guard": "research_allowed",
+      "historical_project_links": [],
+      "recorded_witness_ids": [],
+      "rule": "Astra may investigate globally; proof claims require same Lean scope, kernel verification, and permitted-axiom audit."
+    },
+    "occurrence_discharge": {
+      "status": "active",
+      "rule": "Allowed for a specific named theorem with explicit replacement inputs; never promote to unconditional global statement."
+    },
+    "legacy_rev45_disposition": "attack_or_conditional_use",
+    "future_research_project": "",
+    "strength_dependency_review_rev47": {
+      "status": "research_allowed",
+      "former_guard": "not_blocked_by_current_witness_graph",
+      "historical_project_links": [],
+      "recorded_witness_ids": [],
+      "rule": "Astra may investigate globally; proof claims require same Lean scope, kernel verification, and permitted-axiom audit."
+    },
+    "astra_permission": "research_and_recommendation_allowed",
+    "research_decision_status": "open_for_astra_evaluation",
+    "old_future_todo_status_not_auto_removed": false
+  },
+  {
+    "id": "NC-035",
+    "head": "TreeR.IntervalsConnected",
+    "registry_status": "nicht_kanonisch",
+    "kind": "globales_zusatzprinzip",
+    "source_path": "Research/Alternative/BoundaryTopology/ManifoldConditions.lean",
+    "source_line": 208,
+    "source_sha256": "4ecadc5d8d57e2226d90323ad9c2317e9d078cf64033339878dfd76951521afd",
+    "direct_theorems_snapshot": 2,
+    "evidence": "TreeAnalysis.ManifoldConditions",
+    "attack": "Compare explicit interval topology with fan assumptions; isolate localized claims with constructive proofs.",
+    "immediate_resolution": "not_unconditionally_proven",
+    "caution": "Treat conditional strength implication as a theorem, not an axiom of the system; no new dependency may be inferred from a bare head-classification.",
+    "global_derivation": {
+      "status": "research_allowed",
+      "former_guard": "research_allowed",
+      "historical_project_links": [],
+      "recorded_witness_ids": [],
+      "rule": "Astra may investigate globally; proof claims require same Lean scope, kernel verification, and permitted-axiom audit."
+    },
+    "occurrence_discharge": {
+      "status": "active",
+      "rule": "Allowed for a specific named theorem with explicit replacement inputs; never promote to unconditional global statement."
+    },
+    "legacy_rev45_disposition": "attack_or_conditional_use",
+    "future_research_project": "",
+    "strength_dependency_review_rev47": {
+      "status": "research_allowed",
+      "former_guard": "not_blocked_by_current_witness_graph",
+      "historical_project_links": [],
+      "recorded_witness_ids": [],
+      "rule": "Astra may investigate globally; proof claims require same Lean scope, kernel verification, and permitted-axiom audit."
+    },
+    "astra_permission": "research_and_recommendation_allowed",
+    "research_decision_status": "open_for_astra_evaluation",
+    "old_future_todo_status_not_auto_removed": false
+  },
+  {
+    "id": "NC-036",
+    "head": "TreeR.LPO",
+    "registry_status": "nicht_kanonisch",
+    "kind": "globales_zusatzprinzip",
+    "source_path": "Foundation/Completions/TreeAnalysis/ApartnessStrength.lean",
+    "source_line": 108,
+    "source_sha256": "09c31ec0e7f0d356123c766e67f4299153b50b07b2dc6de1ac3a3a5a736ac12a",
+    "direct_theorems_snapshot": 4,
+    "evidence": "G746",
+    "attack": "Use G746 exact equivalence with rational universal TailTight; attempt model-based separation only as a separate project.",
+    "immediate_resolution": "not_unconditionally_proven",
+    "caution": "Treat conditional strength implication as a theorem, not an axiom of the system; no new dependency may be inferred from a bare head-classification.",
+    "global_derivation": {
+      "status": "research_allowed",
+      "former_guard": "research_allowed",
+      "historical_project_links": [],
+      "recorded_witness_ids": [],
+      "rule": "Astra may investigate globally; proof claims require same Lean scope, kernel verification, and permitted-axiom audit."
+    },
+    "occurrence_discharge": {
+      "status": "active",
+      "rule": "Allowed for a specific named theorem with explicit replacement inputs; never promote to unconditional global statement."
+    },
+    "legacy_rev45_disposition": "future_project_locked",
+    "future_research_project": "FP-LOG-01",
+    "strength_dependency_review_rev47": {
+      "status": "research_allowed",
+      "former_guard": "deferred_future_project",
+      "historical_project_links": [
+        "FP-LOG-01"
+      ],
+      "recorded_witness_ids": [],
+      "rule": "Astra may investigate globally; proof claims require same Lean scope, kernel verification, and permitted-axiom audit."
+    },
+    "astra_permission": "research_and_recommendation_allowed",
+    "research_decision_status": "open_for_astra_evaluation",
+    "old_future_todo_status_not_auto_removed": true
+  },
+  {
+    "id": "NC-037",
+    "head": "TreeR.MarkovPrinciple",
+    "registry_status": "nicht_kanonisch",
+    "kind": "globales_zusatzprinzip",
+    "source_path": "Foundation/Completions/TreeAnalysis/ApartnessStrength.lean",
+    "source_line": 104,
+    "source_sha256": "09c31ec0e7f0d356123c766e67f4299153b50b07b2dc6de1ac3a3a5a736ac12a",
+    "direct_theorems_snapshot": 1,
+    "evidence": "TreeAnalysis.ApartnessStrength",
+    "attack": "Use LPO-to-Markov relation only in its proved direction; test semidecidability inputs individually.",
+    "immediate_resolution": "not_unconditionally_proven",
+    "caution": "Treat conditional strength implication as a theorem, not an axiom of the system; no new dependency may be inferred from a bare head-classification.",
+    "global_derivation": {
+      "status": "research_allowed",
+      "former_guard": "research_allowed",
+      "historical_project_links": [],
+      "recorded_witness_ids": [],
+      "rule": "Astra may investigate globally; proof claims require same Lean scope, kernel verification, and permitted-axiom audit."
+    },
+    "occurrence_discharge": {
+      "status": "active",
+      "rule": "Allowed for a specific named theorem with explicit replacement inputs; never promote to unconditional global statement."
+    },
+    "legacy_rev45_disposition": "attack_or_conditional_use",
+    "future_research_project": "",
+    "strength_dependency_review_rev47": {
+      "status": "research_allowed",
+      "former_guard": "not_blocked_by_current_witness_graph",
+      "historical_project_links": [],
+      "recorded_witness_ids": [],
+      "rule": "Astra may investigate globally; proof claims require same Lean scope, kernel verification, and permitted-axiom audit."
+    },
+    "astra_permission": "research_and_recommendation_allowed",
+    "research_decision_status": "open_for_astra_evaluation",
+    "old_future_todo_status_not_auto_removed": false
+  },
+  {
+    "id": "NC-038",
+    "head": "TreeR.ModulusFreeCompleteness",
+    "registry_status": "nicht_kanonisch",
+    "kind": "globales_zusatzprinzip",
+    "source_path": "Foundation/Completions/TreeAnalysis/LiftingPrinciples.lean",
+    "source_line": 74,
+    "source_sha256": "099fc35315ad0523a0aec8a069b0a77d9b2177de61de066b7e80614c480c47f9",
+    "direct_theorems_snapshot": 1,
+    "evidence": "TreeAnalysis.LiftingPrinciples",
+    "attack": "Separate a fixed named Cauchy sequence from universal modulus-free convergence.",
+    "immediate_resolution": "not_unconditionally_proven",
+    "caution": "Treat conditional strength implication as a theorem, not an axiom of the system; no new dependency may be inferred from a bare head-classification.",
+    "global_derivation": {
+      "status": "research_allowed",
+      "former_guard": "research_allowed",
+      "historical_project_links": [],
+      "recorded_witness_ids": [],
+      "rule": "Astra may investigate globally; proof claims require same Lean scope, kernel verification, and permitted-axiom audit."
+    },
+    "occurrence_discharge": {
+      "status": "active",
+      "rule": "Allowed for a specific named theorem with explicit replacement inputs; never promote to unconditional global statement."
+    },
+    "legacy_rev45_disposition": "attack_or_conditional_use",
+    "future_research_project": "",
+    "strength_dependency_review_rev47": {
+      "status": "research_allowed",
+      "former_guard": "deferred_by_proven_implication",
+      "historical_project_links": [
+        "FP-COMP-02"
+      ],
+      "recorded_witness_ids": [
+        "WIT-15"
+      ],
+      "rule": "Astra may investigate globally; proof claims require same Lean scope, kernel verification, and permitted-axiom audit."
+    },
+    "astra_permission": "research_and_recommendation_allowed",
+    "research_decision_status": "open_for_astra_evaluation",
+    "old_future_todo_status_not_auto_removed": false
+  },
+  {
+    "id": "NC-039",
+    "head": "TreeR.ModulusSelection",
+    "registry_status": "nicht_kanonisch",
+    "kind": "globales_zusatzprinzip",
+    "source_path": "Foundation/Completions/TreeAnalysis/LiftingPrinciples.lean",
+    "source_line": 66,
+    "source_sha256": "099fc35315ad0523a0aec8a069b0a77d9b2177de61de066b7e80614c480c47f9",
+    "direct_theorems_snapshot": 2,
+    "evidence": "TreeAnalysis.LiftingPrinciples",
+    "attack": "Try explicit recursive modulus from the given Cauchy approximation; do not conflate modulus existence with ChoiceNN.",
+    "immediate_resolution": "not_unconditionally_proven",
+    "caution": "Treat conditional strength implication as a theorem, not an axiom of the system; no new dependency may be inferred from a bare head-classification.",
+    "global_derivation": {
+      "status": "research_allowed",
+      "former_guard": "research_allowed",
+      "historical_project_links": [],
+      "recorded_witness_ids": [],
+      "rule": "Astra may investigate globally; proof claims require same Lean scope, kernel verification, and permitted-axiom audit."
+    },
+    "occurrence_discharge": {
+      "status": "active",
+      "rule": "Allowed for a specific named theorem with explicit replacement inputs; never promote to unconditional global statement."
+    },
+    "legacy_rev45_disposition": "attack_or_conditional_use",
+    "future_research_project": "",
+    "strength_dependency_review_rev47": {
+      "status": "research_allowed",
+      "former_guard": "not_blocked_by_current_witness_graph",
+      "historical_project_links": [],
+      "recorded_witness_ids": [],
+      "rule": "Astra may investigate globally; proof claims require same Lean scope, kernel verification, and permitted-axiom audit."
+    },
+    "astra_permission": "research_and_recommendation_allowed",
+    "research_decision_status": "open_for_astra_evaluation",
+    "old_future_todo_status_not_auto_removed": false
+  },
+  {
+    "id": "NC-040",
+    "head": "TreeR.RatModulusSelection",
+    "registry_status": "nicht_kanonisch",
+    "kind": "globales_zusatzprinzip",
+    "source_path": "Foundation/Completions/TreeAnalysis/LiftingPrinciples.lean",
+    "source_line": 70,
+    "source_sha256": "099fc35315ad0523a0aec8a069b0a77d9b2177de61de066b7e80614c480c47f9",
+    "direct_theorems_snapshot": 2,
+    "evidence": "TreeAnalysis.LiftingPrinciples",
+    "attack": "Compare rational-valued case with explicit precision schedules; test whether G752 Pi1-selection suffices.",
+    "immediate_resolution": "not_unconditionally_proven",
+    "caution": "Treat conditional strength implication as a theorem, not an axiom of the system; no new dependency may be inferred from a bare head-classification.",
+    "global_derivation": {
+      "status": "research_allowed",
+      "former_guard": "research_allowed",
+      "historical_project_links": [],
+      "recorded_witness_ids": [],
+      "rule": "Astra may investigate globally; proof claims require same Lean scope, kernel verification, and permitted-axiom audit."
+    },
+    "occurrence_discharge": {
+      "status": "active",
+      "rule": "Allowed for a specific named theorem with explicit replacement inputs; never promote to unconditional global statement."
+    },
+    "legacy_rev45_disposition": "attack_or_conditional_use",
+    "future_research_project": "",
+    "strength_dependency_review_rev47": {
+      "status": "research_allowed",
+      "former_guard": "not_blocked_by_current_witness_graph",
+      "historical_project_links": [],
+      "recorded_witness_ids": [],
+      "rule": "Astra may investigate globally; proof claims require same Lean scope, kernel verification, and permitted-axiom audit."
+    },
+    "astra_permission": "research_and_recommendation_allowed",
+    "research_decision_status": "open_for_astra_evaluation",
+    "old_future_todo_status_not_auto_removed": false
+  },
+  {
+    "id": "NC-041",
+    "head": "TreeR.SequenceApprox",
+    "registry_status": "nicht_kanonisch",
+    "kind": "globales_zusatzprinzip",
+    "source_path": "Foundation/Completions/TreeAnalysis/LiftingPrinciples.lean",
+    "source_line": 57,
+    "source_sha256": "099fc35315ad0523a0aec8a069b0a77d9b2177de61de066b7e80614c480c47f9",
+    "direct_theorems_snapshot": 4,
+    "evidence": "TreeAnalysis.LiftingPrinciples",
+    "attack": "Use existing explicit pointwise rational approximation and test each specific target sequence.",
+    "immediate_resolution": "not_unconditionally_proven",
+    "caution": "Treat conditional strength implication as a theorem, not an axiom of the system; no new dependency may be inferred from a bare head-classification.",
+    "global_derivation": {
+      "status": "research_allowed",
+      "former_guard": "research_allowed",
+      "historical_project_links": [],
+      "recorded_witness_ids": [],
+      "rule": "Astra may investigate globally; proof claims require same Lean scope, kernel verification, and permitted-axiom audit."
+    },
+    "occurrence_discharge": {
+      "status": "active",
+      "rule": "Allowed for a specific named theorem with explicit replacement inputs; never promote to unconditional global statement."
+    },
+    "legacy_rev45_disposition": "attack_or_conditional_use",
+    "future_research_project": "",
+    "strength_dependency_review_rev47": {
+      "status": "research_allowed",
+      "former_guard": "deferred_by_proven_implication",
+      "historical_project_links": [
+        "FP-LOG-01"
+      ],
+      "recorded_witness_ids": [
+        "WIT-18"
+      ],
+      "rule": "Astra may investigate globally; proof claims require same Lean scope, kernel verification, and permitted-axiom audit."
+    },
+    "astra_permission": "research_and_recommendation_allowed",
+    "research_decision_status": "open_for_astra_evaluation",
+    "old_future_todo_status_not_auto_removed": false
+  },
+  {
+    "id": "NC-042",
+    "head": "TreeR.SequenceLifting",
+    "registry_status": "nicht_kanonisch",
+    "kind": "globales_zusatzprinzip",
+    "source_path": "Foundation/Completions/TreeAnalysis/CompletenessScope.lean",
+    "source_line": 290,
+    "source_sha256": "3a24762217ce983db3dacfdc557c3197fa3a88f5f6735127b557469190b0ebb7",
+    "direct_theorems_snapshot": 13,
+    "evidence": "G747",
+    "attack": "G747 integration uses existing gradients without global representative choice; retain global lifting as separate logical problem.",
+    "immediate_resolution": "not_unconditionally_proven",
+    "caution": "Treat conditional strength implication as a theorem, not an axiom of the system; no new dependency may be inferred from a bare head-classification.",
+    "global_derivation": {
+      "status": "research_allowed",
+      "former_guard": "research_allowed",
+      "historical_project_links": [],
+      "recorded_witness_ids": [],
+      "rule": "Astra may investigate globally; proof claims require same Lean scope, kernel verification, and permitted-axiom audit."
+    },
+    "occurrence_discharge": {
+      "status": "active",
+      "rule": "Allowed for a specific named theorem with explicit replacement inputs; never promote to unconditional global statement."
+    },
+    "legacy_rev45_disposition": "future_project_locked",
+    "future_research_project": "FP-LOG-01",
+    "strength_dependency_review_rev47": {
+      "status": "research_allowed",
+      "former_guard": "deferred_future_project",
+      "historical_project_links": [
+        "FP-LOG-01"
+      ],
+      "recorded_witness_ids": [],
+      "rule": "Astra may investigate globally; proof claims require same Lean scope, kernel verification, and permitted-axiom audit."
+    },
+    "astra_permission": "research_and_recommendation_allowed",
+    "research_decision_status": "open_for_astra_evaluation",
+    "old_future_todo_status_not_auto_removed": true
+  },
+  {
+    "id": "NC-043",
+    "head": "TreeR.Trichotomy",
+    "registry_status": "nicht_kanonisch",
+    "kind": "globales_zusatzprinzip",
+    "source_path": "Research/Integration/TreeAnalysis/FoundationsClosure.lean",
+    "source_line": 175,
+    "source_sha256": "3d31f76ce813c0506b15b228a7e8f6f018862c77c3240509c89d3eba19ce8e93",
+    "direct_theorems_snapshot": 1,
+    "evidence": "TreeAnalysis.FoundationsClosure",
+    "attack": "Use actual apartness and quotient order on a specific pair; do not assume universal trichotomy.",
+    "immediate_resolution": "not_unconditionally_proven",
+    "caution": "Treat conditional strength implication as a theorem, not an axiom of the system; no new dependency may be inferred from a bare head-classification.",
+    "global_derivation": {
+      "status": "research_allowed",
+      "former_guard": "research_allowed",
+      "historical_project_links": [],
+      "recorded_witness_ids": [],
+      "rule": "Astra may investigate globally; proof claims require same Lean scope, kernel verification, and permitted-axiom audit."
+    },
+    "occurrence_discharge": {
+      "status": "active",
+      "rule": "Allowed for a specific named theorem with explicit replacement inputs; never promote to unconditional global statement."
+    },
+    "legacy_rev45_disposition": "attack_or_conditional_use",
+    "future_research_project": "",
+    "strength_dependency_review_rev47": {
+      "status": "research_allowed",
+      "former_guard": "deferred_by_proven_implication",
+      "historical_project_links": [
+        "FP-LOG-01"
+      ],
+      "recorded_witness_ids": [
+        "WIT-02"
+      ],
+      "rule": "Astra may investigate globally; proof claims require same Lean scope, kernel verification, and permitted-axiom audit."
+    },
+    "astra_permission": "research_and_recommendation_allowed",
+    "research_decision_status": "open_for_astra_evaluation",
+    "old_future_todo_status_not_auto_removed": false
+  },
+  {
+    "id": "NC-044",
+    "head": "TreeR.UnrestrictedCompleteness",
+    "registry_status": "nicht_kanonisch",
+    "kind": "globales_zusatzprinzip",
+    "source_path": "Foundation/Completions/TreeAnalysis/CompletenessScope.lean",
+    "source_line": 285,
+    "source_sha256": "3a24762217ce983db3dacfdc557c3197fa3a88f5f6735127b557469190b0ebb7",
+    "direct_theorems_snapshot": 3,
+    "evidence": "TreeAnalysis.CompletenessScope",
+    "attack": "Explicitly distinguish completion of tracked towers from completeness of arbitrary Cauchy real sequences.",
+    "immediate_resolution": "not_unconditionally_proven",
+    "caution": "Treat conditional strength implication as a theorem, not an axiom of the system; no new dependency may be inferred from a bare head-classification.",
+    "global_derivation": {
+      "status": "research_allowed",
+      "former_guard": "research_allowed",
+      "historical_project_links": [],
+      "recorded_witness_ids": [],
+      "rule": "Astra may investigate globally; proof claims require same Lean scope, kernel verification, and permitted-axiom audit."
+    },
+    "occurrence_discharge": {
+      "status": "active",
+      "rule": "Allowed for a specific named theorem with explicit replacement inputs; never promote to unconditional global statement."
+    },
+    "legacy_rev45_disposition": "future_project_locked",
+    "future_research_project": "FP-COMP-02",
+    "strength_dependency_review_rev47": {
+      "status": "research_allowed",
+      "former_guard": "deferred_future_project",
+      "historical_project_links": [
+        "FP-COMP-02"
+      ],
+      "recorded_witness_ids": [],
+      "rule": "Astra may investigate globally; proof claims require same Lean scope, kernel verification, and permitted-axiom audit."
+    },
+    "astra_permission": "research_and_recommendation_allowed",
+    "research_decision_status": "open_for_astra_evaluation",
+    "old_future_todo_status_not_auto_removed": true
+  },
+  {
+    "id": "NC-045",
+    "head": "TreeR.UnrestrictedLUB",
+    "registry_status": "nicht_kanonisch",
+    "kind": "globales_zusatzprinzip",
+    "source_path": "Foundation/Completions/TreeAnalysis/SupremumScope.lean",
+    "source_line": 234,
+    "source_sha256": "f21bd0aaa5eec2739ca0ed38bc73fd53d8182ecc733e61d2fecbc2f34566ebd6",
+    "direct_theorems_snapshot": 1,
+    "evidence": "TreeAnalysis.SupremumScope",
+    "attack": "Prove LUB only for a supplied finite list or convergent monotone tower; avoid arbitrary bounded subsets.",
+    "immediate_resolution": "not_unconditionally_proven",
+    "caution": "Treat conditional strength implication as a theorem, not an axiom of the system; no new dependency may be inferred from a bare head-classification.",
+    "global_derivation": {
+      "status": "research_allowed",
+      "former_guard": "research_allowed",
+      "historical_project_links": [],
+      "recorded_witness_ids": [],
+      "rule": "Astra may investigate globally; proof claims require same Lean scope, kernel verification, and permitted-axiom audit."
+    },
+    "occurrence_discharge": {
+      "status": "active",
+      "rule": "Allowed for a specific named theorem with explicit replacement inputs; never promote to unconditional global statement."
+    },
+    "legacy_rev45_disposition": "attack_or_conditional_use",
+    "future_research_project": "",
+    "strength_dependency_review_rev47": {
+      "status": "research_allowed",
+      "former_guard": "not_blocked_by_current_witness_graph",
+      "historical_project_links": [],
+      "recorded_witness_ids": [],
+      "rule": "Astra may investigate globally; proof claims require same Lean scope, kernel verification, and permitted-axiom audit."
+    },
+    "astra_permission": "research_and_recommendation_allowed",
+    "research_decision_status": "open_for_astra_evaluation",
+    "old_future_todo_status_not_auto_removed": false
+  },
+  {
+    "id": "NC-046",
+    "head": "TreeR.WLPO",
+    "registry_status": "nicht_kanonisch",
+    "kind": "globales_zusatzprinzip",
+    "source_path": "Foundation/Completions/TreeAnalysis/SupremumScope.lean",
+    "source_line": 242,
+    "source_sha256": "f21bd0aaa5eec2739ca0ed38bc73fd53d8182ecc733e61d2fecbc2f34566ebd6",
+    "direct_theorems_snapshot": 1,
+    "evidence": "TreeAnalysis.SupremumScope",
+    "attack": "Check weaker omniscience principle against negated existential predicates; record any no-go implication.",
+    "immediate_resolution": "not_unconditionally_proven",
+    "caution": "Treat conditional strength implication as a theorem, not an axiom of the system; no new dependency may be inferred from a bare head-classification.",
+    "global_derivation": {
+      "status": "research_allowed",
+      "former_guard": "research_allowed",
+      "historical_project_links": [],
+      "recorded_witness_ids": [],
+      "rule": "Astra may investigate globally; proof claims require same Lean scope, kernel verification, and permitted-axiom audit."
+    },
+    "occurrence_discharge": {
+      "status": "active",
+      "rule": "Allowed for a specific named theorem with explicit replacement inputs; never promote to unconditional global statement."
+    },
+    "legacy_rev45_disposition": "attack_or_conditional_use",
+    "future_research_project": "",
+    "strength_dependency_review_rev47": {
+      "status": "research_allowed",
+      "former_guard": "not_blocked_by_current_witness_graph",
+      "historical_project_links": [],
+      "recorded_witness_ids": [],
+      "rule": "Astra may investigate globally; proof claims require same Lean scope, kernel verification, and permitted-axiom audit."
+    },
+    "astra_permission": "research_and_recommendation_allowed",
+    "research_decision_status": "open_for_astra_evaluation",
+    "old_future_todo_status_not_auto_removed": false
+  },
+  {
+    "id": "NC-047",
+    "head": "TreeR.ZeroOrApart",
+    "registry_status": "nicht_kanonisch",
+    "kind": "globales_zusatzprinzip",
+    "source_path": "Foundation/Completions/TreeAnalysis/ApartnessStrength.lean",
+    "source_line": 111,
+    "source_sha256": "09c31ec0e7f0d356123c766e67f4299153b50b07b2dc6de1ac3a3a5a736ac12a",
+    "direct_theorems_snapshot": 4,
+    "evidence": "TreeAnalysis.ApartnessStrength",
+    "attack": "Work with a specific rational Cauchy representative and a locatedness witness.",
+    "immediate_resolution": "not_unconditionally_proven",
+    "caution": "Treat conditional strength implication as a theorem, not an axiom of the system; no new dependency may be inferred from a bare head-classification.",
+    "global_derivation": {
+      "status": "research_allowed",
+      "former_guard": "research_allowed",
+      "historical_project_links": [],
+      "recorded_witness_ids": [],
+      "rule": "Astra may investigate globally; proof claims require same Lean scope, kernel verification, and permitted-axiom audit."
+    },
+    "occurrence_discharge": {
+      "status": "active",
+      "rule": "Allowed for a specific named theorem with explicit replacement inputs; never promote to unconditional global statement."
+    },
+    "legacy_rev45_disposition": "attack_or_conditional_use",
+    "future_research_project": "",
+    "strength_dependency_review_rev47": {
+      "status": "research_allowed",
+      "former_guard": "deferred_by_proven_implication",
+      "historical_project_links": [
+        "FP-LOG-01"
+      ],
+      "recorded_witness_ids": [
+        "WIT-03"
+      ],
+      "rule": "Astra may investigate globally; proof claims require same Lean scope, kernel verification, and permitted-axiom audit."
+    },
+    "astra_permission": "research_and_recommendation_allowed",
+    "research_decision_status": "open_for_astra_evaluation",
+    "old_future_todo_status_not_auto_removed": false
+  }
+]

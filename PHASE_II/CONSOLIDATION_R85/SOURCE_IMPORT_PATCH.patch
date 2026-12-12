@@ -1,0 +1,9 @@
+--- a/PHASE_II/RESEARCH_R85_SQRT_NORM/CANDIDATES/R85D_SqrtLawsHaarNorm.lean
++++ b/PHASE_II/RESEARCH_R85_SQRT_NORM/CANDIDATES/R85D_SqrtLawsHaarNorm.lean
+@@ -1,5 +1,6 @@
+ import ConsolidatedR84.SqrtTotal
+ import LocalStar.BarycentricMetric
++import LocalStar.BarycentricRealFlow
+ import Rootless_Global.G557HaarCompletionModuleLaws
+ import Rootless_Global.G554HaarCompletionScalarPairing
+ import ConsolidatedR61.HaarCauchySchwarz

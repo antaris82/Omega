@@ -1,0 +1,140 @@
+[
+  {
+    "name": "LocalStar.PLie.r40PCarrier_zornDerivation",
+    "module": "Rootless_Global.G769PCarrierZornDerivations",
+    "source_path": "Interfaces/LocalGlobalBridge/Rootless_Global/G769PCarrierZornDerivations.lean",
+    "line": 20
+  },
+  {
+    "name": "LocalStar.Rootless.r41MarkedConformal_iff_u2Generation",
+    "module": "Rootless_Global.G770ConformalTransportLieGeneration",
+    "source_path": "Interfaces/LocalGlobalBridge/Rootless_Global/G770ConformalTransportLieGeneration.lean",
+    "line": 21
+  },
+  {
+    "name": "LocalStar.Rootless.r42AngleMode_zero",
+    "module": "Rootless_Global.G771AngleModeZeroWitness",
+    "source_path": "Interfaces/LocalGlobalBridge/Rootless_Global/G771AngleModeZeroWitness.lean",
+    "line": 19
+  },
+  {
+    "name": "LocalStar.Rootless.r45Region_nonempty",
+    "module": "Rootless_Global.G772PremiseConcreteWitnesses",
+    "source_path": "Interfaces/LocalGlobalBridge/Rootless_Global/G772PremiseConcreteWitnesses.lean",
+    "line": 17
+  },
+  {
+    "name": "LocalStar.Rootless.r45ExactPotentialCharts_threshold_rational",
+    "module": "Rootless_Global.G772PremiseConcreteWitnesses",
+    "source_path": "Interfaces/LocalGlobalBridge/Rootless_Global/G772PremiseConcreteWitnesses.lean",
+    "line": 21
+  },
+  {
+    "name": "LocalStar.Rootless.r45ExactPotentialCharts_no_irrational_edge",
+    "module": "Rootless_Global.G772PremiseConcreteWitnesses",
+    "source_path": "Interfaces/LocalGlobalBridge/Rootless_Global/G772PremiseConcreteWitnesses.lean",
+    "line": 34
+  },
+  {
+    "name": "LocalStar.Rootless.r45ExactPotentialCharts_eventually_rational",
+    "module": "Rootless_Global.G772PremiseConcreteWitnesses",
+    "source_path": "Interfaces/LocalGlobalBridge/Rootless_Global/G772PremiseConcreteWitnesses.lean",
+    "line": 48
+  },
+  {
+    "name": "LocalStar.Rootless.r45ExactPotentialCharts_no_cofinal_irrational_edge",
+    "module": "Rootless_Global.G772PremiseConcreteWitnesses",
+    "source_path": "Interfaces/LocalGlobalBridge/Rootless_Global/G772PremiseConcreteWitnesses.lean",
+    "line": 60
+  },
+  {
+    "name": "LocalStar.UnaryUniversal.r45TreeZCommGroupData_nonempty",
+    "module": "Rootless_Global.G772PremiseConcreteWitnesses",
+    "source_path": "Interfaces/LocalGlobalBridge/Rootless_Global/G772PremiseConcreteWitnesses.lean",
+    "line": 90
+  },
+  {
+    "name": "TreeR.r45TrackedTower_nonempty",
+    "module": "Rootless_Global.G772PremiseConcreteWitnesses",
+    "source_path": "Interfaces/LocalGlobalBridge/Rootless_Global/G772PremiseConcreteWitnesses.lean",
+    "line": 116
+  },
+  {
+    "name": "LocalStar.Wired.r45WEdge_depthZero_empty",
+    "module": "Rootless_Global.G772PremiseConcreteWitnesses",
+    "source_path": "Interfaces/LocalGlobalBridge/Rootless_Global/G772PremiseConcreteWitnesses.lean",
+    "line": 124
+  },
+  {
+    "name": "LocalStar.Wired.r45WEdge_arityZero_empty",
+    "module": "Rootless_Global.G772PremiseConcreteWitnesses",
+    "source_path": "Interfaces/LocalGlobalBridge/Rootless_Global/G772PremiseConcreteWitnesses.lean",
+    "line": 130
+  },
+  {
+    "name": "LocalStar.Wired.r45WEdge_positive_nonempty",
+    "module": "Rootless_Global.G772PremiseConcreteWitnesses",
+    "source_path": "Interfaces/LocalGlobalBridge/Rootless_Global/G772PremiseConcreteWitnesses.lean",
+    "line": 142
+  },
+  {
+    "name": "LocalStar.Rootless.r46NestedResponseModulus_lpo",
+    "module": "Rootless_Global.G773TransitiveLockWitnesses",
+    "source_path": "Interfaces/LocalGlobalBridge/Rootless_Global/G773TransitiveLockWitnesses.lean",
+    "line": 20
+  },
+  {
+    "name": "LocalStar.Rootless.r46Pi1Choice_uniqueBinary",
+    "module": "Rootless_Global.G773TransitiveLockWitnesses",
+    "source_path": "Interfaces/LocalGlobalBridge/Rootless_Global/G773TransitiveLockWitnesses.lean",
+    "line": 24
+  },
+  {
+    "name": "LocalStar.Rootless.r46Pi2Choice_uniqueBinary",
+    "module": "Rootless_Global.G773TransitiveLockWitnesses",
+    "source_path": "Interfaces/LocalGlobalBridge/Rootless_Global/G773TransitiveLockWitnesses.lean",
+    "line": 28
+  },
+  {
+    "name": "LocalStar.Rootless.r46Sigma2Choice_uniqueBinary",
+    "module": "Rootless_Global.G773TransitiveLockWitnesses",
+    "source_path": "Interfaces/LocalGlobalBridge/Rootless_Global/G773TransitiveLockWitnesses.lean",
+    "line": 32
+  },
+  {
+    "name": "LocalStar.Rootless.r46SquareCauchy_lpo",
+    "module": "Rootless_Global.G773TransitiveLockWitnesses",
+    "source_path": "Interfaces/LocalGlobalBridge/Rootless_Global/G773TransitiveLockWitnesses.lean",
+    "line": 36
+  },
+  {
+    "name": "LocalStar.Energy.r46CompModFree_unrestricted",
+    "module": "Rootless_Global.G773TransitiveLockWitnesses",
+    "source_path": "Interfaces/LocalGlobalBridge/Rootless_Global/G773TransitiveLockWitnesses.lean",
+    "line": 45
+  },
+  {
+    "name": "LocalStar.Scalar.r46CauchyPointApprox_unrestricted",
+    "module": "Rootless_Global.G773TransitiveLockWitnesses",
+    "source_path": "Interfaces/LocalGlobalBridge/Rootless_Global/G773TransitiveLockWitnesses.lean",
+    "line": 54
+  },
+  {
+    "name": "LocalStar.Scalar.r46CauchyPointApprox_formClosed",
+    "module": "Rootless_Global.G773TransitiveLockWitnesses",
+    "source_path": "Interfaces/LocalGlobalBridge/Rootless_Global/G773TransitiveLockWitnesses.lean",
+    "line": 58
+  },
+  {
+    "name": "LocalStar.Rootless.r46LPO_UBC_iff_sigmaOne_decPres",
+    "module": "Rootless_Global.G774LockBasisConsolidation",
+    "source_path": "Interfaces/LocalGlobalBridge/Rootless_Global/G774LockBasisConsolidation.lean",
+    "line": 12
+  },
+  {
+    "name": "LocalStar.Rootless.r46ComparisonChoice_iff_positiveTrace",
+    "module": "Rootless_Global.G774LockBasisConsolidation",
+    "source_path": "Interfaces/LocalGlobalBridge/Rootless_Global/G774LockBasisConsolidation.lean",
+    "line": 22
+  }
+]

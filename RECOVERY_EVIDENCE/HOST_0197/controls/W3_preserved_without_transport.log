@@ -1,0 +1,7 @@
+/home/claude/p3gz/controls/W3_preserved_without_transport.lean:8:73: error: Tactic `assumption` failed
+
+L R Ltop Rtop : Prop
+hl : L
+hr : R
+hL : L → Ltop
+⊢ R → Rtop

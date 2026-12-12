@@ -1,0 +1,6 @@
+'LocalStar.Rootless.p3ed_conj_visible' depends on axioms: [propext, Quot.sound]
+'LocalStar.Rootless.p3ed_response_diagonal' depends on axioms: [propext, Quot.sound]
+'LocalStar.Rootless.p3ed_response_all_lifts' depends on axioms: [propext, Quot.sound]
+'LocalStar.Rootless.p3ed_response_parity' depends on axioms: [propext, Quot.sound]
+'LocalStar.Rootless.p3ed_increment_telescope' depends on axioms: [propext, Quot.sound]
+'LocalStar.Rootless.p3ed_increment_range_transport' depends on axioms: [propext, Quot.sound]

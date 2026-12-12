@@ -1,0 +1,55 @@
+{
+  "status": "P55_OPEN_FORMAL_IMPLEMENTATION_PARTIAL",
+  "basis": "CNNA R91 host-checked R90; full release R72; exact model R92",
+  "actual_inputs": {
+    "vector": "G575 omegaHaarBinarySpectralVector",
+    "fixed_nonzero": "G575 omegaHaarBinarySpectralVector_fixed / _nonzero",
+    "binary_stage": "G560 omegaHaarRootModeStage; G561 omegaHaarWitnessBinaryStage",
+    "ternary_model": "G261 omegaSectorScan; G420 omegaShiftedHaarMode; G526 OmegaHaarBalancedStage",
+    "trace": "G397 OmegaSelectedRealMeanSquareNull; G522 omegaRealCylinderTrace_of_nullDifference; G534 omegaHaarStageTrace_self",
+    "uniqueness": "G551 omegaHaarStageTrace_unique; omegaHaarCompletion_sectorStage_trace",
+    "mode_closure": "G575 omegaHaarAngleMode_of_selectedTrace",
+    "decay": "G561 omegaHaarWitnessDecay_square",
+    "global_unions": "G539/G540/G547 omegaHaarCompletion_includeUnion; G554 omegaHaarCompletion_scale"
+  },
+  "lean_candidates": [
+    {
+      "name": "p55C_stageTrace_of_geometricSquareBound",
+      "kind": "proved-script-UNCOMPILED",
+      "premise": "pointwise squared residual bounded by omegaNoteDecay²"
+    },
+    {
+      "name": "p55C_ternarySectorStage_eq_of_geometricSquareBound",
+      "kind": "proved-script-UNCOMPILED",
+      "premise": "a concrete balanced ternary stage + decay bound"
+    },
+    {
+      "name": "p55E_binaryAmplitude_balanced",
+      "kind": "proved-script-UNCOMPILED",
+      "premise": "none"
+    },
+    {
+      "name": "p55E_binaryTarget_potential",
+      "kind": "proved-script-UNCOMPILED",
+      "premise": "uses G560 and balanced amplitude"
+    },
+    {
+      "name": "p55F_mode_of_explicitBinaryEstimates",
+      "kind": "proved-script-UNCOMPILED",
+      "premise": "P55BinaryGeometricEstimate + P55BinaryStageScale"
+    },
+    {
+      "name": "p55G_binaryVector_pinned",
+      "kind": "proved-script-UNCOMPILED",
+      "premise": "G562 stage equality"
+    }
+  ],
+  "open_construction_tasks": [
+    "Establish the concrete stage-scale identity P55BinaryStageScale using G560 and G562",
+    "Prove actual ternary projection P_d U agrees with rational word model via explicit finite-energy approximation in OmegaHaarBalancedStage",
+    "Prove P55BinaryGeometricEstimate for actual pinned P_d U using the modeled tail and gauge-correct binary stage",
+    "Only then apply p55F_mode_of_explicitBinaryEstimates to close P55 without a supplied angle-mode hypothesis"
+  ],
+  "counterexample_to_naive_method": "Unshifted trace P_dU-λU tends to constant 1/8 at both binary boundaries: not mean-square null.",
+  "evidence_note": "Mathematical model exact, no new Lean kernel tests executed here; unknown whether candidate proofs elaborate."
+}

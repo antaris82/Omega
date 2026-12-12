@@ -1,0 +1,11 @@
+--- /tmp/p3gh_ctl/P3.lean	2026-12-09 14:07:26.805412938 +0100
++++ /tmp/p3gh_ctl/W3.lean	2026-12-09 14:07:26.814512475 +0100
+@@ -47,7 +47,7 @@
+ 
+ theorem ff_algebraic_dark_other_zero (p : N) (a b : Cut) (l n : TreeR QStar)
+     (hp : ∀ x : H p, r228AnglePoly p a b l x = Z p) (hn : n*((𝟙 + -l)*l) = 𝟙) (x : H p) :
+-    P p b (ffAlgebraicDark p a b l n x) = Z p :=
++    P p a (ffAlgebraicDark p a b l n x) = Z p :=
+   r247_mode_zero_Q_zero p a b (ffAlgebraicDark p a b l n x)
+     ⟨ff_algebraic_dark_fixed p a b l n x,r247_E_zero_eigen p a b l n hp hn (P p a x)⟩
+ 

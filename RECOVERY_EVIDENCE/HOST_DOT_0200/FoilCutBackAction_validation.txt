@@ -1,0 +1,15 @@
+Baseline: CNNA 3.0199R ContinuumIntegrationCandidate, targeted Lake build Phase3_0199.FoilNativeFlow: PASS (976 jobs).
+1271c452f8b25a810f62a77a16da8171a362ff8c351e725898ff6533673a8bf2  CNNA_3.0199R_ContinuumIntegrationCandidate_FullProject.zip
+Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)
+'LocalStar.Rootless.ff_foil_base_cut_on_chart' depends on axioms: [propext, Quot.sound]
+'LocalStar.Rootless.ff_foil_base_cut_transport' depends on axioms: [propext, Quot.sound]
+'LocalStar.Rootless.ff_foil_base_cut_iterate_read' depends on axioms: [propext, Quot.sound]
+'LocalStar.Rootless.ff_foil_cut_residual_chart' depends on axioms: [propext, Quot.sound]
+'LocalStar.Rootless.ff_foil_cut_mirror_visible' depends on axioms: [propext, Quot.sound]
+'LocalStar.Rootless.ff_foil_cut_mirror_residual' depends on axioms: [propext, Quot.sound]
+'LocalStar.Rootless.ff_foil_cut_mirror_all_labeled_even' depends on axioms: [propext, Quot.sound]
+'LocalStar.Rootless.ff_foil_cut_mirror_labeled_energy' depends on axioms: [propext, Quot.sound]
+'LocalStar.Rootless.ff_foil_cut_coherent_recombine' depends on axioms: [propext, Quot.sound]
+'LocalStar.Rootless.ff_foil_cut_coherent_mirror_energy' depends on axioms: [propext, Quot.sound]
+772c69f8e3b639aaa9eb1972b666a3eba10e689056bbe8c5ded4f5e400593576  FoilRegionalNative.lean
+bda0287cdffc13ddca811c913cf2ca5e47d4806b3a35f8ef96c0977a74c25ce7  FoilCutBackAction.lean

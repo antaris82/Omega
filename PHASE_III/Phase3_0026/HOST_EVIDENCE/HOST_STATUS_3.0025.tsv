@@ -1,0 +1,43 @@
+declaration	module	phase	status	axioms	evidence
+LocalStar.Rootless.p3yDifferenceMask	SignGeometry.lean	3.0025	isoliert_kernelgeprueft	-	delta/SignGeometry.log
+LocalStar.Rootless.p3y_signed_difference	SignGeometry.lean	3.0025	isoliert_kernelgeprueft	propext, Quot.sound	delta/SignGeometry.log
+LocalStar.Rootless.p3y_signed_distance_exact	SignGeometry.lean	3.0025	isoliert_kernelgeprueft	propext, Quot.sound	delta/SignGeometry.log
+LocalStar.Rootless.p3y_signed_distance_bound	SignGeometry.lean	3.0025	isoliert_kernelgeprueft	propext, Quot.sound	delta/SignGeometry.log
+LocalStar.Rootless.p3y_mask_subset	SignGeometry.lean	3.0025	isoliert_kernelgeprueft	propext, Quot.sound	delta/SignGeometry.log
+LocalStar.Rootless.p3y_mask_subset_energy	SignGeometry.lean	3.0025	isoliert_kernelgeprueft	propext, Quot.sound	delta/SignGeometry.log
+LocalStar.Rootless.p3y_mask_tail_difference	SignGeometry.lean	3.0025	isoliert_kernelgeprueft	propext, Quot.sound	delta/SignGeometry.log
+LocalStar.Rootless.p3y_tail_energy	SignGeometry.lean	3.0025	isoliert_kernelgeprueft	propext, Quot.sound	delta/SignGeometry.log
+LocalStar.Rootless.p3yPrefixAgreement	SignGeometry.lean	3.0025	isoliert_kernelgeprueft	-	delta/SignGeometry.log
+LocalStar.Rootless.p3y_difference_outside	SignGeometry.lean	3.0025	isoliert_kernelgeprueft	propext, Quot.sound	delta/SignGeometry.log
+LocalStar.Rootless.p3y_prefix_distance_bound	SignGeometry.lean	3.0025	isoliert_kernelgeprueft	propext, Quot.sound	delta/SignGeometry.log
+LocalStar.Rootless.p3y_prefix_agreement_strong	SignGeometry.lean	3.0025	isoliert_kernelgeprueft	propext, Quot.sound	delta/SignGeometry.log
+LocalStar.Rootless.p3y_gap_gt_one	SignGeometry.lean	3.0025	isoliert_kernelgeprueft	propext, Quot.sound	delta/SignGeometry.log
+LocalStar.Rootless.p3y_strong_bit_eventual	SignGeometry.lean	3.0025	isoliert_kernelgeprueft	propext, Quot.sound	delta/SignGeometry.log
+LocalStar.Rootless.p3y_twice_lt_iff	SignGeometry.lean	3.0025	isoliert_kernelgeprueft	-	delta/SignGeometry.log
+LocalStar.Rootless.p3y_eventual_prefix	SignGeometry.lean	3.0025	isoliert_kernelgeprueft	-	delta/SignGeometry.log
+LocalStar.Rootless.p3y_signed_strong_iff	SignGeometry.lean	3.0025	isoliert_kernelgeprueft	propext, Quot.sound	delta/SignGeometry.log
+LocalStar.Rootless.p3xCofinalBits	SignCompleteness.lean	3.0024	produktiv_integriert_DEFAULT	propext, Quot.sound	integration/ax24.log
+LocalStar.Rootless.p3x_cofinal_bits_read	SignCompleteness.lean	3.0024	produktiv_integriert_DEFAULT	propext, Quot.sound	integration/ax24.log
+LocalStar.Rootless.p3x_cofinal_classification	SignCompleteness.lean	3.0024	produktiv_integriert_DEFAULT	propext, Quot.sound	integration/ax24.log
+LocalStar.Rootless.p3x_cofinal_classification_exists	SignCompleteness.lean	3.0024	produktiv_integriert_DEFAULT	propext, Quot.sound	integration/ax24.log
+LocalStar.Rootless.p3x_cofinal_bits_inverse	SignCompleteness.lean	3.0024	produktiv_integriert_DEFAULT	propext, Quot.sound	integration/ax24.log
+LocalStar.Rootless.p3x_sq_one_factor	UnitSign.lean	3.0024	produktiv_integriert_DEFAULT	Quot.sound	integration/ax24.log
+LocalStar.Rootless.p3x_sq_one_imp	UnitSign.lean	3.0024	produktiv_integriert_DEFAULT	propext, Quot.sound	integration/ax24.log
+LocalStar.Rootless.p3x_sq_one_imp_pos	UnitSign.lean	3.0024	produktiv_integriert_DEFAULT	propext, Quot.sound	integration/ax24.log
+LocalStar.Rootless.p3x_rat_neg_one_lt_one	UnitSign.lean	3.0024	produktiv_integriert_DEFAULT	-	integration/ax24.log
+LocalStar.Rootless.p3x_real_neg_one_lt_one	UnitSign.lean	3.0024	produktiv_integriert_DEFAULT	Quot.sound	integration/ax24.log
+LocalStar.Rootless.p3xUnitSign	UnitSign.lean	3.0024	produktiv_integriert_DEFAULT	Quot.sound	integration/ax24.log
+LocalStar.Rootless.p3x_unit_sign_injective	UnitSign.lean	3.0024	produktiv_integriert_DEFAULT	propext, Quot.sound	integration/ax24.log
+LocalStar.Rootless.p3x_unit_sign_spec	UnitSign.lean	3.0024	produktiv_integriert_DEFAULT	propext, Quot.sound	integration/ax24.log
+LocalStar.Rootless.p3xRepBit	UnitSign.lean	3.0024	produktiv_integriert_DEFAULT	-	integration/ax24.log
+LocalStar.Rootless.p3x_rep_bit_spec	UnitSign.lean	3.0024	produktiv_integriert_DEFAULT	propext, Quot.sound	integration/ax24.log
+LocalStar.Rootless.p3x_unit_bit_unique	UnitSign.lean	3.0024	produktiv_integriert_DEFAULT	propext, Quot.sound	integration/ax24.log
+LocalStar.Rootless.p3xUnitBitData	UnitSign.lean	3.0024	produktiv_integriert_DEFAULT	propext, Quot.sound	integration/ax24.log
+LocalStar.Rootless.p3xUnitBit	UnitSign.lean	3.0024	produktiv_integriert_DEFAULT	propext, Quot.sound	integration/ax24.log
+LocalStar.Rootless.p3x_unit_bit_read	UnitSign.lean	3.0024	produktiv_integriert_DEFAULT	propext, Quot.sound	integration/ax24.log
+LocalStar.Rootless.p3x_sq_one_cases	UnitSign.lean	3.0024	produktiv_integriert_DEFAULT	propext, Quot.sound	integration/ax24.log
+LocalStar.Rootless.p3yPOS_shift_values	Controls.lean	Hostpruefung	claude_kontrolle	-	negative_control/Controls.log
+LocalStar.Rootless.p3yPOS_shift_outside	Controls.lean	Hostpruefung	claude_kontrolle	-	negative_control/Controls.log
+LocalStar.Rootless.p3yPOS_constant_converges	Controls.lean	Hostpruefung	claude_kontrolle	propext, Quot.sound	negative_control/Controls.log
+LocalStar.Rootless.p3yPOS_flipped_diverges	Controls.lean	Hostpruefung	claude_kontrolle	propext, Quot.sound	negative_control/Controls.log
+LocalStar.Rootless.p3yPOS_shift_converges_with_gap	Controls.lean	Hostpruefung	claude_kontrolle	propext, Quot.sound	negative_control/Controls.log

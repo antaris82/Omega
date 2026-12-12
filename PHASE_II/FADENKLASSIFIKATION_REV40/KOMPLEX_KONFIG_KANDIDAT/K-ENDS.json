@@ -1,0 +1,69 @@
+{
+  "hinweis": "REDAKTIONELLER KANDIDAT – KEINE ASTRA FREIGABE. Die Ziele sind Environment-bestätigt, aber noch nicht semantisch freigegeben.",
+  "ausgeschlossene_schichten": [
+    "Verification",
+    "Pending"
+  ],
+  "basisschichten": [
+    "Foundation"
+  ],
+  "kantenschwelle": 50,
+  "hauptfaeden": [
+    {
+      "id": "T09",
+      "name": "Globale Ends und Präfixtopologie",
+      "ziele": [
+        "LocalStar.FTree.harm_unique_iff",
+        "LocalStar.Rootless.omegaUndirectedRay_forward_labels_unique",
+        "LocalStar.Rootless.omegaDirectionalEndIntoCertified_eq_iff",
+        "LocalStar.Rootless.r198Ray_eq_or_diff_iff_scalar_apart"
+      ]
+    },
+    {
+      "id": "T25",
+      "name": "Green-Geometrie der wirklichen Ends",
+      "ziele": [
+        "LocalStar.Rootless.omegaGreenDipoleQuadratic_distance_reconstruction",
+        "LocalStar.Rootless.r197DtN_agreement_iff_terminal_distances",
+        "LocalStar.Rootless.r196LabelRealizations_unique_isometry",
+        "LocalStar.Rootless.r196LabelRealizations_unique_match"
+      ]
+    },
+    {
+      "id": "T28",
+      "name": "Harmonische q-Sektoren und cofinite Sterne",
+      "ziele": [
+        "LocalStar.Rootless.omegaFullForwardLayer_one_nonunique_finiteEnergy",
+        "LocalStar.Rootless.omegaFullForwardLayer_nonunique_all_depths",
+        "LocalStar.Rootless.omegaFiniteCofiniteSibling_unique_mean",
+        "LocalStar.Rootless.omegaCofiniteSibling_minimizer_unique"
+      ]
+    },
+    {
+      "id": "T55",
+      "name": "Globale Maß- und Metrikobstruktionen",
+      "ziele": [
+        "LocalStar.Rootless.r188ChartRel_unique",
+        "LocalStar.Rootless.omegaInfiniteDegree_no_total_finite_gradient",
+        "LocalStar.Rootless.omegaInfiniteDegree_no_total_finite_outflux",
+        "LocalStar.Rootless.omegaCylinderSectorMask_missingRestriction"
+      ]
+    }
+  ],
+  "komplex": "K-ENDS",
+  "nebenfaeden_als_kontext": [
+    {
+      "id": "T10",
+      "rolle": "neben"
+    },
+    {
+      "id": "T49",
+      "rolle": "neben"
+    },
+    {
+      "id": "T53",
+      "rolle": "neben"
+    }
+  ],
+  "binderexport": "binders.tsv"
+}

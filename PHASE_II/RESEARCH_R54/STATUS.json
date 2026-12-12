@@ -1,0 +1,23 @@
+{
+  "schema": "cnna.r54.status.v1",
+  "base_host_green": "R54",
+  "r53_individual_host_green": true,
+  "r53c_individual_host_green": true,
+  "r54_joint_lake_kernel_green": true,
+  "r54_new_candidate_kernel_green": true,
+  "productive_module_count_planned": 1516,
+  "new_productive_module_count_planned": 4,
+  "r54_findings_count": 5,
+  "r54_new_staged_source_count": 3,
+  "axiom_policy": [
+    "propext",
+    "Quot.sound"
+  ],
+  "unclosed_research_obligations": 9,
+  "source_of_truth": "lean source and host logs, not editorial registry claim",
+  "r53_r53c_external_log_sha256": "27f6cacb90fc349d3a1231adceaf67d7db8943c1ec7c73e384f06dae3aedd6c3",
+  "real_project_full_build_R54": "EXTERNAL_HOST_PASS_LAKE_BUILD_LAKE_CHECK_AUDITS",
+  "actual_source_math_modifications_vs_R53": 0,
+  "new_kernel_confirmed_from_supplied_logs": "R54 17 checked + R54C 9 listed; all only propext and Quot.sound",
+  "r55_standalone_import_candidate_count": 3
+}

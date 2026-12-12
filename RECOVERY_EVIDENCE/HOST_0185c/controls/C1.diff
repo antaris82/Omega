@@ -1,0 +1,9 @@
+--- /tmp/p3gm_ctl/P2.lean	2026-12-09 17:21:31.963394902 +0100
++++ /tmp/p3gm_ctl/C1.lean	2026-12-09 17:21:31.995500528 +0100
+@@ -60,3 +60,6 @@
+ #print axioms LocalStar.Rootless.ff_drp_reservoir_confined_orthogonal_balance
+ #print axioms LocalStar.Rootless.ff_drp_reservoir_confined_no_depletion
+ #print axioms LocalStar.Rootless.ff_drp_reservoir_orthogonal_cross_balance
++
++theorem ff_reservoir_probe_em (q : Prop) : q ∨ ¬q := Classical.em q
++#print axioms ff_reservoir_probe_em

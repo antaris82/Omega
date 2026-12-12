@@ -1,0 +1,25 @@
+{
+  "baseline": "incremental:4199bb224131f008",
+  "last_full_release": "3.0004",
+  "changed": [
+    "Phase3_0143.ConcreteOutput",
+    "Phase3_0143.ProtectedRecord",
+    "Phase3_0143.TwoStepLabels"
+  ],
+  "affected": [
+    "Phase3_0143.ConcreteOutput",
+    "Phase3_0143.ProtectedRecord",
+    "Phase3_0143.TwoStepLabels"
+  ],
+  "optional_libraries": [],
+  "math_audit": [
+    "Phase3_0143.ConcreteOutput",
+    "Phase3_0143.ProtectedRecord",
+    "Phase3_0143.TwoStepLabels"
+  ],
+  "technical_audits": [],
+  "scope": "source delta plus reverse import closure; no fresh global premise/T/V export",
+  "baseline_sha256": "b466fe77a2e52b446cef3909a3bb6c3add977c4ada9c2f8256e1a27e7b99a680",
+  "premise_export_requested": true,
+  "graph_export_requested": true
+}

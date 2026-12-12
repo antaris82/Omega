@@ -1,0 +1,129 @@
+{
+  "kind": "EXACT_LEAN_KERNEL_V_ONLY_WITNESS_PATHS",
+  "target": "LocalStar.Rootless.r96E_P55",
+  "paths": {
+    "LocalStar.Rootless.omegaHaarSeriesSpectral_vanish": [
+      {
+        "from": "LocalStar.Rootless.r96E_P55",
+        "relation": "V",
+        "to": "LocalStar.Rootless.r96E_P55_angleMode"
+      },
+      {
+        "from": "LocalStar.Rootless.r96E_P55_angleMode",
+        "relation": "V",
+        "to": "LocalStar.Rootless.r96E_binaryEstimate"
+      },
+      {
+        "from": "LocalStar.Rootless.r96E_binaryEstimate",
+        "relation": "V",
+        "to": "LocalStar.Rootless.r96E_binaryEstimate_aux"
+      },
+      {
+        "from": "LocalStar.Rootless.r96E_binaryEstimate_aux",
+        "relation": "V",
+        "to": "LocalStar.Rootless.r96C_formTailBound"
+      },
+      {
+        "from": "LocalStar.Rootless.r96C_formTailBound",
+        "relation": "V",
+        "to": "LocalStar.Rootless.r96C_tail"
+      },
+      {
+        "from": "LocalStar.Rootless.r96C_tail",
+        "relation": "V",
+        "to": "LocalStar.Rootless.r96C_sq_step"
+      },
+      {
+        "from": "LocalStar.Rootless.r96C_sq_step",
+        "relation": "V",
+        "to": "LocalStar.Rootless.r96C_layer_cross"
+      },
+      {
+        "from": "LocalStar.Rootless.r96C_layer_cross",
+        "relation": "V",
+        "to": "LocalStar.Rootless.omegaHaarSeriesSpectral_vanish"
+      }
+    ],
+    "LocalStar.Rootless.omegaHaarWeightedPair_block_test": [
+      {
+        "from": "LocalStar.Rootless.r96E_P55",
+        "relation": "V",
+        "to": "LocalStar.Rootless.r96E_P55_angleMode"
+      },
+      {
+        "from": "LocalStar.Rootless.r96E_P55_angleMode",
+        "relation": "V",
+        "to": "LocalStar.Rootless.r96E_binaryEstimate"
+      },
+      {
+        "from": "LocalStar.Rootless.r96E_binaryEstimate",
+        "relation": "V",
+        "to": "LocalStar.Rootless.r96E_binaryEstimate_aux"
+      },
+      {
+        "from": "LocalStar.Rootless.r96E_binaryEstimate_aux",
+        "relation": "V",
+        "to": "LocalStar.Rootless.r96C_formTailBound"
+      },
+      {
+        "from": "LocalStar.Rootless.r96C_formTailBound",
+        "relation": "V",
+        "to": "LocalStar.Rootless.r96C_tail"
+      },
+      {
+        "from": "LocalStar.Rootless.r96C_tail",
+        "relation": "V",
+        "to": "LocalStar.Rootless.r96C_layer_sq"
+      },
+      {
+        "from": "LocalStar.Rootless.r96C_layer_sq",
+        "relation": "V",
+        "to": "LocalStar.Rootless.omegaHaarWeightedPair_block_test"
+      }
+    ],
+    "LocalStar.Rootless.omegaHaarFiniteEnergyPair_block_test": [
+      {
+        "from": "LocalStar.Rootless.r96E_P55",
+        "relation": "V",
+        "to": "LocalStar.Rootless.r96E_P55_angleMode"
+      },
+      {
+        "from": "LocalStar.Rootless.r96E_P55_angleMode",
+        "relation": "V",
+        "to": "LocalStar.Rootless.r96E_binaryEstimate"
+      },
+      {
+        "from": "LocalStar.Rootless.r96E_binaryEstimate",
+        "relation": "V",
+        "to": "LocalStar.Rootless.r96E_binaryEstimate_aux"
+      },
+      {
+        "from": "LocalStar.Rootless.r96E_binaryEstimate_aux",
+        "relation": "V",
+        "to": "LocalStar.Rootless.r96C_formTailBound"
+      },
+      {
+        "from": "LocalStar.Rootless.r96C_formTailBound",
+        "relation": "V",
+        "to": "LocalStar.Rootless.r96C_tail"
+      },
+      {
+        "from": "LocalStar.Rootless.r96C_tail",
+        "relation": "V",
+        "to": "LocalStar.Rootless.r96C_layer_sq"
+      },
+      {
+        "from": "LocalStar.Rootless.r96C_layer_sq",
+        "relation": "V",
+        "to": "LocalStar.Rootless.omegaHaarFiniteEnergyPair_block_test"
+      }
+    ],
+    "LocalStar.Rootless.omegaHaarBinarySpectralVector_nonzero": [
+      {
+        "from": "LocalStar.Rootless.r96E_P55",
+        "relation": "V",
+        "to": "LocalStar.Rootless.omegaHaarBinarySpectralVector_nonzero"
+      }
+    ]
+  }
+}

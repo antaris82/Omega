@@ -1,0 +1,3063 @@
+{
+  "scope": "All Lean source members of original 3.0044 archive; lexical declarations, not semantic exhaustiveness",
+  "archive_sha256": "f77e2586ed2261e1a183832b2cb78fb3cbb26f800c2afd54b41ab7b319f3fc2a",
+  "files_scanned": 1908,
+  "matching_files": 173,
+  "matching_declarations": 504,
+  "hits": [
+    {
+      "path": "GlobalOmega/Ends/Rootless_Ends/H1e7aUndirectedTailAdmissibility.lean",
+      "sha256": "1d5d835f69039503b91c7b4c326fb6d0264c099183b8f0df74f58db73a16fe04",
+      "declarations": [
+        {
+          "line": 52,
+          "name": "omegaUndirectedRay_admissible_of_orientation"
+        }
+      ]
+    },
+    {
+      "path": "GlobalOmega/FreeResponse/Rootless_Global/G0bEnergyDomain.lean",
+      "sha256": "b0ffd550f77505cd24c5c6d219dddc7d9db24757fb8ba14c26ff5a1b7318809f",
+      "declarations": [
+        {
+          "line": 8,
+          "name": "OmegaOrientedEdge"
+        }
+      ]
+    },
+    {
+      "path": "GlobalOmega/FreeResponse/Rootless_Global/G0j2GlobalEnergyCore.lean",
+      "sha256": "c6dc7f4a40f4a9d6d645c78645d8613de49fba93e2993eb88934a295c0b92baf",
+      "declarations": [
+        {
+          "line": 8,
+          "name": "omegaNodeCode"
+        },
+        {
+          "line": 12,
+          "name": "omegaNodeCode_injective"
+        },
+        {
+          "line": 42,
+          "name": "omegaNodeDecEq"
+        }
+      ]
+    },
+    {
+      "path": "GlobalOmega/FreeResponse/Rootless_Global/G107AbstractResponseDualAlgebra.lean",
+      "sha256": "3a467bafc23db0804c567e30e7566ff51376cf017790a97630f7139552a4bedc",
+      "declarations": [
+        {
+          "line": 13,
+          "name": "SignedResponseIso"
+        },
+        {
+          "line": 28,
+          "name": "complex"
+        },
+        {
+          "line": 36,
+          "name": "complex_square"
+        },
+        {
+          "line": 61,
+          "name": "complex_split_anticommute"
+        }
+      ]
+    },
+    {
+      "path": "GlobalOmega/FreeResponse/Rootless_Global/G116IndependentFluxSymmetry.lean",
+      "sha256": "278a3babc60f21eaa377f1956e583d8ef0e40799d5c3f7c4c6195abc7173fd6c",
+      "declarations": [
+        {
+          "line": 61,
+          "name": "omegaIndependentFlux_diagonal_nonneg"
+        },
+        {
+          "line": 76,
+          "name": "omegaIndependentFlux_zero_diagonal_constant_trace"
+        }
+      ]
+    },
+    {
+      "path": "GlobalOmega/FreeResponse/Rootless_Global/G121SignedOperatorNaturality.lean",
+      "sha256": "eba30af1715f861bf579fa5165b339152e00b69c5f3e9409d5f8258e3b0ee666",
+      "declarations": [
+        {
+          "line": 9,
+          "name": "SignedResponseMorphism"
+        },
+        {
+          "line": 30,
+          "name": "complex_natural"
+        }
+      ]
+    },
+    {
+      "path": "GlobalOmega/FreeResponse/Rootless_Global/G127SignedTransportComposition.lean",
+      "sha256": "6518a76629842aff6af3d863b9714b711040e43e9ac7bbe404164394cc33e37d",
+      "declarations": [
+        {
+          "line": 50,
+          "name": "complex_composite_natural"
+        }
+      ]
+    },
+    {
+      "path": "GlobalOmega/FreeResponse/Rootless_Global/G155ResponseScaling.lean",
+      "sha256": "076e2152f7e12b211524899cfcfd8d5575a3ed84af5e0317f0368e7aaf14f5ff",
+      "declarations": [
+        {
+          "line": 70,
+          "name": "omegaIndependentDiagonalBoost_nonconstant"
+        }
+      ]
+    },
+    {
+      "path": "GlobalOmega/FreeResponse/Rootless_Global/G159DualProgress.lean",
+      "sha256": "e6e27f1bb1c032bab0c00aa0bc17adcb59f9bc893eecb67d5f1c4dff067e2933",
+      "declarations": [
+        {
+          "line": 56,
+          "name": "omegaRelativeFlux_zero_diagonal_iff"
+        }
+      ]
+    },
+    {
+      "path": "GlobalOmega/FreeResponse/Rootless_Global/G167FiniteDtNMatrixRelation.lean",
+      "sha256": "fd59474a92a72327e88652400f93bb8db28da9cc705494d78d57076068f1dbc6",
+      "declarations": [
+        {
+          "line": 79,
+          "name": "omegaFiniteDtNMatrixSpec_diagonal_nonneg"
+        }
+      ]
+    },
+    {
+      "path": "GlobalOmega/FreeResponse/Rootless_Global/G175AnchorFreeDtNAndDualEmbedding.lean",
+      "sha256": "f03ce12af9e6ebf13d4484e228afac54bd5621476d17cd41765b72586ffc0f61",
+      "declarations": [
+        {
+          "line": 71,
+          "name": "omegaRelativeDtNValue_diagonal_nonneg"
+        },
+        {
+          "line": 84,
+          "name": "omegaRelativeDtNValue_diagonal_pos"
+        }
+      ]
+    },
+    {
+      "path": "GlobalOmega/FreeResponse/Rootless_Global/G176TwoTerminalFastResponseBridge.lean",
+      "sha256": "ffd2ed8672e80da9ff6400c46f835867fcda95bae417dfb0081e3118a22ac56d",
+      "declarations": [
+        {
+          "line": 43,
+          "name": "omegaPairFastCurrent_diagonal_energy"
+        },
+        {
+          "line": 59,
+          "name": "omegaPairFastDtNDiagonal"
+        },
+        {
+          "line": 62,
+          "name": "omegaPairFastDtNDiagonal_correct"
+        }
+      ]
+    },
+    {
+      "path": "GlobalOmega/FreeResponse/Rootless_Global/G197GreenDistanceDiagonal.lean",
+      "sha256": "116aba26d39cb44a46c72bb07c5e14872c03870133ba134f652176f7de03185f",
+      "declarations": [
+        {
+          "line": 12,
+          "name": "omegaGreenUnitColumn_diagonal_distance"
+        },
+        {
+          "line": 31,
+          "name": "omegaGreenUnitColumn_diagonal_pos"
+        },
+        {
+          "line": 39,
+          "name": "omegaGreenUnitColumn_diagonal_reverse"
+        }
+      ]
+    },
+    {
+      "path": "GlobalOmega/FreeResponse/Rootless_Global/G198RepresentedDualAlgebra.lean",
+      "sha256": "3f930b15151dfe7c9b1478552e509e053b57a2a9d1087667c47760d149fda688",
+      "declarations": [
+        {
+          "line": 117,
+          "name": "omegaRepresentedResponseSignedIso"
+        }
+      ]
+    },
+    {
+      "path": "GlobalOmega/FreeResponse/Rootless_Global/G212ObserverGreenMetric.lean",
+      "sha256": "2cc686f1697d0c0873a8405056a19c9643c8d30c4c4276cc27560e98b65e2394",
+      "declarations": [
+        {
+          "line": 7,
+          "name": "omegaGreen_diagonal_unconditional"
+        }
+      ]
+    },
+    {
+      "path": "GlobalOmega/FreeResponse/Rootless_Global/G251TwoContextProjectionAlgebra.lean",
+      "sha256": "d734948b2e5a2bebdd0224719e1be6214fc1ed970641d720002cef7c1339eaa3",
+      "declarations": [
+        {
+          "line": 20,
+          "name": "omegaTwoContextDiagonal"
+        },
+        {
+          "line": 31,
+          "name": "omegaTwoContextDiagonal_idempotent"
+        },
+        {
+          "line": 66,
+          "name": "omegaTwoContextComplexCandidate"
+        },
+        {
+          "line": 71,
+          "name": "omegaTwoContextComplexCandidate_formula"
+        },
+        {
+          "line": 85,
+          "name": "omegaTwoContextComplexCandidate_square"
+        }
+      ]
+    },
+    {
+      "path": "GlobalOmega/FreeResponse/Rootless_Global/G252ObservationHistoryInformationLoss.lean",
+      "sha256": "fbe6da94340fe73b530f8e488627bd39ed276a9440f96f861324fe94f479b1e9",
+      "declarations": [
+        {
+          "line": 17,
+          "name": "omegaTwoContextDiagonal_forgets_swap"
+        },
+        {
+          "line": 32,
+          "name": "omegaTwoContextComplexCandidate_fourth"
+        }
+      ]
+    },
+    {
+      "path": "GlobalOmega/Primitive/Rootless_F0_A0/PrimitiveOmegaCore.lean",
+      "sha256": "89f60d08fb9cc600b778ed52eeb3dfc11450f1e1a6a8df708953cd627db4b32d",
+      "declarations": [
+        {
+          "line": 171,
+          "name": "no_forward_cycle"
+        },
+        {
+          "line": 504,
+          "name": "PrimitiveCycle"
+        },
+        {
+          "line": 508,
+          "name": "no_primitive_cycle"
+        },
+        {
+          "line": 821,
+          "name": "OmegaNode"
+        },
+        {
+          "line": 851,
+          "name": "omegaNode"
+        },
+        {
+          "line": 856,
+          "name": "omegaNode_step"
+        },
+        {
+          "line": 886,
+          "name": "omegaNode_parent"
+        },
+        {
+          "line": 896,
+          "name": "omegaNode_incoming"
+        },
+        {
+          "line": 905,
+          "name": "omegaNode_descend"
+        },
+        {
+          "line": 917,
+          "name": "omegaNode_height"
+        },
+        {
+          "line": 928,
+          "name": "omegaNode_injective"
+        },
+        {
+          "line": 975,
+          "name": "omegaNode_succ_coherent"
+        },
+        {
+          "line": 1152,
+          "name": "omegaNode_reach"
+        },
+        {
+          "line": 1227,
+          "name": "omega_no_forward_cycle"
+        },
+        {
+          "line": 1344,
+          "name": "OmegaPrimitiveCycle"
+        },
+        {
+          "line": 1348,
+          "name": "omega_no_primitive_cycle"
+        }
+      ]
+    },
+    {
+      "path": "Interdisciplinary/B10_B14/LocalStar/GroundedLimit.lean",
+      "sha256": "420d0e6ed542f0ba983e67e8eb91b53bc49d008f72e0fb9f76f81b1e0022f13e",
+      "declarations": [
+        {
+          "line": 264,
+          "name": "free_ne_grounded"
+        }
+      ]
+    },
+    {
+      "path": "Interdisciplinary/B10_B14/LocalStar/WiredScope.lean",
+      "sha256": "26312c8e9315d66fedb1d5119ab2e5812154b1aa87bc8561acaef30840315619",
+      "declarations": [
+        {
+          "line": 50,
+          "name": "wired_ne_unshorted"
+        }
+      ]
+    },
+    {
+      "path": "Interdisciplinary/B11_B12/LocalStar/ResponseLorentzB13GenesisHistoryZorn.lean",
+      "sha256": "0ea4502b100b3dece2688af9b9d8a8563f0cf594679d63f5891a374ecdf00595",
+      "declarations": [
+        {
+          "line": 42,
+          "name": "b20FirstComplex"
+        },
+        {
+          "line": 45,
+          "name": "b20_first_complex_eq_histJ"
+        },
+        {
+          "line": 50,
+          "name": "b20_first_complex_sq"
+        },
+        {
+          "line": 56,
+          "name": "b20_first_complex_orient"
+        },
+        {
+          "line": 77,
+          "name": "b20_canonical_zorn_orientation"
+        }
+      ]
+    },
+    {
+      "path": "Interdisciplinary/B11_B12/LocalStar/ZornHistory.lean",
+      "sha256": "6266c2e3a76f85c02819de499c0ce8c8894b0fdd5b159b7c40d98a2d06da9c6b",
+      "declarations": [
+        {
+          "line": 143,
+          "name": "hist_orientation"
+        },
+        {
+          "line": 333,
+          "name": "static_response_no_orientation"
+        }
+      ]
+    },
+    {
+      "path": "Interdisciplinary/B11_B15/Finite_Sign/GeneralSignGate.lean",
+      "sha256": "1df8c3b562f95f023a763dfc426ab9bdd8a1497c2a746d1ebbc22c2a494a0442",
+      "declarations": [
+        {
+          "line": 17,
+          "name": "signedSplit"
+        },
+        {
+          "line": 20,
+          "name": "signedSplit_on_long"
+        },
+        {
+          "line": 30,
+          "name": "signedSplit_on_trans"
+        },
+        {
+          "line": 36,
+          "name": "projL_signedSplit"
+        },
+        {
+          "line": 43,
+          "name": "projS_signedSplit"
+        },
+        {
+          "line": 50,
+          "name": "signedSplit_sq"
+        }
+      ]
+    },
+    {
+      "path": "Interdisciplinary/B11_B15/Finite_Sign/S2BirthOperator.lean",
+      "sha256": "3b6c19d2b338e0f2fd38a469753f1a199ba9a2a75cb93eec056a96bae4355539",
+      "declarations": [
+        {
+          "line": 52,
+          "name": "birthOp_orientation"
+        }
+      ]
+    },
+    {
+      "path": "Interfaces/FiniteResponse/Rootless_F0_A0/RootlessPrototype.lean",
+      "sha256": "4f5c6169464cf5e1ee078c4b325b495f86819244661743079ac7ad5eff265e85",
+      "declarations": [
+        {
+          "line": 143,
+          "name": "omegaNode_reflect_descend"
+        }
+      ]
+    },
+    {
+      "path": "Interfaces/LocalGlobalBridge/ConsolidatedR51/SignedFiveCycle.lean",
+      "sha256": "15277dcf5b4e8dc9fca5fc4b19e93c491299df8f92c7f7c52d63070e96612bba",
+      "declarations": [
+        {
+          "line": 8,
+          "name": "signedCycle"
+        },
+        {
+          "line": 15,
+          "name": "signedCycle_fifth"
+        },
+        {
+          "line": 21,
+          "name": "signedCycle_preserves_coordPair"
+        }
+      ]
+    },
+    {
+      "path": "Interfaces/LocalGlobalBridge/ConsolidatedR53/FiveEdgeOperatorLaws.lean",
+      "sha256": "6c64d0ed774c12269aee4b19513d82d6766c20937db862c22fc7f6133a6bc36b",
+      "declarations": [
+        {
+          "line": 19,
+          "name": "signedCycleReal"
+        },
+        {
+          "line": 54,
+          "name": "ambientSignedCycle"
+        },
+        {
+          "line": 175,
+          "name": "signedCycleReal_fifth"
+        },
+        {
+          "line": 182,
+          "name": "ambientSignedCycle_fifth"
+        },
+        {
+          "line": 353,
+          "name": "signedCycleReal_coordPair"
+        },
+        {
+          "line": 371,
+          "name": "ambientSignedCycle_isometry"
+        },
+        {
+          "line": 404,
+          "name": "signedCycleReal_ofQ"
+        }
+      ]
+    },
+    {
+      "path": "Interfaces/LocalGlobalBridge/ConsolidatedR76/ProjectiveImage.lean",
+      "sha256": "8fb1d5ad84d1d60a5c3563308f6ee5c78c5d5b6e4f781b73912d1d9b2bfb8d79",
+      "declarations": [
+        {
+          "line": 56,
+          "name": "r75D_globalToProjective"
+        },
+        {
+          "line": 61,
+          "name": "r75D_globalToProjective_injective"
+        }
+      ]
+    },
+    {
+      "path": "Interfaces/LocalGlobalBridge/ConsolidatedR87/MetricComplexRoot.lean",
+      "sha256": "e03231e86f45db3bb8508bd057b7fa72fb775347b31fb67ab1e6ae4d2636b20a",
+      "declarations": [
+        {
+          "line": 41,
+          "name": "r86D_complexModulus"
+        },
+        {
+          "line": 43,
+          "name": "r86D_complexModulus_nonneg"
+        },
+        {
+          "line": 47,
+          "name": "r86D_complexModulus_square"
+        }
+      ]
+    },
+    {
+      "path": "Interfaces/LocalGlobalBridge/ConsolidatedRun2/B04MarkedHolonomy.lean",
+      "sha256": "d0ca2e818e04687c27f774e1404a7d541850c5852ee05deb1569611d1a2863d6",
+      "declarations": [
+        {
+          "line": 21,
+          "name": "run2B04_conjugate_moves_marked_vector"
+        }
+      ]
+    },
+    {
+      "path": "Interfaces/LocalGlobalBridge/ConsolidatedRun2/B05DoubledResponseAction.lean",
+      "sha256": "fd35d85180271aada22bed34c83b0eee08a8abc89d24c3e98fcfba39766f0210",
+      "declarations": [
+        {
+          "line": 72,
+          "name": "diagonalIterate"
+        },
+        {
+          "line": 102,
+          "name": "diagonalIterate_scalar"
+        },
+        {
+          "line": 108,
+          "name": "diagonalIterate_preserves"
+        },
+        {
+          "line": 113,
+          "name": "diagonalIterate_zero"
+        },
+        {
+          "line": 116,
+          "name": "diagonalIterate_add"
+        },
+        {
+          "line": 121,
+          "name": "diagonalIterate_inverse"
+        },
+        {
+          "line": 126,
+          "name": "diagonalIterate_moves"
+        }
+      ]
+    },
+    {
+      "path": "Interfaces/LocalGlobalBridge/ConsolidatedRun2/B06_CartanNormalizer.lean",
+      "sha256": "728630c45bfc3430d37e000623686c976472520d37d8cca1643519a05233b7cf",
+      "declarations": [
+        {
+          "line": 27,
+          "name": "run2B06_singularDiagonal_counterexample"
+        }
+      ]
+    },
+    {
+      "path": "Interfaces/LocalGlobalBridge/ConsolidatedRun3/B01MStrictEnergyMarkov.lean",
+      "sha256": "5938280d95a333cae142bcba94538792bac58c1bdb7e87b75ae32cc02383fcae",
+      "declarations": [
+        {
+          "line": 7,
+          "name": "run3StrictHaarDiagonal_iff_markov"
+        }
+      ]
+    },
+    {
+      "path": "Interfaces/LocalGlobalBridge/ConsolidatedRun3/B02MarkedConjugation.lean",
+      "sha256": "36139a89d347f3490e1bc8da37d4016c914d31e1dd89574692b58530eb05e6e0",
+      "declarations": [
+        {
+          "line": 6,
+          "name": "run3MarkedConjugation"
+        }
+      ]
+    },
+    {
+      "path": "Interfaces/LocalGlobalBridge/ConsolidatedRun3/B02SectorConjugation.lean",
+      "sha256": "bae4f19055f476b2536443dd656a9fcbde1511c06237570636e8e0b8fcaca421",
+      "declarations": [
+        {
+          "line": 7,
+          "name": "run3SectorConjugation"
+        }
+      ]
+    },
+    {
+      "path": "Interfaces/LocalGlobalBridge/Rootless_Global/G0j10GlobalFreeExistence.lean",
+      "sha256": "8de9b387546ccc00f9d751e812e7de1168e2e3a94b4011863c14acf5d9f1ea02",
+      "declarations": [
+        {
+          "line": 148,
+          "name": "omegaChartOrientedEdge_drop_neg_dE"
+        }
+      ]
+    },
+    {
+      "path": "Interfaces/LocalGlobalBridge/Rootless_Global/G0j19IntrinsicDtNEntries.lean",
+      "sha256": "7d7256daac520329fd5521df57bb338e37c8e94e842be2bd9a1d0d877f348794",
+      "declarations": [
+        {
+          "line": 60,
+          "name": "omegaFiniteDtNEntry_nonneg_diagonal"
+        }
+      ]
+    },
+    {
+      "path": "Interfaces/LocalGlobalBridge/Rootless_Global/G0j3GlobalFreeVariation.lean",
+      "sha256": "57affce9fc5bbd57450071a10e061a52d9459be8d0168cf1bb93dbe3f94795ec",
+      "declarations": [
+        {
+          "line": 11,
+          "name": "omegaChartOrientedEdge"
+        },
+        {
+          "line": 15,
+          "name": "omegaChartOrientedEdge_injective"
+        },
+        {
+          "line": 23,
+          "name": "omegaChartOrientedEdge_child"
+        },
+        {
+          "line": 32,
+          "name": "omegaChartOrientedEdge_cost"
+        },
+        {
+          "line": 52,
+          "name": "omegaChartOrientedEdges_nodup"
+        }
+      ]
+    },
+    {
+      "path": "Interfaces/LocalGlobalBridge/Rootless_Global/G110OmegaT4AlgebraTransportGate.lean",
+      "sha256": "0524c1521158ec9b4c1f69efa2ad6f52bea339dfcaca26f0504d3f59bfb53ed7",
+      "declarations": [
+        {
+          "line": 20,
+          "name": "omegaT4Transport_no_complex"
+        }
+      ]
+    },
+    {
+      "path": "Interfaces/LocalGlobalBridge/Rootless_Global/G125PassiveHistoryLocalObstruction.lean",
+      "sha256": "5f5411355a48e119ba50237ad3f39a14b7d14fdc274c1afabc135f15278e282b",
+      "declarations": [
+        {
+          "line": 8,
+          "name": "omegaPassiveDiamond_not_localHistJ_factor"
+        }
+      ]
+    },
+    {
+      "path": "Interfaces/LocalGlobalBridge/Rootless_Global/G132ActiveHistoryNoFinalOrientation.lean",
+      "sha256": "22ed0791150dcde2ca0b1eb83d8e36f627008edf732d3c556402c241c14b8b99",
+      "declarations": [
+        {
+          "line": 8,
+          "name": "omegaActiveHistory_not_localHistJ_factor"
+        }
+      ]
+    },
+    {
+      "path": "Interfaces/LocalGlobalBridge/Rootless_Global/G137OmegaSchurHistoryBridge.lean",
+      "sha256": "aab705a013ad04fd4f56b57034469b837bd314e1c44a1ae79243eda1da979d60",
+      "declarations": [
+        {
+          "line": 42,
+          "name": "omegaMarkedR_histOrientation_reverse"
+        }
+      ]
+    },
+    {
+      "path": "Interfaces/LocalGlobalBridge/Rootless_Global/G141OmegaHistoricalDualSchurGate.lean",
+      "sha256": "9b893341b8d64c60ce49d05606c9b719022a64e17e51918cff4465a426137ea7",
+      "declarations": [
+        {
+          "line": 25,
+          "name": "omegaMarkedHistory_orientation_and_schurLoss"
+        }
+      ]
+    },
+    {
+      "path": "Interfaces/LocalGlobalBridge/Rootless_Global/G204HistoryDtNOrderObstruction.lean",
+      "sha256": "c9f3bd470948dded4b81a4f94ce5d910027e5c29f0f58a6e93d4c766e24fbb49",
+      "declarations": [
+        {
+          "line": 63,
+          "name": "omegaActiveHistory_not_DtN_histJ_factor"
+        },
+        {
+          "line": 81,
+          "name": "omegaActiveHistory_not_response_energy_DtN_histJ_factor"
+        }
+      ]
+    },
+    {
+      "path": "Interfaces/LocalGlobalBridge/Rootless_Global/G223ExplicitCofinalSchedule.lean",
+      "sha256": "8546514a6dede673a56029e54fd09c2cdb95d9641ac6bf676ee8528e191e32c6",
+      "declarations": [
+        {
+          "line": 98,
+          "name": "omegaNodeStage"
+        },
+        {
+          "line": 103,
+          "name": "omegaNodeStage_descend_cover"
+        },
+        {
+          "line": 124,
+          "name": "omegaNodeStage_cover"
+        }
+      ]
+    },
+    {
+      "path": "Interfaces/LocalGlobalBridge/Rootless_Global/G308CylinderRefinement.lean",
+      "sha256": "561a40e8811e2d385dc0363c5adb8933d11a8abd0df6ff8dcb6a2269f1fa2930",
+      "declarations": [
+        {
+          "line": 7,
+          "name": "OmegaProjectiveCylinderCurrent"
+        },
+        {
+          "line": 10,
+          "name": "omegaProjectiveCylinderCurrent_descendants"
+        },
+        {
+          "line": 41,
+          "name": "omegaProjectiveCylinderCurrent_refinement"
+        },
+        {
+          "line": 64,
+          "name": "omegaBalancedCylinderCharge_projective"
+        }
+      ]
+    },
+    {
+      "path": "Interfaces/LocalGlobalBridge/Rootless_Global/G355ProjectiveDtNCylinderCurrent.lean",
+      "sha256": "34605eb7ca3e609b741bdd1f415ae4f297bc7faf140804eae4741832441be7f9",
+      "declarations": [
+        {
+          "line": 15,
+          "name": "omegaSectorLimitCylinderCharge_projective"
+        }
+      ]
+    },
+    {
+      "path": "Interfaces/LocalGlobalBridge/Rootless_Global/G359ProjectiveCylinderPairing.lean",
+      "sha256": "3a0d96efc95a4630414e7b598e3ea36b51aaed8cbd1545feb5e3832af184c966",
+      "declarations": [
+        {
+          "line": 32,
+          "name": "omegaProjectiveCylinder_pairing_uniform"
+        },
+        {
+          "line": 46,
+          "name": "omegaProjectiveCylinder_pairing_refinement"
+        }
+      ]
+    },
+    {
+      "path": "Interfaces/LocalGlobalBridge/Rootless_Global/G395TerminalResponseLoop.lean",
+      "sha256": "418b4ec81ced4d699b134526409189a07224a11f077e1a897914cbf4ff32d6ad",
+      "declarations": [
+        {
+          "line": 38,
+          "name": "omegaTerminalSingleton_diagonal"
+        }
+      ]
+    },
+    {
+      "path": "Interfaces/LocalGlobalBridge/Rootless_Global/G401ResponsePredecessorObstruction.lean",
+      "sha256": "df892f1e84dbc2038e5649c6538c6d888ed0145ab8e81d7623fb53d2e3c1cc91",
+      "declarations": [
+        {
+          "line": 16,
+          "name": "omegaTerminalConfiguration_inactive_diagonal_zero"
+        }
+      ]
+    },
+    {
+      "path": "Interfaces/LocalGlobalBridge/Rootless_Global/G412ResponseTerminalRecovery.lean",
+      "sha256": "3973e326216a64c3098fcfb14fd7109e04f3a38a4354a77aab43229c337e2851",
+      "declarations": [
+        {
+          "line": 7,
+          "name": "omegaFiniteDtNMatrix_terminal_iff_diagonal_pos"
+        }
+      ]
+    },
+    {
+      "path": "Interfaces/LocalGlobalBridge/Rootless_Global/G449FiniteHaarEnergyOperator.lean",
+      "sha256": "36a85570657492d947d91d0b16cdb4d2934240e472429934c151ed33176d652d",
+      "declarations": [
+        {
+          "line": 191,
+          "name": "omegaHaarFiniteEnergyPair_diagonal"
+        }
+      ]
+    },
+    {
+      "path": "Interfaces/LocalGlobalBridge/Rootless_Global/G548HaarCompletionDiagonal.lean",
+      "sha256": "6444a49bfa8118ebbddca1064a0202c935af18a41f4749abd8e2df5583cf9b84",
+      "declarations": [
+        {
+          "line": 19,
+          "name": "omegaHaarNamedDiagonalStage"
+        },
+        {
+          "line": 22,
+          "name": "omegaHaarNamedDiagonalStage_error"
+        },
+        {
+          "line": 28,
+          "name": "omegaHaarNamedDiagonalMod"
+        },
+        {
+          "line": 32,
+          "name": "omegaHaarNamedDiagonal"
+        },
+        {
+          "line": 63,
+          "name": "omegaHaarNamedDiagonal_outerBound"
+        },
+        {
+          "line": 88,
+          "name": "omegaHaarNamedDiagonal_strong"
+        }
+      ]
+    },
+    {
+      "path": "Interfaces/LocalGlobalBridge/Rootless_Global/G559HaarCommutatorSkew.lean",
+      "sha256": "addb9ae9ccf29c2eda62270bad58fb59886b34c1e1b505a8410830c39ce77a66",
+      "declarations": [
+        {
+          "line": 62,
+          "name": "omegaHaarCompletion_commutator_diagonal_zero"
+        }
+      ]
+    },
+    {
+      "path": "Interfaces/LocalGlobalBridge/Rootless_Global/G571HaarComplexSpectralFiber.lean",
+      "sha256": "f4da2ce3249d833fbb8292979e7c72c11eb08cd47c59c586254f5c1a797f30fe",
+      "declarations": [
+        {
+          "line": 9,
+          "name": "omegaHaarSpectralComplex"
+        },
+        {
+          "line": 13,
+          "name": "omegaHaarSpectralComplex_skew"
+        },
+        {
+          "line": 20,
+          "name": "omegaHaarSpectralComplex_square"
+        },
+        {
+          "line": 32,
+          "name": "omegaHaarSpectralComplex_pair_isometry"
+        },
+        {
+          "line": 40,
+          "name": "omegaHaarSpectralComplex_mode_energy"
+        },
+        {
+          "line": 47,
+          "name": "omegaHaarSpectralComplex_mode_transverse"
+        },
+        {
+          "line": 57,
+          "name": "omegaHaarSpectralComplex_diagonal_zero"
+        },
+        {
+          "line": 63,
+          "name": "omegaHaarSpectralComplex_reflection_mode"
+        }
+      ]
+    },
+    {
+      "path": "Interfaces/LocalGlobalBridge/Rootless_Global/G572HaarSpectralCliffordPlane.lean",
+      "sha256": "177397d7f14980a62dfa23104065fd800c77b5a95620f63ce3161d083a3869dd",
+      "declarations": [
+        {
+          "line": 14,
+          "name": "omegaHaarSpectralPlane_complex"
+        },
+        {
+          "line": 77,
+          "name": "omegaHaarSpectralPlane_complex_square"
+        }
+      ]
+    },
+    {
+      "path": "Interfaces/LocalGlobalBridge/Rootless_Global/G584TwistedSkewLieClosure.lean",
+      "sha256": "abb7ee521d2bfe68a2b5a7b0572dd1b2f552d251bcea44d93a7854d59f7db427",
+      "declarations": [
+        {
+          "line": 9,
+          "name": "r162TwistedPair_diagonal_decompose"
+        }
+      ]
+    },
+    {
+      "path": "Interfaces/LocalGlobalBridge/Rootless_Global/G590HaarConcreteNormalizerBridge.lean",
+      "sha256": "088115b68779134d81400bee11a84165cd5a816a8dc904614d41be469703a28a",
+      "declarations": [
+        {
+          "line": 39,
+          "name": "r163BinaryComplex_square"
+        }
+      ]
+    },
+    {
+      "path": "Interfaces/LocalGlobalBridge/Rootless_Global/G591HaarFiniteGradientRealization.lean",
+      "sha256": "50bee17a0954d29fba240bb0311a0de0e2dd058219e8136a096d1c2fcaba3c97",
+      "declarations": [
+        {
+          "line": 107,
+          "name": "r163CutCompletion_signedDrop"
+        }
+      ]
+    },
+    {
+      "path": "Interfaces/LocalGlobalBridge/Rootless_Global/G598HaarHalfAnglePlane.lean",
+      "sha256": "a36e8ac9a4985717eb1b4c5719c80c006f8255025c8d9bc4846c6ef90dfee26d",
+      "declarations": [
+        {
+          "line": 42,
+          "name": "r165ProjectorComplex"
+        },
+        {
+          "line": 45,
+          "name": "r165ProjectorComplex_skew"
+        },
+        {
+          "line": 54,
+          "name": "r165HalfMode_complex"
+        },
+        {
+          "line": 66,
+          "name": "r165HalfMode_P_complex"
+        },
+        {
+          "line": 74,
+          "name": "r165HalfMode_Q_complex"
+        },
+        {
+          "line": 97,
+          "name": "r165HalfMode_complex_square"
+        },
+        {
+          "line": 114,
+          "name": "r165HalfMode_complex_pair"
+        },
+        {
+          "line": 136,
+          "name": "r165HalfPlane_complex"
+        }
+      ]
+    },
+    {
+      "path": "Interfaces/LocalGlobalBridge/Rootless_Global/G599MarkedShellCliffordPlane.lean",
+      "sha256": "d7f8a9c90cf31a8db9dd0794aa565a6d26ccfa67ddb4de7bab9a5db0eb631242",
+      "declarations": [
+        {
+          "line": 12,
+          "name": "r165ShellComplex"
+        },
+        {
+          "line": 30,
+          "name": "r165ShellPlane_complex"
+        },
+        {
+          "line": 47,
+          "name": "r165ShellPlane_complex_square"
+        },
+        {
+          "line": 103,
+          "name": "r165ShellPlane_complex_four"
+        }
+      ]
+    },
+    {
+      "path": "Interfaces/LocalGlobalBridge/Rootless_Global/G602HaarActualPrefixKernel.lean",
+      "sha256": "a9b6f6217a09c64c4d9cc49c05b049a0c351ee0f322100424fe89ccc1a02811a",
+      "declarations": [
+        {
+          "line": 27,
+          "name": "r165DensityMatrix_diagonal"
+        },
+        {
+          "line": 42,
+          "name": "r165DensityMatrix_offDiagonal"
+        }
+      ]
+    },
+    {
+      "path": "Interfaces/LocalGlobalBridge/Rootless_Global/G603MarkedShellSpinAction.lean",
+      "sha256": "d1af465646673f71095df941dd824b7bcfd743cc35abd5a1f202e38cde1b62b7",
+      "declarations": [
+        {
+          "line": 51,
+          "name": "r166ShellSpin_conjugate_S"
+        },
+        {
+          "line": 58,
+          "name": "r166ShellSpin_conjugate_F"
+        },
+        {
+          "line": 75,
+          "name": "r166ShellVector_conjugate"
+        },
+        {
+          "line": 135,
+          "name": "r166ShellVector_double_conjugation"
+        },
+        {
+          "line": 142,
+          "name": "r166ShellVector_conjugation_not_identity"
+        }
+      ]
+    },
+    {
+      "path": "Interfaces/LocalGlobalBridge/Rootless_Global/G604MarkedShellRationalRotor.lean",
+      "sha256": "9ffede62300fe132d9441ddd893d16ddc10b960e86791d2df7b43234b98673bb",
+      "declarations": [
+        {
+          "line": 69,
+          "name": "r166ShellQuarter_conjugate_S"
+        },
+        {
+          "line": 80,
+          "name": "r166ShellQuarter_conjugate_F"
+        }
+      ]
+    },
+    {
+      "path": "Interfaces/LocalGlobalBridge/Rootless_Global/G605HaarResponseIndicatorMatrix.lean",
+      "sha256": "55501348725a7c1cd03235dd9a270b35a69257395200aa1574fc9204da5fce49",
+      "declarations": [
+        {
+          "line": 107,
+          "name": "r166IndicatorMatrix_diagonal"
+        },
+        {
+          "line": 111,
+          "name": "r166IndicatorMatrix_offDiagonal"
+        },
+        {
+          "line": 126,
+          "name": "r166CylinderOperatorEntry_offDiagonal"
+        }
+      ]
+    },
+    {
+      "path": "Interfaces/LocalGlobalBridge/Rootless_Global/G609HaarHalfPlaneCrossGram.lean",
+      "sha256": "fa8074205c123bdc04edeeb6e8979ec52b8647e0828fd45850e73d972061fcc7",
+      "declarations": [
+        {
+          "line": 20,
+          "name": "r167MarkedHalfMode_complex"
+        }
+      ]
+    },
+    {
+      "path": "Interfaces/LocalGlobalBridge/Rootless_Global/G611HaarDiagonalShellFrames.lean",
+      "sha256": "de634eaf2c2b486cf7e227c04bc93bfe7e3da18f18095da1d3e4a7306e0d7aba",
+      "declarations": [
+        {
+          "line": 39,
+          "name": "r168Diagonal_cross"
+        },
+        {
+          "line": 63,
+          "name": "r168Marked_diagonal_cross"
+        },
+        {
+          "line": 85,
+          "name": "r168Marked_diagonal_source"
+        },
+        {
+          "line": 100,
+          "name": "r168Marked_diagonal_target"
+        }
+      ]
+    },
+    {
+      "path": "Interfaces/LocalGlobalBridge/Rootless_Global/G612HaarConformalCriterion.lean",
+      "sha256": "042959036fe409752807cfb72dbb7c60200a5156d4a6a391ed1968fcd8e81122",
+      "declarations": [
+        {
+          "line": 38,
+          "name": "r168DiagonalProjection"
+        },
+        {
+          "line": 44,
+          "name": "r168DiagonalProjection_first"
+        },
+        {
+          "line": 50,
+          "name": "r168DiagonalProjection_second"
+        },
+        {
+          "line": 56,
+          "name": "r168DiagonalProjection_pair_first"
+        },
+        {
+          "line": 63,
+          "name": "r168DiagonalProjection_pair_second"
+        },
+        {
+          "line": 70,
+          "name": "r168DiagonalGain_clearing"
+        },
+        {
+          "line": 87,
+          "name": "r168DiagonalGain_iff"
+        }
+      ]
+    },
+    {
+      "path": "Interfaces/LocalGlobalBridge/Rootless_Global/G613HaarRationalTransportLaws.lean",
+      "sha256": "92bcd7dafc609c5630dfa79db268d70d396896008aee92aae6b79fbf1a9fc0e2",
+      "declarations": [
+        {
+          "line": 10,
+          "name": "r168MarkedHalfPlane_complex"
+        }
+      ]
+    },
+    {
+      "path": "Interfaces/LocalGlobalBridge/Rootless_Global/G633HaarGeneralMarkingHolonomy.lean",
+      "sha256": "2e485c04b0a45860a6f526fdbe3681fe13f6bf5442b3fdee9699c017556813bf",
+      "declarations": [
+        {
+          "line": 19,
+          "name": "r172LeftOriented"
+        },
+        {
+          "line": 26,
+          "name": "r172RightOriented"
+        },
+        {
+          "line": 33,
+          "name": "r172LeftOriented_fixed"
+        },
+        {
+          "line": 38,
+          "name": "r172RightOriented_fixed"
+        },
+        {
+          "line": 43,
+          "name": "r172MarkedLeftOriented_exists"
+        },
+        {
+          "line": 67,
+          "name": "r172MarkedRightOriented_exists"
+        },
+        {
+          "line": 88,
+          "name": "r172MarkedRectangle_oriented_nonflat"
+        }
+      ]
+    },
+    {
+      "path": "Interfaces/LocalGlobalBridge/Rootless_Global/G638HaarMarkingOrientation.lean",
+      "sha256": "62b904d34352b2c0ca74109488df3b5ee592639f1c193fe5e10867f60970b552",
+      "declarations": [
+        {
+          "line": 67,
+          "name": "r173OrientedArea"
+        },
+        {
+          "line": 114,
+          "name": "r173PathOrientation"
+        },
+        {
+          "line": 119,
+          "name": "r173LeftPath_orientation"
+        },
+        {
+          "line": 140,
+          "name": "r173RightPath_orientation"
+        },
+        {
+          "line": 161,
+          "name": "r173PathOrientation_reverse"
+        },
+        {
+          "line": 170,
+          "name": "r173PathOrientation_comp"
+        },
+        {
+          "line": 177,
+          "name": "r173MarkingPath_orientation"
+        },
+        {
+          "line": 186,
+          "name": "r173Holonomy_orientation"
+        }
+      ]
+    },
+    {
+      "path": "Interfaces/LocalGlobalBridge/Rootless_Global/G642HaarRotationNormalForm.lean",
+      "sha256": "119077c828b59b2c32cac04222f491ae071649525164da520b5ae2999637ad27",
+      "declarations": [
+        {
+          "line": 51,
+          "name": "r174OrientedPlaneIso_rotation"
+        }
+      ]
+    },
+    {
+      "path": "Interfaces/LocalGlobalBridge/Rootless_Global/G643HaarRotationFrameCovariance.lean",
+      "sha256": "92ae08b7ffa43eb37de805b2154bd31a9e81e653fa9b15ede4645b6e77211ba6",
+      "declarations": [
+        {
+          "line": 17,
+          "name": "r174FrameTransfer_rotation_conjugate"
+        }
+      ]
+    },
+    {
+      "path": "Interfaces/LocalGlobalBridge/Rootless_Global/G646HaarBivectorLieGeneration.lean",
+      "sha256": "b1776930ff6cf492fe77dc9d37ce2769acceedc18c90b9c635d503e70d6beb57",
+      "declarations": [
+        {
+          "line": 33,
+          "name": "r175DiagonalExtract_cert"
+        },
+        {
+          "line": 35,
+          "name": "r175DiagonalExtract"
+        },
+        {
+          "line": 69,
+          "name": "r175ComplexCommutator_cert"
+        },
+        {
+          "line": 71,
+          "name": "r175ComplexCommutator"
+        }
+      ]
+    },
+    {
+      "path": "Interfaces/LocalGlobalBridge/Rootless_Global/G659HaarTwistedLieBridge.lean",
+      "sha256": "300c08ac80c612fdbc8e99e8ccfb7157abed2e1f045603ae91b0a9b9e4848790",
+      "declarations": [
+        {
+          "line": 65,
+          "name": "r177SignedAction"
+        },
+        {
+          "line": 69,
+          "name": "r177SignedAction_bracket"
+        },
+        {
+          "line": 76,
+          "name": "r177SignedAction_faithful"
+        },
+        {
+          "line": 120,
+          "name": "r177SignedAction_twist"
+        }
+      ]
+    },
+    {
+      "path": "Interfaces/LocalGlobalBridge/Rootless_Global/G662HaarSplitLieGeneration.lean",
+      "sha256": "cd73ad10e173070561604e74c480a19d0a842f10f0d9f78b2821498b5b399f9e",
+      "declarations": [
+        {
+          "line": 85,
+          "name": "r177Split_diagonal_off"
+        }
+      ]
+    },
+    {
+      "path": "Interfaces/LocalGlobalBridge/Rootless_Global/G663HaarSignedFrameReflection.lean",
+      "sha256": "5e6028a7c17d269ed8a1d23ed9172c3001a07f2f60d648dcdcfe9f0fe7b4ca7d",
+      "declarations": [
+        {
+          "line": 23,
+          "name": "r177Frame_diagonal"
+        },
+        {
+          "line": 47,
+          "name": "r177Lorentz_frame_diagonal"
+        },
+        {
+          "line": 62,
+          "name": "r177Split_frame_diagonal"
+        }
+      ]
+    },
+    {
+      "path": "Interfaces/LocalGlobalBridge/Rootless_Global/G673HaarIntrinsicComplexForm.lean",
+      "sha256": "90631a761afb3958855735863aed250e86dea1d2bb82c2de4a8816d524276ad0",
+      "declarations": [
+        {
+          "line": 10,
+          "name": "r179ComplexForm"
+        },
+        {
+          "line": 13,
+          "name": "r179ComplexScale"
+        },
+        {
+          "line": 37,
+          "name": "r179Marked_complex_form"
+        },
+        {
+          "line": 49,
+          "name": "r179Complex_i_mul"
+        },
+        {
+          "line": 53,
+          "name": "r179ComplexScale_i"
+        },
+        {
+          "line": 59,
+          "name": "r179Marked_complex_linear_right"
+        },
+        {
+          "line": 72,
+          "name": "r179Marked_complex_symmetric"
+        }
+      ]
+    },
+    {
+      "path": "Interfaces/LocalGlobalBridge/Rootless_Global/G674HaarComplexPhaseDeformation.lean",
+      "sha256": "64eb66fda869a3f2fc711c48415a4aeed9f35bd164cd8f1e949bae7e25925074",
+      "declarations": [
+        {
+          "line": 20,
+          "name": "r179ExternalComplexPair"
+        }
+      ]
+    },
+    {
+      "path": "Interfaces/LocalGlobalBridge/Rootless_Global/G679HaarCommonPencilSymmetry.lean",
+      "sha256": "8a549358365c4d5bc3f0472e98f93b0da9db2191a3e0e17924b5fc6584a516e7",
+      "declarations": [
+        {
+          "line": 9,
+          "name": "r180Skew_diagonal_zero"
+        }
+      ]
+    },
+    {
+      "path": "Interfaces/LocalGlobalBridge/Rootless_Global/G681HaarExternalPhaseInverse.lean",
+      "sha256": "d5e961065a42b6fc58225cafc8931154b769e1126ee66708b598f9185763a49d",
+      "declarations": [
+        {
+          "line": 10,
+          "name": "R180ComplexVector"
+        },
+        {
+          "line": 123,
+          "name": "r180ComplexPhasePullback"
+        },
+        {
+          "line": 127,
+          "name": "r180ComplexPhase_nondegenerate"
+        }
+      ]
+    },
+    {
+      "path": "Interfaces/LocalGlobalBridge/Rootless_Global/G684HaarPBFiniteOperator.lean",
+      "sha256": "c0d5c8cc9f96c63b55eb1ba4d83e2d878cdfc692a486ea2b54b6d18caac333ff",
+      "declarations": [
+        {
+          "line": 74,
+          "name": "r181PBScaled_density_offDiagonal"
+        }
+      ]
+    },
+    {
+      "path": "Interfaces/LocalGlobalBridge/Rootless_Global/G697HaarResponseCovariantAlgebra.lean",
+      "sha256": "85e8103387122bf48f503346eddd6a768a53efa1b6256730814104b980992cda",
+      "declarations": [
+        {
+          "line": 82,
+          "name": "r182Commutant_no_finiteRange_complex"
+        }
+      ]
+    },
+    {
+      "path": "Interfaces/LocalGlobalBridge/Rootless_Global/G699HaarFiniteResponseCommutant.lean",
+      "sha256": "bc787feb5a8360cd760b9904ac9e1183116d615332eb478f7f0f34e782fba489",
+      "declarations": [
+        {
+          "line": 270,
+          "name": "r183BinaryDiagonal_scalar"
+        },
+        {
+          "line": 275,
+          "name": "r183TernaryOffdiagonal_scalar"
+        },
+        {
+          "line": 317,
+          "name": "r182DiagonalOffdiagonal_commutant"
+        },
+        {
+          "line": 342,
+          "name": "r182DiagonalOffdiagonal_real_commutant"
+        }
+      ]
+    },
+    {
+      "path": "Interfaces/LocalGlobalBridge/Rootless_Global/G702HaarResponseRankOne.lean",
+      "sha256": "d7fd332d407dbba6f1217bd0eb55ec4c8de10aae9facd35a64a051bc53560da4",
+      "declarations": [
+        {
+          "line": 38,
+          "name": "r184Commutant_no_complex_of_line"
+        }
+      ]
+    },
+    {
+      "path": "Interfaces/LocalGlobalBridge/Rootless_Global/G708HaarAlgebraComplexClassification.lean",
+      "sha256": "2709de02efb58597a24f5feab6c243ddcb5d47a1a6fb20c13458b82ff3f8b101",
+      "declarations": [
+        {
+          "line": 52,
+          "name": "r185Expr_no_global_complex"
+        },
+        {
+          "line": 79,
+          "name": "r185Algebra_no_global_complex"
+        },
+        {
+          "line": 84,
+          "name": "r185SectorComplexExpr"
+        },
+        {
+          "line": 87,
+          "name": "r185SectorComplexExpr_eval"
+        },
+        {
+          "line": 98,
+          "name": "r185SectorComplexExpr_local"
+        },
+        {
+          "line": 101,
+          "name": "r185SectorComplex_not_commutant"
+        }
+      ]
+    },
+    {
+      "path": "Interfaces/LocalGlobalBridge/Rootless_Global/G719HaarDiracCore.lean",
+      "sha256": "48ca8d1af591a98f870b1d9d82454955fb9f32d56f0513de00b60ab52dabaedf",
+      "declarations": [
+        {
+          "line": 66,
+          "name": "r186DiracDiagonal"
+        },
+        {
+          "line": 69,
+          "name": "r186Dirac_diagonal_commutes"
+        }
+      ]
+    },
+    {
+      "path": "Interfaces/LocalGlobalBridge/Rootless_Global/G723HaarJumpGradientGeometry.lean",
+      "sha256": "ca6733c01b82296380acb700004f615458c1aee2c3c926690c3881a97a32301a",
+      "declarations": [
+        {
+          "line": 33,
+          "name": "r186JumpGrad_diagonal"
+        }
+      ]
+    },
+    {
+      "path": "Interfaces/LocalGlobalBridge/Rootless_Global/G726HaarComplexSupport.lean",
+      "sha256": "c3ef9ddd059b1fc08cb2b2d5f086c036a0aa7fbcb8eeffd0eed46b1a5512739f",
+      "declarations": [
+        {
+          "line": 18,
+          "name": "r187Complex_common_kernel"
+        },
+        {
+          "line": 26,
+          "name": "r187Complex_omitted_edge"
+        },
+        {
+          "line": 32,
+          "name": "r187Complex_omitted_coordinate"
+        },
+        {
+          "line": 39,
+          "name": "r187Complex_disjoint_region"
+        },
+        {
+          "line": 46,
+          "name": "r187Complex_disjoint_pair"
+        },
+        {
+          "line": 62,
+          "name": "r187ComplexSpec"
+        },
+        {
+          "line": 64,
+          "name": "r187ComplexFamilyBound"
+        },
+        {
+          "line": 68,
+          "name": "r187ComplexFamilyBound_member"
+        },
+        {
+          "line": 79,
+          "name": "r187FiniteComplexFamily_common_unit_kernel"
+        }
+      ]
+    },
+    {
+      "path": "Interfaces/LocalGlobalBridge/Rootless_Global/G730HaarWordRotationObstruction.lean",
+      "sha256": "473c4e17e3800bff69774bf89c55c8d8fd6ab237c7a91870a3c2ab7d78ef6997",
+      "declarations": [
+        {
+          "line": 58,
+          "name": "r188TipComplex_no_intertwiner"
+        }
+      ]
+    },
+    {
+      "path": "Interfaces/LocalGlobalBridge/Rootless_Global/G731HaarRotationIntertwining.lean",
+      "sha256": "c9bc4ae5efdbe4dda3f5939d5d83fb7a54b4291ccad356a48e90a11a229c727f",
+      "declarations": [
+        {
+          "line": 17,
+          "name": "r188Complex_rebase"
+        },
+        {
+          "line": 24,
+          "name": "r188Complex_intertwine"
+        },
+        {
+          "line": 35,
+          "name": "r188ComplexSquare_rebase"
+        }
+      ]
+    },
+    {
+      "path": "Interfaces/LocalGlobalBridge/Rootless_Global/G733GreenPrimitiveDifference.lean",
+      "sha256": "9c435ce151d3f3c058ed315d8a7b435124701a87767324501c811323a4c56f29",
+      "declarations": [
+        {
+          "line": 239,
+          "name": "r189GreenHullPotential_signed_count"
+        }
+      ]
+    },
+    {
+      "path": "Interfaces/LocalGlobalBridge/Rootless_Global/G734GreenOverlapAndDtNInverse.lean",
+      "sha256": "5b36a99a5cebd79499b248990cd48b94ba4757d91ef0eaa4c5403f2d787f1fcd",
+      "declarations": [
+        {
+          "line": 124,
+          "name": "r190CommonAnchorEdges_diagonal"
+        }
+      ]
+    },
+    {
+      "path": "LocalStars/Algebra/LocalStar/QuaternionLie.lean",
+      "sha256": "8a3bc96f83afc004c421898f617d6128b23d9c71da024fa766fc7ea1b9d3393f",
+      "declarations": [
+        {
+          "line": 706,
+          "name": "c_orient1"
+        },
+        {
+          "line": 709,
+          "name": "c_orient2"
+        },
+        {
+          "line": 711,
+          "name": "c_orient3"
+        },
+        {
+          "line": 727,
+          "name": "orient_iso"
+        },
+        {
+          "line": 732,
+          "name": "crossO_orientations_differ"
+        },
+        {
+          "line": 789,
+          "name": "histJ_ttT_mem_adQ"
+        }
+      ]
+    },
+    {
+      "path": "LocalStars/Algebra/LocalStar/ResponseFullLieTransport.lean",
+      "sha256": "9ebf2416cf57e2636a437e55470f358f5b61252c8bac9488a035419563a47a15",
+      "declarations": [
+        {
+          "line": 449,
+          "name": "histJ_starComm"
+        }
+      ]
+    },
+    {
+      "path": "LocalStars/Algebra/LocalStar/ResponseLorentzB13GramIndependence.lean",
+      "sha256": "8daf2c721d5d9fa7a9dfb5b1be1b92f81fa3150359c145d85660630ffb060c28",
+      "declarations": [
+        {
+          "line": 14,
+          "name": "b13y_diagonal_ne_zero"
+        }
+      ]
+    },
+    {
+      "path": "LocalStars/Algebra/LocalStar/ResponseLorentzB13GramMatrix.lean",
+      "sha256": "f5a40cfafa690be8cb38d3a691baf8263d02319ad056589dcd9bd32c2cc9254c",
+      "declarations": [
+        {
+          "line": 17,
+          "name": "b13xDiagonal"
+        },
+        {
+          "line": 32,
+          "name": "b13x_diagonal_q1"
+        },
+        {
+          "line": 35,
+          "name": "b13x_diagonal_q2"
+        },
+        {
+          "line": 38,
+          "name": "b13x_diagonal_q3"
+        },
+        {
+          "line": 41,
+          "name": "b13x_diagonal_q4"
+        }
+      ]
+    },
+    {
+      "path": "LocalStars/Algebra/LocalStar/ResponseLorentzB13Parity.lean",
+      "sha256": "eb922fad25dd0962c81edd3d70b5173184786c6b08d9649d4427a1b35d7a14c5",
+      "declarations": [
+        {
+          "line": 29,
+          "name": "b13p_conjugate_cert"
+        },
+        {
+          "line": 35,
+          "name": "b13p_J_conjugate_K"
+        }
+      ]
+    },
+    {
+      "path": "LocalStars/Algebra/LocalStar/ResponseLorentzDiagonalCore.lean",
+      "sha256": "823f0462890e15df4490249263d7f899762ab6dcf19707acf7ff78e0d76b2ea7",
+      "declarations": [
+        {
+          "line": 13,
+          "name": "b12dNineDiagonalEq"
+        },
+        {
+          "line": 34,
+          "name": "b12dNineDiagonalEq_of_invariant"
+        },
+        {
+          "line": 55,
+          "name": "b12d_cert_diagonal"
+        },
+        {
+          "line": 61,
+          "name": "b12d_cert_offdiagonal"
+        }
+      ]
+    },
+    {
+      "path": "LocalStars/Algebra/LocalStar/ResponseLorentzNormalization.lean",
+      "sha256": "d743d175fb960bc94e0a6c2037fc5bfb644f9bab5a57df98be612fb028bee825",
+      "declarations": [
+        {
+          "line": 108,
+          "name": "b12g_diagonal_relation"
+        }
+      ]
+    },
+    {
+      "path": "LocalStars/Algebra/LocalStar/ZornInformation.lean",
+      "sha256": "643a090953079770836afc48bafbecc631c299d70732796b7ff7767e3e530c69",
+      "declarations": [
+        {
+          "line": 49,
+          "name": "orientation_fibers"
+        },
+        {
+          "line": 89,
+          "name": "orientation_collision"
+        }
+      ]
+    },
+    {
+      "path": "LocalStars/Algebra/LocalStar/ZornPrerequisites.lean",
+      "sha256": "de9e1a8bb650e5b08bc90df2a67ad9f7d49c22e7867aed8ae60e0fce3e36046d",
+      "declarations": [
+        {
+          "line": 55,
+          "name": "product_orientation_fibers"
+        },
+        {
+          "line": 57,
+          "name": "orientation_from_product"
+        },
+        {
+          "line": 61,
+          "name": "product_from_orientation"
+        },
+        {
+          "line": 67,
+          "name": "product_factors_orientation"
+        },
+        {
+          "line": 71,
+          "name": "endpoint_orientation_last_insufficient"
+        },
+        {
+          "line": 81,
+          "name": "endpoint_orientation_collision"
+        }
+      ]
+    },
+    {
+      "path": "LocalStars/Algebra/LocalStar/ZornSkewAction.lean",
+      "sha256": "af8c4711bfb9752ae2abbe41864e7d7680321dde3a8c3794b12097f1a387db0a",
+      "declarations": [
+        {
+          "line": 251,
+          "name": "histJ_skew"
+        }
+      ]
+    },
+    {
+      "path": "LocalStars/Completions/LocalStar/LimitDuality.lean",
+      "sha256": "7a70ac7b05e7196b1acbae022a05a8bb8a86d969c61638212144bf3214b61c5c",
+      "declarations": [
+        {
+          "line": 110,
+          "name": "klim_dual_inverse_projective"
+        }
+      ]
+    },
+    {
+      "path": "LocalStars/Core/LocalStar/ComplexObstruction.lean",
+      "sha256": "940a90e758eddcc0382347acf8757ae42ed8c07847ba31566590e902fc64c92b",
+      "declarations": [
+        {
+          "line": 268,
+          "name": "no_complex_T4"
+        },
+        {
+          "line": 289,
+          "name": "no_complex_T4_matrix"
+        },
+        {
+          "line": 335,
+          "name": "complex_T3"
+        }
+      ]
+    },
+    {
+      "path": "LocalStars/Core/LocalStar/ComplexStructure.lean",
+      "sha256": "e398fbe8e7616bf34355a04ea1e403b3f706126b317b27c48f911a1cb5e40e37",
+      "declarations": [
+        {
+          "line": 230,
+          "name": "mandatory_complex_plane"
+        },
+        {
+          "line": 242,
+          "name": "mandatory_complex_b2"
+        },
+        {
+          "line": 269,
+          "name": "no_complex_rowZero"
+        },
+        {
+          "line": 283,
+          "name": "no_complex_PP"
+        },
+        {
+          "line": 294,
+          "name": "no_complex_T2"
+        },
+        {
+          "line": 332,
+          "name": "no_canonical_complex"
+        }
+      ]
+    },
+    {
+      "path": "LocalStars/Core/LocalStar/TransverseQuaternion.lean",
+      "sha256": "4796860a8cefe6e98cbb62bbbefd161f858e3fa31876b6046f7fbdac970ce832",
+      "declarations": [
+        {
+          "line": 787,
+          "name": "qmul_orientations_differ"
+        },
+        {
+          "line": 840,
+          "name": "qs_orientation"
+        },
+        {
+          "line": 999,
+          "name": "cross_u1_not_complex"
+        }
+      ]
+    },
+    {
+      "path": "LocalStars/Green/LocalStar/GreenExamples.lean",
+      "sha256": "2fe8178be761aef5abdd3bc893c66a43e1aa22e7cd05769756b8aab7980180df",
+      "declarations": [
+        {
+          "line": 98,
+          "name": "two_projective_regression"
+        }
+      ]
+    },
+    {
+      "path": "LocalStars/Green/LocalStar/GreenProjective.lean",
+      "sha256": "397a43a90dc0bdfd4a0b8fe2da84fdc2607042746f824e9febe30d9e8fc69aca",
+      "declarations": [
+        {
+          "line": 131,
+          "name": "Ginv_projective"
+        }
+      ]
+    },
+    {
+      "path": "LocalStars/History/LocalStar/HistoryDuality.lean",
+      "sha256": "4c1cdfac9832d595407d4a8b4e3da0b0aa6ca5792d2d44923453b22ee669d22d",
+      "declarations": [
+        {
+          "line": 40,
+          "name": "histJ"
+        },
+        {
+          "line": 43,
+          "name": "histJ_eq_last"
+        },
+        {
+          "line": 47,
+          "name": "histJ_sq_ij"
+        },
+        {
+          "line": 53,
+          "name": "histJ_sq_ji"
+        },
+        {
+          "line": 59,
+          "name": "histJ_opposite"
+        },
+        {
+          "line": 69,
+          "name": "histJ_orient"
+        },
+        {
+          "line": 79,
+          "name": "histJ_orient_rev"
+        },
+        {
+          "line": 83,
+          "name": "histJ_ne"
+        },
+        {
+          "line": 89,
+          "name": "histJ_conj"
+        }
+      ]
+    },
+    {
+      "path": "LocalStars/History/LocalStar/HistoryInterface.lean",
+      "sha256": "4fca37c36a0076d3acd5d636f76a827cec8aa8c1cdcf08bac44f91aa01500c84",
+      "declarations": [
+        {
+          "line": 437,
+          "name": "no_complex_of_const_kernel"
+        },
+        {
+          "line": 446,
+          "name": "composed_no_complex"
+        },
+        {
+          "line": 456,
+          "name": "transported_histJ_sq"
+        },
+        {
+          "line": 469,
+          "name": "no_complex_zero_col"
+        },
+        {
+          "line": 489,
+          "name": "histJ_interface_no_descent"
+        }
+      ]
+    },
+    {
+      "path": "LocalStars/History/LocalStar/HistoryObservables.lean",
+      "sha256": "15bb265b6bbf5540ca34fc0704d78dd194ce753421aacf4fc0b017decc934a3f",
+      "declarations": [
+        {
+          "line": 87,
+          "name": "orientation_adds_nothing"
+        },
+        {
+          "line": 92,
+          "name": "omega_strictly_refines_orientation"
+        }
+      ]
+    },
+    {
+      "path": "LocalStars/History/LocalStar/ResponseGenesisHistoryTransport.lean",
+      "sha256": "1a3c6e0b69044c37c7d4dde44114e62437d58e069ef6eb4dd71a4105f58f5ec3",
+      "declarations": [
+        {
+          "line": 20,
+          "name": "b21_history_first_complex_sq"
+        }
+      ]
+    },
+    {
+      "path": "LocalStars/History/LocalStar/ResponseGenesisLongitudinalSixCoordinates.lean",
+      "sha256": "f054f5c2297dfcb66301d702f14403dce0d64a9ec3ffc82849dda7caaf569581",
+      "declarations": [
+        {
+          "line": 11,
+          "name": "b23aj3_skew_diagonal_zero"
+        }
+      ]
+    },
+    {
+      "path": "LocalStars/Information/LocalStar/HistProjection.lean",
+      "sha256": "88b74fc13a604c6b908e052ed04e7e20ea61e83656c4b9196b967c09d6a998ef",
+      "declarations": [
+        {
+          "line": 352,
+          "name": "histJ_comp_lieGen"
+        }
+      ]
+    },
+    {
+      "path": "LocalStars/Information/LocalStar/HistTransverse.lean",
+      "sha256": "1b0c0a5941646307d16a2ca34349bf712402003fbf305e5d4018847ecd9458ef",
+      "declarations": [
+        {
+          "line": 55,
+          "name": "histJ_cwedge"
+        },
+        {
+          "line": 270,
+          "name": "histJ_self"
+        }
+      ]
+    },
+    {
+      "path": "LocalStars/Response/LocalStar/IdempotentTree.lean",
+      "sha256": "cdd4b558c9873aa23138b3970fb6e3426c40f5d0323d4294bb96aa0636b8b347",
+      "declarations": [
+        {
+          "line": 265,
+          "name": "orientation_arity_zero"
+        },
+        {
+          "line": 270,
+          "name": "orientation_unary_words"
+        },
+        {
+          "line": 783,
+          "name": "orientation_test"
+        },
+        {
+          "line": 791,
+          "name": "orientation_unary"
+        }
+      ]
+    },
+    {
+      "path": "PHASE_II/RESEARCH_R221_BRIDGES/R221_Bruecken_Lean_Kandidaten.lean",
+      "sha256": "2c3023e1f384d41ea0d92219cf2b9ded2f258d8f3d4946e67b4d6994e3fed951",
+      "declarations": [
+        {
+          "line": 11,
+          "name": "r221_signed_negPair_involutive"
+        },
+        {
+          "line": 20,
+          "name": "r221_signed_split_minus_graph"
+        },
+        {
+          "line": 36,
+          "name": "r221_signed_split_conjugates_complex"
+        },
+        {
+          "line": 45,
+          "name": "r221_signed_complex_plus_to_minus"
+        },
+        {
+          "line": 53,
+          "name": "r221_P55_complex_square"
+        }
+      ]
+    },
+    {
+      "path": "PHASE_II/RESEARCH_R222_HISTORY_LORENTZ/R222_HistoricalLorentzBridge.lean",
+      "sha256": "2b5c16e19fd7566a89aa3b218519d068535a29cf076cceeeffb72356d0ca4255",
+      "declarations": [
+        {
+          "line": 10,
+          "name": "r222ShellHistoricalComplex"
+        },
+        {
+          "line": 57,
+          "name": "r222_shell_historical_complex_lift"
+        },
+        {
+          "line": 61,
+          "name": "r222_shell_historical_complex_square"
+        },
+        {
+          "line": 104,
+          "name": "r222HistoricalComplexCoord"
+        },
+        {
+          "line": 117,
+          "name": "r222HistoricalSignedIso"
+        },
+        {
+          "line": 127,
+          "name": "r222_signed_complex_coordinate"
+        },
+        {
+          "line": 130,
+          "name": "r222_signed_split_coordinate"
+        },
+        {
+          "line": 133,
+          "name": "r222_historical_complex_coord_square"
+        },
+        {
+          "line": 140,
+          "name": "r222_historical_complex_split_anticommute"
+        }
+      ]
+    },
+    {
+      "path": "PHASE_II/RESEARCH_R223_UNITARY_CONTEXT/R223_HermitianHistory.lean",
+      "sha256": "36888ea40cc0442f9f36a24f4540edd2f3cf904b8f66a538f9e56b4914676123",
+      "declarations": [
+        {
+          "line": 11,
+          "name": "r223HistoryDiagonal"
+        },
+        {
+          "line": 28,
+          "name": "r223_history_complex_linear"
+        },
+        {
+          "line": 41,
+          "name": "r223HistoryStarDiagonal"
+        }
+      ]
+    },
+    {
+      "path": "PHASE_II/RESEARCH_R223_UNITARY_CONTEXT/R223_HistoryOrientation.lean",
+      "sha256": "0af204b05bdf83e1a4199e20f5602a2e77fb7a290d3a0f3f566e04710586c8a3",
+      "declarations": [
+        {
+          "line": 11,
+          "name": "r223_histJ_not_swap_invariant"
+        }
+      ]
+    },
+    {
+      "path": "PHASE_II/RESEARCH_R230_P55_COMMUTATOR/R230_CommutatorSupport.lean",
+      "sha256": "5a468f0a81a7c4f1abd2525359234f2fab0179aebb46832e07de07e98feb8565",
+      "declarations": [
+        {
+          "line": 107,
+          "name": "r230_J_offdiagonal"
+        },
+        {
+          "line": 279,
+          "name": "r230_J_offdiagonal_Q"
+        },
+        {
+          "line": 293,
+          "name": "r230_offdiagonal_image"
+        }
+      ]
+    },
+    {
+      "path": "PHASE_II/RESEARCH_R237_GENESIS_DYNAMICS/R237_DiscreteMotion.lean",
+      "sha256": "3e84fe54c10dce8ca136eb055a5fda140435e06a538b2bcd268ce70a1d568f11",
+      "declarations": [
+        {
+          "line": 141,
+          "name": "r237_signed_forward"
+        },
+        {
+          "line": 150,
+          "name": "r237_signed_reverse"
+        }
+      ]
+    },
+    {
+      "path": "PHASE_II/RESEARCH_R250_PERIOD_CLASSIFICATION/R250_Bezout.lean",
+      "sha256": "cd130d0e933336e67372dc7a929b52dda3854b6b88e619dfc03cc4b5d389a4d6",
+      "declarations": [
+        {
+          "line": 119,
+          "name": "r250_bezout_signed"
+        }
+      ]
+    },
+    {
+      "path": "PHASE_II/RESEARCH_R51/STAGED/SignedFiveCycle.lean",
+      "sha256": "15277dcf5b4e8dc9fca5fc4b19e93c491299df8f92c7f7c52d63070e96612bba",
+      "declarations": [
+        {
+          "line": 8,
+          "name": "signedCycle"
+        },
+        {
+          "line": 15,
+          "name": "signedCycle_fifth"
+        },
+        {
+          "line": 21,
+          "name": "signedCycle_preserves_coordPair"
+        }
+      ]
+    },
+    {
+      "path": "PHASE_II/RESEARCH_R53/STAGED/R53FiveEdgeAmbientOperator.lean",
+      "sha256": "f508b975d16ec2c71f7cd092f1d62e46fe511f6222dff13f55303f090112e82f",
+      "declarations": [
+        {
+          "line": 12,
+          "name": "signedCycleReal"
+        },
+        {
+          "line": 47,
+          "name": "ambientSignedCycle"
+        }
+      ]
+    },
+    {
+      "path": "PHASE_II/RESEARCH_R54/R53C_FiveEdgeOperatorLaws_HOST_ORIGINAL.lean",
+      "sha256": "6c64d0ed774c12269aee4b19513d82d6766c20937db862c22fc7f6133a6bc36b",
+      "declarations": [
+        {
+          "line": 19,
+          "name": "signedCycleReal"
+        },
+        {
+          "line": 54,
+          "name": "ambientSignedCycle"
+        },
+        {
+          "line": 175,
+          "name": "signedCycleReal_fifth"
+        },
+        {
+          "line": 182,
+          "name": "ambientSignedCycle_fifth"
+        },
+        {
+          "line": 353,
+          "name": "signedCycleReal_coordPair"
+        },
+        {
+          "line": 371,
+          "name": "ambientSignedCycle_isometry"
+        },
+        {
+          "line": 404,
+          "name": "signedCycleReal_ofQ"
+        }
+      ]
+    },
+    {
+      "path": "PHASE_II/RESEARCH_R75_PROJECTIVE/CANDIDATES/R75D_ProjectiveProjectionSystem.lean",
+      "sha256": "77fedb17c76ac803bf6fd9e8e071f2be4ca0bdda46ea92bb2fa756da48866121",
+      "declarations": [
+        {
+          "line": 55,
+          "name": "r75D_globalToProjective"
+        },
+        {
+          "line": 60,
+          "name": "r75D_globalToProjective_injective"
+        }
+      ]
+    },
+    {
+      "path": "PHASE_II/RESEARCH_R86_NORM_COMPLEX/R86D_ComplexUpperRoot.lean",
+      "sha256": "f46610563c0f6b6510c31eb830093c77e1e0f13d2e14258844a6284d7744ec8c",
+      "declarations": [
+        {
+          "line": 10,
+          "name": "r86D_complexModulus"
+        },
+        {
+          "line": 12,
+          "name": "r86D_complexModulus_nonneg"
+        },
+        {
+          "line": 16,
+          "name": "r86D_complexModulus_square"
+        }
+      ]
+    },
+    {
+      "path": "PHASE_II/RESEARCH_R86_NORM_COMPLEX/R86_AllCandidates.lean",
+      "sha256": "5de4f3796255362326081a26e6abb143470521506160c36c0b9c81078bcec9d5",
+      "declarations": [
+        {
+          "line": 41,
+          "name": "r86D_complexModulus"
+        },
+        {
+          "line": 43,
+          "name": "r86D_complexModulus_nonneg"
+        },
+        {
+          "line": 47,
+          "name": "r86D_complexModulus_square"
+        }
+      ]
+    },
+    {
+      "path": "PHASE_III/Phase3_0001/FiniteObservation.lean",
+      "sha256": "4f72319ed4fd01eee2e2bd3f67ad2356693f7fd4e7dcd4cb7a062072f63ff19d",
+      "declarations": [
+        {
+          "line": 148,
+          "name": "p3_root_diagonal_scalar"
+        },
+        {
+          "line": 179,
+          "name": "p3_actual_edge_diagonal"
+        }
+      ]
+    },
+    {
+      "path": "PHASE_III/Phase3_0006/ComplexLie.lean",
+      "sha256": "18ab0e0ad254e598754661eaf76c2da0cfec4991a822da13d563d99ec3fd2435",
+      "declarations": [
+        {
+          "line": 73,
+          "name": "p3fFrame4Complex"
+        },
+        {
+          "line": 76,
+          "name": "p3f_frame4_complex_apply"
+        },
+        {
+          "line": 86,
+          "name": "p3f_frame4_complex_square"
+        }
+      ]
+    },
+    {
+      "path": "PHASE_III/Phase3_0007/PairedSeries.lean",
+      "sha256": "ae7e420d447867f76db1f9826c64e7f022dd7867051c083ea5e08177201fa38f",
+      "declarations": [
+        {
+          "line": 24,
+          "name": "p3gPairAddress"
+        },
+        {
+          "line": 64,
+          "name": "p3gRotateStreams"
+        },
+        {
+          "line": 107,
+          "name": "p3gBlockJ"
+        }
+      ]
+    },
+    {
+      "path": "PHASE_III/Phase3_0008/PairSpace.lean",
+      "sha256": "54b51a9cf714ceb164a28ee21937a55b846b98f509ce1ee09c61fdf1fbe36f5b",
+      "declarations": [
+        {
+          "line": 263,
+          "name": "p3h_hermitian_conjugate"
+        }
+      ]
+    },
+    {
+      "path": "PHASE_III/Phase3_0008/PairSpaceLaws.lean",
+      "sha256": "d807ce163d7e773d1946dc5b62d09784c96ad07ea946a20b6298606e54f5bfdd",
+      "declarations": [
+        {
+          "line": 105,
+          "name": "p3h_hermitian_K_conjugate"
+        },
+        {
+          "line": 129,
+          "name": "p3hPairComplexScale"
+        },
+        {
+          "line": 131,
+          "name": "p3h_hermitian_complex_right"
+        },
+        {
+          "line": 141,
+          "name": "p3h_pair_J_diagonal_zero"
+        },
+        {
+          "line": 158,
+          "name": "p3h_hermitian_diagonal"
+        }
+      ]
+    },
+    {
+      "path": "PHASE_III/Phase3_0009/ComplexModule.lean",
+      "sha256": "8e56e0bb4f75849dc2b37d99ece178f0af1c2f6e36e16b135897c6c3dcad1f74",
+      "declarations": [
+        {
+          "line": 51,
+          "name": "p3iComplexAdd"
+        },
+        {
+          "line": 58,
+          "name": "p3i_complex_mul_add_left"
+        },
+        {
+          "line": 68,
+          "name": "p3i_complex_mul_add_right"
+        },
+        {
+          "line": 72,
+          "name": "p3i_complex_action_one"
+        },
+        {
+          "line": 77,
+          "name": "p3i_complex_action_mul"
+        },
+        {
+          "line": 82,
+          "name": "p3i_complex_action_add_scalar"
+        },
+        {
+          "line": 87,
+          "name": "p3i_complex_action_add_vector"
+        },
+        {
+          "line": 92,
+          "name": "p3i_complex_action_real"
+        },
+        {
+          "line": 97,
+          "name": "p3i_complex_action_i"
+        },
+        {
+          "line": 102,
+          "name": "p3i_complex_action_zero"
+        },
+        {
+          "line": 107,
+          "name": "p3i_complex_action_K"
+        },
+        {
+          "line": 118,
+          "name": "p3i_complex_action_energy"
+        }
+      ]
+    },
+    {
+      "path": "PHASE_III/Phase3_0009/PairDynamics.lean",
+      "sha256": "2766240b8289c7693cd348885b01d24b1150aece1aa6fb6276e85390df13f1d8",
+      "declarations": [
+        {
+          "line": 134,
+          "name": "p3i_even_response_complex_linear_J"
+        },
+        {
+          "line": 157,
+          "name": "p3i_even_response_complex_scale"
+        }
+      ]
+    },
+    {
+      "path": "PHASE_III/Phase3_0010/DiagonalObstruction.lean",
+      "sha256": "b126ce07421592eef256287bea9083a6f9ee79bb12e1c86e0fc506a876a4674e",
+      "declarations": [
+        {
+          "line": 28,
+          "name": "p3jDiagonal"
+        },
+        {
+          "line": 86,
+          "name": "p3j_J_not_diagonal"
+        },
+        {
+          "line": 94,
+          "name": "p3j_J_no_diagonal_strong_limit"
+        }
+      ]
+    },
+    {
+      "path": "PHASE_III/Phase3_0013/OrderedPair.lean",
+      "sha256": "e993a866bb2e421672425d660b089a5b80b6c30d0793867f53f865ac73426c08",
+      "declarations": [
+        {
+          "line": 96,
+          "name": "p3m_ordered_orientation"
+        }
+      ]
+    },
+    {
+      "path": "PHASE_III/Phase3_0014/BandwidthSelection.lean",
+      "sha256": "27d7214a913612644700c7afd89e168772fe49158c0cf750beb47a4c6f0f7c31",
+      "declarations": [
+        {
+          "line": 55,
+          "name": "p3n_skew_diagonal"
+        }
+      ]
+    },
+    {
+      "path": "PHASE_III/Phase3_0015/PrefixSelection.lean",
+      "sha256": "aad8ae8f0722c16727fe02a1c0c7f496fd0d8c67ede19eb2861a29a2958269d3",
+      "declarations": [
+        {
+          "line": 99,
+          "name": "p3o_even_cut_signed_column"
+        }
+      ]
+    },
+    {
+      "path": "PHASE_III/Phase3_0016/QuaternionUniqueness.lean",
+      "sha256": "9564fe7a2621cbde8c9ada5161e1380c72357961c9748d0288422ea5752b1e52",
+      "declarations": [
+        {
+          "line": 8,
+          "name": "p3pDiagonalQuatCoordinates"
+        },
+        {
+          "line": 11,
+          "name": "p3p_diagonal_quat_unique"
+        },
+        {
+          "line": 32,
+          "name": "p3p_diagonal_quat_transport"
+        }
+      ]
+    },
+    {
+      "path": "PHASE_III/Phase3_0016/ResponseWeightDiagonal.lean",
+      "sha256": "c88ad36ce5ab5b1f4bb8bed7807efc0e3f9f54e895afa0555a4771e4741a5073",
+      "declarations": [
+        {
+          "line": 27,
+          "name": "p3pEnergyDiagonalExpr"
+        },
+        {
+          "line": 31,
+          "name": "p3pEnergyDiagonal"
+        },
+        {
+          "line": 33,
+          "name": "p3p_eval_energy_diagonal"
+        },
+        {
+          "line": 46,
+          "name": "p3p_energy_diagonal_coeff"
+        },
+        {
+          "line": 52,
+          "name": "p3p_energy_diagonal_unit"
+        }
+      ]
+    },
+    {
+      "path": "PHASE_III/Phase3_0016/TransferBounds.lean",
+      "sha256": "72ac49be5cc97fd61321173e87b4db2766cc11b37f35b890b4346d5bcb1bdaca",
+      "declarations": [
+        {
+          "line": 47,
+          "name": "p3p_transfer_diagonal"
+        }
+      ]
+    },
+    {
+      "path": "PHASE_III/Phase3_0017/RationalApproximation.lean",
+      "sha256": "08337abafa84b289a0971bb2c24d9a639d23d496e944613673b258db11812048",
+      "declarations": [
+        {
+          "line": 48,
+          "name": "p3q_skew_rational_diagonal"
+        }
+      ]
+    },
+    {
+      "path": "PHASE_III/Phase3_0017/SkewPivot.lean",
+      "sha256": "83c1480723c5779752a6aa3943cf8967c13e90b7ecfcebb4953adaf71f490e18",
+      "declarations": [
+        {
+          "line": 31,
+          "name": "p3q_schur_diagonal"
+        }
+      ]
+    },
+    {
+      "path": "PHASE_III/Phase3_0022/SignActions.lean",
+      "sha256": "d67e41ddc058710ebcdebf03f84227aad8e198e4ef67259d04d9b3ab3b22e94b",
+      "declarations": [
+        {
+          "line": 40,
+          "name": "p3vDiagonal"
+        },
+        {
+          "line": 44,
+          "name": "p3v_diagonal_coeff"
+        },
+        {
+          "line": 51,
+          "name": "p3v_diagonal_involution"
+        },
+        {
+          "line": 57,
+          "name": "p3v_diagonal_add"
+        },
+        {
+          "line": 63,
+          "name": "p3v_diagonal_scale"
+        },
+        {
+          "line": 69,
+          "name": "p3v_diagonal_energy"
+        },
+        {
+          "line": 80,
+          "name": "p3v_diagonal_pair"
+        },
+        {
+          "line": 89,
+          "name": "p3v_diagonal_adjoint"
+        },
+        {
+          "line": 119,
+          "name": "p3vSignedJ"
+        },
+        {
+          "line": 123,
+          "name": "p3v_signed_coeff_even"
+        },
+        {
+          "line": 130,
+          "name": "p3v_signed_coeff_odd"
+        },
+        {
+          "line": 137,
+          "name": "p3v_signed_pair"
+        },
+        {
+          "line": 141,
+          "name": "p3v_signed_skew"
+        },
+        {
+          "line": 146,
+          "name": "p3v_signed_add"
+        },
+        {
+          "line": 150,
+          "name": "p3v_signed_scale"
+        },
+        {
+          "line": 154,
+          "name": "p3v_signed_coeff_square"
+        },
+        {
+          "line": 160,
+          "name": "p3v_signed_transfer"
+        },
+        {
+          "line": 163,
+          "name": "p3v_signed_cofinal"
+        },
+        {
+          "line": 167,
+          "name": "p3v_signed_square"
+        },
+        {
+          "line": 171,
+          "name": "p3v_signed_read"
+        },
+        {
+          "line": 175,
+          "name": "p3v_signed_classification"
+        }
+      ]
+    },
+    {
+      "path": "PHASE_III/Phase3_0022/SignCovariance.lean",
+      "sha256": "fd40fd16c566a7be7cee2f8e24ba222027a520a62dd80ac490f1c669f5b7fdd9",
+      "declarations": [
+        {
+          "line": 19,
+          "name": "p3v_diagonal_mask_commute"
+        },
+        {
+          "line": 28,
+          "name": "p3v_diagonal_unit"
+        },
+        {
+          "line": 37,
+          "name": "p3v_diagonal_matrix_conjugation"
+        }
+      ]
+    },
+    {
+      "path": "PHASE_III/Phase3_0022/SignedResponse.lean",
+      "sha256": "22a49ce55a3c4c9d455d5b93dd1f1a491b66f210ef721a807ed87b0138a3bef8",
+      "declarations": [
+        {
+          "line": 41,
+          "name": "p3v_signed_all_true"
+        },
+        {
+          "line": 49,
+          "name": "p3v_signed_all_false"
+        },
+        {
+          "line": 58,
+          "name": "p3v_signed_neg"
+        },
+        {
+          "line": 70,
+          "name": "p3v_signed_zero"
+        },
+        {
+          "line": 82,
+          "name": "p3v_signed_distance"
+        },
+        {
+          "line": 88,
+          "name": "p3vSignedResponseExpr"
+        },
+        {
+          "line": 90,
+          "name": "p3v_signed_response_strong"
+        },
+        {
+          "line": 98,
+          "name": "p3v_signed_forward"
+        },
+        {
+          "line": 104,
+          "name": "p3v_signed_injective"
+        },
+        {
+          "line": 112,
+          "name": "p3v_signed_reversal_gap"
+        }
+      ]
+    },
+    {
+      "path": "PHASE_III/Phase3_0025/SignGeometry.lean",
+      "sha256": "05aa34b8f4336637c82e64b341822a7536b5b3d4bdef76f421e41918b6ffda65",
+      "declarations": [
+        {
+          "line": 36,
+          "name": "p3y_signed_difference"
+        },
+        {
+          "line": 52,
+          "name": "p3y_signed_distance_exact"
+        },
+        {
+          "line": 59,
+          "name": "p3y_signed_distance_bound"
+        },
+        {
+          "line": 207,
+          "name": "p3y_signed_strong_iff"
+        }
+      ]
+    },
+    {
+      "path": "PHASE_III/Phase3_0026/ConjugatedResponse.lean",
+      "sha256": "bb8d3c5a1ee9026f9b051558d620da09ac1fb1bd5631c2f1807de324738a7b1c",
+      "declarations": [
+        {
+          "line": 53,
+          "name": "p3z_conjugated_distance"
+        },
+        {
+          "line": 63,
+          "name": "p3zConjugatedResponseExpr"
+        },
+        {
+          "line": 66,
+          "name": "p3z_conjugated_response_strong"
+        }
+      ]
+    },
+    {
+      "path": "PHASE_III/Phase3_0026/PlaneConjugation.lean",
+      "sha256": "e3733b0e0794ba06fe4b30363e118d28df2c591dc69cd6d094013e6eb7ccb5f0",
+      "declarations": [
+        {
+          "line": 188,
+          "name": "p3zConjugatedJ"
+        },
+        {
+          "line": 192,
+          "name": "p3z_conjugated_skew"
+        },
+        {
+          "line": 196,
+          "name": "p3z_conjugated_square"
+        },
+        {
+          "line": 201,
+          "name": "p3z_conjugated_pair"
+        },
+        {
+          "line": 207,
+          "name": "p3z_conjugated_one"
+        }
+      ]
+    },
+    {
+      "path": "PHASE_III/Phase3_0026/QuaternionPath.lean",
+      "sha256": "ce4cb244bc745d659fca9e12400698184c1a29c274147e0561a4dde508cacb14",
+      "declarations": [
+        {
+          "line": 45,
+          "name": "p3z_diagonal_conjugated_bits"
+        },
+        {
+          "line": 79,
+          "name": "p3z_conjugated_minus_one"
+        },
+        {
+          "line": 132,
+          "name": "p3z_conjugated_pair_outside"
+        }
+      ]
+    },
+    {
+      "path": "PHASE_III/Phase3_0027/FrameBridge.lean",
+      "sha256": "0d0947f2a17d76f71eba162d7e4ba5312d42895badfbeaddf2a5bf7605f17218",
+      "declarations": [
+        {
+          "line": 140,
+          "name": "p3aa_conjugated_read"
+        },
+        {
+          "line": 147,
+          "name": "p3aa_conjugated_frame_coords"
+        },
+        {
+          "line": 152,
+          "name": "p3aa_conjugated_frame_lift"
+        },
+        {
+          "line": 172,
+          "name": "p3aa_conjugated_frame_realize"
+        }
+      ]
+    },
+    {
+      "path": "PHASE_III/Phase3_0027/SignedStages.lean",
+      "sha256": "5dee987bb7f84bf2bbeb9d762fb005d66e4c18930f6bf1e79c6354b5a7d42bca",
+      "declarations": [
+        {
+          "line": 184,
+          "name": "p3aaSignedPlane"
+        },
+        {
+          "line": 189,
+          "name": "p3aa_diagonal_neg"
+        },
+        {
+          "line": 195,
+          "name": "p3aa_signed_plane_skew"
+        },
+        {
+          "line": 200,
+          "name": "p3aa_signed_plane_square"
+        },
+        {
+          "line": 205,
+          "name": "p3aa_signed_plane_pair"
+        },
+        {
+          "line": 210,
+          "name": "p3aa_signed_plane_start"
+        },
+        {
+          "line": 214,
+          "name": "p3aa_diagonal_signed"
+        },
+        {
+          "line": 226,
+          "name": "p3aa_signed_plane_end"
+        }
+      ]
+    },
+    {
+      "path": "PHASE_III/Phase3_0028/StageTail.lean",
+      "sha256": "732b0f60d56f44a75dc969b5cac20a8bfd5b6e17f3162d347ad3a5a1a72a4045",
+      "declarations": [
+        {
+          "line": 58,
+          "name": "p3ab_signed_prefix_equal"
+        }
+      ]
+    },
+    {
+      "path": "PHASE_III/Phase3_0029/ParallelEndpoint.lean",
+      "sha256": "7580a7177498303f749c8cd5a9947f74d60650bf367925f2e770e536705d4b20",
+      "declarations": [
+        {
+          "line": 40,
+          "name": "p3ac_diagonal_comp"
+        },
+        {
+          "line": 46,
+          "name": "p3ac_diagonal_comm"
+        }
+      ]
+    },
+    {
+      "path": "PHASE_III/Phase3_0030/ParallelPath.lean",
+      "sha256": "f72b6447059082ac565af1adc4cd2263cefb0cda4d30e15f11487f9996a18919",
+      "declarations": [
+        {
+          "line": 82,
+          "name": "p3adOrientationPath"
+        }
+      ]
+    },
+    {
+      "path": "PHASE_III/Phase3_0031/DiscretePaths.lean",
+      "sha256": "512e8ff66c6bcea075edbacfefe2163836adef102d3dda96dedfc42687fa6547",
+      "declarations": [
+        {
+          "line": 18,
+          "name": "p3ae_signed_near_bit"
+        },
+        {
+          "line": 25,
+          "name": "p3ae_signed_chain_gap"
+        },
+        {
+          "line": 39,
+          "name": "p3ae_signed_chain_constant"
+        }
+      ]
+    },
+    {
+      "path": "PHASE_III/Phase3_0034/SignedTopology.lean",
+      "sha256": "2159c070a3e6f74da0c5bd2948f55fd6ccfa1c0c0693b5d195c4bfcb82b9baae",
+      "declarations": [
+        {
+          "line": 72,
+          "name": "p3ahSignedStrongOpen"
+        },
+        {
+          "line": 94,
+          "name": "p3ahSignedTopology"
+        }
+      ]
+    },
+    {
+      "path": "PHASE_III/Phase3_0035/EndEncoding.lean",
+      "sha256": "3f19f81718170aa9db6944caeae512a45c418559d7d4f1585fce1773f5961dff",
+      "declarations": [
+        {
+          "line": 14,
+          "name": "p3ai_signed_topology_eq"
+        }
+      ]
+    },
+    {
+      "path": "PHASE_III/Phase3_0036/OrbitCarrier.lean",
+      "sha256": "7debec9c7ce1a3eff94ae2beb014bb6756d77bcb333c076561e8f4ec8f5e88a1",
+      "declarations": [
+        {
+          "line": 24,
+          "name": "p3ak_orbit_read_signed"
+        }
+      ]
+    },
+    {
+      "path": "PHASE_III/Phase3_0036/OrbitGeometry.lean",
+      "sha256": "b6d2c589ff35b6a7ee1f5e0cef3a5de03b7783849c55487f39ea6f27e399d3a2",
+      "declarations": [
+        {
+          "line": 21,
+          "name": "p3ak_mask_diagonal_fixed"
+        },
+        {
+          "line": 32,
+          "name": "p3ak_mask_diagonal_neg"
+        }
+      ]
+    },
+    {
+      "path": "PHASE_III/Phase3_0042/ComplexLine.lean",
+      "sha256": "caaee97539a5caf0f6f46ee49ba1d6fd5d9661e9a375b96a6f3d17675880fca7",
+      "declarations": [
+        {
+          "line": 30,
+          "name": "p3arComplexLine"
+        }
+      ]
+    },
+    {
+      "path": "PHASE_III/Phase3_0044/ProjectiveDistance.lean",
+      "sha256": "1f8949184a0ccb8de1ed4cde8fd06bd4dbdec1aa6b2be26e29dbc36cfb409806",
+      "declarations": [
+        {
+          "line": 65,
+          "name": "p3at_complex_distance_contraction"
+        },
+        {
+          "line": 122,
+          "name": "p3atProjectiveSpace"
+        },
+        {
+          "line": 128,
+          "name": "p3atProjectiveDistance"
+        },
+        {
+          "line": 141,
+          "name": "p3at_projective_nonempty"
+        },
+        {
+          "line": 181,
+          "name": "p3at_projective_on_reps"
+        },
+        {
+          "line": 183,
+          "name": "p3at_projective_nonneg"
+        },
+        {
+          "line": 189,
+          "name": "p3at_projective_symm"
+        },
+        {
+          "line": 203,
+          "name": "p3at_projective_zero_iff"
+        },
+        {
+          "line": 209,
+          "name": "p3at_projective_triangle"
+        }
+      ]
+    },
+    {
+      "path": "Verification/Tests/LocalStar/GreenTests.lean",
+      "sha256": "d75b4271faf493f2212786f67a15caff4925ba4a2d5684323c368fcd1533caed",
+      "declarations": [
+        {
+          "line": 104,
+          "name": "test4_projective"
+        }
+      ]
+    },
+    {
+      "path": "Verification/Tests/LocalStar/Task10Tests.lean",
+      "sha256": "69b52fa65db43cbdc22b7c80e418b703157b8ebe213f87c22e96e7b5a78e5785",
+      "declarations": [
+        {
+          "line": 49,
+          "name": "b2_complex_plane"
+        }
+      ]
+    },
+    {
+      "path": "Verification/Tests/LocalStar/Task13Tests.lean",
+      "sha256": "715824fce0fe299467e0fa01658a3a5f32c3da0c498096001ad75691435e5781",
+      "declarations": [
+        {
+          "line": 109,
+          "name": "b2_no_complex"
+        },
+        {
+          "line": 112,
+          "name": "b4_histJ_no_descent"
+        }
+      ]
+    },
+    {
+      "path": "Verification/Tests/LocalStar/Task14Tests.lean",
+      "sha256": "744bd017ac00cc4f8372bd7c2c0df7ee77c322cc627445fd9266f4328989c605",
+      "declarations": [
+        {
+          "line": 35,
+          "name": "history_orientations"
+        }
+      ]
+    },
+    {
+      "path": "Verification/Tests/LocalStar/Task15Tests.lean",
+      "sha256": "c6f5649b56a8cd51e8f9ac3c289fcce5fed920316962d28028a19d5631f7509c",
+      "declarations": [
+        {
+          "line": 59,
+          "name": "signed_pairs"
+        },
+        {
+          "line": 100,
+          "name": "orientation_control"
+        }
+      ]
+    },
+    {
+      "path": "Verification/Tests/LocalStar/Task16Tests.lean",
+      "sha256": "cbe7d4979c0d7427ca83df9891a4f5422564a53aabfe4019ca90f7e3bded7479",
+      "declarations": [
+        {
+          "line": 144,
+          "name": "orientation_last_b4"
+        }
+      ]
+    },
+    {
+      "path": "Verification/Tests/LocalStar/Task27Tests.lean",
+      "sha256": "20500539502e4c861468ef2429e50ea36d2000aac9f2dd2dd872b62d007fc566",
+      "declarations": [
+        {
+          "line": 59,
+          "name": "test_b1_orientation_agree"
+        },
+        {
+          "line": 75,
+          "name": "test_b2_orientation"
+        }
+      ]
+    },
+    {
+      "path": "Verification/Tests/LocalStar/Task30Tests.lean",
+      "sha256": "80bf5ffa4221754692003f195b6dca182647f4d0974c75cbce9860fef024abc1",
+      "declarations": [
+        {
+          "line": 121,
+          "name": "test_raw_diagonal_fails"
+        }
+      ]
+    }
+  ]
+}

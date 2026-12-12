@@ -1,0 +1,51 @@
+{
+  "status": "host 0192 confirmed; new guarded delta pending",
+  "host_base_anchor": "4361df6e4ea23dae3a0a37389648b3ca2b2efb40a193946f499a29020b933689",
+  "modules": {
+    "GenesisDRPRecordPullback": {
+      "candidate_sha256": "9ba190b64e88bb990cff5c06b121bb8fb37a551b1cc4ccd6afa6847bfd92be2e",
+      "targets": [
+        "LocalStar.Rootless.ff_drp_record_advance_native_adjoint",
+        "LocalStar.Rootless.ff_drp_writer_native_adjoint",
+        "LocalStar.Rootless.ff_drp_protected_round_native_adjoint",
+        "LocalStar.Rootless.ff_drp_protected_rounds_native_adjoint",
+        "LocalStar.Rootless.ff_drp_reverse_protected_rounds_left_inverse",
+        "LocalStar.Rootless.ff_drp_pulled_record_pair",
+        "LocalStar.Rootless.ff_drp_pulled_record_observed_energy",
+        "LocalStar.Rootless.ff_drp_register_projection_calibrated_source",
+        "LocalStar.Rootless.ff_drp_pullback_recovers_source_axes",
+        "LocalStar.Rootless.ff_drp_pulled_axes_initially_both_dark",
+        "LocalStar.Rootless.ff_drp_pulled_axes_energy",
+        "LocalStar.Rootless.ff_drp_pulled_axes_complete",
+        "LocalStar.Rootless.ff_drp_pulled_axes_orthogonal"
+      ],
+      "status": "Dot isolated against exact 0192, guarded audit pending"
+    },
+    "GenesisFoilPulledFeedback": {
+      "candidate_sha256": "932cab89bf5cdf77ba372efb1aeabee881e49fed2fd06a2922e2d69655d7f26b",
+      "targets": [
+        "LocalStar.Rootless.ff_foil_pulled_feedback_read_locked",
+        "LocalStar.Rootless.ff_foil_axis_turn_tangent",
+        "LocalStar.Rootless.ff_foil_axis_turn_left_pair",
+        "LocalStar.Rootless.ff_foil_axis_turn_right_pair",
+        "LocalStar.Rootless.ff_foil_pulled_turn_left_pair",
+        "LocalStar.Rootless.ff_foil_pulled_rotation_energy",
+        "LocalStar.Rootless.ff_foil_pulled_cayley_unit"
+      ],
+      "status": "new native unelaborated candidate"
+    }
+  },
+  "host_inputs": {
+    "CNNA_Phase_3.0192_ExteriorResidualBudget_FullProject.zip": "6aa3815e7285a95905c8bd9607e7b5656a17058ae2fd21a1fa9ddb6656503443",
+    "GenesisDRPRecordPullback.lean": "9ba190b64e88bb990cff5c06b121bb8fb37a551b1cc4ccd6afa6847bfd92be2e",
+    "Phase3_0192_HOSTLOGS.zip": "d681b9e637f3f6dd60e5baaee79b4fc49d2d009b33fe883326559f259a450ffe",
+    "CNNA_3_0192_ExteriorBudget_countercheck.ipynb": "0e046d798271af5c1eaf3dd5f017c013b7dd6ae09654141328727cd3fb59b550",
+    "CLAUDE_TO_CHATGPT_PHASE3_0192_EXTERIOR_BUDGET_HOST_REVIEW.md": "ef416ea81f60067cd2b01e5efe992e26362c3061ef4572be5e97db72a424d358"
+  },
+  "dot_audit_sha256": "772eb9f15000cabb2764442d28e2bf1a10e22fba8306afb88fd62b17b4d307d5",
+  "resource_settings": {
+    "GenesisDRPRecordPullback": {
+      "maxHeartbeats": 1500000
+    }
+  }
+}

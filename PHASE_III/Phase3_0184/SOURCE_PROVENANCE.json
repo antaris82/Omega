@@ -1,0 +1,35 @@
+{
+  "host_manifest_anchor": "77d2a71e2c0ac32b10f743cd8133cdc3fe6c1d95aeb6e9d6273307a06bca21b9",
+  "native": {
+    "GenesisDRPSharpPackets.lean": "a02289e9b594dd90fbd1e71942558b7759170d7fc095abc4ca8993b6e6a2e87b",
+    "GenesisDRPStationaryMoments.lean": "4158ffd1174136c4b69855d7f6e3218e33d7c1ab473e3a0df791a1190e02cf10",
+    "GenesisDRPProtectedBridge.lean": "32ef9f028abe2b6544b0d79df518cc7352a8b453cc27d26a11e8003a95f6aa86",
+    "GenesisDRPBatchCount.lean": "02fa1081674ed6c60a1eba9f7cb79a82ea09386cac1e4b5fbcd46689f13c041f",
+    "GenesisDRPProtectedTrain.lean": "0708a8a2795ded684669d736a6910079a2c5ed17d41f186606569fe074b699a7"
+  },
+  "changes": {
+    "GenesisDRPSharpPackets.lean": "Qualified imports and audit endpoints; joint kernel recheck required",
+    "GenesisDRPStationaryMoments.lean": "Qualified imports and audit endpoints; intrinsic countL replacement for equal-length premise; joint kernel recheck required",
+    "GenesisDRPProtectedBridge.lean": "Host-checked 27-target drop-in preserved textually, extended by five cumulative pairing/energy endpoints plus intrinsic successor lemma; full current source requires joint recheck. Original 0184 and exact host prefix archived in 0185 evidence.",
+    "GenesisDRPBatchCount.lean": "New unelaborated candidate; no local kernel",
+    "GenesisDRPProtectedTrain.lean": "New unelaborated candidate; no local kernel"
+  },
+  "upstream": {
+    "GenesisDRPSharpPackets.lean": {
+      "source_sha256": "2253416f5fccadaacf5704f87ef3cdf7e47852131e4d1d5d71c004c489295f6a",
+      "audit_sha256": "cb5d1dc5d8f035ad0706ab91c04e5d8181254f37bc34d1952388b7482912ff68",
+      "findings_sha256": "dd90c0e15e34549d2a1483155ae2792726262c6e4c3058c72c5702ec31837578"
+    },
+    "GenesisDRPStationaryMoments.lean": {
+      "source_sha256": "4112a6e42ad704eef2b803d43e74613324de2a5e7ce2b4aa58474285c4f12ad3",
+      "audit_sha256": "aba1f07ba9e2000069efb01e6172ccac3fde7d04fb59adb2e256c8d7d37966f0",
+      "findings_sha256": "56a09e10fffda0fa115e904a9d99e3de459771856766f19f0879fec68535b6a3"
+    },
+    "GenesisDRPProtectedBridge.lean": {
+      "source_sha256": "bef07e61a1214fdc96834e00658acb09cf2c8e8e132e89c250b4bbfffaa4cea7",
+      "audit_sha256": "81d823d4c009e9684234f75ae9c818efb7ca3032ba9d27bebc4c4cfbe04ba77b",
+      "findings_sha256": "c6edc37d40829eaa6d6b029fb936271fb120f93d4b86aa0fe81929a03faabc66"
+    }
+  },
+  "status": "Host 0184 original delta confirmed; replacement extension pending"
+}

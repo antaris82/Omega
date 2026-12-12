@@ -1,0 +1,7 @@
+rational overlap lower bound 2 3 1543/125000 0.012344
+rational overlap lower bound 5 7 6857/500000 0.013714
+rational overlap lower bound 12 17 49857/3625000 0.013753655172413793
+rational overlap lower bound 17 24 61687/4484375 0.01375598606271777
+optimal symmetric visible fraction error bracket: 2751293/200000000 13756467/1000000000
+signed-bank energy-gain cap N=3: 625/1801
+PASS 2030 exact rational assertions/groups; not kernel tests

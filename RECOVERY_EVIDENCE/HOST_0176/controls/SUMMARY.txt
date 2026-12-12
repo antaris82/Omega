@@ -1,0 +1,6 @@
+W1 ff_stationarity_cross_age value 1 -> 0: rejected (unsolved goals).
+W2 ff_outlet_iteration_energy factor c^n*c^n -> c^n: rejected (unsolved goals).
+W3 ff_stationarity_capture_step inlet index n -> s n in one factor: rejected (unsolved goals).
+C1 Classical.em probe appended to GenesisOutletIteration: compiles, Classical.choice reported -> audit fails.
+P2 unchanged patched GenesisPhaseStationarity: clean, 7 x [propext, Quot.sound].
+Compiled against the fresh integration with the delta oleans on LEAN_PATH. Rejection of a mutant is not a refutation.

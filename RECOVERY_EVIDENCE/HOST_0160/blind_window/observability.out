@@ -1,0 +1,9 @@
+n=0 N=1: rows 4 cols 2 rank 2 nullity 0  (counting bound 0)
+n=0 N=2: rows 4 cols 4 rank 3 nullity 1  (counting bound 0)
+n=1 N=2: rows 8 cols 4 rank 3 nullity 1  (counting bound 0)
+n=1 N=3: rows 8 cols 6 rank 4 nullity 2  (counting bound 0)
+n=1 N=4: rows 8 cols 8 rank 5 nullity 3  (counting bound 0)
+n=2 N=5: rows 12 cols 10 rank 6 nullity 4  (counting bound 0)
+n=2 N=6: rows 12 cols 12 rank 6 nullity 6  (counting bound 0)
+visible footprint rank of single delays s=1.. 8 : [2, 1, 1, 1, 1, 1, 1, 1]
+EXIT 0

@@ -1,0 +1,8 @@
+# Host handoff 3.0078
+
+Original host instructions, translated. Base: `HOST_BASELINE_3.0077.json` (1,888 modules). No patch for 3.0077; exactly AncestorAverage and RadialCapacity are configured for integration. The correct 3.0076 report is now under HOST_EVIDENCE, while the older mistaken association remains historical evidence. The original mathematical delivery retained Genesis/Provenance Rev2; the present editorial edition uses Rev4. Use the incremental cache, not an unnecessary full build (8.3 GB free according to the host).
+
+1. Run directly in the native project. Use the current CLEAN_VERIFY and the incremental command with the latest baseline in `tools/host/README.md`; compare nine productive axiom profiles with the isolated evidence.
+2. Isolate Phase3_0078 in order RadialProjection, then RadialVariational, fifteen public candidates. No change of mathematical statements; if necessary, only line-preserving technical fixes. In particular inspect limitCoord (convergence and stabilisation), residualIncoming (ofQ_neg rewrites), outgoingSum (mapL, sum type and arity), selected word nodes, move_coordinate (constructive memB case split and equality), stage_moves (definitional reduction), Pythagoras and cancellation. Check that the actual G432 carrier and all selected finite moves are covered, not just radial ones. No Classical.choice, sorryAx or additional axioms.
+3. Compare EXACT_CHECK.py and the log. Independently check actual coordinates and orthogonality, including non-radial moves; no extensive new formalisation. New candidates were not locally kernel-tested.
+4. Supply host status, baseline, graph, premises, axioms, log hashes and any minimal patches. Ensure named closure is not reported as general completeness or as a global T19 operator.

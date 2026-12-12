@@ -1,0 +1,137 @@
+{
+  "schema": "cnna.r59.source_review.v1",
+  "items": [
+    {
+      "id": "R59-C01",
+      "epistemic_status": "EVIDENCE_EXISTING_LEAN_SOURCE",
+      "module": "Interfaces/LocalGlobalBridge/Rootless_Global/G747UnrestrictedRealGradientIntegration.lean",
+      "source_line": 45,
+      "declaration": "LocalStar.Rootless.r28GradientIntegral_energyOn",
+      "source_sha256": "b725754f7be1c4731a6d1ffb106dac638749835f02c82641fc46cef0788684f7",
+      "scope": "For any finite edge list F, energy of integrated primitive edge gradient equals sum of squared edge values; no unconditional norm completion is asserted.",
+      "open_duty": "Check exact orientation and whether a global supremum exists for every bounded edge field; no implicit unweighted vertex ℓ2.",
+      "lean_status": "R58 HOST ATTESTED IN BASE; NO R59 KERNEL RERUN",
+      "editorial_status": "NOT_APPROVED_AS_NEW_FORMAL_THEOREM"
+    },
+    {
+      "id": "R59-C02",
+      "epistemic_status": "EVIDENCE_EXISTING_LEAN_SOURCE",
+      "module": "Interfaces/LocalGlobalBridge/Rootless_Global/G747UnrestrictedRealGradientIntegration.lean",
+      "source_line": 104,
+      "declaration": "LocalStar.Rootless.r28PinnedGradient_existsUnique",
+      "source_sha256": "b725754f7be1c4731a6d1ffb106dac638749835f02c82641fc46cef0788684f7",
+      "scope": "For explicitly square-bounded oriented edge fields, existence and uniqueness of pinned integral as actual OmegaPinnedRealEnergyCarrier.",
+      "open_duty": "No automatic equivalence with the Haar quotient; globally pinned carrier has finite upper bound, not necessarily a named supremum.",
+      "lean_status": "R58 HOST ATTESTED IN BASE; NO R59 KERNEL RERUN",
+      "editorial_status": "NOT_APPROVED_AS_NEW_FORMAL_THEOREM"
+    },
+    {
+      "id": "R59-C03",
+      "epistemic_status": "OBSTRUCTION_TO_UNCONDITIONAL_SURJECTIVITY",
+      "module": "Interfaces/LocalGlobalBridge/Rootless_Global/G747UnrestrictedRealGradientIntegration.lean",
+      "source_line": 162,
+      "declaration": "LocalStar.Rootless.r28AllHaarRepresentable_iff_edgeContracts",
+      "source_sha256": "b725754f7be1c4731a6d1ffb106dac638749835f02c82641fc46cef0788684f7",
+      "scope": "Surjectivity of named Haar presentation onto every pinned energy potential iff each bounded primitive-edge field has r26EdgeNaming and Nonempty SupData.",
+      "open_duty": "Check requirement against G744 r26EdgeNaming: names are CSeq QStar representations, not guaranteed from mere r28SquareBound.",
+      "lean_status": "R58 HOST ATTESTED IN BASE; NO R59 KERNEL RERUN",
+      "editorial_status": "NOT_APPROVED_AS_NEW_FORMAL_THEOREM"
+    },
+    {
+      "id": "R59-C04",
+      "epistemic_status": "EVIDENCE_EXISTING_LEAN_SOURCE",
+      "module": "Interfaces/LocalGlobalBridge/Rootless_Global/G548HaarCompletionDiagonal.lean",
+      "source_line": 108,
+      "declaration": "LocalStar.Rootless.omegaHaarCompletion_complete_of_named",
+      "source_sha256": "6444a49bfa8118ebbddca1064a0202c935af18a41f4749abd8e2df5583cf9b84",
+      "scope": "Completeness for modulated pinned-energy Cauchy classes with an explicit named representative sequence B and proof that B represents A.",
+      "open_duty": "Unmodulated choice-free full quotient completeness is not obtained.",
+      "lean_status": "R58 HOST ATTESTED IN BASE; NO R59 KERNEL RERUN",
+      "editorial_status": "NOT_APPROVED_AS_NEW_FORMAL_THEOREM"
+    },
+    {
+      "id": "R59-C05",
+      "epistemic_status": "EVIDENCE_EXISTING_R58_JOINT_HOST_RELEASE",
+      "module": "Interfaces/LocalGlobalBridge/ConsolidatedR58/HaarStrongClosedOfChoice.lean",
+      "source_line": 74,
+      "declaration": "LocalStar.Rootless.r56_haarNamed_complete_of_choice",
+      "source_sha256": "cf0d97dcd550792c7d85ff8582daa8e3dc3d8cd73351bbd5bc277758dd5a383b",
+      "scope": "Given TreeR.ChoiceNN, explicit modulus and pinned-energy Cauchy property on the class images, a named Haar quotient limit exists.",
+      "open_duty": "Preserves explicit ChoiceNN. No unrestricted scalar completeness or Hilbert-space property.",
+      "lean_status": "R58 HOST ATTESTED IN BASE; NO R59 KERNEL RERUN",
+      "editorial_status": "NOT_APPROVED_AS_NEW_FORMAL_THEOREM"
+    },
+    {
+      "id": "R59-C06",
+      "epistemic_status": "EVIDENCE_EXISTING_LEAN_SOURCE",
+      "module": "Interfaces/LocalGlobalBridge/Rootless_Global/G550HaarCompletionBilinearEnergy.lean",
+      "source_line": 37,
+      "declaration": "LocalStar.Rootless.omegaHaarCompletion_pair",
+      "source_sha256": "42a275621f48ba0730a019287e2fc6d69ffc0eaa896f5e36be106432373c962a",
+      "scope": "Polarization of a scalar energy is defined on named Haar classes; symmetry, self-pairing, additivity and positive-definiteness follow in same module.",
+      "open_duty": "A Cauchy–Schwarz inequality, sqrt-norm and norm-Cauchy equivalence have not been certified by this focused examination.",
+      "lean_status": "R58 HOST ATTESTED IN BASE; NO R59 KERNEL RERUN",
+      "editorial_status": "NOT_APPROVED_AS_NEW_FORMAL_THEOREM"
+    },
+    {
+      "id": "R59-C07",
+      "epistemic_status": "EVIDENCE_EXISTING_LEAN_SOURCE",
+      "module": "Interfaces/LocalGlobalBridge/Rootless_Global/G554HaarCompletionScalarPairing.lean",
+      "source_line": 19,
+      "declaration": "LocalStar.Rootless.omegaHaarCompletion_pair_scale_right",
+      "source_sha256": "2844461caefc233510edb06ac5b76643cdea7cf31cd7acbb377014e76d0e780f",
+      "scope": "Bilinear scalar action on Haar completion pairing formalized in module G554.",
+      "open_duty": "No scalar division or inversion of arbitrary nonzero TreeR assumed.",
+      "lean_status": "R58 HOST ATTESTED IN BASE; NO R59 KERNEL RERUN",
+      "editorial_status": "NOT_APPROVED_AS_NEW_FORMAL_THEOREM"
+    },
+    {
+      "id": "R59-C08",
+      "epistemic_status": "EVIDENCE_EXISTING_LEAN_SOURCE",
+      "module": "Interfaces/LocalGlobalBridge/Rootless_Global/G566HaarCommutatorEnergyBound.lean",
+      "source_line": 16,
+      "declaration": "LocalStar.Rootless.omegaHaarCompletion_parallelogram",
+      "source_sha256": "43483e43dc036fdc1c0cca6d54dea95e8162010a0196f5833ea987bd03b68601",
+      "scope": "Parallelogram identity for Haar energy already exists; no reason to duplicate this theorem.",
+      "open_duty": "Inner-product algebra alone does not establish unrestricted full Hilbert completeness.",
+      "lean_status": "R58 HOST ATTESTED IN BASE; NO R59 KERNEL RERUN",
+      "editorial_status": "NOT_APPROVED_AS_NEW_FORMAL_THEOREM"
+    },
+    {
+      "id": "R59-C09",
+      "epistemic_status": "EVIDENCE_EXISTING_LEAN_SOURCE",
+      "module": "LocalStars/Completions/LocalStar/L2Match.lean",
+      "source_line": 335,
+      "declaration": "LocalStar.Rootless.l2Energy_bounds",
+      "source_sha256": "5eed7a0440850a782ac6d99ea08d9f7ac1f32ccf35eec72ec23298123e39a885",
+      "scope": "Norm comparison cLow(b) * L2 norm² <= energy <= cUp(b)*L2 norm² is LOCAL for b>1 and carrier L2C b.",
+      "open_duty": "Not a theorem for global Omega node ℓ2 or arbitrary boundary response.",
+      "lean_status": "R58 HOST ATTESTED IN BASE; NO R59 KERNEL RERUN",
+      "editorial_status": "NOT_APPROVED_AS_NEW_FORMAL_THEOREM"
+    },
+    {
+      "id": "R59-C10",
+      "epistemic_status": "EVIDENCE_EXISTING_R58_JOINT_HOST_RELEASE",
+      "module": "Interfaces/LocalGlobalBridge/ConsolidatedR58/StarOmegaG173.lean",
+      "source_line": 281,
+      "declaration": "LocalStar.Rootless.r57C_starOmega_G173_offdiag",
+      "source_sha256": "72d4f5b2d468b23bf8474c074002a8128fc81cfbf5cf44b9e80855387ab731eb",
+      "scope": "Concrete finite chart with anchor chosen as first terminal leaf; distinct children i != j imply effective offdiagonal -inv(natCast b).",
+      "open_duty": "Three-child triangle with b=3 and nonzero offdiagonals not yet proved as a named corollary; primitive Omega no-cycle theorem not contradicted.",
+      "lean_status": "R58 HOST ATTESTED IN BASE; NO R59 KERNEL RERUN",
+      "editorial_status": "NOT_APPROVED_AS_NEW_FORMAL_THEOREM"
+    },
+    {
+      "id": "R59-C11",
+      "epistemic_status": "EVIDENCE_EXISTING_LEAN_SOURCE",
+      "module": "Interfaces/LocalGlobalBridge/Rootless_Global/G747UnrestrictedRealGradientIntegration.lean",
+      "source_line": 189,
+      "declaration": "LocalStar.Rootless.r28AllHaarRepresentable_iff_lpo_of_choice",
+      "source_sha256": "b725754f7be1c4731a6d1ffb106dac638749835f02c82641fc46cef0788684f7",
+      "scope": "Under ChoiceNN, universal pinned-energy Haar representability is equivalent to TreeR.LPO.",
+      "open_duty": "Do not conclude logical independence of unconditional completeness. Constructive strength is theorem-relative and carries ChoiceNN.",
+      "lean_status": "R58 HOST ATTESTED IN BASE; NO R59 KERNEL RERUN",
+      "editorial_status": "NOT_APPROVED_AS_NEW_FORMAL_THEOREM"
+    }
+  ]
+}

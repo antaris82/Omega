@@ -1,0 +1,18 @@
+annihilator 120
+decomposition 48
+dyadic_shift 288
+energy_split 48
+front_energy 72
+galerkin_bound 72
+orthogonality 48
+projected_component 72
+radial_energy 6
+radial_obstruction 72
+rational_input_error 288
+residual_bound 72
+same_cut_projection 72
+stability 288
+tail_factor 3
+witness_triangle 288
+zero_incoming_flow 48
+TOTAL 1905 PASS

@@ -1,0 +1,20 @@
+{
+  "astra_gate": "NOT_READY",
+  "astra_started": false,
+  "current_axiom_status": "G774 external host log, not local kernel check",
+  "file_integrity_check": "PASS (static source, evidence and negative tests); pending CLEAN_VERIFY result",
+  "future_projects_not_auto_closed": true,
+  "future_research_projects": 3,
+  "head_count_noncanonical": 47,
+  "head_count_unresolved": 26,
+  "historical_strength_heads": {
+    "former_direct": 10,
+    "former_indirect": 22,
+    "not_in_graph": 15
+  },
+  "mathematical_source_changes": 0,
+  "research_action_permissions": "all 47 global + all 47 local, pending exact scope and proof review",
+  "review_file": "PHASE_II/PREMISE_ATTACK_REV45/PRUEFAUFTRAG_CLAUDE_REV48.md",
+  "schema": "cnna.rev48.static-verification.v1",
+  "stage_G774_only": true
+}

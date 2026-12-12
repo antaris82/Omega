@@ -1,0 +1,212 @@
+{
+  "base": "CNNA_Phase_3.0129_CofinalSpine_FullProject.zip",
+  "host_baseline": "99274a615cd0a953b7f2b45011d514860c5ab787be77a280b0d8e52b29a629ba",
+  "excluded_self_and_manifest": true,
+  "changes": [
+    {
+      "path": "CONTINUUM_RESEARCH/MAIN_THREAD.json",
+      "before": "efcd658da4e8329f3e015e2c023350bcbdaba01d98c4f3e891eb1d1c2793ee91",
+      "after": "a22780d60a236b7c638146f0b2b15b250f6306348472e72e2761f1c8921b2c90"
+    },
+    {
+      "path": "CONTINUUM_RESEARCH/SOURCE_ANCHORS.tsv",
+      "before": "3a99bb2832dd114964dfce67a0d7d6ae3743fd463d4a19661d42e02c213741d1",
+      "after": "f01e3dabed422812ca145b1f6804675ca6c3cbf56fa38c3253fa2ea27209d6f7"
+    },
+    {
+      "path": "CONTINUUM_RESEARCH/STRUCTURE_INDEX.tsv",
+      "before": "d041cb6f7270b48fc5db260914fee79d5f2979c0c9d2cb7a906725ec91c17783",
+      "after": "98c98a94aefd330f07aac2881423af6f4011b61cedec4300b7ae75162eccbd71"
+    },
+    {
+      "path": "CONTINUUM_RESEARCH/UNIFIED_THREAD.json",
+      "before": "a78b9c89079dc79b49b0244d7fbe0b7052ffa733a1a8a22c2c383f17f0f4eca2",
+      "after": "c7b1f101ba8562b9d7826c58b84e59809ef8cf8251f4310eac402eb9ac94bd2a"
+    },
+    {
+      "path": "PHASE_II/HAUPTFADEN_HILBERT_R79/CURRENT_KERNEL/PROVENANCE.json",
+      "before": "8f32b51cdadfdb145465186158f3efd58b151053b444935ac47cc695b04d4b83",
+      "after": "3b1f324ff0a8bfd57fd1483d54117f91be5ee391600a90d8071c86d1565e37d9"
+    },
+    {
+      "path": "PHASE_II/HAUPTFADEN_HILBERT_R79/CURRENT_KERNEL/graph.tsv",
+      "before": "9e60347ab85a9558b6a2140dd0e79270200d63f3fea74997fb90e412f8a7fd1d",
+      "after": "a12aa0a6a6bbd3fc2516dab73cba61afcc9600dc7ccce790a1e694bc548c5955"
+    },
+    {
+      "path": "PHASE_II/KNOWLEDGE_BASE_REV43/GENERATED/KNOWLEDGE_PROJECTION.json",
+      "before": "f87a99ef716660589e7dfd38c5234217c7e45cdfd07ba51b3ee9114865a9700f",
+      "after": "16c96a117f476bcb8e127445bd82f26706de1830a1d4ac267316f716bab67373"
+    },
+    {
+      "path": "PHASE_II/KNOWLEDGE_BASE_REV43/GENERATED/VALIDATION_REPORT.json",
+      "before": "8d2a60f51b56b8b601dd09d0f5993af9099b9399525bda009a19b879b3a8533a",
+      "after": "c5ea0e421b609197947fbb219b9355072c909a8940dd2f921fbf20778b1fbd9c"
+    },
+    {
+      "path": "PHASE_II/KNOWLEDGE_CHAIN_ARCHIVES.json",
+      "before": "b8a1cfc83362a93d74f46b9cd0ae86de29276b135f82f92fd7826f942f2c4a3b",
+      "after": "92ddb157f839431481f1363ac5c8df82733ad7e42c2d9ed26d17735effdb6780"
+    },
+    {
+      "path": "PHASE_III/Phase3_0125/ENDPOINT_POLICY.json",
+      "before": "adeaad7909f4c02421306047f27a842a5fceb8604afe5ff02d98e92bcf038a84",
+      "after": "f5e9cc98bf2ab6e4fe3e1f84738e764ed403cabd015ed684d684eb074f1807c5"
+    },
+    {
+      "path": "PHASE_III/Phase3_0130/ArityCofinality.lean",
+      "before": null,
+      "after": "789956c71814ab02e050e4ad7e7fb4b96c8502bba46bb172e995a44965c74de3"
+    },
+    {
+      "path": "PHASE_III/Phase3_0130/CANDIDATE_INDEX.tsv",
+      "before": null,
+      "after": "2c92cb9b0b188e8541597a131a486638f8f50e3c99921e35043cf78c2d7e808b"
+    },
+    {
+      "path": "PHASE_III/Phase3_0130/CLAUDE_DELTA.md",
+      "before": null,
+      "after": "335cf59c9887defd0a2910028c591d4dd6f302116bc5e886225b1201d4ee864f"
+    },
+    {
+      "path": "PHASE_III/Phase3_0130/DiagonalWindow.lean",
+      "before": null,
+      "after": "dee5bde7ce82b74d1597816308b4aa2fcacfbccf426078b99a03b3bc261d234e"
+    },
+    {
+      "path": "PHASE_III/Phase3_0130/EssentialSign.lean",
+      "before": null,
+      "after": "6a7852c30ed836c7d56b29823d3352b168112fe45772630b047eaff5a2c0f5c0"
+    },
+    {
+      "path": "PHASE_III/Phase3_0130/HOST_EVIDENCE/CLAUDE_TO_CHATGPT_PHASE3_0129_HOST_REVIEW.md",
+      "before": null,
+      "after": "a9343668adf924c74f73e7634771887cdf7969ceec46cbecff524c3c302ad5fb"
+    },
+    {
+      "path": "PHASE_III/Phase3_0130/HOST_EVIDENCE/CNNA_Phase_3.0128_Diagonal_and_Closure_Review.zip",
+      "before": null,
+      "after": "d9db164546229553d09cb55bc29a1e38025e8f9a399f0c0694bec09e1610927f"
+    },
+    {
+      "path": "PHASE_III/Phase3_0130/HOST_EVIDENCE/HOST_BASELINE_3.0129.json",
+      "before": null,
+      "after": "99274a615cd0a953b7f2b45011d514860c5ab787be77a280b0d8e52b29a629ba"
+    },
+    {
+      "path": "PHASE_III/Phase3_0130/HOST_EVIDENCE/HOST_PASS.txt",
+      "before": null,
+      "after": "b5d09cdea5207988ec443075fdbd23035377180962e862bad32c1cda0c25cd0b"
+    },
+    {
+      "path": "PHASE_III/Phase3_0130/HOST_EVIDENCE/HOST_STATUS_3.0129.tsv",
+      "before": null,
+      "after": "c7cb63f1a1ee09f68dd3c51a7bf785a3f46ba4d91d847e8971f5f53e7aa9c5fd"
+    },
+    {
+      "path": "PHASE_III/Phase3_0130/HOST_EVIDENCE/INTEGRATION_PLAN.json",
+      "before": null,
+      "after": "20ba45307c67f481ad7ab2a328c6c59ab7ef85d5b8951ae7b54b277c630619f2"
+    },
+    {
+      "path": "PHASE_III/Phase3_0130/HOST_EVIDENCE/ISOLATED_CANDIDATE_INDEX_3.0129.tsv",
+      "before": null,
+      "after": "3097cb06288ec784ab8428c940e0ae06c0bde07c14c0b07728cf8d6f22752d40"
+    },
+    {
+      "path": "PHASE_III/Phase3_0130/HOST_EVIDENCE/KNOWLEDGE_MERGE.json",
+      "before": null,
+      "after": "1f0b19aa74d47c782e26cacd75d8bafc247ae6f9bde8f2da45edb48d9d2848ff"
+    },
+    {
+      "path": "PHASE_III/Phase3_0130/HOST_EVIDENCE/Phase3_0129_HOSTLOGS.zip",
+      "before": null,
+      "after": "e115b5c6e131828086a02398c238932380cef8d8b7d179f2c541af2ba0ba733c"
+    },
+    {
+      "path": "PHASE_III/Phase3_0130/HOST_EVIDENCE/Phase3_0129_HOSTTEST_DiagonalFamily.lean",
+      "before": null,
+      "after": "5fb167a8d5a276ba664102222662383a76d58bcbcfea3761741a5b263fdcabbf"
+    },
+    {
+      "path": "PHASE_III/Phase3_0130/HOST_EVIDENCE/Phase3_0129_countercheck.ipynb",
+      "before": null,
+      "after": "eb12a2373e0f25587ae8245b57c765bcd0ecd8df1835cfd4594c5ca656b0c869"
+    },
+    {
+      "path": "PHASE_III/Phase3_0130/HOST_EVIDENCE/delta_premises.log",
+      "before": null,
+      "after": "a5dfc43416d1f1fa7f74e3603027d45893b06a8c246e32971f727b199b92a3e3"
+    },
+    {
+      "path": "PHASE_III/Phase3_0130/HOST_EVIDENCE/graph.tsv",
+      "before": null,
+      "after": "6ad288e35e562ca3dbc6bd65c8be280c7d0287021a60ed49703b77a62305204e"
+    },
+    {
+      "path": "PHASE_III/Phase3_0130/MonotoneDiagonal.lean",
+      "before": null,
+      "after": "5fb167a8d5a276ba664102222662383a76d58bcbcfea3761741a5b263fdcabbf"
+    },
+    {
+      "path": "PHASE_III/Phase3_0130/RESEARCH_FINDINGS.md",
+      "before": null,
+      "after": "39cc5974d8f0ab97d0abba85cee254be22e14045bd5b8c90f6bd18a195454f39"
+    },
+    {
+      "path": "PHASE_III/Phase3_0130/SOURCE_PROVENANCE.md",
+      "before": null,
+      "after": "8c969f692fc43ef72d87e7cf15501b14171b9c57d0aafa450623771202e99bda"
+    },
+    {
+      "path": "PHASE_III/Phase3_0130/STAGING.json",
+      "before": null,
+      "after": "90c51885d17ed65eface3b6def9d3573649f3711f2a72ab38e6f31f71c252025"
+    },
+    {
+      "path": "PHASE_III/Phase3_0130/WindowTransport.lean",
+      "before": null,
+      "after": "f23b4cbd57ffc42836a23dcc6f6516f185054b2cccdfb38ca9060aac85dfbe36"
+    },
+    {
+      "path": "RESEARCH_REGISTRY.json",
+      "before": "8786daa7f369286d5c5501c86f17113899de975973501fe176edc81238810850",
+      "after": "1ca10f770ba03a5a2b698fe13d940eeb892c9acceb6366fbc08a70eba461395e"
+    },
+    {
+      "path": "lakefile.toml",
+      "before": "20c721f08655960379e93b95c0c971ebdc36ab43b04060c6b858c93805001b8c",
+      "after": "1e5bb613f06242b031f69ac47f656e81d57071c2331d3d673c77d6ac5903a341"
+    },
+    {
+      "path": "tools/export/ExportDeps_All.lean",
+      "before": "14d5849ece0afc7238a50d42547570ddb42fb6e8e0b74205b2b30ed0a1297857",
+      "after": "7e9df8b413387f8577aad7f452e1955b186fc4eb98f8c57b8e65ec56f035efb8"
+    },
+    {
+      "path": "tools/export/PROJECT_MODULES.tsv",
+      "before": "76873301761a8d40c704fa64ae49d68522549fadb4b6c21f3e60b79a88e08ce1",
+      "after": "4758309b7530d1bb275ae4233b64c304a86d0db4423f0f1cffd79e6b76e7fae6"
+    },
+    {
+      "path": "tools/fadenkarte/FAEDEN_KONFIG.json",
+      "before": "2e470bb651774c1fa957b3775227bd2facc5c6a7bd4d28c8d57ec1494f3b617e",
+      "after": "057ddd3d41354c53b4f847e77703ee9b1b4be4256243b7cb7023324c08e9e867"
+    },
+    {
+      "path": "tools/host/check_staged.py",
+      "before": "cf77ef4f56b9ec931b9bdaa460c250a796ac40cfa47e32d42ec3601811f2f890",
+      "after": "1756580827fb6cfa16ee7680a92c566c037a0b3c1af47180b1ce8e8ad1f45a67"
+    },
+    {
+      "path": "tools/host/integrate_0130.sh",
+      "before": null,
+      "after": "8525fc5a387e15cd4fff696dee774bdabac19fa428ddb659233e77789c455c7b"
+    },
+    {
+      "path": "tools/host/prepare_0130.py",
+      "before": null,
+      "after": "ddc7adde9f105dbe8648c84deec82b4c4ed1385db6c9b27cf79a2060f267c549"
+    }
+  ]
+}

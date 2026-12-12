@@ -1,0 +1,28 @@
+{
+  "baseline": "incremental:652955821853cca2",
+  "last_full_release": "3.0004",
+  "changed": [
+    "Phase3_0182.GenesisCofinalComplements",
+    "Phase3_0182.GenesisPrimitiveEndpointCapacity",
+    "Phase3_0182.GenesisPrimitiveHistoryCapacity",
+    "Phase3_0182.GenesisR249DarkReflection"
+  ],
+  "affected": [
+    "Phase3_0182.GenesisCofinalComplements",
+    "Phase3_0182.GenesisPrimitiveEndpointCapacity",
+    "Phase3_0182.GenesisPrimitiveHistoryCapacity",
+    "Phase3_0182.GenesisR249DarkReflection"
+  ],
+  "optional_libraries": [],
+  "math_audit": [
+    "Phase3_0182.GenesisCofinalComplements",
+    "Phase3_0182.GenesisPrimitiveEndpointCapacity",
+    "Phase3_0182.GenesisPrimitiveHistoryCapacity",
+    "Phase3_0182.GenesisR249DarkReflection"
+  ],
+  "technical_audits": [],
+  "scope": "source delta plus reverse import closure; no fresh global premise/T/V export",
+  "baseline_sha256": "5c51e2ff3c4cd2bf27d94779e79bd37879bdbb676aee4f9bf2dab2428154fde2",
+  "premise_export_requested": true,
+  "graph_export_requested": true
+}

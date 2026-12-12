@@ -1,0 +1,22 @@
+certificate 420 PASS
+counterexample_missing_boundary 1 PASS
+counterexample_trivial_intersection 1 PASS
+cylinder_integral 25 PASS
+cylinder_mass 25 PASS
+cylinder_refinement 25 PASS
+inverse_on_mean_zero 103 PASS
+kernel_constant 12 PASS
+kernel_eigenmode 280 PASS
+mode_count 12 PASS
+pair_bound 420 PASS
+pair_identity 420 PASS
+potential_bound 160 PASS
+potential_degree 160 PASS
+radial_exact_tail 160 PASS
+radial_nested 6 PASS
+radial_positivity 160 PASS
+sharp_cut 24 PASS
+spectral_cut 36 PASS
+trace_inverse 10 PASS
+trace_square 10 PASS
+TOTAL 2470 PASS (finite exact rational model; not Lean)

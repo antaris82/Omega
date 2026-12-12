@@ -1,0 +1,5 @@
+Traceback (most recent call last):
+  File "/tmp/p36/CNNA_Phase_3.0005/PHASE_II/PREMISE_ATTACK_REV45/check_policy.py", line 16, in <module>
+    assert {x['head'] for x in b}=={k for k,v in r['praemissen_klassen'].items() if v['kanonizitaet']=='ungeklaert'}
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError

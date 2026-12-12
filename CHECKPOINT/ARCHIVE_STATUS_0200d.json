@@ -1,0 +1,16 @@
+{
+  "cold_archive": "CNNA_3.0200d_Historical_Evidence.tar.xz",
+  "cold_archive_sha256": "c09f0cd978f2d64ce8eed51754bd5e48845e200981a130b791c656d90a4155e3",
+  "externalised_files": 683,
+  "externalised_original_zip_payload_bytes": 16649542,
+  "externalised_uncompressed_bytes": 86384082,
+  "index_sha256": "189ffb913c97248c7150c4b28eb40529dccb7172a8a969d65d027191c9c99a9e",
+  "original_archive": "CNNA_3.0200d_Provenance_FullProject.zip",
+  "original_archive_sha256": "5ef6fa74a8408576ea17918af7299157c0f4011846360785b4015fec22d91a3e",
+  "original_files": 9144,
+  "original_manifest_sha256": "be2098b5dd3035cd8e4e39f662e405e9b594c4bbfe9abf5b78f67b5797c6a872",
+  "replaced_policy_files": 2,
+  "schema": "cnna.historical_compaction.v1",
+  "scope": "Historical raw evidence only. No Lean source, registry, current export, graph delta, premise log, current host baseline or current runner removed or altered.",
+  "unique_cold_objects": 538
+}

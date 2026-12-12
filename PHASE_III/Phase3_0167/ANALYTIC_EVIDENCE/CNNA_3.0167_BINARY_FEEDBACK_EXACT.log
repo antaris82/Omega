@@ -1,0 +1,18 @@
+2 -G**2/16
+3 G*(13*G - 36)/144
+p>=4 0 0
+diagonal 0 0
+PASS: symbolic cancellation of all parent rows for arbitrary q >= 4.
+xy 3/2 yy 3 zz 3/4
+3 -3/32
+4 -53/1296
+5 -107/5184
+6 -179/14400
+7 -269/32400
+8 -377/63504
+9 -503/112896
+10 -647/186624
+11 -809/291600
+12 -989/435600
+PASS: exact actual-profile q rows 3..12, deeper grade scaling, rational feedback lower bound and prior epsilon.
+PASS: four unit probes, mixed and simplex pairings, ten sectors, exact beta = 29/831635093520.

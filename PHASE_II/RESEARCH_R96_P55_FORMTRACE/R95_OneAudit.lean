@@ -1,0 +1,34 @@
+import ConsolidatedR95.P55TernaryLift
+
+#print axioms LocalStar.Rootless.p55H_trunc_zero
+#print axioms LocalStar.Rootless.p55H_trunc_step
+#print axioms LocalStar.Rootless.p55H_layerAmplitude_balanced
+#print axioms LocalStar.Rootless.p55H_layerPot_values
+#print axioms LocalStar.Rootless.p55H_layerPot_balanced
+#print axioms LocalStar.Rootless.p55H_constantPot_balanced
+#print axioms LocalStar.Rootless.p55H_trunc_balanced
+#print axioms LocalStar.Rootless.p55H_trunc_balance_fixed
+#print axioms LocalStar.Rootless.p55H_trunc_cauchy
+#print axioms LocalStar.Rootless.p55H_stage
+#print axioms LocalStar.Rootless.r95C_blockLift
+#print axioms LocalStar.Rootless.r95C_zeroLift
+#print axioms LocalStar.Rootless.r95C_blockPotSumLift
+#print axioms LocalStar.Rootless.r95C_trunc_nil
+#print axioms LocalStar.Rootless.r95C_lift_exterior
+#print axioms LocalStar.Rootless.r95C_trunc_exterior
+#print axioms LocalStar.Rootless.r95C_trunc_step_lift
+#print axioms LocalStar.Rootless.r95C_converges_eventually
+#print axioms LocalStar.Rootless.r95C_stagePotential_of_eventually
+#print axioms LocalStar.Rootless.r95C_binDepth
+#print axioms LocalStar.Rootless.r95C_layer_at
+#print axioms LocalStar.Rootless.r95C_layer_off
+#print axioms LocalStar.Rootless.r95C_constLift
+#print axioms LocalStar.Rootless.r95C_lift_binarySuffix
+#print axioms LocalStar.Rootless.r95C_layer_deep
+#print axioms LocalStar.Rootless.r95C_trunc_stable
+#print axioms LocalStar.Rootless.r95C_lift_pureBinary
+#print axioms LocalStar.Rootless.r95C_bin_no_two
+#print axioms LocalStar.Rootless.r95C_lift_exit
+#print axioms LocalStar.Rootless.r95C_stage_pureBinary
+#print axioms LocalStar.Rootless.r95C_stage_exit
+#print axioms LocalStar.Rootless.r95C_stage_exterior

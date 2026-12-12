@@ -1,0 +1,235 @@
+{
+  "phase": "3.0117",
+  "reuse_anchors": [
+    {
+      "path": "Interfaces/LocalGlobalBridge/Rootless_Global/G446FiniteHaarBlockDecomposition.lean",
+      "line": 99,
+      "head": "theorem omegaBalancedPot_block_decomposition (b : TreeN) (p : FinPot (TreeN.succ (TreeN.succ b)))",
+      "sha256": "4812df2b149bc7455b37a2e2e5d51082f571afa0ab37bc8043a20c13481cce3d"
+    },
+    {
+      "path": "Interfaces/LocalGlobalBridge/Rootless_Global/G537HaarAnchoredStageOrder.lean",
+      "line": 28,
+      "head": "theorem omegaHaarAnchorLE_trans (a d s : OmegaHaarAnchorIndex) (h : OmegaHaarAnchorLE a d)",
+      "sha256": "55f456f887fa0f0807136e48d04a000a41cfa9d60e402153d98668f2e76b3d0a"
+    },
+    {
+      "path": "Interfaces/LocalGlobalBridge/Rootless_Global/G537HaarAnchoredStageOrder.lean",
+      "line": 32,
+      "head": "theorem omegaHaarAnchorLE_common (a d : OmegaHaarAnchorIndex) :",
+      "sha256": "55f456f887fa0f0807136e48d04a000a41cfa9d60e402153d98668f2e76b3d0a"
+    },
+    {
+      "path": "Interfaces/LocalGlobalBridge/Rootless_Global/G707HaarDirectedResponseConvergence.lean",
+      "line": 49,
+      "head": "theorem r185Directed_response_energy (p : OmegaNode TreeN.zero) (U : OmegaHaarNamedEnergyCompletion p) (k : TreeN) :",
+      "sha256": "2dcc9f9b438ef54d77d201f3619b586a113fb479469a7e6757ecd6182fbb6b2c"
+    },
+    {
+      "path": "Interfaces/LocalGlobalBridge/Rootless_Global/G718HaarUnrestrictedFixedVectors.lean",
+      "line": 45,
+      "head": "theorem r186AllProjectors_zero (p : OmegaNode TreeN.zero) (U : OmegaHaarNamedEnergyCompletion p)",
+      "sha256": "3e5db8430d2ebbea3e53ab3311c7b46605ae724cf8bb1c37a1028d782abd4a93"
+    },
+    {
+      "path": "PHASE_II/RESEARCH_R228_P55_CLASSIFICATION/R228_FiniteBlocks.lean",
+      "line": 24,
+      "head": "theorem r228_finite_congr (p : OmegaNode TreeN.zero) (a : OmegaHaarAnchorIndex)",
+      "sha256": "6e1c1189cf51c25300b94aa44247ac2af24dceea815542c7b70eb6b69b9f4f44"
+    },
+    {
+      "path": "PHASE_II/RESEARCH_R228_P55_CLASSIFICATION/R228_FiniteBlocks.lean",
+      "line": 32,
+      "head": "theorem r228_finite_add (p : OmegaNode TreeN.zero) (a : OmegaHaarAnchorIndex)",
+      "sha256": "6e1c1189cf51c25300b94aa44247ac2af24dceea815542c7b70eb6b69b9f4f44"
+    },
+    {
+      "path": "PHASE_II/RESEARCH_R228_P55_CLASSIFICATION/R228_P55Classification.lean",
+      "line": 215,
+      "head": "theorem r228_constant_zero (p : OmegaNode TreeN.zero) (a : OmegaHaarAnchorIndex) (c : QStar) :",
+      "sha256": "9fd73fca192d4826def84059431eaf9a3dcef87c05ee3eb8ee42772d414a626e"
+    },
+    {
+      "path": "PHASE_II/RESEARCH_R228_P55_CLASSIFICATION/R228_SectorFiniteDensity.lean",
+      "line": 126,
+      "head": "theorem r228_fixed_finite_approx (p : OmegaNode TreeN.zero) (a : OmegaHaarAnchorIndex)",
+      "sha256": "7349e6e82262b855199d585fd2cd1794174de72773bb0dc1454a81f1581e08da"
+    },
+    {
+      "path": "PHASE_II/RESEARCH_R249_GENERAL_BLOCKS/R249C_PathProjectors.lean",
+      "line": 195,
+      "head": "theorem r249C_lambda_closed (b d k : TreeN) :",
+      "sha256": "bbaa002a839f60ede5adcf39da587ff5bd4205294b6e7bf1940b4dbb65e02c73"
+    },
+    {
+      "path": "PHASE_II/RESEARCH_R249_GENERAL_BLOCKS/R249_AncestorInvariance.lean",
+      "line": 30,
+      "head": "theorem r249_eta_cons (o : OmegaNode TreeN.zero) (b : TreeN) (c : Child (r248Arity b)) (\u03c0 : R248Word b) :",
+      "sha256": "6565bb4800b50aa2d56ba69d802eaffd0603e7622cecaa60438ec2d63d7803cb"
+    },
+    {
+      "path": "PHASE_II/RESEARCH_R249_GENERAL_BLOCKS/R249_BlockPairing.lean",
+      "line": 107,
+      "head": "theorem r249_amp_other (b : TreeN) (c j : Child (r248Arity b)) (hne : j \u2260 c) :",
+      "sha256": "8105e23da0b9a3cd67f8f11e7592801c686d081fe78b1c8ac0062e1ba76f75a5"
+    },
+    {
+      "path": "PHASE_II/RESEARCH_R251_GEOMETRIC_CLASSIFICATION/R251_SectorGeometry.lean",
+      "line": 153,
+      "head": "theorem r251_sector_cases (a d : OmegaHaarAnchorIndex) :",
+      "sha256": "0eed9c06e62efd757a9bc29c65609b70a83ee61a30dd1adefa6bf15d80df71f5"
+    },
+    {
+      "path": "PHASE_II/RESEARCH_R252_GENERAL_COMPLEX_SUPPORT/R252_PathSupport.lean",
+      "line": 19,
+      "head": "def r252PathData (o : OmegaNode TreeN.zero) (b d : TreeN) (hlt : TreeN.PathLT b d)",
+      "sha256": "e729ec17066d39b54813c1d1dca824dd851b3ba08b4fe2351a89ba6235979d3b"
+    },
+    {
+      "path": "PHASE_II/RESEARCH_R252_GENERAL_COMPLEX_SUPPORT/R252_PathSupport.lean",
+      "line": 71,
+      "head": "theorem r252_commute_on_kernel (D : R252RankData o a d) (X : R174Vector o) (hX : r252J D X = omegaHaarCompletion_zero o) :",
+      "sha256": "e729ec17066d39b54813c1d1dca824dd851b3ba08b4fe2351a89ba6235979d3b"
+    },
+    {
+      "path": "PHASE_II/RESEARCH_R252_GENERAL_COMPLEX_SUPPORT/R252_RankOneSupport.lean",
+      "line": 209,
+      "head": "theorem r252_C_image (D : R252RankData o a d) (Y : R174Vector o) :",
+      "sha256": "abba3d6be47c84c6c728174e3887e044f536095712686f63621f6665578ac81f"
+    },
+    {
+      "path": "PHASE_II/RESEARCH_R252_GENERAL_COMPLEX_SUPPORT/R252_RebaseSupport.lean",
+      "line": 39,
+      "head": "theorem r252_rebase_commutator (p t : OmegaNode TreeN.zero) (a d : OmegaHaarAnchorIndex) (X : R174Vector p) :",
+      "sha256": "41c602a7859819ce31040b11c03a088a5d8e08be460aefdfa93271fc019a1026"
+    },
+    {
+      "path": "PHASE_III/Phase3_0099/RankFamilyBridge.lean",
+      "line": 30,
+      "head": "theorem p3cw_eta_parent_overlap (c d : C) (w : R248Word b) : E (\u03b7 (c::d::w)) (\u03b7 (d::w)) \u2260 \ud835\udfd8 := by",
+      "sha256": "af9b968f7c2cd382e47a649d53291d1624beb338b1562132c6747517f92c0559"
+    },
+    {
+      "path": "PHASE_III/Phase3_0099/RankFamilyBridge.lean",
+      "line": 37,
+      "head": "theorem p3cw_eta_root_pair (c d : C) : E (\u03b7 [c]) (\u03b7 [d]) = TreeR.ofQ (r249Amplitude b c d.idx) := by",
+      "sha256": "af9b968f7c2cd382e47a649d53291d1624beb338b1562132c6747517f92c0559"
+    },
+    {
+      "path": "PHASE_III/Phase3_0099/RankFamilyBridge.lean",
+      "line": 41,
+      "head": "theorem p3cw_eta_root_overlap (c d : C) : E (\u03b7 [c]) (\u03b7 [d]) \u2260 \ud835\udfd8 := by",
+      "sha256": "af9b968f7c2cd382e47a649d53291d1624beb338b1562132c6747517f92c0559"
+    },
+    {
+      "path": "PHASE_III/Phase3_0100/GlobalCommutant.lean",
+      "line": 21,
+      "head": "theorem p3cx_eta_at_pair (a : OmegaHaarAnchorIndex) (u v : R248Word a.b) :",
+      "sha256": "7f62f3dc49ac5025c82056effecf46fdd71d7deaa83a121a4c6b45fa3ff2e400"
+    },
+    {
+      "path": "PHASE_III/Phase3_0100/GlobalCommutant.lean",
+      "line": 25,
+      "head": "theorem p3cx_eta_at_fixed (a : OmegaHaarAnchorIndex) (w : R248Word a.b) : P a (p3cxEtaAt p a w) = p3cxEtaAt p a w := by",
+      "sha256": "7f62f3dc49ac5025c82056effecf46fdd71d7deaa83a121a4c6b45fa3ff2e400"
+    },
+    {
+      "path": "PHASE_III/Phase3_0100/GlobalCommutant.lean",
+      "line": 29,
+      "head": "theorem p3cx_eta_at_root_unit (a : OmegaHaarAnchorIndex) (c : Child (r248Arity a.b)) : E (p3cxEtaAt p a [c]) (p3cxEtaAt p a [c]) = \ud835\udfd9 := by",
+      "sha256": "7f62f3dc49ac5025c82056effecf46fdd71d7deaa83a121a4c6b45fa3ff2e400"
+    },
+    {
+      "path": "PHASE_III/Phase3_0100/GlobalCommutant.lean",
+      "line": 32,
+      "head": "theorem p3cx_eta_at_total (a : OmegaHaarAnchorIndex) (U : H) (hf : P a U = U)",
+      "sha256": "7f62f3dc49ac5025c82056effecf46fdd71d7deaa83a121a4c6b45fa3ff2e400"
+    },
+    {
+      "path": "PHASE_III/Phase3_0100/GlobalCommutant.lean",
+      "line": 50,
+      "head": "theorem p3cx_eta_at_rank_normalized (a : OmegaHaarAnchorIndex) (c : Child (r248Arity a.b)) (w : R248Word a.b) :",
+      "sha256": "7f62f3dc49ac5025c82056effecf46fdd71d7deaa83a121a4c6b45fa3ff2e400"
+    },
+    {
+      "path": "PHASE_III/Phase3_0100/RankBlockSpan.lean",
+      "line": 41,
+      "head": "theorem p3cx_block_add (w : W) (A D : TreeN \u2192 QStar) (hA : bal A) (hD : bal D) :",
+      "sha256": "28152b14da9de858ebc6b0857d7469345db358376892bab08d88b1e1b2252dbf"
+    },
+    {
+      "path": "PHASE_III/Phase3_0100/RankBlockSpan.lean",
+      "line": 79,
+      "head": "theorem p3cx_block_scale (w : W) (a : QStar) (A : TreeN \u2192 QStar) (hA : bal A) :",
+      "sha256": "28152b14da9de858ebc6b0857d7469345db358376892bab08d88b1e1b2252dbf"
+    },
+    {
+      "path": "PHASE_III/Phase3_0100/RankBlockSpan.lean",
+      "line": 103,
+      "head": "theorem p3cx_frame_amplitude (A : TreeN \u2192 QStar) (hA : bal A) (j : C) :",
+      "sha256": "28152b14da9de858ebc6b0857d7469345db358376892bab08d88b1e1b2252dbf"
+    },
+    {
+      "path": "PHASE_III/Phase3_0100/RankBlockSpan.lean",
+      "line": 113,
+      "head": "theorem p3cx_frame_balanced (A : TreeN \u2192 QStar) (L : List C) : bal (p3cxFrameAmplitude b A L) := by",
+      "sha256": "28152b14da9de858ebc6b0857d7469345db358376892bab08d88b1e1b2252dbf"
+    },
+    {
+      "path": "PHASE_III/Phase3_0105/Memory.lean",
+      "line": 44,
+      "head": "theorem cnnaMemory_exact_eliminate (T : H \u2192 H) (hT : \u2200 X Y, T (A X Y) = A (T X) (T Y))",
+      "sha256": "292558172ff91eb1c26dffe357fac199d967859680fae09414e4c66fdba8dc68"
+    },
+    {
+      "path": "PHASE_III/Phase3_0112/ResidualCells.lean",
+      "line": 36,
+      "head": "theorem cnna111_sibling_anchors_disjoint (o : OmegaNode TreeN.zero) (b c d : TreeN) (hne : c \u2260 d) :",
+      "sha256": "70e590064221a7367f261d87514834c69d21b7f1b8ddf69b81f7dcb0abf8a7b7"
+    },
+    {
+      "path": "PHASE_III/Phase3_0115/ResidualCoherence.lean",
+      "line": 91,
+      "head": "theorem cnna113_residual_at_fixed (o : OmegaNode TreeN.zero) (b d : TreeN)",
+      "sha256": "f2e06865b21bb40c7f2f9a85919e1b1e9b13bf15b0543c68e8eadd2c648121c5"
+    },
+    {
+      "path": "PHASE_III/Phase3_0116/AngleBridge.lean",
+      "line": 34,
+      "head": "theorem p3dn_residual_at_commutator (b d : TreeN) (h : TreeN.PathLE b d)",
+      "sha256": "48863914be9c047f4977b1e9e53eea4d29bd8899d8cd50d6ee1ce5438e412dec"
+    },
+    {
+      "path": "PHASE_III/Phase3_0116/EscapeBank.lean",
+      "line": 61,
+      "head": "theorem cnna_bank_mode_pair_zero (o : OmegaNode TreeN.zero) (b d : TreeN) (h : TreeN.PathLE b d)",
+      "sha256": "bb2fa7b867b5814f5c4d70f1a2b8a619f192ac4fe3f057d320e2eea69d6754e8"
+    },
+    {
+      "path": "PHASE_III/Phase3_0116/EscapeBank.lean",
+      "line": 74,
+      "head": "theorem cnna_escape_history_actual (o : OmegaNode TreeN.zero) (b d : TreeN)",
+      "sha256": "bb2fa7b867b5814f5c4d70f1a2b8a619f192ac4fe3f057d320e2eea69d6754e8"
+    },
+    {
+      "path": "PHASE_III/Phase3_0116/PrimitiveWordGroup.lean",
+      "line": 42,
+      "head": "theorem p3dn_word_append (w v : List OmegaHaarAnchorIndex) (x : H) :",
+      "sha256": "15355efe846a66ee812ea5f3896cfd421f7b96fa3f8c49b678ec93521188accd"
+    },
+    {
+      "path": "PHASE_III/Phase3_0116/PrimitiveWordGroup.lean",
+      "line": 75,
+      "head": "theorem p3dn_word_pair_inverse (w : List OmegaHaarAnchorIndex) (x y : H) :",
+      "sha256": "15355efe846a66ee812ea5f3896cfd421f7b96fa3f8c49b678ec93521188accd"
+    },
+    {
+      "path": "PHASE_III/Phase3_0116/ResidualEscape.lean",
+      "line": 120,
+      "head": "theorem cnna_escape_step_actual (o : OmegaNode TreeN.zero) (b d : TreeN)",
+      "sha256": "39848aec6913f2c93b7c03439a50990a37512f2217f6da5fd71d8b83a174b0b7"
+    }
+  ],
+  "scope": "Actual plane connectivity, finite-arity bank, word support and recovery; analytic Hilbert comparisons separate.",
+  "missing": []
+}

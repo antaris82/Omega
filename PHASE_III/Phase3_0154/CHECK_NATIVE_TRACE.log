@@ -1,0 +1,6 @@
+Descent steps 15 scale 9 peak 21 endpoint (0, 9, 0, 0, 0)
+Right steps 15 scale 9 peak 21 endpoint (0, 0, -9, 0, 0)
+Sibling steps 24 scale 9 peak 21 endpoint (0, 0, -9, 0, 0)
+PASS 54 actual native trace rows
+PASS 45 two-lane nonzero-marker prefixes (exact trace data, not a carrier proof)
+PASS 3375 exact cross-Gram pairs in the derived orthonormal Haar model

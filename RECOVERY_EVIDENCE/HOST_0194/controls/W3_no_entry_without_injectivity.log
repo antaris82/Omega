@@ -1,0 +1,8 @@
+/home/claude/p3gw/controls/W3_no_entry_without_injectivity.lean:19:18: error: Application type mismatch: The argument
+  he
+has type
+  T (cnnaMemory_iter p T n x) = r
+but is expected to have type
+  cnnaMemory_iter p T n x = r
+in the application
+  ih.mp he

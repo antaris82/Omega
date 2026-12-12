@@ -1,0 +1,179 @@
+{
+  "scope": "Actual productive graph paths; null is no exported path found, not independence. Candidate source references separate.",
+  "paths": [
+    {
+      "start": "r164MarkedShell_adjacent_angle",
+      "end": "r164ShellProjection_transfer",
+      "path": [
+        {
+          "source": "LocalStar.Rootless.r164MarkedShell_adjacent_angle",
+          "kind": "V",
+          "target": "LocalStar.Rootless.r164ShellProjection_angle"
+        },
+        {
+          "source": "LocalStar.Rootless.r164ShellProjection_angle",
+          "kind": "V",
+          "target": "LocalStar.Rootless.r164ShellProjection_compression"
+        },
+        {
+          "source": "LocalStar.Rootless.r164ShellProjection_compression",
+          "kind": "V",
+          "target": "LocalStar.Rootless.r164ShellProjection_transfer"
+        }
+      ]
+    },
+    {
+      "start": "r164ShellProjection_transfer",
+      "end": "r164EdgeCoord",
+      "path": [
+        {
+          "source": "LocalStar.Rootless.r164ShellProjection_transfer",
+          "kind": "T",
+          "target": "LocalStar.Rootless.r164EdgeCoord"
+        }
+      ]
+    },
+    {
+      "start": "r164ShellProjection_idem",
+      "end": "r164EdgeProjection_idem",
+      "path": [
+        {
+          "source": "LocalStar.Rootless.r164ShellProjection_idem",
+          "kind": "V",
+          "target": "LocalStar.Rootless.r164ShellProjection_edgeProjection_fixed"
+        },
+        {
+          "source": "LocalStar.Rootless.r164ShellProjection_edgeProjection_fixed",
+          "kind": "V",
+          "target": "LocalStar.Rootless.r164EdgeProjection_idem"
+        }
+      ]
+    },
+    {
+      "start": "omegaMarkedHaar_free_center_min",
+      "end": "omegaMarkedHaar_energy_decomposition",
+      "path": null
+    },
+    {
+      "start": "omegaFiniteFreeResponse_energy_pos_of_unit_data",
+      "end": "omegaEnergyBound_pos_of_different_values",
+      "path": [
+        {
+          "source": "LocalStar.Rootless.omegaFiniteFreeResponse_energy_pos_of_unit_data",
+          "kind": "V",
+          "target": "LocalStar.Rootless.omegaFiniteFreeResponse_energy_pos_of_distinct_data"
+        },
+        {
+          "source": "LocalStar.Rootless.omegaFiniteFreeResponse_energy_pos_of_distinct_data",
+          "kind": "V",
+          "target": "LocalStar.Rootless.omegaEnergyBound_pos_of_different_values"
+        }
+      ]
+    },
+    {
+      "start": "omegaFiniteFreeResponse_affine_computedHull",
+      "end": "omegaFiniteFreeResponse_computedHull_orthogonal",
+      "path": [
+        {
+          "source": "LocalStar.Rootless.omegaFiniteFreeResponse_affine_computedHull",
+          "kind": "V",
+          "target": "LocalStar.Rootless.omegaFiniteFreeResponse_computedHull_orthogonal"
+        }
+      ]
+    },
+    {
+      "start": "r46ComparisonChoice_iff_positiveTrace",
+      "end": "r35PositiveTrace_iff_sigmaOne_lifting",
+      "path": [
+        {
+          "source": "LocalStar.Rootless.r46ComparisonChoice_iff_positiveTrace",
+          "kind": "V",
+          "target": "LocalStar.Rootless.r35PositiveTrace_iff_sigmaOne_lifting"
+        }
+      ]
+    },
+    {
+      "start": "r46LPO_UBC_iff_sigmaOne_decPres",
+      "end": "r35SigmaOneComprehension_of_lpo_uniqueBinary",
+      "path": [
+        {
+          "source": "LocalStar.Rootless.r46LPO_UBC_iff_sigmaOne_decPres",
+          "kind": "V",
+          "target": "LocalStar.Rootless.r35SigmaOneComprehension_of_lpo_uniqueBinary"
+        }
+      ]
+    },
+    {
+      "start": "p3bl_zeta_dyadic_modulus",
+      "end": "p3bl_zeta_exact_remainder",
+      "path": [
+        {
+          "source": "LocalStar.Rootless.p3bl_zeta_dyadic_modulus",
+          "kind": "V",
+          "target": "LocalStar.Rootless.p3bl_zeta_remainder_bound"
+        },
+        {
+          "source": "LocalStar.Rootless.p3bl_zeta_remainder_bound",
+          "kind": "V",
+          "target": "LocalStar.Rootless.p3bl_zeta_exact_remainder"
+        }
+      ]
+    },
+    {
+      "start": "p3bi_shift_J",
+      "end": "p3bh_shift_even",
+      "path": [
+        {
+          "source": "LocalStar.Rootless.p3bi_shift_J",
+          "kind": "V",
+          "target": "LocalStar.Rootless.p3bh_shift_even"
+        }
+      ]
+    },
+    {
+      "start": "p3bk_safe_square_tail",
+      "end": "p3bh_finite_budget_bound",
+      "path": [
+        {
+          "source": "LocalStar.Rootless.p3bk_safe_square_tail",
+          "kind": "V",
+          "target": "LocalStar.Rootless.p3bk_positive_square_tail"
+        },
+        {
+          "source": "LocalStar.Rootless.p3bk_positive_square_tail",
+          "kind": "V",
+          "target": "LocalStar.Rootless.p3bh_finite_budget_bound"
+        }
+      ]
+    }
+  ],
+  "candidate_source_references": {
+    "NamedPremiseReduction": [
+      "Rootless_Global.G760SigmaOneComprehension"
+    ],
+    "ShellDefectBridge": [
+      "Rootless_Global.G594HaarBalancedShellProjection"
+    ],
+    "ImplicitComposition": [
+      "ConsolidatedRun2.B05ImplicitComposition"
+    ],
+    "ShiftHolonomy": [
+      "Phase3_0062.LineHolonomy",
+      "Phase3_0059.ShiftDefect"
+    ],
+    "GlobalPinResponse": [
+      "Rootless_Global.G101IndependentMultiTerminalUniqueness",
+      "Rootless_Global.G71AffineEnergyPositivity",
+      "Rootless_Global.G76AffineResponse",
+      "Rootless_Global.G0j21IntrinsicTerminalElimination"
+    ]
+  },
+  "open": [
+    "canonical full-frame transport and selection",
+    "intrinsic product carrier",
+    "T19 infinite and wired response",
+    "Rev48 unrestricted lifting and comprehension",
+    "N6 literal k=0",
+    "B03-1/B06-3/B04-1/Q2/Q3/Q4"
+  ]
+}

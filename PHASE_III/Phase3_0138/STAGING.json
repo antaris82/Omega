@@ -1,0 +1,12 @@
+{
+  "integration_phases": [
+    "Phase3_0137"
+  ],
+  "new_detached_phases": [
+    "Phase3_0138"
+  ],
+  "integration_named_targets": 16,
+  "new_detached_named_targets": 5,
+  "baseline": "PHASE_III/Phase3_0138/HOST_EVIDENCE/HOST_BASELINE_3.0137.json",
+  "status": "ISOLATED_HOST_3.0137_PLUS_NEW_STATIC_CANDIDATES"
+}

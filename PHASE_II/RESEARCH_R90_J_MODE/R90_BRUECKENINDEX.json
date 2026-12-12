@@ -1,0 +1,82 @@
+{
+  "version": "R90 mode-bridge prototype",
+  "integrated_module": {
+    "path": "Interfaces/LocalGlobalBridge/ConsolidatedR89/MetricConvergenceJBridge.lean",
+    "sha256": "b865f487f1c6fa0e63c434476067adc85f4203be2d9439d7f88f173360764434",
+    "host_status": "8 R88/R89 axioms isolated PASS; target R214 not built"
+  },
+  "patched_older_candidate": {
+    "path": "PHASE_II/RESEARCH_R88_METRIC_COMPLEX/R88C_MetricEnergyThreshold.lean",
+    "sha256": "dfac9db0ae8eca14348eeba7b7328065a05d13e6400f70eaad39e22eb7b29c8c",
+    "status": "same proof correction from supplied R88C_proof_fix.patch; no new host test on this archive"
+  },
+  "R90_new_candidates": {
+    "path": "PHASE_II/RESEARCH_R90_J_MODE/R90C_ModeFrame.lean",
+    "sha256": "ab1faa4276c72496a2541d17136ca78ab9f0637729565a35547647b0f5a70ee3",
+    "host_status": "not compiled",
+    "decls": 6
+  },
+  "existing_reused": [
+    {
+      "declaration": "omegaHaarSpectralPlane_complex",
+      "module": "Rootless_Global.G572HaarSpectralCliffordPlane",
+      "scope": "angle mode and scalar normalization",
+      "role": "J-stable real 2D plane"
+    },
+    {
+      "declaration": "omegaHaarSpectralPlane_complex_square",
+      "module": "Rootless_Global.G572HaarSpectralCliffordPlane",
+      "scope": "only this particular spectral plane",
+      "role": "J²=-I on plane"
+    },
+    {
+      "declaration": "omegaHaarSpectralPlane_coordinates_injective",
+      "module": "Rootless_Global.G572HaarSpectralCliffordPlane",
+      "scope": "U != zero in addition to angle mode and scalar normalization",
+      "role": "coordinate uniqueness, no unit energy needed"
+    },
+    {
+      "declaration": "r170OrthonormalFrame",
+      "module": "Rootless_Global.G621HaarFlatFrameConnection",
+      "scope": "pairing=1 and orthogonality",
+      "role": "adaptor for unit energy mode"
+    },
+    {
+      "declaration": "r173RotationAction_comp",
+      "module": "Rootless_Global.G637HaarRotationCoordinates",
+      "scope": "orthonormal frame",
+      "role": "existing complex pair multiplication action"
+    },
+    {
+      "declaration": "omegaHaarBinarySpectralVector_nonzero",
+      "module": "Rootless_Global.G575HaarBinarySpectralTarget",
+      "scope": "specific binary example, mode h still separate",
+      "role": "nonzero candidate, not unconditional mode"
+    },
+    {
+      "declaration": "r163BinaryCoordinates_injective",
+      "module": "Rootless_Global.G590HaarConcreteNormalizerBridge",
+      "scope": "requires OmegaHaarAngleMode h",
+      "role": "existing partial concrete nondegenerate example"
+    },
+    {
+      "declaration": "r42AngleMode_zero",
+      "module": "Rootless_Global.G771AngleModeZeroWitness",
+      "scope": "zero vector satisfies mode prop",
+      "role": "degenerate countercheck"
+    }
+  ],
+  "known_limits": [
+    "The isolated R89 proof does not establish a global square root on all complex pairs",
+    "G708 response-algebra global J obstruction remains",
+    "G425 and G546 are not identified isometrically",
+    "Full type/value kernel export only reaches R78",
+    "No unconditional class-sequence completeness claimed"
+  ],
+  "previous_full_release": "R72",
+  "last_target_build": "R213 by user host; R214 pending",
+  "axiom_contract": [
+    "propext",
+    "Quot.sound"
+  ]
+}

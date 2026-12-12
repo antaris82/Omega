@@ -1,0 +1,11 @@
+Exact rational arity cap checks: 20416
+Floating point angular increment counterchecks: 9600
+Abstract independent-plane equality checks: 70
+Floating point logical-load checks: 400
+q= 2 lambda_cap=  1/3 exact_transfer_r_over_d>1.27607483 full_eps_0.1_r_over_d>1.19480349
+q= 3 lambda_cap=  1/4 exact_transfer_r_over_d>1.50000000 full_eps_0.1_r_over_d>1.40446720
+q= 4 lambda_cap=  2/9 exact_transfer_r_over_d>1.59997123 full_eps_0.1_r_over_d>1.49807141
+q= 5 lambda_cap=  1/4 exact_transfer_r_over_d>1.50000000 full_eps_0.1_r_over_d>1.40446720
+q= 6 lambda_cap= 4/15 exact_transfer_r_over_d>1.44736743 full_eps_0.1_r_over_d>1.35518672
+q= 8 lambda_cap=  2/7 exact_transfer_r_over_d>1.39269157 full_eps_0.1_r_over_d>1.30399309
+q=16 lambda_cap=14/45 exact_transfer_r_over_d>1.32735729 full_eps_0.1_r_over_d>1.24281985

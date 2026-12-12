@@ -1,0 +1,28 @@
+{
+  "baseline": "incremental:c5d4f8827dd39562",
+  "last_full_release": "3.0004",
+  "changed": [
+    "Phase3_0190.GenesisFoilAngleCayley",
+    "Phase3_0190.GenesisFoilResidualRace",
+    "Phase3_0190.GenesisFoilSelectionNoGo",
+    "Phase3_0190.GenesisFoilSpectralSelection"
+  ],
+  "affected": [
+    "Phase3_0190.GenesisFoilAngleCayley",
+    "Phase3_0190.GenesisFoilResidualRace",
+    "Phase3_0190.GenesisFoilSelectionNoGo",
+    "Phase3_0190.GenesisFoilSpectralSelection"
+  ],
+  "optional_libraries": [],
+  "math_audit": [
+    "Phase3_0190.GenesisFoilAngleCayley",
+    "Phase3_0190.GenesisFoilResidualRace",
+    "Phase3_0190.GenesisFoilSelectionNoGo",
+    "Phase3_0190.GenesisFoilSpectralSelection"
+  ],
+  "technical_audits": [],
+  "scope": "source delta plus reverse import closure; no fresh global premise/T/V export",
+  "baseline_sha256": "a653fd0d7e04801b2ce4980721ab613733dd207856605235185d8f1b05bdc3d7",
+  "premise_export_requested": true,
+  "graph_export_requested": true
+}

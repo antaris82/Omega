@@ -1,0 +1,16 @@
+{
+  "phase": "3.0004",
+  "last_green_production": "R253",
+  "isolated_kernel_confirmed": 121,
+  "production_source_integration_pending_host": 14,
+  "fresh_candidates": 21,
+  "fresh_candidate_modules": 2,
+  "lake_modules_candidate": 1655,
+  "lake_libraries_candidate": 263,
+  "new_kernel_test": false,
+  "new_tv_graph": false,
+  "Rev48": "unchanged open",
+  "host3_archive_sha256": "db32c3123f741de23f872810ed35665e9d5eaf30db0dcfec1957b7658942fb3a",
+  "host3_internal_hashes": 61,
+  "exact_model_assertions": 18795
+}

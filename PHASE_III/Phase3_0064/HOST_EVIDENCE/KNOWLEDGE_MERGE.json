@@ -1,0 +1,30 @@
+{
+  "old_hash": "71ddd133a5458e62963985daa7a3dd0a397db3baea1a4abfbf1ecc5e19222f60",
+  "new_hash": "34b5228308e88df0627b9cec47ce419f25f8b9b9a372a062ecb7d09d0ae24da2",
+  "nodes": {
+    "N": 30654,
+    "T": 321577,
+    "V": 679555
+  },
+  "scope_modules": 4,
+  "new_nodes": 17,
+  "new_premise_records": 38,
+  "replaced_existing_nodes": 0,
+  "changed_existing_nodes": 0,
+  "premise_classes": 1012,
+  "new_unreviewed_classes": [],
+  "host_run": "3.0063",
+  "source_phase": "3.0062",
+  "delivery": "3.0064",
+  "host_export_sha256": "e5df5ce19cc19c116505cc47945d8a3cefdcec217344784fdbaf5069e905594d",
+  "host_log_sha256": "90507b0945ada2c39d59e62b6f6a501f0ad299dd925442c8b0f780b2d403bb29",
+  "host_export_path": "PHASE_III/Phase3_0064/HOST_EVIDENCE/graph.tsv",
+  "host_log_path": "PHASE_III/Phase3_0064/HOST_EVIDENCE/Phase3_0063_HOSTLOGS.zip",
+  "public_premise_records": 15,
+  "private_or_generated_premise_records": 23,
+  "actual_delta": {
+    "N": 17,
+    "T": 301,
+    "V": 777
+  }
+}

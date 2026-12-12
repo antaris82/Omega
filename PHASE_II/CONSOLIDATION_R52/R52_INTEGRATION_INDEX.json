@@ -1,0 +1,63 @@
+{
+  "based_on": "R50 host-green + hostverified staged R51 from uploaded R51 project",
+  "closed_gaps_file": "PHASE_II/CONSOLIDATION_R52/CLOSED_PROOF_OBLIGATIONS.tsv",
+  "combined_host_log": {
+    "lake_build_jobs": 1629,
+    "lake_check": "PASS",
+    "path": "PHASE_II/RESEARCH_R53/EVIDENCE/CLEAN_HOST_LOGS_R52_CLAUDE.zip",
+    "r51_axiom_queries": 12,
+    "sha256": "8a4bd617f208114f5b625360466dae0dc05c4e148a2ba35b1d05782451fe6316"
+  },
+  "concrete_closed_claim": "Run2 B03-3 explicit real half phase, LocalStar.Rootless.r51_half_phase_square_target",
+  "date": "2026-11-21",
+  "evidence": {
+    "R50_RUN2": {
+      "path": "PHASE_II/CONSOLIDATION_R50/EVIDENCE/CLEAN_HOST_LOGS_RUN2_CLAUDE.zip",
+      "sha256": "1b419535be3e2ad53e535a779f2dc70bae3a44311f7bd0ae3b1c48e1b8c46336"
+    },
+    "R50_RUN3": {
+      "path": "PHASE_II/CONSOLIDATION_R50/EVIDENCE/CLEAN_HOST_LOGS_RUN3_CLAUDE.zip",
+      "sha256": "4c22914f880260c2516ae531565d0f11feb99d321457a1f706dcc13c635e110e"
+    },
+    "R51": {
+      "path": "PHASE_II/RESEARCH_R51/EVIDENCE/CLEAN_HOST_LOGS_R51_CLAUDE.zip",
+      "sha256": "2ca1136ff7e914995d7ccf29151345dbb3f6b0f529cdb8e99698ec60dbda6d5c",
+      "status": "HOST_KERNEL_CHECKED_INDIVIDUAL_FILES"
+    }
+  },
+  "mathematical_source_policy": "All 1508 R50 productive sources unchanged; 4 R51 modules imported byte-identical.",
+  "new_individual_host_status": "4_OF_4_PASS_WITH_ONLY_propext_Quot.sound",
+  "new_joint_lake_status": "HOST_CONFIRMED_COMBINED_R52_2026_11_22",
+  "new_lake_modules": [
+    {
+      "module": "ConsolidatedR51.CyclicCliffordActionFiber",
+      "sha256": "aa54e79e8975c05b59c2cd30d133a49824d39bc80c5d426e31a8944d24f49ab6",
+      "source": "Interfaces/LocalGlobalBridge/ConsolidatedR51/CyclicCliffordActionFiber.lean",
+      "staged_equals_productive": true,
+      "staged_source": "PHASE_II/RESEARCH_R51/STAGED/CyclicCliffordActionFiber.lean"
+    },
+    {
+      "module": "ConsolidatedR51.ConstructiveHalfPhase",
+      "sha256": "a2600a7a9462a2f774fde442783adf7fc0fbc5b31994206b386877d708aac3da",
+      "source": "Interfaces/LocalGlobalBridge/ConsolidatedR51/ConstructiveHalfPhase.lean",
+      "staged_equals_productive": true,
+      "staged_source": "PHASE_II/RESEARCH_R51/STAGED/ConstructiveHalfPhase.lean"
+    },
+    {
+      "module": "ConsolidatedR51.SignedFiveCycle",
+      "sha256": "15277dcf5b4e8dc9fca5fc4b19e93c491299df8f92c7f7c52d63070e96612bba",
+      "source": "Interfaces/LocalGlobalBridge/ConsolidatedR51/SignedFiveCycle.lean",
+      "staged_equals_productive": true,
+      "staged_source": "PHASE_II/RESEARCH_R51/STAGED/SignedFiveCycle.lean"
+    },
+    {
+      "module": "ConsolidatedR51.PinnedCompletenessNecessary",
+      "sha256": "0a7d54443e3d2818b9d5b4bdc3a713268c7dfe033f1d863b56d3375f923af7cf",
+      "source": "Interfaces/LocalGlobalBridge/ConsolidatedR51/PinnedCompletenessNecessary.lean",
+      "staged_equals_productive": true,
+      "staged_source": "PHASE_II/RESEARCH_R51/STAGED/PinnedCompletenessNecessary.lean"
+    }
+  ],
+  "remaining_open_count": 9,
+  "schema": "cnna.r52.integration.v1"
+}

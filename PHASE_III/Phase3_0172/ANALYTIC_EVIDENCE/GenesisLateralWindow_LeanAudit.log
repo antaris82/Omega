@@ -1,0 +1,17 @@
+Detached targeted kernel validation against CNNA Phase 3.0171
+Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)
+00695e1de0fc4d7c3bf63457b09052523cb1e38abf2b6753ac00bef18c5b9311  CNNA_Phase_3.0171_LocalInlet_FullProject.zip
+96802ddda26f7c69f47c55f3c8c6f8163e68b231266db6eb0e86a89b2ac5ce82  GenesisLateralCycle.lean
+9fc6b4f61fdc612119e4b4ccee413cce956ad5a598acc5306890db8186df7d0b  GenesisBilateralBuffer.lean
+f31e087ffff636c365f690f88b7f8ad9abd5aaa14466d10b50356506b0b0942c  GenesisLateralNormObstruction.lean
+71970072dcb0556a69103e962e63159e24054806f3a16b699c6dd56d1d021231  GenesisLateralTailModulus.lean
+0fcdad2960a100b75e4b245355b0e21dabd9ab6f7ff73de98535a7b5c4f4652e  GenesisLateralWindow.lean
+'LocalStar.Rootless.ff_window_front_contains' depends on axioms: [propext, Quot.sound]
+'LocalStar.Rootless.ff_window_fixed_off_bank' depends on axioms: [propext, Quot.sound]
+'LocalStar.Rootless.ff_window_agree_away_from_deep_bank' depends on axioms: [propext, Quot.sound]
+'LocalStar.Rootless.ff_window_agree_off_tail' depends on axioms: [propext, Quot.sound]
+'LocalStar.Rootless.ff_window_step_energy' depends on axioms: [propext, Quot.sound]
+'LocalStar.Rootless.ff_window_squared_error' depends on axioms: [propext, Quot.sound]
+'LocalStar.Rootless.ff_window_named_cauchy_both' depends on axioms: [propext, Quot.sound]
+'LocalStar.Rootless.ff_window_cauchy_both' depends on axioms: [propext, Quot.sound]
+PASS: targeted build completed. No canonical project-wide build claimed.

@@ -1,0 +1,1521 @@
+START 2026-12-05T10:43:27+00:00
+TARGET Bridge
+ℹ [1040/1094] Replayed Bridge.NumberEvaluation
+info: Bridge/NumberEvaluation.lean:225:0: 'CNNAComparison.integer_injective' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Bridge/NumberEvaluation.lean:226:0: 'CNNAComparison.rational_injective' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Bridge/NumberEvaluation.lean:227:0: 'CNNAComparison.rational_add' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Bridge/NumberEvaluation.lean:228:0: 'CNNAComparison.rational_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Bridge/NumberEvaluation.lean:229:0: 'CNNAComparison.rational_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [1711/1777] Replayed ConsolidatedR93.P55StageScale
+info: Interfaces/LocalGlobalBridge/ConsolidatedR93/P55StageScale.lean:230:0: 'LocalStar.Rootless.p55C_stageTrace_of_geometricSquareBound' depends on axioms: [propext, Quot.sound]
+info: Interfaces/LocalGlobalBridge/ConsolidatedR93/P55StageScale.lean:231:0: 'LocalStar.Rootless.p55C_ternarySectorStage_eq_of_geometricSquareBound' depends on axioms: [propext, Quot.sound]
+info: Interfaces/LocalGlobalBridge/ConsolidatedR93/P55StageScale.lean:232:0: 'LocalStar.Rootless.p55F_mode_of_explicitBinaryEstimates' depends on axioms: [propext, Quot.sound]
+info: Interfaces/LocalGlobalBridge/ConsolidatedR93/P55StageScale.lean:233:0: 'LocalStar.Rootless.p55G_binaryVector_pinned' depends on axioms: [propext, Quot.sound]
+info: Interfaces/LocalGlobalBridge/ConsolidatedR93/P55StageScale.lean:234:0: 'LocalStar.Rootless.r93C_amp_scale' depends on axioms: [Quot.sound]
+info: Interfaces/LocalGlobalBridge/ConsolidatedR93/P55StageScale.lean:235:0: 'LocalStar.Rootless.r93C_mode_scale' depends on axioms: [Quot.sound]
+info: Interfaces/LocalGlobalBridge/ConsolidatedR93/P55StageScale.lean:236:0: 'LocalStar.Rootless.r93C_binaryStageScale' depends on axioms: [propext, Quot.sound]
+info: Interfaces/LocalGlobalBridge/ConsolidatedR93/P55StageScale.lean:237:0: 'LocalStar.Rootless.r93C_mode_of_geometricEstimate' depends on axioms: [propext, Quot.sound]
+ℹ [1712/1777] Replayed ConsolidatedR95.P55TernaryLift
+info: Interfaces/LocalGlobalBridge/ConsolidatedR95/P55TernaryLift.lean:665:0: 'LocalStar.Rootless.p55H_trunc_zero' depends on axioms: [Quot.sound]
+info: Interfaces/LocalGlobalBridge/ConsolidatedR95/P55TernaryLift.lean:666:0: 'LocalStar.Rootless.p55H_trunc_step' depends on axioms: [Quot.sound]
+info: Interfaces/LocalGlobalBridge/ConsolidatedR95/P55TernaryLift.lean:667:0: 'LocalStar.Rootless.p55H_layerAmplitude_balanced' depends on axioms: [Quot.sound]
+info: Interfaces/LocalGlobalBridge/ConsolidatedR95/P55TernaryLift.lean:668:0: 'LocalStar.Rootless.p55H_layerPot_values' depends on axioms: [propext, Quot.sound]
+info: Interfaces/LocalGlobalBridge/ConsolidatedR95/P55TernaryLift.lean:669:0: 'LocalStar.Rootless.p55H_layerPot_balanced' depends on axioms: [Quot.sound]
+info: Interfaces/LocalGlobalBridge/ConsolidatedR95/P55TernaryLift.lean:670:0: 'LocalStar.Rootless.p55H_constantPot_balanced' depends on axioms: [Quot.sound]
+info: Interfaces/LocalGlobalBridge/ConsolidatedR95/P55TernaryLift.lean:671:0: 'LocalStar.Rootless.p55H_trunc_balanced' depends on axioms: [Quot.sound]
+info: Interfaces/LocalGlobalBridge/ConsolidatedR95/P55TernaryLift.lean:672:0: 'LocalStar.Rootless.p55H_trunc_balance_fixed' depends on axioms: [propext, Quot.sound]
+info: Interfaces/LocalGlobalBridge/ConsolidatedR95/P55TernaryLift.lean:673:0: 'LocalStar.Rootless.p55H_trunc_cauchy' depends on axioms: [propext, Quot.sound]
+info: Interfaces/LocalGlobalBridge/ConsolidatedR95/P55TernaryLift.lean:674:0: 'LocalStar.Rootless.p55H_stage' depends on axioms: [propext, Quot.sound]
+info: Interfaces/LocalGlobalBridge/ConsolidatedR95/P55TernaryLift.lean:675:0: 'LocalStar.Rootless.r95C_blockLift' depends on axioms: [propext, Quot.sound]
+info: Interfaces/LocalGlobalBridge/ConsolidatedR95/P55TernaryLift.lean:676:0: 'LocalStar.Rootless.r95C_zeroLift' depends on axioms: [propext, Quot.sound]
+info: Interfaces/LocalGlobalBridge/ConsolidatedR95/P55TernaryLift.lean:677:0: 'LocalStar.Rootless.r95C_blockPotSumLift' depends on axioms: [propext, Quot.sound]
+info: Interfaces/LocalGlobalBridge/ConsolidatedR95/P55TernaryLift.lean:678:0: 'LocalStar.Rootless.r95C_trunc_nil' depends on axioms: [propext, Quot.sound]
+info: Interfaces/LocalGlobalBridge/ConsolidatedR95/P55TernaryLift.lean:679:0: 'LocalStar.Rootless.r95C_lift_exterior' depends on axioms: [propext, Quot.sound]
+info: Interfaces/LocalGlobalBridge/ConsolidatedR95/P55TernaryLift.lean:680:0: 'LocalStar.Rootless.r95C_trunc_exterior' depends on axioms: [propext, Quot.sound]
+info: Interfaces/LocalGlobalBridge/ConsolidatedR95/P55TernaryLift.lean:681:0: 'LocalStar.Rootless.r95C_trunc_step_lift' depends on axioms: [propext, Quot.sound]
+info: Interfaces/LocalGlobalBridge/ConsolidatedR95/P55TernaryLift.lean:682:0: 'LocalStar.Rootless.r95C_converges_eventually' depends on axioms: [Quot.sound]
+info: Interfaces/LocalGlobalBridge/ConsolidatedR95/P55TernaryLift.lean:683:0: 'LocalStar.Rootless.r95C_stagePotential_of_eventually' depends on axioms: [propext, Quot.sound]
+info: Interfaces/LocalGlobalBridge/ConsolidatedR95/P55TernaryLift.lean:684:0: 'LocalStar.Rootless.r95C_binDepth' does not depend on any axioms
+info: Interfaces/LocalGlobalBridge/ConsolidatedR95/P55TernaryLift.lean:685:0: 'LocalStar.Rootless.r95C_layer_at' depends on axioms: [propext, Quot.sound]
+info: Interfaces/LocalGlobalBridge/ConsolidatedR95/P55TernaryLift.lean:686:0: 'LocalStar.Rootless.r95C_layer_off' depends on axioms: [propext, Quot.sound]
+info: Interfaces/LocalGlobalBridge/ConsolidatedR95/P55TernaryLift.lean:687:0: 'LocalStar.Rootless.r95C_constLift' depends on axioms: [propext, Quot.sound]
+info: Interfaces/LocalGlobalBridge/ConsolidatedR95/P55TernaryLift.lean:688:0: 'LocalStar.Rootless.r95C_lift_binarySuffix' depends on axioms: [propext, Quot.sound]
+info: Interfaces/LocalGlobalBridge/ConsolidatedR95/P55TernaryLift.lean:689:0: 'LocalStar.Rootless.r95C_layer_deep' depends on axioms: [propext, Quot.sound]
+info: Interfaces/LocalGlobalBridge/ConsolidatedR95/P55TernaryLift.lean:690:0: 'LocalStar.Rootless.r95C_trunc_stable' depends on axioms: [propext, Quot.sound]
+info: Interfaces/LocalGlobalBridge/ConsolidatedR95/P55TernaryLift.lean:691:0: 'LocalStar.Rootless.r95C_lift_pureBinary' depends on axioms: [propext, Quot.sound]
+info: Interfaces/LocalGlobalBridge/ConsolidatedR95/P55TernaryLift.lean:692:0: 'LocalStar.Rootless.r95C_bin_no_two' does not depend on any axioms
+info: Interfaces/LocalGlobalBridge/ConsolidatedR95/P55TernaryLift.lean:693:0: 'LocalStar.Rootless.r95C_lift_exit' depends on axioms: [propext, Quot.sound]
+info: Interfaces/LocalGlobalBridge/ConsolidatedR95/P55TernaryLift.lean:694:0: 'LocalStar.Rootless.r95C_stage_pureBinary' depends on axioms: [propext, Quot.sound]
+info: Interfaces/LocalGlobalBridge/ConsolidatedR95/P55TernaryLift.lean:695:0: 'LocalStar.Rootless.r95C_stage_exit' depends on axioms: [propext, Quot.sound]
+info: Interfaces/LocalGlobalBridge/ConsolidatedR95/P55TernaryLift.lean:696:0: 'LocalStar.Rootless.r95C_stage_exterior' depends on axioms: [propext, Quot.sound]
+ℹ [1715/1777] Replayed ConsolidatedR96.P55Closed
+info: Interfaces/LocalGlobalBridge/ConsolidatedR96/P55Closed.lean:768:0: 'LocalStar.Rootless.r96C_weightedPair_blockSum' depends on axioms: [propext, Quot.sound]
+info: Interfaces/LocalGlobalBridge/ConsolidatedR96/P55Closed.lean:769:0: 'LocalStar.Rootless.r96C_layer_support' depends on axioms: [propext, Quot.sound]
+info: Interfaces/LocalGlobalBridge/ConsolidatedR96/P55Closed.lean:770:0: 'LocalStar.Rootless.r96C_layer_coeff' depends on axioms: [propext, Quot.sound]
+info: Interfaces/LocalGlobalBridge/ConsolidatedR96/P55Closed.lean:771:0: 'LocalStar.Rootless.r96C_trunc_vanish' depends on axioms: [propext, Quot.sound]
+info: Interfaces/LocalGlobalBridge/ConsolidatedR96/P55Closed.lean:772:0: 'LocalStar.Rootless.r96C_layer_cross' depends on axioms: [propext, Quot.sound]
+info: Interfaces/LocalGlobalBridge/ConsolidatedR96/P55Closed.lean:773:0: 'LocalStar.Rootless.r96C_weight_le_one' depends on axioms: [Quot.sound]
+info: Interfaces/LocalGlobalBridge/ConsolidatedR96/P55Closed.lean:774:0: 'LocalStar.Rootless.r96C_ampNorm_le' depends on axioms: [propext, Quot.sound]
+info: Interfaces/LocalGlobalBridge/ConsolidatedR96/P55Closed.lean:775:0: 'LocalStar.Rootless.r96C_layer_sq' depends on axioms: [propext, Quot.sound]
+info: Interfaces/LocalGlobalBridge/ConsolidatedR96/P55Closed.lean:776:0: 'LocalStar.Rootless.r96C_sq_step' depends on axioms: [propext, Quot.sound]
+info: Interfaces/LocalGlobalBridge/ConsolidatedR96/P55Closed.lean:777:0: 'LocalStar.Rootless.r96C_nested_pair' depends on axioms: [propext, Quot.sound]
+info: Interfaces/LocalGlobalBridge/ConsolidatedR96/P55Closed.lean:778:0: 'LocalStar.Rootless.r96C_difference_sq' depends on axioms: [propext, Quot.sound]
+info: Interfaces/LocalGlobalBridge/ConsolidatedR96/P55Closed.lean:779:0: 'LocalStar.Rootless.r96C_tail' depends on axioms: [propext, Quot.sound]
+info: Interfaces/LocalGlobalBridge/ConsolidatedR96/P55Closed.lean:780:0: 'LocalStar.Rootless.r96C_formTailBound' depends on axioms: [propext, Quot.sound]
+info: Interfaces/LocalGlobalBridge/ConsolidatedR96/P55Closed.lean:781:0: 'LocalStar.Rootless.r96C_stage' depends on axioms: [propext, Quot.sound]
+info: Interfaces/LocalGlobalBridge/ConsolidatedR96/P55Closed.lean:782:0: 'LocalStar.Rootless.r96D_word_split' does not depend on any axioms
+info: Interfaces/LocalGlobalBridge/ConsolidatedR96/P55Closed.lean:783:0: 'LocalStar.Rootless.r96D_wordOmega_bin' does not depend on any axioms
+info: Interfaces/LocalGlobalBridge/ConsolidatedR96/P55Closed.lean:784:0: 'LocalStar.Rootless.r96D_bin_appL' does not depend on any axioms
+info: Interfaces/LocalGlobalBridge/ConsolidatedR96/P55Closed.lean:785:0: 'LocalStar.Rootless.r96D_decay1' depends on axioms: [Quot.sound]
+info: Interfaces/LocalGlobalBridge/ConsolidatedR96/P55Closed.lean:786:0: 'LocalStar.Rootless.r96D_depth_c0' does not depend on any axioms
+info: Interfaces/LocalGlobalBridge/ConsolidatedR96/P55Closed.lean:787:0: 'LocalStar.Rootless.r96D_scan_exit' does not depend on any axioms
+info: Interfaces/LocalGlobalBridge/ConsolidatedR96/P55Closed.lean:788:0: 'LocalStar.Rootless.r96D_W_bin' depends on axioms: [propext, Quot.sound]
+info: Interfaces/LocalGlobalBridge/ConsolidatedR96/P55Closed.lean:789:0: 'LocalStar.Rootless.r96D_W_exit' depends on axioms: [propext, Quot.sound]
+info: Interfaces/LocalGlobalBridge/ConsolidatedR96/P55Closed.lean:790:0: 'LocalStar.Rootless.r96D_W_root' depends on axioms: [propext, Quot.sound]
+info: Interfaces/LocalGlobalBridge/ConsolidatedR96/P55Closed.lean:791:0: 'LocalStar.Rootless.r96D_input_eq' depends on axioms: [propext, Quot.sound]
+info: Interfaces/LocalGlobalBridge/ConsolidatedR96/P55Closed.lean:792:0: 'LocalStar.Rootless.r96D_sq_bound' depends on axioms: [propext, Quot.sound]
+info: Interfaces/LocalGlobalBridge/ConsolidatedR96/P55Closed.lean:793:0: 'LocalStar.Rootless.r96D_ternary_hbound' depends on axioms: [propext, Quot.sound]
+info: Interfaces/LocalGlobalBridge/ConsolidatedR96/P55Closed.lean:794:0: 'LocalStar.Rootless.r96D_sectorStage' depends on axioms: [propext, Quot.sound]
+info: Interfaces/LocalGlobalBridge/ConsolidatedR96/P55Closed.lean:795:0: 'LocalStar.Rootless.r96E_binaryInput_eq' depends on axioms: [propext, Quot.sound]
+info: Interfaces/LocalGlobalBridge/ConsolidatedR96/P55Closed.lean:796:0: 'LocalStar.Rootless.r96E_o_exterior' depends on axioms: [propext, Quot.sound]
+info: Interfaces/LocalGlobalBridge/ConsolidatedR96/P55Closed.lean:797:0: 'LocalStar.Rootless.r96E_node_bin' does not depend on any axioms
+info: Interfaces/LocalGlobalBridge/ConsolidatedR96/P55Closed.lean:798:0: 'LocalStar.Rootless.r96E_node_out' depends on axioms: [propext]
+info: Interfaces/LocalGlobalBridge/ConsolidatedR96/P55Closed.lean:799:0: 'LocalStar.Rootless.r96E_target' depends on axioms: [propext, Quot.sound]
+info: Interfaces/LocalGlobalBridge/ConsolidatedR96/P55Closed.lean:800:0: 'LocalStar.Rootless.r96E_amp_zero' depends on axioms: [Quot.sound]
+info: Interfaces/LocalGlobalBridge/ConsolidatedR96/P55Closed.lean:801:0: 'LocalStar.Rootless.r96E_amp_other' depends on axioms: [Quot.sound]
+info: Interfaces/LocalGlobalBridge/ConsolidatedR96/P55Closed.lean:802:0: 'LocalStar.Rootless.r96E_sq_le' depends on axioms: [Quot.sound]
+info: Interfaces/LocalGlobalBridge/ConsolidatedR96/P55Closed.lean:803:0: 'LocalStar.Rootless.r96E_bound' depends on axioms: [Quot.sound]
+info: Interfaces/LocalGlobalBridge/ConsolidatedR96/P55Closed.lean:804:0: 'LocalStar.Rootless.r96E_upper' depends on axioms: [propext, Quot.sound]
+info: Interfaces/LocalGlobalBridge/ConsolidatedR96/P55Closed.lean:805:0: 'LocalStar.Rootless.r96E_binaryEstimate_aux' depends on axioms: [propext, Quot.sound]
+info: Interfaces/LocalGlobalBridge/ConsolidatedR96/P55Closed.lean:806:0: 'LocalStar.Rootless.r96E_binaryEstimate' depends on axioms: [propext, Quot.sound]
+info: Interfaces/LocalGlobalBridge/ConsolidatedR96/P55Closed.lean:807:0: 'LocalStar.Rootless.r96E_P55_angleMode' depends on axioms: [propext, Quot.sound]
+info: Interfaces/LocalGlobalBridge/ConsolidatedR96/P55Closed.lean:808:0: 'LocalStar.Rootless.r96E_P55' depends on axioms: [propext, Quot.sound]
+ℹ [1780/1894] Replayed ConsolidatedRun2.B05DoubledResponseAction
+info: Interfaces/LocalGlobalBridge/ConsolidatedRun2/B05DoubledResponseAction.lean:134:0: 'LocalStar.Rootless.Run2B05.externalHermitian_self_imag' depends on axioms: [propext, Quot.sound]
+info: Interfaces/LocalGlobalBridge/ConsolidatedRun2/B05DoubledResponseAction.lean:135:0: 'LocalStar.Rootless.Run2B05.externalHermitian_self_real' depends on axioms: [propext, Quot.sound]
+info: Interfaces/LocalGlobalBridge/ConsolidatedRun2/B05DoubledResponseAction.lean:136:0: 'LocalStar.Rootless.Run2B05.externalHermitian_symmetry' depends on axioms: [propext, Quot.sound]
+info: Interfaces/LocalGlobalBridge/ConsolidatedRun2/B05DoubledResponseAction.lean:137:0: 'LocalStar.Rootless.Run2B05.externalHermitian_scalar_right' depends on axioms: [propext, Quot.sound]
+info: Interfaces/LocalGlobalBridge/ConsolidatedRun2/B05DoubledResponseAction.lean:138:0: 'LocalStar.Rootless.Run2B05.iterate_frame' depends on axioms: [propext, Quot.sound]
+info: Interfaces/LocalGlobalBridge/ConsolidatedRun2/B05DoubledResponseAction.lean:139:0: 'LocalStar.Rootless.Run2B05.diagonalIterate_scalar' depends on axioms: [propext, Quot.sound]
+info: Interfaces/LocalGlobalBridge/ConsolidatedRun2/B05DoubledResponseAction.lean:140:0: 'LocalStar.Rootless.Run2B05.diagonalIterate_preserves' depends on axioms: [propext, Quot.sound]
+info: Interfaces/LocalGlobalBridge/ConsolidatedRun2/B05DoubledResponseAction.lean:141:0: 'LocalStar.Rootless.Run2B05.diagonalIterate_zero' depends on axioms: [propext, Quot.sound]
+info: Interfaces/LocalGlobalBridge/ConsolidatedRun2/B05DoubledResponseAction.lean:142:0: 'LocalStar.Rootless.Run2B05.diagonalIterate_add' depends on axioms: [propext, Quot.sound]
+info: Interfaces/LocalGlobalBridge/ConsolidatedRun2/B05DoubledResponseAction.lean:143:0: 'LocalStar.Rootless.Run2B05.diagonalIterate_inverse' depends on axioms: [propext, Quot.sound]
+info: Interfaces/LocalGlobalBridge/ConsolidatedRun2/B05DoubledResponseAction.lean:144:0: 'LocalStar.Rootless.Run2B05.diagonalIterate_moves' depends on axioms: [propext, Quot.sound]
+ℹ [1796/1894] Replayed ConsolidatedR81.SqrtBracketHolder
+info: Interfaces/LocalGlobalBridge/ConsolidatedR81/SqrtBracketHolder.lean:151:0: 'LocalStar.Rootless.r81C_bracket_inv' depends on axioms: [Quot.sound]
+info: Interfaces/LocalGlobalBridge/ConsolidatedR81/SqrtBracketHolder.lean:152:0: 'LocalStar.Rootless.r81C_gap_sq' depends on axioms: [propext, Quot.sound]
+info: Interfaces/LocalGlobalBridge/ConsolidatedR81/SqrtBracketHolder.lean:153:0: 'LocalStar.Rootless.r81C_sq_contra' depends on axioms: [propext, Quot.sound]
+info: Interfaces/LocalGlobalBridge/ConsolidatedR81/SqrtBracketHolder.lean:154:0: 'LocalStar.Rootless.r81C_bracket_holder_le' depends on axioms: [propext, Quot.sound]
+info: Interfaces/LocalGlobalBridge/ConsolidatedR81/SqrtBracketHolder.lean:155:0: 'LocalStar.Rootless.r81C_bracket_holder' depends on axioms: [propext, Quot.sound]
+ℹ [1797/1894] Replayed ConsolidatedR82.SqrtOnTreeR
+info: Interfaces/LocalGlobalBridge/ConsolidatedR82/SqrtOnTreeR.lean:271:0: 'LocalStar.Rootless.r81D_rootUnit_square' depends on axioms: [Quot.sound]
+info: Interfaces/LocalGlobalBridge/ConsolidatedR82/SqrtOnTreeR.lean:272:0: 'LocalStar.Rootless.r82C_sample_close' depends on axioms: [Quot.sound]
+info: Interfaces/LocalGlobalBridge/ConsolidatedR82/SqrtOnTreeR.lean:273:0: 'LocalStar.Rootless.r82C_S_regular' depends on axioms: [propext, Quot.sound]
+info: Interfaces/LocalGlobalBridge/ConsolidatedR82/SqrtOnTreeR.lean:274:0: 'LocalStar.Rootless.r82C_S_resp' depends on axioms: [propext, Quot.sound]
+info: Interfaces/LocalGlobalBridge/ConsolidatedR82/SqrtOnTreeR.lean:275:0: 'LocalStar.Rootless.r82C_sqrtSeq_resp' depends on axioms: [propext, Quot.sound]
+info: Interfaces/LocalGlobalBridge/ConsolidatedR82/SqrtOnTreeR.lean:276:0: 'LocalStar.Rootless.r82C_sqrt01R' depends on axioms: [propext, Quot.sound]
+info: Interfaces/LocalGlobalBridge/ConsolidatedR82/SqrtOnTreeR.lean:277:0: 'LocalStar.Rootless.r82C_sqrt01R_square' depends on axioms: [propext, Quot.sound]
+info: Interfaces/LocalGlobalBridge/ConsolidatedR82/SqrtOnTreeR.lean:278:0: 'LocalStar.Rootless.r82C_sqrt01R_nonneg' depends on axioms: [propext, Quot.sound]
+ℹ [1803/1894] Replayed ConsolidatedR51.PinnedCompletenessNecessary
+info: Interfaces/LocalGlobalBridge/ConsolidatedR51/PinnedCompletenessNecessary.lean:28:0: 'LocalStar.Rootless.r51_global_pinned_complete_requires_scalar' depends on axioms: [propext, Quot.sound]
+info: Interfaces/LocalGlobalBridge/ConsolidatedR51/PinnedCompletenessNecessary.lean:29:0: 'LocalStar.Rootless.r51_all_named_representable_requires_lpo' depends on axioms: [propext, Quot.sound]
+ℹ [1809/1894] Replayed ConsolidatedR53.PinnedCompletionExactStrength
+info: Interfaces/LocalGlobalBridge/ConsolidatedR53/PinnedCompletionExactStrength.lean:41:0: 'LocalStar.Rootless.r53_global_pinned_complete_iff_scalar_and_assembly' depends on axioms: [propext, Quot.sound]
+ℹ [1810/1894] Replayed ConsolidatedR54.PinnedCompletionOfChoice
+info: Interfaces/LocalGlobalBridge/ConsolidatedR54/PinnedCompletionOfChoice.lean:70:0: 'LocalStar.Rootless.r54_edgeApproxData_of_choice' depends on axioms: [propext, Quot.sound]
+info: Interfaces/LocalGlobalBridge/ConsolidatedR54/PinnedCompletionOfChoice.lean:71:0: 'LocalStar.Rootless.r54_coherent_assembly_of_choice' depends on axioms: [propext, Quot.sound]
+info: Interfaces/LocalGlobalBridge/ConsolidatedR54/PinnedCompletionOfChoice.lean:72:0: 'LocalStar.Rootless.r54_global_pinned_complete_of_choice' depends on axioms: [propext, Quot.sound]
+ℹ [1812/1894] Replayed ConsolidatedR58.HaarStrongClosedOfChoice
+info: Interfaces/LocalGlobalBridge/ConsolidatedR58/HaarStrongClosedOfChoice.lean:99:0: 'LocalStar.Rootless.r56_gaugeApprox_strongClosed' depends on axioms: [propext, Quot.sound]
+info: Interfaces/LocalGlobalBridge/ConsolidatedR58/HaarStrongClosedOfChoice.lean:100:0: 'LocalStar.Rootless.r56_tailTight_strongClosed' depends on axioms: [propext, Quot.sound]
+info: Interfaces/LocalGlobalBridge/ConsolidatedR58/HaarStrongClosedOfChoice.lean:101:0: 'LocalStar.Rootless.r56_haarClass_tailTight' depends on axioms: [propext, Quot.sound]
+info: Interfaces/LocalGlobalBridge/ConsolidatedR58/HaarStrongClosedOfChoice.lean:102:0: 'LocalStar.Rootless.r56_haarImage_strongClosed_of_choice' depends on axioms: [propext, Quot.sound]
+info: Interfaces/LocalGlobalBridge/ConsolidatedR58/HaarStrongClosedOfChoice.lean:103:0: 'LocalStar.Rootless.r56_haarNamed_complete_of_choice' depends on axioms: [propext, Quot.sound]
+ℹ [1813/1894] Replayed ConsolidatedR67.HaarCompletenessSandwich
+info: Interfaces/LocalGlobalBridge/ConsolidatedR67/HaarCompletenessSandwich.lean:281:0: 'LocalStar.Rootless.r67C_sq_le_of_abs_le' depends on axioms: [propext, Quot.sound]
+info: Interfaces/LocalGlobalBridge/ConsolidatedR67/HaarCompletenessSandwich.lean:282:0: 'LocalStar.Rootless.r67C_abs_le_of_sq_le' depends on axioms: [propext, Quot.sound]
+info: Interfaces/LocalGlobalBridge/ConsolidatedR67/HaarCompletenessSandwich.lean:283:0: 'LocalStar.Rootless.r67C_U0_haarRep' depends on axioms: [propext, Quot.sound]
+info: Interfaces/LocalGlobalBridge/ConsolidatedR67/HaarCompletenessSandwich.lean:284:0: 'LocalStar.Rootless.r67C_haarClassComplete_of_choice' depends on axioms: [propext, Quot.sound]
+info: Interfaces/LocalGlobalBridge/ConsolidatedR67/HaarCompletenessSandwich.lean:285:0: 'LocalStar.Rootless.r67C_unrestrictedCompleteness_of_haarClassComplete' depends on axioms: [propext, Quot.sound]
+info: Interfaces/LocalGlobalBridge/ConsolidatedR67/HaarCompletenessSandwich.lean:286:0: 'LocalStar.Rootless.r67C_haarClassComplete_sandwich' depends on axioms: [propext, Quot.sound]
+ℹ [1814/1894] Replayed ConsolidatedR84.SqrtTotal
+info: Interfaces/LocalGlobalBridge/ConsolidatedR84/SqrtTotal.lean:312:0: 'LocalStar.Rootless.r83C_clamp01_fixed' depends on axioms: [propext, Quot.sound]
+info: Interfaces/LocalGlobalBridge/ConsolidatedR84/SqrtTotal.lean:313:0: 'LocalStar.Rootless.r83C_sqrt01_square_on_unit' depends on axioms: [propext, Quot.sound]
+info: Interfaces/LocalGlobalBridge/ConsolidatedR84/SqrtTotal.lean:314:0: 'LocalStar.Rootless.r83C_nonneg_square_root_unique' depends on axioms: [propext, Quot.sound]
+info: Interfaces/LocalGlobalBridge/ConsolidatedR84/SqrtTotal.lean:315:0: 'LocalStar.Rootless.r83C_sqrt01_characterization' depends on axioms: [propext, Quot.sound]
+info: Interfaces/LocalGlobalBridge/ConsolidatedR84/SqrtTotal.lean:316:0: 'LocalStar.Rootless.r84C_clampQ_scale' depends on axioms: [Quot.sound]
+info: Interfaces/LocalGlobalBridge/ConsolidatedR84/SqrtTotal.lean:317:0: 'LocalStar.Rootless.r84C_clampR_indep' depends on axioms: [propext, Quot.sound]
+info: Interfaces/LocalGlobalBridge/ConsolidatedR84/SqrtTotal.lean:318:0: 'LocalStar.Rootless.r84C_le_bound' depends on axioms: [propext, Quot.sound]
+info: Interfaces/LocalGlobalBridge/ConsolidatedR84/SqrtTotal.lean:319:0: 'LocalStar.Rootless.r84C_bound_le_A' depends on axioms: [Quot.sound]
+info: Interfaces/LocalGlobalBridge/ConsolidatedR84/SqrtTotal.lean:320:0: 'LocalStar.Rootless.r84C_sqk_square' depends on axioms: [propext, Quot.sound]
+info: Interfaces/LocalGlobalBridge/ConsolidatedR84/SqrtTotal.lean:321:0: 'LocalStar.Rootless.r84C_sqk_indep' depends on axioms: [propext, Quot.sound]
+info: Interfaces/LocalGlobalBridge/ConsolidatedR84/SqrtTotal.lean:322:0: 'LocalStar.Rootless.r84C_sqrtR' depends on axioms: [propext, Quot.sound]
+info: Interfaces/LocalGlobalBridge/ConsolidatedR84/SqrtTotal.lean:323:0: 'LocalStar.Rootless.r84C_sqrtR_nonneg' depends on axioms: [propext, Quot.sound]
+info: Interfaces/LocalGlobalBridge/ConsolidatedR84/SqrtTotal.lean:324:0: 'LocalStar.Rootless.r84C_sqrtR_square' depends on axioms: [propext, Quot.sound]
+info: Interfaces/LocalGlobalBridge/ConsolidatedR84/SqrtTotal.lean:325:0: 'LocalStar.Rootless.r84C_sqrtR_unique' depends on axioms: [propext, Quot.sound]
+info: Interfaces/LocalGlobalBridge/ConsolidatedR84/SqrtTotal.lean:326:0: 'LocalStar.Rootless.r84C_sqrtR_eq_sqrt01' depends on axioms: [propext, Quot.sound]
+ℹ [1869/1894] Replayed Phase3_0001.MultiPair
+info: PHASE_III/Phase3_0001/MultiPair.lean:85:0: 'LocalStar.Rootless.p3_nested_mode_gram' depends on axioms: [propext, Quot.sound]
+info: PHASE_III/Phase3_0001/MultiPair.lean:86:0: 'LocalStar.Rootless.p3_nested_mode_increment_energy' depends on axioms: [propext, Quot.sound]
+info: PHASE_III/Phase3_0001/MultiPair.lean:87:0: 'LocalStar.Rootless.p3_same_path_anchor_nested' does not depend on any axioms
+info: PHASE_III/Phase3_0001/MultiPair.lean:88:0: 'LocalStar.Rootless.p3_actual_path_gram' depends on axioms: [propext, Quot.sound]
+info: PHASE_III/Phase3_0001/MultiPair.lean:89:0: 'LocalStar.Rootless.p3_nested_increment_orthogonal' depends on axioms: [propext, Quot.sound]
+ℹ [1870/1894] Replayed Phase3_0002.Arity
+info: PHASE_III/Phase3_0002/Arity.lean:112:0: 'LocalStar.Rootless.p3bArityFactor' depends on axioms: [Quot.sound]
+info: PHASE_III/Phase3_0002/Arity.lean:113:0: 'LocalStar.Rootless.p3bArityCoefficient' depends on axioms: [Quot.sound]
+info: PHASE_III/Phase3_0002/Arity.lean:114:0: 'LocalStar.Rootless.p3b_lambda_factor' depends on axioms: [propext, Quot.sound]
+info: PHASE_III/Phase3_0002/Arity.lean:115:0: 'LocalStar.Rootless.p3b_lambda_difference' depends on axioms: [propext, Quot.sound]
+info: PHASE_III/Phase3_0002/Arity.lean:116:0: 'LocalStar.Rootless.p3b_arity_coefficient_nonneg' depends on axioms: [Quot.sound]
+info: PHASE_III/Phase3_0002/Arity.lean:117:0: 'LocalStar.Rootless.p3b_arity_coefficient_pos' depends on axioms: [Quot.sound]
+info: PHASE_III/Phase3_0002/Arity.lean:118:0: 'LocalStar.Rootless.p3b_lambda_strict_mono' depends on axioms: [propext, Quot.sound]
+info: PHASE_III/Phase3_0002/Arity.lean:119:0: 'LocalStar.Rootless.p3b_lambda_tail_bound' depends on axioms: [propext, Quot.sound]
+info: PHASE_III/Phase3_0002/Arity.lean:120:0: 'LocalStar.Rootless.p3bPathProjection' depends on axioms: [propext, Quot.sound]
+info: PHASE_III/Phase3_0002/Arity.lean:121:0: 'LocalStar.Rootless.p3b_actual_path_increment_energy' depends on axioms: [propext, Quot.sound]
+info: PHASE_III/Phase3_0002/Arity.lean:122:0: 'LocalStar.Rootless.p3b_actual_path_increment_pos' depends on axioms: [propext, Quot.sound]
+info: PHASE_III/Phase3_0002/Arity.lean:123:0: 'LocalStar.Rootless.p3b_actual_path_tail' depends on axioms: [propext, Quot.sound]
+ℹ [1871/1894] Replayed Phase3_0002.Independence
+info: PHASE_III/Phase3_0002/Independence.lean:62:0: 'LocalStar.Rootless.p3bFiniteLinearSum' depends on axioms: [propext, Quot.sound]
+info: PHASE_III/Phase3_0002/Independence.lean:63:0: 'LocalStar.Rootless.p3b_finite_linear_sum_pair' depends on axioms: [propext, Quot.sound]
+info: PHASE_III/Phase3_0002/Independence.lean:64:0: 'LocalStar.Rootless.p3b_orthogonal_coefficient' depends on axioms: [propext, Quot.sound]
+info: PHASE_III/Phase3_0002/Independence.lean:65:0: 'LocalStar.Rootless.p3b_orthogonal_independent' depends on axioms: [propext, Quot.sound]
+ℹ [1873/1894] Replayed ConsolidatedR61.HaarCauchySchwarz
+info: Interfaces/LocalGlobalBridge/ConsolidatedR61/HaarCauchySchwarz.lean:181:0: 'LocalStar.Rootless.r61C_lagR_nonneg' depends on axioms: [propext, Quot.sound]
+info: Interfaces/LocalGlobalBridge/ConsolidatedR61/HaarCauchySchwarz.lean:182:0: 'LocalStar.Rootless.r61C_lagrange' depends on axioms: [propext, Quot.sound]
+info: Interfaces/LocalGlobalBridge/ConsolidatedR61/HaarCauchySchwarz.lean:183:0: 'LocalStar.Rootless.r61C_sumRL_cauchySchwarz' depends on axioms: [propext, Quot.sound]
+info: Interfaces/LocalGlobalBridge/ConsolidatedR61/HaarCauchySchwarz.lean:184:0: 'LocalStar.Rootless.r60_haarPair_square_le_energyProduct_of_finite' depends on axioms: [propext, Quot.sound]
+info: Interfaces/LocalGlobalBridge/ConsolidatedR61/HaarCauchySchwarz.lean:185:0: 'LocalStar.Rootless.r61C_primitiveCross_cauchySchwarz' depends on axioms: [propext, Quot.sound]
+info: Interfaces/LocalGlobalBridge/ConsolidatedR61/HaarCauchySchwarz.lean:186:0: 'LocalStar.Rootless.r61C_haarPair_cauchySchwarz' depends on axioms: [propext, Quot.sound]
+ℹ [1874/1894] Replayed ConsolidatedR73.HilbertBridges
+info: Interfaces/LocalGlobalBridge/ConsolidatedR73/HilbertBridges.lean:155:0: 'LocalStar.Rootless.r73_sqDist_nonneg' depends on axioms: [propext, Quot.sound]
+info: Interfaces/LocalGlobalBridge/ConsolidatedR73/HilbertBridges.lean:156:0: 'LocalStar.Rootless.r73_haarCauchy_iff_sqDist' depends on axioms: [propext, Quot.sound]
+info: Interfaces/LocalGlobalBridge/ConsolidatedR73/HilbertBridges.lean:157:0: 'LocalStar.Rootless.r73_haarConverges_iff_sqDist' depends on axioms: [propext, Quot.sound]
+info: Interfaces/LocalGlobalBridge/ConsolidatedR73/HilbertBridges.lean:158:0: 'LocalStar.Rootless.r73_haarPair_rebase' depends on axioms: [propext, Quot.sound]
+info: Interfaces/LocalGlobalBridge/ConsolidatedR73/HilbertBridges.lean:159:0: 'LocalStar.Rootless.r73_sqDist_rebase' depends on axioms: [propext, Quot.sound]
+info: Interfaces/LocalGlobalBridge/ConsolidatedR73/HilbertBridges.lean:160:0: 'LocalStar.Rootless.r73_sqDist_reminimize_le' depends on axioms: [propext, Quot.sound]
+info: Interfaces/LocalGlobalBridge/ConsolidatedR73/HilbertBridges.lean:161:0: 'LocalStar.Rootless.r73_reminimize_strongContinuous' depends on axioms: [propext, Quot.sound]
+info: Interfaces/LocalGlobalBridge/ConsolidatedR73/HilbertBridges.lean:162:0: 'LocalStar.Rootless.r73_reminimize_preservesCauchy' depends on axioms: [propext, Quot.sound]
+info: Interfaces/LocalGlobalBridge/ConsolidatedR73/HilbertBridges.lean:224:0: 'LocalStar.Rootless.r73HaarLocalTrace_correct' depends on axioms: [propext, Quot.sound]
+info: Interfaces/LocalGlobalBridge/ConsolidatedR73/HilbertBridges.lean:225:0: 'LocalStar.Rootless.r73HaarLocalTrace_unique' depends on axioms: [propext, Quot.sound]
+info: Interfaces/LocalGlobalBridge/ConsolidatedR73/HilbertBridges.lean:226:0: 'LocalStar.Rootless.r73HaarLocalTrace_rebase' depends on axioms: [propext, Quot.sound]
+info: Interfaces/LocalGlobalBridge/ConsolidatedR73/HilbertBridges.lean:228:0: 'LocalStar.Rootless.r73HaarSqDist' depends on axioms: [propext, Quot.sound]
+info: Interfaces/LocalGlobalBridge/ConsolidatedR73/HilbertBridges.lean:229:0: 'LocalStar.Rootless.r73HaarLocalTrace' depends on axioms: [propext, Quot.sound]
+info: Interfaces/LocalGlobalBridge/ConsolidatedR73/HilbertBridges.lean:231:0: 'LocalStar.Rootless.r73HaarCauchyNoMod' depends on axioms: [propext, Quot.sound]
+info: Interfaces/LocalGlobalBridge/ConsolidatedR73/HilbertBridges.lean:232:0: 'LocalStar.Rootless.r73_haarCompleteNoMod_of_choice' depends on axioms: [propext, Quot.sound]
+ℹ [1875/1894] Replayed Phase3_0002.ArityChain
+info: PHASE_III/Phase3_0002/ArityChain.lean:106:0: 'LocalStar.Rootless.p3bPathIncrement' depends on axioms: [propext, Quot.sound]
+info: PHASE_III/Phase3_0002/ArityChain.lean:107:0: 'LocalStar.Rootless.p3b_path_increment_pair_zero' depends on axioms: [propext, Quot.sound]
+info: PHASE_III/Phase3_0002/ArityChain.lean:108:0: 'LocalStar.Rootless.p3b_path_increment_pair_pos' depends on axioms: [propext, Quot.sound]
+info: PHASE_III/Phase3_0002/ArityChain.lean:109:0: 'LocalStar.Rootless.p3b_path_increments_independent' depends on axioms: [propext, Quot.sound]
+info: PHASE_III/Phase3_0002/ArityChain.lean:110:0: 'LocalStar.Rootless.p3bArityModulus' depends on axioms: [Quot.sound]
+info: PHASE_III/Phase3_0002/ArityChain.lean:111:0: 'LocalStar.Rootless.p3b_arity_modulus_bound' depends on axioms: [Quot.sound]
+info: PHASE_III/Phase3_0002/ArityChain.lean:112:0: 'LocalStar.Rootless.p3b_path_ordered_cauchy_bound' depends on axioms: [propext, Quot.sound]
+info: PHASE_III/Phase3_0002/ArityChain.lean:113:0: 'LocalStar.Rootless.p3b_path_arity_cauchy' depends on axioms: [propext, Quot.sound]
+info: PHASE_III/Phase3_0002/ArityChain.lean:114:0: 'LocalStar.Rootless.p3b_path_arity_cauchy_noMod' depends on axioms: [propext, Quot.sound]
+ℹ [1876/1894] Replayed Phase3_0003.NamedProjectionLimit
+info: PHASE_III/Phase3_0003/NamedProjectionLimit.lean:100:0: 'LocalStar.Rootless.p3cNamedProjection' depends on axioms: [propext, Quot.sound]
+info: PHASE_III/Phase3_0003/NamedProjectionLimit.lean:101:0: 'LocalStar.Rootless.p3c_named_projection_class' depends on axioms: [propext, Quot.sound]
+info: PHASE_III/Phase3_0003/NamedProjectionLimit.lean:102:0: 'LocalStar.Rootless.p3c_named_projection_pinned' depends on axioms: [propext, Quot.sound]
+info: PHASE_III/Phase3_0003/NamedProjectionLimit.lean:103:0: 'LocalStar.Rootless.p3c_projection_sequence_complete' depends on axioms: [propext, Quot.sound]
+info: PHASE_III/Phase3_0003/NamedProjectionLimit.lean:104:0: 'LocalStar.Rootless.p3cEtaName' depends on axioms: [propext, Quot.sound]
+info: PHASE_III/Phase3_0003/NamedProjectionLimit.lean:105:0: 'LocalStar.Rootless.p3c_eta_name_class' depends on axioms: [propext, Quot.sound]
+info: PHASE_III/Phase3_0003/NamedProjectionLimit.lean:106:0: 'LocalStar.Rootless.p3cArityNames' depends on axioms: [propext, Quot.sound]
+info: PHASE_III/Phase3_0003/NamedProjectionLimit.lean:107:0: 'LocalStar.Rootless.p3c_arity_names_class' depends on axioms: [propext, Quot.sound]
+info: PHASE_III/Phase3_0003/NamedProjectionLimit.lean:108:0: 'LocalStar.Rootless.p3c_arity_names_cauchy' depends on axioms: [propext, Quot.sound]
+info: PHASE_III/Phase3_0003/NamedProjectionLimit.lean:109:0: 'LocalStar.Rootless.p3cArityLimitName' depends on axioms: [propext, Quot.sound]
+info: PHASE_III/Phase3_0003/NamedProjectionLimit.lean:110:0: 'LocalStar.Rootless.p3cArityLimit' depends on axioms: [propext, Quot.sound]
+info: PHASE_III/Phase3_0003/NamedProjectionLimit.lean:111:0: 'LocalStar.Rootless.p3c_arity_limit_converges' depends on axioms: [propext, Quot.sound]
+info: PHASE_III/Phase3_0003/NamedProjectionLimit.lean:112:0: 'LocalStar.Rootless.p3c_arity_limit_unique' depends on axioms: [propext, Quot.sound]
+info: PHASE_III/Phase3_0003/NamedProjectionLimit.lean:113:0: 'LocalStar.Rootless.p3c_arity_pinned_limit_exists' depends on axioms: [propext, Quot.sound]
+ℹ [1877/1894] Replayed Phase3_0003.LimitGeometry
+info: PHASE_III/Phase3_0003/LimitGeometry.lean:156:0: 'LocalStar.Rootless.p3c_eventual_constant_converges' depends on axioms: [propext, Quot.sound]
+info: PHASE_III/Phase3_0003/LimitGeometry.lean:157:0: 'LocalStar.Rootless.p3c_arity_limit_projection' depends on axioms: [propext, Quot.sound]
+info: PHASE_III/Phase3_0003/LimitGeometry.lean:158:0: 'LocalStar.Rootless.p3c_limit_sqdist_bound' depends on axioms: [propext, Quot.sound]
+info: PHASE_III/Phase3_0003/LimitGeometry.lean:159:0: 'LocalStar.Rootless.p3c_arity_limit_tail' depends on axioms: [propext, Quot.sound]
+info: PHASE_III/Phase3_0003/LimitGeometry.lean:160:0: 'LocalStar.Rootless.p3c_arity_limit_not_stage' depends on axioms: [propext, Quot.sound]
+info: PHASE_III/Phase3_0003/LimitGeometry.lean:161:0: 'LocalStar.Rootless.p3c_arity_limit_not_fixed' depends on axioms: [propext, Quot.sound]
+info: PHASE_III/Phase3_0003/LimitGeometry.lean:162:0: 'LocalStar.Rootless.p3cTailQ' depends on axioms: [Quot.sound]
+info: PHASE_III/Phase3_0003/LimitGeometry.lean:163:0: 'LocalStar.Rootless.p3c_increment_tail_difference' depends on axioms: [propext, Quot.sound]
+info: PHASE_III/Phase3_0003/LimitGeometry.lean:164:0: 'LocalStar.Rootless.p3c_arity_limit_increment_le' depends on axioms: [propext, Quot.sound]
+info: PHASE_III/Phase3_0003/LimitGeometry.lean:165:0: 'LocalStar.Rootless.p3c_arity_limit_exact_tail' depends on axioms: [propext, Quot.sound]
+info: PHASE_III/Phase3_0003/LimitGeometry.lean:166:0: 'LocalStar.Rootless.p3c_equal_arity_zero' depends on axioms: [propext, Quot.sound]
+info: PHASE_III/Phase3_0003/LimitGeometry.lean:167:0: 'LocalStar.Rootless.p3c_arity_limit_energy' depends on axioms: [propext, Quot.sound]
+ℹ [1881/1894] Replayed Phase3_0002.Lie
+info: PHASE_III/Phase3_0002/Lie.lean:75:0: 'LocalStar.Rootless.p3b_outer_skew_pair' depends on axioms: [propext, Quot.sound]
+info: PHASE_III/Phase3_0002/Lie.lean:76:0: 'LocalStar.Rootless.p3b_outer_bracket_common' depends on axioms: [propext, Quot.sound]
+info: PHASE_III/Phase3_0002/Lie.lean:77:0: 'LocalStar.Rootless.p3b_rankJ_outer' depends on axioms: [propext, Quot.sound]
+info: PHASE_III/Phase3_0002/Lie.lean:78:0: 'LocalStar.Rootless.p3b_actual_transverse_bracket' depends on axioms: [propext, Quot.sound]
+ℹ [1882/1894] Replayed Phase3_0004.ChainGeometry
+info: PHASE_III/Phase3_0004/ChainGeometry.lean:122:0: 'LocalStar.Rootless.p3dStage' depends on axioms: [propext, Quot.sound]
+info: PHASE_III/Phase3_0004/ChainGeometry.lean:123:0: 'LocalStar.Rootless.p3dProjector' depends on axioms: [propext, Quot.sound]
+info: PHASE_III/Phase3_0004/ChainGeometry.lean:124:0: 'LocalStar.Rootless.p3d_limit_not_in_image' depends on axioms: [propext, Quot.sound]
+info: PHASE_III/Phase3_0004/ChainGeometry.lean:125:0: 'LocalStar.Rootless.p3d_stage_fixed' depends on axioms: [propext, Quot.sound]
+info: PHASE_III/Phase3_0004/ChainGeometry.lean:126:0: 'LocalStar.Rootless.p3d_stage_lower' depends on axioms: [propext, Quot.sound]
+info: PHASE_III/Phase3_0004/ChainGeometry.lean:127:0: 'LocalStar.Rootless.p3d_increment_fixed' depends on axioms: [propext, Quot.sound]
+info: PHASE_III/Phase3_0004/ChainGeometry.lean:128:0: 'LocalStar.Rootless.p3d_increment_killed' depends on axioms: [propext, Quot.sound]
+info: PHASE_III/Phase3_0004/ChainGeometry.lean:129:0: 'LocalStar.Rootless.p3d_limit_tail_killed' depends on axioms: [propext, Quot.sound]
+info: PHASE_III/Phase3_0004/ChainGeometry.lean:130:0: 'LocalStar.Rootless.p3d_ancestor_residual_killed' depends on axioms: [propext, Quot.sound]
+info: PHASE_III/Phase3_0004/ChainGeometry.lean:131:0: 'LocalStar.Rootless.p3d_ancestor_residual_pair_increment' depends on axioms: [propext, Quot.sound]
+info: PHASE_III/Phase3_0004/ChainGeometry.lean:132:0: 'LocalStar.Rootless.p3dPartialSum' depends on axioms: [propext, Quot.sound]
+info: PHASE_III/Phase3_0004/ChainGeometry.lean:133:0: 'LocalStar.Rootless.p3d_partial_sum_stage' depends on axioms: [propext, Quot.sound]
+info: PHASE_III/Phase3_0004/ChainGeometry.lean:134:0: 'LocalStar.Rootless.p3d_partial_sum_converges' depends on axioms: [propext, Quot.sound]
+info: PHASE_III/Phase3_0004/ChainGeometry.lean:135:0: 'LocalStar.Rootless.p3d_partial_sum_exact_tail' depends on axioms: [propext, Quot.sound]
+info: PHASE_III/Phase3_0004/ChainGeometry.lean:136:0: 'LocalStar.Rootless.p3d_increment_bracket' depends on axioms: [propext, Quot.sound]
+ℹ [1889/1894] Replayed ConsolidatedR85.HaarEnergyNorm
+info: Interfaces/LocalGlobalBridge/ConsolidatedR85/HaarEnergyNorm.lean:169:0: 'LocalStar.Rootless.r85D_sqrt_mono' depends on axioms: [propext, Quot.sound]
+info: Interfaces/LocalGlobalBridge/ConsolidatedR85/HaarEnergyNorm.lean:170:0: 'LocalStar.Rootless.r85D_sqrt_mul' depends on axioms: [propext, Quot.sound]
+info: Interfaces/LocalGlobalBridge/ConsolidatedR85/HaarEnergyNorm.lean:171:0: 'LocalStar.Rootless.r85D_absR_square' depends on axioms: [Quot.sound]
+info: Interfaces/LocalGlobalBridge/ConsolidatedR85/HaarEnergyNorm.lean:172:0: 'LocalStar.Rootless.r85D_sqrt_square_absR' depends on axioms: [propext, Quot.sound]
+info: Interfaces/LocalGlobalBridge/ConsolidatedR85/HaarEnergyNorm.lean:173:0: 'LocalStar.Rootless.r85D_energyNorm_nonneg' depends on axioms: [propext, Quot.sound]
+info: Interfaces/LocalGlobalBridge/ConsolidatedR85/HaarEnergyNorm.lean:174:0: 'LocalStar.Rootless.r85D_energyNorm_square' depends on axioms: [propext, Quot.sound]
+info: Interfaces/LocalGlobalBridge/ConsolidatedR85/HaarEnergyNorm.lean:175:0: 'LocalStar.Rootless.r85D_energyNorm_zero_iff' depends on axioms: [propext, Quot.sound]
+info: Interfaces/LocalGlobalBridge/ConsolidatedR85/HaarEnergyNorm.lean:176:0: 'LocalStar.Rootless.r85D_energyNorm_scale' depends on axioms: [propext, Quot.sound]
+info: Interfaces/LocalGlobalBridge/ConsolidatedR85/HaarEnergyNorm.lean:177:0: 'LocalStar.Rootless.r85D_addSquare' depends on axioms: [propext]
+info: Interfaces/LocalGlobalBridge/ConsolidatedR85/HaarEnergyNorm.lean:178:0: 'LocalStar.Rootless.r85D_pair_le_norm_mul' depends on axioms: [propext, Quot.sound]
+info: Interfaces/LocalGlobalBridge/ConsolidatedR85/HaarEnergyNorm.lean:179:0: 'LocalStar.Rootless.r85D_energyNorm_triangle' depends on axioms: [propext, Quot.sound]
+ℹ [1892/2006] Replayed Phase3_0006.ChainHilbert
+info: PHASE_III/Phase3_0006/ChainHilbert.lean:204:0: 'LocalStar.Rootless.p3f_pair_zero_of_strong_limit' depends on axioms: [propext, Quot.sound]
+info: PHASE_III/Phase3_0006/ChainHilbert.lean:205:0: 'LocalStar.Rootless.p3f_residual_pair_stage' depends on axioms: [propext, Quot.sound]
+info: PHASE_III/Phase3_0006/ChainHilbert.lean:206:0: 'LocalStar.Rootless.p3f_residual_pair_limit' depends on axioms: [propext, Quot.sound]
+info: PHASE_III/Phase3_0006/ChainHilbert.lean:207:0: 'LocalStar.Rootless.p3f_tail_pair_stage' depends on axioms: [propext, Quot.sound]
+info: PHASE_III/Phase3_0006/ChainHilbert.lean:208:0: 'LocalStar.Rootless.p3f_tail_pair_ancestor' depends on axioms: [propext, Quot.sound]
+info: PHASE_III/Phase3_0006/ChainHilbert.lean:209:0: 'LocalStar.Rootless.p3fIncrementQ' depends on axioms: [Quot.sound]
+info: PHASE_III/Phase3_0006/ChainHilbert.lean:210:0: 'LocalStar.Rootless.p3f_increment_pair_rational' depends on axioms: [propext, Quot.sound]
+info: PHASE_III/Phase3_0006/ChainHilbert.lean:211:0: 'LocalStar.Rootless.p3f_incrementQ_pos' depends on axioms: [propext, Quot.sound]
+info: PHASE_III/Phase3_0006/ChainHilbert.lean:212:0: 'LocalStar.Rootless.p3fSqrtName' depends on axioms: [propext, Quot.sound]
+info: PHASE_III/Phase3_0006/ChainHilbert.lean:213:0: 'LocalStar.Rootless.p3f_sqrt_name_class' depends on axioms: [propext, Quot.sound]
+info: PHASE_III/Phase3_0006/ChainHilbert.lean:214:0: 'LocalStar.Rootless.p3fUnitScale' depends on axioms: [propext, Quot.sound]
+info: PHASE_III/Phase3_0006/ChainHilbert.lean:215:0: 'LocalStar.Rootless.p3fUnitIncrement' depends on axioms: [propext, Quot.sound]
+info: PHASE_III/Phase3_0006/ChainHilbert.lean:216:0: 'LocalStar.Rootless.p3f_unit_scale_certificate' depends on axioms: [propext, Quot.sound]
+info: PHASE_III/Phase3_0006/ChainHilbert.lean:217:0: 'LocalStar.Rootless.p3f_unit_increment_self' depends on axioms: [propext, Quot.sound]
+info: PHASE_III/Phase3_0006/ChainHilbert.lean:218:0: 'LocalStar.Rootless.p3f_unit_increment_pair_zero' depends on axioms: [propext, Quot.sound]
+info: PHASE_III/Phase3_0006/ChainHilbert.lean:219:0: 'LocalStar.Rootless.p3f_unit_increment_pair_distinct' depends on axioms: [propext, Quot.sound]
+info: PHASE_III/Phase3_0006/ChainHilbert.lean:220:0: 'LocalStar.Rootless.p3f_unit_frame' depends on axioms: [propext, Quot.sound]
+info: PHASE_III/Phase3_0006/ChainHilbert.lean:221:0: 'LocalStar.Rootless.p3fIncrementName' depends on axioms: [propext, Quot.sound]
+info: PHASE_III/Phase3_0006/ChainHilbert.lean:222:0: 'LocalStar.Rootless.p3f_increment_name_class' depends on axioms: [propext, Quot.sound]
+info: PHASE_III/Phase3_0006/ChainHilbert.lean:223:0: 'LocalStar.Rootless.p3fUnitIncrementName' depends on axioms: [propext, Quot.sound]
+info: PHASE_III/Phase3_0006/ChainHilbert.lean:224:0: 'LocalStar.Rootless.p3f_unit_name_class' depends on axioms: [propext, Quot.sound]
+info: PHASE_III/Phase3_0006/ChainHilbert.lean:225:0: 'LocalStar.Rootless.p3f_unit_projector_fixed' depends on axioms: [propext, Quot.sound]
+info: PHASE_III/Phase3_0006/ChainHilbert.lean:226:0: 'LocalStar.Rootless.p3f_unit_projector_killed' depends on axioms: [propext, Quot.sound]
+info: PHASE_III/Phase3_0006/ChainHilbert.lean:227:0: 'LocalStar.Rootless.p3fFrame4' depends on axioms: [propext, Quot.sound]
+ℹ [2316/2422] Replayed Bridge.RealEvaluation
+info: Bridge/RealEvaluation.lean:258:0: 'CNNAComparison.real_injective' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Bridge/RealEvaluation.lean:259:0: 'CNNAComparison.real_add' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Bridge/RealEvaluation.lean:260:0: 'CNNAComparison.real_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Bridge/RealEvaluation.lean:261:0: 'CNNAComparison.real_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Bridge/RealEvaluation.lean:262:0: 'CNNAComparison.realInput_spec' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Bridge/RealEvaluation.lean:263:0: 'CNNAComparison.realEquiv' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2321/2422] Replayed Phase3_0125.MarkedChart
+info: Phase3_0125/MarkedChart.lean:54:0: 'LocalStar.Rootless.p3ea_chart_pair' depends on axioms: [propext, Quot.sound]
+info: Phase3_0125/MarkedChart.lean:55:0: 'LocalStar.Rootless.p3ea_chart_signed_pair' depends on axioms: [propext, Quot.sound]
+info: Phase3_0125/MarkedChart.lean:56:0: 'LocalStar.Rootless.p3ea_increment_signed_pair' depends on axioms: [propext, Quot.sound]
+ℹ [2322/2422] Replayed Bridge.ScalarChartPort
+info: Bridge/ScalarChartPort.lean:60:0: 'CNNAComparison.frameEquiv' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Bridge/ScalarChartPort.lean:61:0: 'CNNAComparison.frame_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Bridge/ScalarChartPort.lean:62:0: 'CNNAComparison.frame_signed' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Bridge/ScalarChartPort.lean:63:0: 'CNNAComparison.light_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Bridge/ScalarChartPort.lean:64:0: 'CNNAComparison.light_norm' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [4220/4417] Built Bridge.MarkedAlgebras (1.8s)
+info: Bridge/MarkedAlgebras.lean:115:0: 'LocalStar.Rootless.p3ea_read_writeH' depends on axioms: [propext, Quot.sound]
+info: Bridge/MarkedAlgebras.lean:116:0: 'LocalStar.Rootless.p3ea_leftH_mul' depends on axioms: [propext, Quot.sound]
+info: Bridge/MarkedAlgebras.lean:117:0: 'LocalStar.Rootless.p3ea_leftH_unit' depends on axioms: [propext, Quot.sound]
+info: Bridge/MarkedAlgebras.lean:118:0: 'LocalStar.Rootless.p3ea_leftH_faithful' depends on axioms: [propext, Quot.sound]
+info: Bridge/MarkedAlgebras.lean:119:0: 'LocalStar.Rootless.p3ea_complexH_mul' depends on axioms: [Quot.sound]
+info: Bridge/MarkedAlgebras.lean:120:0: 'LocalStar.Rootless.p3ea_hadj' depends on axioms: [propext, Quot.sound]
+info: Bridge/MarkedAlgebras.lean:121:0: 'LocalStar.Rootless.p3ea_hpair' depends on axioms: [propext, Quot.sound]
+info: Bridge/MarkedAlgebras.lean:122:0: 'LocalStar.Rootless.p3ea_leftH_adjoint' depends on axioms: [propext, Quot.sound]
+info: Bridge/MarkedAlgebras.lean:123:0: 'LocalStar.Rootless.p3ea_writeH_sub' depends on axioms: [propext, Quot.sound]
+info: Bridge/MarkedAlgebras.lean:124:0: 'LocalStar.Rootless.p3ea_leftH_bracket' depends on axioms: [propext, Quot.sound]
+⚠ [4228/4417] Replayed Dynamics.NullSectorTask04.RestSpace
+warning: Dynamics/NullSectorTask04/RestSpace.lean:30:15: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+
+Hint: Replace the deprecated name:
+  S̵e̵t̵.̵m̵e̵m̵_̵s̵e̵t̵O̵f̵_̵e̵q̵S̲e̲t̲.̲m̲e̲m̲_̲o̲f̲P̲r̲e̲d̲_̲e̲q̲
+warning: Dynamics/NullSectorTask04/RestSpace.lean:32:24: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+
+Hint: Replace the deprecated name:
+  S̵e̵t̵.̵m̵e̵m̵_̵s̵e̵t̵O̵f̵_̵e̵q̵S̲e̲t̲.̲m̲e̲m̲_̲o̲f̲P̲r̲e̲d̲_̲e̲q̲
+warning: Dynamics/NullSectorTask04/RestSpace.lean:35:15: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+
+Hint: Replace the deprecated name:
+  S̵e̵t̵.̵m̵e̵m̵_̵s̵e̵t̵O̵f̵_̵e̵q̵S̲e̲t̲.̲m̲e̲m̲_̲o̲f̲P̲r̲e̲d̲_̲e̲q̲
+warning: Dynamics/NullSectorTask04/RestSpace.lean:32:24: This simp argument is unused:
+  Set.mem_setOf_eq
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [isRest_iff]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+⚠ [4269/4417] Replayed Dynamics.NullSectorTask12.LeftCarrier
+warning: Dynamics/NullSectorTask12/LeftCarrier.lean:48:2: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+⚠ [4271/4417] Replayed Dynamics.NullSectorTask12.DimensionClassification
+warning: Dynamics/NullSectorTask12/DimensionClassification.lean:144:13: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+
+Hint: Replace the deprecated name:
+  S̵e̵t̵.̵m̵e̵m̵_̵s̵e̵t̵O̵f̵_̵e̵q̵S̲e̲t̲.̲m̲e̲m̲_̲o̲f̲P̲r̲e̲d̲_̲e̲q̲
+⚠ [4273/4417] Replayed Dynamics.NullSectorTask12.CarrierFamily
+warning: Dynamics/NullSectorTask12/CarrierFamily.lean:163:2: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+⚠ [4275/4417] Replayed Dynamics.NullSectorTask10.VectorChannels
+warning: Dynamics/NullSectorTask10/VectorChannels.lean:159:4: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+⚠ [4278/4417] Replayed Dynamics.NullSectorTask10.HalfAngleSectors
+warning: Dynamics/NullSectorTask10/HalfAngleSectors.lean:49:15: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+
+Hint: Replace the deprecated name:
+  S̵e̵t̵.̵m̵e̵m̵_̵s̵e̵t̵O̵f̵_̵e̵q̵S̲e̲t̲.̲m̲e̲m̲_̲o̲f̲P̲r̲e̲d̲_̲e̲q̲
+warning: Dynamics/NullSectorTask10/HalfAngleSectors.lean:46:29: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+
+Hint: Replace the deprecated name:
+  S̵e̵t̵.̵m̵e̵m̵_̵s̵e̵t̵O̵f̵_̵e̵q̵S̲e̲t̲.̲m̲e̲m̲_̲o̲f̲P̲r̲e̲d̲_̲e̲q̲
+warning: Dynamics/NullSectorTask10/HalfAngleSectors.lean:53:15: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+
+Hint: Replace the deprecated name:
+  S̵e̵t̵.̵m̵e̵m̵_̵s̵e̵t̵O̵f̵_̵e̵q̵S̲e̲t̲.̲m̲e̲m̲_̲o̲f̲P̲r̲e̲d̲_̲e̲q̲
+warning: Dynamics/NullSectorTask10/HalfAngleSectors.lean:62:15: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+
+Hint: Replace the deprecated name:
+  S̵e̵t̵.̵m̵e̵m̵_̵s̵e̵t̵O̵f̵_̵e̵q̵S̲e̲t̲.̲m̲e̲m̲_̲o̲f̲P̲r̲e̲d̲_̲e̲q̲
+warning: Dynamics/NullSectorTask10/HalfAngleSectors.lean:59:29: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+
+Hint: Replace the deprecated name:
+  S̵e̵t̵.̵m̵e̵m̵_̵s̵e̵t̵O̵f̵_̵e̵q̵S̲e̲t̲.̲m̲e̲m̲_̲o̲f̲P̲r̲e̲d̲_̲e̲q̲
+warning: Dynamics/NullSectorTask10/HalfAngleSectors.lean:66:15: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+
+Hint: Replace the deprecated name:
+  S̵e̵t̵.̵m̵e̵m̵_̵s̵e̵t̵O̵f̵_̵e̵q̵S̲e̲t̲.̲m̲e̲m̲_̲o̲f̲P̲r̲e̲d̲_̲e̲q̲
+⚠ [4286/4417] Replayed Dynamics.NullSectorTask12.CentralAction
+warning: Dynamics/NullSectorTask12/CentralAction.lean:87:29: `SetLike.exists_of_lt` has been deprecated: Use `IsConcreteLE.exists_of_lt` instead
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.exists_of_lt` to `IsConcreteLE.exists_of_lt x`).
+
+Hint: Replace the deprecated name:
+  S̵e̵t̵L̵i̵k̵e̵.̵e̵x̵i̵s̵t̵s̵_̵o̵f̵_̵l̵t̵I̲s̲C̲o̲n̲c̲r̲e̲t̲e̲L̲E̲.̲e̲x̲i̲s̲t̲s̲_̲o̲f̲_̲l̲t̲
+⚠ [4290/4417] Replayed Dynamics.NullSectorTask13.CarrierSlices
+warning: Dynamics/NullSectorTask13/CarrierSlices.lean:81:2: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+warning: Dynamics/NullSectorTask13/CarrierSlices.lean:93:2: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+⚠ [4495/4662] Replayed Dynamics.NullSectorTask13.FixedCarrierLocus
+warning: Dynamics/NullSectorTask13/FixedCarrierLocus.lean:217:15: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+
+Hint: Replace the deprecated name:
+  S̵e̵t̵.̵m̵e̵m̵_̵s̵e̵t̵O̵f̵_̵e̵q̵S̲e̲t̲.̲m̲e̲m̲_̲o̲f̲P̲r̲e̲d̲_̲e̲q̲
+⚠ [4497/4662] Replayed Dynamics.NullSectorTask14.SafeBase
+warning: Dynamics/NullSectorTask14/SafeBase.lean:121:50: This simp argument is unused:
+  dot3
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [wit8MulFun, w1]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Dynamics/NullSectorTask14/SafeBase.lean:126:34: This simp argument is unused:
+  wit8MulFun
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [w1, dot3]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Dynamics/NullSectorTask14/SafeBase.lean:126:50: This simp argument is unused:
+  dot3
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [wit8MulFun, w1]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+⚠ [4498/4662] Replayed Dynamics.NullSectorTask14.SecondAxisOldStructure
+warning: Dynamics/NullSectorTask14/SecondAxisOldStructure.lean:135:24: This simp argument is unused:
+  Prod.ext_iff
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [dirB, sp, s₂]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Dynamics/NullSectorTask14/SecondAxisOldStructure.lean:173:36: This simp argument is unused:
+  Prod.ext_iff
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [dirA, dirC, sp, s₁, s₃]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+⚠ [4499/4662] Replayed Dynamics.NullSectorTask14.SecondAxisAutomorphism
+warning: Dynamics/NullSectorTask14/SecondAxisAutomorphism.lean:63:32: This simp argument is unused:
+  Prod.ext_iff
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [dirA, dirC, sp, s₁, s₃]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Dynamics/NullSectorTask14/SecondAxisAutomorphism.lean:67:32: This simp argument is unused:
+  Prod.ext_iff
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [dirA, dirC, sp, s₁, s₃]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Dynamics/NullSectorTask14/SecondAxisAutomorphism.lean:239:8: Unused tactic linter: `linear_combination -hpy` does nothing.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: Dynamics/NullSectorTask14/SecondAxisAutomorphism.lean:239:8: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+warning: Dynamics/NullSectorTask14/SecondAxisAutomorphism.lean:259:8: Unused tactic linter: `linear_combination -hpy` does nothing.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: Dynamics/NullSectorTask14/SecondAxisAutomorphism.lean:259:8: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+⚠ [4501/4662] Replayed Dynamics.NullSectorTask14.SecondAxisCarrierSlices
+warning: Dynamics/NullSectorTask14/SecondAxisCarrierSlices.lean:30:15: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+
+Hint: Replace the deprecated name:
+  S̵e̵t̵.̵m̵e̵m̵_̵s̵e̵t̵O̵f̵_̵e̵q̵S̲e̲t̲.̲m̲e̲m̲_̲o̲f̲P̲r̲e̲d̲_̲e̲q̲
+warning: Dynamics/NullSectorTask14/SecondAxisCarrierSlices.lean:35:15: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+
+Hint: Replace the deprecated name:
+  S̵e̵t̵.̵m̵e̵m̵_̵s̵e̵t̵O̵f̵_̵e̵q̵S̲e̲t̲.̲m̲e̲m̲_̲o̲f̲P̲r̲e̲d̲_̲e̲q̲
+warning: Dynamics/NullSectorTask14/SecondAxisCarrierSlices.lean:43:15: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+
+Hint: Replace the deprecated name:
+  S̵e̵t̵.̵m̵e̵m̵_̵s̵e̵t̵O̵f̵_̵e̵q̵S̲e̲t̲.̲m̲e̲m̲_̲o̲f̲P̲r̲e̲d̲_̲e̲q̲
+warning: Dynamics/NullSectorTask14/SecondAxisCarrierSlices.lean:50:15: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+
+Hint: Replace the deprecated name:
+  S̵e̵t̵.̵m̵e̵m̵_̵s̵e̵t̵O̵f̵_̵e̵q̵S̲e̲t̲.̲m̲e̲m̲_̲o̲f̲P̲r̲e̲d̲_̲e̲q̲
+warning: Dynamics/NullSectorTask14/SecondAxisCarrierSlices.lean:88:0: automatically included section variable(s) unused in theorem `NullSectorTask14.Kp_inf_Km`:
+  hn
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit hn in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: Dynamics/NullSectorTask14/SecondAxisCarrierSlices.lean:138:48: `simp` already closes the goal
+
+Hint: Use `simp` instead of `simpa`:
+  [apply] simp
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+warning: Dynamics/NullSectorTask14/SecondAxisCarrierSlices.lean:252:4: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+warning: Dynamics/NullSectorTask14/SecondAxisCarrierSlices.lean:259:4: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+⚠ [4502/4662] Replayed Dynamics.NullSectorTask14.SecondAxisSectorAction
+warning: Dynamics/NullSectorTask14/SecondAxisSectorAction.lean:148:10: Unused tactic linter: `linear_combination (-(Real.sin (φ / 2))) * hpy` does nothing.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: Dynamics/NullSectorTask14/SecondAxisSectorAction.lean:153:10: Unused tactic linter: `linear_combination (Real.cos (φ / 2)) * hpy` does nothing.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: Dynamics/NullSectorTask14/SecondAxisSectorAction.lean:154:10: Unused tactic linter: `linear_combination (-(Real.cos (φ / 2))) * hpy` does nothing.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: Dynamics/NullSectorTask14/SecondAxisSectorAction.lean:155:10: Unused tactic linter: `linear_combination (Real.sin (φ / 2)) * hpy` does nothing.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: Dynamics/NullSectorTask14/SecondAxisSectorAction.lean:156:10: Unused tactic linter: `linear_combination (-(Real.sin (φ / 2))) * hpy` does nothing.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: Dynamics/NullSectorTask14/SecondAxisSectorAction.lean:148:10: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+warning: Dynamics/NullSectorTask14/SecondAxisSectorAction.lean:153:10: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+warning: Dynamics/NullSectorTask14/SecondAxisSectorAction.lean:154:10: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+warning: Dynamics/NullSectorTask14/SecondAxisSectorAction.lean:155:10: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+warning: Dynamics/NullSectorTask14/SecondAxisSectorAction.lean:156:10: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+⚠ [4503/4662] Replayed Dynamics.NullSectorTask14.TwoAxisSliceComparison
+warning: Dynamics/NullSectorTask14/TwoAxisSliceComparison.lean:27:8: automatically included section variable(s) unused in theorem `_private.Dynamics.NullSectorTask14.TwoAxisSliceComparison.0.NullSectorTask14.two_smul_eq_zero_imp`:
+  hnm
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit hnm in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+⚠ [4504/4662] Replayed Dynamics.NullSectorTask14.MixedProjectors
+warning: Dynamics/NullSectorTask14/MixedProjectors.lean:119:0: automatically included section variable(s) unused in theorem `NullSectorTask14.ep_kernel`:
+  hn
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit hn in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: Dynamics/NullSectorTask14/MixedProjectors.lean:119:39: Variable name `hL` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hL
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: Dynamics/NullSectorTask14/MixedProjectors.lean:194:48: `simp` already closes the goal
+
+Hint: Use `simp` instead of `simpa`:
+  [apply] simp
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+warning: Dynamics/NullSectorTask14/MixedProjectors.lean:241:24: This simp argument is unused:
+  wit8MulFun
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [ep, w1, wA, wB] at h0
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+⚠ [4505/4662] Replayed Dynamics.NullSectorTask14.MixedFiniteComposition
+warning: Dynamics/NullSectorTask14/MixedFiniteComposition.lean:101:72: Unused tactic linter: `<;>` should be replaced with `;` or be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+⚠ [4506/4662] Replayed Dynamics.NullSectorTask14.MixedInfinitesimalComposition
+warning: Dynamics/NullSectorTask14/MixedInfinitesimalComposition.lean:35:40: This simp argument is unused:
+  wit8MulFun
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [w1, wP, wQ, wR]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Dynamics/NullSectorTask14/MixedInfinitesimalComposition.lean:35:52: Unused tactic linter: `<;>` should be replaced with `;` or be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: Dynamics/NullSectorTask14/MixedInfinitesimalComposition.lean:35:56: Unused tactic linter: `ring` does nothing.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: Dynamics/NullSectorTask14/MixedInfinitesimalComposition.lean:35:56: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+warning: Dynamics/NullSectorTask14/MixedInfinitesimalComposition.lean:46:40: This simp argument is unused:
+  wit8MulFun
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [w1, wP, wQ, wR]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Dynamics/NullSectorTask14/MixedInfinitesimalComposition.lean:170:54: Variable name `hεC` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hεC
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: Dynamics/NullSectorTask14/MixedInfinitesimalComposition.lean:183:8: Unused tactic linter: `linarith` does nothing.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: Dynamics/NullSectorTask14/MixedInfinitesimalComposition.lean:183:8: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+⚠ [4507/4662] Replayed Dynamics.NullSectorTask14.ImplementerClosure
+warning: Dynamics/NullSectorTask14/ImplementerClosure.lean:72:46: This simp argument is unused:
+  wit8MulFun
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [qelt, w1, wP, wQ, wR]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+⚠ [4508/4662] Replayed Dynamics.NullSectorTask14.AxisGeneratorMap
+warning: Dynamics/NullSectorTask14/AxisGeneratorMap.lean:60:65: Unused tactic linter: `<;>` should be replaced with `;` or be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: Dynamics/NullSectorTask14/AxisGeneratorMap.lean:61:65: Unused tactic linter: `<;>` should be replaced with `;` or be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: Dynamics/NullSectorTask14/AxisGeneratorMap.lean:61:69: Unused tactic linter: `ring` does nothing.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: Dynamics/NullSectorTask14/AxisGeneratorMap.lean:61:69: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+warning: Dynamics/NullSectorTask14/AxisGeneratorMap.lean:60:65: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: Dynamics/NullSectorTask14/AxisGeneratorMap.lean:82:56: This simp argument is unused:
+  dot3
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [Jmap, wP, wQ, wR, w1, wit8MulFun]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Dynamics/NullSectorTask14/AxisGeneratorMap.lean:82:62: This simp argument is unused:
+  wit8MulFun
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [Jmap, wP, wQ, wR, w1, dot3]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Dynamics/NullSectorTask14/AxisGeneratorMap.lean:88:56: This simp argument is unused:
+  dot3
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [Jmap, wP, wQ, wR, w1, wit8MulFun]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Dynamics/NullSectorTask14/AxisGeneratorMap.lean:101:65: This simp argument is unused:
+  dot3
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [Jmap, spCross, wP, wQ, wR, w1, wit8MulFun]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Dynamics/NullSectorTask14/AxisGeneratorMap.lean:101:71: This simp argument is unused:
+  wit8MulFun
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [Jmap, spCross, wP, wQ, wR, w1, dot3]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Dynamics/NullSectorTask14/AxisGeneratorMap.lean:124:41: This simp argument is unused:
+  dot3
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [spCross, w1, wS, wit8MulFun]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Dynamics/NullSectorTask14/AxisGeneratorMap.lean:124:59: Unused tactic linter: `<;>` should be replaced with `;` or be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: Dynamics/NullSectorTask14/AxisGeneratorMap.lean:124:63: Unused tactic linter: `ring` does nothing.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: Dynamics/NullSectorTask14/AxisGeneratorMap.lean:124:63: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+warning: Dynamics/NullSectorTask14/AxisGeneratorMap.lean:136:56: This simp argument is unused:
+  wit8MulFun
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [Jmap, wP, wQ, wR, wS]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Dynamics/NullSectorTask14/AxisGeneratorMap.lean:136:68: Unused tactic linter: `<;>` should be replaced with `;` or be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: Dynamics/NullSectorTask14/AxisGeneratorMap.lean:136:72: Unused tactic linter: `ring` does nothing.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: Dynamics/NullSectorTask14/AxisGeneratorMap.lean:136:72: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+⚠ [4509/4662] Replayed Dynamics.NullSectorTask14.GenericAxis
+warning: Dynamics/NullSectorTask14/GenericAxis.lean:62:10: Unused tactic linter: `linear_combination n.1 * hsum` does nothing.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: Dynamics/NullSectorTask14/GenericAxis.lean:63:10: Unused tactic linter: `nlinarith [hsum]` does nothing.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: Dynamics/NullSectorTask14/GenericAxis.lean:62:10: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+warning: Dynamics/NullSectorTask14/GenericAxis.lean:63:10: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+warning: Dynamics/NullSectorTask14/GenericAxis.lean:95:10: Unused tactic linter: `<;>` should be replaced with `;` or be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: Dynamics/NullSectorTask14/GenericAxis.lean:95:10: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+⚠ [4510/4662] Replayed Dynamics.NullSectorTask14.GenericTwoAxisComposition
+warning: Dynamics/NullSectorTask14/GenericTwoAxisComposition.lean:49:27: This simp argument is unused:
+  Prod.neg_mk
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Prod.ext_iff, Prod.fst_neg, Prod.snd_neg]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Dynamics/NullSectorTask14/GenericTwoAxisComposition.lean:58:67: Variable name `hψ` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hψ
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: Dynamics/NullSectorTask14/GenericTwoAxisComposition.lean:74:17: This simp argument is unused:
+  one_mul
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [mul_one, neg_mul, mul_neg, neg_neg] at hh
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Dynamics/NullSectorTask14/GenericTwoAxisComposition.lean:74:35: This simp argument is unused:
+  neg_mul
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [one_mul, mul_one, mul_neg, neg_neg] at hh
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Dynamics/NullSectorTask14/GenericTwoAxisComposition.lean:125:56: Unused tactic linter: `<;>` should be replaced with `;` or be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: Dynamics/NullSectorTask14/GenericTwoAxisComposition.lean:125:60: Unused tactic linter: `ring` does nothing.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: Dynamics/NullSectorTask14/GenericTwoAxisComposition.lean:125:60: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+warning: Dynamics/NullSectorTask14/GenericTwoAxisComposition.lean:214:49: This simp argument is unused:
+  wit8MulFun
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [Un, Jmap, spCross, h3, w1, wP, wQ, wR]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+⚠ [4513/4662] Replayed Dynamics.NullSectorTask14.CoherenceAudit
+warning: Dynamics/NullSectorTask14/CoherenceAudit.lean:107:35: This simp argument is unused:
+  neg_neg
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [neg_mul_W, mul_neg_W]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Dynamics/NullSectorTask14/CoherenceAudit.lean:211:68: Unused tactic linter: `<;>` should be replaced with `;` or be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: Dynamics/NullSectorTask14/CoherenceAudit.lean:211:72: Unused tactic linter: `ring` does nothing.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: Dynamics/NullSectorTask14/CoherenceAudit.lean:211:72: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+warning: Dynamics/NullSectorTask14/CoherenceAudit.lean:218:68: Unused tactic linter: `<;>` should be replaced with `;` or be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: Dynamics/NullSectorTask14/CoherenceAudit.lean:218:72: Unused tactic linter: `ring` does nothing.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: Dynamics/NullSectorTask14/CoherenceAudit.lean:218:72: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+⚠ [4516/4662] Replayed Dynamics.NullSectorTask14.CommonFixedLocus
+warning: Dynamics/NullSectorTask14/CommonFixedLocus.lean:129:4: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+warning: Dynamics/NullSectorTask14/CommonFixedLocus.lean:136:4: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+⚠ [4522/4662] Replayed Dynamics.NullSectorTask15.Infinitesimal
+warning: Dynamics/NullSectorTask15/Infinitesimal.lean:136:19: `dif_pos` has been deprecated: Use `dite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  d̵i̵f̵_̵p̵o̵s̵d̲i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+⚠ [4525/4662] Replayed Dynamics.NullSectorTask16.JointRegularity
+warning: Dynamics/NullSectorTask16/JointRegularity.lean:99:4: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+⚠ [4526/4662] Replayed Dynamics.NullSectorTask16.TransformationValuedClosure
+warning: Dynamics/NullSectorTask16/TransformationValuedClosure.lean:153:2: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+ℹ [4527/4662] Replayed Dynamics.NullSectorTask16.RegularDefect
+info: Dynamics/NullSectorTask16/RegularDefect.lean:51:2: Try this:
+  [apply] ring_nf
+  
+  The `ring` tactic failed to close the goal. Use `ring_nf` to obtain a normal form.
+    
+  Note that `ring` works primarily in *commutative* rings. If you have a noncommutative ring, abelian group or module, consider using `noncomm_ring`, `abel` or `module` instead.
+⚠ [4530/4662] Replayed Dynamics.NullSectorTask17.DomainGeometry
+warning: Dynamics/NullSectorTask17/DomainGeometry.lean:157:15: `ContinuousOn.restrict` has been deprecated: Use `ContinuousOn.domRestrict` instead
+⚠ [4533/4662] Replayed Dynamics.NullSectorTask17.AdmissibleDomains
+warning: Dynamics/NullSectorTask17/AdmissibleDomains.lean:405:26: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+
+Hint: Replace the deprecated name:
+  S̵e̵t̵.̵m̵e̵m̵_̵s̵e̵t̵O̵f̵_̵e̵q̵S̲e̲t̲.̲m̲e̲m̲_̲o̲f̲P̲r̲e̲d̲_̲e̲q̲
+warning: Dynamics/NullSectorTask17/AdmissibleDomains.lean:423:26: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+
+Hint: Replace the deprecated name:
+  S̵e̵t̵.̵m̵e̵m̵_̵s̵e̵t̵O̵f̵_̵e̵q̵S̲e̲t̲.̲m̲e̲m̲_̲o̲f̲P̲r̲e̲d̲_̲e̲q̲
+warning: Dynamics/NullSectorTask17/AdmissibleDomains.lean:437:33: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+
+Hint: Replace the deprecated name:
+  S̵e̵t̵.̵m̵e̵m̵_̵s̵e̵t̵O̵f̵_̵e̵q̵S̲e̲t̲.̲m̲e̲m̲_̲o̲f̲P̲r̲e̲d̲_̲e̲q̲
+⚠ [4537/4662] Replayed Dynamics.NullSectorTask18.SafeBase
+warning: Dynamics/NullSectorTask18/SafeBase.lean:122:2: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+⚠ [4539/4662] Replayed Dynamics.NullSectorTask18.MaximalDomains
+warning: Dynamics/NullSectorTask18/MaximalDomains.lean:97:4: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+warning: Dynamics/NullSectorTask18/MaximalDomains.lean:282:31: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+
+Hint: Replace the deprecated name:
+  S̵e̵t̵.̵m̵e̵m̵_̵s̵e̵t̵O̵f̵_̵e̵q̵S̲e̲t̲.̲m̲e̲m̲_̲o̲f̲P̲r̲e̲d̲_̲e̲q̲
+⚠ [4543/4662] Replayed Dynamics.NullSectorTask18.GlobalBridgeObstruction
+warning: Dynamics/NullSectorTask18/GlobalBridgeObstruction.lean:136:31: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: Dynamics/NullSectorTask18/GlobalBridgeObstruction.lean:137:32: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: Dynamics/NullSectorTask18/GlobalBridgeObstruction.lean:142:28: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: Dynamics/NullSectorTask18/GlobalBridgeObstruction.lean:142:39: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: Dynamics/NullSectorTask18/GlobalBridgeObstruction.lean:143:28: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: Dynamics/NullSectorTask18/GlobalBridgeObstruction.lean:143:39: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+⚠ [4594/4662] Replayed Dynamics.NullSectorTask18.RegularityAudit
+warning: Dynamics/NullSectorTask18/RegularityAudit.lean:80:10: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: Dynamics/NullSectorTask18/RegularityAudit.lean:84:10: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: Dynamics/NullSectorTask18/RegularityAudit.lean:109:22: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+
+Hint: Replace the deprecated name:
+  S̵e̵t̵.̵m̵e̵m̵_̵s̵e̵t̵O̵f̵_̵e̵q̵S̲e̲t̲.̲m̲e̲m̲_̲o̲f̲P̲r̲e̲d̲_̲e̲q̲
+warning: Dynamics/NullSectorTask18/RegularityAudit.lean:136:8: `continuousOn_iff_continuous_restrict` has been deprecated: Use `continuousOn_iff_continuous_domRestrict` instead
+
+Hint: Replace the deprecated name:
+  continuousOn_iff_continuous_r̵d̲o̲m̲R̲estrict
+⚠ [4596/4662] Replayed Dynamics.NullSectorTask19.SafeBase
+warning: Dynamics/NullSectorTask19/SafeBase.lean:141:4: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+⚠ [4599/4662] Replayed Dynamics.NullSectorTask19.MaximalPreconnected
+warning: Dynamics/NullSectorTask19/MaximalPreconnected.lean:107:2: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+warning: Dynamics/NullSectorTask19/MaximalPreconnected.lean:205:2: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+warning: Dynamics/NullSectorTask19/MaximalPreconnected.lean:228:4: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+⚠ [4600/4662] Replayed Dynamics.NullSectorTask19.PlainMaximality
+warning: Dynamics/NullSectorTask19/PlainMaximality.lean:87:14: `dif_pos` has been deprecated: Use `dite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  d̵i̵f̵_̵p̵o̵s̵d̲i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: Dynamics/NullSectorTask19/PlainMaximality.lean:112:10: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: Dynamics/NullSectorTask19/PlainMaximality.lean:114:10: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: Dynamics/NullSectorTask19/PlainMaximality.lean:154:39: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: Dynamics/NullSectorTask19/PlainMaximality.lean:158:38: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: Dynamics/NullSectorTask19/PlainMaximality.lean:218:2: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+⚠ [4601/4662] Replayed Dynamics.NullSectorTask19.DisconnectedExtension
+warning: Dynamics/NullSectorTask19/DisconnectedExtension.lean:174:10: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: Dynamics/NullSectorTask19/DisconnectedExtension.lean:176:12: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: Dynamics/NullSectorTask19/DisconnectedExtension.lean:177:12: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: Dynamics/NullSectorTask19/DisconnectedExtension.lean:190:10: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: Dynamics/NullSectorTask19/DisconnectedExtension.lean:191:10: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: Dynamics/NullSectorTask19/DisconnectedExtension.lean:194:12: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: Dynamics/NullSectorTask19/DisconnectedExtension.lean:195:12: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: Dynamics/NullSectorTask19/DisconnectedExtension.lean:197:12: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: Dynamics/NullSectorTask19/DisconnectedExtension.lean:198:12: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: Dynamics/NullSectorTask19/DisconnectedExtension.lean:249:16: `dif_pos` has been deprecated: Use `dite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  d̵i̵f̵_̵p̵o̵s̵d̲i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+⚠ [4603/4662] Replayed Dynamics.NullSectorTask19.RelationBridge
+warning: Dynamics/NullSectorTask19/RelationBridge.lean:89:76: `dif_pos` has been deprecated: Use `dite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  d̵i̵f̵_̵p̵o̵s̵d̲i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+⚠ [4613/4662] Replayed Dynamics.NullSectorTask20.SectionObstruction
+warning: Dynamics/NullSectorTask20/SectionObstruction.lean:41:9: `continuous_finset_sum` has been deprecated: Use `continuous_finsetSum` instead
+
+Hint: Replace the deprecated name:
+  continuous_finset_̵s̵S̲um
+⚠ [4712/4783] Replayed Kinematics.Herm2
+warning: Kinematics/Herm2.lean:67:71: Unused tactic linter: `<;>` should be replaced with `;` or be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: Kinematics/Herm2.lean:67:71: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: Kinematics/Herm2.lean:76:40: Unused tactic linter: `<;>` should be replaced with `;` or be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: Kinematics/Herm2.lean:76:44: Unused tactic linter: `ring` does nothing.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: Kinematics/Herm2.lean:76:44: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+warning: Kinematics/Herm2.lean:144:25: This simp argument is unused:
+  ← Complex.ofReal_pow
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [Complex.ext_iff]
+
+Note: Simp arguments with `←` have the additional effect of removing the other direction from the simp set, even if the simp argument itself is unused. If the hint above does not work, try replacing `←` with `-` to only get that effect and silence this warning.
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Kinematics/Herm2.lean:172:8: This simp argument is unused:
+  Complex.star_def
+
+Hint: Omit it from the simp argument list.
+  [apply] simp at h2
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Kinematics/Herm2.lean:194:57: This simp argument is unused:
+  Matrix.one_apply
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [PP, PM]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Kinematics/Herm2.lean:216:67: This simp argument is unused:
+  Matrix.one_apply
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [D]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Kinematics/Herm2.lean:219:45: This simp argument is unused:
+  Complex.ext_iff
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [D, mul_apply, Fin.sum_univ_succ]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Kinematics/Herm2.lean:221:71: This simp argument is unused:
+  Complex.ext_iff
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [D]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Kinematics/Herm2.lean:224:47: This simp argument is unused:
+  Matrix.one_apply
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [D, Algebra.algebraMap_eq_smul_one]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Kinematics/Herm2.lean:219:62: Unused tactic linter: `<;>` should be replaced with `;` or be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: Kinematics/Herm2.lean:219:66: Unused tactic linter: `ring` does nothing.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: Kinematics/Herm2.lean:219:66: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+warning: Kinematics/Herm2.lean:296:43: This simp argument is unused:
+  Complex.ext_iff
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [hMat, PP, PM, offDiag, E12, E21]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Kinematics/Herm2.lean:320:57: This simp argument is unused:
+  Matrix.one_apply
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [sigma0, Matrix.conjTranspose_apply]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Kinematics/Herm2.lean:341:48: This simp argument is unused:
+  Matrix.one_apply
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [sigma3, mul_apply, Fin.sum_univ_succ]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Kinematics/Herm2.lean:348:48: This simp argument is unused:
+  Matrix.one_apply
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [hMat, sigma0, sigma1, sigma2, sigma3, Complex.ext_iff, Complex.real_smul]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Kinematics/Herm2.lean:349:25: Unused tactic linter: `<;>` should be replaced with `;` or be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: Kinematics/Herm2.lean:349:25: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: Kinematics/Herm2.lean:366:68: This simp argument is unused:
+  Matrix.one_apply
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [sigmaH, sigmaF, sigma0, sigma1, sigma2, sigma3, hMat, Pi.basisFun_apply, Complex.ext_iff]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Kinematics/Herm2.lean:367:29: This simp argument is unused:
+  Complex.ext_iff
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [sigmaH, sigmaF, sigma0, sigma1, sigma2, sigma3, hMat, Matrix.one_apply, Pi.basisFun_apply]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Kinematics/Herm2.lean:376:46: This simp argument is unused:
+  mul_apply
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [sigmaF, sigma1, sigma2, sigma3, Fin.sum_univ_succ, Matrix.one_apply, Complex.ext_iff]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Kinematics/Herm2.lean:376:57: This simp argument is unused:
+  Fin.sum_univ_succ
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [sigmaF, sigma1, sigma2, sigma3, mul_apply, Matrix.one_apply, Complex.ext_iff]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Kinematics/Herm2.lean:376:76: This simp argument is unused:
+  Matrix.one_apply
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [sigmaF, sigma1, sigma2, sigma3, mul_apply, Fin.sum_univ_succ, Complex.ext_iff]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Kinematics/Herm2.lean:383:76: This simp argument is unused:
+  Matrix.one_apply
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [sigmaF, sigma1, sigma2, sigma3, mul_apply, Fin.sum_univ_succ, Complex.ext_iff]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Kinematics/Herm2.lean:384:10: This simp argument is unused:
+  Complex.ext_iff
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [sigmaF, sigma1, sigma2, sigma3, mul_apply, Fin.sum_univ_succ, Matrix.one_apply]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Kinematics/Herm2.lean:384:27: Unused tactic linter: `<;>` should be replaced with `;` or be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: Kinematics/Herm2.lean:384:31: Unused tactic linter: `ring` does nothing.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: Kinematics/Herm2.lean:384:31: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+warning: Kinematics/Herm2.lean:389:6: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: Kinematics/Herm2.lean:425:34: This simp argument is unused:
+  Pi.smul_apply
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [a, b, Pi.sub_apply] at this
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+⚠ [4714/4783] Replayed Kinematics.Minkowski4
+warning: Kinematics/Minkowski4.lean:40:53: This simp argument is unused:
+  Matrix.diagonal_apply
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [J4]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Kinematics/Minkowski4.lean:45:32: This simp argument is unused:
+  Fin.sum_univ_succ
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [J4, Matrix.mul_apply, Matrix.diagonal_apply, Matrix.one_apply]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Kinematics/Minkowski4.lean:45:74: This simp argument is unused:
+  Matrix.one_apply
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [J4, Matrix.mul_apply, Fin.sum_univ_succ, Matrix.diagonal_apply]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Kinematics/Minkowski4.lean:175:4: This simp argument is unused:
+  Matrix.one_apply
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [Matrix.mul_apply, Fin.sum_univ_succ, J4, Matrix.diagonal_apply, Matrix.transpose_apply] at this
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Kinematics/Minkowski4.lean:182:4: This simp argument is unused:
+  Matrix.one_apply
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [Matrix.mul_apply, Fin.sum_univ_succ, J4, Matrix.diagonal_apply, Matrix.transpose_apply] at this
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Kinematics/Minkowski4.lean:210:2: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+warning: Kinematics/Minkowski4.lean:227:30: This simp argument is unused:
+  Fin.sum_univ_succ
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [Matrix.mul_apply, J4, Matrix.diagonal_apply, Matrix.transpose_apply]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Kinematics/Minkowski4.lean:284:79: This simp argument is unused:
+  Matrix.one_apply
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [rotZ, Matrix.mul_apply, Fin.sum_univ_succ, Matrix.transpose_apply]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Kinematics/Minkowski4.lean:293:79: This simp argument is unused:
+  Matrix.one_apply
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [rotY, Matrix.mul_apply, Fin.sum_univ_succ, Matrix.transpose_apply]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+⚠ [4715/4783] Replayed Kinematics.Task6Cone
+warning: Kinematics/Task6Cone.lean:30:4: This simp argument is unused:
+  ← Complex.ofReal_pow
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [dotProduct, mulVec, Fin.sum_univ_two, Herm2.hMat, Complex.ext_iff, Pi.star_apply]
+
+Note: Simp arguments with `←` have the additional effect of removing the other direction from the simp set, even if the simp argument itself is unused. If the hint above does not work, try replacing `←` with `-` to only get that effect and silence this warning.
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Kinematics/Task6Cone.lean:178:6: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+⚠ [4716/4783] Replayed Kinematics.Task6Jordan
+warning: Kinematics/Task6Jordan.lean:71:45: Variable name `hH` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hH
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+⚠ [4717/4783] Replayed Kinematics.Task7Trace
+warning: Kinematics/Task7Trace.lean:144:59: This simp argument is unused:
+  Matrix.one_apply
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [E00, E11]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+⚠ [4720/4783] Replayed Kinematics.Task7Jordan
+warning: Kinematics/Task7Jordan.lean:41:32: Unused tactic linter: `trivial` does nothing.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+⚠ [4723/4783] Replayed Kinematics.SpinLorentz
+warning: Kinematics/SpinLorentz.lean:138:60: This simp argument is unused:
+  Pi.single_apply
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [hMat, sigmaF, sigma0, sigma1, sigma2, sigma3, Matrix.one_apply]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Kinematics/SpinLorentz.lean:138:77: This simp argument is unused:
+  Matrix.one_apply
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [hMat, sigmaF, sigma0, sigma1, sigma2, sigma3, Pi.single_apply]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Kinematics/SpinLorentz.lean:216:4: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+warning: Kinematics/SpinLorentz.lean:258:25: Unused tactic linter: `<;>` should be replaced with `;` or be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: Kinematics/SpinLorentz.lean:258:25: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: Kinematics/SpinLorentz.lean:267:25: Unused tactic linter: `<;>` should be replaced with `;` or be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: Kinematics/SpinLorentz.lean:267:25: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: Kinematics/SpinLorentz.lean:301:52: Unused tactic linter: `<;>` should be replaced with `;` or be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: Kinematics/SpinLorentz.lean:303:8: Unused tactic linter: `ring` does nothing.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: Kinematics/SpinLorentz.lean:301:52: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+⚠ [4726/4783] Replayed Kinematics.SectorAlgebra
+warning: Kinematics/SectorAlgebra.lean:462:15: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+
+Hint: Replace the deprecated name:
+  S̵e̵t̵.̵m̵e̵m̵_̵s̵e̵t̵O̵f̵_̵e̵q̵S̲e̲t̲.̲m̲e̲m̲_̲o̲f̲P̲r̲e̲d̲_̲e̲q̲
+warning: Kinematics/SectorAlgebra.lean:467:15: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+
+Hint: Replace the deprecated name:
+  S̵e̵t̵.̵m̵e̵m̵_̵s̵e̵t̵O̵f̵_̵e̵q̵S̲e̲t̲.̲m̲e̲m̲_̲o̲f̲P̲r̲e̲d̲_̲e̲q̲
+⚠ [4728/4783] Replayed Kinematics.CarrierEquivalence
+warning: Kinematics/CarrierEquivalence.lean:51:4: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+warning: Kinematics/CarrierEquivalence.lean:88:0: Definition `Sector.commRingOfFinrankTwo` of class type is semireducible. Most type class instances should be instance-reducible, so consider marking this
+definition with `@[instance_reducible]`. If it is intentionally semireducible, this warning can be disabled with `set_option warn.classDefReducibility false`.
+⚠ [4729/4783] Replayed Kinematics.SectorLorentzGroup
+warning: Kinematics/SectorLorentzGroup.lean:443:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+⚠ [4731/4783] Replayed Kinematics.SpinFinal
+warning: Kinematics/SpinFinal.lean:34:14: This simp argument is unused:
+  Matrix.SpecialLinearGroup.coe_mul
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [Matrix.mul_apply, Fin.sum_univ_succ, Matrix.one_apply]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Kinematics/SpinFinal.lean:34:49: This simp argument is unused:
+  Matrix.mul_apply
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [Matrix.SpecialLinearGroup.coe_mul, Fin.sum_univ_succ, Matrix.one_apply]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Kinematics/SpinFinal.lean:34:67: This simp argument is unused:
+  Fin.sum_univ_succ
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [Matrix.SpecialLinearGroup.coe_mul, Matrix.mul_apply, Matrix.one_apply]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Kinematics/SpinFinal.lean:35:10: This simp argument is unused:
+  Matrix.one_apply
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [Matrix.SpecialLinearGroup.coe_mul, Matrix.mul_apply, Fin.sum_univ_succ]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Kinematics/SpinFinal.lean:44:16: This simp argument is unused:
+  Matrix.SpecialLinearGroup.coe_mul
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [Matrix.SpecialLinearGroup.coe_neg]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Kinematics/SpinFinal.lean:44:51: This simp argument is unused:
+  Matrix.SpecialLinearGroup.coe_neg
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [Matrix.SpecialLinearGroup.coe_mul]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+info: Kinematics/SpinFinal.lean:79:0: 'Herm2.hermCoordEquiv' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Kinematics/SpinFinal.lean:80:0: 'Herm2.det_coords' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Kinematics/SpinFinal.lean:81:0: 'Herm2.pauliBasis' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Kinematics/SpinFinal.lean:82:0: 'Herm2.pauli_anticommute' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Kinematics/SpinFinal.lean:83:0: 'Herm2.sigma3_eq_PP_sub_PM' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Kinematics/SpinFinal.lean:84:0: 'SpinLorentz.congruence_preserves_hermitian' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Kinematics/SpinFinal.lean:85:0: 'SpinLorentz.congruence_preserves_det' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Kinematics/SpinFinal.lean:86:0: 'SpinLorentz.rep_preserves_minkowski' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Kinematics/SpinFinal.lean:87:0: 'SpinLorentz.rep_isSO13Plus' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Kinematics/SpinFinal.lean:88:0: 'SpinLorentz.rep_kernel' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Kinematics/SpinFinal.lean:89:0: 'SpinLorentz.rep_surjective' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Kinematics/SpinFinal.lean:90:0: 'SpinLorentz.quotient_mulEquiv_SO13Plus' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Kinematics/SpinFinal.lean:91:0: 'SpinLorentz.psl2C_mulEquiv_SO13Plus' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Kinematics/SpinFinal.lean:92:0: 'SpinLorentz.v3_diagonal_restriction' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Kinematics/SpinFinal.lean:93:0: 'SpinLorentz.spin_lorentz_double_cover' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [4769/4783] Replayed Kinematics.DetPreserving
+warning: Kinematics/DetPreserving.lean:422:2: Unused tactic linter: `push_cast` does nothing.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+ℹ [4771/4783] Replayed Kinematics.DetPreservingQuotient
+info: Kinematics/DetPreservingQuotient.lean:348:0: 'SpinLorentz.mem_detPreserving_iff_norm_det_eq_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Kinematics/DetPreservingQuotient.lean:349:0: 'SpinLorentz.detPreserving_rep_kernel' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Kinematics/DetPreservingQuotient.lean:350:0: 'SpinLorentz.exists_SL_representative' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Kinematics/DetPreservingQuotient.lean:351:0: 'SpinLorentz.SL_representative_ambiguity' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Kinematics/DetPreservingQuotient.lean:352:0: 'SpinLorentz.detPreservingQuotient_mulEquiv_SO13Plus' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Kinematics/DetPreservingQuotient.lean:353:0: 'SpinLorentz.detPreservingQuotient_mulEquiv_SLQuotient' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Kinematics/DetPreservingQuotient.lean:354:0: 'SpinLorentz.exists_unit_phase_det_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Kinematics/DetPreservingQuotient.lean:355:0: 'SpinLorentz.SL_representative_pm' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Kinematics/DetPreservingQuotient.lean:356:0: 'SpinLorentz.twoGL_not_detPreserving' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Kinematics/DetPreservingQuotient.lean:357:0: 'SpinLorentz.circle_exists_square_root' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Kinematics/DetPreservingQuotient.lean:358:0: 'SpinLorentz.SL_lt_detPreserving' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Kinematics/DetPreservingQuotient.lean:359:0: 'SpinLorentz.v4_action_depends_only_on_phase_class' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Kinematics/DetPreservingQuotient.lean:360:0: 'SpinLorentz.group_dependency_theorem_v5' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [4773/4783] Replayed Bridge.ExactScalarPorts
+info: Bridge/ExactScalarPorts.lean:62:0: 'CNNAComparison.integerOut_input' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Bridge/ExactScalarPorts.lean:63:0: 'CNNAComparison.integerInput_out' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Bridge/ExactScalarPorts.lean:64:0: 'CNNAComparison.rationalOut_input' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Bridge/ExactScalarPorts.lean:65:0: 'CNNAComparison.rationalInput_out' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Bridge/ExactScalarPorts.lean:66:0: 'CNNAComparison.rationalOut_add' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Bridge/ExactScalarPorts.lean:67:0: 'CNNAComparison.rationalOut_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Bridge/ExactScalarPorts.lean:68:0: 'CNNAComparison.rationalOut_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [4774/4783] Replayed Kinematics.Task6Aut
+warning: Kinematics/Task6Aut.lean:262:2: `LinearEquiv.ofLinear` has been deprecated: Use `LinearEquiv.ofLinearMap` instead
+
+Hint: Replace the deprecated name:
+  LinearEquiv.ofLinearM̲a̲p̲
+ℹ [4778/4783] Built Bridge.E2OrientationFixture (435ms)
+info: Bridge/E2OrientationFixture.lean:30:0: 'E2ExactOrientation.halfTurns' depends on axioms: [propext]
+info: Bridge/E2OrientationFixture.lean:31:0: 'E2ExactOrientation.orderedLiftProduct' does not depend on any axioms
+info: Bridge/E2OrientationFixture.lean:32:0: 'E2ExactOrientation.liftCommutator' does not depend on any axioms
+info: Bridge/E2OrientationFixture.lean:33:0: 'E2ExactOrientation.orientationControl' does not depend on any axioms
+ℹ [4779/4783] Built Bridge.FiniteIndexPort (442ms)
+info: Bridge/FiniteIndexPort.lean:106:0: 'CNNAComparison.IndexPort.count_path' does not depend on any axioms
+info: Bridge/FiniteIndexPort.lean:107:0: 'CNNAComparison.IndexPort.path_count' does not depend on any axioms
+info: Bridge/FiniteIndexPort.lean:108:0: 'CNNAComparison.IndexPort.count_lt' does not depend on any axioms
+info: Bridge/FiniteIndexPort.lean:109:0: 'CNNAComparison.IndexPort.decode_encode' does not depend on any axioms
+info: Bridge/FiniteIndexPort.lean:110:0: 'CNNAComparison.IndexPort.encode_decode' does not depend on any axioms
+info: Bridge/FiniteIndexPort.lean:111:0: 'CNNAComparison.IndexPort.encode_lt' does not depend on any axioms
+info: Bridge/FiniteIndexPort.lean:112:0: 'CNNAComparison.IndexPort.encode_incl' does not depend on any axioms
+info: Bridge/FiniteIndexPort.lean:113:0: 'CNNAComparison.IndexPort.encode_last' does not depend on any axioms
+info: Bridge/FiniteIndexPort.lean:115:0: 'CNNAComparison.IndexPort.encode_enum' depends on axioms: [propext, Quot.sound]
+info: Bridge/FiniteIndexPort.lean:116:0: 'CNNAComparison.IndexPort.fold_enum_port' depends on axioms: [propext, Quot.sound]
+ℹ [4780/4783] Built Bridge.DynamicsFormPort (2.9s)
+info: Bridge/DynamicsFormPort.lean:20:0: 'CNNAComparison.dynamics_actual_marked_form' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [4781/4783] Built Bridge.AlgebraEvaluation (3.3s)
+info: Bridge/AlgebraEvaluation.lean:76:0: 'CNNAComparison.complexValue_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Bridge/AlgebraEvaluation.lean:77:0: 'CNNAComparison.quaternionValue_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Bridge/AlgebraEvaluation.lean:78:0: 'CNNAComparison.quaternionValue_norm' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Bridge/AlgebraEvaluation.lean:79:0: 'CNNAComparison.quaternionValue_conj' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Bridge/AlgebraEvaluation.lean:80:0: 'CNNAComparison.quaternionValue_input' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Bridge/AlgebraEvaluation.lean:81:0: 'CNNAComparison.quaternionValue_injective' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Bridge/AlgebraEvaluation.lean:83:0: 'CNNAComparison.quaternionValue_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Bridge/AlgebraEvaluation.lean:84:0: 'CNNAComparison.complexValue_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [4782/4783] Built Bridge.ResponseChart (3.2s)
+info: Bridge/ResponseChart.lean:104:0: 'CNNAComparison.actual_spin_form' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Bridge/ResponseChart.lean:105:0: 'CNNAComparison.actual_dynamics_form' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Bridge/ResponseChart.lean:106:0: 'CNNAComparison.responseSpinProduct_eval' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (4783 jobs).
+EXIT 0 2026-12-05T10:43:35+00:00

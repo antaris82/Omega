@@ -1,0 +1,19 @@
+Detached targeted kernel validation against CNNA Phase 3.0173
+Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)
+06d1e2bf042f232bc926db140022ac6ccd7caf453c776e965b635bc983b0043c  CNNA_Phase_3.0173_ParallelComplex_FullProject.zip
+41b1a2394ee5c33c1f8cb8c88eb1c1f4c37dba1f5ddb181c8b0b3de1759dfbce  GenesisHaarRelaxationTest.lean
+'LocalStar.Rootless.ff_haar_packet_b_exact' depends on axioms: [propext, Quot.sound]
+'LocalStar.Rootless.ff_haar_mix_involutive' depends on axioms: [propext, Quot.sound]
+'LocalStar.Rootless.ff_haar_mix_preserves_energy' depends on axioms: [propext, Quot.sound]
+'LocalStar.Rootless.ff_haar_same_every_invariant' depends on axioms: [propext, Quot.sound]
+'LocalStar.Rootless.ff_haar_equal_unit_energy' depends on axioms: [propext, Quot.sound]
+'LocalStar.Rootless.ff_haar_binary_no_exterior_at_rounds' depends on axioms: [propext, Quot.sound]
+'LocalStar.Rootless.ff_haar_packets_switch_every_round' depends on axioms: [propext, Quot.sound]
+'LocalStar.Rootless.ff_haar_resolved_initial' depends on axioms: [propext, Quot.sound]
+'LocalStar.Rootless.ff_haar_gap_pos' depends on axioms: [Quot.sound]
+'LocalStar.Rootless.ff_haar_resolved_nonrelaxation' depends on axioms: [propext, Quot.sound]
+'LocalStar.Rootless.ff_haar_one_step_balance_false_positive' depends on axioms: [propext, Quot.sound]
+'LocalStar.Rootless.ff_haar_weight_is_actual_shell_energy' depends on axioms: [propext, Quot.sound]
+'LocalStar.Rootless.ff_haar_no_common_resolved_limit' depends on axioms: [propext, Quot.sound]
+'LocalStar.Rootless.ff_haar_two_gap_balance_test' depends on axioms: [Quot.sound]
+PASS: targeted build completed. No canonical project-wide build claimed.

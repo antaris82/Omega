@@ -1,0 +1,13 @@
+{
+  "status": "analytic and staged source links only; not kernel T/V edges",
+  "extends": [
+    "global Omega Response: complementary chart reconstruction",
+    "H-CONTINUUM: state-dependent finite approximations, weighted observation and inverse stability",
+    "regional observability: primitive crossing information budget",
+    "mixed-arity spectral geometry: algebraic versus word exactness"
+  ],
+  "closed_scope": ["injective but unstable pairs of full actual sector complements"],
+  "source_declarations": ["ff_reconstruct_injective_iff", "ff_reconstruct_cross_decode", "ff_record_tail_fixed_state_small", "ff_record_tail_contains_age", "ff_record_tail_before_age_dark", "ff_chart_complement_difference", "p3ps_cut_pair", "p3ps_word_marked", "p3qd_commutator_dyads", "r247C_E0_idem", "r249C_lambda_closed", "r250_quarter_iff_parameters", "r251_cross_finite_iff_exceptional"],
+  "reuse_annotations": {"ff_atlas_ternary_full_polynomial": "specialization of r249C_path_poly", "ff_atlas_ternary_middle_rank_one": "specialization of r249C_path_rank_one"},
+  "open": ["native sharp quotient norm bound", "native crossing history rank", "weighted observation operator formalization", "constructive sufficiency of primitive crossing budget", "native ternary reanchoring", "physical operational admissibility", "canonical registry synchronization", "exclusive event selection"]
+}

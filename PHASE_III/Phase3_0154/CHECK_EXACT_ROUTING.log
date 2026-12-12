@@ -1,0 +1,34 @@
+exact word LRPLPRpLqPRpLPL length 15 endpoint ('0', '1', '0', '0', '0') max denominator 9 max exterior 241/324
+exact word RLPRPLqRpPLqRPR length 15 endpoint ('0', '0', '-1', '0', '0') max denominator 9 max exterior 241/324
+exact word LPLpRPqLpRPLRqPRLqPRpLPR length 24 endpoint ('0', '0', '-1', '0', '0') max denominator 9 max exterior 265/324
+full 0 0 1 135 167 0
+full 0 1 1 167 167 0
+full 1 0 2 332 363 22
+dark 1 0 1 105 107 0
+full 1 1 2 360 363 24
+dark 1 1 1 107 107 0
+full 2 0 4 782 815 156
+dark 2 0 2 272 273 18
+full 2 1 4 814 815 162
+dark 2 1 2 272 273 18
+full 3 0 8 1804 1839 840
+dark 3 0 4 662 665 132
+full 3 1 8 1834 1839 854
+dark 3 1 4 664 665 132
+full 4 0 16 4088 4127 4080
+dark 4 0 8 1564 1569 728
+full 4 1 16 4116 4127 4110
+dark 4 1 8 1564 1569 728
+full 5 0 32 9136 9183 18848
+dark 5 0 16 3608 3617 3600
+full 5 1 32 9164 9183 18910
+dark 5 1 16 3608 3617 3600
+full 6 0 64 20192 20255 84672
+dark 6 0 32 8176 8193 16864
+full 6 1 64 20220 20255 84798
+dark 6 1 32 8176 8193 16864
+full 7 0 128 44224 44319 373888
+dark 7 0 64 18272 18305 76608
+full 7 1 128 44252 44319 374142
+dark 7 1 64 18272 18305 76608
+PASS spectator checks 1161406

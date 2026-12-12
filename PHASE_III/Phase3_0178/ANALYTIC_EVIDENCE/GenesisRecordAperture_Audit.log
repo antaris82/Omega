@@ -1,0 +1,18 @@
+Lean 4.35.0; targeted dependency rebuild and module check; no whole-project build.
+Baseline: CNNA Phase 3.0177 archive SHA-256 df52240352e26175ff23902cd195cefff90646a29c3a6dbcf3ce83f49d612595
+aaf67b82a534dd71d921258bee5071966a04c4f41b018983f21ea34a0cbae29b  GenesisRecordAperture.lean
+The detector aperture is the difference of two nested actual re-minimization projections.
+Exact scope: equal-arity geometric windows for one established lateral transport; no spectral localization, primitive synthesis, or physical time is assumed.
+'LocalStar.Rootless.ff_record_age_mode' depends on axioms: [propext, Quot.sound]
+'LocalStar.Rootless.ff_record_tail_contains_age' depends on axioms: [propext, Quot.sound]
+'LocalStar.Rootless.ff_record_tail_before_age_dark' depends on axioms: [propext, Quot.sound]
+'LocalStar.Rootless.ff_record_aperture_before_exit' depends on axioms: [propext, Quot.sound]
+'LocalStar.Rootless.ff_record_aperture_after_exit' depends on axioms: [propext, Quot.sound]
+'LocalStar.Rootless.ff_record_aperture_energy_after' depends on axioms: [propext, Quot.sound]
+'LocalStar.Rootless.ff_record_aperture_energy_before' depends on axioms: [propext, Quot.sound]
+'LocalStar.Rootless.ff_record_single_mode_dark_elsewhere' depends on axioms: [propext, Quot.sound]
+'LocalStar.Rootless.ff_record_tail_fixed_state_small' depends on axioms: [propext, Quot.sound]
+'LocalStar.Rootless.ff_record_tail_moving_state_full' depends on axioms: [propext, Quot.sound]
+'LocalStar.Rootless.ff_record_aperture_cuts_nested' does not depend on any axioms
+'LocalStar.Rootless.ff_record_aperture_idempotent' depends on axioms: [propext, Quot.sound]
+'LocalStar.Rootless.ff_record_aperture_selfAdjoint' depends on axioms: [propext, Quot.sound]
