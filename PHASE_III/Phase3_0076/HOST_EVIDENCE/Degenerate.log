@@ -1,2 +1,0 @@
-'LocalStar.Rootless.probe_parent_factor_degenerate' depends on axioms: [propext, Quot.sound]
-'LocalStar.Rootless.probe_W2_true' depends on axioms: [propext, Quot.sound]

@@ -1,5 +1,0 @@
-PASS exact nested-angle grid 41292 unique resonance [(2, 6, 2, Fraction(1, 4))]
-PASS exact ternary certificate k= 58 leak norm 0.015932081448476562 operator error 0.015932587012079617 scores 0.039969544119994274 1.9599289233922934
-PASS exact ternary certificate k= 344 leak norm 0.013832617509158887 operator error 0.013832948380747003 scores 0.039977041240041374 1.9599464222370968
-PASS 48 rotation metric and senary return checks
-PASS 64 exact near-parallel complement counterexamples

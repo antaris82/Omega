@@ -1,9 +1,0 @@
-import Phase3_0199.GenesisFoilAdjacentTransport
-import Phase3_0199.GenesisFoilExactComparison
-import Phase3_0199.GenesisFoilFutureQuotient
-#print axioms LocalStar.Rootless.ff_foil_adjacent_transport_J
-#print axioms LocalStar.Rootless.ff_foil_adjacent_transport_comp
-#print axioms LocalStar.Rootless.ff_foil_sturm_pair_nonzero
-#print axioms LocalStar.Rootless.ff_foil_sturm_native_nonzero
-#print axioms LocalStar.Rootless.ff_foil_future_refinement
-#print axioms LocalStar.Rootless.ff_foil_future_fibre_invariant

@@ -1,6 +1,0 @@
-'LocalStar.Rootless.ff_drp_route_record_add' depends on axioms: [propext, Quot.sound]
-'LocalStar.Rootless.ff_drp_route_record_scale' depends on axioms: [propext, Quot.sound]
-'LocalStar.Rootless.ffDRPRoutedPair' depends on axioms: [propext, Quot.sound]
-'LocalStar.Rootless.ff_drp_routed_pair_cuts' depends on axioms: [propext, Quot.sound]
-'LocalStar.Rootless.ff_drp_record_packet_energy' depends on axioms: [propext, Quot.sound]
-'LocalStar.Rootless.ff_drp_routed_pair_energies' depends on axioms: [propext, Quot.sound]

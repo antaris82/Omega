@@ -1,8 +1,0 @@
-'LocalStar.Rootless.c1_probe' depends on axioms: [propext, Classical.choice, Quot.sound]
-'LocalStar.Rootless.ffRouteSite' does not depend on any axioms
-'LocalStar.Rootless.ff_route_two_packet_transfer' depends on axioms: [propext, Quot.sound]
-'LocalStar.Rootless.ff_route_decode_plus' depends on axioms: [propext, Quot.sound]
-'LocalStar.Rootless.ff_route_decode_minus' depends on axioms: [propext, Quot.sound]
-'LocalStar.Rootless.ff_route_decode_pair' depends on axioms: [propext, Quot.sound]
-'LocalStar.Rootless.ff_route_plus_record' depends on axioms: [propext, Quot.sound]
-'LocalStar.Rootless.ff_route_minus_record' depends on axioms: [propext, Quot.sound]

@@ -1,6 +1,0 @@
-/home/claude/p3gz/controls/W1_dne_exclusive_without_decision.lean:7:2: error: Type mismatch
-  (ff_foil_logical_exclusive_dense_iff L R).mpr h
-has type
-  ¬¬FFDRPExactlyOne L R
-but is expected to have type
-  FFDRPExactlyOne L R

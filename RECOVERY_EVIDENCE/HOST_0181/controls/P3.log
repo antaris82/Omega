@@ -1,7 +1,0 @@
-'LocalStar.Rootless.ffAlgebraicDark' depends on axioms: [propext, Quot.sound]
-'LocalStar.Rootless.ff_algebraic_dark_fixed' depends on axioms: [propext, Quot.sound]
-'LocalStar.Rootless.ff_algebraic_dark_commutes' depends on axioms: [propext, Quot.sound]
-'LocalStar.Rootless.ff_algebraic_dark_selfAdjoint' depends on axioms: [propext, Quot.sound]
-'LocalStar.Rootless.ff_algebraic_dark_idem' depends on axioms: [propext, Quot.sound]
-'LocalStar.Rootless.ff_algebraic_dark_other_zero' depends on axioms: [propext, Quot.sound]
-'LocalStar.Rootless.ff_algebraic_dark_identity' depends on axioms: [propext, Quot.sound]

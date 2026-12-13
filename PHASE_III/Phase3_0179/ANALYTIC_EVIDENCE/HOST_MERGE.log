@@ -1,9 +1,0 @@
-PASS unpatched host baseline and original manifest inventory 6774
-PASS host log checksums 55
-PASS source-bound host audit coverage 50
-PASS previous union, nodes counted by declaration identity; two historical duplicate ownership rows retained as raw evidence
-PASS host graph overlay 0175 {'N': 26, 'T': 350, 'V': 866}
-PASS host graph overlay 0176 {'N': 66, 'T': 1060, 'V': 2585}
-PASS host graph overlay 0177 {'N': 75, 'T': 1050, 'V': 2345}
-PASS actual graph union {'T': 391726, 'V': 839017, 'N': 35841}
-PASS staging prepared in source, new endpoints: 36

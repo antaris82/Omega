@@ -1,4 +1,0 @@
-Phase3_0191.GenesisFoilAffineSegment
-Phase3_0191.GenesisFoilCellMixing
-Phase3_0191.GenesisFoilRaceBudget
-Phase3_0191.GenesisFoilRotationMoments

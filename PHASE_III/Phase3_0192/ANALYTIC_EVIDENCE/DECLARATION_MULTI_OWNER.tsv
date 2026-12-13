@@ -1,5 +1,0 @@
-declaration	previous_module	observed_module	phase
-LocalStar.Rootless.omegaRealTwo.eq_1	Phase3_0186.GenesisDRPOrthogonalSource	Phase3_0154.ExteriorActBase	0154
-LocalStar.Rootless.p3pfFlip.eq_1	Phase3_0158.SharedRecordBankShadow	Phase3_0161.GenesisStoredPhaseGeometry	0161
-LocalStar.Rootless.omegaRealTwo.eq_1	Phase3_0186.GenesisDRPOrthogonalSource	Phase3_0163.GenesisMassTransport	0163
-LocalStar.Rootless.r249Profile.congr_simp	Phase3_0154.ExteriorActBase	Phase3_0164.GenesisProfileWedge	0164

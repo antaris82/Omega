@@ -1,7 +1,0 @@
-'LocalStar.Rootless.ff_genesis_stored_no_future_feedback' depends on axioms: [propext, Quot.sound]
-'LocalStar.Rootless.ff_genesis_stored_projected_silent' depends on axioms: [propext, Quot.sound]
-'LocalStar.Rootless.ff_genesis_stored_effect_coord' depends on axioms: [propext, Quot.sound]
-'LocalStar.Rootless.ff_genesis_stored_registered_energy' depends on axioms: [propext, Quot.sound]
-'LocalStar.Rootless.ff_genesis_delayed_bank_history_dark' depends on axioms: [propext, Quot.sound]
-'LocalStar.Rootless.ff_genesis_delayed_opposite_next' depends on axioms: [propext, Quot.sound]
-'LocalStar.Rootless.ff_genesis_no_bank_history_prediction' depends on axioms: [propext, Quot.sound]

@@ -1,2 +1,0 @@
-'LocalStar.ArithBoundary.cylinderAgree_step' does not depend on any axioms
-'LocalStar.ArithBoundary.cylinderAgree_separates' depends on axioms: [Quot.sound]

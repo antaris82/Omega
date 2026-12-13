@@ -1,6 +1,0 @@
-'LocalStar.Rootless.ff_phase_cut_preservation_no_residual_contrast' depends on axioms: [propext, Quot.sound]
-'LocalStar.Rootless.ff_phase_first_coordinate_not_autonomous' depends on axioms: [propext, Quot.sound]
-'LocalStar.Rootless.ff_arc_nonresonant' depends on axioms: [propext, Quot.sound]
-'LocalStar.Rootless.ff_arc_native_port_orbit' depends on axioms: [propext, Quot.sound]
-'LocalStar.Rootless.ff_xor_native_energy_monotone_obstruction' depends on axioms: [propext, Quot.sound]
-'LocalStar.Rootless.ff_logic_record_lpo' depends on axioms: [propext, Quot.sound]

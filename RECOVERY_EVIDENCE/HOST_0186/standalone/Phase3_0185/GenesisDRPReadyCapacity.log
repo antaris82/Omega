@@ -1,6 +1,0 @@
-'LocalStar.Rootless.ff_drp_fixed_ready_overlap' depends on axioms: [propext, Quot.sound]
-'LocalStar.Rootless.ff_drp_fixed_ready_unreachable' depends on axioms: [propext, Quot.sound]
-'LocalStar.Rootless.ff_drp_ready_cycle_pair' depends on axioms: [propext, Quot.sound]
-'LocalStar.Rootless.ff_drp_complete_depletion_cross' depends on axioms: [propext, Quot.sound]
-'LocalStar.Rootless.ff_drp_complete_depletion_leakage' depends on axioms: [propext, Quot.sound]
-'LocalStar.Rootless.ff_drp_complete_depletion_energy' depends on axioms: [propext, Quot.sound]

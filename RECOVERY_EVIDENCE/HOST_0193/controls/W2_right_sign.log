@@ -1,6 +1,0 @@
-/home/claude/p3gv/controls/W2_right_sign.lean:17:66: error: unsolved goals
-p : N
-l r : H p
-ho : B p l r = 𝟘
-⊢ -(B p l l * B p r r) = B p l l * B p r r
-'LocalStar.Rootless.w2' depends on axioms: [propext, sorryAx, Quot.sound]

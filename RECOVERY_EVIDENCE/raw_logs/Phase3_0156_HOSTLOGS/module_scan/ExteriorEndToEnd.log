@@ -1,5 +1,0 @@
-'LocalStar.Rootless.ff_actual_descent' depends on axioms: [propext, Quot.sound]
-'LocalStar.Rootless.ff_actual_sibling' depends on axioms: [propext, Quot.sound]
-'LocalStar.Rootless.ff_descent_cuts' depends on axioms: [propext, Quot.sound]
-'LocalStar.Rootless.ff_relay_exact' depends on axioms: [propext, Quot.sound]
-'LocalStar.Rootless.ff_relay_length' does not depend on any axioms

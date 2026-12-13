@@ -1,2 +1,0 @@
-old_declaration	old_source	old_sha256	new_finding	resolution	status
-LocalStar.Rootless.r56_actualOmegaStar_offdiag	PHASE_II/CONSOLIDATION_R58/EVIDENCE/R56FiniteDtNPolarizationBridge_UNPATCHED_ORIGINAL.lean	e3e60cf2735038947770460c9058b07648a2096a703b0c8585b556452a713afe	R57-C1	Original global hselection mathematically unrealizable under hterm; patched local hselection proven and instantiated by R57C with real terminal list; original kept exact evidence.	SUPERSEDED_ORIGINAL_CONTRADICTORY; PATCHED_LOCAL_VERSION_KERNELCHECKED

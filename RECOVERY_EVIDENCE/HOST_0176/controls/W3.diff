@@ -1,4 +1,0 @@
-113c113
-<         B p (ffLateralIn p g n) x * B p (ffLateralIn p g n) x := by
----
->         B p (ffLateralIn p g (s n)) x * B p (ffLateralIn p g n) x := by

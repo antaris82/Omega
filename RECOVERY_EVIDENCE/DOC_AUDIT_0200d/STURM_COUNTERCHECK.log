@@ -1,8 +1,0 @@
-Independent Python integer recurrence check using the host-reported A,B inputs; no new Lean run.
-m=0 d=1 A=-3 B=2: exact variations=0, below 3=True; floating-point floor check=0
-m=0 d=3 A=-3 B=2: exact variations=2, below 3=True; floating-point floor check=2
-m=0 d=6 A=-3 B=2: exact variations=4, below 3=False; floating-point floor check=4
-m=1 d=4 A=1 B=4: exact variations=1, below 3=True; floating-point floor check=1
-m=1 d=8 A=1 B=4: exact variations=3, below 3=False; floating-point floor check=3
-m=2 d=6 A=9 B=8: exact variations=1, below 3=True; floating-point floor check=1
-PASS six host-reported values (sample only)

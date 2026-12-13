@@ -1,6 +1,0 @@
-/home/claude/p3gy/controls/phaseII/G768_axioms_probe.lean:63:14: error(lean.unknownIdentifier): Unknown constant `LocalStar.Rootless.r39AlternatingZero`
-/home/claude/p3gy/controls/phaseII/G768_axioms_probe.lean:64:14: error(lean.unknownIdentifier): Unknown constant `LocalStar.Rootless.r39AlternatingZero_app`
-'LocalStar.Rootless.r39TrackedHaarOfNamed' depends on axioms: [propext, Quot.sound]
-'LocalStar.Rootless.r39TrackedHaarZero' depends on axioms: [propext, Quot.sound]
-'LocalStar.Rootless.r39TrackedHaarZero_nonempty' depends on axioms: [propext, Quot.sound]
-'LocalStar.Rootless.r39TrackedHaarZero_pinned' depends on axioms: [propext, Quot.sound]

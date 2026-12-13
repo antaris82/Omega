@@ -1,6 +1,0 @@
-W1 ff_drp_serial_step_bound: per-round inflow bound a.1+a.2 <= 1 weakened to <= 2 (false: reservoir sum can reach 2): rejected.
-W2 ff_drp_count_train_bracket: upper bracket without +1 (false: residual up to 1): rejected.
-W3 ff_drp_record_packet_energy: packet energy 1 instead of 2 (false): rejected.
-C1 Classical.em probe appended to GenesisDRPSerialCounter: compiles, Classical.choice reported -> audit fails.
-P2/P3/P4 unchanged patched SerialCounter / CountBridge / RecordBridge: clean.
-Compiled against the fresh patched integration with the delta oleans on LEAN_PATH. Rejection of a mutant is not a refutation.

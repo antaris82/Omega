@@ -1,3 +1,0 @@
-PASS 872 exact spin product/action/associativity controls; 4 additional cardinality/orientation checks
-PASS 375 exact nested increment controls (finite-support model only)
-PASS omitted direction negative control; no global density inference

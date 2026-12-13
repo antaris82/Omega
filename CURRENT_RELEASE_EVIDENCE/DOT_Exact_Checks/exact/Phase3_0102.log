@@ -1,8 +1,0 @@
-PASS 57931 exact rational/integer assertions
-q, first half exit, monitored half survival, first >= 1-lambda exit
-2 2 2 2
-4 2 4 4
-8 4 13 7
-16 7 48 13
-32 13 183 26
-64 26 721 51

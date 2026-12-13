@@ -1,4 +1,0 @@
-PASS selected-side threshold finite model: 5103
-PASS forward retention and backward noncapture finite model: 680
-PASS finite cycles have compensating exit: 80
-PASS exact normalized packet endpoint error 2/N: 1200

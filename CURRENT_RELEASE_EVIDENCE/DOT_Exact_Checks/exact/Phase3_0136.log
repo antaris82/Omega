@@ -1,5 +1,0 @@
-PASS finite word transfer checks: 9050
-PASS exact finite geometric overlap and tail checks: 300
-PASS affine recurrence and modulus checks: 1575
-PASS finite labelled isometry/adjoint checks: 540
-LIMIT: finite algebraic identities and word counts only; no infinite norm, strong limit, KMS or Lean validation.

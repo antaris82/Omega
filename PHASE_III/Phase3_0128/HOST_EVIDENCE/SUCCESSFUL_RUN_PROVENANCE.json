@@ -1,7 +1,0 @@
-{
-  "original_sha256": "8f968e7f66d932396f3a1422c7d6bccbb8994a6c61c3ec1a8523a40a6cbc094d",
-  "selected_sha256": "2436dff431a89547abcf41e8d38765adb9f0380814a1e4a4e9e30b6f237f73f6",
-  "member_prefix": "HOSTLOGS_3.0127/run2_patched/",
-  "members": 42,
-  "policy": "Exact member bytes; original archive retained."
-}

@@ -1,8 +1,0 @@
-Phase 3.0188 host controls (against /tmp/CNNA_0188_HOSTLOGS/delta/olean plus integration build, Lean 4.35.0).
-Rejection of a mutant is not a refutation of its statement.
-W1_home_sign      forward home amplitude with +2k^2 b                         -> REJECTED (unsolved goals)
-W2_reverse_sees   reverse word claimed to carry -2k^2 b                       -> REJECTED (unsolved goals)
-W3_forward_blind  crossing forward word claimed blind to b                    -> REJECTED (unsolved goals)
-W4_budget_half    two-value budget claimed q <= eps instead of q <= 2 eps     -> REJECTED (type mismatch)
-C1_em             Classical.em probe -> ACCEPTED, profile shows Classical.choice (detector live)
-P_unchanged       p1 home_amplitude_closed, p2 reverse_blind, p3 error_budget -> ACCEPTED [propext, Quot.sound]

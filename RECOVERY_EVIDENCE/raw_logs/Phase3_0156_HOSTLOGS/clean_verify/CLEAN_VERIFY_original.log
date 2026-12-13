@@ -1,9 +1,0 @@
-Traceback (most recent call last):
-  File "/home/claude/p3fh/x/CNNA_Phase_3.0156/CLEAN_VERIFY.py", line 19, in <module>
-    assert k['source_hashes']['registry']==reg_hash==v['source_files']['registry'], 'stale knowledge registry binding'
-           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-AssertionError: stale knowledge registry binding
-
-real	0m1.287s
-user	0m1.006s
-sys	0m0.280s

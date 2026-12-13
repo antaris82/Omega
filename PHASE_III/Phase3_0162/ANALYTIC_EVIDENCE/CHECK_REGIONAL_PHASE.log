@@ -1,7 +1,0 @@
-PASS 160 rational orthogonal compression comparisons
-age=0 fixed cone support both marks; moving contrast=47/1024; shallow generators=35; words=8
-age=1 fixed cone support both marks; moving contrast=47/1024; shallow generators=35; words=8
-age=2 fixed cone support both marks; moving contrast=47/1024; shallow generators=35; words=8
-age=3 fixed cone support both marks; moving contrast=47/1024; shallow generators=35; words=8
-age=4 fixed cone support both marks; moving contrast=47/1024; shallow generators=35; words=8
-PASS 175 exact shallow generator checks, 40 finite word/cut checks, 5 fixed-cone contrasts

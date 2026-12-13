@@ -1,9 +1,0 @@
-/home/claude/p3gv/controls/W3_rotation_unnormalized.lean:19:54: error: Application type mismatch: The argument
-  rfl
-has type
-  ?m.34 = ?m.34
-but is expected to have type
-  c * c + d * d = 𝟙
-in the application
-  ff_foil_pulled_rotation_energy p g h f hf a b c d rfl
-'LocalStar.Rootless.w3' depends on axioms: [propext, sorryAx, Quot.sound]

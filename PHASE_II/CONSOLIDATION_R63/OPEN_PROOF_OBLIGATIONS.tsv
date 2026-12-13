@@ -1,9 +1,0 @@
-id	proof_obligation	status
-R63-01	R195 full combined Lake build + lake check + 4 audits + 7 axiom profiles	CLOSED_R63_HOST_LOGS_VERIFIED
-R63-02	Full Env/Binder/T/V-DAG from 1526 built Lake modules, no interpolation	CLOSED_R63_HOST_LOGS_VERIFIED
-R63-03	Cross-limit iff sum-energy-limit under fixed individual limits	CLOSED_R63_HOST_LOGS_VERIFIED
-R63-04	Haar energy triple witnesses and exact R62/G550 pairing bridge	CLOSED_R63_HOST_LOGS_VERIFIED
-R63-05	Entire tail-tight carrier has real energy limits without choice?	OPEN_MATHEMATICS
-R63-06	Unrestricted Cauchy/full Hilbert completeness vs explicit modulus	OPEN_MATHEMATICS
-R63-07	Seventy historical threads and overlapping frontiers reviewed	NOT_READY_EDITORIAL
-R63-08	Energy limit implies tail-tight (G745 plus converges to Cauchy)	CLOSED_R63_HOST_LOGS_VERIFIED

@@ -1,8 +1,0 @@
-'LocalStar.Rootless.p3ebIncrement' depends on axioms: [propext, Quot.sound]
-'LocalStar.Rootless.p3eb_increment_idem' depends on axioms: [propext, Quot.sound]
-'LocalStar.Rootless.p3eb_increment_selfAdjoint' depends on axioms: [propext, Quot.sound]
-'LocalStar.Rootless.p3eb_increment_fixed_iff' depends on axioms: [propext, Quot.sound]
-'LocalStar.Rootless.p3eb_increment_orthogonal' depends on axioms: [propext, Quot.sound]
-'LocalStar.Rootless.p3eb_transport_difference' depends on axioms: [propext, Quot.sound]
-'LocalStar.Rootless.p3eb_increment_transport' depends on axioms: [propext, Quot.sound]
-'LocalStar.Rootless.p3eb_spine_increment_idem' depends on axioms: [propext, Quot.sound]

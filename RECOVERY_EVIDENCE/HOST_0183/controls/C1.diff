@@ -1,9 +1,0 @@
---- /tmp/p3gj_ctl/P2.lean	2026-12-09 15:09:29.946517161 +0100
-+++ /tmp/p3gj_ctl/C1.lean	2026-12-09 15:09:29.959259019 +0100
-@@ -169,3 +169,6 @@
- 
- #print axioms LocalStar.Rootless.ffDRPSerialCount
- #print axioms LocalStar.Rootless.ff_drp_serial_count_cast
-+
-+theorem ff_serial_probe_em (q : Prop) : q ∨ ¬q := Classical.em q
-+#print axioms ff_serial_probe_em

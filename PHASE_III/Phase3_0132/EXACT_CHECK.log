@@ -1,3 +1,0 @@
-PASS 500 exact nested non-coordinate resolution steps (commuting projections)
-PASS 49 exact noncommuting detector conservation cases
-EXPECTED COUNTEREXAMPLES without nesting: middle 48, window Pythagoras 42, window rest 48

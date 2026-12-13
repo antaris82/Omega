@@ -1,4 +1,0 @@
-Phase3_0190.GenesisFoilAngleCayley
-Phase3_0190.GenesisFoilResidualRace
-Phase3_0190.GenesisFoilSelectionNoGo
-Phase3_0190.GenesisFoilSpectralSelection

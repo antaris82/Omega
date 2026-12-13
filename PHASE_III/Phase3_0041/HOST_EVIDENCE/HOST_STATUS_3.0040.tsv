@@ -1,8 +1,0 @@
-declaration	module	status	axiom_profile
-LocalStar.Rootless.p3ao_common_depth_diverge	Phase3_0039.UnitMetricBridge	produktiv_integriert_DEFAULT	[-]
-LocalStar.Rootless.p3ao_common_depth_lca	Phase3_0039.UnitMetricBridge	produktiv_integriert_DEFAULT	[-]
-LocalStar.Rootless.p3ao_bdR_common_depth	Phase3_0039.UnitMetricBridge	produktiv_integriert_DEFAULT	[Quot.sound]
-LocalStar.Rootless.p3ao_globalR_common_depth	Phase3_0039.UnitMetricBridge	produktiv_integriert_DEFAULT	[propext, Quot.sound]
-LocalStar.Rootless.p3ao_globalR_ray_cap	Phase3_0039.UnitMetricBridge	produktiv_integriert_DEFAULT	[propext, Quot.sound]
-LocalStar.Rootless.p3ao_upper_word	Phase3_0039.UnitMetricBridge	produktiv_integriert_DEFAULT	[-]
-LocalStar.Rootless.p3ao_green_resistance_unit	Phase3_0039.UnitMetricBridge	produktiv_integriert_DEFAULT	[propext, Quot.sound]

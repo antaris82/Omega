@@ -1,7 +1,0 @@
-'LocalStar.Rootless.p3ebVisibleAct' depends on axioms: [propext, Quot.sound]
-'LocalStar.Rootless.p3eb_visible_act_mul' depends on axioms: [propext, Quot.sound]
-'LocalStar.Rootless.p3eb_visible_A' depends on axioms: [propext, Quot.sound]
-'LocalStar.Rootless.p3eb_visible_B' depends on axioms: [propext, Quot.sound]
-'LocalStar.Rootless.p3eb_visible_unit' depends on axioms: [propext, Quot.sound]
-'LocalStar.Rootless.p3eb_central_sign_invisible' depends on axioms: [propext, Quot.sound]
-'LocalStar.Rootless.p3eb_lift_act_mul' depends on axioms: [propext, Quot.sound]

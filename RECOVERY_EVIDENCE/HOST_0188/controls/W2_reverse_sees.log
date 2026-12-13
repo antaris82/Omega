@@ -1,9 +1,0 @@
-/home/claude/p3gq/controls/W2_reverse_sees.lean:35:54: error: unsolved goals
-p : N
-a b : F
-⊢ S p ((𝟙 + -(m * ofQ (r248CEnergy o TreeN.two))) * a) (e p [c₀]) =
-    S p
-      ((𝟙 + -(m * ofQ (r248CEnergy o TreeN.two))) * a +
-        -(m * ofQ (r248CEnergy o TreeN.two) * ofQ (r248CEnergy o TreeN.two) * b))
-      (e p [c₀])
-'LocalStar.Rootless.w2_reverse_sees' depends on axioms: [propext, sorryAx, Quot.sound]

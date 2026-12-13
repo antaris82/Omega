@@ -1,7 +1,0 @@
-PASS 286 retained-center history commutators and pulled-back wedges; 11 all-pair growth identities
-PASS 384 approximate-range witnesses; 12 exact odd-label preimages; 128 gapless packets; 200 exact contraction checks
-PASS adjacent-history skew generator does not commute with the disjoint matching quarter-turn
-PASS 1800 exact rational binomial regularization scalar inequalities
-PASS nonorthogonal norm-one commutator example (exact)
-PASS 180 exact arbitrary-projection memory identities in rational comparison models
-PASS active-plane response coefficients, period three, orientation square, equal-invariant exterior sign comparison

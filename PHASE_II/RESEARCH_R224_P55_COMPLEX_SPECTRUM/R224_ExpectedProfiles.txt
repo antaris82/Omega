@@ -1,4 +1,0 @@
-LocalStar.Rootless.r224_P55_J_pair_isometry
-LocalStar.Rootless.r224_P55_J_energy_isometry
-LocalStar.Rootless.r224_P55_plane_gram
-LocalStar.Rootless.r224_P55_J_coordinates

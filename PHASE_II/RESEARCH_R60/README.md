@@ -1,5 +1,0 @@
-# R60 — Parallel research and versioned thread frontiers
-
-**Historical stage:** This describes the work at this revision, not the current host status. See the [current project overview](../../README.md). Historical commands below are reference information, not required routine validation.
-
-This stage used the R58/R59 mathematical base and R59 environment export (1,521 modules, 236 libraries, 33,176 constants). Three new unbuilt candidates studied TailTight scalar stability, Cauchy–Schwarz and G173; finite identities and frontier tests were not kernel proofs. `FORSCHUNGSBERICHT.md`, `FINDINGS.json`, `PROVENANCE.json`, `R60_STATUS.json`, `FRONTIER/` and `FADENFRONT_INTERAKTIV.html` record the provisional mechanical frontiers and proposed Hilbert display group. The 70 historical threads and 1,481 memberships were not automatically promoted. `recompute_frontier.py` uses the separately provided R59 export. The historical host command was `bash PHASE_II/RESEARCH_R60/host_check_candidates.sh /tmp/r60_candidate_logs`. A finite Cauchy–Schwarz premise and actual three-child/nonzero witnesses were still required.

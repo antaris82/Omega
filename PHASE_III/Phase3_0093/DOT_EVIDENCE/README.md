@@ -1,3 +1,0 @@
-# External research evidence
-
-The supplied archive hashes and member digests are recorded in SOURCE_PROVENANCE.tsv. Python scripts and raw Lean logs are preserved separately from current project candidates. Exact model scripts were rerun locally. DynamicSchur Lean source is copied unchanged; PhaseCliffordBridge reuses the existing project generator and has a fresh candidate census. External isolated logs are not current integrated or local kernel validation. Original German archive member names are provenance identifiers, not current documentation. Substantive findings and remaining obligations are described in the English research report.

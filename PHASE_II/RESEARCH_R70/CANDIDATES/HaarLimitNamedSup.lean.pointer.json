@@ -1,8 +1,0 @@
-{
-  "historical_path": "PHASE_II/RESEARCH_R70/CANDIDATES/HaarLimitNamedSup.lean",
-  "historical_sha256": "e765a14edced49e6c78e2c167a7d83487cafeadedd0f548bdbe3b04210b4ca1b",
-  "migrated_path": "PHASE_III/Phase3_0197/HaarLimitNamedSup.lean",
-  "migrated_sha256": "e765a14edced49e6c78e2c167a7d83487cafeadedd0f548bdbe3b04210b4ca1b",
-  "status": "isolated host guard PASS; registration prepared; historical source not active",
-  "historical_bytes": "PHASE_III/Phase3_0197/HaarLimitNamedSup.lean"
-}

@@ -1,8 +1,0 @@
-import GenesisDRPPhaseReadBoundary
-import GenesisDRPXorBoundary
-#print axioms LocalStar.Rootless.ff_phase_cut_preservation_no_residual_contrast
-#print axioms LocalStar.Rootless.ff_phase_first_coordinate_not_autonomous
-#print axioms LocalStar.Rootless.ff_arc_nonresonant
-#print axioms LocalStar.Rootless.ff_arc_native_port_orbit
-#print axioms LocalStar.Rootless.ff_xor_native_energy_monotone_obstruction
-#print axioms LocalStar.Rootless.ff_logic_record_lpo

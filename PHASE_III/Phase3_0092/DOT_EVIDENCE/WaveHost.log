@@ -1,7 +1,0 @@
-Build completed successfully (505 jobs).
-'LocalStar.Rootless.cnnaWaveGenerator_skew' depends on axioms: [propext, Quot.sound]
-'LocalStar.Rootless.cnnaWaveGenerator_square' depends on axioms: [Quot.sound]
-'LocalStar.Rootless.cnnaWaveCayley_unit' depends on axioms: [propext, Quot.sound]
-'LocalStar.Rootless.cnnaWaveCayley_Haar_unit' depends on axioms: [propext, Quot.sound]
-'LocalStar.Rootless.cnnaWaveMode_energy' depends on axioms: [propext, Quot.sound]
-'LocalStar.Rootless.cnnaWaveMode_symplectic' depends on axioms: [propext, Quot.sound]

@@ -1,6 +1,0 @@
-n= 2, admitted grid points=       80, distinct q=      3, exact CDF discrepancy=7/30 (0.23333333), analytic bound=144
-n= 4, admitted grid points=     1312, distinct q=     25, exact CDF discrepancy=5/82 (0.06097561), analytic bound=352/27
-n= 8, admitted grid points=    20352, distinct q=    289, exact CDF discrepancy=1/53 (0.01886792), analytic bound=8256/2401
-n=16, admitted grid points=   324448, distinct q=   3389, exact CDF discrepancy=64/10139 (0.00631226), analytic bound=2432/1875
-n=32, admitted grid points=  5174528, distinct q=  42899, exact CDF discrepancy=303/161704 (0.00187379), analytic bound=524544/923521
-PASS exact full-jump CDF verification at five resolutions; all counts from quadratic energy ball.

@@ -1,9 +1,0 @@
---- /tmp/p3gk_ctl/P2.lean	2026-12-09 16:43:18.326009852 +0100
-+++ /tmp/p3gk_ctl/C1.lean	2026-12-09 16:43:18.354999064 +0100
-@@ -29,3 +29,6 @@
- #print axioms LocalStar.Rootless.ffDRPBatchCount
- #print axioms LocalStar.Rootless.ff_drp_batch_count_balance
- #print axioms LocalStar.Rootless.ff_drp_batch_count_bracket
-+
-+theorem ff_batch_probe_em (q : Prop) : q ∨ ¬q := Classical.em q
-+#print axioms ff_batch_probe_em

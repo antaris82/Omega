@@ -1,6 +1,0 @@
-'LocalStar.Rootless.ff_foil_adjacent_transport_J' depends on axioms: [propext, Quot.sound]
-'LocalStar.Rootless.ff_foil_adjacent_transport_comp' depends on axioms: [propext, Quot.sound]
-'LocalStar.Rootless.ff_foil_sturm_pair_nonzero' depends on axioms: [propext]
-'LocalStar.Rootless.ff_foil_sturm_native_nonzero' depends on axioms: [propext]
-'LocalStar.Rootless.ff_foil_future_refinement' depends on axioms: [Quot.sound]
-'LocalStar.Rootless.ff_foil_future_fibre_invariant' depends on axioms: [Quot.sound]

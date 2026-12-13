@@ -1,8 +1,0 @@
-id	proof_target	dependencies	status	scope_guard
-R57-01	Hostcheck seven R57 theorem declarations; inspect complete signatures and axiom closure	R57StarChartCorrection.lean	CLOSED_BY_EXTERNAL_R56_R57_R57C_KERNEL_CHECKS	Separate from R56 reviewer builds; no sigma leak
-R57-02	Supersede R56-D3 original global hselection; preserve source and integrate local patched theorem	R57-C1	CLOSED_IN_R58_EDITORIAL_CHECKED	Original mathematically impossible and archived; patched theorem hostchecked; R57C instantiates finite chart.
-R57-03	Derive actual G173 matrix offdiag using R57 real finite chart and hostconfirmed R56 flux equality	r56_matrix_spec_intrinsic_entry + R57-C6	CLOSED_BY_EXTERNAL_R56_R57_R57C_KERNEL_CHECKS	Anchor must be one selected leaf of the SAME finite vs list
-R57-04	Show named Haar strong completeness via R56 without choice of sequences of quotient representatives	r56_haarNamed_complete_of_choice	CLOSED_BY_EXTERNAL_R56_R57_R57C_KERNEL_CHECKS	ChoiceNN and explicit Cauchy modulus; no unconditional Hilbert claim
-R57-05	Check generated Ω chart enumerates exactly image terminals; injective but not all Ω vertices	r57_chartTerminalImages_cover	CLOSED_BY_EXTERNAL_R56_R57_R57C_KERNEL_CHECKS	hcover must be bound to generated vs; no global Omega-surjectivity
-R57-06	Check that FTree dtnMat local selection equality uses finite-vertex trace only	r57_starLeaf_local_dropB, dtnMat_congr_B	CLOSED_BY_EXTERNAL_R56_R57_R57C_KERNEL_CHECKS	Do not extend equality to ambient infinite words
-R57-07	After R56/R57 host checks update full environment graph and current registry theorem index	R58 lake check, release audits, then 1521 module environment export	PENDING_HOST_R58_AND_FRESH_1521_MODULE_EXPORT	Historically frozen Rev38 snapshot retained until real host output

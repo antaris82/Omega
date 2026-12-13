@@ -1,6 +1,0 @@
-/home/claude/p3hc/controls/W1_sturm_even_parameter.lean:9:2: error: Type mismatch
-  (ff_foil_sturm_pair_odd a c n).right
-has type
-  ∃ j, (ffFoilSturmPair (a + a + 𝟙) (c + c) n).snd = j + j + 𝟙
-but is expected to have type
-  ∃ j, (ffFoilSturmPair (a + a) (c + c) n).snd = j + j + 𝟙

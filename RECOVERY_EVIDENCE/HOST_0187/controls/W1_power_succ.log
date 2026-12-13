@@ -1,5 +1,0 @@
-/home/claude/p3gp/controls/W1_power_succ.lean:32:68: error: unsolved goals
-x : R
-n : TreeN
-⊢ ffDRPLoadPower x n * x = x * x * ffDRPLoadPower x n
-'LocalStar.Rootless.w1_power_succ' depends on axioms: [sorryAx, Quot.sound]

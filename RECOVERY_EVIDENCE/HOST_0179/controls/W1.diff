@@ -1,4 +1,0 @@
-56c56
-<     B v (e v w) (R v (Q v w) (e v (c::w))) = omegaRealTwo*(h*k) := by
----
->     B v (e v w) (R v (Q v w) (e v (c::w))) = h*k := by

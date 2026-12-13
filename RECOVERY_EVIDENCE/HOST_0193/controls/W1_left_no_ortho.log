@@ -1,9 +1,0 @@
-/home/claude/p3gv/controls/W1_left_no_ortho.lean:18:38: error: Application type mismatch: The argument
-  rfl
-has type
-  ?m.7 = ?m.7
-but is expected to have type
-  B p l r = 𝟘
-in the application
-  ff_foil_axis_turn_left_pair p l r rfl
-'LocalStar.Rootless.w1' depends on axioms: [propext, sorryAx, Quot.sound]

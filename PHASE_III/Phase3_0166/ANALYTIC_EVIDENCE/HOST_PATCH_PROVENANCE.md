@@ -1,1 +1,0 @@
-Metadata-only host patch applied byte-exactly to all three patched paths after verifying the original bytes. Patched 3.0165 manifest SHA-256: `c43b7515ac8641bca6a7270e1e232d58db09bfafe53d08e7f928a30652c3844e`. The exporter lexical binding is refreshed again after actual 0165 integration registration. Original diff is retained in `RECOVERY_EVIDENCE/HOST_0165/HOSTPATCH.diff`.

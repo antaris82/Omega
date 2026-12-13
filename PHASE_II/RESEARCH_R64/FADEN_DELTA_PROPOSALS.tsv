@@ -1,6 +1,0 @@
-anchor	threads_proposed	evidence	status
-ConsolidatedR63.CrossLimitEquivalence.r63_sumEnergyLimit_exists_iff_crossLimit_exists	T27,T30,T66	Exact R63 kernel theorem; actual T/V edges to be exported in R196	NOT_EDITORIALLY_APPROVED
-ConsolidatedR63.HaarEnergyBridge.r63_haarProvides_three_energy_limits	T27,T30,T34,T66	Exact three energy witnesses on named Haar classes	NOT_EDITORIALLY_APPROVED
-ConsolidatedR63.EnergyLimitTail.r63_energyLimit_implies_tailTight	T27,T30,T66	Exact implication limit->tail-tight; converse not proved	NOT_EDITORIALLY_APPROVED
-R64_CANDIDATE_EnergyDomainAddClosure.r64_energyLimit_addClosed_iff_crossConvergent	T27,T30,T66	New untested characterization; not a proof of closure	NOT_EDITORIALLY_APPROVED_NOT_KERNEL_TESTED
-R64_CANDIDATE_HaarRepresentableLimits.r64_haarRepresentable_has_energyLimit	T27,T30,T34,T66	Existing G744 representation witness, G550 limit; no choice	NOT_EDITORIALLY_APPROVED_NOT_KERNEL_TESTED

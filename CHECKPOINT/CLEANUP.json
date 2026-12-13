@@ -1,9 +1,0 @@
-{
-  "moved_paths": 275,
-  "moved_bytes": 43029137,
-  "cold_paths": 310,
-  "unique_objects": 258,
-  "cold_archive_sha256": "318d09ee8de1f2380db49c63e7b354660db5e1758a5f320cc7c9f074d11d61b2",
-  "source_archive_sha256": "9e05e26934db99733550520e66b66eeeb5767bbe864f92bac49180de5917149a",
-  "policy": "Historical replay may require restoring cold paths; no registered core source, successful graph delta, premise log or latest baseline removed."
-}

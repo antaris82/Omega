@@ -1,3 +1,0 @@
-'LocalStar.Rootless.p1_lag' depends on axioms: [propext, Quot.sound]
-'LocalStar.Rootless.p2_count' does not depend on any axioms
-'LocalStar.Rootless.p3_inlet' depends on axioms: [propext, Quot.sound]

@@ -1,4 +1,0 @@
-'LocalStar.Rootless.p1' depends on axioms: [propext, Quot.sound]
-'LocalStar.Rootless.p2' depends on axioms: [propext, Quot.sound]
-'LocalStar.Rootless.p3' depends on axioms: [propext, Quot.sound]
-'LocalStar.Rootless.ff_bank_converter_coefficients' depends on axioms: [propext, Quot.sound]

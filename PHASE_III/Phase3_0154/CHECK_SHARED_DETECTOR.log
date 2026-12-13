@@ -1,7 +1,0 @@
-PASS exact five-mode Gram, three-round matrices, sharp efficiency, observability and overlap
-Root six checked trace rows; final scaled tuple (3, -6, 6, 9, -9)
-Left six checked trace rows; final scaled tuple (-6, -4, -1, 21, 3)
-Plus six checked trace rows; final scaled tuple (30, -41, 79, 96, -84)
-Minus six checked trace rows; final scaled tuple (30, -79, 41, 84, -96)
-PASS 24 actual native trace rows and 5376 geometric classification checks; word parity exact
-PASS two disjoint label-age address families; 245 primitive reflections and two translations per macro-step

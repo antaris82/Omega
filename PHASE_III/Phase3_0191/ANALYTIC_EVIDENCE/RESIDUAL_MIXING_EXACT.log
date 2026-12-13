@@ -1,4 +1,0 @@
-PASS cross-cell rotation: 1620 exact tests
-PASS affine segment without antipodal calibration: 2736 exact tests
-PASS finite-budget race and same-bin margin: 55637 exact tests
-PASS odd numerator recurrence: 100 steps; analytic induction is separate

@@ -1,5 +1,0 @@
-'LocalStar.Rootless.ffq_scalar' depends on axioms: [propext, Quot.sound]
-'LocalStar.Rootless.ffq_quotient_bound_core' depends on axioms: [propext, Quot.sound]
-'LocalStar.Rootless.ffq_r249_lambda_le_third' depends on axioms: [propext, Quot.sound]
-'LocalStar.Rootless.ffq_third_le_sq' depends on axioms: [Quot.sound]
-'LocalStar.Rootless.ff_r249_quotient_five_twelfths' depends on axioms: [propext, Quot.sound]

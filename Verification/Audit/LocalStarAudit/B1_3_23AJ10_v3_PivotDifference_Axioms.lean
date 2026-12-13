@@ -1,4 +1,0 @@
-import LocalStar.ResponseGenesisLongitudinalPivotDifference
-
-#print axioms LocalStar.PLie.b23aj10v3_difference_cert
-#print axioms LocalStar.PLie.b23aj10v3_wedge_comm_difference

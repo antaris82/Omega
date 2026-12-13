@@ -1,5 +1,0 @@
-'LocalStar.Rootless.ff_foil_autonomy_fibre' does not depend on any axioms
-'LocalStar.Rootless.ff_foil_autonomy_unique' does not depend on any axioms
-'LocalStar.Rootless.ff_foil_wave_read_autonomy' depends on axioms: [Quot.sound]
-'LocalStar.Rootless.ff_foil_residual_scaled_pair' depends on axioms: [propext, Quot.sound]
-'LocalStar.Rootless.ff_foil_residual_adjacent_scaled_pair' depends on axioms: [propext, Quot.sound]

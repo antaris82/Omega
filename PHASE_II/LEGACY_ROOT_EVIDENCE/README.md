@@ -1,5 +1,0 @@
-# Historical root evidence (not current documentation)
-
-The original root model checks and original R21 contract are retained byte-for-byte; the historical clean README and translated R21 contract are frozen records, not current instructions. `ROOT_RELOCATIONS.tsv` resolves original paths to retained paths, including the original Rev10 digests where applicable. The Rev10 integrity check verifies these exact relocations against its unchanged frozen manifest. Historical model scripts are preserved together, including sibling-file dependencies. Historical instructions and source-relative links refer to their original snapshot, not this directory. Use the [current host workflow](../../tools/host/README.md) for new runs.
-
-The obsolete recovery/phase runners and the replaced documentation are indexed in [the editorial archive index](../../docs/EDITORIAL_ARCHIVE_INDEX.tsv). Their exact original bytes are stored in the separate editorial evidence archive. The native build does not depend on restoration. See [Provenance Version](../../PROVENANCE_VERSION.md) for evidence scope.

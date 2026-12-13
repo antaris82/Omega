@@ -1,2 +1,0 @@
-PASS 4680 exact Cayley-step cases; norm, sign, drift, separatrix and quantitative progress.
-PASS exact tie and opposite-orientation controls. No native dynamic law or residual measure asserted.

@@ -1,5 +1,0 @@
-# R55 — PB investigations and layer separation
-
-**Historical stage:** This describes the work at this revision, not the current host status. See the [current project overview](../../README.md). Historical commands below are reference information, not required routine validation.
-
-R54C provided the two-element kernel for the generated power-quotient map; R54 ChoiceNN gave a pinned strong-energy limit, not named Haar completeness. The marked five-cycle is an effective global isometry, not a primitive Ω cycle. Three staged candidates concern PB01 non-factorisation, PB04 cylinder entourages and PB11 injective distance-to-DtN transfer. The 15 PB tasks and their open obligations are recorded in `PB_GATE_STATUS.json`, `LAYER_SEPARATION.md`, `CARRIER_LAYER_MAP.tsv`, `HAAR_COMPLETENESS_ANALYSIS.md`, `OPEN_PROOF_OBLIGATIONS.tsv` and `FINDINGS.json`. Exact finite-star and modular-arithmetic tests do not establish global Ω or canonical p-adic geometry. Historical staged host command: `bash PHASE_II/RESEARCH_R55/check_host_staged.sh /tmp/cnna_r55_staged`.

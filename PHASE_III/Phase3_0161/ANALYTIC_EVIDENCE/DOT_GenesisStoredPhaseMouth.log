@@ -1,3 +1,0 @@
-'LocalStar.Rootless.ff_stored_mouth_left' depends on axioms: [propext, Quot.sound]
-'LocalStar.Rootless.ff_stored_mouth_right' depends on axioms: [propext, Quot.sound]
-'LocalStar.Rootless.ff_stored_mouth_read' depends on axioms: [propext, Quot.sound]

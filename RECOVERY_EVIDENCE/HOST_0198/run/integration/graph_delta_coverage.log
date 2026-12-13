@@ -1,2 +1,0 @@
-PASS indexed public T/V coverage: 41
-PASS scoped actual T/V: {'N': 49, 'T': 488, 'V': 989}, 9 modules; targets outside scope permitted; no full graph promotion

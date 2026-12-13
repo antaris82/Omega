@@ -1,5 +1,0 @@
-# Materialised working data and local build/cache outputs
-/RESEARCH_REGISTRY.json
-.lake/
-__pycache__/
-/CLEAN_HOST_LOGS/

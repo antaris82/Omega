@@ -1,9 +1,0 @@
-/home/claude/p3gv/controls/W4_cayley_unit.lean:17:57: error: unsolved goals
-k z : F
-hz : z * (𝟙 + k * k) = 𝟙
-h : (𝟙 + -(k * k)) * z * ((𝟙 + -(k * k)) * z) + (k + k) * z * ((k + k) * z) = 𝟙
-⊢ ((𝟙 + -(k * k)) * z * ((𝟙 + -(k * k)) * z) + (k + k) * z * ((k + k) * z) + -(k * k)) * z *
-        (((𝟙 + -(k * k)) * z * ((𝟙 + -(k * k)) * z) + (k + k) * z * ((k + k) * z) + -(k * k)) * z) +
-      k * z * (k * z) =
-    (𝟙 + -(k * k)) * z * ((𝟙 + -(k * k)) * z) + (k + k) * z * ((k + k) * z)
-'LocalStar.Rootless.w4' depends on axioms: [propext, sorryAx, Quot.sound]

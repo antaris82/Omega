@@ -1,9 +1,0 @@
-# Hostauftrag 3.0091
-
-1. `python3 -B CLEAN_VERIFY.py`.
-2. `bash tools/host/host_incremental.sh /tmp/cnna_0091_integration --baseline PHASE_III/Phase3_0091/HOST_EVIDENCE/HOST_BASELINE_3.0090.json --premises --graph` — exactly two newly integrated modules of 3.0090, unchanged. Compare ten isolated axiom profiles. No reapplication of a patch.
-3. `bash tools/host/isolated_delta.sh Phase3_0091 /tmp/cnna_0091_delta` — 44 public declarations, fail closed. Inspect rewrite orientation in PairCertification and coercion/recursion/finite sums in SpectralCut, CylinderComparison and SpectralTrace; check all actual type signatures and source hashes. AmbientSimplification first two lemmas replicate P3. Minimal corrections only, with actual logs.
-4. Separate external target after the constructive delta is green: `bash CONTINUUM_RESEARCH/TOP_DOWN/check.sh /tmp/cnna_0091_delta/olean /tmp/cnna_0091_classical` — six classical candidates; permitted axioms propext, Quot.sound, Classical.choice only in this branch. No reverse imports or productive integration. Report exact profiles. No resource abort counted as PASS.
-5. Run exact finite checks; independently review common-cut bounds, cylinder recursion and primitive label intersections, coercivity with both boundaries, operator diagonal readback vs basis/trace issue, Hurwitz enclosure. Suggested negative controls: use distinct projectors in pair identity, discard root/outgoing boundary in potential energy, include zero eigenmode in inverse assertion, change multiplicity, retain first omitted level in sharpness witness, claim arbitrary continuum isometry from finite equality. Distinguish genuine falsehood from timeout.
-
-Return actual integration graph, premises, audit logs, host baseline/status and minimal patch if necessary. No bulk formalisation request. See RESEARCH_FINDINGS.md for scope and obligations.

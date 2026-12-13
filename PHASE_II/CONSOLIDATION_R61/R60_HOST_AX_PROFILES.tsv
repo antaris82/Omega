@@ -1,9 +1,0 @@
-module	declaration	axioms
-R60	r60_omegaRealTailTight_scale	propext;Quot.sound
-R61C	r60_haarPair_square_le_energyProduct_of_finite	propext;Quot.sound
-R60	r60_starTriangle_offdiag_of_three_distinct	propext;Quot.sound
-R61C	r61C_lagR_nonneg	propext;Quot.sound
-R61C	r61C_lagrange	propext;Quot.sound
-R61C	r61C_sumRL_cauchySchwarz	propext;Quot.sound
-R61C	r61C_primitiveCross_cauchySchwarz	propext;Quot.sound
-R61C	r61C_haarPair_cauchySchwarz	propext;Quot.sound

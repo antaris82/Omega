@@ -1,9 +1,0 @@
-/home/claude/p3gu/controls/W1_cell_is_out.lean:22:45: error: Application type mismatch: The argument
-  rfl
-has type
-  ?m.26 = ?m.26
-but is expected to have type
-  g.out.idx ≠ g.out.idx
-in the application
-  ff_foil_race_cell_fresh_energy p g g.out rfl
-'LocalStar.Rootless.w1' depends on axioms: [propext, sorryAx, Quot.sound]

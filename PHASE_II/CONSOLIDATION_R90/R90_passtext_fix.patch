@@ -1,9 +1,0 @@
---- a/PHASE_II/RESEARCH_R90_J_MODE/host_check_R90.sh
-+++ b/PHASE_II/RESEARCH_R90_J_MODE/host_check_R90.sh
-@@ -10,5 +10,5 @@
- lake env lean -DmaxHeartbeats=0 PHASE_II/RESEARCH_R90_J_MODE/R90C_ModeFrame.lean > "$OUT/candidate.log" 2>&1
- STAGE=validate
- python3 -B PHASE_II/RESEARCH_R90_J_MODE/validate_R90.py "$OUT/candidate.log" > "$OUT/validate.log" 2>&1
--printf 'R90C CANDIDATE PASS (5 profiles)\n' > "$OUT/PASS.txt"
-+printf 'R90C CANDIDATE PASS (6 profiles)\n' > "$OUT/PASS.txt"
- (cd "$OUT" && find . -type f ! -name SHA256SUMS -print0 | LC_ALL=C sort -z | xargs -0 sha256sum > SHA256SUMS)

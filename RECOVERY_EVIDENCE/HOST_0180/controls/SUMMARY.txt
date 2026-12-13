@@ -1,7 +1,0 @@
-W1 ff_atlas_returning_equal_visible_iff: left side P a (W y) -> P a y (false in general): rejected (application type mismatch).
-W2 ff_atlas_two_step_visible_energy: residual of d taken at x instead of P b x: rejected (unsolved goals).
-C1 Classical.em probe appended to GenesisAtlasReturnSpectrum: compiles, Classical.choice reported -> audit fails.
-P2 unchanged GenesisAtlasReturnSpectrum: clean, 5 x [propext, Quot.sound].
-import_coexistence: Phase3_0179.GenesisPrimitivePhaseProbe and Phase3_0180.GenesisPrimitivePhaseProbeFixed imported together:
-  no shared public LocalStar.Rootless names (7 vs 9 public constants), no collision. Renaming confirmed harmless.
-Compiled against the fresh integration with the delta oleans on LEAN_PATH. Rejection of a mutant is not a refutation.

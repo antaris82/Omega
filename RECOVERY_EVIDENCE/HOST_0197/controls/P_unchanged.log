@@ -1,6 +1,0 @@
-'LocalStar.Rootless.ff_foil_logical_exclusive_dense_iff' does not depend on any axioms
-'LocalStar.Rootless.ff_foil_logical_exclusive_of_decided' does not depend on any axioms
-'LocalStar.Rootless.ff_foil_logical_first_hit_dense' depends on axioms: [propext, Quot.sound]
-'LocalStar.Rootless.ff_foil_logical_dne_cut_iff_lpo' depends on axioms: [propext, Quot.sound]
-'LocalStar.Rootless.ff_foil_logical_calibrated_no_dense_exclusive' depends on axioms: [propext, Quot.sound]
-'LocalStar.Rootless.ff_foil_logical_zero_decision_iff_wlpo' depends on axioms: [propext, Quot.sound]

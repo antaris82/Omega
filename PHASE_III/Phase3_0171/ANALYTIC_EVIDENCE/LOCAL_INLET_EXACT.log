@@ -1,4 +1,0 @@
-PASS local coarse mimic and exact label rejection: 160
-PASS exact all-input parity pullback and transported line read: 1280
-PASS sharp rank ceiling comparison cycles: 100
-PASS quantitative retention rearrangement: 1800 parameter cases

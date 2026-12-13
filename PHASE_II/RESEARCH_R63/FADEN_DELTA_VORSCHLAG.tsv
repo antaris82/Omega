@@ -1,6 +1,0 @@
-candidate	from_anchor	to_existing_threads	status	reason
-R62-E	ConsolidatedR62.EnergyLimitCross.r62_directEnergy_cauchySchwarz	T27,T30,T66	NOT_EDITORIALLY_APPROVED	Connects direct exhaustion limits to energy pairing under explicit convergence witnesses
-R62-D	ConsolidatedR62.ThreeChildrenTriangle.r62_starTriangle_realized_of_ge_three	T20,T32,T68	NOT_EDITORIALLY_APPROVED	Extends finite starred effective DtN to three actual distinct Child vertices; not primitive cycle
-R63-E	R63_CANDIDATE_CrossLimitEquivalence.r63_sumEnergyLimit_exists_iff_crossLimit_exists	T27,T30,T66	HOST_KERNEL_PASS_NOT_EDITORIALLY_APPROVED	Necessary-and-sufficient existence comparison, not completeness
-R63-H	R63_CANDIDATE_HaarEnergyBridge.r63_haarProvides_three_energy_limits	T30,T34,T66	HOST_KERNEL_PASS_NOT_EDITORIALLY_APPROVED	Haar carriers supply the three named energy-limit witnesses
-R63-L	R63_CANDIDATE_EnergyLimitTail.r63_energyLimit_implies_tailTight	T27,T30,T66	HOST_KERNEL_PASS_NOT_EDITORIALLY_APPROVED	Convergent energy stage embeds into tail-tight potential stage, reverse not proved

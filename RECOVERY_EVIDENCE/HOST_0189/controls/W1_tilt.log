@@ -1,5 +1,0 @@
-/home/claude/p3gr/controls/W1_tilt.lean:9:43: error: unsolved goals
-e a b : F
-hu : a * a + b * b = 𝟙
-⊢ 𝟙 + -e + (e + e) * (b * b) = 𝟙 + -e + e * (b * b)
-'LocalStar.Rootless.w1_tilt' depends on axioms: [propext, sorryAx, Quot.sound]

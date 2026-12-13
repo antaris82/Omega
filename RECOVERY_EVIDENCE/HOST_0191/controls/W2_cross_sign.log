@@ -1,9 +1,0 @@
-/home/claude/p3gt/controls/W2_cross_sign.lean:20:88: error: unsolved goals
-p v : N
-k : TreeN
-c d : Child (r248Arity k)
-h : c ≠ d
-i j : TreeN
-a b : F
-⊢ -(two * a * b) = two * a * b
-'LocalStar.Rootless.w2_cross' depends on axioms: [propext, sorryAx, Quot.sound]

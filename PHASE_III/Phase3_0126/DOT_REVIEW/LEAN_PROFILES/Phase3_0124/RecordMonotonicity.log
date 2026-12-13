@@ -1,8 +1,0 @@
-'LocalStar.Rootless.p3dz_nested_read_budget' depends on axioms: [propext, Quot.sound]
-'LocalStar.Rootless.p3dz_nested_read_mono' depends on axioms: [propext, Quot.sound]
-'LocalStar.Rootless.p3dz_translate_anchor_inverse' does not depend on any axioms
-'LocalStar.Rootless.p3dz_fixed_read_transport' depends on axioms: [propext, Quot.sound]
-'LocalStar.Rootless.p3dz_transport_record_budget' depends on axioms: [propext, Quot.sound]
-'LocalStar.Rootless.p3dz_transport_record_mono' depends on axioms: [propext, Quot.sound]
-'LocalStar.Rootless.p3dz_spine_step_order' does not depend on any axioms
-'LocalStar.Rootless.p3dz_spine_monotone' depends on axioms: [propext, Quot.sound]

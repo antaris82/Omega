@@ -1,3 +1,0 @@
-Build completed successfully (26 jobs).
-'LocalStar.Rootless.cnnaParallelErrorIdentity' depends on axioms: [Quot.sound]
-'LocalStar.Rootless.cnnaParallelErrorPositive' depends on axioms: [Quot.sound]

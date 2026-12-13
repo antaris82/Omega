@@ -1,6 +1,0 @@
-'LocalStar.Rootless.ff_drp_four_source_excess_identity' depends on axioms: [propext, Quot.sound]
-'LocalStar.Rootless.ff_drp_four_source_excess_lower' depends on axioms: [propext, Quot.sound]
-'LocalStar.Rootless.ff_drp_four_source_not_all_strict' depends on axioms: [propext, Quot.sound]
-'LocalStar.Rootless.ff_drp_four_source_actual_sharp' depends on axioms: [propext, Quot.sound]
-'LocalStar.Rootless.ff_wb_count_read_is_signed' depends on axioms: [propext, Quot.sound]
-'LocalStar.Rootless.ff_wb_native_product_energy' depends on axioms: [propext, Quot.sound]

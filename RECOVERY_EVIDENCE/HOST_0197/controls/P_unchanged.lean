@@ -1,7 +1,0 @@
-import Phase3_0197.GenesisFoilLogicalBoundary
-#print axioms LocalStar.Rootless.ff_foil_logical_exclusive_dense_iff
-#print axioms LocalStar.Rootless.ff_foil_logical_exclusive_of_decided
-#print axioms LocalStar.Rootless.ff_foil_logical_first_hit_dense
-#print axioms LocalStar.Rootless.ff_foil_logical_dne_cut_iff_lpo
-#print axioms LocalStar.Rootless.ff_foil_logical_calibrated_no_dense_exclusive
-#print axioms LocalStar.Rootless.ff_foil_logical_zero_decision_iff_wlpo

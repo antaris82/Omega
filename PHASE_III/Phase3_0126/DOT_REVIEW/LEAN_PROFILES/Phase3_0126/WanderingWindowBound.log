@@ -1,2 +1,0 @@
-'LocalStar.Rootless.p3ed_window_error' depends on axioms: [propext, Quot.sound]
-'LocalStar.Rootless.p3ed_window_certified_upper' depends on axioms: [propext, Quot.sound]

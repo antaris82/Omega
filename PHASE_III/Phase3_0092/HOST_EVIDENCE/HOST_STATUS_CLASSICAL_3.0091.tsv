@@ -1,7 +1,0 @@
-declaration	source	status	axiom_profile
-LocalStar.Rootless.p3co_classical_lpo	CONTINUUM_RESEARCH/TOP_DOWN/ClassicDischarge.lean	klassisch_separat_kernelgeprueft_nicht_integrierbar	[propext, Classical.choice, Quot.sound]
-LocalStar.Rootless.p3co_classical_choiceNN	CONTINUUM_RESEARCH/TOP_DOWN/ClassicDischarge.lean	klassisch_separat_kernelgeprueft_nicht_integrierbar	[Classical.choice]
-LocalStar.Rootless.p3co_classical_named_gradient_surjective	CONTINUUM_RESEARCH/TOP_DOWN/ClassicDischarge.lean	klassisch_separat_kernelgeprueft_nicht_integrierbar	[propext, Classical.choice, Quot.sound]
-LocalStar.Rootless.p3coClassicalNamedPreimage	CONTINUUM_RESEARCH/TOP_DOWN/ClassicDischarge.lean	klassisch_separat_kernelgeprueft_nicht_integrierbar	[propext, Classical.choice, Quot.sound]
-LocalStar.Rootless.p3co_classical_named_preimage_right	CONTINUUM_RESEARCH/TOP_DOWN/ClassicDischarge.lean	klassisch_separat_kernelgeprueft_nicht_integrierbar	[propext, Classical.choice, Quot.sound]
-LocalStar.Rootless.p3co_classical_named_preimage_left	CONTINUUM_RESEARCH/TOP_DOWN/ClassicDischarge.lean	klassisch_separat_kernelgeprueft_nicht_integrierbar	[propext, Classical.choice, Quot.sound]

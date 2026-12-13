@@ -1,7 +1,0 @@
-PASS exact kernel skew and commutation recurrence: 8192
-PASS pointwise rational tail majorants: 2352
-PASS nested rational normalization brackets: 8
-PASS actual-weight sparse comparison trajectory and capture: 64 rounds
-PASS matched exchange involution and full step energy: 200 exact comparison states
-PASS phase-sensitive contrast before decay: 24 rounds
-Analytic binary label-prefix leakage: 0.5286717367233116

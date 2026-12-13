@@ -1,5 +1,0 @@
-PASS: 120 exact product-Gram, gate-isometry, involution and fixed-step comparisons.
-PASS: 200 fixed-step record checks (reference, two selected labels, nuisance).
-PASS: normalized non-product output, determinant 12/25, pointer weights 9/25 and 16/25.
-PASS: centered gradient orientation and 2016 nested weighted Gram checks.
-PASS: rational constant arithmetic for the prior conditional tail-70 estimate.

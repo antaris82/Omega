@@ -1,5 +1,0 @@
-'LocalStar.Rootless.c1_probe' depends on axioms: [propext, Classical.choice, Quot.sound]
-'LocalStar.Rootless.ff_outlet_iteration_decompose' depends on axioms: [propext, Quot.sound]
-'LocalStar.Rootless.ff_outlet_iteration_tail_fixed' depends on axioms: [propext, Quot.sound]
-'LocalStar.Rootless.ff_outlet_iteration_projected' depends on axioms: [propext, Quot.sound]
-'LocalStar.Rootless.ff_outlet_iteration_energy' depends on axioms: [propext, Quot.sound]

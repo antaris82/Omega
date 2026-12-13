@@ -1,5 +1,0 @@
-PASS exact signed bank unitary and inverse: 2600
-PASS exact prepared compression and bilateral escape: 1216
-PASS exact driven recurrence and arbitrarily delayed finite inputs: 786
-PASS conditional rational readout calibration and routing: 5047
-TOTAL 9649 exact finite assertions. Not a Lean or global-carrier proof.

@@ -1,3 +1,0 @@
-# Host handoff 3.0191
-
-Run `run_0191.sh` with external fresh worktree/output, external manifest hash and HOST_0190 cache (`/home/claude/p3gs/cache_lake`). Integrate the four 0190 modules (35 targets), then audit the four 0191 modules (17 targets: six Dot upstream, eleven new native). No local Lean executable. Check the native affine proof, cross-cell pairing/coordinate identities and two scalar budget conditions. The rotation law and common-invariant measure, topology and finite-budget probabilities are analytic conditional conclusions, not claimed native. Please check the counterexamples, not new extensive formalization. The current host declaration supplement is a separate actual-evidence index, not a promotion of the frozen release registry.

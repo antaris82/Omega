@@ -1,3 +1,0 @@
-import LocalStar.ResponseGenesisBirthInnovationTriple
-
-#print axioms LocalStar.PLie.b23w_shared_birth_triplet

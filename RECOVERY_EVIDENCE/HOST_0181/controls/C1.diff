@@ -1,9 +1,0 @@
---- /tmp/p3gh_ctl/P2.lean	2026-12-09 14:07:26.804320066 +0100
-+++ /tmp/p3gh_ctl/C1.lean	2026-12-09 14:07:26.814525575 +0100
-@@ -110,3 +110,6 @@
- #print axioms LocalStar.Rootless.ff_atlas_generic_visible_factor
- #print axioms LocalStar.Rootless.ff_atlas_generic_visible_factor_iff
- #print axioms LocalStar.Rootless.ff_atlas_word_hidden_budget
-+
-+theorem ff_budget_probe_em (q : Prop) : q ∨ ¬q := Classical.em q
-+#print axioms ff_budget_probe_em

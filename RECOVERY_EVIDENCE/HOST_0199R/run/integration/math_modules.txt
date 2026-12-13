@@ -1,3 +1,0 @@
-Phase3_0199.GenesisFoilAdjacentTransport
-Phase3_0199.GenesisFoilExactComparison
-Phase3_0199.GenesisFoilFutureQuotient

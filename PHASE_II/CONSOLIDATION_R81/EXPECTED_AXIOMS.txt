@@ -1,5 +1,0 @@
-LocalStar.Rootless.r81C_bracket_inv
-LocalStar.Rootless.r81C_gap_sq
-LocalStar.Rootless.r81C_sq_contra
-LocalStar.Rootless.r81C_bracket_holder_le
-LocalStar.Rootless.r81C_bracket_holder

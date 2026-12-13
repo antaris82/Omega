@@ -1,3 +1,0 @@
-'LocalStar.Rootless.p1_tilt' depends on axioms: [propext, Quot.sound]
-'LocalStar.Rootless.p2_quad' depends on axioms: [propext, Quot.sound]
-'LocalStar.Rootless.p3_interval' depends on axioms: [propext, Quot.sound]

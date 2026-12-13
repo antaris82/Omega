@@ -1,6 +1,0 @@
-import Phase3_0198.GenesisFoilAutonomy
-#print axioms LocalStar.Rootless.ff_foil_autonomy_fibre
-#print axioms LocalStar.Rootless.ff_foil_autonomy_unique
-#print axioms LocalStar.Rootless.ff_foil_wave_read_autonomy
-#print axioms LocalStar.Rootless.ff_foil_residual_scaled_pair
-#print axioms LocalStar.Rootless.ff_foil_residual_adjacent_scaled_pair

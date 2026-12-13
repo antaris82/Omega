@@ -1,3 +1,0 @@
-PASS review83: 7885
-PASS trace83: 1020
-PASS regular-sector model {'offset': 26112, 'detail': 4404, 'reconstruction': 33444, 'extension': 63348} total 127308

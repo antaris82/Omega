@@ -1,6 +1,0 @@
-'LocalStar.Rootless.ff_foil_drain_orbit' depends on axioms: [propext, Quot.sound]
-'LocalStar.Rootless.ff_foil_drain_opposite_orbits' depends on axioms: [propext, Quot.sound]
-'LocalStar.Rootless.ff_foil_drain_senary_opposite' depends on axioms: [propext, Quot.sound]
-'LocalStar.Rootless.ff_foil_fixed_state_no_entry' depends on axioms: [propext, Quot.sound]
-'LocalStar.Rootless.ff_bank_converter_self_shadow' depends on axioms: [propext, Quot.sound]
-'LocalStar.Rootless.ff_bank_converter_binary_dark' depends on axioms: [propext, Quot.sound]

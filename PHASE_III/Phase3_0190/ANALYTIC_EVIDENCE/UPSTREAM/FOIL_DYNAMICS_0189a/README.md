@@ -1,3 +1,0 @@
-# Research annex 3.0189a
-
-The complete original Phase 3.0189 project tree is unchanged. This annex is outside the active Lake inventory and canonical manifest. The three scalar Lean candidates reuse Phase3_0092.WaveCore and are not elaborated locally (Lean unavailable). Do not interrupt the pending 3.0189 host run. After baseline integration, check the candidate using the prepared Lake environment and dependency oleans (lean --root=<annex> <annex>/GenesisFoilAngleCayley.lean). Audit all three printed endpoints; only permitted axioms. The analytic full-carrier and continuous-time claims are not Lean theorems. No full build or graph update is claimed. Run python3 EXACT_CHECK.py for independent scalar checks. See RESEARCH_FINDINGS.md for proof scope and next obligations.

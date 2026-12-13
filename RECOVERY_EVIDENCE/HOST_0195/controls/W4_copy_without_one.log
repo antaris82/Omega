@@ -1,5 +1,0 @@
-/home/claude/p3gx/controls/W4_copy_without_one.lean:11:41: error: Tactic `assumption` failed
-
-z : F
-hn : z ≠ 𝟘
-⊢ z ≠ 𝟙

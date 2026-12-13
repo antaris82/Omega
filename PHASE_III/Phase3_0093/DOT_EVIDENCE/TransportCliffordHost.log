@@ -1,4 +1,0 @@
-Build completed successfully (496 jobs).
-'LocalStar.Rootless.cnnaPhaseBoost_skew' depends on axioms: [propext, Quot.sound]
-'LocalStar.Rootless.cnnaPhaseMixed_anticommute' depends on axioms: [Quot.sound]
-'LocalStar.Rootless.cnnaPhaseMixed_bracket' depends on axioms: [Quot.sound]

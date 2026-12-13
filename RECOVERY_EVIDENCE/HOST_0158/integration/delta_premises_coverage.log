@@ -1,2 +1,0 @@
-PASS indexed public premise coverage: 398
-PASS scoped premise export: 65 modules, 983 theorems, 2866 binders; no class promotion or global merge

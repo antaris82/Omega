@@ -1,4 +1,0 @@
-34c34
-<     omegaStep o (omegaParent o p) (s (omegaIncoming o p)) := by
----
->     omegaStep o (omegaParent o p) (omegaIncoming o p) := by

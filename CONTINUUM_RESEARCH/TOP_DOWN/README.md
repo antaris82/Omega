@@ -1,3 +1,0 @@
-# Isolated classical comparison — not part of Lake
-
-All six declarations in ClassicDischarge.lean were separately kernel-checked on host 3.0091. One uses Classical.choice only; five use propext, Classical.choice and Quot.sound. See the retained HOST_STATUS_CLASSICAL_3.0091.tsv. The constructive GradientComparison module is a configured Phase3_0091 integration, with its integrated host run pending. No mathlib is used; there is no production import of this branch. The inverse is noncomputable. Explicit classical discharge does not resolve or invalidate constructive obstructions. Recheck separately with check.sh after the next integration. The new GradientNecessity candidates address the converse implication to LPO, not the necessity of ChoiceNN.

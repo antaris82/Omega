@@ -1,4 +1,0 @@
-/home/claude/p3gs/controls/W2_cross.lean:18:43: error: unsolved goals
-w q : F
-⊢ w + -q = q + -w
-'LocalStar.Rootless.w2_cross' depends on axioms: [propext, sorryAx, Quot.sound]

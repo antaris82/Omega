@@ -1,9 +1,0 @@
-# Rev47 — D/V transitive witness guard, import repair and host review
-
-1. Verify WIT-21–26 against actual Lean declarations, their implicational direction and all typeclass/instance restrictions. Confirm 10 direct + 22 indirectly protected heads and 15 not blocked by this particular graph. The head-only checker conservatively blocks all instances, even when a witness concerns only `QStar`, `TreeN`, an existing `Child b`, or `energyForm b` with positivity.
-2. Verify WIT-08 independently with `lake env lean -DmaxHeartbeats=0 PHASE_II/PREMISE_ATTACK_REV45/STAGED_G773/L2CodesImportProbe.lean`. It includes the formerly missing `import LocalStar.L2Codes`. G773 already included this import in the user-supplied original file.
-3. Verify all eight G773 corollaries using `bash PHASE_II/PREMISE_ATTACK_REV45/STAGED_G773/check_g773_host.sh`, and `#print axioms`. These source files are candidates, **not** productive Lake modules.
-4. Run `CLEAN_VERIFY.py`, `check_policy.py`, `test_astra_scope.py` and `test_transitive_locks.py`; inspect stale witness source hashes and exact original theorem lines.
-5. Confirm no nontrivial theorem or model-based separation is being automatically proved by the D/V action filter. Do not relabel local occurrence discharge as global foundational derivation. Test attempts to submit WIT-21–26 or the eight G773 corollaries as local discharges.
-6. Decide separately whether legitimate globally quantified instances outside an implicated witness should receive an instance-aware exception. **Current policy defaults to head-wide conservative block** until that analysis.
-7. No new `lake build` is required for the new policy itself, but check the environment using the existing host toolchain. Do not claim a local Lean kernel check from static source inspection. Astra remains `NOT_READY`.

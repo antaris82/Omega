@@ -1,7 +1,0 @@
-import ConsolidatedR68.PinnedLimitRepresentationCriterion
-import ConsolidatedR68.PinnedLimitTail
-#print axioms LocalStar.Rootless.r67D_limitWithTruncation_yields_classLimit
-#print axioms LocalStar.Rootless.r67D_haarClassComplete_iff_pinnedLimitWithTruncation
-#print axioms LocalStar.Rootless.r68C_pinnedLimit_of_haarClasses_tailTight
-#print axioms LocalStar.Rootless.r68C_pinnedLimit_truncationData_of_choice
-#print axioms LocalStar.Rootless.r68C_haarClassComplete_iff_pinnedLimit_of_choice

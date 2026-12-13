@@ -1,8 +1,0 @@
-id	target	remaining_proof	status
-R58-01	Combined release R193_R56R57Closure	Completed on external R58 host: R193 624; lake build 1641; lake check PASS; audits 1397; 18/18 axiom profiles (13 [propext, Quot.sound], 5 []). See SHA-bound release-log reference in STATUS.json; not rerun here.	CLOSED_HOST_CONFIRMED_R58
-R58-02	Current environment theorem index 1521 actual modules	Completed by external R59 Lean 4.35.0 host export: 1521 modules and all existing owner/type/value/binder data, 11 artifact hashes independently verified, retained as historical snapshot. New R61 1524-module export is separate.	CLOSED_HOST_CONFIRMED_R59_SNAPSHOT
-R58-03	Actual effective G173 triangle	Construct b=3 with distinct children and show all 3 offdiagonal values nonzero; do not assert primitive graph loop	OPEN
-R58-04	Unconditional Haar completeness	Not derived: ChoiceNN is a noncanonical premise; any removal is protected separate logical research	PROTECTED_OPEN
-R58-05	Scope of named Haar Hilbert completeness	Need exact scalar inner-product and general unmodulated completeness to use Hilbert terminology; current theorem only explicit modulus	OPEN
-R58-06	General arbitrary-terminal Ω↔FTree	No current universal FTree-is-Ω response without fixed anchor/terminal conditions	OPEN
-R58-07	Independent R56 Haar log archive	Full joint R58 release axiom log reportedly covers all five Haar profiles. Separate historical R56-era log still absent; R58 archive sha256 only stated in handoff, not attached here.	CLOSED_AS_DUPLICATE_RELEASE_EVIDENCE_REQUEST

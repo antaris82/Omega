@@ -1,5 +1,0 @@
-W1 ff_endpoint_sum_reflection: sign flip dropped (sum claimed invariant under a disjoint reflection; false): rejected.
-W2 ff_r249_dark_partner_zero: partner projector replaced by base projector (false: dark projector is fixed by the base): rejected.
-C1 Classical.em probe appended to GenesisPrimitiveEndpointCapacity: compiles, Classical.choice reported -> audit fails.
-P2 unchanged GenesisPrimitiveEndpointCapacity: clean, 7 targets. P3 unchanged GenesisR249DarkReflection: clean, 9 targets.
-Compiled against the fresh integration with the delta oleans on LEAN_PATH. Rejection of a mutant is not a refutation.

@@ -1,9 +1,0 @@
-import Phase3_0196.GenesisDRPFourSourceSharp
-import Phase3_0196.GenesisDRPWordBank
-import Phase3_0196.GenesisDRPWordDistance
-#print axioms LocalStar.Rootless.ff_drp_four_source_excess_identity
-#print axioms LocalStar.Rootless.ff_drp_four_source_excess_lower
-#print axioms LocalStar.Rootless.ff_drp_four_source_not_all_strict
-#print axioms LocalStar.Rootless.ff_drp_four_source_actual_sharp
-#print axioms LocalStar.Rootless.ff_wb_count_read_is_signed
-#print axioms LocalStar.Rootless.ff_wb_native_product_energy

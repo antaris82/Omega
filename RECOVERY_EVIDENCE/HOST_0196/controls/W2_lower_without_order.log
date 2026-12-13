@@ -1,7 +1,0 @@
-/home/claude/p3gy/controls/W2_lower_without_order.lean:17:59: error: Tactic `assumption` failed
-
-p : N
-lu lv ru rv : H p
-a b : F
-hn : a * a + b * b = 𝟙
-⊢ b * b ≤ a * a

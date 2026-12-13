@@ -1,8 +1,0 @@
-{
-  "integration_phases": ["Phase3_0125", "Phase3_0126"],
-  "new_detached_phases": ["Phase3_0127"],
-  "integration_named_targets": 68,
-  "new_detached_named_targets": 4,
-  "baseline": "PHASE_III/Phase3_0127/HOST_EVIDENCE/HOST_BASELINE_3.0126.json",
-  "status": "PREPARED_NOT_HOST_RUN"
-}

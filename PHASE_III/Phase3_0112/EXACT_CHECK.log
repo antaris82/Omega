@@ -1,2 +1,0 @@
-Coefficient bounds: 21289/512, 21329/512, 19693/256, 2067/32, 1611/32, 1599/16, 135725/1024, 99829/1024, 24705/512
-PASS 1048 {'reflection involution': 3, 'reflection isometry': 3, 'word isometry': 1, 'leading coefficients': 9, 'Cayley isometry': 1, 'third order numerator': 9, 'Frobenius coefficient bound': 1, 'Gram norm equivalence': 1, 'Cayley comparison squared Frobenius': 30, 'prefix isometry': 480, 'prefix leakage envelope': 480, 'prefix final equality': 30}

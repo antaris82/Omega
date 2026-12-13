@@ -1,5 +1,0 @@
-id	status	issue	prerequisites
-R67-01	OPEN	UnrestrictedCompleteness QStar => HaarClassComplete(p)	Pinned strong limit plus data for limit; not shown from TreeR completeness
-R67-02	OPEN	R67D representation criterion kernel test	R67C integrated R201 and source G546/G548
-R67-03	OPEN	Metric/norm and general Hilbert completeness beyond explicit-modulus sequences	No hidden ChoiceNN/SequenceLifting
-R67-04	OPEN	Editorially review current DAG fronts and extend existing Hilbert threads	No automatic T/V to semantic inference

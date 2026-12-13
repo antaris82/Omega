@@ -1,7 +1,0 @@
-# Hostübergabe 3.0063
-
-Basis HOST_BASELINE_3.0062.json b3ef2f40…, 1837 Module hashgeprüft, Linterpatch 53925a2a angewandt. Integriere vier Phase3_0062-Module (17 Deklarationen). Isoliert Phase3_0063 (18 Deklarationen, 3 Module). Generischer host_incremental.sh / isolated_delta.sh. Graph, Prämissen, Axiome, Baseline wie bisher. Keine neue Vollkopie oder historische ZIP-Kette im Arbeitsarchiv.
-
-Prüfpriorität: OrientationAverage (polyCheck-Signatur, Negation, rw-Muster, vier Orientierungen, Listeninduktion); RootPinResponse (DecidablePred, orthogonale Minimierer, bilineare Normalform, genaue Parameter); GeneratedTriangle (Matrixeinheiten, Auswertungsnormalform). Kein lokaler Lean-Kernel. Gegenprüfung: unbalanciertes A und Nullkoeffizienten; Rohprojektion nicht unitär; Auswahl der Operatoren nicht kanonisch. T19 endlicher F und vorausgesetzte Minimierer, Rang 1 nur bei positiver Kapazität und nichttrivialer Auswertung; keine voreilige global/wired-Übertragung.
-
-B1 nicht erneut angreifen; B2 Periodenformel und Rest, B4 primitive Produktobstruktion versus Response-Produkt. N6 wörtlich k=0 und Rev48 offen. Bitte für 156 mehrdeutige Pfade bei nächster Wissenspflege ALLE alternativen Member- und ZIP-Hashes, nicht bloß jüngsten Treffer, bereitstellen. Keine Wahl durch Datum allein. R218-Tiefenprüfung mit CNNA_R218_EVIDENCE_DIR; keine alten ZIPs ins Projekt kopieren. Reguläre CLEAN_VERIFY davon unabhängig.

@@ -1,8 +1,0 @@
-LocalStar.Rootless.r76C_projection_gap_le_residual
-LocalStar.Rootless.r76C_image_energyModulated
-LocalStar.Rootless.r76C_image_energyBounded
-LocalStar.Rootless.r76C_projectionLimit_ext
-LocalStar.Rootless.r76C_stationary_in_image
-LocalStar.Rootless.r76C_stationary_iff_fixed
-LocalStar.Rootless.r77_projection_energy_monotone
-LocalStar.Rootless.r77_modulated_implies_bounded

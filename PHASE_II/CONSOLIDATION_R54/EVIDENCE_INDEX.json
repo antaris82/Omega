@@ -1,7 +1,0 @@
-{
-  "r53_r53c_external_log_sha256": "27f6cacb90fc349d3a1231adceaf67d7db8943c1ec7c73e384f06dae3aedd6c3",
-  "R53C_original_source_sha256": "6c64d0ed774c12269aee4b19513d82d6766c20937db862c22fc7f6133a6bc36b",
-  "combined_12_axiom_source": "R53_CombinedAxiomAudit.lean",
-  "combined_r54_status": "PENDING_HOST",
-  "new_r54_staged_status": "NOT_RUN"
-}

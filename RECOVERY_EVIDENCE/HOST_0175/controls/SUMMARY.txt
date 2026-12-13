@@ -1,6 +1,0 @@
-W1 ff_outlet_four_square_certificate with last summand e8*e8 -> (2 e8)*e8 (false): heartbeat timeout at isDefEq in `exact hc` (resource abort; neither PASS nor rejection).
-W2 ff_history_raw_first 1 + 1/3 -> 1 + 1/5: rejected (decide proved the proposition false).
-W3 ff_outlet_rank_flip conclusion -(B v x) -> B v x: rejected (unsolved goals).
-C1 Classical.em probe appended to GenesisPolarKernel: compiles, Classical.choice reported -> audit fails.
-P2 unchanged patched GenesisExteriorOutlet: clean, 13 x [propext, Quot.sound].
-Compiled against the fresh integration with the delta oleans on LEAN_PATH. Rejection of a mutant is not a refutation.

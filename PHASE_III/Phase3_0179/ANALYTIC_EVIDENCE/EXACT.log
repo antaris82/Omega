@@ -1,7 +1,0 @@
-PASS gradient-model phase probe identities: 102
-PASS diagonal reflection sign-word cases: 256
-PASS finite delay model: 1188
-PASS mod-5 anisotropy: 25 residues; valuation argument is analytic, not a bounded-denominator search
-PASS exact four-component Gram witness and three-dimensional reference vector
-PASS rational complex unit-circle allpass tests: 25
-PASS symbolic determinant identity: -(16*z**2 + z - 10)/(10*z**2 - z - 16)

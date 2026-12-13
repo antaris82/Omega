@@ -1,7 +1,0 @@
-Quaternion and Cayley-Dickson basis/polarisation checks: 296 PASS
-Natural metric graph fails: product = (-1, 1, 1, -3, 0, 0, 1, -1)
-q= 4 determinant square classes: [1, 3, 1]
-q= 8 determinant square classes: [2, 7, 1]
-Scalar metric graph obstruction: v_2(t) would be -2/3: PASS
-Common six-generator derivation identities: 1176 PASS
-Common automorphism basis checks: 2048 PASS

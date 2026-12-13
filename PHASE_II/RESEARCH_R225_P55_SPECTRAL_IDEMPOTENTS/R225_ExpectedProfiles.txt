@@ -1,6 +1,0 @@
-LocalStar.Rootless.r225_P55_Jdiag_coordinates
-LocalStar.Rootless.r225_P55_Jcoords_square
-LocalStar.Rootless.r225_P55_lift_injective
-LocalStar.Rootless.r225_P55_Jdiag_square_on_lift
-LocalStar.Rootless.r225_P55_plus_eigen_coordinates
-LocalStar.Rootless.r225_P55_minus_eigen_coordinates

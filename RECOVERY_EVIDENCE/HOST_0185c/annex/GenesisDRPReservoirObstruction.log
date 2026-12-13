@@ -1,3 +1,0 @@
-'LocalStar.Rootless.ff_drp_reservoir_confined_orthogonal_balance' depends on axioms: [propext, Quot.sound]
-'LocalStar.Rootless.ff_drp_reservoir_confined_no_depletion' depends on axioms: [propext, Quot.sound]
-'LocalStar.Rootless.ff_drp_reservoir_orthogonal_cross_balance' depends on axioms: [propext, Quot.sound]

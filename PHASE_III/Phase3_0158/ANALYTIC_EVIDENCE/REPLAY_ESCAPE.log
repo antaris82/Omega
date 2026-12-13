@@ -1,5 +1,0 @@
-escape row 1 (0, 0, 0) [Fraction(-1904, 19683), Fraction(5276, 19683), Fraction(-460, 6561), Fraction(2224, 6561)]
-escape row 1 (0, 0, 1) [Fraction(152, 729), Fraction(256, 729), Fraction(-20, 243), Fraction(29, 243)]
-escape row 1 (0, 0, 0, 0) [Fraction(55, 243), Fraction(5, 243), Fraction(56, 81), Fraction(-20, 81)]
-escape row 2 (0, 0, 0, 0) [Fraction(-883319, 6377292), Fraction(104887, 3188646), Fraction(-11705, 1062882), Fraction(-149996, 531441)]
-scaled leading minors [84639293731561, 11160939823686441315149311296, 917464605633465104195681991332539182483456, 65507356443162502393159639266061673858269375753445769216]

@@ -1,4 +1,0 @@
-48c48
-<     ffOutsideInput p (ffOutletReduced p x) = ffOutsideDecay * ffOutsideInput p x := by
----
->     ffOutsideInput p (ffOutletReduced p x) = ffOutsideInput p x := by

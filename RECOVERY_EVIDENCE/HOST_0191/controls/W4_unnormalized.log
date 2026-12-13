@@ -1,9 +1,0 @@
-/home/claude/p3gt/controls/W4_unnormalized.lean:20:50: error: Application type mismatch: The argument
-  rfl
-has type
-  ?m.6 = ?m.6
-but is expected to have type
-  a * a + b * b = 𝟙
-in the application
-  ff_foil_cell_reflect_pair p v k c d h i j a b rfl
-'LocalStar.Rootless.w4_pair' depends on axioms: [propext, sorryAx, Quot.sound]

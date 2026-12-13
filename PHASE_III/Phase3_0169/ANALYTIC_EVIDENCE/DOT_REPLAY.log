@@ -1,2 +1,0 @@
-PASS: exact residual signs, finite static value with divergent slope, and positive-shift iteration bounds.
-PASS: fixed preparation norms and overlap, and exact 1/16 error obstruction.

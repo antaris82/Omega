@@ -1,2 +1,0 @@
-import Rootless_Global.G0j8PrimitiveEdgeCut
-import Rootless_Global.G0yFiniteCutSuperposition

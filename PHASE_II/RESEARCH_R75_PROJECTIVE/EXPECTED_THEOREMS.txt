@@ -1,6 +1,0 @@
-LocalStar.Rootless.r75D_projectionRestrict_self
-LocalStar.Rootless.r75D_projectionRestrict_comp
-LocalStar.Rootless.r75D_globalProjection_compatible
-LocalStar.Rootless.r75D_globalToProjective_injective
-LocalStar.Rootless.r75D_trace_large_determines_small_projection
-LocalStar.Rootless.r75D_cofinal_traces_separate

@@ -1,8 +1,0 @@
-PASS capture 720
-PASS tail 2880
-PASS paired_J 360
-PASS wrap 360
-PASS individual_cut_gap 30
-PASS retention_scalar 4000
-PASS retention_cycle 160
-All tests are exact rational finite-support or scalar comparisons of the stated relations, not a native kernel run or an independent Omega evaluator.

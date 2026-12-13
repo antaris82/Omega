@@ -1,4 +1,0 @@
-START 2026-12-05T10:54:15+00:00
-TARGET full vendor axiom audit (500 modules)
-Vendor axiom audit passed: 15485 declarations
-EXIT 0 2026-12-05T10:54:22+00:00

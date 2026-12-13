@@ -1,8 +1,0 @@
-{
-  "historical_path": "PHASE_II/RESEARCH_R71/CANDIDATES/R71C_OneEdgeReuse.lean",
-  "historical_sha256": "6764c008168b4eb17b4ba32a2782340c496b50eed6c23df869d3bca00595581d",
-  "migrated_path": "PHASE_III/Phase3_0197/R71C_OneEdgeReuse.lean",
-  "migrated_sha256": "6764c008168b4eb17b4ba32a2782340c496b50eed6c23df869d3bca00595581d",
-  "status": "isolated host guard PASS; registration prepared; historical source not active",
-  "historical_bytes": "PHASE_III/Phase3_0197/R71C_OneEdgeReuse.lean"
-}

@@ -1,7 +1,0 @@
-/home/claude/p3gr/controls/W2_approx.lean:10:4: error: Type mismatch
-  ff_foil_tilt_approx_bound e a b η hu h
-has type
-  (e + e) * (b * b) ≤ η
-but is expected to have type
-  (e + e) * (b * b) ≤ η + -η
-'LocalStar.Rootless.w2_approx' depends on axioms: [sorryAx, Quot.sound]

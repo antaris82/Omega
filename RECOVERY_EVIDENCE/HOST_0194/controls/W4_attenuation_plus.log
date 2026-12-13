@@ -1,3 +1,0 @@
-/home/claude/p3gw/controls/W4_attenuation_plus.lean:16:52: error: Tactic `decide` proved that the proposition
-  polyCheck (fpC * fpC * fpL * fpR + -(fpD * fpD * fpR * fpL)) ((fpC * fpC + fpD * fpD) * (fpL * fpR)) = true
-is false

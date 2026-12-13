@@ -1,3 +1,0 @@
-'LocalStar.Rootless.p1_cell_energy' depends on axioms: [propext, Quot.sound]
-'LocalStar.Rootless.p2_cross' depends on axioms: [propext, Quot.sound]
-'LocalStar.Rootless.p3_antipodal' depends on axioms: [propext, Quot.sound]

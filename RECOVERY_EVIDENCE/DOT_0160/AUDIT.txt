@@ -1,4 +1,0 @@
-GenesisCorrectionCertificate: 8 endpoints, PASS
-GenesisRecordFeedback: 7 endpoints, PASS
-GenesisRegionalReduction: 14 endpoints, PASS
-PASS: 29 audited endpoints.

@@ -1,9 +1,0 @@
-Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)
-'LocalStar.Rootless.ff_feedback_scaled_line' depends on axioms: [propext, Quot.sound]
-'LocalStar.Rootless.ff_feedback_line_commutes' depends on axioms: [propext, Quot.sound]
-'LocalStar.Rootless.ff_feedback_ritz_zero' depends on axioms: [propext, Quot.sound]
-'LocalStar.Rootless.ff_feedback_ritz_exchange' depends on axioms: [propext, Quot.sound]
-'LocalStar.Rootless.ff_feedback_ritz_equal_if_both_zero' depends on axioms: [propext, Quot.sound]
-'LocalStar.Rootless.ff_feedback_simplex_offdiag' depends on axioms: [propext, Quot.sound]
-'LocalStar.Rootless.ff_feedback_four_line_test' depends on axioms: [propext, Quot.sound]
-PASS: four unit probes, mixed and simplex pairings, ten sectors, exact beta = 29/831635093520.

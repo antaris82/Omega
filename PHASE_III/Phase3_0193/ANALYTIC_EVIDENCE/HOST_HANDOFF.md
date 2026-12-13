@@ -1,3 +1,0 @@
-# Host handoff 3.0193
-
-Use run_0193.sh with fresh external worktree/output, external manifest anchor, and HOST_0192 Lake cache (/home/claude/p3gu/cache_lake). Integrate one 0192 module (9 targets), audit two 0193 modules (20 targets). Dot source is byte-identical to audited 3.0192 detached input; our seven targets are not locally elaborated. Check tangent and axis pair rewrites (no redundant dsimp), polynomial certificates, calibrated energy identity, and axiom profiles. No extensive new formalization requested. Historical missing 0158 row has direct source/hash-bound P_unchanged.log evidence; original ledger and reviewer pins preserved. The comparison rotation and invariant-measure result are analytic; not an autonomous mechanism.

@@ -1,5 +1,0 @@
-# R72 — Historical single-audit release runner
-
-**Historical stage:** This describes the work at this revision, not the current host status. See the [current project overview](../../README.md). Historical commands below are reference information, not required routine validation.
-
-R67 was the last full reference and R72 was incrementally confirmed when this runner was prepared. The planned one-off command was `bash PHASE_II/RELEASE_R72_SINGLE_AUDIT/host_full_release_single_audit.sh /tmp/cnna_r72_full_release`. It was designed to check the source inventory, one default build, one lake check, a targeted audit of 35 declarations (26 theorems and nine definitions) in `ConsolidatedR67/HaarCompletenessSandwich.lean`, environment and thread exports and deterministic knowledge reproduction. It did not repeat four full historical audits. No fresh execution was claimed at preparation. A failed or interrupted run cannot create release evidence. The historical editorial readiness gate remained NOT_READY.

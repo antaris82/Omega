@@ -1,7 +1,0 @@
-'LocalStar.Rootless.ff_foil_angle_cayley_den' depends on axioms: [propext, Quot.sound]
-'LocalStar.Rootless.ff_foil_angle_cayley_coefficients' depends on axioms: [propext, Quot.sound]
-'LocalStar.Rootless.ff_foil_angle_wave_step' depends on axioms: [propext, Quot.sound]
-
-real	0m0.436s
-user	0m0.375s
-sys	0m0.116s

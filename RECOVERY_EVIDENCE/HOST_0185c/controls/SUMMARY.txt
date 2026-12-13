@@ -1,5 +1,0 @@
-W1 ff_drp_reservoir_confined_no_depletion with reversed inequality (false unless P(Tu)=0): rejected.
-W2 ff_drp_phase_release_round_armed claiming the ready state instead of the record (false): rejected.
-C1 Classical.em probe appended to GenesisDRPReservoirObstruction: compiles, Classical.choice reported -> audit fails.
-Compiled against the fresh 3.0184 integration plus delta oleans plus annex oleans (patched PhaseRelease).
-Rejection of a mutant is not a refutation.

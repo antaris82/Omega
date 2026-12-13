@@ -1,6 +1,0 @@
-import LocalStar.ResponseGenesisLongitudinalSixCoordinates
-
-#print axioms LocalStar.PLie.b23aj3_skew_diagonal_zero
-#print axioms LocalStar.PLie.b23aj3_skew_reverse_zero
-#print axioms LocalStar.PLie.b23aj3_zero_of_six_leaf_coordinates
-#print axioms LocalStar.PLie.b23aj3_zero_iff_six_leaf_coordinates
